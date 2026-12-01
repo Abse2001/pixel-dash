@@ -54,7 +54,7 @@ Result:
 - Levels: every simulated net passes AC135, DC90 and the 0.4 V overshoot limit with the processor's drive at 40, 48
   or 60 ohm on all six builds. At 34 ohm the overshoot reaches 0.41-0.45 V on four of the six. CK/CKn passes at 34,
   40 and 48 ohm. The bring-up note stands: 40 ohm or weaker.
-- Timing: AC135 is reached at most 470 ps into the 2.5 ns bit, counted from the clock's arrival.
+- Timing: AC135 is reached at most 478 ps into the 2.5 ns bit, counted from the clock's arrival.
 - Flight time, each layer at its own velocity and each via by its barrel and capacitance: address/control arrive up
   to 49 ps from the clock, byte 0 up to 22 ps from DQS0, byte 1 up to 42 ps from DQS1. The lengths meet TI's
   tables (25 mil inside every class); the differences come from layer 4 being about 19 % slower than the outer layers
