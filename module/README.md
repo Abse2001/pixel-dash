@@ -82,9 +82,14 @@ output into `ddr/`.
   0.1 %.
 - Whole board (`check.ts`): 141/141 nets one piece, no shorts, minimum clearance 0.100 mm, drill walls >= 0.30 mm apart,
   hole wall to other copper >= 0.200 mm (outer) / 0.225 mm (planes), through vias only.
+- Independent audit of the fabrication files (`audit-gerbers.py`: only the Gerbers and the drill file, parsed with
+  gerbonara, and the planned pad nets): 0 shorts, 0 opens over 141 nets, every plated hole on copper on both outer
+  layers, solder mask and paste on all 812 pads, every via outside a pad tented on both sides.
 - Bypass counts and distances per Table 7-64/7-65 (`plan.ts`): processor 20 x 100 nF within 8.10 mm (319 mil) of
-  400 mil, memory 12 within 0.57 mm (22 mil) of 150 mil, 2 x 10 uF bulk each. The earlier audit from the Gerbers
-  with a separate parser has not been repeated for this build.
+  400 mil, memory 12 within 0.57 mm (22 mil) of 150 mil, 2 x 10 uF bulk each.
+- Part spacing for JLCPCB assembly (their SMD minimum-spacing table: 0.15 mm between 0201/0402 parts, 0.18 mm with
+  an 0603, 1.0 mm from a chip to a BGA): pads of different parts >= 0.206 mm apart, parts >= 1.05 mm from the BGA
+  bodies on the same side. tscircuit's courtyard-overlap warnings are its own rule; JLCPCB's table names none.
 - Plane voltage drop (`irdrop3d.py`: all four inner layers joined at the vias, 17.5 um copper, plated 0.1 mm barrels;
   `power-results.txt`): VDD_CORE 18.1 mV at 0.4 A (1.6 % of 1.1 V: layer 4 between the chips now carries DDR signals,
   so the core copper reaches the processor around them), VDD_MPU 5.1 mV at 1 A, VDDS_DDR 2.3 mV at 0.6 A,
