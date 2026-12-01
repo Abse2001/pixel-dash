@@ -45,7 +45,7 @@ for trace in routed["traces"]:
             net["length"] += math.hypot(pt["x"] - run["pts"][-1]["x"], pt["y"] - run["pts"][-1]["y"])
             run["pts"].append(pt)
 
-pins = [p for p in plan["pins"] if p["role"] == "SIG"]
+pins = plan["pins"]  # matched by position: a pin already carries its signal name once the plan is topped up
 for name, net in nets.items():
     net["segs"] = [s for s in net["segs"] if len(s["pts"]) > 1]
     ends = [q for s in net["segs"] for q in (s["pts"][0], s["pts"][-1])]
