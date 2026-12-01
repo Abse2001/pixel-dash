@@ -7,6 +7,10 @@ const cj = await Bun.file(M + "/dist/module.circuit.json").json(), plan = await 
 rmSync(OUT + "/gerbers", { recursive: true, force: true }); mkdirSync(OUT + "/gerbers", { recursive: true })
 const files = convertCircuitJsonToGerberFiles(cj)
 for (const [name, text] of Object.entries(files)) await Bun.write(`${OUT}/gerbers/${name}`, text)
+// the archive a fab quote takes, rebuilt from these files every time (an old one must never outlive them)
+rmSync(OUT + "/module-gerbers.zip", { force: true })
+{ const zip = Bun.spawnSync(["zip", "-j", "-X", "-q", OUT + "/module-gerbers.zip", ...Object.keys(files).map((n) => `${OUT}/gerbers/${n}`)])
+  if (zip.exitCode !== 0) throw Error("zip failed: " + zip.stderr.toString()) }
 console.log("gerber files:", Object.entries(files).map(([n, t]) => `${n} (${(t.length / 1024).toFixed(0)}k)`).join(", "))
 const INFO: Record<string, [string, string, string]> = { // value, package, LCSC part
   C100N_0201: ["100nF", "0201", "C76939"], C100N_0402: ["100nF", "0402", "C1525"], C1U_0402: ["1uF", "0402", "C52923"], C10U_0603: ["10uF", "0603", "C19702"], C15P_0402: ["15pF", "0402", "C285151"],

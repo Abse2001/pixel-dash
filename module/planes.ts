@@ -157,8 +157,16 @@ function outlines(own: Int8Array, k: number) { // directed boundary edges with t
       for (;;) { const outs = next.get(cur)!; let pick = 0
         if (outs.length > 1 && prev >= 0) { const dx = (cur % VX) - (prev % VX), dy = ((cur / VX) | 0) - ((prev / VX) | 0); pick = outs.findIndex((o) => { const ex = (o % VX) - (cur % VX), ey = ((o / VX) | 0) - ((cur / VX) | 0); return dx * ey - dy * ex > 0 }); if (pick < 0) pick = 0 } // left turn keeps diagonal neighbours apart
         const nx = outs.splice(pick, 1)[0]; prev = cur; cur = nx; if (cur === s0) break; loop.push(cur) }
-      const pts = loop.map((v) => ({ x: +(E.x0 + (v % VX) * P).toFixed(3), y: +(E.y0 + ((v / VX) | 0) * P).toFixed(3) }))
-      loops.push(pts.filter((p, i) => { const a = pts[(i + pts.length - 1) % pts.length], b = pts[(i + 1) % pts.length]; return Math.abs((p.x - a.x) * (b.y - p.y) - (p.y - a.y) * (b.x - p.x)) > 1e-9 })) } }
+      // a loop that passes a grid point twice (copper that meets there only at a corner) is two loops: copper
+      // never joins through a point, and a Gerber region may not touch itself
+      const parts: number[][] = [], stack: number[] = [], pos = new Map<number, number>()
+      for (const v of loop) { const k = pos.get(v)
+        if (k !== undefined) { const sub = stack.splice(k); for (const u of sub) pos.delete(u); parts.push(sub) }
+        pos.set(v, stack.length); stack.push(v) }
+      parts.push(stack)
+      for (const part of parts) { if (part.length < 3) continue
+        const pts = part.map((v) => ({ x: +(E.x0 + (v % VX) * P).toFixed(3), y: +(E.y0 + ((v / VX) | 0) * P).toFixed(3) }))
+        loops.push(pts.filter((p, i) => { const a = pts[(i + pts.length - 1) % pts.length], b = pts[(i + 1) % pts.length]; return Math.abs((p.x - a.x) * (b.y - p.y) - (p.y - a.y) * (b.x - p.x)) > 1e-9 })) } } }
   const area = (p: Pt[]) => p.reduce((s, q, i) => s + q.x * p[(i + 1) % p.length].y - p[(i + 1) % p.length].x * q.y, 0) / 2
   const inside = (q: Pt, poly: Pt[]) => { let c = false; for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) if ((poly[i].y > q.y) !== (poly[j].y > q.y) && q.x < ((poly[j].x - poly[i].x) * (q.y - poly[i].y)) / (poly[j].y - poly[i].y) + poly[i].x) c = !c; return c }
   const outers = loops.filter((l) => area(l) > 0).map((l) => ({ outer: l, holes: [] as Pt[][], a: area(l) })).sort((a, b) => a.a - b.a)
