@@ -1,7 +1,8 @@
-VDD_CORE  0.40 A: worst ball 2.5 mV below the connector pins; plane loss 0.9 mW; peak current density 1.20 A/mm at (-48.6, 18.4, 'inner3'); copper above 1 A/mm 0.03 mm2
-VDD_MPU   1.00 A: worst ball 5.1 mV below the connector pins; plane loss 5.0 mW; peak current density 2.04 A/mm at (-53.2, 30.15, 'inner3'); copper above 1 A/mm 0.11 mm2
-VDDS_DDR  0.60 A: worst ball 7.4 mV below the connector pins; plane loss 2.6 mW; peak current density 1.32 A/mm at (-48.4, 16.3, 'inner3'); copper above 1 A/mm 0.02 mm2
-VDD_3V3   0.25 A: worst ball 15.4 mV below the connector pins; plane loss 3.6 mW; peak current density 2.49 A/mm at (-40.65, 7.9, 'inner2'); copper above 1 A/mm 0.99 mm2
-VDD_1V8   0.20 A: worst ball 14.2 mV below the connector pins; plane loss 1.7 mW; peak current density 1.29 A/mm at (-39.35, 15.65, 'inner2'); copper above 1 A/mm 0.06 mm2
-C_HS_CPU_T5              687 pH |     218 pH |   +468 pH
-all 20 in parallel incl. 450 pH of via per capacitor: real 72 pH, ideal 35 pH
+VDD_CORE  0.40 A: worst ball 18.1 mV below the connector pins; plane loss 6.7 mW; peak current density 3.29 A/mm at (-53.35, -1.05, 'inner3'); copper above 1 A/mm 0.91 mm2
+VDD_MPU   1.00 A: worst ball 5.1 mV below the connector pins; plane loss 5.0 mW; peak current density 2.29 A/mm at (-53.2, 30.15, 'inner3'); copper above 1 A/mm 0.09 mm2
+VDDS_DDR  0.60 A: worst ball 2.3 mV below the connector pins; plane loss 1.3 mW; peak current density 1.37 A/mm at (-54.4, 2.2, 'inner2'); copper above 1 A/mm 0.01 mm2
+VDD_3V3   0.25 A: worst ball 12.4 mV below the connector pins; plane loss 2.8 mW; peak current density 2.49 A/mm at (-39.95, 8.95, 'inner2'); copper above 1 A/mm 0.68 mm2
+VDD_1V8   0.20 A: worst ball 13.0 mV below the connector pins; plane loss 1.4 mW; peak current density 1.05 A/mm at (-41.0, 18.5, 'inner2'); copper above 1 A/mm 0.01 mm2
+C_HS_CPU_U7              726 pH |     252 pH |   +473 pH
+all 14 in parallel incl. 450 pH of via per capacitor: real 67 pH, ideal 49 pH
+6 more under the processor (C_HS_CPU_U1, C_HS_CPU_U2, C_HS_CPU_U3, C_HS_CPU_U4, C_HS_CPU_U5, C_HS_CPU_U6) sit on VDDS_DDR ball vias outside the layer-3 VDDS_DDR fill and are not counted

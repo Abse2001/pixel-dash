@@ -23,6 +23,8 @@ DZ = 0.4e-3; DT = 1.0e-12; W = 0.102
 OUTER = {"1080": (0.0764, 3.91), "3313": (0.0994, 4.10), "2116": (0.1194, 4.16)}  # L1-L2 / L5-L6 prepreg
 INNER = {"thin": dict(Hb=0.25, erb=4.6, Ht=0.1088, ert=4.16), "thick": dict(Hb=0.2, erb=4.6, Ht=0.27, ert=4.2)}  # layer 4: core below, prepreg above
 GAPS = (0.1, 0.2, 0.3, 0.408)
+LAYER_Z = {"top": 0.0, "inner3": 0.524, "bottom": 0.904}  # depth of each signal layer in the 1.0 mm board, mm
+CVIA = 0.25e-12
 RAC = 2 * np.sqrt(np.pi * 400e6 * 4e-7 * np.pi * 1.72e-8) / (W * 1e-3) * 1.4  # ohm/m at 400 MHz, signal + return
 
 # ---------------- the routes ----------------
@@ -48,9 +50,9 @@ def gap_at(net, x, y, layer):
     return float(d.min()) - W
 def cells_of(net):
     """the route as DZ cells from the processor: (kind, gap bin) per cell, the cells where the layer changes, mm per layer"""
-    pts = routes[net]; cells = []; vias = []; per = {"top": 0.0, "inner3": 0.0, "bottom": 0.0}; carry = 0.0
+    pts = routes[net]; cells = []; vias = []; per = {"top": 0.0, "inner3": 0.0, "bottom": 0.0, "barrel": 0.0}; carry = 0.0
     for a, b in zip(pts, pts[1:]):
-        if a[2] != b[2]: vias.append(len(cells)); continue
+        if a[2] != b[2]: vias.append(len(cells)); per["barrel"] += abs(LAYER_Z[a[2]] - LAYER_Z[b[2]]); continue
         L = math.hypot(b[0] - a[0], b[1] - a[1]); per[a[2]] += L; s = carry
         while s < L:
             f = s / L; g = gap_at(net, a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f, a[2])
@@ -82,9 +84,10 @@ def single(kind, outer, inner):
     if key not in _single: _single[key] = solve(H=OUTER[outer][0], er=OUTER[outer][1]) if kind == "ms" else solve_strip(**INNER[inner])
     return _single[key]  # Z0, sqrt(eff. er)
 def flight(net, outer, inner):
-    """seconds from ball to ball: each layer at its own velocity"""
-    _, _, per = cells_of_cached(net)
-    return ((per["top"] + per["bottom"]) * single("ms", outer, inner)[1] + per["inner3"] * single("sl", outer, inner)[1]) * 1e-3 / c0
+    """seconds from ball to ball: each layer at its own velocity, each via by its barrel between the two layers (at
+    the stripline velocity) and by the delay its capacitance adds on the line (Z0 * C / 2)"""
+    _, vias, per = cells_of_cached(net); zms, sms = single("ms", outer, inner); _, ssl = single("sl", outer, inner)
+    return ((per["top"] + per["bottom"]) * sms + (per["inner3"] + per["barrel"]) * ssl) * 1e-3 / c0 + len(vias) * zms * CVIA / 2
 _cells = {}
 def cells_of_cached(net):
     if net not in _cells: _cells[net] = cells_of(net)
@@ -103,7 +106,7 @@ def simulate(cases, cells, vias, n, drive, nbits, tbit, tr):
             L, C = line_mats(n, *pair_mats(kind, c["outer"], c["inner"], gap))
             Lc[m, k] = L * DZ; Cc[m, k] += C * DZ / 2; Cc[m, k + 1] += C * DZ / 2
         Cc[m, 0] += 1.0e-12 * eye; Cc[m, -1] += 0.5e-12 * eye
-        for k in vias: Cc[m, min(k, N)] += 0.25e-12 * eye
+        for k in vias: Cc[m, min(k, N)] += CVIA * eye
     Linv = np.linalg.inv(Lc); Cinv = np.linalg.inv(Cc)
     Rs = np.array([c["Rs"] for c in cases])[:, None]; Cd = np.array([c["Cdie"] for c in cases])[:, None]
     Rl = RAC * DZ; V = np.zeros((M, N + 1, n)); I = np.zeros((M, N, n)); Ip = np.zeros((M, n)); Vd = np.zeros((M, n)); Lpk = 1.5e-9
@@ -141,7 +144,7 @@ if __name__ == "__main__":
     for o in OUTER: z, se = single("ms", o, "thin"); print(f"  outer microstrip, prepreg {o}: {z:5.1f} ohm, {se / c0 * 1e9:.3f} ps/mm")
     for i in INNER: z, se = single("sl", "1080", i); print(f"  layer-4 stripline, {i} middle prepreg (core {INNER[i]['Hb']} mm below, {INNER[i]['Ht']} mm above): {z:5.1f} ohm, {se / c0 * 1e9:.3f} ps/mm")
     # ---- flight times and skew ----
-    print("\nflight time ball to ball, each layer at its own velocity (ps); skew = spread inside the class")
+    print("\nflight time ball to ball (ps): each layer at its own velocity, vias by their barrel and capacitance; spread inside the class and the largest distance from its clock / strobe")
     classes = {"ADDR/CTRL + CK": ctrl + ["DDR_CK", "DDR_CKn"]}
     for b, tag in (("0", [f"DDR_D{k}" for k in range(8)] + ["DDR_DQS0", "DDR_DQSn0", "DDR_DQM0"]), ("1", [f"DDR_D{k}" for k in range(8, 16)] + ["DDR_DQS1", "DDR_DQSn1", "DDR_DQM1"])): classes[f"byte {b}"] = [n for n in tag if n in routes]
     worst_skew = {}
@@ -151,6 +154,7 @@ if __name__ == "__main__":
             ref = [n for n in nets if "CK" in n or "DQS" in n]; r = sum(t[n] for n in ref) / len(ref)
             worst_skew[cname] = max(worst_skew.get(cname, 0), max(abs(v - r) for v in t.values()))
             print(f"  {cname:15s} {o}/{i:5s}: {t[lo]:6.1f} ({lo}) .. {t[hi]:6.1f} ({hi}), spread {t[hi] - t[lo]:5.1f} ps, worst to its clock/strobe {max(abs(v - r) for v in t.values()):5.1f} ps")
+    if os.environ.get("SKEW_ONLY"): sys.exit(0)
     # ---- which address / command nets to simulate ----
     def score(n): return sum({0.1: 1.0, 0.2: 0.4, 0.3: 0.2}.get(g, 0.0) for _, g in cells_of_cached(n)[0])
     def mm(n, kind): return sum(1 for k, _ in cells_of_cached(n)[0] if k == kind) * DZ * 1e3
