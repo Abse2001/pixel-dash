@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Takes the handheld signals the DDR core problem routed (the balls the DDR copper boxes in, ball to
-connector pin) from the solver's output into module/routes.json, in place of the signal router's
+connector pin) from the solver's output into module/ddr/handheld-routes.json, which plan.ts keeps as fixed copper and
+route.sh starts module/routes.json from, in place of the signal router's
 "inner" pass: those signals were routed together with the DDR copper, so they keep that route.
 
-Usage: import-handheld.py <solver routed.json> <module/plan.json> <module/routes.json>
+Usage: import-handheld.py <solver routed.json> <module/plan.json> <module/ddr/handheld-routes.json>
 """
 import json
 import math

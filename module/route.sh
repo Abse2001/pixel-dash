@@ -3,7 +3,9 @@
 # Each pass tries seeds until one converges; the seed used is printed.
 cd "$(dirname "$0")/.."
 rm -f module/routes.json
-for mode in inner outer; do ok=0
+# the boxed-in balls routed together with the DDR core (module/ddr/import-handheld.py) keep that route: no inner pass
+modes="inner outer"; [ -f module/ddr/handheld-routes.json ] && { cp module/ddr/handheld-routes.json module/routes.json; modes=outer; }
+for mode in $modes; do ok=0
   for seed in $(seq 1 ${SEEDS:-12}); do out=$(MODE=$mode SEED=$seed MAXIT=${MAXIT:-70} bun module/route-signals.ts | grep "SOLVED")
     case "$out" in SOLVED*) echo "$mode pass, seed $seed: $out"; ok=1; break;; esac
     echo "$mode pass, seed $seed: ${out:0:90}"; done
