@@ -32,7 +32,7 @@ for (const p of cj.filter((e) => e.type === "pcb_smtpad")) { const ref = pc.get(
 const ddrNet = (t: any) => { const st = cj.find((e) => e.type === "source_trace" && e.source_trace_id === t.source_trace_id); return st?.name ?? st?.display_name }
 for (const t of cj.filter((e) => e.type === "pcb_trace")) { const net = t.net_name ?? ddrNet(t) ?? "?:" + t.pcb_trace_id
   for (let i = 0; i < t.route.length; i++) { const a = t.route[i], b = t.route[i + 1]
-    if (a.route_type === "via") { add(disc(a.x + CX, a.y + CY, (a.outer_diameter ?? a.via_diameter ?? 0.3) / 2), LAY, net, "via"); continue }
+    if (a.route_type === "via") continue // the barrel of a layer change is its pcb_via record (checked below to exist)
     if (b && b.route_type === "wire" && b.layer === a.layer) add(seg({ x: a.x + CX, y: a.y + CY }, { x: b.x + CX, y: b.y + CY }, a.width), [a.layer], net, "trace") } }
 for (const v of cj.filter((e) => e.type === "pcb_via")) { let net = v.net_name
   if (!net) { const near = all.find((i) => i.kind === "via" && Math.hypot(i.pts[0].x - v.x - CX, i.pts[0].y - v.y - CY) < 0.01); if (near) continue; net = "?:" + v.pcb_via_id }
@@ -54,8 +54,8 @@ for (const v of cj.filter((e) => e.type === "pcb_via")) { let net = v.net_name
 { const hs = all.filter((i) => i.kind === "via"); let min = 9, n = 0, where = "" // drill hits: none doubled, none closer than 0.2 mm wall to wall
   for (const a of hs) for (const b of B.near(a, 0.3) as It[]) { if (b.kind !== "via" || b.id <= a.id) continue; const dd = Math.hypot(a.pts[0].x - b.pts[0].x, a.pts[0].y - b.pts[0].y) - 0.1; if (dd < min) { min = dd; where = `(${(a.pts[0].x - CX).toFixed(2)}, ${(a.pts[0].y - CY).toFixed(2)}) ${a.net}/${b.net}` } if (dd < 0.2 - 1e-6) n++ }
   ;(n ? bad : ok)(`drill holes >= 0.20 mm wall to wall: ${n} pairs closer, minimum ${min.toFixed(3)} mm at ${where} (${hs.length} holes)`) }
-{ const vs = cj.filter((e) => e.type === "pcb_via"), part = vs.filter((v) => (v.layers ?? []).length !== 6 || v.from_layer !== "top" || v.to_layer !== "bottom").length, inTrace = cj.filter((e) => e.type === "pcb_trace").flatMap((t) => t.route).filter((p: any) => p.route_type === "via").length
-  ;(part || inTrace ? bad : ok)(`through vias only (no blind or buried vias): ${vs.length} vias, ${part + inTrace} that do not span top to bottom`) }
+{ const vs = cj.filter((e) => e.type === "pcb_via"), part = vs.filter((v) => (v.layers ?? []).length !== 6 || v.from_layer !== "top" || v.to_layer !== "bottom").length, at = new Set(vs.map((v) => `${v.x.toFixed(3)},${v.y.toFixed(3)}`)), inTrace = cj.filter((e) => e.type === "pcb_trace").flatMap((t) => t.route).filter((p: any) => p.route_type === "via" && !at.has(`${p.x.toFixed(3)},${p.y.toFixed(3)}`)).length
+  ;(part || inTrace ? bad : ok)(`through vias only (no blind or buried vias): ${vs.length} vias, ${part} that do not span top to bottom, ${inTrace} layer changes of a trace without a via record`) }
 { let min = 9, n = 0, where = "" // JLCPCB: via hole to other copper >= 0.2 mm (holes are 0.1 mm)
   for (const v of all.filter((i) => i.kind === "via")) { const hole = disc(v.pts[0].x, v.pts[0].y, 0.05); for (const o of B.near(hole, 0.25) as It[]) { if (o.net === v.net) continue; const g = gap(hole, o); if (g < min) { min = g; where = `(${(v.pts[0].x - CX).toFixed(2)}, ${(v.pts[0].y - CY).toFixed(2)}) ${v.net} / ${o.net} ${o.kind}` } if (g < 0.2 - 1e-6) n++ } }
   ;(n ? bad : ok)(`via hole wall to copper of other nets >= 0.20 mm (outer layers and via pads): ${n} below, minimum ${min.toFixed(3)} mm at ${where}`) }
