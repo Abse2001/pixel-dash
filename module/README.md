@@ -40,7 +40,12 @@ I2C0 needs its pull-ups there too. 75 signals are wired, 50 connector pins are s
 - `fab/module-gerbers.zip` (and `fab/gerbers/`), `fab/bom.csv`, `fab/cpl.csv`: what a fab/assembly quote needs.
 - `fab/pinmap.csv`: every connector pin with its net, processor ball and position.
 - `fab/views/*.png`: one picture per copper layer.
-- `dist/module.circuit.json`: the board as tscircuit circuit JSON.
+- `index.tsx` (the package entrypoint, `module/tsx/index.tsx` here): the board as a tscircuit project, built by
+  tscircuit from source. Parts, the netlist as `<trace>` elements, `<via>` and `<copperpour>` elements, and the routing
+  as two `<autoroutingphase>` elements carrying saved paths (`pcbTracePaths`): the plane-net pads' escapes to their
+  vias, and every signal route pad to pad. tscircuit takes saved paths in place of a router's result, so nothing is
+  routed and the PCB records are the ones it writes for routed copper. `board-data.json` holds that data
+  (`module/tsx/gen.ts` writes it from the checked board).
 
 Ordering notes (JLCPCB): 6 layers, 1.0 mm, ENIG, minimum hole 0.1 mm / via pad 0.3 mm, trace/space 0.1 mm,
 vias epoxy-filled and capped (via-in-pad), both sides assembled. Outer prepreg (L1-L2, L5-L6) 1080 or 3313, not 7628:
@@ -58,6 +63,7 @@ Bring-up: set the processor's DDR command/address/clock drive to 40 ohm or weake
 4. `planes.ts` builds the inner-layer copper; `build.tsx` renders `dist/module.circuit.json`.
 5. `check.ts` checks the rendered board: pad positions, clearances, shorts, every net one piece.
 6. `export.ts` and `layers.py` write `fab/`.
+7. `tsx/gen.ts` writes the tscircuit project's data and `tsx/package.sh <dir>` assembles the package.
 
 The DDR core comes from tscircuit/bus-lanes-solver (`NegotiatedRouteSolver` on the `am3354-core` problem, built from
 this module's plan by `scripts/negotiated/build-am3354-core.ts`): the 50 DDR signals on the top layer, layer 4 and
@@ -71,6 +77,9 @@ output into `ddr/`.
   SPRS717L Tables 7-68/7-69 lengths and skews (25 mil inside every class, worst 0.13 mm; CK and DQS pairs 0), at most
   two vias per signal, equal vias on both members of a pair, TI's spacing classes (3w inside a class, 4w to other DDR
   signals and around the pairs, outside the ball fields).
+- The tscircuit build of `index.tsx` (`tsci build`, core 0.0.2464) passes the same whole-board check: 582 vias identical
+  to the board below, every wire of it present (plus stubs inside the pads to their centres), plane copper within
+  0.1 %.
 - Whole board (`check.ts`): 141/141 nets one piece, no shorts, minimum clearance 0.100 mm, drill walls >= 0.30 mm apart,
   hole wall to other copper >= 0.200 mm (outer) / 0.225 mm (planes), through vias only.
 - Bypass counts and distances per Table 7-64/7-65 (`plan.ts`): processor 20 x 100 nF within 8.10 mm (319 mil) of
