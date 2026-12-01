@@ -1,0 +1,184 @@
+layer impedance (0.102 mm trace) and velocity:
+  outer microstrip, prepreg 1080:  56.1 ohm, 5.788 ps/mm
+  outer microstrip, prepreg 3313:  63.3 ohm, 5.857 ps/mm
+  outer microstrip, prepreg 2116:  69.1 ohm, 5.869 ps/mm
+  layer-4 stripline, thin middle prepreg (core 0.25 mm below, 0.1088 mm above):  54.7 ohm, 6.933 ps/mm
+  layer-4 stripline, thick middle prepreg (core 0.2 mm below, 0.27 mm above):  65.9 ohm, 6.993 ps/mm
+
+flight time ball to ball (ps): each layer at its own velocity, vias by their barrel and capacitance; spread inside the class and the largest distance from its clock / strobe
+  ADDR/CTRL + CK  1080/thin :  242.7 (DDR_A14) ..  312.0 (DDR_A13), spread  69.3 ps, worst to its clock/strobe  47.4 ps
+  ADDR/CTRL + CK  1080/thick:  242.7 (DDR_A14) ..  314.5 (DDR_A13), spread  71.9 ps, worst to its clock/strobe  49.2 ps
+  ADDR/CTRL + CK  3313/thin :  245.5 (DDR_A14) ..  313.8 (DDR_A13), spread  68.2 ps, worst to its clock/strobe  46.6 ps
+  ADDR/CTRL + CK  3313/thick:  245.5 (DDR_A14) ..  316.3 (DDR_A13), spread  70.8 ps, worst to its clock/strobe  48.4 ps
+  ADDR/CTRL + CK  2116/thin :  246.1 (DDR_A14) ..  315.2 (DDR_A13), spread  69.1 ps, worst to its clock/strobe  47.2 ps
+  ADDR/CTRL + CK  2116/thick:  246.1 (DDR_A14) ..  317.8 (DDR_A13), spread  71.7 ps, worst to its clock/strobe  49.0 ps
+  byte 0          1080/thin :  167.0 (DDR_DQM0) ..  188.2 (DDR_DQS0), spread  21.1 ps, worst to its clock/strobe  20.5 ps
+  byte 0          1080/thick:  167.1 (DDR_DQM0) ..  189.6 (DDR_DQS0), spread  22.5 ps, worst to its clock/strobe  21.8 ps
+  byte 0          3313/thin :  170.5 (DDR_DQM0) ..  190.0 (DDR_DQS0), spread  19.6 ps, worst to its clock/strobe  19.0 ps
+  byte 0          3313/thick:  170.6 (DDR_DQM0) ..  191.5 (DDR_DQS0), spread  20.9 ps, worst to its clock/strobe  20.3 ps
+  byte 0          2116/thin :  172.2 (DDR_DQM0) ..  191.5 (DDR_DQS0), spread  19.3 ps, worst to its clock/strobe  18.7 ps
+  byte 0          2116/thick:  172.3 (DDR_DQM0) ..  192.9 (DDR_DQS0), spread  20.6 ps, worst to its clock/strobe  20.0 ps
+  byte 1          1080/thin :  103.4 (DDR_DQS1) ..  142.7 (DDR_D13), spread  39.3 ps, worst to its clock/strobe  39.3 ps
+  byte 1          1080/thick:  103.4 (DDR_DQS1) ..  143.8 (DDR_D13), spread  40.4 ps, worst to its clock/strobe  40.4 ps
+  byte 1          3313/thin :  104.6 (DDR_DQS1) ..  144.7 (DDR_D13), spread  40.1 ps, worst to its clock/strobe  40.1 ps
+  byte 1          3313/thick:  104.6 (DDR_DQS1) ..  145.7 (DDR_D13), spread  41.1 ps, worst to its clock/strobe  41.1 ps
+  byte 1          2116/thin :  104.9 (DDR_DQS1) ..  146.2 (DDR_D13), spread  41.3 ps, worst to its clock/strobe  41.3 ps
+  byte 1          2116/thick:  104.9 (DDR_DQS1) ..  147.2 (DDR_D13), spread  42.3 ps, worst to its clock/strobe  42.3 ps
+
+ADDR/CTRL, DDR3-800 (2.5 ns per bit), PRBS7 victim between two aggressors, 100 bits, rise 250 ps. Levels at the memory ball, bit window from the clock's arrival.
+
+DDR_A11: top 8.14 + layer 4 33.78 + bottom 0.00 mm, 2 vias; neighbour gap 0.1 mm for 7.2 mm, 0.2 for 4.8, 0.3 for 14.0, wider for 16.0
+  prepreg/inner  Rs | AC135 reached after (<= 2100 ps) | holds high >= (0.765) | holds low <= (0.585) | over / under (<= 0.4 V) | worst of 6 cases (2 die loads x 3 aggressor patterns)
+  1080/thin    34 |   386 ps | 0.810 V | 0.540 V | 0.290 / 0.290 V | OK
+  1080/thin    40 |   403 ps | 0.810 V | 0.540 V | 0.189 / 0.189 V | OK
+  1080/thin    48 |   425 ps | 0.810 V | 0.540 V | 0.080 / 0.081 V | OK
+  1080/thin    60 |   460 ps | 0.810 V | 0.540 V | 0.076 / 0.076 V | OK
+  1080/thick   34 |   406 ps | 0.810 V | 0.540 V | 0.426 / 0.426 V | FAIL
+  1080/thick   40 |   418 ps | 0.810 V | 0.540 V | 0.320 / 0.320 V | OK
+  1080/thick   48 |   437 ps | 0.810 V | 0.540 V | 0.201 / 0.201 V | OK
+  1080/thick   60 |   469 ps | 0.810 V | 0.540 V | 0.113 / 0.113 V | OK
+  3313/thin    34 |   386 ps | 0.810 V | 0.540 V | 0.289 / 0.289 V | OK
+  3313/thin    40 |   402 ps | 0.810 V | 0.540 V | 0.189 / 0.189 V | OK
+  3313/thin    48 |   422 ps | 0.810 V | 0.540 V | 0.087 / 0.088 V | OK
+  3313/thin    60 |   455 ps | 0.810 V | 0.540 V | 0.080 / 0.082 V | OK
+  3313/thick   34 |   404 ps | 0.810 V | 0.540 V | 0.428 / 0.428 V | FAIL
+  3313/thick   40 |   415 ps | 0.810 V | 0.540 V | 0.323 / 0.323 V | OK
+  3313/thick   48 |   432 ps | 0.810 V | 0.540 V | 0.205 / 0.205 V | OK
+  3313/thick   60 |   463 ps | 0.810 V | 0.540 V | 0.117 / 0.119 V | OK
+  2116/thin    34 |   388 ps | 0.810 V | 0.540 V | 0.292 / 0.292 V | OK
+  2116/thin    40 |   403 ps | 0.810 V | 0.540 V | 0.193 / 0.193 V | OK
+  2116/thin    48 |   423 ps | 0.810 V | 0.540 V | 0.094 / 0.094 V | OK
+  2116/thin    60 |   453 ps | 0.810 V | 0.540 V | 0.087 / 0.088 V | OK
+  2116/thick   34 |   406 ps | 0.810 V | 0.540 V | 0.426 / 0.426 V | FAIL
+  2116/thick   40 |   416 ps | 0.810 V | 0.540 V | 0.322 / 0.322 V | OK
+  2116/thick   48 |   433 ps | 0.810 V | 0.540 V | 0.207 / 0.207 V | OK
+  2116/thick   60 |   462 ps | 0.810 V | 0.540 V | 0.123 / 0.123 V | OK
+
+DDR_A4: top 3.53 + layer 4 0.00 + bottom 38.39 mm, 2 vias; neighbour gap 0.1 mm for 1.2 mm, 0.2 for 18.8, 0.3 for 9.6, wider for 12.4
+  prepreg/inner  Rs | AC135 reached after (<= 2100 ps) | holds high >= (0.765) | holds low <= (0.585) | over / under (<= 0.4 V) | worst of 6 cases (2 die loads x 3 aggressor patterns)
+  1080/thin    34 |   356 ps | 0.810 V | 0.540 V | 0.290 / 0.290 V | OK
+  1080/thin    40 |   376 ps | 0.810 V | 0.540 V | 0.189 / 0.189 V | OK
+  1080/thin    48 |   398 ps | 0.810 V | 0.540 V | 0.092 / 0.093 V | OK
+  1080/thin    60 |   430 ps | 0.810 V | 0.540 V | 0.087 / 0.088 V | OK
+  1080/thick   34 |   356 ps | 0.810 V | 0.540 V | 0.290 / 0.290 V | OK
+  1080/thick   40 |   376 ps | 0.810 V | 0.540 V | 0.189 / 0.189 V | OK
+  1080/thick   48 |   398 ps | 0.810 V | 0.540 V | 0.092 / 0.093 V | OK
+  1080/thick   60 |   430 ps | 0.810 V | 0.540 V | 0.087 / 0.088 V | OK
+  3313/thin    34 |   372 ps | 0.810 V | 0.540 V | 0.377 / 0.377 V | OK
+  3313/thin    40 |   386 ps | 0.810 V | 0.540 V | 0.274 / 0.274 V | OK
+  3313/thin    48 |   405 ps | 0.810 V | 0.540 V | 0.158 / 0.158 V | OK
+  3313/thin    60 |   434 ps | 0.810 V | 0.540 V | 0.111 / 0.111 V | OK
+  3313/thick   34 |   372 ps | 0.810 V | 0.540 V | 0.377 / 0.377 V | OK
+  3313/thick   40 |   386 ps | 0.810 V | 0.540 V | 0.274 / 0.274 V | OK
+  3313/thick   48 |   405 ps | 0.810 V | 0.540 V | 0.158 / 0.158 V | OK
+  3313/thick   60 |   434 ps | 0.810 V | 0.540 V | 0.111 / 0.111 V | OK
+  2116/thin    34 |   385 ps | 0.810 V | 0.540 V | 0.445 / 0.445 V | FAIL
+  2116/thin    40 |   396 ps | 0.810 V | 0.540 V | 0.339 / 0.339 V | OK
+  2116/thin    48 |   413 ps | 0.810 V | 0.540 V | 0.222 / 0.222 V | OK
+  2116/thin    60 |   440 ps | 0.810 V | 0.540 V | 0.142 / 0.142 V | OK
+  2116/thick   34 |   385 ps | 0.810 V | 0.540 V | 0.445 / 0.445 V | FAIL
+  2116/thick   40 |   396 ps | 0.810 V | 0.540 V | 0.339 / 0.339 V | OK
+  2116/thick   48 |   413 ps | 0.810 V | 0.540 V | 0.222 / 0.222 V | OK
+  2116/thick   60 |   440 ps | 0.810 V | 0.540 V | 0.142 / 0.142 V | OK
+
+DDR_A13: top 0.00 + layer 4 41.93 + bottom 0.00 mm, 2 vias; neighbour gap 0.1 mm for 0.4 mm, 0.2 for 2.0, 0.3 for 14.4, wider for 25.2
+  prepreg/inner  Rs | AC135 reached after (<= 2100 ps) | holds high >= (0.765) | holds low <= (0.585) | over / under (<= 0.4 V) | worst of 6 cases (2 die loads x 3 aggressor patterns)
+  1080/thin    34 |   395 ps | 0.810 V | 0.540 V | 0.273 / 0.273 V | OK
+  1080/thin    40 |   413 ps | 0.810 V | 0.540 V | 0.171 / 0.171 V | OK
+  1080/thin    48 |   438 ps | 0.810 V | 0.540 V | 0.054 / 0.054 V | OK
+  1080/thin    60 |   475 ps | 0.810 V | 0.540 V | 0.027 / 0.026 V | OK
+  1080/thick   34 |   417 ps | 0.810 V | 0.540 V | 0.414 / 0.414 V | FAIL
+  1080/thick   40 |   430 ps | 0.810 V | 0.540 V | 0.308 / 0.308 V | OK
+  1080/thick   48 |   448 ps | 0.810 V | 0.540 V | 0.191 / 0.191 V | OK
+  1080/thick   60 |   478 ps | 0.810 V | 0.540 V | 0.064 / 0.064 V | OK
+  3313/thin    34 |   392 ps | 0.810 V | 0.540 V | 0.273 / 0.273 V | OK
+  3313/thin    40 |   410 ps | 0.810 V | 0.540 V | 0.171 / 0.171 V | OK
+  3313/thin    48 |   435 ps | 0.810 V | 0.540 V | 0.054 / 0.054 V | OK
+  3313/thin    60 |   472 ps | 0.810 V | 0.540 V | 0.027 / 0.026 V | OK
+  3313/thick   34 |   414 ps | 0.810 V | 0.540 V | 0.414 / 0.414 V | FAIL
+  3313/thick   40 |   427 ps | 0.810 V | 0.540 V | 0.308 / 0.308 V | OK
+  3313/thick   48 |   445 ps | 0.810 V | 0.540 V | 0.191 / 0.191 V | OK
+  3313/thick   60 |   475 ps | 0.810 V | 0.540 V | 0.064 / 0.064 V | OK
+  2116/thin    34 |   392 ps | 0.810 V | 0.540 V | 0.273 / 0.273 V | OK
+  2116/thin    40 |   410 ps | 0.810 V | 0.540 V | 0.171 / 0.171 V | OK
+  2116/thin    48 |   435 ps | 0.810 V | 0.540 V | 0.054 / 0.054 V | OK
+  2116/thin    60 |   472 ps | 0.810 V | 0.540 V | 0.027 / 0.026 V | OK
+  2116/thick   34 |   414 ps | 0.810 V | 0.540 V | 0.414 / 0.414 V | FAIL
+  2116/thick   40 |   427 ps | 0.810 V | 0.540 V | 0.308 / 0.308 V | OK
+  2116/thick   48 |   445 ps | 0.810 V | 0.540 V | 0.191 / 0.191 V | OK
+  2116/thick   60 |   475 ps | 0.810 V | 0.540 V | 0.064 / 0.064 V | OK
+
+DDR_A6: top 24.71 + layer 4 17.22 + bottom 0.00 mm, 2 vias; neighbour gap 0.1 mm for 1.2 mm, 0.2 for 15.2, 0.3 for 3.6, wider for 22.0
+  prepreg/inner  Rs | AC135 reached after (<= 2100 ps) | holds high >= (0.765) | holds low <= (0.585) | over / under (<= 0.4 V) | worst of 6 cases (2 die loads x 3 aggressor patterns)
+  1080/thin    34 |   369 ps | 0.810 V | 0.540 V | 0.264 / 0.264 V | OK
+  1080/thin    40 |   388 ps | 0.810 V | 0.540 V | 0.162 / 0.162 V | OK
+  1080/thin    48 |   411 ps | 0.810 V | 0.540 V | 0.068 / 0.068 V | OK
+  1080/thin    60 |   445 ps | 0.810 V | 0.540 V | 0.061 / 0.061 V | OK
+  1080/thick   34 |   377 ps | 0.810 V | 0.540 V | 0.323 / 0.323 V | OK
+  1080/thick   40 |   396 ps | 0.810 V | 0.540 V | 0.224 / 0.225 V | OK
+  1080/thick   48 |   419 ps | 0.810 V | 0.540 V | 0.111 / 0.112 V | OK
+  1080/thick   60 |   449 ps | 0.810 V | 0.540 V | 0.092 / 0.093 V | OK
+  3313/thin    34 |   378 ps | 0.810 V | 0.540 V | 0.318 / 0.318 V | OK
+  3313/thin    40 |   393 ps | 0.810 V | 0.540 V | 0.213 / 0.213 V | OK
+  3313/thin    48 |   415 ps | 0.810 V | 0.540 V | 0.098 / 0.098 V | OK
+  3313/thin    60 |   447 ps | 0.810 V | 0.540 V | 0.078 / 0.077 V | OK
+  3313/thick   34 |   384 ps | 0.810 V | 0.540 V | 0.374 / 0.374 V | OK
+  3313/thick   40 |   400 ps | 0.810 V | 0.540 V | 0.270 / 0.270 V | OK
+  3313/thick   48 |   420 ps | 0.810 V | 0.540 V | 0.153 / 0.153 V | OK
+  3313/thick   60 |   450 ps | 0.810 V | 0.540 V | 0.098 / 0.098 V | OK
+  2116/thin    34 |   386 ps | 0.810 V | 0.540 V | 0.365 / 0.365 V | OK
+  2116/thin    40 |   400 ps | 0.810 V | 0.540 V | 0.262 / 0.262 V | OK
+  2116/thin    48 |   420 ps | 0.810 V | 0.540 V | 0.145 / 0.145 V | OK
+  2116/thin    60 |   452 ps | 0.810 V | 0.540 V | 0.094 / 0.094 V | OK
+  2116/thick   34 |   392 ps | 0.810 V | 0.540 V | 0.411 / 0.411 V | FAIL
+  2116/thick   40 |   406 ps | 0.810 V | 0.540 V | 0.310 / 0.310 V | OK
+  2116/thick   48 |   425 ps | 0.810 V | 0.540 V | 0.195 / 0.196 V | OK
+  2116/thick   60 |   454 ps | 0.810 V | 0.540 V | 0.117 / 0.117 V | OK
+
+DDR_BA1: top 11.36 + layer 4 0.00 + bottom 30.56 mm, 2 vias; neighbour gap 0.1 mm for 0.4 mm, 0.2 for 20.0, 0.3 for 6.0, wider for 15.6
+  prepreg/inner  Rs | AC135 reached after (<= 2100 ps) | holds high >= (0.765) | holds low <= (0.585) | over / under (<= 0.4 V) | worst of 6 cases (2 die loads x 3 aggressor patterns)
+  1080/thin    34 |   356 ps | 0.810 V | 0.540 V | 0.274 / 0.275 V | OK
+  1080/thin    40 |   372 ps | 0.810 V | 0.540 V | 0.174 / 0.176 V | OK
+  1080/thin    48 |   393 ps | 0.810 V | 0.540 V | 0.083 / 0.081 V | OK
+  1080/thin    60 |   423 ps | 0.810 V | 0.540 V | 0.071 / 0.074 V | OK
+  1080/thick   34 |   356 ps | 0.810 V | 0.540 V | 0.274 / 0.275 V | OK
+  1080/thick   40 |   372 ps | 0.810 V | 0.540 V | 0.174 / 0.176 V | OK
+  1080/thick   48 |   393 ps | 0.810 V | 0.540 V | 0.083 / 0.081 V | OK
+  1080/thick   60 |   423 ps | 0.810 V | 0.540 V | 0.071 / 0.074 V | OK
+  3313/thin    34 |   370 ps | 0.810 V | 0.540 V | 0.371 / 0.372 V | OK
+  3313/thin    40 |   384 ps | 0.810 V | 0.540 V | 0.271 / 0.272 V | OK
+  3313/thin    48 |   401 ps | 0.810 V | 0.540 V | 0.155 / 0.155 V | OK
+  3313/thin    60 |   426 ps | 0.810 V | 0.540 V | 0.104 / 0.100 V | OK
+  3313/thick   34 |   370 ps | 0.810 V | 0.540 V | 0.371 / 0.372 V | OK
+  3313/thick   40 |   384 ps | 0.810 V | 0.540 V | 0.271 / 0.272 V | OK
+  3313/thick   48 |   401 ps | 0.810 V | 0.540 V | 0.155 / 0.155 V | OK
+  3313/thick   60 |   426 ps | 0.810 V | 0.540 V | 0.104 / 0.100 V | OK
+  2116/thin    34 |   380 ps | 0.810 V | 0.540 V | 0.449 / 0.449 V | FAIL
+  2116/thin    40 |   391 ps | 0.810 V | 0.540 V | 0.344 / 0.344 V | OK
+  2116/thin    48 |   407 ps | 0.810 V | 0.540 V | 0.225 / 0.225 V | OK
+  2116/thin    60 |   432 ps | 0.810 V | 0.540 V | 0.135 / 0.134 V | OK
+  2116/thick   34 |   380 ps | 0.810 V | 0.540 V | 0.449 / 0.449 V | FAIL
+  2116/thick   40 |   391 ps | 0.810 V | 0.540 V | 0.344 / 0.344 V | OK
+  2116/thick   48 |   407 ps | 0.810 V | 0.540 V | 0.225 / 0.225 V | OK
+  2116/thick   60 |   432 ps | 0.810 V | 0.540 V | 0.135 / 0.134 V | OK
+
+processor ADDR/CTRL output impedance settings that pass every simulated net and case, per build:
+  outer 1080, thin middle prepreg: 34 ohm, 40 ohm, 48 ohm, 60 ohm
+  outer 1080, thick middle prepreg: 40 ohm, 48 ohm, 60 ohm
+  outer 3313, thin middle prepreg: 34 ohm, 40 ohm, 48 ohm, 60 ohm
+  outer 3313, thick middle prepreg: 40 ohm, 48 ohm, 60 ohm
+  outer 2116, thin middle prepreg: 40 ohm, 48 ohm, 60 ohm
+  outer 2116, thick middle prepreg: 40 ohm, 48 ohm, 60 ohm
+
+CK / CKn pair as routed (top 41.93 mm, layer 4 0.00 mm, 0 vias), 400 MHz, complementary drive; differential level at the memory ball (DDR3L VIHdiff(AC) >= 0.27 V)
+  outer 1080 Rs 34: differential peak 1.652 / -1.652 V, +-0.27 V reached after 207 ps of each 1250 ps half period, single-ended over/under 0.151/0.151 V OK
+  outer 1080 Rs 40: differential peak 1.454 / -1.454 V, +-0.27 V reached after 221 ps of each 1250 ps half period, single-ended over/under 0.052/0.052 V OK
+  outer 1080 Rs 48: differential peak 1.358 / -1.358 V, +-0.27 V reached after 242 ps of each 1250 ps half period, single-ended over/under 0.004/0.004 V OK
+  outer 3313 Rs 34: differential peak 1.729 / -1.729 V, +-0.27 V reached after 205 ps of each 1250 ps half period, single-ended over/under 0.189/0.189 V OK
+  outer 3313 Rs 40: differential peak 1.534 / -1.534 V, +-0.27 V reached after 219 ps of each 1250 ps half period, single-ended over/under 0.092/0.092 V OK
+  outer 3313 Rs 48: differential peak 1.355 / -1.355 V, +-0.27 V reached after 240 ps of each 1250 ps half period, single-ended over/under 0.003/0.003 V OK
+  outer 2116 Rs 34: differential peak 1.779 / -1.779 V, +-0.27 V reached after 204 ps of each 1250 ps half period, single-ended over/under 0.214/0.214 V OK
+  outer 2116 Rs 40: differential peak 1.586 / -1.586 V, +-0.27 V reached after 219 ps of each 1250 ps half period, single-ended over/under 0.118/0.118 V OK
+  outer 2116 Rs 48: differential peak 1.360 / -1.360 V, +-0.27 V reached after 240 ps of each 1250 ps half period, single-ended over/under 0.005/0.005 V OK
+
+RESULT: PASS - drive settings that pass on every build: 40 ohm, 48 ohm, 60 ohm; worst flight-time skew to clock/strobe: ADDR/CTRL + CK 49.2 ps, byte 0 21.8 ps, byte 1 42.3 ps
