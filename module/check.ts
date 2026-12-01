@@ -3,7 +3,7 @@
 // 3. every net is one connected piece (outer copper, vias, inner pours), 4. nothing is left unconnected.
 import { Board, disc, seg, rect, gap, type Item, type Layer } from "./geom"
 const dir = import.meta.dir
-const cj: any[] = await Bun.file(dir + "/dist/module.circuit.json").json(), plan = await Bun.file(dir + "/plan.json").json()
+const cj: any[] = await Bun.file(process.env.CJ ?? dir + "/dist/module.circuit.json").json(), plan = await Bun.file(dir + "/plan.json").json()
 const routes = await Bun.file(dir + "/routes.json").json(), names: Record<string, string> = await Bun.file(dir + "/ddr/net-names.json").json()
 const E = plan.edge, CX = (E.x0 + E.x1) / 2, CY = (E.y0 + E.y1) / 2, MIN = +(process.env.MIN ?? 0.09)
 const out: string[] = []; let fail = 0; const bad = (m: string) => { out.push("FAIL  " + m); fail++ }, ok = (m: string) => out.push("PASS  " + m)
@@ -29,12 +29,22 @@ for (const p of cj.filter((e) => e.type === "pcb_smtpad")) { const ref = pc.get(
   for (const it of all) { const m = items.find((q) => q.ref === it.ref && q.layers.length && (q.kind === "pad" || q.kind === "ball")); if (!m) continue; const c = (s: any) => ({ x: s.pts.reduce((a: number, p: any) => a + p.x, 0) / s.pts.length, y: s.pts.reduce((a: number, p: any) => a + p.y, 0) / s.pts.length }), a = c(it), b = c(m); worst = Math.max(worst, Math.hypot(a.x - b.x, a.y - b.y)); if (m.layers[0] !== it.layers[0]) bad(`pad ${it.ref} on ${it.layers[0]}, planned ${m.layers[0]}`) }
   ;(worst < 0.002 ? ok : bad)(`rendered pads match the planned positions (${padCount} pads, worst offset ${worst.toFixed(4)} mm; ${open} pads without a net)`) }
 // traces and vias
-const ddrNet = (t: any) => { const st = cj.find((e) => e.type === "source_trace" && e.source_trace_id === t.source_trace_id); return st?.name ?? st?.display_name }
-for (const t of cj.filter((e) => e.type === "pcb_trace")) { const net = t.net_name ?? ddrNet(t) ?? "?:" + t.pcb_trace_id
+// The net of a copper record: its net_name, or (for copper tscircuit wrote itself) through its source links: the
+// source_net of its source_trace, or the planned net of a pad that source_trace joins; a via through its trace, its
+// source_net or its connectivity key.
+const srcNetName = new Map(cj.filter((e) => e.type === "source_net").map((e) => [e.source_net_id, e.name as string]))
+const netOfSourceTrace = new Map<string, string>(), netOfKey = new Map<string, string>()
+for (const st of cj.filter((e) => e.type === "source_trace")) { let net = (st.connected_source_net_ids ?? []).map((i: string) => srcNetName.get(i)).find(Boolean)
+  if (!net) for (const id of st.connected_source_port_ids ?? []) { const port = sp.get(id), ref = sc.get(port?.source_component_id); net = [port?.name, ...(port?.port_hints ?? [])].map((h) => padNet.get(`${ref}.${h}`)).find(Boolean); if (net) break }
+  if (net) { netOfSourceTrace.set(st.source_trace_id, net); if (st.subcircuit_connectivity_map_key) netOfKey.set(st.subcircuit_connectivity_map_key, net) } }
+for (const sn of cj.filter((e) => e.type === "source_net")) if (sn.subcircuit_connectivity_map_key) netOfKey.set(sn.subcircuit_connectivity_map_key, sn.name)
+const traceNet = new Map<string, string>()
+const netOf = (e: any): string | undefined => e.net_name ?? netOfSourceTrace.get(e.source_trace_id) ?? traceNet.get(e.pcb_trace_id) ?? srcNetName.get(e.source_net_id) ?? netOfKey.get(e.subcircuit_connectivity_map_key)
+for (const t of cj.filter((e) => e.type === "pcb_trace")) { const net = netOf(t) ?? "?:" + t.pcb_trace_id; traceNet.set(t.pcb_trace_id, net)
   for (let i = 0; i < t.route.length; i++) { const a = t.route[i], b = t.route[i + 1]
     if (a.route_type === "via") continue // the barrel of a layer change is its pcb_via record (checked below to exist)
     if (b && b.route_type === "wire" && b.layer === a.layer) add(seg({ x: a.x + CX, y: a.y + CY }, { x: b.x + CX, y: b.y + CY }, a.width), [a.layer], net, "trace") } }
-for (const v of cj.filter((e) => e.type === "pcb_via")) { let net = v.net_name
+for (const v of cj.filter((e) => e.type === "pcb_via")) { let net = netOf(v)
   if (!net) { const near = all.find((i) => i.kind === "via" && Math.hypot(i.pts[0].x - v.x - CX, i.pts[0].y - v.y - CY) < 0.01); if (near) continue; net = "?:" + v.pcb_via_id }
   add(disc(v.x + CX, v.y + CY, v.outer_diameter / 2), LAY, net, "via") }
 { // nothing required may be missing, and no ball that needs a part may be left as a one-pad net
@@ -54,7 +64,7 @@ for (const v of cj.filter((e) => e.type === "pcb_via")) { let net = v.net_name
 { const hs = all.filter((i) => i.kind === "via"); let min = 9, n = 0, where = "" // drill hits: none doubled, none closer than 0.2 mm wall to wall
   for (const a of hs) for (const b of B.near(a, 0.3) as It[]) { if (b.kind !== "via" || b.id <= a.id) continue; const dd = Math.hypot(a.pts[0].x - b.pts[0].x, a.pts[0].y - b.pts[0].y) - 0.1; if (dd < min) { min = dd; where = `(${(a.pts[0].x - CX).toFixed(2)}, ${(a.pts[0].y - CY).toFixed(2)}) ${a.net}/${b.net}` } if (dd < 0.2 - 1e-6) n++ }
   ;(n ? bad : ok)(`drill holes >= 0.20 mm wall to wall: ${n} pairs closer, minimum ${min.toFixed(3)} mm at ${where} (${hs.length} holes)`) }
-{ const vs = cj.filter((e) => e.type === "pcb_via"), part = vs.filter((v) => (v.layers ?? []).length !== 6 || v.from_layer !== "top" || v.to_layer !== "bottom").length, at = new Set(vs.map((v) => `${v.x.toFixed(3)},${v.y.toFixed(3)}`)), inTrace = cj.filter((e) => e.type === "pcb_trace").flatMap((t) => t.route).filter((p: any) => p.route_type === "via" && !at.has(`${p.x.toFixed(3)},${p.y.toFixed(3)}`)).length
+{ const vs = cj.filter((e) => e.type === "pcb_via"), part = vs.filter((v) => (v.layers ?? []).length !== 6).length /* a through via spans every layer, whichever two its trace uses */, at = new Set(vs.map((v) => `${v.x.toFixed(3)},${v.y.toFixed(3)}`)), inTrace = cj.filter((e) => e.type === "pcb_trace").flatMap((t) => t.route).filter((p: any) => p.route_type === "via" && !at.has(`${p.x.toFixed(3)},${p.y.toFixed(3)}`)).length
   ;(part || inTrace ? bad : ok)(`through vias only (no blind or buried vias): ${vs.length} vias, ${part} that do not span top to bottom, ${inTrace} layer changes of a trace without a via record`) }
 { let min = 9, n = 0, where = "" // JLCPCB: via hole to other copper >= 0.2 mm (holes are 0.1 mm)
   for (const v of all.filter((i) => i.kind === "via")) { const hole = disc(v.pts[0].x, v.pts[0].y, 0.05); for (const o of B.near(hole, 0.25) as It[]) { if (o.net === v.net) continue; const g = gap(hole, o); if (g < min) { min = g; where = `(${(v.pts[0].x - CX).toFixed(2)}, ${(v.pts[0].y - CY).toFixed(2)}) ${v.net} / ${o.net} ${o.kind}` } if (g < 0.2 - 1e-6) n++ } }
@@ -64,7 +74,7 @@ for (const v of cj.filter((e) => e.type === "pcb_via")) { let net = v.net_name
   for (const a of all.filter((i) => i.kind === "pad" && i.layers[0] === "top" && !/^U(1|_DDR)\./.test(i.ref!))) for (const b of bga) { const g = gap(a, b); if (g < min) { min = g; where = a.ref! } }
   ;(min < 1.0 - 1e-6 ? bad : ok)(`top-side parts >= 1.0 mm from the BGA bodies: minimum ${min.toFixed(2)} mm (${where})`) }
 // ---------- pours ----------
-const pours = cj.filter((e) => e.type === "pcb_copper_pour").map((p) => ({ layer: p.layer, net: p.net_name, outer: p.brep_shape.outer_ring.vertices.map((v: any) => ({ x: v.x + CX, y: v.y + CY })), holes: p.brep_shape.inner_rings.map((r: any) => r.vertices.map((v: any) => ({ x: v.x + CX, y: v.y + CY }))) }))
+const pours = cj.filter((e) => e.type === "pcb_copper_pour").map((p) => ({ layer: p.layer, net: netOf(p), outer: p.brep_shape.outer_ring.vertices.map((v: any) => ({ x: v.x + CX, y: v.y + CY })), holes: p.brep_shape.inner_rings.map((r: any) => r.vertices.map((v: any) => ({ x: v.x + CX, y: v.y + CY }))) }))
 const pip = (q: any, poly: any[]) => { let c = false; for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) if ((poly[i].y > q.y) !== (poly[j].y > q.y) && q.x < ((poly[j].x - poly[i].x) * (q.y - poly[i].y)) / (poly[j].y - poly[i].y) + poly[i].x) c = !c; return c }
 const pb = pours.map((p) => ({ x0: Math.min(...p.outer.map((v: any) => v.x)), x1: Math.max(...p.outer.map((v: any) => v.x)), y0: Math.min(...p.outer.map((v: any) => v.y)), y1: Math.max(...p.outer.map((v: any) => v.y)) }))
 const inPour = (q: any, k: number) => q.x > pb[k].x0 && q.x < pb[k].x1 && q.y > pb[k].y0 && q.y < pb[k].y1 && pip(q, pours[k].outer) && !pours[k].holes.some((h: any[]) => pip(q, h))

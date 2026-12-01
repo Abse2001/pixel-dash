@@ -84,7 +84,15 @@ export default () => (
         />
       ))}
       {(data.pours as any[]).map((p, i) => (
-        <copperpour key={`pour${i}`} connectsTo={`net.${p.net}`} layer={p.layer} outline={p.outline} clearance={0.1} />
+        // a pour's outline is in board coordinates, not the group's
+        <copperpour
+          key={`pour${i}`}
+          connectsTo={`net.${p.net}`}
+          layer={p.layer}
+          outline={p.outline.map((q: any) => ({ x: q.x - CX, y: q.y - CY }))}
+          clearance={0.1}
+          coveredWithSolderMask={true}
+        />
       ))}
       {/* plane-net pads: each pad to the via that takes it into its plane */}
       <autoroutingphase phaseIndex={0} autorouter="fanout" fanoutPourNetMap={data.pourMap as any} pcbTracePaths={data.drops as any} />
