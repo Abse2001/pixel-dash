@@ -317,6 +317,35 @@ if (process.env.TOPUP) { const routes = await Bun.file(import.meta.dir + "/route
   for (const [net, near, n] of [["VDD_MPU", U1("G13"), 2], ["VDD_1V8", U1("H15"), 2], ["VDD_1V8", U1("R11"), 1], ["VDD_3V3", U1("P12"), 2], ["VDD_3V3", U1("E12"), 1]] as const) for (let i = 0; i < n; i++) { const name = `C_X_${net.slice(4)}_${parts.filter((p) => p.name.startsWith("C_X_" + net.slice(4))).length + 1}`
     const p = free(name, "C100N_0402", near, net, "GND", { anywhere: true, maxDist: 6, step: 0.15 }); if (p) report.push(`top-up: ${name} (${net}) ${Math.hypot(p.x - near.x, p.y - near.y).toFixed(2)} mm from its ball`) } }
 
+// ---------- return-path capacitors at DDR layer changes ----------
+// A DDR signal that changes layer between an outer layer (referenced to GND) and layer 4 (referenced to the VDDS_DDR
+// plane above it and the GND plane below) moves its return current from one plane net to the other: a VDDS_DDR-GND
+// capacitor within reach carries it across. One capacitor serves up to RP.signalViasPerCap layer changes (the DDR
+// block's return-path rules, bus-lanes-solver tests/fixtures/am3354-core/options.json). Every existing VDDS_DDR-GND
+// part counts; layer changes left without one get a 0201 placed where it serves the most of them.
+{ const RP = { references: { top: ["GND"], inner3: ["VDDS_DDR", "GND"], bottom: ["GND"] } as Record<string, string[]>, signalViasPerCap: 4, capReachMm: 5 }
+  const demands: Pt[] = []
+  for (const t of srj.traces) if (t.pcb_trace_id.startsWith("ddr_lane_")) for (const v of t.route) { if (v.route_type !== "via") continue
+    const from = RP.references[v.from_layer] ?? [], to = RP.references[v.to_layer] ?? []
+    for (const [side, other] of [[from, to], [to, from]]) for (const n of side) if (!other.includes(n)) demands.push({ x: v.x, y: v.y }) }
+  const caps = () => parts.filter((p) => Object.values(p.nets).includes("VDDS_DDR") && Object.values(p.nets).includes("GND") && Object.keys(p.nets).length === 2)
+  const centre = (p: Part) => { const q = padsOf(p); return { x: (q[0].x + q[1].x) / 2, y: (q[0].y + q[1].y) / 2 } }
+  /** layer changes left without a capacitor: greedy, fewest options first, each to its least loaded capacitor */
+  const uncovered = () => { const cs = caps().map(centre), load = cs.map(() => 0), open: Pt[] = []
+    const opts = demands.map((d) => cs.map((c, k) => [k, Math.hypot(c.x - d.x, c.y - d.y)] as const).filter(([, r]) => r <= RP.capReachMm).map(([k]) => k))
+    for (const i of demands.map((_, i) => i).sort((a, b) => opts[a].length - opts[b].length)) {
+      const free = opts[i].filter((k) => load[k] < RP.signalViasPerCap).sort((a, b) => load[a] - load[b])
+      if (free.length) load[free[0]]++; else open.push(demands[i]) }
+    return open }
+  let added = 0
+  for (let open = uncovered(); open.length; open = uncovered()) { const d = open[0], serial = ++added
+    const served = (p: Part) => { const c = centre(p); return open.filter((o) => Math.hypot(o.x - c.x, o.y - c.y) <= RP.capReachMm - 0.05).length }
+    const p = free(`C_RETURN_DDR_${serial}`, "C100N_0201", d, "VDDS_DDR", "GND", { maxDist: RP.capReachMm - 0.1, step: 0.1, anywhere: true,
+      ok: (p) => { const c = centre(p); return Math.hypot(c.x - d.x, c.y - d.y) <= RP.capReachMm - 0.05 },
+      score: (p) => -100 * Math.min(served(p), RP.signalViasPerCap) + Math.hypot(p.x - d.x, p.y - d.y) })
+    if (!p) { report.push(`!! return path: no room for a VDDS_DDR-GND capacitor near the layer change at (${d.x.toFixed(2)}, ${d.y.toFixed(2)})`); break } }
+  report.push(`return-path capacitors: ${demands.length} DDR layer changes between GND and VDDS_DDR references, ${added} capacitors added, ${uncovered().length} left without one`) }
+
 // ---------- checks and output ----------
 const holes = [{ x: -80.3, y: 0.4, d: 2.2 }, { x: -80.3, y: 31.6, d: 2.2 }]
 for (const h of holes) { const hit = B.hits(disc(h.x, h.y, h.d / 2), BOTH, "-", 0.4); if (hit.length) report.push(`mounting hole at (${h.x}, ${h.y}) hits ${hit[0].net} ${hit[0].kind}`) }

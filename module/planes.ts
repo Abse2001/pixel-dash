@@ -1,4 +1,4 @@
-// Inner-layer copper for the module: L2 GND, L3 VDDS_DDR (west) + 3V3 / 1V8 (east), L4 core / MPU / VREF and the
+// Inner-layer copper for the module: L2 GND, L3 VDDS_DDR (west) + 3V3 / 1V8 (east), L4 DDR signals between the chips, core / MPU elsewhere, and the
 // few local nets that cannot run on the outer layers, L5 GND.
 // Every net first gets a 0.15 mm skeleton that reaches each of its vias (so connectivity never depends on the
 // fill), then the free copper is filled, kept clear of other nets and stripped of slivers and islands.
@@ -16,16 +16,18 @@ const XB = +(process.env.XB ?? -46.4) // layer 3: VDDS_DDR west of this, 3V3 / 1
 // the 3V3 balls N5, P5, P6, P7 sit west of the layer-3 split: this corner of layer 3 is 3V3 too
 // layer 3 north and south of the processor's 3V3/1V8 rows carries VDDS_DDR too, so DDR bypass capacitors there sit on their plane
 const DDRBAND = (x: number, y: number) => (x < -37.6 && (y > 19.25 || y < 10.15)) || (x < -41.6 && y > 12.0 && y < 18.35) // + the core-ball interior (no 3V3 balls there)
+// layer 4 between the two chips is DDR signal copper only: referenced to VDDS_DDR (layer 3) and GND (layer 5), with no plane fill beside it
+const CHANNEL = (x: number, y: number) => x < -53 && x > -76 && y > 9 && y < 21
 const SW = (x: number, y: number) => x > -49.1 && x < XB && y > 10.9 && y < 12.0 // row P only: N6 above it is a 1V8 ball
 const NETS: { name: string; layers: number[]; fill: Record<number, (x: number, y: number) => boolean> }[] = [
   { name: "GND", layers: [0], fill: { 0: () => true, 3: () => true } },
   ...["VDDS_RTC", ...plan.innerNets].map((name: string) => ({ name, layers: [2, 1], fill: {} })),
-  { name: "DDR_VREF", layers: [1, 2], fill: { 2: (x: number, y: number) => x < -53 && x > -76 && y > 9 && y < 21 } }, // the channel between the two chips; the rest of layer 4 is left to core and MPU,
+  { name: "DDR_VREF", layers: [1, 2], fill: {} }, // a trace, no fill: the channel between the chips on layer 4 carries DDR signals, and VREF copper beside them would pick up their noise
   { name: "VDD_3V3", layers: [1, 2], fill: { 1: (x: number, y: number) => (x >= XB || SW(x, y)) && !DDRBAND(x, y) } },
   { name: "VDD_1V8", layers: [1, 2], fill: { 2: (x: number, y: number) => x >= XB && y < 13 } }, // layer 3 east is the 3V3 plane; 1V8 fills the lower part of layer 4 and runs fattened feeds elsewhere
   { name: "VDDS_DDR", layers: [1, 2], fill: { 1: (x: number, y: number) => (x < XB && !SW(x, y)) || DDRBAND(x, y) } },
-  { name: "VDD_MPU", layers: [2, 1], fill: { 2: () => true } },
-  { name: "VDD_CORE", layers: [2, 1], fill: { 2: () => true } },
+  { name: "VDD_MPU", layers: [2, 1], fill: { 2: (x: number, y: number) => !CHANNEL(x, y) } },
+  { name: "VDD_CORE", layers: [2, 1], fill: { 2: (x: number, y: number) => !CHANNEL(x, y) } },
 ]
 const CENTRE4 = new Set(["VDD_CORE", "VDD_MPU"]), CENTRE3 = new Set(["VDDS_DDR"]) // who may cross the middle of the processor on layers 4 / 3 cheaply (layer 3 there is VDDS_DDR copper for the DDR bypass capacitors)
 const idx = new Map(NETS.map((n, i) => [n.name, i + 1]))
