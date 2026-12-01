@@ -90,7 +90,8 @@ export default () => (
           connectsTo={`net.${p.net}`}
           layer={p.layer}
           outline={p.outline.map((q: any) => ({ x: q.x - CX, y: q.y - CY }))}
-          clearance={0.1}
+          // the outline already keeps its clearances (planes.ts); tscircuit only has to place it
+          clearance={0.001}
           coveredWithSolderMask={true}
         />
       ))}

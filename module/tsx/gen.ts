@@ -14,7 +14,8 @@ const cj: any[] = await Bun.file(M + "/dist/module.circuit.json").json()
 const E = plan.edge, CX = (E.x0 + E.x1) / 2, CY = (E.y0 + E.y1) / 2
 type Pt = { x: number; y: number }
 type Step = { route_type: "wire"; x: number; y: number; width: number; layer: string } | { route_type: "via"; x: number; y: number; from_layer: string; to_layer: string; via_diameter: number; via_hole_diameter: number }
-const r5 = (v: number) => +v.toFixed(5), near = (a: Pt, b: Pt, tol = 1e-3) => Math.hypot(a.x - b.x, a.y - b.y) <= tol
+// coordinates are carried at full precision: a rule met exactly on the checked board must stay met
+const r5 = (v: number) => v, near = (a: Pt, b: Pt, tol = 1e-3) => Math.hypot(a.x - b.x, a.y - b.y) <= tol
 const VIA = { via_diameter: 0.3, via_hole_diameter: 0.1 }
 // ---------- pads as rendered ----------
 const compName = new Map(cj.filter((e) => e.type === "source_component").map((e) => [e.source_component_id, e.name]))
@@ -53,10 +54,10 @@ function ended(steps: Step[], a: Pad, b: Pad, net: string): Step[] | null {
   const first = chain[0], last = chain[chain.length - 1]
   if (!a.hit(first) || !b.hit(last) || layerAt(first, true) !== a.layer || layerAt(last, false) !== b.layer) { problems.push(`${net}: copper does not run from ${a.key} to ${b.key}`); return null }
   const w = (chain.find((s) => s.route_type === "wire") as any).width
-  // a point already on the pad centre is moved onto it exactly; otherwise the centre is added in front (a stub inside the pad)
-  const head = near(first, a, 2e-3) ? [] : [wire(a, a.layer, w)], tail = near(last, b, 2e-3) ? [] : [wire(b, b.layer, w)]
-  const snapped = chain.map((s) => near(s, a, 2e-3) ? { ...s, x: a.x, y: a.y } : near(s, b, 2e-3) ? { ...s, x: b.x, y: b.y } : s)
-  const out = [...head, ...snapped, ...tail]
+  // tscircuit wants a path to start and end on its pads' centres as it placed them: a point there is added (a stub
+  // inside the pad, under a micrometre where the copper already ends on the centre); no copper is moved
+  const head = near(first, a, 1e-9) ? [] : [wire(a, a.layer, w)], tail = near(last, b, 1e-9) ? [] : [wire(b, b.layer, w)]
+  const out = [...head, ...chain, ...tail]
   if (out[0].route_type !== "wire") out.unshift(wire(a, a.layer, w)); if (out[out.length - 1].route_type !== "wire") out.push(wire(b, b.layer, w))
   return out }
 const routesOut: { net: string; link: string; connection: string; route: Step[] }[] = []
@@ -115,8 +116,8 @@ for (const [net, pads] of padsOfNet) { if (!pourNets.has(net)) continue
   for (const label of pads) { const pad = padOf(label); if (!pad) continue
     const inPad = planVias.filter((v) => v.net === net && pad.hit(v)).sort((a, b) => Math.hypot(a.x - pad.x, a.y - pad.y) - Math.hypot(b.x - pad.x, b.y - pad.y))
     const route: Step[] = [wire(pad, pad.layer, 0.2)]
-    if (inPad.length) { const v = inPad[0]; if (!near(v, pad, 2e-3)) route.push(wire(v, pad.layer, 0.2)); else route.push(wire(pad, pad.layer, 0.2))
-      const at = near(v, pad, 2e-3) ? pad : v
+    if (inPad.length) { const v = inPad[0]; route.push(wire(v, pad.layer, 0.2))
+      const at = v // the via stays where it was placed
       if (!viaTaken.has(vkey(v))) { viaTaken.add(vkey(v)); route.push(via(at, pad.layer, other(pad.layer)), wire(at, other(pad.layer), 0.2)) }
     } else { // a local trace of the planner leads from the pad to a via of the net
       const path = (plan.paths as any[]).find((p) => p.net === net && (p.to === label || p.from === label))
@@ -127,12 +128,35 @@ for (const [net, pads] of padsOfNet) { if (!pourNets.has(net)) continue
 // ---------- vias no path ends on ----------
 const vias = planVias.filter((v) => !viaTaken.has(vkey(v))).map((v) => ({ name: v.name, x: r5(v.x), y: r5(v.y), d: v.d, hole: v.hole, net: v.net, pad: v.ball && !pourNets.has(v.net) ? sel(v.ball) : undefined }))
 for (const [net, r] of Object.entries(routes.nets) as any) for (const v of r.vias) if (!viaTaken.has(vkey(v))) problems.push(`${net}: via at (${v.x}, ${v.y}) is on no route`)
+// ---------- pours: each shape with its holes as one outline ----------
+// <copperpour> takes a single outline, so every hole is joined to the outside by a zero-width cut (a keyhole): the
+// copper is the same, and tscircuit's own clearance step then has nothing left to remove.
+const signedArea = (r: Pt[]) => { let a = 0; for (let i = 0; i < r.length; i++) { const p = r[i], q = r[(i + 1) % r.length]; a += p.x * q.y - q.x * p.y } return a / 2 }
+const orient = (r: Pt[], ccw: boolean) => (signedArea(r) > 0) === ccw ? [...r] : [...r].reverse()
+const cross = (o: Pt, a: Pt, b: Pt) => (a.x - o.x) * (b.y - o.y) - (a.y - o.y) * (b.x - o.x)
+/** whether segments ab and cd cross at a point that is not a shared end */
+const crosses = (a: Pt, b: Pt, c: Pt, d: Pt) => { if (near(a, c, 1e-9) || near(a, d, 1e-9) || near(b, c, 1e-9) || near(b, d, 1e-9)) return false
+  const d1 = cross(c, d, a), d2 = cross(c, d, b), d3 = cross(a, b, c), d4 = cross(a, b, d)
+  return ((d1 > 0) !== (d2 > 0)) && ((d3 > 0) !== (d4 > 0)) && d1 !== 0 && d2 !== 0 && d3 !== 0 && d4 !== 0 }
+function keyhole(outer: Pt[], holes: Pt[][]): Pt[] {
+  let ring = orient(outer, true)
+  const rest = holes.map((h) => orient(h, false)).sort((a, b) => Math.max(...b.map((p) => p.x)) - Math.max(...a.map((p) => p.x)))
+  while (rest.length) { const hole = rest.shift()!
+    const m = hole.reduce((best, p, i) => (p.x > hole[best].x ? i : best), 0), M = hole[m]
+    const edges: [Pt, Pt][] = []
+    for (const r of [ring, hole, ...rest]) for (let i = 0; i < r.length; i++) edges.push([r[i], r[(i + 1) % r.length]])
+    const order = ring.map((p, i) => ({ i, d: Math.hypot(p.x - M.x, p.y - M.y) })).sort((a, b) => a.d - b.d)
+    const pick = order.find(({ i }) => !edges.some(([a, b]) => crosses(M, ring[i], a, b)))
+    if (!pick) throw new Error("keyhole: no visible vertex for a hole")
+    const P = ring[pick.i], loop = [...hole.slice(m), ...hole.slice(0, m), M]
+    ring = [...ring.slice(0, pick.i + 1), ...loop, P, ...ring.slice(pick.i + 1)] }
+  return ring }
 // ---------- output ----------
 // the layer each plane net is reached on, for tscircuit's fanout step: its largest pour
 const pourMap: Record<string, string[]> = {}
 for (const net of pourNets) { const best = pours.filter((p) => p.net === net).sort((a, b) => b.area - a.area)[0]; (pourMap[best.layer] ??= []).push(net) }
 const data = { edge: E, pourMap, parts: plan.parts, holes: plan.holes, netlist, routes: routesOut.map(({ connection, route }) => ({ connection, route })), drops, vias,
-  pours: [...pours].sort((a, b) => b.area - a.area).map((p) => ({ layer: p.layer, net: p.net, outline: p.outer.map((q: Pt) => ({ x: r5(q.x), y: r5(q.y) })) })) }
+  pours: [...pours].sort((a, b) => b.area - a.area).map((p) => ({ layer: p.layer, net: p.net, outline: keyhole(p.outer, p.holes).map((q: Pt) => ({ x: r5(q.x), y: r5(q.y) })) })) }
 await Bun.write(import.meta.dir + "/board-data.json", JSON.stringify(data))
 console.log(`netlist ${netlist.length} traces; saved routes ${routesOut.length}; plane-pad drops ${drops.length}; other vias ${vias.length} (${vias.filter((v) => v.pad).length} on a signal pad); pours ${data.pours.length}`)
 console.log(problems.length ? `${problems.length} problems:\n  ` + problems.slice(0, 40).join("\n  ") : "no problems")
