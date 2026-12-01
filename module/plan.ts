@@ -112,9 +112,10 @@ for (const v of vias.filter((v) => /^V_J/.test(v.name))) { const h = B.hits(disc
 
 // ---------- helpers ----------
 const report: string[] = []
+const stamped = new Set<string>() // a net is stamped once: the top-up pass meets the DDR-core signals again in routes.json
 // the handheld signals routed together with the DDR core (module/ddr/import-handheld.py): fixed copper from the first pass on
 { const taken = Bun.file(import.meta.dir + "/ddr/handheld-routes.json")
-  if (!process.env.TOPUP && (await taken.exists())) report.push(`handheld signals routed with the DDR core: ${Object.keys((await taken.json()).nets).length} nets, ${stampRoutes((await taken.json()).nets)} segments kept as fixed copper`) }
+  if (await taken.exists()) report.push(`handheld signals routed with the DDR core: ${Object.keys((await taken.json()).nets).length} nets, ${stampRoutes((await taken.json()).nets)} segments kept as fixed copper`) }
 const T0 = performance.now(), tick = (m: string) => console.error(`[${((performance.now() - T0) / 1e3).toFixed(1)}s] ${m}`)
 const U1 = (b: string) => ball["U1." + b], RAMB = (b: string) => ball["U_DDR." + b]
 const underPart = (x: number, y: number, r: number) => bodies.some((b) => b.ref !== "U1" && b.ref !== "U_DDR" && !b.ref.startsWith("J") && gap(disc(x, y, r), b.s) < 0.05)
@@ -288,7 +289,7 @@ free("R_VREF_TOP", "R1K_0402", { x: -58, y: 5.5 }, "VDDS_DDR", "DDR_VREF", { max
 
 /** routed handheld signals as existing copper, their connector pins taken */
 function stampRoutes(nets: Record<string, any>) { let nseg = 0
-  for (const [name, r] of Object.entries(nets) as any) { for (const g of r.segs) for (let i = 0; i + 1 < g.pts.length; i++) { if (g.layer === "top" || g.layer === "bottom") B.add({ ...seg(g.pts[i], g.pts[i + 1], 0.1), layers: [g.layer], net: name, kind: "trace" }); else innerSegs.push({ ...seg(g.pts[i], g.pts[i + 1], 0.1), layers: [], net: name, kind: "trace" }); nseg++ }
+  for (const [name, r] of Object.entries(nets) as any) { if (stamped.has(name)) continue; stamped.add(name); for (const g of r.segs) for (let i = 0; i + 1 < g.pts.length; i++) { if (g.layer === "top" || g.layer === "bottom") B.add({ ...seg(g.pts[i], g.pts[i + 1], 0.1), layers: [g.layer], net: name, kind: "trace" }); else innerSegs.push({ ...seg(g.pts[i], g.pts[i + 1], 0.1), layers: [], net: name, kind: "trace" }); nseg++ }
     for (const v of r.vias) B.add({ ...disc(v.x, v.y, v.d / 2), layers: BOTH, net: name, kind: "via" })
     const pin = pins.find((p) => p.conn === r.conn && p.pin === r.pin)!; B.items.find((i) => i.ref === `${r.conn}.${r.pin}`)!.net = name; pin.role = name }
   return nseg }
