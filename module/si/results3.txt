@@ -181,4 +181,66 @@ CK / CKn pair as routed (top 41.93 mm, layer 4 0.00 mm, 0 vias), 400 MHz, comple
   outer 2116 Rs 40: differential peak 1.586 / -1.586 V, +-0.27 V reached after 219 ps of each 1250 ps half period, single-ended over/under 0.118/0.118 V OK
   outer 2116 Rs 48: differential peak 1.360 / -1.360 V, +-0.27 V reached after 240 ps of each 1250 ps half period, single-ended over/under 0.005/0.005 V OK
 
+byte 0 DDR_D4: top 3.92 + layer 4 20.35 + bottom 0.00 mm, 2 vias; DDR3-800 data, 120 bits
+  write: drive  ODT | AC160 reached after (<= 1000 ps) | holds high | holds low | over / under | worst of 4 builds x 2 aggressor patterns
+  write   34    60 |   191 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   34   120 |   201 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   34   off |   213 ps | 0.835 V | 0.515 V | 0.389 / 0.392 V | OK
+  write   40    60 |   205 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   40   120 |   212 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   40   off |   224 ps | 0.835 V | 0.515 V | 0.289 / 0.288 V | OK
+  write   48    60 |   218 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   48   120 |   224 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   48   off |   237 ps | 0.835 V | 0.515 V | 0.172 / 0.167 V | OK
+  read: drive  ODT | AC160 reached after (<= 1000 ps) | holds high | holds low | over / under | worst of 4 builds x 2 aggressor patterns
+  read    34   off |   261 ps | 0.835 V | 0.515 V | 0.330 / 0.337 V | OK
+  read    40   off |   274 ps | 0.835 V | 0.515 V | 0.241 / 0.243 V | OK
+
+byte 0 DDR_D3: top 3.22 + layer 4 21.04 + bottom 0.00 mm, 2 vias; DDR3-800 data, 120 bits
+  write: drive  ODT | AC160 reached after (<= 1000 ps) | holds high | holds low | over / under | worst of 4 builds x 2 aggressor patterns
+  write   34    60 |   189 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   34   120 |   203 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   34   off |   215 ps | 0.835 V | 0.515 V | 0.381 / 0.390 V | OK
+  write   40    60 |   206 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   40   120 |   214 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   40   off |   227 ps | 0.835 V | 0.515 V | 0.280 / 0.285 V | OK
+  write   48    60 |   217 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   48   120 |   225 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   48   off |   241 ps | 0.835 V | 0.515 V | 0.165 / 0.164 V | OK
+  read: drive  ODT | AC160 reached after (<= 1000 ps) | holds high | holds low | over / under | worst of 4 builds x 2 aggressor patterns
+  read    34   off |   260 ps | 0.835 V | 0.515 V | 0.321 / 0.327 V | OK
+  read    40   off |   272 ps | 0.835 V | 0.515 V | 0.224 / 0.228 V | OK
+
+byte 1 DDR_D11: top 3.15 + layer 4 0.00 + bottom 14.84 mm, 2 vias; DDR3-800 data, 120 bits
+  write: drive  ODT | AC160 reached after (<= 1000 ps) | holds high | holds low | over / under | worst of 4 builds x 2 aggressor patterns
+  write   34    60 |   218 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   34   120 |   228 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   34   off |   239 ps | 0.835 V | 0.515 V | 0.310 / 0.306 V | OK
+  write   40    60 |   227 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   40   120 |   237 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   40   off |   249 ps | 0.835 V | 0.515 V | 0.213 / 0.210 V | OK
+  write   48    60 |   239 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   48   120 |   248 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   48   off |   263 ps | 0.835 V | 0.515 V | 0.115 / 0.114 V | OK
+  read: drive  ODT | AC160 reached after (<= 1000 ps) | holds high | holds low | over / under | worst of 4 builds x 2 aggressor patterns
+  read    34   off |   284 ps | 0.835 V | 0.515 V | 0.289 / 0.291 V | OK
+  read    40   off |   295 ps | 0.835 V | 0.515 V | 0.190 / 0.190 V | OK
+
+byte 1 DDR_D13: top 2.10 + layer 4 15.77 + bottom 0.00 mm, 2 vias; DDR3-800 data, 120 bits
+  write: drive  ODT | AC160 reached after (<= 1000 ps) | holds high | holds low | over / under | worst of 4 builds x 2 aggressor patterns
+  write   34    60 |   231 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   34   120 |   244 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   34   off |   253 ps | 0.835 V | 0.515 V | 0.313 / 0.310 V | OK
+  write   40    60 |   245 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   40   120 |   254 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   40   off |   264 ps | 0.835 V | 0.515 V | 0.208 / 0.205 V | OK
+  write   48    60 |   257 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   48   120 |   265 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   48   off |   277 ps | 0.835 V | 0.515 V | 0.089 / 0.087 V | OK
+  read: drive  ODT | AC160 reached after (<= 1000 ps) | holds high | holds low | over / under | worst of 4 builds x 2 aggressor patterns
+  read    34   off |   299 ps | 0.835 V | 0.515 V | 0.275 / 0.277 V | OK
+  read    40   off |   309 ps | 0.835 V | 0.515 V | 0.178 / 0.179 V | OK
+
+data settings that pass every simulated net and build: write 34 ohm / ODT 60, 34 ohm / ODT 120, 34 ohm / ODT off, 40 ohm / ODT 60, 40 ohm / ODT 120, 40 ohm / ODT off, 48 ohm / ODT 60, 48 ohm / ODT 120, 48 ohm / ODT off; read memory 34 ohm, memory 40 ohm
+
 RESULT: PASS - drive settings that pass on every build: 40 ohm, 48 ohm, 60 ohm; worst flight-time skew to clock/strobe: ADDR/CTRL + CK 49.2 ps, byte 0 21.8 ps, byte 1 42.3 ps

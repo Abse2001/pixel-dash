@@ -109,6 +109,7 @@ def simulate(cases, cells, vias, n, drive, nbits, tbit, tr):
         for k in vias: Cc[m, min(k, N)] += CVIA * eye
     Linv = np.linalg.inv(Lc); Cinv = np.linalg.inv(Cc)
     Rs = np.array([c["Rs"] for c in cases])[:, None]; Cd = np.array([c["Cdie"] for c in cases])[:, None]
+    Gt = np.array([0.0 if not c.get("Rtt") else 1.0 / c["Rtt"] for c in cases])[:, None]  # ODT to VDDQ/2 at the receiving die
     Rl = RAC * DZ; V = np.zeros((M, N + 1, n)); I = np.zeros((M, N, n)); Ip = np.zeros((M, n)); Vd = np.zeros((M, n)); Lpk = 1.5e-9
     steps = int(round(tbit / DT)); bits = np.array([[drive(m, l)[:nbits] for l in range(n)] for m in range(M)], float)
     out = np.empty((nbits * steps, M, n), np.float32); prev = np.zeros((M, n))
@@ -120,15 +121,15 @@ def simulate(cases, cells, vias, n, drive, nbits, tbit, tr):
             J = np.empty_like(V); J[:, 1:-1] = I[:, :-1] - I[:, 1:]
             J[:, 0] = (vs - V[:, 0]) / Rs - I[:, 0]; J[:, -1] = I[:, -1] - Ip
             V = V + DT * np.einsum("mkij,mkj->mki", Cinv, J)
-            Ip = Ip + DT * (V[:, -1] - Vd) / Lpk; Vd = Vd + DT * Ip / Cd
+            Ip = Ip + DT * (V[:, -1] - Vd) / Lpk; Vd = Vd + DT * (Ip - Gt * (Vd - VREF)) / Cd
             out[bi * steps + s] = V[:, -1]
         prev = cur
     return out, bits, steps
-def judge(wave, bits, steps, delay_steps):
+def judge(wave, bits, steps, delay_steps, ac=0.135):
     late = 0; hold = 9.0; hold_lo = -9.0; ov = 0.0; un = 0.0
     for bi in range(8, len(bits) - 1):
         seg = wave[bi * steps + delay_steps:(bi + 1) * steps + delay_steps]; b = bits[bi]
-        ok = seg >= VREF + 0.135 if b else seg <= VREF - 0.135
+        ok = seg >= VREF + ac if b else seg <= VREF - ac
         if not ok.any(): return None
         f = int(np.argmax(ok)); late = max(late, f)
         if b: hold = min(hold, seg[f:].min()); ov = max(ov, float(seg.max()) - VDD)
@@ -204,6 +205,41 @@ if __name__ == "__main__":
             lat = max(lat, int(np.argmax(ok)))
         good = okall and ov <= 0.4 and un <= 0.4; ckok = ckok and good
         print(f"  outer {c['outer']} Rs {c['Rs']}: differential peak {seg.max():.3f} / {seg.min():.3f} V, +-0.27 V reached after {lat * DT * 1e12:.0f} ps of each 1250 ps half period, single-ended over/under {ov:.3f}/{un:.3f} V {'OK' if good else 'FAIL'}")
-    allok = any(all(verdict[(o, i, rs)] for o, i in combos) for rs in (34, 40, 48, 60)) and ckok
+    # ---- data bytes: DQ against its strobe, write (processor drives, memory ODT) and read (memory drives) ----
+    # DDR3-800 data: 1.25 ns per bit, rise 150 ps; DDR3L DQ input levels VIH/VIL(AC160), DC90 (JESD79-3-1A).
+    DQB = int(os.environ.get("DQ_BITS", 120)); dqok = True; dq_settings = {}
+    builds = [(o, i) for o in ("1080", "2116") for i in INNER]  # the extremes of the outer prepreg
+    for byte, strobe in (("0", "DDR_DQS0"), ("1", "DDR_DQS1")):
+        members = [n for n in routes if n.startswith("DDR_D") and not n.startswith("DDR_DQ") and n[5:].isdigit() and (int(n[5:]) // 8) == int(byte)] + [f"DDR_DQM{byte}"]
+        victims = list(dict.fromkeys([max(members, key=score), max(members, key=lambda n: mm(n, "sl"))]))
+        for net in victims:
+            cells, vias, per = cells_of_cached(net)
+            print(f"\nbyte {byte} {net}: top {per['top']:.2f} + layer 4 {per['inner3']:.2f} + bottom {per['bottom']:.2f} mm, {len(vias)} vias; DDR3-800 data, {DQB} bits", flush=True)
+            for mode in ("write", "read"):
+                drives = (34, 40, 48) if mode == "write" else (34, 40)
+                odts = (60, 120, None) if mode == "write" else (None,)
+                dcases = [dict(outer=o, inner=i, Rs=rs, Cdie=(1.5e-12 if mode == "write" else 2.5e-12), Rtt=rtt, pat=p)
+                          for (o, i), rs, rtt, p in itertools.product(builds, drives, odts, ("against", "random"))]
+                cl = cells if mode == "write" else cells[::-1]
+                vl = vias if mode == "write" else [len(cells) - k for k in vias]
+                def ddrive(m, l):
+                    if l == 1: return vic
+                    p = dcases[m]["pat"]; return prbs7(0x13 + 7 * l) if p == "random" else pats[p](vic)
+                out, bits, steps = simulate(dcases, cl, vl, 3, ddrive, DQB, 1.25e-9, 150e-12)
+                worst = {}
+                for m, c in enumerate(dcases):
+                    dq = flight(strobe, c["outer"], c["inner"])
+                    r = judge(out[:, m, 1], bits[m, 1], steps, int(round(dq / DT)), ac=0.160)
+                    good = r is not None and r["hi"] >= VREF + 0.09 and r["lo"] <= VREF - 0.09 and r["ov"] <= 0.4 and r["un"] <= 0.4 and r["late"] <= 1250 - 250
+                    key = (mode, c["Rs"], c["Rtt"]); w = worst.setdefault(key, dict(late=0, hi=9, lo=-9, ov=0, un=0, ok=True)); w["ok"] = w["ok"] and good
+                    if r: w.update(late=max(w["late"], r["late"]), hi=min(w["hi"], r["hi"]), lo=max(w["lo"], r["lo"]), ov=max(w["ov"], r["ov"]), un=max(w["un"], r["un"]))
+                print(f"  {mode}: drive  ODT | AC160 reached after (<= 1000 ps) | holds high | holds low | over / under | worst of {len(builds)} builds x 2 aggressor patterns")
+                for (md, rs, rtt), w in worst.items():
+                    dq_settings[(md, rs, rtt)] = dq_settings.get((md, rs, rtt), True) and w["ok"]
+                    print(f"  {md:5s}  {rs:3d}  {str(rtt or 'off'):>4s} | {w['late']:5.0f} ps | {w['hi']:.3f} V | {w['lo']:.3f} V | {w['ov']:.3f} / {w['un']:.3f} V | {'OK' if w['ok'] else 'FAIL'}", flush=True)
+    write_ok = [k for k, v in dq_settings.items() if k[0] == "write" and v]; read_ok = [k for k, v in dq_settings.items() if k[0] == "read" and v]
+    dqok = bool(write_ok) and bool(read_ok)
+    print("\ndata settings that pass every simulated net and build: write " + (", ".join(f"{rs} ohm / ODT {rtt or 'off'}" for _, rs, rtt in write_ok) or "none") + "; read " + (", ".join(f"memory {rs} ohm" for _, rs, _ in read_ok) or "none"))
+    allok = any(all(verdict[(o, i, rs)] for o, i in combos) for rs in (34, 40, 48, 60)) and ckok and dqok
     print("\nRESULT: " + ("PASS" if allok else "FAIL") + " - drive settings that pass on every build: " + (", ".join(f"{rs} ohm" for rs in (34, 40, 48, 60) if all(verdict[(o, i, rs)] for o, i in combos)) or "none")
           + "; worst flight-time skew to clock/strobe: " + ", ".join(f"{k} {v:.1f} ps" for k, v in worst_skew.items()))
