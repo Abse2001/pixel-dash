@@ -2,8 +2,8 @@
 // processor and the memory need on the 6-layer board. Output: module/plan.json (+ plan-items.json for plots/checks).
 // Frame: the DDR block's coordinates (mm).
 import { Board, disc, seg, rect, gap, type Item, type Layer, type Pt } from "./geom"
-const DDR = "/home/user/ddr-route/out/module9/ddr-cpu-ram.routed.json"
-const srj = await Bun.file(DDR).json(), names: Record<string, string> = await Bun.file("/home/user/ddr-route/net-names.json").json()
+const DDR = process.env.DDR ?? import.meta.dir + "/ddr/ddr-cpu-ram.routed.json"
+const srj = await Bun.file(DDR).json(), names: Record<string, string> = await Bun.file(import.meta.dir + "/ddr/net-names.json").json()
 const powerBalls: { chip: string; ball: string; net: string; x: number; y: number }[] = await Bun.file(import.meta.dir + "/power-balls.json").json()
 const iface = (await Bun.file(import.meta.dir + "/../production/interface.csv").text()).trim().split("\n").slice(1).map((l) => l.split(","))
 

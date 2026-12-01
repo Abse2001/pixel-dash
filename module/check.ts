@@ -4,7 +4,7 @@
 import { Board, disc, seg, rect, gap, type Item, type Layer } from "./geom"
 const dir = import.meta.dir
 const cj: any[] = await Bun.file(dir + "/dist/module.circuit.json").json(), plan = await Bun.file(dir + "/plan.json").json()
-const routes = await Bun.file(dir + "/routes.json").json(), names: Record<string, string> = await Bun.file("/home/user/ddr-route/net-names.json").json()
+const routes = await Bun.file(dir + "/routes.json").json(), names: Record<string, string> = await Bun.file(dir + "/ddr/net-names.json").json()
 const E = plan.edge, CX = (E.x0 + E.x1) / 2, CY = (E.y0 + E.y1) / 2, MIN = +(process.env.MIN ?? 0.09)
 const out: string[] = []; let fail = 0; const bad = (m: string) => { out.push("FAIL  " + m); fail++ }, ok = (m: string) => out.push("PASS  " + m)
 // ---------- nets of pads ----------

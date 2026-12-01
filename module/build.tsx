@@ -39,7 +39,7 @@ const ALL = ["top", "inner1", "inner2", "inner3", "inner4", "bottom"]; let n = 0
 const via = (v: any, net: string) => cj.push({ type: "pcb_via", pcb_via_id: `m_via_${n++}`, x: v.x - CX, y: v.y - CY, hole_diameter: 0.1, outer_diameter: v.d, layers: ALL, from_layer: "top", to_layer: "bottom", net_name: net })
 const trace = (pts: any[], layer: string, w: number, net: string) => cj.push({ type: "pcb_trace", pcb_trace_id: `m_trace_${n++}`, net_name: net, route: pts.map((p) => ({ route_type: "wire", x: p.x - CX, y: p.y - CY, width: w, layer })) })
 // the DDR block exactly as routed and verified (ddr-route/out/module6)
-{ const ddr = await Bun.file(process.env.DDR ?? "/home/user/ddr-route/out/module9/ddr-cpu-ram.routed.json").json(), names: Record<string, string> = await Bun.file("/home/user/ddr-route/net-names.json").json()
+{ const ddr = await Bun.file(process.env.DDR ?? import.meta.dir + "/ddr/ddr-cpu-ram.routed.json").json(), names: Record<string, string> = await Bun.file(import.meta.dir + "/ddr/net-names.json").json()
   for (const t of ddr.traces) { if (!t.pcb_trace_id.startsWith("ddr_lane_")) continue; const net = names[t.connection_name]; let cur: any[] = [], layer = t.route[0].layer
     const flush = () => { if (cur.length > 1) trace(cur, layer, 0.102, net); cur = [] }
     for (const p of t.route) { if (p.route_type === "via") { cur.push(p); flush(); via({ x: p.x, y: p.y, d: p.via_diameter ?? 0.3, hole: p.via_hole_diameter ?? 0.15 }, net); layer = p.to_layer === layer ? p.from_layer : p.to_layer; cur = [p]; continue }
