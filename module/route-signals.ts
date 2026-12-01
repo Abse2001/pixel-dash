@@ -6,6 +6,8 @@ const dir = import.meta.dir
 const plan = await Bun.file(dir + "/plan.json").json(), { items, bodies }: { items: Item[]; bodies: any[] } = await Bun.file(dir + "/plan-items.json").json()
 const P = 0.1, X0 = -56.6, Y0 = -1.75, NX = Math.round((-32.95 - X0) / P) + 1, NY = Math.round((33.75 - Y0) / P) + 1, NN = NX * NY
 const W = 0.1, CLR = 0.1, CLR_DDR = +(process.env.CLR_DDR ?? 0.31), VIA_D = 0.3, PADVIA_D = 0.3
+// a via pad next to layer-4 copper: JLCPCB's 0.2 mm from the 0.1 mm hole wall to other copper (module/check.ts)
+const VIA_TO_INNER = 0.2 + 0.1 / 2 - VIA_D / 2
 const gx = (x: number) => Math.round((x - X0) / P), gy = (y: number) => Math.round((y - Y0) / P), wx = (i: number) => X0 + i * P, wy = (j: number) => Y0 + j * P
 const MODE = process.env.MODE ?? "outer" // "inner": the balls the DDR copper boxes in - via-in-pad, then layer 4 (inner3) and the bottom layer
 // inside the processor's ball field a via sits exactly on a ball centre (via-in-pad) or >= 0.45 mm from every ball centre:
@@ -39,14 +41,14 @@ for (const it of items) { if (!it.layers.length) continue
   // four trace widths to DDR copper everywhere outside the processor's ball field; inside it (breakout) the normal clearance
   const out = (x: number, y: number) => !inCpu(x, y)
   for (const l of it.layers) { if (l === "top" && MODE === "inner") continue; stamp(it, statT[l === "top" ? 0 : 1], id, CLR + W / 2 + 0.005); if (ddr) stamp(it, statT[l === "top" ? 0 : 1], id, CLR_DDR + W / 2 + 0.005, MODE === "inner" ? undefined : out) }
-  if (MODE === "inner" && it.layers.length === 2) stamp(it, statT[0], id, 0.1 + W / 2 + 0.005) // layer 4 sees only the via pads: 0.1 mm to the pad keeps 0.2 mm to the 0.1 mm hole
+  if (MODE === "inner" && it.layers.length === 2) stamp(it, statT[0], id, VIA_TO_INNER + W / 2 + 0.005) // layer 4 sees only the via pads
   stamp(it, statV, id, CLR + VIA_D / 2 + 0.005); if (ddr) stamp(it, statV, id, CLR_DDR + VIA_D / 2 + 0.005, out) }
 // vias with a pad smaller than 0.3 mm (layer-4 dips of the DDR block): keep the same distance to the hole as for a 0.3 mm pad
 for (const it of items) if (it.layers.length === 2 && it.pts.length === 1 && it.r < 0.149) { const big = { pts: it.pts, r: 0.15 }, id = idOf(it.net); for (const l of [0, 1]) if (!(MODE === "inner" && l === 0)) stamp(big, statT[l], id, CLR + W / 2 + 0.005) }
 // vias of this pass stay clear of the layer-4 traces of the first pass
-for (const [name, n] of Object.entries(prev.nets) as any) for (const g of n.segs) if (g.layer === "inner3") for (let i = 0; i + 1 < g.pts.length; i++) stamp({ pts: [g.pts[i], g.pts[i + 1]], r: 0.05 }, statV, idOf(name), 0.13 + VIA_D / 2 + 0.005)
+for (const [name, n] of Object.entries(prev.nets) as any) for (const g of n.segs) if (g.layer === "inner3") for (let i = 0; i + 1 < g.pts.length; i++) stamp({ pts: [g.pts[i], g.pts[i + 1]], r: 0.05 }, statV, idOf(name), VIA_TO_INNER + VIA_D / 2 + 0.005)
 // DDR sections that run on layer 4: closed to vias, and to the layer-4 signals of the first pass
-for (const g of plan.ddrInner ?? []) { const it = { pts: [g.a, g.b], r: 0.051 }; stamp(it, statV, idOf(g.net), 0.13 + VIA_D / 2 + 0.005); if (MODE === "inner") stamp(it, statT[0], idOf(g.net), (g.a.x > -56 ? 0.13 : CLR_DDR) + W / 2 + 0.005) }
+for (const g of plan.ddrInner ?? []) { const it = { pts: [g.a, g.b], r: 0.051 }; stamp(it, statV, idOf(g.net), VIA_TO_INNER + VIA_D / 2 + 0.005); if (MODE === "inner") stamp(it, statT[0], idOf(g.net), (g.a.x > -56 ? 0.13 : CLR_DDR) + W / 2 + 0.005) }
 // no tracks or vias under the small parts and the crystal (processor, memory and connector bodies excepted)
 for (const b of bodies) { if (b.ref === "U1" || b.ref === "U_DDR" || b.ref.startsWith("J")) continue; const l = b.layer === "top" ? 0 : 1
   if (!(MODE === "inner" && l === 0)) stamp({ pts: b.s.pts, r: 0 }, statT[l], -1, W / 2 + 0.05); stamp({ pts: b.s.pts, r: 0 }, statV, -1, VIA_D / 2 + 0.05) }
@@ -58,7 +60,7 @@ const termVia = new Uint8Array(NN) // a pad via (0.25 mm) may sit here
 const topItems = items.filter((i) => i.layers.includes("top"))
 sigPads.forEach((p, k) => { const i = gx(p.x), jc = gy(p.y)
   for (let dj = -5; dj <= 5; dj++) { const c = (jc + dj) * NX + i; term[c] = k + 1
-    if (Math.abs(dj) <= 2) { const s = disc(wx(i), wy(jc + dj), PADVIA_D / 2); if (!topItems.some((t) => gap(s, t) < CLR) && statV[c] !== -1 && !(Object.entries(prev.nets) as any).some(([, n]: any) => n.segs.some((g: any) => g.layer === "inner3" && g.pts.some((q: any, i: number) => i + 1 < g.pts.length && gap(s, { pts: [q, g.pts[i + 1]], r: 0.05 }) < 0.13)))) termVia[c] = 1 } } })
+    if (Math.abs(dj) <= 2) { const s = disc(wx(i), wy(jc + dj), PADVIA_D / 2); if (!topItems.some((t) => gap(s, t) < CLR) && statV[c] !== -1 && !(Object.entries(prev.nets) as any).some(([, n]: any) => n.segs.some((g: any) => g.layer === "inner3" && g.pts.some((q: any, i: number) => i + 1 < g.pts.length && gap(s, { pts: [q, g.pts[i + 1]], r: 0.05 }) < VIA_TO_INNER)))) termVia[c] = 1 } } })
 // ---------- dynamic occupancy ----------
 const offs = (r: number) => { const o: number[] = [], n = Math.ceil(r / P); for (let dj = -n; dj <= n; dj++) for (let di = -n; di <= n; di++) if (Math.hypot(di, dj) * P < r - 1e-6) o.push(di, dj); return o }
 const O2 = offs(W + CLR), O3 = offs(VIA_D / 2 + CLR + W / 2), O4 = offs(VIA_D + CLR)
