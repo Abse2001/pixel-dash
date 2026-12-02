@@ -155,6 +155,8 @@ if __name__ == "__main__":
             ref = [n for n in nets if "CK" in n or "DQS" in n]; r = sum(t[n] for n in ref) / len(ref)
             worst_skew[cname] = max(worst_skew.get(cname, 0), max(abs(v - r) for v in t.values()))
             print(f"  {cname:15s} {o}/{i:5s}: {t[lo]:6.1f} ({lo}) .. {t[hi]:6.1f} ({hi}), spread {t[hi] - t[lo]:5.1f} ps, worst to its clock/strobe {max(abs(v - r) for v in t.values()):5.1f} ps")
+            if os.environ.get("PER_NET") and (o, i) == combos[0]:
+                print("    " + ", ".join(f"{n} {v:.1f}" for n, v in sorted(t.items(), key=lambda kv: kv[1])))
     if os.environ.get("SKEW_ONLY"): sys.exit(0)
     # ---- which address / command nets to simulate ----
     def score(n): return sum({0.1: 1.0, 0.2: 0.4, 0.3: 0.2}.get(g, 0.0) for _, g in cells_of_cached(n)[0])
