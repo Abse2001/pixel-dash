@@ -13,7 +13,7 @@ import { A_0402CG150F500NT } from "../../imports/A_0402CG150F500NT"
 import { A_0402WGF1001TCE } from "../../imports/A_0402WGF1001TCE"
 import { TXM24M0004322DBCDO00T } from "../imports/TXM24M0004322DBCDO00T"
 import { CL05A105KA5NQNC } from "../imports/CL05A105KA5NQNC"
-import { DF40C_100DS_0_4V_51_ } from "../imports/DF40C_100DS_0_4V_51_"
+import { DF40C_100DP_0_4V_51_ } from "../imports/DF40C_100DP_0_4V_51_"
 import data from "./board-data.json"
 
 const COMPONENT: Record<string, any> = {
@@ -26,7 +26,7 @@ const COMPONENT: Record<string, any> = {
   R49R9_0402: A_0402WGF499JTCE,
   R1K_0402: A_0402WGF1001TCE,
   XTAL_24M: TXM24M0004322DBCDO00T,
-  DF40_100: DF40C_100DS_0_4V_51_,
+  DF40_100: DF40C_100DP_0_4V_51_,
 }
 const E = data.edge
 const CX = (E.x0 + E.x1) / 2

@@ -96,9 +96,47 @@ const inPour = (q: any, k: number) => q.x > pb[k].x0 && q.x < pb[k].x1 && q.y > 
   for (const v of all.filter((i) => i.kind === "via")) for (let k = 0; k < pours.length; k++) if (pours[k].net === v.net && inPour(v.pts[0], k)) uni(v.id, all.length + k)
   const byNet = new Map<string, Set<number>>(); for (const it of all) { if (!byNet.has(it.net)) byNet.set(it.net, new Set()); byNet.get(it.net)!.add(find(it.id)) }
   const split = [...byNet].filter(([n, s]) => s.size > 1 && !n.startsWith("open:") && !n.startsWith("NC:")), single = [...byNet].filter(([n]) => !n.startsWith("open:")).length
+  if (process.env.SPLIT) for (const [n, s] of split) { const groups = [...s].map((r) => all.filter((i) => i.net === n && find(i.id) === r)).sort((x, y) => x.length - y.length)
+    for (const g of groups.slice(0, -1)) console.log(`  ${n} piece of ${g.length}: ` + g.slice(0, 6).map((i) => `${i.kind} ${i.ref ?? ""} (${i.pts[0].x.toFixed(2)}, ${i.pts[0].y.toFixed(2)}) ${i.layers.join("+")}`).join(" | ")) }
   ;(shorts ? bad : ok)(`no copper of different nets touches (${shorts} contacts)`)
   ;(split.length ? bad : ok)(`every net is one connected piece: ${single - split.length}/${single} nets${split.length ? "; split: " + split.slice(0, 14).map(([n, s]) => `${n}(${s.size})`).join(" ") : ""}`)
   const want = new Set([...Object.values(plan.ballNet as Record<string, string>)]); const missing = [...want].filter((n) => !byNet.has(n)); if (missing.length) bad("nets without copper: " + missing.join(" "))
   // nets that must reach the connector
-  const noPin = (plan.signals as any[]).filter((s) => !routes.nets[s.name]).map((s) => s.name); (noPin.length ? bad : ok)(`all ${plan.signals.length} handheld signals reach a connector pin${noPin.length ? " - missing: " + noPin.join(" ") : ""}`) }
+  const noPin = (plan.signals as any[]).filter((s) => !routes.nets[s.name]).map((s) => s.name); (noPin.length ? bad : ok)(`all ${plan.signals.length} CM4 connector signals reach their pin${noPin.length ? " - missing: " + noPin.join(" ") : ""}`) }
+// ---------- CM4 form factor, from the rendered board against Raspberry Pi's own data ----------
+// Reference: the CM4 footprint of the CM4IO carrier (cm4/cm4io-receptacle.json, from CM4IO-KiCAD) and the pin table of
+// the CM4 datasheet (cm4/cm4-pins.json, Table 6). The carrier's footprint is seen from the carrier's top, which is
+// also the view from the module's top when the module sits on it (same viewing direction, no mirror). Turned so J1
+// lies along the north edge: X = west edge + 3.5 - y_kicad, Y = north edge - 3.5 - x_kicad.
+{ const ref = await Bun.file(dir + "/cm4/cm4io-receptacle.json").json(), map = (await Bun.file(dir + "/cm4/cm4-map.json").json()).pins
+  const cm4Name: Record<string, string> = Object.fromEntries(((await Bun.file(dir + "/cm4/cm4-pins.json").json()) as any[]).map((r) => [String(r.pin), r.cm4]))
+  const board = cj.find((e) => e.type === "pcb_board"), w = board.width, h = board.height
+  ;(Math.abs(w - 55) < 1e-6 && Math.abs(h - 40) < 1e-6 ? ok : bad)(`CM4 outline 55 x 40 mm (datasheet 3.1): board ${w} x ${h} mm`)
+  const X0 = board.center.x - w / 2 + CX, Y1 = board.center.y + h / 2 + CY
+  const toBoard = (kx: number, ky: number) => ({ x: X0 + 3.5 - ky, y: Y1 - 3.5 - kx })
+  const holes = cj.filter((e) => e.type === "pcb_hole").map((e) => ({ x: e.x + CX, y: e.y + CY, d: e.hole_diameter }))
+  const holeMiss = (ref.holes as number[][]).map(([kx, ky]) => toBoard(kx, ky)).filter((q) => !holes.some((o) => Math.hypot(o.x - q.x, o.y - q.y) < 0.01 && Math.abs(o.d - ref.drill) < 1e-6))
+  ;(holes.length === 4 && !holeMiss.length ? ok : bad)(`4 mounting holes, ${ref.drill} mm, at the CM4IO footprint's positions (3.5 mm inset): ${holes.length} holes, ${holeMiss.length} missing`)
+  // every header pad n over receptacle land n: same position along the row, same side of the connector centre line,
+  // and the two connector centre lines equal (header rows +-1.355 mm, receptacle rows -2.00 / +1.08 from x_kicad = -0.46)
+  const conn = new Map(cj.filter((e) => e.type === "pcb_component").map((e) => [e.pcb_component_id, e]))
+  let worst = 0, side = 0, n = 0, layerBad = 0
+  for (const p of cj.filter((e) => e.type === "pcb_smtpad")) { const ref0 = pc.get(p.pcb_component_id); if (ref0 !== "J1" && ref0 !== "J2") continue
+    const pin = ((pp.get(p.pcb_port_id)?.port_hints ?? []) as string[]).find((s) => /^pin\d+$/.test(s)); if (!pin) continue
+    const cm = +pin.slice(3) + (ref0 === "J2" ? 100 : 0), [kx, ky] = ref.pads[String(cm)], q = toBoard(kx, ky), cRow = ref0 === "J1" ? toBoard(-0.46, 0).y : toBoard(33.46, 0).y
+    const c = conn.get(p.pcb_component_id); if (p.layer !== "bottom" || c.layer !== "bottom") layerBad++
+    const x = p.x + CX, y = p.y + CY; worst = Math.max(worst, Math.abs(x - q.x), Math.abs(Math.abs(y - cRow) - 1.355)); if (Math.sign(y - cRow) !== Math.sign(q.y - cRow)) side++; n++ }
+  ;(n === 200 && worst < 0.005 && !side && !layerBad ? ok : bad)(`CM4 connectors: ${n} header pads on the bottom side over their CM4IO receptacle lands (worst offset ${worst.toFixed(4)} mm, ${side} on the wrong row, ${layerBad} not on the bottom)`)
+  // the net on every connector pin against the CM4 pin map, and the pin map against the datasheet table and the CM4IO carrier
+  let wrong: string[] = []
+  for (let cm = 1; cm <= 200; cm++) { const key = `${cm > 100 ? "J2" : "J1"}.pin${cm > 100 ? cm - 100 : cm}`, want = map[String(cm)].net, got = padNet.get(key) ?? null
+    if ((want ?? null) !== got) wrong.push(`${cm}: ${got} (map ${want})`)
+    if (map[String(cm)].cm4 !== cm4Name[String(cm)]) wrong.push(`${cm}: map name ${map[String(cm)].cm4} != datasheet ${cm4Name[String(cm)]}`)
+    const carrier = ref.carrierNets[String(cm)], dsGnd = cm4Name[String(cm)] === "GND", ds5 = cm4Name[String(cm)].startsWith("+5V")
+    if ((carrier === "GND") !== dsGnd || /\+5v$/i.test(carrier) !== ds5) wrong.push(`${cm}: datasheet ${cm4Name[String(cm)]} / CM4IO net ${carrier}`)
+    if (dsGnd !== (want === "GND") || ds5 !== (want === "VIN_5V")) wrong.push(`${cm}: ${cm4Name[String(cm)]} carries ${want}`) }
+  ;(wrong.length ? bad : ok)(`CM4 pin nets: all 200 pins as the pin map (cm4/cm4-map.json); GND and +5 V pins as the datasheet and the CM4IO carrier${wrong.length ? " - " + wrong.slice(0, 10).join("; ") : ""}`)
+  // routed signals end on the pin the map gives them
+  const mis = Object.entries(routes.nets as Record<string, any>).filter(([net, r]) => { const cm = +r.pin.slice(3) + (r.conn === "J2" ? 100 : 0); return map[String(cm)].net !== net }).map(([n]) => n)
+  ;(mis.length ? bad : ok)(`every routed signal ends on its CM4 pin${mis.length ? ": " + mis.join(" ") : ""}`) }
 console.log(out.join("\n")); console.log(fail ? `MODULE RESULT: FAIL (${fail})` : "MODULE RESULT: PASS")

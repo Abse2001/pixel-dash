@@ -1,0 +1,201 @@
+cm4_pin,connector,cm4_signal,module_net,am3354_ball,am3354_pad,mux_mode,function,note
+1,J1,GND,GND,,,,,
+2,J1,GND,GND,,,,,
+3,J1,Ethernet_Pair3_P,NC,,,,,NC: Ethernet: no PHY on this module
+4,J1,Ethernet_Pair1_P,NC,,,,,NC: Ethernet: no PHY on this module
+5,J1,Ethernet_Pair3_N,NC,,,,,NC: Ethernet: no PHY on this module
+6,J1,Ethernet_Pair1_N,NC,,,,,NC: Ethernet: no PHY on this module
+7,J1,GND,GND,,,,,
+8,J1,GND,GND,,,,,
+9,J1,Ethernet_Pair2_N,NC,,,,,NC: Ethernet: no PHY on this module
+10,J1,Ethernet_Pair0_N,NC,,,,,NC: Ethernet: no PHY on this module
+11,J1,Ethernet_Pair2_P,NC,,,,,NC: Ethernet: no PHY on this module
+12,J1,Ethernet_Pair0_P,NC,,,,,NC: Ethernet: no PHY on this module
+13,J1,GND,GND,,,,,
+14,J1,GND,GND,,,,,
+15,J1,Ethernet_nLED3,NC,,,,,NC: Ethernet: no PHY on this module
+16,J1,Ethernet_SYNC_IN,NC,,,,,NC: Ethernet: no PHY on this module
+17,J1,Ethernet_nLED2,NC,,,,,NC: Ethernet: no PHY on this module
+18,J1,Ethernet_SYNC_OUT,NC,,,,,NC: Ethernet: no PHY on this module
+19,J1,Ethernet_nLED1,NC,,,,,NC: Ethernet: no PHY on this module
+20,J1,EEPROM_nWP,NC,,,,,NC: no on-module EEPROM
+21,J1,Pi_nLED_Activity,PI_NLED_ACTIVITY,H17,MII1_CRS,7,GPIO gpio3_1,active-low activity LED drive (software)
+22,J1,GND,GND,,,,,
+23,J1,GND,GND,,,,,
+24,J1,GPIO26,GPIO26,L17,MII1_RXD3,7,GPIO gpio2_18,
+25,J1,GPIO21,GPIO21,D12,MCASP0_AXR0,0,McASP0 AXR0 (Pi PCM_DOUT),
+26,J1,GPIO19,GPIO19,B13,MCASP0_FSX,0,McASP0 FSX (Pi PCM_FS); mode 1 = eHRPWM0B,
+27,J1,GPIO20,GPIO20,D13,MCASP0_AXR1,0,McASP0 AXR1 (Pi PCM_DIN),
+28,J1,GPIO13,GPIO13,T14,GPMC_A3,6,eHRPWM1B (Pi PWM1),
+29,J1,GPIO16,GPIO16,L18,MII1_RX_CLK,7,GPIO gpio3_10,
+30,J1,GPIO6,GPIO6,K17,MII1_TXD0,7,GPIO gpio0_28,
+31,J1,GPIO12,GPIO12,U14,GPMC_A2,6,eHRPWM1A (Pi PWM0),
+32,J1,GND,GND,,,,,
+33,J1,GND,GND,,,,,
+34,J1,GPIO5,GPIO5,K18,MII1_TX_CLK,7,GPIO gpio3_9,
+35,J1,ID_SC,ID_SC,C16,I2C0_SCL,0,I2C0 SCL (Pi ID_SC),
+36,J1,ID_SD,ID_SD,C17,I2C0_SDA,0,I2C0 SDA (Pi ID_SD: HAT EEPROM bus),
+37,J1,GPIO7,GPIO7,C15,SPI0_CS1,0,SPI0 CS1 (Pi SPI0_CE1),
+38,J1,GPIO11,GPIO11,A17,SPI0_SCLK,0,SPI0 SCLK (Pi SPI0_SCLK),
+39,J1,GPIO8,GPIO8,A16,SPI0_CS0,0,SPI0 CS0 (Pi SPI0_CE0),
+40,J1,GPIO9,GPIO9,B17,SPI0_D0,0,SPI0 D0 (Pi SPI0_MISO; AM335x D0/D1 direction is set in software),
+41,J1,GPIO25,GPIO25,C18,ECAP0_IN_PWM0_OUT,7,GPIO gpio0_7,
+42,J1,GND,GND,,,,,
+43,J1,GND,GND,,,,,
+44,J1,GPIO10,GPIO10,B16,SPI0_D1,0,SPI0 D1 (Pi SPI0_MOSI),
+45,J1,GPIO24,GPIO24,A15,XDMA_EVENT_INTR0,7,GPIO gpio0_19,
+46,J1,GPIO22,GPIO22,M17,MDIO,7,GPIO gpio0_0,
+47,J1,GPIO23,GPIO23,A14,MCASP0_AHCLKX,7,GPIO gpio3_21,
+48,J1,GPIO27,GPIO27,M18,MDC,7,GPIO gpio0_1,
+49,J1,GPIO18,GPIO18,A13,MCASP0_ACLKX,0,McASP0 ACLKX (Pi PCM_CLK); mode 1 = eHRPWM0A,
+50,J1,GPIO17,GPIO17,B12,MCASP0_ACLKR,7,GPIO gpio3_18,
+51,J1,GPIO15,GPIO15,E15,UART0_RXD,0,UART0 RXD (Pi RXD0),
+52,J1,GND,GND,,,,,
+53,J1,GND,GND,,,,,
+54,J1,GPIO4,GPIO4,D14,XDMA_EVENT_INTR1,3,CLKOUT2 (Pi GPCLK0),
+55,J1,GPIO14,GPIO14,E16,UART0_TXD,0,UART0 TXD (Pi TXD0; AM335x ROM boot console),
+56,J1,GPIO3,GPIO3,E17,UART0_RTSn,3,I2C1 SCL (Pi SCL1),CM4 has a 1.8 kOhm pull-up on the module; not fitted here
+57,J1,SD_CLK,SD_CLK,G17,MMC0_CLK,0,MMC0 CLK,
+58,J1,GPIO2,GPIO2,E18,UART0_CTSn,3,I2C1 SDA (Pi SDA1),CM4 has a 1.8 kOhm pull-up on the module; not fitted here
+59,J1,GND,GND,,,,,
+60,J1,GND,GND,,,,,
+61,J1,SD_DAT3,SD_DAT3,F17,MMC0_DAT3,0,MMC0 DAT3,
+62,J1,SD_CMD,SD_CMD,G18,MMC0_CMD,0,MMC0 CMD,
+63,J1,SD_DAT0,SD_DAT0,G16,MMC0_DAT0,0,MMC0 DAT0,
+64,J1,SD_DAT5,NC,,,,,NC: MMC0 is 4-bit
+65,J1,GND,GND,,,,,
+66,J1,GND,GND,,,,,
+67,J1,SD_DAT1,SD_DAT1,G15,MMC0_DAT1,0,MMC0 DAT1,
+68,J1,SD_DAT4,NC,,,,,NC: MMC0 is 4-bit
+69,J1,SD_DAT2,SD_DAT2,F18,MMC0_DAT2,0,MMC0 DAT2,
+70,J1,SD_DAT7,NC,,,,,NC: MMC0 is 4-bit
+71,J1,GND,GND,,,,,
+72,J1,SD_DAT6,NC,,,,,NC: MMC0 is 4-bit
+73,J1,SD_VDD_OVERRIDE,NC,,,,,NC: SD 1.8 V signalling is not supported (MMC0 runs at 3.3 V)
+74,J1,GND,GND,,,,,
+75,J1,SD_PWR_ON,SD_PWR_ON,J18,MII1_TXD3,7,GPIO gpio0_16 (drive high to power the carrier's SD card),the ball is pulled low after reset (SPRS717L Table 4-2): the carrier's SD switch stays off through the ROM boot unless a pull-up is fitted
+76,J1,Reserved,NC,,,,,NC: reserved by the CM4 pinout: do not connect
+77,J1,+5V (Input),VIN_5V,,,,,"main power input from the carrier, 4.75-5.25 V; the six pins are joined on the module"
+78,J1,GPIO_VREF,NC,,,,,NC: the module's I/O is fixed at 3.3 V; the carrier must tie GPIO_VREF to CM4_3.3V (1.8 V GPIO is not supported)
+79,J1,+5V (Input),VIN_5V,,,,,"main power input from the carrier, 4.75-5.25 V; the six pins are joined on the module"
+80,J1,SCL0,SCL0,D17,UART1_RTSn,3,I2C2 SCL (Pi SCL0),CM4 has a 1.8 kOhm pull-up on the module; not fitted here
+81,J1,+5V (Input),VIN_5V,,,,,"main power input from the carrier, 4.75-5.25 V; the six pins are joined on the module"
+82,J1,SDA0,SDA0,D18,UART1_CTSn,3,"I2C2 SDA (Pi SDA0, camera/display bus)",CM4 has a 1.8 kOhm pull-up on the module; not fitted here
+83,J1,+5V (Input),VIN_5V,,,,,"main power input from the carrier, 4.75-5.25 V; the six pins are joined on the module"
+84,J1,CM4_3.3V (Output),VDD_3V3,,,,,CM4: 3.3 V output to the carrier (600 mA). Here: the module's 3.3 V rail
+85,J1,+5V (Input),VIN_5V,,,,,"main power input from the carrier, 4.75-5.25 V; the six pins are joined on the module"
+86,J1,CM4_3.3V (Output),VDD_3V3,,,,,CM4: 3.3 V output to the carrier (600 mA). Here: the module's 3.3 V rail
+87,J1,+5V (Input),VIN_5V,,,,,"main power input from the carrier, 4.75-5.25 V; the six pins are joined on the module"
+88,J1,CM4_1.8V (Output),VDD_1V8,,,,,CM4: 1.8 V output to the carrier (600 mA). Here: the module's 1.8 V rail
+89,J1,WL_nDisable,NC,,,,,NC: no wireless on this module
+90,J1,CM4_1.8V (Output),VDD_1V8,,,,,CM4: 1.8 V output to the carrier (600 mA). Here: the module's 1.8 V rail
+91,J1,BT_nDisable,NC,,,,,NC: no wireless on this module
+92,J1,RUN_PG,RUN_PG,B15,PWRONRSTn,0,AM335x PWRONRSTn (cold reset input),"CM4 RUN_PG: low resets the CPU, high = power good. Needs the module's power-good source and a 10 kOhm pull-up to 3.3 V (not on this board yet)"
+93,J1,nRPIBOOT,NC,,,,,NC: no USB boot strap yet (needs a SYSBOOT strap on the module)
+94,J1,AnalogIP1,NC,,,,,NC: 1.8 V MXL7704 ADC inputs on a CM4; no equivalent
+95,J1,PI_LED_nPWR,PI_LED_NPWR,J17,MII1_RX_DV,7,GPIO gpio3_4,"active-low power LED drive, buffered on the carrier (as on the CM4)"
+96,J1,AnalogIP0,NC,,,,,NC: 1.8 V MXL7704 ADC inputs on a CM4; no equivalent
+97,J1,Camera_GPIO,CAMERA_GPIO,H18,RMII1_REF_CLK,7,GPIO gpio0_29,
+98,J1,GND,GND,,,,,
+99,J1,GLOBAL_EN,NC,,,,,NC: needs the module power tree (PMIC enable): not on this board yet
+100,J1,nEXTRST,NEXTRST,A10,WARMRSTn,0,AM335x WARMRSTn (open-drain reset output with internal pull-up),"low while the processor is in reset, released when it runs (CM4 nEXTRST)"
+101,J2,USB_OTG_ID,USB0_ID,P16,USB0_ID,0,"USB0 ID (CM4: pulled up, grounded = host)",
+102,J2,PCIe_CLK_nREQ,NC,,,,,NC: no PCIe on the AM3354
+103,J2,USB_N,USB0_DM,N18,USB0_DM,0,USB0 D-,
+104,J2,Reserved,NC,,,,,NC: reserved by the CM4 pinout: do not connect
+105,J2,USB_P,USB0_DP,N17,USB0_DP,0,USB0 D+ (90 ohm pair),
+106,J2,Reserved,NC,,,,,NC: reserved by the CM4 pinout: do not connect
+107,J2,GND,GND,,,,,
+108,J2,GND,GND,,,,,
+109,J2,PCIe_nRST,NC,,,,,NC: no PCIe on the AM3354
+110,J2,PCIe_CLK_P,NC,,,,,NC: no PCIe on the AM3354
+111,J2,VDAC_COMP,NC,,,,,NC: no video DAC
+112,J2,PCIe_CLK_N,NC,,,,,NC: no PCIe on the AM3354
+113,J2,GND,GND,,,,,
+114,J2,GND,GND,,,,,
+115,J2,CAM1_D0_N,NC,,,,,NC: no MIPI CSI on the AM3354
+116,J2,PCIe_RX_P,NC,,,,,NC: no PCIe on the AM3354
+117,J2,CAM1_D0_P,NC,,,,,NC: no MIPI CSI on the AM3354
+118,J2,PCIe_RX_N,NC,,,,,NC: no PCIe on the AM3354
+119,J2,GND,GND,,,,,
+120,J2,GND,GND,,,,,
+121,J2,CAM1_D1_N,NC,,,,,NC: no MIPI CSI on the AM3354
+122,J2,PCIe_TX_P,NC,,,,,NC: no PCIe on the AM3354
+123,J2,CAM1_D1_P,NC,,,,,NC: no MIPI CSI on the AM3354
+124,J2,PCIe_TX_N,NC,,,,,NC: no PCIe on the AM3354
+125,J2,GND,GND,,,,,
+126,J2,GND,GND,,,,,
+127,J2,CAM1_C_N,NC,,,,,NC: no MIPI CSI on the AM3354
+128,J2,CAM0_D0_N,NC,,,,,NC: no MIPI CSI on the AM3354
+129,J2,CAM1_C_P,NC,,,,,NC: no MIPI CSI on the AM3354
+130,J2,CAM0_D0_P,NC,,,,,NC: no MIPI CSI on the AM3354
+131,J2,GND,GND,,,,,
+132,J2,GND,GND,,,,,
+133,J2,CAM1_D2_N,NC,,,,,NC: no MIPI CSI on the AM3354
+134,J2,CAM0_D1_N,NC,,,,,NC: no MIPI CSI on the AM3354
+135,J2,CAM1_D2_P,NC,,,,,NC: no MIPI CSI on the AM3354
+136,J2,CAM0_D1_P,NC,,,,,NC: no MIPI CSI on the AM3354
+137,J2,GND,GND,,,,,
+138,J2,GND,GND,,,,,
+139,J2,CAM1_D3_N,NC,,,,,NC: no MIPI CSI on the AM3354
+140,J2,CAM0_C_N,NC,,,,,NC: no MIPI CSI on the AM3354
+141,J2,CAM1_D3_P,NC,,,,,NC: no MIPI CSI on the AM3354
+142,J2,CAM0_C_P,NC,,,,,NC: no MIPI CSI on the AM3354
+143,J2,HDMI1_HOTPLUG,NC,,,,,NC: no HDMI on the AM3354
+144,J2,GND,GND,,,,,
+145,J2,HDMI1_SDA,NC,,,,,NC: no HDMI on the AM3354
+146,J2,HDMI1_TX2_P,NC,,,,,NC: no HDMI on the AM3354
+147,J2,HDMI1_SCL,NC,,,,,NC: no HDMI on the AM3354
+148,J2,HDMI1_TX2_N,NC,,,,,NC: no HDMI on the AM3354
+149,J2,HDMI1_CEC,NC,,,,,NC: no HDMI on the AM3354
+150,J2,GND,GND,,,,,
+151,J2,HDMI0_CEC,NC,,,,,NC: no HDMI on the AM3354
+152,J2,HDMI1_TX1_P,NC,,,,,NC: no HDMI on the AM3354
+153,J2,HDMI0_HOTPLUG,NC,,,,,NC: no HDMI on the AM3354
+154,J2,HDMI1_TX1_N,NC,,,,,NC: no HDMI on the AM3354
+155,J2,GND,GND,,,,,
+156,J2,GND,GND,,,,,
+157,J2,DSI0_D0_N,NC,,,,,NC: no MIPI DSI on the AM3354
+158,J2,HDMI1_TX0_P,NC,,,,,NC: no HDMI on the AM3354
+159,J2,DSI0_D0_P,NC,,,,,NC: no MIPI DSI on the AM3354
+160,J2,HDMI1_TX0_N,NC,,,,,NC: no HDMI on the AM3354
+161,J2,GND,GND,,,,,
+162,J2,GND,GND,,,,,
+163,J2,DSI0_D1_N,NC,,,,,NC: no MIPI DSI on the AM3354
+164,J2,HDMI1_CLK_P,NC,,,,,NC: no HDMI on the AM3354
+165,J2,DSI0_D1_P,NC,,,,,NC: no MIPI DSI on the AM3354
+166,J2,HDMI1_CLK_N,NC,,,,,NC: no HDMI on the AM3354
+167,J2,GND,GND,,,,,
+168,J2,GND,GND,,,,,
+169,J2,DSI0_C_N,NC,,,,,NC: no MIPI DSI on the AM3354
+170,J2,HDMI0_TX2_P,NC,,,,,NC: no HDMI on the AM3354
+171,J2,DSI0_C_P,NC,,,,,NC: no MIPI DSI on the AM3354
+172,J2,HDMI0_TX2_N,NC,,,,,NC: no HDMI on the AM3354
+173,J2,GND,GND,,,,,
+174,J2,GND,GND,,,,,
+175,J2,DSI1_D0_N,NC,,,,,NC: no MIPI DSI on the AM3354
+176,J2,HDMI0_TX1_P,NC,,,,,NC: no HDMI on the AM3354
+177,J2,DSI1_D0_P,NC,,,,,NC: no MIPI DSI on the AM3354
+178,J2,HDMI0_TX1_N,NC,,,,,NC: no HDMI on the AM3354
+179,J2,GND,GND,,,,,
+180,J2,GND,GND,,,,,
+181,J2,DSI1_D1_N,NC,,,,,NC: no MIPI DSI on the AM3354
+182,J2,HDMI0_TX0_P,NC,,,,,NC: no HDMI on the AM3354
+183,J2,DSI1_D1_P,NC,,,,,NC: no MIPI DSI on the AM3354
+184,J2,HDMI0_TX0_N,NC,,,,,NC: no HDMI on the AM3354
+185,J2,GND,GND,,,,,
+186,J2,GND,GND,,,,,
+187,J2,DSI1_C_N,NC,,,,,NC: no MIPI DSI on the AM3354
+188,J2,HDMI0_CLK_P,NC,,,,,NC: no HDMI on the AM3354
+189,J2,DSI1_C_P,NC,,,,,NC: no MIPI DSI on the AM3354
+190,J2,HDMI0_CLK_N,NC,,,,,NC: no HDMI on the AM3354
+191,J2,GND,GND,,,,,
+192,J2,GND,GND,,,,,
+193,J2,DSI1_D2_N,NC,,,,,NC: no MIPI DSI on the AM3354
+194,J2,DSI1_D3_N,NC,,,,,NC: no MIPI DSI on the AM3354
+195,J2,DSI1_D2_P,NC,,,,,NC: no MIPI DSI on the AM3354
+196,J2,DSI1_D3_P,NC,,,,,NC: no MIPI DSI on the AM3354
+197,J2,GND,GND,,,,,
+198,J2,GND,GND,,,,,
+199,J2,HDMI0_SDA,NC,,,,,NC: no HDMI on the AM3354
+200,J2,HDMI0_SCL,NC,,,,,NC: no HDMI on the AM3354

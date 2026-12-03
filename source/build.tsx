@@ -1,5 +1,5 @@
 // Assembles the module: tscircuit renders the board, the two BGAs, the fixed DDR traces and every placed part;
-// the planner's vias and local traces, the routed handheld signals and the inner-layer copper are then added to the
+// the planner's vias and local traces, the routed connector signals and the inner-layer copper are then added to the
 // circuit JSON as plain PCB elements. Output: module/dist/module.circuit.json
 import { Circuit } from "@tscircuit/core"
 import { AM3354BZCZD80 } from "../am3354/imports/AM3354BZCZD80"
@@ -13,10 +13,10 @@ import { A_0402CG150F500NT } from "../imports/A_0402CG150F500NT"
 import { A_0402WGF1001TCE } from "../imports/A_0402WGF1001TCE"
 import { TXM24M0004322DBCDO00T } from "./imports/TXM24M0004322DBCDO00T"
 import { CL05A105KA5NQNC } from "./imports/CL05A105KA5NQNC"
-import { DF40C_100DS_0_4V_51_ } from "./imports/DF40C_100DS_0_4V_51_"
+import { DF40C_100DP_0_4V_51_ } from "./imports/DF40C_100DP_0_4V_51_"
 import plan from "./plan.json"
-const COMP: Record<string, any> = { TMK063ABJ104KP_F, RC0201FR_07240RL, A_0402WGF499JTCE, CL05B104KO5NNNC, CL10A106KP8NNNC, A_0402CG150F500NT, A_0402WGF1001TCE, TXM24M0004322DBCDO00T, CL05A105KA5NQNC, DF40C_100DS_0_4V_51_ }
-const PART: Record<string, string> = { C100N_0201: "TMK063ABJ104KP_F", C100N_0402: "CL05B104KO5NNNC", C1U_0402: "CL05A105KA5NQNC", C10U_0603: "CL10A106KP8NNNC", C15P_0402: "A_0402CG150F500NT", R240_0201: "RC0201FR_07240RL", R49R9_0402: "A_0402WGF499JTCE", R1K_0402: "A_0402WGF1001TCE", XTAL_24M: "TXM24M0004322DBCDO00T", DF40_100: "DF40C_100DS_0_4V_51_" }
+const COMP: Record<string, any> = { TMK063ABJ104KP_F, RC0201FR_07240RL, A_0402WGF499JTCE, CL05B104KO5NNNC, CL10A106KP8NNNC, A_0402CG150F500NT, A_0402WGF1001TCE, TXM24M0004322DBCDO00T, CL05A105KA5NQNC, DF40C_100DP_0_4V_51_ }
+const PART: Record<string, string> = { C100N_0201: "TMK063ABJ104KP_F", C100N_0402: "CL05B104KO5NNNC", C1U_0402: "CL05A105KA5NQNC", C10U_0603: "CL10A106KP8NNNC", C15P_0402: "A_0402CG150F500NT", R240_0201: "RC0201FR_07240RL", R49R9_0402: "A_0402WGF499JTCE", R1K_0402: "A_0402WGF1001TCE", XTAL_24M: "TXM24M0004322DBCDO00T", DF40_100: "DF40C_100DP_0_4V_51_" }
 const dir = import.meta.dir, E = plan.edge, CX = (E.x0 + E.x1) / 2, CY = (E.y0 + E.y1) / 2
 const routes = (await Bun.file(dir + "/routes.json").exists()) ? await Bun.file(dir + "/routes.json").json() : { nets: {} }
 const pours: any[] = (await Bun.file(dir + "/pours.json").exists()) ? await Bun.file(dir + "/pours.json").json() : []

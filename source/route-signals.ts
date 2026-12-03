@@ -1,10 +1,11 @@
-// Routes the handheld signals (processor ball -> any free connector pin) on the two outer layers around the fixed
+// Routes the connector signals (processor ball -> its CM4 connector pin) on the two outer layers around the fixed
 // DDR block and the placed parts. Negotiated congestion on a 0.1 mm grid: every net is ripped up and re-routed with
 // rising penalties for shared space until no two nets conflict. Output: module/routes.json.
 import { gap, disc, rect, type Item, type Pt } from "./geom"
 const dir = import.meta.dir
 const plan = await Bun.file(dir + "/plan.json").json(), { items, bodies }: { items: Item[]; bodies: any[] } = await Bun.file(dir + "/plan-items.json").json()
-const P = 0.1, X0 = -56.6, Y0 = -1.75, NX = Math.round((-32.95 - X0) / P) + 1, NY = Math.round((33.75 - Y0) / P) + 1, NN = NX * NY
+// grid over the connectors and the processor (the board edge, 0.35 mm, is closed below)
+const P = 0.1, X0 = -65.6, Y0 = -2.7, NX = Math.round((-29.0 - X0) / P) + 1, NY = Math.round((36.7 - Y0) / P) + 1, NN = NX * NY
 const W = 0.1, CLR = 0.1, CLR_DDR = +(process.env.CLR_DDR ?? 0.31), VIA_D = 0.3, PADVIA_D = 0.3
 // a via pad next to layer-4 copper: JLCPCB's 0.2 mm from the 0.1 mm hole wall to other copper (module/check.ts)
 const VIA_TO_INNER = 0.2 + 0.1 / 2 - VIA_D / 2
@@ -24,7 +25,9 @@ for (const [name, r] of Object.entries(prev.nets) as any) { if (!isInner(r.ball)
   for (const v of r.vias) items.push({ pts: [{ x: v.x, y: v.y }], r: v.d / 2, layers: ["top", "bottom"], net: name, kind: "via" } as any) }
 // ---------- nets ----------
 type Net = { name: string; src: number; fixedPad?: number; path?: number[]; pad?: number }
-const sigPads = (plan.pins as any[]).filter((p) => p.role === "SIG" || p.role === "USB0_DP" || p.role === "USB0_DM")
+// connector pads a signal may end on: the pins the CM4 pin map gives a routed signal (all fixed), and the spare ones
+const sigNames = new Set((plan.signals as any[]).map((s) => s.name))
+const sigPads = (plan.pins as any[]).filter((p) => p.role === "SIG" || sigNames.has(p.role))
 const nets: Net[] = (plan.signals as any[]).filter((s) => isInner(s.ball) === (MODE === "inner")).map((s) => { const b = plan.ball["U1." + s.ball]; return { name: s.name, src: gy(b.y) * NX + gx(b.x), fixedPad: sigPads.findIndex((p) => p.role === s.name) } })
 for (const n of nets) if (n.fixedPad! < 0) delete n.fixedPad
 const netId = new Map<string, number>(); const idOf = (n: string) => { let i = netId.get(n); if (!i) netId.set(n, (i = netId.size + 1)); return i }
@@ -61,6 +64,7 @@ const topItems = items.filter((i) => i.layers.includes("top"))
 sigPads.forEach((p, k) => { const i = gx(p.x), jc = gy(p.y)
   for (let dj = -5; dj <= 5; dj++) { const c = (jc + dj) * NX + i; term[c] = k + 1
     if (Math.abs(dj) <= 2) { const s = disc(wx(i), wy(jc + dj), PADVIA_D / 2); if (!topItems.some((t) => gap(s, t) < CLR) && statV[c] !== -1 && !(Object.entries(prev.nets) as any).some(([, n]: any) => n.segs.some((g: any) => g.layer === "inner3" && g.pts.some((q: any, i: number) => i + 1 < g.pts.length && gap(s, { pts: [q, g.pts[i + 1]], r: 0.05 }) < VIA_TO_INNER)))) termVia[c] = 1 } } })
+console.error("static done", (process.memoryUsage().rss/1e9).toFixed(2), "GB", performance.now().toFixed(0))
 // ---------- dynamic occupancy ----------
 const offs = (r: number) => { const o: number[] = [], n = Math.ceil(r / P); for (let dj = -n; dj <= n; dj++) for (let di = -n; di <= n; di++) if (Math.hypot(di, dj) * P < r - 1e-6) o.push(di, dj); return o }
 const O2 = offs(W + CLR), O3 = offs(VIA_D / 2 + CLR + W / 2), O4 = offs(VIA_D + CLR)
@@ -78,7 +82,9 @@ const hOf = (i: number, j: number, fixed?: any) => { const x = wx(i), y = wy(j);
   const dx = Math.max(-53.2 - x, 0, x - -35.2); return Math.min(Math.hypot(dx, Math.max(J1Y[0] - y, 0, y - J1Y[1])), Math.hypot(dx, Math.max(J2Y[0] - y, 0, y - J2Y[1]))) / P }
 const VIA_COST = +(process.env.VIA_COST ?? 6)
 let pres = 0.6
-const gScore = new Float32Array(2 * NN), from = new Int32Array(2 * NN), seen = new Int32Array(2 * NN); let stampId = 0
+// gScore in double precision and a closed set: with a Float32 score a node popped again (stale heap entry) re-pushed its
+// neighbours whenever rounding made the stored score larger than the same path computed in double, and the heap grew without bound
+const gScore = new Float64Array(2 * NN), from = new Int32Array(2 * NN), seen = new Int32Array(2 * NN), closed = new Int32Array(2 * NN); let stampId = 0
 const heap: number[] = [], hkey: number[] = []
 const hpush = (k: number, n: number) => { let i = heap.length; heap.push(n); hkey.push(k); while (i > 0) { const p = (i - 1) >> 1; if (hkey[p] <= hkey[i]) break; [heap[p], heap[i]] = [heap[i], heap[p]]; [hkey[p], hkey[i]] = [hkey[i], hkey[p]]; i = p } }
 const hpop = () => { const top = heap[0], n = heap.pop()!, k = hkey.pop()!; if (heap.length) { heap[0] = n; hkey[0] = k; let i = 0; for (;;) { const a = 2 * i + 1, b = a + 1; let m = i; if (a < heap.length && hkey[a] < hkey[m]) m = a; if (b < heap.length && hkey[b] < hkey[m]) m = b; if (m === i) break; [heap[m], heap[i]] = [heap[i], heap[m]]; [hkey[m], hkey[i]] = [hkey[i], hkey[m]]; i = m } } return top }
@@ -89,9 +95,10 @@ function route(n: Net): boolean { const id = idOf(n.name), fixed = n.fixedPad !=
   gScore[n.src] = 0; seen[n.src] = stampId; from[n.src] = -1; hpush(hOf(n.src % NX, (n.src / NX) | 0, fixed), n.src)
   if (MODE === "inner") { if (!(statV[n.src] === 0 || statV[n.src] === id)) return false; from[n.src] = NN + n.src; from[NN + n.src] = -1; seen[NN + n.src] = stampId; gScore[NN + n.src] = 0 } // starts as a via in the ball pad
   let end = -1, endPad = -1
-  while (heap.length) { const u = hpop(), l = u >= NN ? 1 : 0, c = u % NN, i = c % NX, j = (c / NX) | 0, g = gScore[u]
+  let pops = 0
+  while (heap.length) { if (++pops > 8 * NN) { console.error(`${n.name}: search gave up after ${pops} expansions (heap ${heap.length})`); return false } const u = hpop(); if (closed[u] === stampId) continue; closed[u] = stampId; const l = u >= NN ? 1 : 0, c = u % NN, i = c % NX, j = (c / NX) | 0, g = gScore[u]
     if (l === 1 && term[c] && (n.fixedPad === undefined ? sigPads[term[c] - 1].role === "SIG" : term[c] - 1 === n.fixedPad)) { end = u; endPad = term[c] - 1; break }
-    const relax = (v: number, cost: number) => { const ng = g + cost; if (seen[v] !== stampId || ng < gScore[v]) { seen[v] = stampId; gScore[v] = ng; from[v] = u; const cv = v % NN; hpush(ng + hOf(cv % NX, (cv / NX) | 0, fixed), v) } }
+    const relax = (v: number, cost: number) => { const ng = g + cost; if (closed[v] !== stampId && (seen[v] !== stampId || ng < gScore[v])) { seen[v] = stampId; gScore[v] = ng; from[v] = u; const cv = v % NN; hpush(ng + hOf(cv % NX, (cv / NX) | 0, fixed), v) } }
     for (let k = 0; k < 16; k += 2) { const ii = i + D8[k], jj = j + D8[k + 1]; if (ii < 0 || jj < 0 || ii >= NX || jj >= NY) continue; const c2 = jj * NX + ii
       if (l === 1 && term[c2]) { const pk = term[c2] - 1; if (n.fixedPad === undefined ? sigPads[pk].role !== "SIG" : pk !== n.fixedPad) continue
         if (D8[k] !== 0 && D8[k + 1] !== 0) continue // enter a pad square on
@@ -117,7 +124,7 @@ const t0 = performance.now(); let order = nets.map((_, i) => i)
 // short, outer-row nets first
 const MAXIT = +(process.env.MAXIT ?? 120); let solved = false
 for (let it = 1; it <= MAXIT; it++) { let failed = 0
-  for (const k of order) { const n = nets[k]; stampNet(n, -1); n.path = undefined; if (!route(n)) failed++; stampNet(n, 1) }
+  for (const k of order) { const n = nets[k]; stampNet(n, -1); n.path = undefined; const t1 = performance.now(); if (!route(n)) failed++; stampNet(n, 1); if (process.env.DBG) console.error(n.name, n.path ? "ok" : "FAIL", (performance.now() - t1).toFixed(0), "ms", (process.memoryUsage().rss / 1e9).toFixed(2), "GB") }
   let nbad = 0; const badNets: string[] = []
   for (const n of nets) { if (!n.path) { nbad++; badNets.push(n.name + "(unrouted)"); continue } const { bad, padClash } = conflicts(n)
     for (const u of bad) { const l = u >= NN ? 1 : 0, c = u % NN; hist[l][c] = Math.min(hist[l][c] + 0.4, 6); histV[c] = Math.min(histV[c] + 0.2, 3) } if (padClash) histPad[n.pad!] += 1.5

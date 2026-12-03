@@ -2,12 +2,22 @@
 // processor and the memory need on the 6-layer board. Output: module/plan.json (+ plan-items.json for plots/checks).
 // Frame: the DDR block's coordinates (mm).
 import { Board, disc, seg, rect, gap, type Item, type Layer, type Pt } from "./geom"
+import { df40HeaderPads } from "./imports/DF40C_100DP_0_4V_51_"
 const DDR = process.env.DDR ?? import.meta.dir + "/ddr/ddr-cpu-ram.routed.json"
 const srj = await Bun.file(DDR).json(), names: Record<string, string> = await Bun.file(import.meta.dir + "/ddr/net-names.json").json()
 const powerBalls: { chip: string; ball: string; net: string; x: number; y: number }[] = await Bun.file(import.meta.dir + "/power-balls.json").json()
-const iface = (await Bun.file(import.meta.dir + "/../production/interface.csv").text()).trim().split("\n").slice(1).map((l) => l.split(","))
+// CM4 pin map (cm4/cm4map.py): every connector pin's net, and the processor balls that reach the connectors
+const cm4map: { pins: Record<string, { cm4: string; net: string | null; ball: string | null }>; signals: { name: string; ball: string }[] } = await Bun.file(import.meta.dir + "/cm4/cm4-map.json").json()
 
-export const EDGE = { x0: -82.65, x1: -32.65, y0: -2.0, y1: 34.0 }
+// Raspberry Pi CM4 outline, 55 x 40 mm (CM4 datasheet 3.1, Figure 4), seen from the top, in the frame of the DDR block.
+// The DDR block keeps its coordinates; the outline, the connectors and the holes are placed around it.
+export const EDGE = { x0: -77.7, x1: -22.7, y0: -3.0, y1: 37.0 }
+// CM4 Figure 4 (viewed from the top): both connectors along the 55 mm edges, centred 25 mm from the west edge (21.5 mm
+// from the west hole centres), J1 (pins 1-100) on the north edge, J2 (101-200) on the south edge, pin 1/101 at the east
+// end, odd pins on the north row. Row centre 3.04 mm from the edge: the CM4 footprint of the CM4IO carrier design
+// (CM4IO-KiCAD, Raspberry-Pi-4-Compute-Module.kicad_mod: receptacle rows at -2.00 / +1.08 from the edge-side hole line
+// x = 0, edge at -3.5; the datasheet rounds this to 3).
+export const CONN = { x: EDGE.x0 + 25, j1y: EDGE.y1 - 3.04, j2y: EDGE.y0 + 3.04 }
 const BOTH: Layer[] = ["top", "bottom"]
 const B = new Board()
 const bodies: { layer: Layer; s: ReturnType<typeof rect>; ref: string }[] = []
@@ -29,10 +39,9 @@ Object.assign(ballNet, {
   "U1.V10": "OSC0_IN", "U1.U11": "OSC0_OUT", "U1.J4": "DDR_VREF", "U1.J3": "DDR_VTP",
   "U_DDR.H1": "DDR_VREF", "U_DDR.M8": "DDR_VREF", "U_DDR.L8": "DDR_ZQ",
 })
-// signals that cross to the handheld
-const signals: { name: string; ball: string }[] = iface.map(([name, b]) => ({ name, ball: b }))
-signals.push(...Object.entries({ I2C0_SDA: "C17", I2C0_SCL: "C16", UART0_RXD: "E15", UART0_TXD: "E16", USB0_VBUS: "P15", USB0_ID: "P16", USB0_DRVVBUS: "F16",
-  PWRONRSTn: "B15", WARMRSTn: "A10", PMIC_POWER_EN: "C6", RTC_PWRONRSTn: "B5", EXT_WAKEUP: "C5", NMIn: "B18", JTAG_TCK: "A12", JTAG_TMS: "C11", JTAG_TDI: "B11", JTAG_TDO: "A11", JTAG_TRSTn: "B10" }).map(([name, b]) => ({ name, ball: b })))
+// signals that cross to the CM4 carrier
+// signals that reach the CM4 connectors (VIN_5V: the USB0_VBUS comparator input on the 5 V input pins)
+const signals: { name: string; ball: string }[] = cm4map.signals
 for (const s of signals) { if (ballNet["U1." + s.ball]) throw Error(`ball ${s.ball} used twice: ${s.name} / ${ballNet["U1." + s.ball]}`); ballNet["U1." + s.ball] = s.name }
 const PLANE = new Set(["GND", "VDDS_DDR", "VDD_CORE", "VDD_MPU", "VDD_3V3", "VDD_1V8", "VDDS_RTC", "DDR_VREF"])
 
@@ -63,8 +72,8 @@ const FP: Record<string, { pads: { pin: string; x: number; y: number; w: number;
   C0603: { pads: [{ pin: "pin1", x: -0.700024, y: 0, w: 0.8, h: 0.9 }, { pin: "pin2", x: 0.700024, y: 0, w: 0.8, h: 0.9 }], body: [2.24, 0.94] },
   XTAL3225: { pads: [{ pin: "pin1", x: -1.100074, y: -0.850011, w: 1.4, h: 1.2 }, { pin: "pin2", x: 1.100074, y: -0.850011, w: 1.4, h: 1.2 }, { pin: "pin3", x: 1.100074, y: 0.850011, w: 1.4, h: 1.2 }, { pin: "pin4", x: -1.100074, y: 0.850011, w: 1.4, h: 1.2 }], body: [3.7, 3.0] },
 }
-const dfPads: Record<string, Pt> = await Bun.file(import.meta.dir + "/df40-pads.json").json()
-FP.DF40 = { pads: Object.entries(dfPads).map(([n, p]) => ({ pin: "pin" + n, x: p.x, y: p.y, w: 0.2, h: 0.7 })), body: [22.6, 3.38] }
+// Hirose DF40C-100DP-0.4V(51) header in CM4 numbering (imports/DF40C_100DP_0_4V_51_.tsx), body 21.52 x 3.37 mm over the lands
+FP.DF40 = { pads: df40HeaderPads, body: [21.6, 3.4] }
 export const PARTS: Record<string, { fp: string; comp: string; file: string }> = {
   C100N_0201: { fp: "C0201", comp: "TMK063ABJ104KP_F", file: "../am3354/imports/TMK063ABJ104KP_F" },
   C100N_0402: { fp: "C0402", comp: "CL05B104KO5NNNC", file: "../imports/CL05B104KO5NNNC" },
@@ -75,7 +84,7 @@ export const PARTS: Record<string, { fp: string; comp: string; file: string }> =
   R49R9_0402: { fp: "R0402", comp: "A_0402WGF499JTCE", file: "../am3354/imports/A_0402WGF499JTCE" },
   R1K_0402: { fp: "R0402", comp: "A_0402WGF1001TCE", file: "../imports/A_0402WGF1001TCE" },
   XTAL_24M: { fp: "XTAL3225", comp: "TXM24M0004322DBCDO00T", file: "./imports/TXM24M0004322DBCDO00T" },
-  DF40_100: { fp: "DF40", comp: "DF40C_100DS_0_4V_51_", file: "./imports/DF40C_100DS_0_4V_51_" }, // imported from JLCPCB (C597931), footprint and 3D model as supplied
+  DF40_100: { fp: "DF40", comp: "DF40C_100DP_0_4V_51_", file: "./imports/DF40C_100DP_0_4V_51_" }, // CM4 module-side header (LCSC C531031), Hirose land pattern
 }
 /** world pads of a part (bottom side parts are mirrored, as tscircuit renders them) */
 export const padsOf = (p: { part: string; x: number; y: number; rot: number; layer: Layer }) => { const f = FP[PARTS[p.part].fp], c = Math.cos(p.rot * Math.PI / 180), s = Math.sin(p.rot * Math.PI / 180), m = p.layer === "bottom" ? -1 : 1
@@ -98,29 +107,44 @@ type Pin = { conn: string; pin: string; x: number; y: number; row: "inner" | "ou
 const pins: Pin[] = []
 function connector(name: string, x: number, y: number, rot: number, innerSign: number, roleOf: (row: "inner" | "outer", col: number) => string) {
   const p = commitPart({ name, part: "DF40_100", x, y, rot, layer: "bottom", nets: {} })
-  for (const q of padsOf(p)) { const row = Math.sign(q.y - y) === innerSign ? "inner" : "outer", col = Math.round((q.x - (x - 9.8)) / 0.4); pins.push({ conn: name, pin: q.pin, x: r3(q.x), y: r3(q.y), row, col, role: roleOf(row, col) }) } }
-const gndEvery4 = (row: string, col: number, phase: number) => (col + (row === "inner" ? 0 : 2) + phase) % 4 === 0
-connector("J1", -45.0, 0.45, 0, 1, (row, col) => col <= 1 ? "VDDS_DDR" : col <= 3 ? "GND" : col >= 44 ? (row === "outer" ? ["VDD_3V3", "VDD_3V3", "VDD_3V3", "GND", "VDD_1V8", "VDD_1V8"][col - 44] : ["GND", "GND", "USB0_DP", "USB0_DM", "GND", "GND"][col - 44]) : gndEvery4(row, col, 0) ? "GND" : "SIG")
-connector("J2", -45.0, 31.55, 0, -1, (row, col) => col <= 1 ? "VDD_CORE" : col === 2 ? "GND" : col <= 5 ? "VDD_MPU" : col === 6 ? "GND" : col === 7 ? (row === "inner" ? "VDDS_RTC" : "GND") : gndEvery4(row, col, 1) ? "GND" : "SIG")
-// re-label connector pads with their fixed nets and drop a via into each supply/ground pad (staggered along the pad)
+  for (const q of padsOf(p)) { if (!/^pin\d+$/.test(q.pin)) continue; const row = Math.sign(q.y - y) === innerSign ? "inner" : "outer", col = Math.round((q.x - (x - 9.8)) / 0.4); pins.push({ conn: name, pin: q.pin, x: r3(q.x), y: r3(q.y), row, col, role: roleOf(row, col) }) } }
+// the role of a pin: its net from the CM4 pin map; "SIG" = not connected
+const cm4Role = (conn: string, pin: string) => { const n = +pin.slice(3) + (conn === "J2" ? 100 : 0), m = cm4map.pins[String(n)]; if (!m) throw Error(`no CM4 pin ${n}`); return m.net ?? "SIG" }
+connector("J1", CONN.x, CONN.j1y, 0, -1, () => "")
+connector("J2", CONN.x, CONN.j2y, 0, 1, () => "")
+for (const p of pins) p.role = cm4Role(p.conn, p.pin)
+// CM4 Figure 4: pin 1 at the east end, odd row north (J1 on the edge side, J2 on the inner side)
+{ const at = (c: string, n: number) => pins.find((p) => p.conn === c && p.pin === "pin" + n)!
+  for (const c of ["J1", "J2"]) { const p1 = at(c, 1), p2 = at(c, 2), p99 = at(c, 99)
+    if (!(p1.x > p99.x && Math.abs(p1.x - p99.x - 19.6) < 1e-6 && p1.y > p2.y && Math.abs(p1.y - p2.y - 2.71) < 1e-6 && Math.abs(p1.x - (EDGE.x0 + 34.8)) < 1e-6)) throw Error(`${c}: pin 1 not where CM4 Figure 4 puts it`) } }
+// re-label connector pads with their fixed nets and drop a via into each plane-net pad (staggered along the 0.66 mm pad)
 for (const p of pins) { if (p.role === "SIG") continue
   const it = B.items.find((i) => i.ref === `${p.conn}.${p.pin}`)!; it.net = p.role
   if (!PLANE.has(p.role)) continue
-  const dy = (p.col % 2 ? 0.2 : -0.2) * (p.row === "inner" ? 1 : -1) * (p.conn === "J1" ? 1 : -1)
+  const dy = (p.col % 2 ? 0.18 : -0.18) * (p.row === "inner" ? 1 : -1)
   addVia({ name: `V_${p.conn}_${p.pin}`, x: p.x, y: r3(p.y + dy), net: p.role, d: 0.3, hole: 0.1 }) }
+// the six +5 V input pins (J1 77-87, one run of the odd row) joined along the row on the bottom side: one straight
+// 0.2 mm link from each of them to pin 77 (a star, so every saved path starts on a pad of its own)
+{ const v5 = pins.filter((p) => p.role === "VIN_5V").sort((a, b) => a.x - b.x), hub = v5.find((p) => p.pin === "pin77")!
+  if (v5.length !== 6 || v5.some((p, i) => Math.abs(p.y - hub.y) > 1e-6 || (i && Math.abs(p.x - v5[i - 1].x - 0.4) > 1e-6))) throw Error("VIN_5V pins are not one run of a row")
+  for (const b of v5) { if (b === hub) continue; const a = hub, s = seg(b, a, 0.2)
+    const h = B.hits(s, ["bottom"], "VIN_5V", 0.1); if (h.length) throw Error(`VIN_5V link hits ${h[0].net} ${h[0].kind}`)
+    B.add({ ...s, layers: ["bottom"], net: "VIN_5V", kind: "trace" }); paths.push({ net: "VIN_5V", layer: "bottom", pts: [{ x: b.x, y: b.y }, { x: a.x, y: a.y }], w: 0.2, from: `${b.conn}.${b.pin}`, to: `${a.conn}.${a.pin}` }) } }
 for (const v of vias.filter((v) => /^V_J/.test(v.name))) { const h = B.hits(disc(v.x, v.y, v.d / 2), BOTH, v.net, 0.1); if (h.length) throw Error(`connector via ${v.name} hits ${h[0].net} ${h[0].kind} ${h[0].ref}`) }
 
 // ---------- helpers ----------
 const report: string[] = []
 const stamped = new Set<string>() // a net is stamped once: the top-up pass meets the DDR-core signals again in routes.json
-// the handheld signals routed together with the DDR core (module/ddr/import-handheld.py): fixed copper from the first pass on
+// the connector signals routed together with the DDR core (module/ddr/import-handheld.py): fixed copper from the first pass on
 { const taken = Bun.file(import.meta.dir + "/ddr/handheld-routes.json")
-  if (await taken.exists()) report.push(`handheld signals routed with the DDR core: ${Object.keys((await taken.json()).nets).length} nets, ${stampRoutes((await taken.json()).nets)} segments kept as fixed copper`) }
+  if (await taken.exists()) report.push(`connector signals routed with the DDR core: ${Object.keys((await taken.json()).nets).length} nets, ${stampRoutes((await taken.json()).nets)} segments kept as fixed copper`) }
 const T0 = performance.now(), tick = (m: string) => console.error(`[${((performance.now() - T0) / 1e3).toFixed(1)}s] ${m}`)
 const U1 = (b: string) => ball["U1." + b], RAMB = (b: string) => ball["U_DDR." + b]
 const underPart = (x: number, y: number, r: number) => bodies.some((b) => b.ref !== "U1" && b.ref !== "U_DDR" && !b.ref.startsWith("J") && gap(disc(x, y, r), b.s) < 0.05)
-/** where the handheld signals leave the processor: the outer ball rows on the non-DDR sides and a strip outside them. No new via or free part goes here. */
+/** where the connector signals leave the processor: the outer ball rows on the non-DDR sides and a strip outside them. No new via or free part goes here. */
 const escapeZone = (x: number, y: number) => (x > -49.0 && x < -36.3 && y > 19.95 && y < 23.9) || (x > -40.85 && x < -36.3 && y > 6.4 && y < 23.9) || (x > -52.5 && x < -36.3 && y > 6.4 && y < 11.2)
+  // CM4: the signal funnel between the processor's north rows and J1 stays free of parts
+  || (x > -52.0 && x < -36.3 && y >= 23.9 && y < 31.6)
 /** small two-layer maze router for the handful of local nets (calibration resistors, regulator capacitors, VREF escapes) */
 function maze(net: string, start: Pt & { layer: Layer }, goal: (x: number, y: number, l: Layer) => boolean, w: number, o: { clr?: number; win?: number; viaCost?: number; from: string; to: string; layers?: Layer[]; startVia?: boolean; quiet?: boolean }) {
   const P = 0.05, win = o.win ?? 5, N = Math.round(2 * win / P) + 1, clr = o.clr ?? 0.1, L: Layer[] = ["top", "bottom"], allowed = o.layers ?? L
@@ -268,8 +292,8 @@ for (const [chip, tag, need, limit, c] of [["U_DDR", "RAM", 12, 3.81, { x: -70, 
 for (const [name, net, near, layers] of [
   ["C_BULK_DDR_CPU1", "VDDS_DDR", { x: -50.5, y: 24.5 }, ["bottom", "top"]], ["C_BULK_DDR_CPU2", "VDDS_DDR", { x: -50.5, y: 6.0 }, ["bottom", "top"]],
   ["C_BULK_DDR_RAM1", "VDDS_DDR", { x: -70, y: 21.5 }, ["bottom", "top"]], ["C_BULK_DDR_RAM2", "VDDS_DDR", { x: -70, y: 8.8 }, ["bottom", "top"]],
-  // the other rails: next to where they come in from the connectors, clear of the signal escape
-  ["C_BULK_CORE1", "VDD_CORE", { x: -55.2, y: 27.9 }, ["top", "bottom"]], ["C_BULK_CORE2", "VDD_CORE", { x: -53.6, y: 25.6 }, ["top", "bottom"]], ["C_BULK_MPU", "VDD_MPU", { x: -52.8, y: 27.9 }, ["top", "bottom"]],
+  // the other rails: east of the processor, clear of the signal escape from its north-east corner to J1
+  ["C_BULK_CORE1", "VDD_CORE", { x: -34.0, y: 26.5 }, ["top", "bottom"]], ["C_BULK_CORE2", "VDD_CORE", { x: -34.0, y: 23.5 }, ["top", "bottom"]], ["C_BULK_MPU", "VDD_MPU", { x: -34.0, y: 20.5 }, ["top", "bottom"]],
   ["C_BULK_3V3", "VDD_3V3", { x: -36.2, y: 4.2 }, ["top", "bottom"]], ["C_BULK_1V8", "VDD_1V8", { x: -34.4, y: 6.0 }, ["top", "bottom"]],
 ] as const) free(name, "C10U_0603", near, net, "GND", { layers: [...layers], maxDist: 7, viasPerPad: 2, step: 0.1 })
 // VREF divider: 1 k / 1 k from VDDS_DDR, with its own bypass, between the two chips
@@ -287,13 +311,13 @@ free("R_VREF_TOP", "R1K_0402", { x: -58, y: 5.5 }, "VDDS_DDR", "DDR_VREF", { max
     if (best) { addVia({ name: `V_STITCH_${++added}`, x: best.x, y: best.y, net: "GND", d: 0.3, hole: 0.1 }) } else far++ }
   report.push(`ground stitching: ${added} vias added; ${far} DDR vias still have no ground via within 1.5 mm`) }
 
-/** routed handheld signals as existing copper, their connector pins taken */
+/** routed connector signals as existing copper, their connector pins taken */
 function stampRoutes(nets: Record<string, any>) { let nseg = 0
   for (const [name, r] of Object.entries(nets) as any) { if (stamped.has(name)) continue; stamped.add(name); for (const g of r.segs) for (let i = 0; i + 1 < g.pts.length; i++) { if (g.layer === "top" || g.layer === "bottom") B.add({ ...seg(g.pts[i], g.pts[i + 1], 0.1), layers: [g.layer], net: name, kind: "trace" }); else innerSegs.push({ ...seg(g.pts[i], g.pts[i + 1], 0.1), layers: [], net: name, kind: "trace" }); nseg++ }
     for (const v of r.vias) B.add({ ...disc(v.x, v.y, v.d / 2), layers: BOTH, net: name, kind: "via" })
     const pin = pins.find((p) => p.conn === r.conn && p.pin === r.pin)!; B.items.find((i) => i.ref === `${r.conn}.${r.pin}`)!.net = name; pin.role = name }
   return nseg }
-// ---------- top-up after the handheld signals are routed (TOPUP=1): what did not fit clear of the signal escape goes into the space the routes left ----------
+// ---------- top-up after the connector signals are routed (TOPUP=1): what did not fit clear of the signal escape goes into the space the routes left ----------
 if (process.env.TOPUP) { const routes = await Bun.file(import.meta.dir + "/routes.json").json(); let nseg = stampRoutes(routes.nets)
   // a high-speed DDR bypass capacitor must sit over solid VDDS_DDR copper (layer 3 west of the split, not the 3V3 corner of row P),
   // or its VDDS_DDR via reaches the processor's column-5 VDDS_DDR balls only through thin links around the other supplies
@@ -354,7 +378,9 @@ if (process.env.TOPUP) { const routes = await Bun.file(import.meta.dir + "/route
   report.push(`return-path capacitors: ${demands.length} DDR layer changes between GND and VDDS_DDR references, ${added} capacitors added, ${uncovered().length} left without one`) }
 
 // ---------- checks and output ----------
-const holes = [{ x: -80.3, y: 0.4, d: 2.2 }, { x: -80.3, y: 31.6, d: 2.2 }]
+// 4 x M2.5 mounting holes inset 3.5 mm from the edges (CM4 datasheet 3.1 item 1, Figure 4), 2.7 mm non-plated as in the
+// CM4IO footprint (Raspberry-Pi-4-Compute-Module.kicad_mod: np_thru_hole, drill 2.7)
+const holes = [[EDGE.x0 + 3.5, EDGE.y0 + 3.5], [EDGE.x1 - 3.5, EDGE.y0 + 3.5], [EDGE.x0 + 3.5, EDGE.y1 - 3.5], [EDGE.x1 - 3.5, EDGE.y1 - 3.5]].map(([x, y]) => ({ x, y, d: 2.7 }))
 for (const h of holes) { const hit = B.hits(disc(h.x, h.y, h.d / 2), BOTH, "-", 0.4); if (hit.length) report.push(`mounting hole at (${h.x}, ${h.y}) hits ${hit[0].net} ${hit[0].kind}`) }
 const unassigned = Object.keys(ball).filter((k) => !ballNet[k])
 report.push(`balls without a net (left open): U1 ${unassigned.filter((k) => k.startsWith("U1.")).length}, U_DDR ${unassigned.filter((k) => k.startsWith("U_DDR.")).map((k) => k.slice(6)).join(" ")}`)

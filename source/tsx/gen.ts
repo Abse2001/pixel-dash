@@ -71,7 +71,7 @@ const planVias = plan.vias as any[], viaByName = new Map(planVias.map((v) => [v.
 // DDR core
 for (const t of ddr.traces) { if (!t.pcb_trace_id.startsWith("ddr_lane_")) continue; const net = names[t.connection_name], pads = padsOfNet.get(net)!
   addRoute(net, pads[0], pads[1], t.route.map((p: any) => p.route_type === "via" ? via(p, p.from_layer, p.to_layer) : wire(p, p.layer, 0.102))) }
-// handheld signals: layer runs that meet at a via are one chain
+// connector signals: layer runs that meet at a via are one chain
 for (const [net, r] of Object.entries(routes.nets) as any) { const steps: Step[] = []; let broken = false
   for (const s of r.segs) { const last = steps[steps.length - 1] as any, first = s.pts[0]
     if (last && last.layer !== s.layer) { if (near(last, first) && r.vias.some((v: any) => near(v, first))) steps.push(via(first, last.layer, s.layer)); else broken = true }
@@ -138,6 +138,10 @@ const cross = (o: Pt, a: Pt, b: Pt) => (a.x - o.x) * (b.y - o.y) - (a.y - o.y) *
 const crosses = (a: Pt, b: Pt, c: Pt, d: Pt) => { if (near(a, c, 1e-9) || near(a, d, 1e-9) || near(b, c, 1e-9) || near(b, d, 1e-9)) return false
   const d1 = cross(c, d, a), d2 = cross(c, d, b), d3 = cross(a, b, c), d4 = cross(a, b, d)
   return ((d1 > 0) !== (d2 > 0)) && ((d3 > 0) !== (d4 > 0)) && d1 !== 0 && d2 !== 0 && d3 !== 0 && d4 !== 0 }
+// a cut never runs through a via: on a cut the via centre sits on the pour's boundary (seen by a point-in-polygon test as
+// outside the copper), so every cut keeps 0.1 mm from every via centre
+const cutVias: Pt[] = [...planVias, ...(Object.values(routes.nets) as any[]).flatMap((r) => r.vias)].map((v: any) => ({ x: v.x, y: v.y }))
+const segDist = (p: Pt, a: Pt, b: Pt) => { const dx = b.x - a.x, dy = b.y - a.y, L = dx * dx + dy * dy, t = L ? Math.max(0, Math.min(1, ((p.x - a.x) * dx + (p.y - a.y) * dy) / L)) : 0; return Math.hypot(a.x + t * dx - p.x, a.y + t * dy - p.y) }
 function keyhole(outer: Pt[], holes: Pt[][]): Pt[] {
   let ring = orient(outer, true)
   const rest = holes.map((h) => orient(h, false)).sort((a, b) => Math.max(...b.map((p) => p.x)) - Math.max(...a.map((p) => p.x)))
@@ -146,7 +150,7 @@ function keyhole(outer: Pt[], holes: Pt[][]): Pt[] {
     const edges: [Pt, Pt][] = []
     for (const r of [ring, hole, ...rest]) for (let i = 0; i < r.length; i++) edges.push([r[i], r[(i + 1) % r.length]])
     const order = ring.map((p, i) => ({ i, d: Math.hypot(p.x - M.x, p.y - M.y) })).sort((a, b) => a.d - b.d)
-    const pick = order.find(({ i }) => !edges.some(([a, b]) => crosses(M, ring[i], a, b)))
+    const pick = order.find(({ i }) => !edges.some(([a, b]) => crosses(M, ring[i], a, b)) && !cutVias.some((v) => segDist(v, M, ring[i]) < 0.1))
     if (!pick) throw new Error("keyhole: no visible vertex for a hole")
     const P = ring[pick.i], loop = [...hole.slice(m), ...hole.slice(0, m), M]
     ring = [...ring.slice(0, pick.i + 1), ...loop, P, ...ring.slice(pick.i + 1)] }
