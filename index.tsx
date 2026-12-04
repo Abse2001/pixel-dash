@@ -14,6 +14,7 @@ import { A_0402WGF1001TCE } from "./imports/A_0402WGF1001TCE"
 import { TXM24M0004322DBCDO00T } from "./imports/TXM24M0004322DBCDO00T"
 import { CL05A105KA5NQNC } from "./imports/CL05A105KA5NQNC"
 import { DF40C_100DP_0_4V_51_ } from "./imports/DF40C_100DP_0_4V_51_"
+import { POWER_COMP } from "./imports/power-parts"
 import data from "./board-data.json"
 
 const COMPONENT: Record<string, any> = {
@@ -27,6 +28,7 @@ const COMPONENT: Record<string, any> = {
   R1K_0402: A_0402WGF1001TCE,
   XTAL_24M: TXM24M0004322DBCDO00T,
   DF40_100: DF40C_100DP_0_4V_51_,
+  ...POWER_COMP, // PMIC, load switch, bucks, buffer and their passives
 }
 const E = data.edge
 const CX = (E.x0 + E.x1) / 2

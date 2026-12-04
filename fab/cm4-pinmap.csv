@@ -33,8 +33,8 @@ cm4_pin,connector,cm4_signal,module_net,am3354_ball,am3354_pad,mux_mode,function
 32,J1,GND,GND,,,,,
 33,J1,GND,GND,,,,,
 34,J1,GPIO5,GPIO5,K18,MII1_TX_CLK,7,GPIO gpio3_9,
-35,J1,ID_SC,ID_SC,C16,I2C0_SCL,0,I2C0 SCL (Pi ID_SC),
-36,J1,ID_SD,ID_SD,C17,I2C0_SDA,0,I2C0 SDA (Pi ID_SD: HAT EEPROM bus),
+35,J1,ID_SC,ID_SC,C16,I2C0_SCL,0,I2C0 SCL (Pi ID_SC),"shared with the TPS65217 PMIC, 4.7 kOhm pull-up to VDD_3V3 on the module"
+36,J1,ID_SD,ID_SD,C17,I2C0_SDA,0,I2C0 SDA (Pi ID_SD: HAT EEPROM bus),"shared with the TPS65217 PMIC (I2C address 0x24), 4.7 kOhm pull-up to VDD_3V3 on the module"
 37,J1,GPIO7,GPIO7,C15,SPI0_CS1,0,SPI0 CS1 (Pi SPI0_CE1),
 38,J1,GPIO11,GPIO11,A17,SPI0_SCLK,0,SPI0 SCLK (Pi SPI0_SCLK),
 39,J1,GPIO8,GPIO8,A16,SPI0_CS0,0,SPI0 CS0 (Pi SPI0_CE0),
@@ -54,9 +54,9 @@ cm4_pin,connector,cm4_signal,module_net,am3354_ball,am3354_pad,mux_mode,function
 53,J1,GND,GND,,,,,
 54,J1,GPIO4,GPIO4,D14,XDMA_EVENT_INTR1,3,CLKOUT2 (Pi GPCLK0),
 55,J1,GPIO14,GPIO14,E16,UART0_TXD,0,UART0 TXD (Pi TXD0; AM335x ROM boot console),
-56,J1,GPIO3,GPIO3,E17,UART0_RTSn,3,I2C1 SCL (Pi SCL1),CM4 has a 1.8 kOhm pull-up on the module; not fitted here
+56,J1,GPIO3,GPIO3,E17,UART0_RTSn,3,I2C1 SCL (Pi SCL1),"1.8 kOhm pull-up to VDD_3V3 on the module, as on the CM4"
 57,J1,SD_CLK,SD_CLK,G17,MMC0_CLK,0,MMC0 CLK,
-58,J1,GPIO2,GPIO2,E18,UART0_CTSn,3,I2C1 SDA (Pi SDA1),CM4 has a 1.8 kOhm pull-up on the module; not fitted here
+58,J1,GPIO2,GPIO2,E18,UART0_CTSn,3,I2C1 SDA (Pi SDA1),"1.8 kOhm pull-up to VDD_3V3 on the module, as on the CM4"
 59,J1,GND,GND,,,,,
 60,J1,GND,GND,,,,,
 61,J1,SD_DAT3,SD_DAT3,F17,MMC0_DAT3,0,MMC0 DAT3,
@@ -73,31 +73,31 @@ cm4_pin,connector,cm4_signal,module_net,am3354_ball,am3354_pad,mux_mode,function
 72,J1,SD_DAT6,NC,,,,,NC: MMC0 is 4-bit
 73,J1,SD_VDD_OVERRIDE,NC,,,,,NC: SD 1.8 V signalling is not supported (MMC0 runs at 3.3 V)
 74,J1,GND,GND,,,,,
-75,J1,SD_PWR_ON,SD_PWR_ON,J18,MII1_TXD3,7,GPIO gpio0_16 (drive high to power the carrier's SD card),the ball is pulled low after reset (SPRS717L Table 4-2): the carrier's SD switch stays off through the ROM boot unless a pull-up is fitted
+75,J1,SD_PWR_ON,SD_PWR_ON,J18,MII1_TXD3,7,GPIO gpio0_16 (drive high to power the carrier's SD card),"10 kOhm pull-up to VDD_3V3 on the module (CM4 datasheet pin 75: needed to boot from the SD card), overriding the ball's internal pull-down so the carrier's SD switch is on through the ROM boot"
 76,J1,Reserved,NC,,,,,NC: reserved by the CM4 pinout: do not connect
 77,J1,+5V (Input),VIN_5V,,,,,"main power input from the carrier, 4.75-5.25 V; the six pins are joined on the module"
 78,J1,GPIO_VREF,NC,,,,,NC: the module's I/O is fixed at 3.3 V; the carrier must tie GPIO_VREF to CM4_3.3V (1.8 V GPIO is not supported)
 79,J1,+5V (Input),VIN_5V,,,,,"main power input from the carrier, 4.75-5.25 V; the six pins are joined on the module"
-80,J1,SCL0,SCL0,D17,UART1_RTSn,3,I2C2 SCL (Pi SCL0),CM4 has a 1.8 kOhm pull-up on the module; not fitted here
+80,J1,SCL0,SCL0,D17,UART1_RTSn,3,I2C2 SCL (Pi SCL0),1.8 kOhm pull-up to VDD_3V3 on the module (CM4: to CM4_3.3V)
 81,J1,+5V (Input),VIN_5V,,,,,"main power input from the carrier, 4.75-5.25 V; the six pins are joined on the module"
-82,J1,SDA0,SDA0,D18,UART1_CTSn,3,"I2C2 SDA (Pi SDA0, camera/display bus)",CM4 has a 1.8 kOhm pull-up on the module; not fitted here
+82,J1,SDA0,SDA0,D18,UART1_CTSn,3,"I2C2 SDA (Pi SDA0, camera/display bus)",1.8 kOhm pull-up to VDD_3V3 on the module (CM4: to CM4_3.3V)
 83,J1,+5V (Input),VIN_5V,,,,,"main power input from the carrier, 4.75-5.25 V; the six pins are joined on the module"
-84,J1,CM4_3.3V (Output),VDD_3V3,,,,,CM4: 3.3 V output to the carrier (600 mA). Here: the module's 3.3 V rail
+84,J1,CM4_3.3V (Output),CM4_3V3,,,,,"CM4: 3.3 V output to the carrier, 600 mA. Here: its own TLV62569 buck (2 A) from +5 V, enabled by the module's VDD_3V3, so it is off while GLOBAL_EN is low"
 85,J1,+5V (Input),VIN_5V,,,,,"main power input from the carrier, 4.75-5.25 V; the six pins are joined on the module"
-86,J1,CM4_3.3V (Output),VDD_3V3,,,,,CM4: 3.3 V output to the carrier (600 mA). Here: the module's 3.3 V rail
+86,J1,CM4_3.3V (Output),CM4_3V3,,,,,"CM4: 3.3 V output to the carrier, 600 mA. Here: its own TLV62569 buck (2 A) from +5 V, enabled by the module's VDD_3V3, so it is off while GLOBAL_EN is low"
 87,J1,+5V (Input),VIN_5V,,,,,"main power input from the carrier, 4.75-5.25 V; the six pins are joined on the module"
-88,J1,CM4_1.8V (Output),VDD_1V8,,,,,CM4: 1.8 V output to the carrier (600 mA). Here: the module's 1.8 V rail
+88,J1,CM4_1.8V (Output),CM4_1V8,,,,,"CM4: 1.8 V output to the carrier, 600 mA. Here: its own TLV62569 buck (2 A) from +5 V, enabled from CM4_3V3 through an RC delay (about 3 ms)"
 89,J1,WL_nDisable,NC,,,,,NC: no wireless on this module
-90,J1,CM4_1.8V (Output),VDD_1V8,,,,,CM4: 1.8 V output to the carrier (600 mA). Here: the module's 1.8 V rail
+90,J1,CM4_1.8V (Output),CM4_1V8,,,,,"CM4: 1.8 V output to the carrier, 600 mA. Here: its own TLV62569 buck (2 A) from +5 V, enabled from CM4_3V3 through an RC delay (about 3 ms)"
 91,J1,BT_nDisable,NC,,,,,NC: no wireless on this module
-92,J1,RUN_PG,RUN_PG,B15,PWRONRSTn,0,AM335x PWRONRSTn (cold reset input),"CM4 RUN_PG: low resets the CPU, high = power good. Needs the module's power-good source and a 10 kOhm pull-up to 3.3 V (not on this board yet)"
-93,J1,nRPIBOOT,NC,,,,,NC: no USB boot strap yet (needs a SYSBOOT strap on the module)
+92,J1,RUN_PG,RUN_PG,B15,PWRONRSTn,0,AM335x PWRONRSTn (cold reset input),"CM4 RUN_PG: low resets the CPU, high = power good. Driven by the PMIC PGOOD through an open-drain buffer (SN74LVC1G07), 10 kOhm pull-up to VDD_3V3: the carrier may also pull it low"
+93,J1,nRPIBOOT,NC,,,,,"NC: not supported: the AM3354 boot order is fixed by the SYSBOOT straps (MMC0, SPI0, UART0, USB0); with no bootable SD card the ROM falls through to UART0 and USB0 by itself"
 94,J1,AnalogIP1,NC,,,,,NC: 1.8 V MXL7704 ADC inputs on a CM4; no equivalent
 95,J1,PI_LED_nPWR,PI_LED_NPWR,J17,MII1_RX_DV,7,GPIO gpio3_4,"active-low power LED drive, buffered on the carrier (as on the CM4)"
 96,J1,AnalogIP0,NC,,,,,NC: 1.8 V MXL7704 ADC inputs on a CM4; no equivalent
 97,J1,Camera_GPIO,CAMERA_GPIO,H18,RMII1_REF_CLK,7,GPIO gpio0_29,
 98,J1,GND,GND,,,,,
-99,J1,GLOBAL_EN,NC,,,,,NC: needs the module power tree (PMIC enable): not on this board yet
+99,J1,GLOBAL_EN,GLOBAL_EN,,,,,enable of the module power tree: the TPS22918 load switch between +5 V and the PMIC; 100 kOhm pull-up to +5 V on the module as on the CM4. Low cuts the PMIC input (lowest-power state); releasing it powers the module up again
 100,J1,nEXTRST,NEXTRST,A10,WARMRSTn,0,AM335x WARMRSTn (open-drain reset output with internal pull-up),"low while the processor is in reset, released when it runs (CM4 nEXTRST)"
 101,J2,USB_OTG_ID,USB0_ID,P16,USB0_ID,0,"USB0 ID (CM4: pulled up, grounded = host)",
 102,J2,PCIe_CLK_nREQ,NC,,,,,NC: no PCIe on the AM3354

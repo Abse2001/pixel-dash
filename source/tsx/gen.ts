@@ -86,18 +86,28 @@ for (const [net, r] of Object.entries(routes.nets) as any) { const steps: Step[]
     else if (pad.hit(last) && last.layer !== pad.layer) { const v = viaIn(pad); if (v) steps.push(wire(v, last.layer, 0.1), via(v, last.layer, pad.layer), wire(v, pad.layer, 0.1)) } }
   addRoute(net, `U1.${r.ball}`, `${r.conn}.${r.pin}`, steps) }
 // the planner's local traces of nets without a plane
-for (const p of plan.paths as any[]) { if (pourNets.has(p.net)) continue
-  const steps: Step[] = []; let from = p.from as string
-  const v = viaByName.get(p.from) // drawn from a ball's via: the chain starts on the ball and goes through that via
-  if (v) { from = v.ball; const ball = padOf(from); steps.push(wire(ball, ball.layer, p.w), wire(v, ball.layer, p.w), via(v, ball.layer, p.layer)) }
-  for (const q of p.pts) steps.push(wire(q, p.layer, p.w))
-  addRoute(p.net, from, p.to, steps) }
+// two pad-to-via traces of a net without a plane that meet at one via (e.g. a pad on top and a capacitor on the bottom):
+// one chain from the first pad through that via to the second
+{ const byVia = new Map<string, any[]>(); for (const p of plan.paths as any[]) if (!pourNets.has(p.net) && String(p.to).startsWith("via:")) byVia.set(p.to, [...(byVia.get(p.to) ?? []), p])
+  for (const [to, ps] of byVia) { const v = viaByName.get(to.slice(4)); if (ps.length !== 2 || !v) { problems.push(`${ps[0].net}: ${ps.length} traces end on ${to}`); continue }
+    const [p, q] = ps, steps: Step[] = [...p.pts.map((r: Pt) => wire(r, p.layer, p.w)), wire(v, p.layer, p.w)]
+    if (p.layer !== q.layer) steps.push(via(v, p.layer, q.layer))
+    steps.push(wire(v, q.layer, q.w), ...[...q.pts].reverse().map((r: Pt) => wire(r, q.layer, q.w)))
+    addRoute(p.net, p.from, q.from, steps) } }
+// (one link drawn as several sections, one per layer, that meet at a via: one chain)
+{ const links = new Map<string, any[]>()
+  for (const p of plan.paths as any[]) { if (pourNets.has(p.net) || String(p.to).startsWith("via:")) continue; const k = `${p.net}|${p.from}|${p.to}`; links.set(k, [...(links.get(k) ?? []), p]) }
+  for (const ps of links.values()) { const p0 = ps[0], steps: Step[] = []; let from = p0.from as string
+    const v = viaByName.get(p0.from) // drawn from a ball's via: the chain starts on the ball and goes through that via
+    if (v) { from = v.ball; const ball = padOf(from); steps.push(wire(ball, ball.layer, p0.w), wire(v, ball.layer, p0.w)); if (ball.layer !== p0.layer) steps.push(via(v, ball.layer, p0.layer)) }
+    ps.forEach((p: any, i: number) => { if (i > 0 && ps[i - 1].layer !== p.layer) steps.push(via(p.pts[0], ps[i - 1].layer, p.layer)); for (const q of p.pts) steps.push(wire(q, p.layer, p.w)) })
+    addRoute(p0.net, from, p0.to, steps) } }
 // A saved path has to start on a pad that only its own link uses (tscircuit finds the link by that pad): a route
 // that starts on a pad shared with another link of its net is turned round.
 function orientRoutes() { const uses = new Map<string, number>()
   for (const t of netlist) if (!t.to.startsWith("net.")) for (const p of [t.from, t.to]) uses.set(p, (uses.get(p) ?? 0) + 1)
   for (const r of routesOut) { const link = netlist.find((t) => t.name === r.link)!
-    if (uses.get(r.connection) === 1) continue
+    if (uses.get(r.connection) === 1 || link.to.startsWith("net.")) continue
     const otherEnd = link.from === r.connection ? link.to : link.from
     if (uses.get(otherEnd) !== 1) { problems.push(`${r.net}: both ends of the link ${link.from} - ${link.to} are shared with other links`); continue }
     r.route = [...r.route].reverse().map((s) => s.route_type === "via" ? { ...s, from_layer: s.to_layer, to_layer: s.from_layer } : s); r.connection = otherEnd } }
@@ -108,12 +118,26 @@ function orientRoutes() { const uses = new Map<string, number>()
     const [a, b] = pads.map(padOf), v = planVias.find((q) => q.net === net && a.hit(q) && b.hit(q))
     if (!v || a.layer === b.layer) { problems.push(`${net}: no copper between ${pads.join(" and ")}`); continue }
     addRoute(net, pads[0], pads[1], [wire(a, a.layer, 0.2), wire(v, a.layer, 0.2), via(v, a.layer, b.layer), wire(v, b.layer, 0.2), wire(b, b.layer, 0.2)]) } }
+// a net whose links form a tree with a link between two inner pads (no end of it only its own) cannot be told apart by
+// its routes' first pads: its pads join the named net instead, and each route starts on the pad farther from the tree's root
+{ const uses = new Map<string, number>(); for (const t of netlist) if (!t.to.startsWith("net.")) for (const p of [t.from, t.to]) uses.set(p, (uses.get(p) ?? 0) + 1)
+  const stuck = new Set(netlist.filter((t) => !t.to.startsWith("net.") && uses.get(t.from)! > 1 && uses.get(t.to)! > 1).map((t) => routesOut.find((r) => r.link === t.name)?.net).filter(Boolean) as string[])
+  for (const net of stuck) { const rs = routesOut.filter((r) => r.net === net), ls = rs.map((r) => netlist.find((t) => t.name === r.link)!)
+    const deg = new Map<string, number>(); for (const t of ls) for (const p of [t.from, t.to]) deg.set(p, (deg.get(p) ?? 0) + 1)
+    const root = [...deg].sort((a, b) => b[1] - a[1])[0][0], depth = new Map([[root, 0]])
+    for (let grew = true; grew; ) { grew = false; for (const t of ls) for (const [a, b] of [[t.from, t.to], [t.to, t.from]]) if (depth.has(a) && !depth.has(b)) { depth.set(b, depth.get(a)! + 1); grew = true } }
+    rs.forEach((r, i) => { const t = ls[i], child = depth.get(t.from)! > depth.get(t.to)! ? t.from : t.to
+      if (r.connection !== child) { r.route = [...r.route].reverse().map((s) => s.route_type === "via" ? { ...s, from_layer: s.to_layer, to_layer: s.from_layer } : s); r.connection = child } })
+    const pads = [...deg.keys()]; for (const t of ls) netlist.splice(netlist.indexOf(t), 1)
+    pads.forEach((pad, k) => netlist.push({ name: `${net}__n${k}`, from: pad, to: `net.${net}` }))
+    for (const r of rs) r.link = netlist.find((t) => t.from === r.connection && t.to === `net.${net}`)!.name } }
 orientRoutes()
 // ---------- plane nets: every pad to the via that takes it into its plane ----------
 const drops: { connection: string; route: Step[] }[] = []
 const other = (layer: string) => (layer === "top" ? "bottom" : "top")
 for (const [net, pads] of padsOfNet) { if (!pourNets.has(net)) continue
   for (const label of pads) { const pad = padOf(label); if (!pad) continue
+    if (routesOut.some((r) => r.net === net && [r.route[0], r.route[r.route.length - 1]].some((q) => pad.hit(q)))) continue // reached by its saved route
     const inPad = planVias.filter((v) => v.net === net && pad.hit(v)).sort((a, b) => Math.hypot(a.x - pad.x, a.y - pad.y) - Math.hypot(b.x - pad.x, b.y - pad.y))
     const route: Step[] = [wire(pad, pad.layer, 0.2)]
     if (inPad.length) { const v = inPad[0]; route.push(wire(v, pad.layer, 0.2))

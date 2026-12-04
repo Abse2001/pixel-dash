@@ -278,7 +278,7 @@
    "ball": "C16",
    "mode": 0,
    "func": "I2C0 SCL (Pi ID_SC)",
-   "note": ""
+   "note": "shared with the TPS65217 PMIC, 4.7 kOhm pull-up to VDD_3V3 on the module"
   },
   "36": {
    "cm4": "ID_SD",
@@ -286,7 +286,7 @@
    "ball": "C17",
    "mode": 0,
    "func": "I2C0 SDA (Pi ID_SD: HAT EEPROM bus)",
-   "note": ""
+   "note": "shared with the TPS65217 PMIC (I2C address 0x24), 4.7 kOhm pull-up to VDD_3V3 on the module"
   },
   "37": {
    "cm4": "GPIO7",
@@ -446,7 +446,7 @@
    "ball": "E17",
    "mode": 3,
    "func": "I2C1 SCL (Pi SCL1)",
-   "note": "CM4 has a 1.8 kOhm pull-up on the module; not fitted here"
+   "note": "1.8 kOhm pull-up to VDD_3V3 on the module, as on the CM4"
   },
   "57": {
    "cm4": "SD_CLK",
@@ -462,7 +462,7 @@
    "ball": "E18",
    "mode": 3,
    "func": "I2C1 SDA (Pi SDA1)",
-   "note": "CM4 has a 1.8 kOhm pull-up on the module; not fitted here"
+   "note": "1.8 kOhm pull-up to VDD_3V3 on the module, as on the CM4"
   },
   "59": {
    "cm4": "GND",
@@ -598,7 +598,7 @@
    "ball": "J18",
    "mode": 7,
    "func": "GPIO gpio0_16 (drive high to power the carrier's SD card)",
-   "note": "the ball is pulled low after reset (SPRS717L Table 4-2): the carrier's SD switch stays off through the ROM boot unless a pull-up is fitted"
+   "note": "10 kOhm pull-up to VDD_3V3 on the module (CM4 datasheet pin 75: needed to boot from the SD card), overriding the ball's internal pull-down so the carrier's SD switch is on through the ROM boot"
   },
   "76": {
    "cm4": "Reserved",
@@ -638,7 +638,7 @@
    "ball": "D17",
    "mode": 3,
    "func": "I2C2 SCL (Pi SCL0)",
-   "note": "CM4 has a 1.8 kOhm pull-up on the module; not fitted here"
+   "note": "1.8 kOhm pull-up to VDD_3V3 on the module (CM4: to CM4_3.3V)"
   },
   "81": {
    "cm4": "+5V (Input)",
@@ -654,7 +654,7 @@
    "ball": "D18",
    "mode": 3,
    "func": "I2C2 SDA (Pi SDA0, camera/display bus)",
-   "note": "CM4 has a 1.8 kOhm pull-up on the module; not fitted here"
+   "note": "1.8 kOhm pull-up to VDD_3V3 on the module (CM4: to CM4_3.3V)"
   },
   "83": {
    "cm4": "+5V (Input)",
@@ -666,11 +666,11 @@
   },
   "84": {
    "cm4": "CM4_3.3V (Output)",
-   "net": "VDD_3V3",
+   "net": "CM4_3V3",
    "ball": null,
    "mode": null,
    "func": "",
-   "note": "CM4: 3.3 V output to the carrier (600 mA). Here: the module's 3.3 V rail"
+   "note": "CM4: 3.3 V output to the carrier, 600 mA. Here: its own TLV62569 buck (2 A) from +5 V, enabled by the module's VDD_3V3, so it is off while GLOBAL_EN is low"
   },
   "85": {
    "cm4": "+5V (Input)",
@@ -682,11 +682,11 @@
   },
   "86": {
    "cm4": "CM4_3.3V (Output)",
-   "net": "VDD_3V3",
+   "net": "CM4_3V3",
    "ball": null,
    "mode": null,
    "func": "",
-   "note": "CM4: 3.3 V output to the carrier (600 mA). Here: the module's 3.3 V rail"
+   "note": "CM4: 3.3 V output to the carrier, 600 mA. Here: its own TLV62569 buck (2 A) from +5 V, enabled by the module's VDD_3V3, so it is off while GLOBAL_EN is low"
   },
   "87": {
    "cm4": "+5V (Input)",
@@ -698,11 +698,11 @@
   },
   "88": {
    "cm4": "CM4_1.8V (Output)",
-   "net": "VDD_1V8",
+   "net": "CM4_1V8",
    "ball": null,
    "mode": null,
    "func": "",
-   "note": "CM4: 1.8 V output to the carrier (600 mA). Here: the module's 1.8 V rail"
+   "note": "CM4: 1.8 V output to the carrier, 600 mA. Here: its own TLV62569 buck (2 A) from +5 V, enabled from CM4_3V3 through an RC delay (about 3 ms)"
   },
   "89": {
    "cm4": "WL_nDisable",
@@ -714,11 +714,11 @@
   },
   "90": {
    "cm4": "CM4_1.8V (Output)",
-   "net": "VDD_1V8",
+   "net": "CM4_1V8",
    "ball": null,
    "mode": null,
    "func": "",
-   "note": "CM4: 1.8 V output to the carrier (600 mA). Here: the module's 1.8 V rail"
+   "note": "CM4: 1.8 V output to the carrier, 600 mA. Here: its own TLV62569 buck (2 A) from +5 V, enabled from CM4_3V3 through an RC delay (about 3 ms)"
   },
   "91": {
    "cm4": "BT_nDisable",
@@ -734,7 +734,7 @@
    "ball": "B15",
    "mode": 0,
    "func": "AM335x PWRONRSTn (cold reset input)",
-   "note": "CM4 RUN_PG: low resets the CPU, high = power good. Needs the module's power-good source and a 10 kOhm pull-up to 3.3 V (not on this board yet)"
+   "note": "CM4 RUN_PG: low resets the CPU, high = power good. Driven by the PMIC PGOOD through an open-drain buffer (SN74LVC1G07), 10 kOhm pull-up to VDD_3V3: the carrier may also pull it low"
   },
   "93": {
    "cm4": "nRPIBOOT",
@@ -742,7 +742,7 @@
    "ball": null,
    "mode": null,
    "func": "",
-   "note": "NC: no USB boot strap yet (needs a SYSBOOT strap on the module)"
+   "note": "NC: not supported: the AM3354 boot order is fixed by the SYSBOOT straps (MMC0, SPI0, UART0, USB0); with no bootable SD card the ROM falls through to UART0 and USB0 by itself"
   },
   "94": {
    "cm4": "AnalogIP1",
@@ -786,11 +786,11 @@
   },
   "99": {
    "cm4": "GLOBAL_EN",
-   "net": null,
+   "net": "GLOBAL_EN",
    "ball": null,
    "mode": null,
    "func": "",
-   "note": "NC: needs the module power tree (PMIC enable): not on this board yet"
+   "note": "enable of the module power tree: the TPS22918 load switch between +5 V and the PMIC; 100 kOhm pull-up to +5 V on the module as on the CM4. Low cuts the PMIC input (lowest-power state); releasing it powers the module up again"
   },
   "100": {
    "cm4": "nEXTRST",

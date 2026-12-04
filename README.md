@@ -5,9 +5,10 @@ MT41K512M16VRP DDR3L (U_DDR), the DDR3 routing between them, their decoupling, t
 and the 24 MHz crystal, with two Hirose DF40C-100DP-0.4V(51) headers (J1, J2, bottom side, LCSC C531031) at the CM4's
 connector positions and the CM4 pinout on them for every function the AM3354 has a counterpart for.
 
-**Status: mechanically and pin-for-pin laid out as a CM4, but not yet a working drop-in.** A CM4 carrier supplies only
-+5 V (CM4 datasheet section 5.1, p. 25); this board has no regulators yet, so VDD_CORE, VDD_MPU, VDDS_DDR, VDDS_RTC,
-VDD_1V8 and VDD_3V3 have no source. See "Open items" below.
+**Status: laid out as a CM4 drop-in that powers itself from the carrier's +5 V** (CM4 datasheet section 5.1, p. 25):
+a TI TPS65217D PMIC makes every AM3354 / DDR3L rail in TI's sequence, two TLV62569 bucks make the CM4's 3.3 V and
+1.8 V outputs, and the boot straps, reset and the CM4's on-module pull-ups are on the board ("Power tree" and "Boot and
+reset" below). Not built or powered yet; see "Open items" for what is unverified.
 
 ## CM4 compatibility
 
@@ -36,53 +37,138 @@ the Hirose DF40 catalogue (header page, "Recommended PCB layout"), TI SPRS717L (
 |---|---|---|
 | GND | 51 pins (Table 6) | GND |
 | +5V (input) | 77, 79, 81, 83, 85, 87 | VIN_5V: the six pins joined on the module; also the AM3354 USB0_VBUS comparator input (P15, 5.25 V tolerant) |
-| CM4_3.3V (output) | 84, 86 | VDD_3V3 (the module's 3.3 V rail) |
-| CM4_1.8V (output) | 88, 90 | VDD_1V8 (the module's 1.8 V rail) |
+| CM4_3.3V (output) | 84, 86 | CM4_3V3: its own TLV62569 buck from +5 V (2 A part; the CM4 allows 600 mA in all on 84-90) |
+| CM4_1.8V (output) | 88, 90 | CM4_1V8: a second TLV62569 buck, enabled about 3 ms after CM4_3V3 |
+| GLOBAL_EN | 99 | the load switch that feeds the PMIC (100 kOhm to +5 V as on the CM4; carrier low = module off) |
 | GPIO_VREF | 78 | NC: module I/O is 3.3 V only; the carrier must tie GPIO_VREF to CM4_3.3V |
-| GPIO2/3 (I2C1) | 58, 56 | I2C1 SDA/SCL (E18/E17) |
-| ID_SD/ID_SC | 36, 35 | I2C0 (C17/C16) |
-| SDA0/SCL0 | 82, 80 | I2C2 (D18/D17) |
+| GPIO2/3 (I2C1) | 58, 56 | I2C1 SDA/SCL (E18/E17), 1.8 kOhm pull-ups to 3.3 V on the module |
+| ID_SD/ID_SC | 36, 35 | I2C0 (C17/C16), shared with the PMIC (address 0x24), 4.7 kOhm pull-ups |
+| SDA0/SCL0 | 82, 80 | I2C2 (D18/D17), 1.8 kOhm pull-ups to 3.3 V on the module |
 | GPIO14/15 (UART0) | 55, 51 | UART0 TXD/RXD (E16/E15), the AM335x ROM console |
 | GPIO7-11 (SPI0) | 37, 39, 40, 44, 38 | SPI0 CS1, CS0, D0, D1, SCLK |
 | GPIO12/13 (PWM) | 31, 28 | eHRPWM1A/B |
 | GPIO18-21 (PCM) | 49, 26, 27, 25 | McASP0 ACLKX, FSX, AXR1, AXR0 |
 | GPIO4 (GPCLK0) | 54 | CLKOUT2 |
 | GPIO5/6/16/17/22-27 | | plain GPIOs (`fab/cm4-pinmap.csv`) |
-| SD_* (CM4Lite) | 57, 61-63, 67, 69 | MMC0 4-bit (DAT4-7, SD_VDD_OVERRIDE NC); SD_PWR_ON (75) on gpio0_16 |
+| SD_* (CM4Lite) | 57, 61-63, 67, 69 | MMC0 4-bit (DAT4-7, SD_VDD_OVERRIDE NC); SD_PWR_ON (75) on gpio0_16 with a 10 kOhm pull-up, so the carrier's SD card is powered from reset |
 | USB2 | 101, 103, 105 | USB0 ID, D-, D+ |
 | LEDs, CAM GPIO | 21, 95, 97 | GPIOs |
-| RUN_PG | 92 | AM3354 PWRONRSTn |
+| RUN_PG | 92 | AM3354 PWRONRSTn: 10 kOhm to 3.3 V, PMIC PGOOD through an open-drain buffer; the carrier may pull it low |
 | nEXTRST | 100 | AM3354 WARMRSTn (open drain) |
-| Not connected (94) | | Ethernet (13), HDMI (24), CSI (16), DSI (16), PCIe (8), wireless (2), AnalogIP (2), Reserved (3), MMC DAT4-7 (4), SD_VDD_OVERRIDE, EEPROM_nWP, VDAC_COMP, nRPIBOOT, GLOBAL_EN, GPIO_VREF |
+| Not connected (94) | | Ethernet (13), HDMI (24), CSI (16), DSI (16), PCIe (8), wireless (2), AnalogIP (2), Reserved (3), MMC DAT4-7 (4), SD_VDD_OVERRIDE, EEPROM_nWP, VDAC_COMP, nRPIBOOT (not supported, see below), GPIO_VREF |
 
-## Open items (needed before this works in a CM4 carrier)
+## Power tree
 
-1. **Power tree.** A PMIC from +5 V (for example TI TPS65218D0, made for the AM335x) for VDD_CORE, VDD_MPU, VDDS_DDR
-   (1.35 V), VDD_1V8 and VDD_3V3 with the AM335x power-up sequence (SPRS717L section 6.1), VDDS_RTC, and enough 3.3 V /
-   1.8 V to also meet the CM4's 600 mA outputs on pins 84-90. GLOBAL_EN (pin 99) should become the PMIC enable.
-2. **Reset:** RUN_PG drives PWRONRSTn directly; it needs a 10 kOhm pull-up to 3.3 V and the PMIC power-good (open
-   drain) on the same net.
-   The CM4 pinout has no place for the other AM3354 control balls the previous handheld pin map brought out, so they
-   are open now and must be handled on this module: RTC_PWRONRSTn (B5) and EXT_WAKEUP (C5) have no internal pull
-   (SPRS717L Table 4-2) and need the PMIC's reset / a tie to ground; PMIC_POWER_EN (C6) goes to the PMIC; NMIn (B18)
-   and the JTAG balls (A11, A12, B10, B11, C11) are no longer reachable (add test pads if JTAG is wanted).
-3. **Boot straps:** SYSBOOT (LCD_DATA0-15) are high-impedance in reset; the old design put the straps on the handheld, a
-   CM4 carrier has none, so they must go on this module. nRPIBOOT could select USB boot through one of them.
-4. **Pull-ups** the CM4 has on the module: 1.8 kOhm on GPIO2/3 and on SDA0/SCL0, SD_PWR_ON (J18 is pulled low in reset).
-5. **PCB thickness:** this board is 1.0 mm (the 0.1 mm via holes need 1 mm or less); the CM4 is 1.2 mm +/-10 %
-   (3.1 item 2). The connectors mate on the bottom face, so the stack height is unchanged; the top is 0.2 mm lower.
-6. Bottom-side parts are 0402/0603 capacitors (at most 0.9 mm) in the 1.5 mm connector gap; check them against the
-   component-height limits drawn in Figure 4 and the carrier's keep-out.
+Sources: TI SLVSB64I (TPS65217 datasheet: Table 1 default rails and strobes, 8.3.1 sequencing, Table 30 SEQ5 delays,
+9.2.2.2 / Figure 61 the 5 V AC-input application without a battery), TI SLVU551I ("Powering the AM335x with the
+TPS65217x": "TPS65217D is identical to TPS65217C, except DCDC1 is set to 1.35 V to support DDR3L"), TI SPRS717L
+(AM335x datasheet: Table 5-10 maximum currents, section 6.1 / Figure 6-2 power-up sequence, Table 4-2 ball power
+domains), TI SLVSDF6 (TPS22918), SLVSD67 (TLV62569), Raspberry Pi CM4 datasheet section 5.1 (power-up order, 600 mA
+on the 3.3 V / 1.8 V outputs).
 
-The layer stack, the DDR block and its routing are unchanged from the previous release (`check` below).
+```
+VIN_5V (CM4 pins 77-87) --+-- U_LS TPS22918 (ON = GLOBAL_EN, 100k to +5 V; CT 1 nF: ~2.5 ms ramp) -- PMIC_AC
+                          |      U_PMIC TPS65217D: AC -> power path -> VSYS (no battery: BAT/BAT_SENSE joined, TS open)
+                          |        DCDC1 1.35 V -> VDDS_DDR (AM3354 VDDS_DDR + DDR3L VDD/VDDQ, VREF divider)
+                          |        DCDC2 1.10 V -> VDD_MPU       DCDC3 1.10 V -> VDD_CORE
+                          |        LDO1  1.80 V -> VDDS_RTC (+ PMIC VIO)
+                          |        LDO3  1.80 V -> VDD_1V8 (from VSYS)    LDO4 3.30 V -> VDD_3V3 (from VSYS)
+                          |        LDO2  3.30 V -> unused, 2.2 uF only
+                          +-- U_CM4_3V3 TLV62569 (EN = VDD_3V3) -> CM4_3V3 (pins 84, 86)
+                          +-- U_CM4_1V8 TLV62569 (EN = CM4_3V3 through 100k / 100 nF) -> CM4_1V8 (pins 88, 90)
+```
+
+| Rail | Source | Rating | Load (worst case) |
+|---|---|---|---|
+| VDD_CORE 1.10 V | DCDC3 | 1.2 A | 400 mA (SPRS717L Table 5-10, OPP100) |
+| VDD_MPU 1.10 V | DCDC2 | 1.2 A | 600 mA at 600 MHz (OPP100); 800 mA at 800 MHz needs 1.26 V, set by software over I2C0 |
+| VDDS_DDR 1.35 V | DCDC1 | 1.2 A | AM3354 250 mA + one MT41K512M16 (Micron IDD values; not summed here) |
+| VDDS_RTC 1.80 V | LDO1 | 100 mA | 5 mA + PMIC VIO |
+| VDD_1V8 | LDO3 | 400 mA | 175 mA: VDDS 50, SRAM LDOs 20, PLLs 40, OSC 5, VDDA_ADC 10, USB0/USB1 PHY 1.8 V 25 each |
+| VDD_3V3 | LDO4 | 400 mA | 430 mA if every entry of the table is at its maximum (VDDSHV1-6 350, USB0/USB1 PHY 3.3 V 40 each): over the LDO's 400 mA on paper; TI calls these worst-case estimates, and USB1 is unused here |
+| CM4_3V3 | TLV62569 | 2 A | carrier load, CM4 allows 600 mA on 84-90 together |
+| CM4_1V8 | TLV62569 | 2 A | (same 600 mA) |
+| VIN_5V | carrier | TPS22918 2 A; PMIC AC input limit 2.5 A (default) | about 1 A for the PMIC worst case (the LDOs take their output current from 5 V) + about 0.45 A for 600 mA of CM4 3.3 V |
+
+LDO3 / LDO4 run from VSYS (5 V) as in TI's Figure 60: at the table's worst-case currents they dissipate about 0.55 W
+and 0.73 W in the PMIC; real AM3354 I/O current is far below the table, but the PMIC temperature is not verified.
+The PMIC's three 2.2 uH inductors (LQM2HPN2R2MG0L) are rated 1.3 A, which leaves little margin over DCDCx at 1.2 A.
+
+**Sequence** (TPS65217D defaults, no software involved): LDO1 (strobe 15) first, then DCDC1 (strobe 1), 1 ms later
+LDO3 1.8 V (strobe 2), 5 ms later LDO2 (strobe 3), 1 ms later LDO4 3.3 V (strobe 4), 1 ms later DCDC2 and DCDC3 1.1 V
+(strobe 5); PGOOD rises 20 ms after the last rail is good (PGDLY) and LDO_PGOOD after LDO1. Against SPRS717L Figure 6-2
+(VDDS_RTC, RTC_PWRONRSTn, PMIC_POWER_EN, 1.8 V supplies, VDDS_DDR, 3.3 V, VDD_CORE/VDD_MPU, PWRONRSTn) the one
+difference is that VDDS_DDR (DCDC1) comes 1 ms before the 1.8 V supplies: that is the order TI programs into this
+part for the AM335x ZCZ with DDR3L (SLVU551) and the order on TI's own AM335x boards. VDDS (1.8 V) and VDDSHVx (3.3 V)
+come from one regulator each, as note G asks.
+For the CM4 order (section 5.1: +5 V, GLOBAL_EN, 3.3 V, 1.8 V at least 1 ms later, RUN_PG at least 10 ms after 1.8 V):
+CM4_3V3 starts with VDD_3V3 (strobe 4); CM4_1V8 waits for the 100 kOhm / 100 nF delay on its EN (about 1.3-4.5 ms over
+the TLV62569 EN threshold range 0.4-1.2 V); RUN_PG follows the PMIC's PGOOD, about 20 ms after strobe 5, so about 17 ms
+after CM4_1V8. Not met: the CM4's "nEXTRST at least 1 s after RUN_PG" (pin 100 is the AM3354 WARMRSTn, released by
+the processor itself after its reset, not held for 1 s).
+
+**Control lines (no floating inputs):** PMIC_POWER_EN (C6) -> PMIC PWR_EN; PMIC LDO_PGOOD -> RTC_PWRONRSTn (B5);
+PMIC nWAKEUP (open drain) -> EXT_WAKEUP (C5), 100 kOhm to VDDS_RTC; PMIC nINT (open drain) -> NMIn/EXTINTn (B18),
+10 kOhm to 3.3 V; PMIC PGOOD -> SN74LVC1G07 open-drain buffer (supplied from VDDS_RTC) -> RUN_PG / PWRONRSTn (B15,
+VDDSHV6), 10 kOhm to 3.3 V, so the carrier can still hold RUN_PG low; PMIC I2C on I2C0 (C16/C17, 4.7 kOhm to 3.3 V);
+GLOBAL_EN -> TPS22918 ON with 100 kOhm to +5 V. PB_IN and nRESET keep the PMIC's internal pull-ups; the WLED, MUX and
+NC pins are open as the datasheet allows. Wake-up comes from AC rising (5 V applied), so the module starts on its own.
+
+**Area:** the power tree fits the 55 x 40 mm board without touching the CM4 outline, the connector areas or the
+bottom-side height. Power parts are on the top side except two 10 uF 0603 VSYS capacitors (C_PMIC_IN2, C_PMIC_SYS2)
+and the 2.2 uF on LDO2, all at most 0.9 mm high like the existing bottom-side capacitors; the 16 SYSBOOT straps are
+0201 resistors on the bottom side by their balls. The PMIC cell sits east of the processor (x -36 to -23 mm), the two
+CM4 output bucks in the north-west corner over the memory, the PMIC-side pull-ups (RUN_PG, NMI, EXT_WAKEUP, ID_SD)
+next to the PMIC and the CM4-style pull-ups (GPIO2/3, SDA0/SCL0, SD_PWR_ON, ID_SC) in the north-east corner on top.
+
+## Boot and reset
+
+- **SYSBOOT[15:0] = 0100 0000 0001 0111b** (10 kOhm to 3.3 V or ground on each LCD_DATA ball, latched when PWRONRSTn
+  rises): [4:0] = 10111b, boot order MMC0, SPI0, UART0, USB0 (AM335x TRM Table 26-7); [15:14] = 01b, 24 MHz crystal;
+  [5] = 0, CLKOUT1 off; the rest 0. MMC0 is the CM4's SD interface, so the module boots from the carrier's SD card
+  (CM4Lite style). With no SD card it tries SPI0 (CM4 GPIO7-11), then the UART0 console (GPIO14/15), then USB0 (the
+  CM4 USB2 port) as an RNDIS device: removing the card is the way into USB boot.
+- **nRPIBOOT (pin 93): not supported**, left open. It selects the Raspberry Pi bootloader's USB mode; the AM3354 boot
+  order is fixed by the straps above.
+- **CM4 on-module pull-ups fitted:** GPIO2/3 and SDA0/SCL0 1.8 kOhm (to the module's 3.3 V, as GPIO_VREF is 3.3 V
+  here), SD_PWR_ON 10 kOhm, RUN_PG 10 kOhm, GLOBAL_EN 100 kOhm to +5 V. ID_SD/ID_SC 4.7 kOhm (shared with the PMIC).
+- **Not on this module:** the CM4 EEPROM, Ethernet, HDMI, CSI/DSI, PCIe and wireless (no AM3354 counterpart).
+
+## PCB thickness
+
+The board stays **1.0 mm**: it cannot be 1.2 mm with this via process. All 0.1 mm through holes (via-in-pad in both
+BGAs and the DDR block's own vias) are a JLCPCB option "only available for board thickness <= 1 mm; ENIG/OSP surface
+finish required" (JLCPCB PCB capabilities, minimum via hole size). At 1.2 mm the smallest via is 0.15 mm / 0.25 mm,
+which changes every via's hole-wall clearance in the 0.8 mm ball fields and the DDR block's vias, i.e. a re-route of
+the DDR block. The CM4 is 1.2 mm +/-10 % (datasheet 3.1 item 2): the connectors mate on the bottom face, so the
+stack height to the carrier is the same and the top surface is 0.2 mm lower; a carrier that clamps the module edge or
+relies on a 1.2 mm thickness (none known) would see the difference.
+
+## Open items
+
+1. Nothing is built or powered: the PMIC temperature at full LDO load, the inductor margin, and the DCDC loop layout
+   (compact cells, inputs on a VSYS island on L3) need a first board.
+2. VDD_MPU boots at 1.1 V (OPP100). Running the AM3354BZCZD80 at 800 MHz needs software to set DCDC2 to 1.26 V over
+   I2C0 (PMIC address 0x24) first.
+3. VDD_3V3 on LDO4 (400 mA) is below the sum of SPRS717L's worst-case I/O currents (430 mA); the AM335x power
+   estimation sheet for the real I/O load is not done. If it is short, VDD_3V3 can move to a TLV62569 like CM4_3V3.
+4. nEXTRST 1 s timing (above) and nRPIBOOT are not provided.
+5. The JTAG balls (A11, A12, B10, B11, C11) are not reachable from the connector (add test pads if JTAG is wanted).
+6. Bottom-side parts are 0402/0603 capacitors and 0201/0402 resistors (at most 0.9 mm) in the 1.5 mm connector gap;
+   check them against the component-height limits drawn in the CM4 datasheet Figure 4 and the carrier's keep-out.
+
+The layer stack, the DDR block and its routing are unchanged from the previous release (`check` below). The PMIC
+control nets (PMIC_POWER_EN, RTC_PWRONRST_N, EXT_WAKEUP, NMI_N, I2C0, RUN_PG, GLOBAL_EN, VDDS_RTC), the pull-up
+lines and the SYSBOOT straps that cannot leave the ball field on the outer layers run as 0.15 mm inner-layer traces,
+east of the processor in the layer-5 ground (cut by them there; layer 2 stays a solid ground under the DDR block).
 
 | Layer | Use |
 |---|---|
 | L1 top | DDR + connector signals, both BGAs, crystal |
 | L2 | ground |
-| L3 | VDDS_DDR (west, the processor's north and south rows and its core-ball interior, with the DDR_VREF link embedded), 3V3 (the processor's middle rows and the east edge) |
-| L4 | DDR signals between the two chips (stripline between the VDDS_DDR plane on L3 and the ground on L5; no plane fill beside them), DDR_VREF as a trace, VDD_CORE, VDD_MPU and part of 1V8 around that channel |
-| L5 | ground |
+| L3 | VDDS_DDR (west, the processor's north and south rows and its core-ball interior, with the DDR_VREF link embedded; north of the processor it reaches the PMIC's DCDC1 capacitor), 3V3 (the processor's middle rows and the east edge), VSYS under the PMIC, CM4_3V3 / CM4_1V8 in the north-west corner |
+| L4 | DDR signals between the two chips (stripline between the VDDS_DDR plane on L3 and the ground on L5; no plane fill beside them), DDR_VREF as a trace, VDD_CORE, VDD_MPU (with a strip from the PMIC's DCDC2 capacitor) and 1V8 (south and the east edge) around that channel, VIN_5V along the north edge |
+| L5 | ground; east of the processor also the PMIC control and pull-up traces |
 | L6 bottom | DDR + connector signals, decoupling, connectors |
 
 Through vias only, no blind or buried vias: 0.1 mm holes in 0.3 mm pads, via-in-pad throughout. The 0.1 mm hole keeps every hole wall at least 0.2 mm from other copper on the outer layers and 0.225 mm on the planes (JLCPCB: 0.2 mm); it needs a board of 1 mm or less with ENIG.

@@ -3,6 +3,7 @@
 // Frame: the DDR block's coordinates (mm).
 import { Board, disc, seg, rect, gap, type Item, type Layer, type Pt } from "./geom"
 import { df40HeaderPads } from "./imports/DF40C_100DP_0_4V_51_"
+import { POWER_FP, POWER_INFO } from "./imports/power-parts"
 const DDR = process.env.DDR ?? import.meta.dir + "/ddr/ddr-cpu-ram.routed.json"
 const srj = await Bun.file(DDR).json(), names: Record<string, string> = await Bun.file(import.meta.dir + "/ddr/net-names.json").json()
 const powerBalls: { chip: string; ball: string; net: string; x: number; y: number }[] = await Bun.file(import.meta.dir + "/power-balls.json").json()
@@ -38,12 +39,21 @@ Object.assign(ballNet, {
   "U1.C10": "CAP_VBB_MPU", "U1.D9": "CAP_VDD_SRAM_CORE", "U1.D11": "CAP_VDD_SRAM_MPU",
   "U1.V10": "OSC0_IN", "U1.U11": "OSC0_OUT", "U1.J4": "DDR_VREF", "U1.J3": "DDR_VTP",
   "U_DDR.H1": "DDR_VREF", "U_DDR.M8": "DDR_VREF", "U_DDR.L8": "DDR_ZQ",
+  // PMIC interface (TPS65217 datasheet Figure 60, SLVU551 Figure 5)
+  "U1.C6": "PMIC_POWER_EN", "U1.B5": "RTC_PWRONRST_N", "U1.C5": "EXT_WAKEUP", "U1.B18": "NMI_N",
 })
+// SYSBOOT[15:0] on LCD_DATA[15:0] (ZCZ balls, SPRS717L Table 4-2), latched at the rising edge of PWRONRSTn (AM335x TRM
+// Table 26-7): [4:0] = 10111b boot order MMC0 (the carrier's SD card), SPI0, UART0, USB0; [5] = 0 CLKOUT1 off;
+// [13:12] = 00b as required; [15:14] = 01b 24 MHz crystal; the rest 0. 10 kOhm to VDD_3V3 or GND on every one.
+export const SYSBOOT_BALLS = ["R1", "R2", "R3", "R4", "T1", "T2", "T3", "T4", "U1", "U2", "U3", "U4", "V2", "V3", "V4", "T5"], SYSBOOT_VALUE = 0b0100000000010111
+SYSBOOT_BALLS.forEach((b, i) => { ballNet["U1." + b] = `SYSBOOT${i}` })
 // signals that cross to the CM4 carrier
 // signals that reach the CM4 connectors (VIN_5V: the USB0_VBUS comparator input on the 5 V input pins)
 const signals: { name: string; ball: string }[] = cm4map.signals
 for (const s of signals) { if (ballNet["U1." + s.ball]) throw Error(`ball ${s.ball} used twice: ${s.name} / ${ballNet["U1." + s.ball]}`); ballNet["U1." + s.ball] = s.name }
 const PLANE = new Set(["GND", "VDDS_DDR", "VDD_CORE", "VDD_MPU", "VDD_3V3", "VDD_1V8", "VDDS_RTC", "DDR_VREF"])
+// connector pins reached through an inner layer: a via in the pad as for the plane nets (planes.ts gives them copper)
+const PINVIA = new Set(["VIN_5V", "CM4_3V3", "CM4_1V8", "GLOBAL_EN"])
 
 // copper on layer 4 (DDR sections moved there, later the routed layer-4 signals): no new via through it
 const innerSegs: Item[] = [], ddrInner: { net: string; a: Pt; b: Pt }[] = []
@@ -74,6 +84,7 @@ const FP: Record<string, { pads: { pin: string; x: number; y: number; w: number;
 }
 // Hirose DF40C-100DP-0.4V(51) header in CM4 numbering (imports/DF40C_100DP_0_4V_51_.tsx), body 21.52 x 3.37 mm over the lands
 FP.DF40 = { pads: df40HeaderPads, body: [21.6, 3.4] }
+Object.assign(FP, POWER_FP)
 export const PARTS: Record<string, { fp: string; comp: string; file: string }> = {
   C100N_0201: { fp: "C0201", comp: "TMK063ABJ104KP_F", file: "../am3354/imports/TMK063ABJ104KP_F" },
   C100N_0402: { fp: "C0402", comp: "CL05B104KO5NNNC", file: "../imports/CL05B104KO5NNNC" },
@@ -86,6 +97,8 @@ export const PARTS: Record<string, { fp: string; comp: string; file: string }> =
   XTAL_24M: { fp: "XTAL3225", comp: "TXM24M0004322DBCDO00T", file: "./imports/TXM24M0004322DBCDO00T" },
   DF40_100: { fp: "DF40", comp: "DF40C_100DP_0_4V_51_", file: "./imports/DF40C_100DP_0_4V_51_" }, // CM4 module-side header (LCSC C531031), Hirose land pattern
 }
+// power tree parts (imports/power-parts.tsx): ICs and the inductor with their own land patterns, passives on the ones above
+for (const [k, [, , , land]] of Object.entries(POWER_INFO)) PARTS[k] = { fp: land ?? k, comp: k, file: "./imports/power-parts" }
 /** world pads of a part (bottom side parts are mirrored, as tscircuit renders them) */
 export const padsOf = (p: { part: string; x: number; y: number; rot: number; layer: Layer }) => { const f = FP[PARTS[p.part].fp], c = Math.cos(p.rot * Math.PI / 180), s = Math.sin(p.rot * Math.PI / 180), m = p.layer === "bottom" ? -1 : 1
   return f.pads.map((q) => ({ pin: q.pin, x: p.x + m * q.x * c - q.y * s, y: p.y + m * q.x * s + q.y * c, shape: rect(p.x + m * q.x * c - q.y * s, p.y + m * q.x * s + q.y * c, q.w, q.h, p.rot) })) }
@@ -95,7 +108,8 @@ const CLR = (it: Item) => it.kind === "ddr" || it.kind === "ddrvia" || it.kind =
 function partBlocked(p: Omit<Part, "name">, bodyGap = 0.1): string | null {
   const body = bodyOf(p); for (const q of body.pts) if (q.x < EDGE.x0 + 0.4 || q.x > EDGE.x1 - 0.4 || q.y < EDGE.y0 + 0.4 || q.y > EDGE.y1 - 0.4) return "edge"
   for (const o of bodies) if (o.layer === p.layer && gap(body, o.s) < (o.ref === "U1" || o.ref === "U_DDR" ? 0.9 : bodyGap)) return "body " + o.ref // JLCPCB: 1 mm from a BGA on the same side
-  for (const q of padsOf(p)) { const h = B.hits(q.shape, [p.layer], p.nets[q.pin] ?? "?", CLR); if (h.length) return `pad ${q.pin} vs ${h[0].net} ${h[0].kind}` }
+  for (const q of padsOf(p)) { const h = B.hits(q.shape, [p.layer], p.nets[q.pin] ?? "?", CLR); if (h.length) return `pad ${q.pin} vs ${h[0].net} ${h[0].kind}`
+    for (const o of B.near(q.shape, 0.2) as any[]) if (o.kind === "pad" && o.layers.includes(p.layer) && gap(q.shape, o) < 0.18) return `pad ${q.pin} spacing ${o.ref}` } // JLCPCB assembly: 0.18 mm between the pads of two parts, same net or not
   return null }
 function commitPart(p: Part) { parts.push(p); bodies.push({ layer: p.layer, s: bodyOf(p), ref: p.name }); for (const q of padsOf(p)) B.add({ ...q.shape, layers: [p.layer], net: p.nets[q.pin] ?? "NC:" + p.name + "." + q.pin, kind: "pad", ref: p.name + "." + q.pin }); return p }
 const viaBlocked = (x: number, y: number, net: string, d = 0.3) => { if (innerSegs.some((s) => s.net !== net && gap(disc(x, y, d / 2), s) < 0.13)) return "inner trace"; if (B.near(disc(x, y, 0.45), 0).some((it) => it.layers.length === 2 && it.net === net && Math.hypot(it.pts[0].x - x, it.pts[0].y - y) > 0.02 && Math.hypot(it.pts[0].x - x, it.pts[0].y - y) < 0.45)) return "own via too close"; if (x < EDGE.x0 + 0.45 || x > EDGE.x1 - 0.45 || y < EDGE.y0 + 0.45 || y > EDGE.y1 - 0.45) return "edge"; const h = B.hits(disc(x, y, d / 2), BOTH, net, CLR); return h.length ? `${h[0].net} ${h[0].kind}` : null }
@@ -120,7 +134,7 @@ for (const p of pins) p.role = cm4Role(p.conn, p.pin)
 // re-label connector pads with their fixed nets and drop a via into each plane-net pad (staggered along the 0.66 mm pad)
 for (const p of pins) { if (p.role === "SIG") continue
   const it = B.items.find((i) => i.ref === `${p.conn}.${p.pin}`)!; it.net = p.role
-  if (!PLANE.has(p.role)) continue
+  if (!PLANE.has(p.role) && !PINVIA.has(p.role)) continue
   const dy = (p.col % 2 ? 0.18 : -0.18) * (p.row === "inner" ? 1 : -1)
   addVia({ name: `V_${p.conn}_${p.pin}`, x: p.x, y: r3(p.y + dy), net: p.role, d: 0.3, hole: 0.1 }) }
 // the six +5 V input pins (J1 77-87, one run of the odd row) joined along the row on the bottom side: one straight
@@ -255,6 +269,168 @@ for (const s of signals) if (innerBall(s.ball)) { const v = ballVia("U1." + s.ba
   tr("OSC0_OUT", [U1("U11"), { x: -43.2, y: 8.75 }, { x: -43.2, y: 7.95 }, { x: -42.85, y: 7.6 }, { x: -41.75, y: 7.6 }, { x: co.pin2.x, y: 7.25 }, { x: co.pin2.x, y: co.pin2.y }], 0.15, "U1.U11", "C_OSC0_OUT.pin2")
   tr("OSC0_OUT", [{ x: co.pin2.x, y: co.pin2.y }, { x: yp.pin1.x + 0.3, y: co.pin2.y }], 0.3, "C_OSC0_OUT.pin2", "Y_OSC0.pin1") }
 
+// ---------- power tree (top side, east of the processor and in the north-west corner) ----------
+// +5 V (VIN_5V, CM4 pins 77-87) -> TPS22918 load switch (ON = GLOBAL_EN) -> TPS65217D PMIC: DCDC1 1.35 V VDDS_DDR,
+// DCDC2 1.1 V VDD_MPU, DCDC3 1.1 V VDD_CORE, LDO1 1.8 V VDDS_RTC (+ VIO), LS1/LDO3 1.8 V VDD_1V8, LS2/LDO4 3.3 V VDD_3V3,
+// LDO2 unused; 5 V without a battery as TPS65217 datasheet 9.2.2.2 case 2 / Figure 61 (AC and USB on the 5 V input,
+// BAT + BAT_SENSE tied and floating, TS floating). Wiring to the AM335x per datasheet Figure 60 / SLVU551 Figure 5.
+// The CM4 3.3 V / 1.8 V outputs (pins 84/86, 88/90) have their own TLV62569 bucks from +5 V.
+// Every local connection is a short top-layer trace from pad to pad; rails reach the inner layers through the vias named
+// V_SRC_<net> (planes.ts: feed-width check from these), GND through a via in each ground pad.
+const POWER: string[] = [] // names of the power-tree parts
+{ const snap = () => ({ it: B.items.length, pa: paths.length, vi: vias.length, pr: parts.length, bo: bodies.length })
+  const rollback = (s: ReturnType<typeof snap>) => { for (let i = s.it; i < B.items.length; i++) B.items[i].layers = []; paths.length = s.pa; vias.length = s.vi; parts.length = s.pr; bodies.length = s.bo }
+  const padAt = (ref: string) => { const i = ref.lastIndexOf("."), p = parts.find((q) => q.name === ref.slice(0, i)); if (!p) throw Error("no part " + ref); const q = padsOf(p).find((q) => q.pin === ref.slice(i + 1)); if (!q) throw Error("no pad " + ref); return { ...q, layer: p.layer } }
+  const viaRef = (name: string) => vias.find((v) => v.name === name)
+  /** top-layer trace from a pad to a pad (or to a via of this net, "via:<name>") */
+  const link = (net: string, from: string, to: string, w = 0.25): boolean => { const a = padAt(from), v = to.startsWith("via:") ? viaRef(to.slice(4)) : null, b = v ? null : padAt(to)
+    const goal = v ? (x: number, y: number) => Math.hypot(x - v.x, y - v.y) < 0.06 : (x: number, y: number) => gap(disc(x, y, 0.001), b!.shape) < -0.06
+    const d = Math.hypot((v ?? b!).x - a.x, (v ?? b!).y - a.y)
+    return !!maze(net, { x: a.x, y: a.y, layer: a.layer }, (x, y, l) => l === a.layer && goal(x, y), w, { layers: [a.layer], win: Math.min(9, d + 3), from, to, quiet: true, clr: 0.1 }) }
+  const must = (ok: boolean, what: string) => { if (!ok) report.push(`!! power: ${what}`); return ok }
+  const link0 = link; const linkSafe = (net: string, from: string, to: string, w?: number) => { try { return link0(net, from, to, w) } catch (e) { report.push(`!! power: ${from} -> ${to}: ${(e as Error).message}`); return false } }
+  type PL = { part: string; at: Pt; nets: Record<string, string>; links?: [string, string, number?][]; vias?: [string, string?][]; R?: number; layer?: Layer; rots?: number[]; viaOk?: Record<string, (x: number, y: number) => boolean>; gapBody?: number }
+  /** a part as close as it fits to `at`, scored by the length of its links; its links routed and its vias set, or the next site */
+  function place(name: string, o: PL): Part | null { const layer = o.layer ?? "top", R = o.R ?? 3.5, cands: { p: Part; cost: number }[] = []
+    const lost = (o.links ?? []).map(([, to]) => to).filter((to) => to.startsWith("via:") ? !viaRef(to.slice(4)) : !parts.some((q) => q.name === to.slice(0, to.lastIndexOf("."))))
+    if (lost.length) { report.push(`!! power: ${name} not placed: ${lost.join(" ")} missing`); return null }
+    const why: Record<string, number> = {}
+    for (let dx = -R; dx <= R + 1e-9; dx += 0.1) for (let dy = -R; dy <= R + 1e-9; dy += 0.1) for (const rot of o.rots ?? [0, 90, 180, 270]) {
+      const p: Part = { name, part: o.part, x: r3(o.at.x + dx), y: r3(o.at.y + dy), rot, layer, nets: o.nets }, pads = padsOf(p); let cost = 0.3 * Math.hypot(dx, dy)
+      for (const [pin, to] of o.links ?? []) { const a = pads.find((q) => q.pin === pin)!, b = to.startsWith("via:") ? viaRef(to.slice(4))! : padAt(to); cost += Math.hypot(a.x - b.x, a.y - b.y) }
+      cands.push({ p, cost }) }
+    cands.sort((a, b) => a.cost - b.cost); let tries = 0
+    for (const { p } of cands) { const pb = partBlocked(p, o.gapBody ?? 0.12) ?? (escapeZone(p.x, p.y) ? "escape" : null); if (pb) { const k = pb.split(" ").slice(0, 2).join(" "); why[k] = (why[k] ?? 0) + 1; continue }
+      const pads = padsOf(p); let bad = false
+      for (const [pin] of o.vias ?? []) { const q = pads.find((q) => q.pin === pin)!; const vb = viaBlocked(q.x, q.y, p.nets[pin]) ?? (escapeZone(q.x, q.y) ? "escape" : null) ?? (o.viaOk?.[pin] && !o.viaOk[pin](q.x, q.y) ? "region" : null); if (vb) { why["via " + pin + " " + vb.split(" ")[0]] = (why["via " + pin + " " + vb.split(" ")[0]] ?? 0) + 1; bad = true } }
+      if (bad) continue
+      if (++tries > 60) break
+      const s = snap(); commitPart(p)
+      for (const [pin, nm] of o.vias ?? []) { const q = pads.find((q) => q.pin === pin)!; addVia({ name: nm ?? `V_${name}_${pin}`, x: r3(q.x), y: r3(q.y), net: p.nets[pin], d: 0.3, hole: 0.1 }) }
+      if ((o.links ?? []).every(([pin, to, w]) => { const r = link(p.nets[pin], `${name}.${pin}`, to, w ?? 0.25); if (!r && process.env.DBGP === name) console.error(`  ${name} at (${p.x}, ${p.y}) r${p.rot}: link ${pin} -> ${to} failed`); return r })) { POWER.push(name); return p }
+      rollback(s) }
+    report.push(`!! power: ${name} (${o.part}) not placed near (${o.at.x}, ${o.at.y}); ${tries} sites tried for links, rejected: ${JSON.stringify(Object.entries(why).sort((a, b) => b[1] - a[1]).slice(0, 5))}`); return null }
+  /** a via of the pad's net near the pad (outside every part body), joined to it on top */
+  function stub(net: string, pad: string, name: string, ok?: (x: number, y: number) => boolean, R = 2.2, w = 0.2): boolean { if (!parts.some((q) => q.name === pad.split(".")[0])) return false; const a = padAt(pad), cs: Pt[] = []
+    for (let dx = -R; dx <= R + 1e-9; dx += 0.05) for (let dy = -R; dy <= R + 1e-9; dy += 0.05) { const d = Math.hypot(dx, dy); if (d < 0.45 || d > R) continue; cs.push({ x: r3(a.x + dx), y: r3(a.y + dy) }) }
+    cs.sort((p, q) => Math.hypot(p.x - a.x, p.y - a.y) - Math.hypot(q.x - a.x, q.y - a.y)); let tries = 0
+    for (const c of cs) { if (viaBlocked(c.x, c.y, net) || underPart(c.x, c.y, 0.17) || escapeZone(c.x, c.y) || (ok && !ok(c.x, c.y))) continue
+      if (++tries > 40) break
+      const s = snap(); addVia({ name, x: c.x, y: c.y, net, d: 0.3, hole: 0.1 }); if (link(net, pad, "via:" + name, w)) return true; rollback(s) }
+    report.push(`!! power: no via for ${pad} (${net})`); return false }
+  const G = "GND"
+  // regions of the inner layers (planes.ts has the same): a feed via has to land in its rail's copper
+  const inVsys3 = (x: number, y: number) => x > -33.3 && x < -24.9 && y > 13.1 && y < 23.2 // layer 3 island under the PMIC
+  const inDdr3 = (x: number, y: number) => y > 19.6 && x < -33.9 && x > -36.3 // layer 3, VDDS_DDR north band
+  const inMpu4 = (x: number, y: number) => x > -36.3 && x < -33.4 && y > 10.2 && y < 21.2 // layer 4, VDD_MPU strip west of the PMIC
+  const in1v8_4 = (x: number, y: number) => x > -26.3 && y < 22.1 // layer 4, VDD_1V8 east column
+  const in3v3_3 = (x: number, y: number) => x > -24.6 || y < 12.8 // layer 3, VDD_3V3 outside the VSYS island
+  const inCore4 = (x: number, y: number) => x < -26.9 && x > -33.6 && y > 9.4 && y < 14.0 // layer 4, VDD_CORE south of the PMIC
+  const inVin4 = (x: number, y: number) => (x > -33.3 && y > 24.4) || y > 33.4 || (x < -63.2 && y > 23.9) // layer 4, VIN_5V
+  // TPS65217D at (-28.6, 18.0), turned 270 degrees: DCDC1/DCDC2 face the processor (west), DCDC3 south, LDO3/LDO4 east, inputs north
+  const PM = commitPart({ name: "U_PMIC", part: "PMIC_TPS65217D", x: -28.6, y: 18.0, rot: 270, layer: "top", nets: {
+    pin1: "PMIC_LDO2", pin2: "VSYS", pin3: "VDDS_RTC", pin4: "PMIC_BAT", pin5: "PMIC_BAT", pin6: "PMIC_BAT", pin7: "VSYS", pin8: "VSYS", pin9: "PMIC_POWER_EN", pin10: "PMIC_AC", pin12: "PMIC_AC",
+    pin13: "EXT_WAKEUP", pin18: "VDDS_RTC", pin19: "VDDS_DDR", pin20: "PMIC_SW1", pin21: "VSYS", pin22: "VSYS", pin23: "PMIC_SW2", pin24: "VDD_MPU",
+    pin26: "PMIC_PGOOD", pin27: "ID_SD", pin28: "ID_SC", pin29: "VDD_CORE", pin30: G, pin31: "PMIC_SW3", pin32: "VSYS",
+    pin39: "VSYS", pin40: "VDD_1V8", pin41: G, pin42: "VSYS", pin43: "VDD_3V3", pin45: "NMI_N", pin46: "RTC_PWRONRST_N", pin47: "PMIC_BYPASS", pin48: "PMIC_INTLDO", pin49: G } })
+  POWER.push("U_PMIC")
+  for (const dx of [-1.1, 0, 1.1]) for (const dy of [-1.2, 0, 1.2]) addVia({ name: `V_PMIC_EP_${vias.length}`, x: r3(PM.x + dx), y: r3(PM.y + dy), net: G, d: 0.3, hole: 0.1 }) // thermal pad
+  const P = (n: number) => `U_PMIC.pin${n}`
+  must(linkSafe("PMIC_BAT", P(4), P(5), 0.2) && linkSafe("PMIC_BAT", P(5), P(6), 0.2), "BAT/BAT_SENSE tie")
+  must(linkSafe("VSYS", P(7), P(8), 0.2), "SYS pins")
+  must(linkSafe(G, P(30), P(49), 0.2) && linkSafe(G, P(41), P(49), 0.2), "PGND/AGND to the thermal pad")
+  B.add({ ...rect(PM.x, PM.y, 4.8, 4.8), layers: ["top"], net: "KEEPOUT", kind: "keepout", ref: "U_PMIC.keepout" }) // no trace between the pad ring and the thermal pad
+  // vias next to the pins that leave the block on an inner layer, before the capacitors take the room:
+  // LS1_IN / LS2_IN to the VSYS island, the control lines to the processor (PWR_EN, LDO_PGOOD, nWAKEUP, nINT, I2C0), VIO on LDO1
+  must(stub("VSYS", P(39), "V_PMIC_LS1IN", inVsys3), "LS1_IN"); must(stub("VSYS", P(42), "V_PMIC_LS2IN", inVsys3), "LS2_IN")
+  must(stub("PMIC_POWER_EN", P(9), "V_PMIC_PWREN", (x, y) => y > 24.0, 3.5), "PWR_EN"); must(stub("RTC_PWRONRST_N", P(46), "V_PMIC_LDOPG"), "LDO_PGOOD")
+  must(stub("EXT_WAKEUP", P(13), "V_PMIC_WAKE"), "nWAKEUP"); must(stub("NMI_N", P(45), "V_PMIC_INT"), "nINT")
+  // DCDC1 / DCDC3 output sense on the rail's inner-layer copper next to the pin (the switch-node traces leave no room for a top-layer line)
+  must(stub("ID_SD", P(27), "V_PMIC_SDA"), "SDA"); must(stub("ID_SC", P(28), "V_PMIC_SCL"), "SCL")
+  must(stub("VDDS_RTC", P(18), "V_PMIC_VIO", (x, y) => y > 18.95 && x < -31.95, 2.5, 0.15), "VIO")
+  must(stub("VDDS_DDR", P(19), "V_PMIC_FB1", (x, y) => y > 18.3), "DCDC1 sense"); must(stub("VDD_CORE", P(29), "V_PMIC_FB3", (x, y) => x < -29.3 && y > 13.9), "DCDC3 sense")
+  // DCDC1 / DCDC2 (west, 4.3 mm between the PMIC pads and the BGA keep-out): one 10 uF across VIN_DCDC1 + VIN_DCDC2 with a
+  // second one under it on the bottom side on the same vias, L1 north-west, L2 south-west, each output capacitor beyond
+  // its inductor (VDDS_DDR via into the layer-3 north band, VDD_MPU via into the layer-4 MPU strip), sense lines to them
+  const fixed = (name: string, part: string, x: number, y: number, rot: number, nets: Record<string, string>, links: [string, string, number][] = [], vs: [string, string?][] = [], layer: Layer = "top") => {
+    const p: Part = { name, part, x, y, rot, layer, nets }, why = partBlocked(p, 0.12); if (why) report.push(`!! power: ${name} at (${x}, ${y}): ${why}`)
+    commitPart(p); POWER.push(name); const pads = padsOf(p)
+    for (const [pin, nm] of vs) { const q = pads.find((q) => q.pin === pin)!, vb = viaBlocked(q.x, q.y, nets[pin]); if (vb && !viaAt(r3(q.x), r3(q.y), nets[pin])) report.push(`!! power: via ${name}.${pin}: ${vb}`); addVia({ name: nm ?? `V_${name}_${pin}`, x: r3(q.x), y: r3(q.y), net: nets[pin], d: 0.3, hole: 0.1 }) }
+    for (const [pin, to, w] of links) must(linkSafe(nets[pin], `${name}.${pin}`, to, w), `${name}.${pin} -> ${to}`)
+    return p }
+  fixed("C_PMIC_IN1", "C10U_0603", -33.3, 16.8, 180, { pin1: "VSYS", pin2: G }, [["pin1", P(21), 0.2], ["pin1", P(22), 0.2]], [["pin1"], ["pin2"]])
+  fixed("C_PMIC_IN2", "C10U_0603", -33.3, 16.8, 0, { pin1: "VSYS", pin2: G }, [], [["pin1"], ["pin2"]], "bottom")
+  fixed("L_PMIC1", "L2U2_1008", -34.5, 20.0, 90, { pin1: "PMIC_SW1", pin2: "VDDS_DDR" }, [["pin1", P(20), 0.25]])
+  fixed("C_PMIC_OUT1", "C10U_0603", -34.5, 23.45, 90, { pin1: "VDDS_DDR", pin2: G }, [["pin1", "L_PMIC1.pin2", 0.5]], [["pin1", "V_SRC_VDDS_DDR"], ["pin2"]])
+  fixed("L_PMIC2", "L2U2_1008", -34.5, 13.6, 270, { pin1: "PMIC_SW2", pin2: "VDD_MPU" }, [["pin1", P(23), 0.25]])
+  fixed("C_PMIC_OUT2", "C10U_0603", -34.5, 10.0, 270, { pin1: "VDD_MPU", pin2: G }, [["pin1", "L_PMIC2.pin2", 0.5]], [["pin1", "V_SRC_VDD_MPU"], ["pin2"]])
+  must(linkSafe("VDD_MPU", P(24), "C_PMIC_OUT2.pin1", 0.15), "DCDC2 sense")
+  // DCDC3 (south)
+  fixed("C_PMIC_IN3", "C10U_0603", -26.3, 13.4, 270, { pin1: "VSYS", pin2: G }, [["pin1", P(32), 0.2]], [["pin1"], ["pin2"]])
+  place("L_PMIC3", { part: "L2U2_1008", at: { x: -28.2, y: 11.4 }, nets: { pin1: "PMIC_SW3", pin2: "VDD_CORE" }, links: [["pin1", P(31), 0.2]] })
+  place("C_PMIC_OUT3", { part: "C10U_0603", at: { x: -29.4, y: 9.4 }, nets: { pin1: "VDD_CORE", pin2: G }, links: [["pin1", "L_PMIC3.pin2", 0.5]], vias: [["pin1", "V_SRC_VDD_CORE"], ["pin2"]], viaOk: { pin1: inCore4 } })
+  // inputs (north): SYS 2 x 10 uF (Figure 61: 22 uF), VINLDO 10 uF, AC/USB 2 x 10 uF, LDO1 / LDO2 2.2 uF
+  fixed("C_PMIC_AC1", "C10U_0603", -30.6, 22.6, 90, { pin1: "PMIC_AC", pin2: G }, [["pin1", P(12), 0.2], ["pin1", P(10), 0.2]], [["pin2"]])
+  fixed("C_PMIC_SYS1", "C10U_0603", -28.95, 22.6, 90, { pin1: "VSYS", pin2: G }, [["pin1", P(7), 0.2], ["pin1", P(8), 0.2]], [["pin1"], ["pin2"]])
+  fixed("C_PMIC_SYS2", "C10U_0603", -28.95, 22.6, 270, { pin1: "VSYS", pin2: G }, [], [["pin1"], ["pin2"]], "bottom")
+  fixed("C_PMIC_LDO1", "C2U2_0402", -27.2, 22.1, 90, { pin1: "VDDS_RTC", pin2: G }, [["pin1", P(3), 0.2]], [["pin2"]])
+  must(stub("VDDS_RTC", P(3), "V_PMIC_LDO1", (x, y) => y < 23.8, 2.5, 0.15), "LDO1 via") // LDO1 out (pin 3) to VIO (pin 18) and the processor: through the inner layers
+  fixed("C_PMIC_LDOIN", "C10U_0603", -26.0, 23.0, 90, { pin1: "VSYS", pin2: G }, [["pin1", P(2), 0.2]], [["pin1"], ["pin2"]])
+  // load switch: +5 V in, GLOBAL_EN on ON (100 k to +5 V as on the CM4), CT 1 nF (about 2 ms rise, TPS22918 table 6.6), QOD on VOUT
+  place("U_LS", { part: "LS_TPS22918", at: { x: -29.6, y: 26.6 }, nets: { pin1: "VIN_5V", pin2: G, pin3: "GLOBAL_EN", pin4: "PMIC_LSCT", pin5: "PMIC_AC", pin6: "PMIC_AC" }, links: [["pin6", "C_PMIC_AC1.pin1", 0.5]], vias: [["pin1", "V_SRC_VIN_5V"], ["pin2"], ["pin3"]], viaOk: { pin1: inVin4 } })
+  must(linkSafe("PMIC_AC", "U_LS.pin5", "U_LS.pin6", 0.25), "TPS22918 QOD to VOUT")
+  place("C_PMIC_AC2", { part: "C10U_0603", at: { x: -31.6, y: 24.6 }, nets: { pin1: "PMIC_AC", pin2: G }, links: [["pin1", "C_PMIC_AC1.pin1", 0.4]], vias: [["pin2"]] })
+  place("C_LS_IN", { part: "C10U_0603", at: { x: -27.0, y: 27.6 }, nets: { pin1: "VIN_5V", pin2: G }, links: [["pin1", "U_LS.pin1", 0.4]], vias: [["pin1"], ["pin2"]], viaOk: { pin1: inVin4 } })
+  place("C_LS_CT", { part: "C1N_0402", at: { x: -31.0, y: 27.6 }, nets: { pin1: "PMIC_LSCT", pin2: G }, links: [["pin1", "U_LS.pin4", 0.2]], vias: [["pin2"]] })
+  place("R_GLOBAL_EN", { part: "R100K_0402", at: { x: -31.0, y: 28.6 }, R: 5, nets: { pin1: "GLOBAL_EN", pin2: "VIN_5V" }, links: [["pin1", "U_LS.pin3", 0.2]], vias: [["pin2"]], viaOk: { pin2: inVin4 } })
+  // LDO3 / LDO4 outputs (east), bias capacitors
+  fixed("C_PMIC_LS1", "C10U_0603", -24.0, 16.0, 270, { pin1: "VDD_1V8", pin2: G }, [["pin1", P(40), 0.25]], [["pin1", "V_SRC_VDD_1V8"], ["pin2"]])
+  fixed("C_PMIC_LS2", "C10U_0603", -24.0, 18.9, 90, { pin1: "VDD_3V3", pin2: G }, [["pin1", P(43), 0.25]], [["pin1", "V_SRC_VDD_3V3"], ["pin2"]])
+  fixed("C_PMIC_BYP", "C10U_0603", -24.0, 21.5, 90, { pin1: "PMIC_BYPASS", pin2: G }, [["pin1", P(47), 0.2]], [["pin2"]])
+  place("C_PMIC_INT", { part: "C100N_0402", at: { x: -25.0, y: 22.2 }, R: 5, nets: { pin1: "PMIC_INTLDO", pin2: G }, links: [["pin1", P(48), 0.2]], vias: [["pin2"]] })
+  must(stub("PMIC_LDO2", P(1), "V_PMIC_LDO2", undefined, 3.0), "LDO2 via") && place("C_PMIC_LDO2", { part: "C2U2_0402", at: viaRef("V_PMIC_LDO2")!, R: 3, layer: "bottom", nets: { pin1: "PMIC_LDO2", pin2: G }, links: [["pin1", "via:V_PMIC_LDO2", 0.2]], vias: [["pin2"]] })
+  // PGOOD -> open-drain buffer (VCC = LDO1 1.8 V, up first) -> RUN_PG = PWRONRSTn, 10 k to VDD_3V3 at the ball
+  place("U_RUNPG", { part: "BUF_LVC1G07", at: { x: -32.8, y: 11.0 }, R: 5, nets: { pin2: "PMIC_PGOOD", pin3: G, pin4: "RUN_PG", pin5: "VDDS_RTC" }, links: [["pin2", P(26), 0.2]], vias: [["pin3"], ["pin4"], ["pin5"]] })
+  place("C_RUNPG", { part: "C100N_0402", at: { x: -33.0, y: 9.0 }, R: 5, nets: { pin1: "VDDS_RTC", pin2: G }, links: [["pin1", "U_RUNPG.pin5", 0.2]], vias: [["pin2"]] })
+  // CM4_3V3 / CM4_1V8 bucks, north-west corner: TLV62569 datasheet Figure 5 / Table 4 (2.2 uH, 10 uF), 4.7 uF input
+  // feedback 0.6 V x (1 + R1/R2): 3V3 100k/22k = 3.327 V, 1V8 20k/10k = 1.800 V; EN of the 3V3 buck on VDD_3V3 (off with
+  // GLOBAL_EN), EN of the 1V8 buck from CM4_3V3 through 100k/100nF (RC delay, 1.8 V after 3.3 V)
+  const inCm1v8 = (x: number, y: number) => x < -60.3 && y > 31.6, inCm3v3 = (x: number, y: number) => x < -52.5 && y > 23.9 && !(x < -59.7 && y > 31.0)
+  for (const [tag, at, fb1, fb2, en, outOk] of [["3V3", { x: -67.5, y: 28.6 }, "R100K_0402", "R22K_0402", "VDD_3V3", inCm3v3], ["1V8", { x: -68.7, y: 33.8 }, "R20K_0402", "R10K_0402", "CM4_EN1V8", inCm1v8]] as const) {
+    const out = "CM4_" + tag, sw = "CM4_SW" + tag.slice(0, 1), fb = "CM4_FB" + tag.slice(0, 1), U = "U_CM4_" + tag
+    fixed(U, "BUCK_TLV62569", at.x, at.y, 0, { pin1: en, pin2: G, pin3: sw, pin4: "VIN_5V", pin5: fb }, [], tag === "3V3" ? [["pin2"], ["pin1"]] : [["pin2"]])
+    if (tag === "3V3") { fixed("L_CM4_3V3", "L2U2_1008", -63.4, 29.6, 0, { pin1: sw, pin2: out }, [["pin1", `${U}.pin3`, 0.4]]); fixed("C_CM4_3V3_OUT", "C10U_0603", -63.4, 27.8, 180, { pin1: out, pin2: G }, [["pin1", "L_CM4_3V3.pin2", 0.5]], [["pin1", "V_SRC_CM4_3V3"], ["pin2"]]) }
+    else fixed("L_CM4_1V8", "L2U2_1008", -64.9, 34.4, 90, { pin1: sw, pin2: out }, [["pin1", `${U}.pin3`, 0.4]])
+    if (tag === "1V8") { place("R_CM4_EN1V8", { part: "R100K_0402", at, nets: { pin1: "CM4_3V3", pin2: "CM4_EN1V8" }, links: [["pin2", "U_CM4_1V8.pin1", 0.2]], vias: [["pin1"]], viaOk: { pin1: inCm3v3 }, R: 5 })
+      place("C_CM4_EN1V8", { part: "C100N_0402", at, nets: { pin1: "CM4_EN1V8", pin2: G }, links: [["pin1", "U_CM4_1V8.pin1", 0.2]], vias: [["pin2"]], R: 5, gapBody: 0.25 }) }
+    place(`C_CM4_${tag}_IN`, { part: "C4U7_0402", at, nets: { pin1: "VIN_5V", pin2: G }, links: [["pin1", `${U}.pin4`, 0.4]], vias: [["pin1"], ["pin2"]], viaOk: { pin1: inVin4 } })
+    if (false) place(`L_CM4_${tag}`, { part: "L2U2_1008", at, nets: { pin1: sw, pin2: out }, links: [["pin1", `${U}.pin3`, 0.4]] })
+    if (tag === "1V8") place(`C_CM4_${tag}_OUT`, { part: "C10U_0603", at: { x: -66.5, y: 36.0 }, R: 5, nets: { pin1: out, pin2: G }, links: [["pin1", `L_CM4_${tag}.pin2`, 0.5]], vias: [["pin1", "V_SRC_" + out], ["pin2"]], viaOk: { pin1: outOk } })
+    place(`R_CM4_${tag}_FB1`, { part: fb1, at, R: 5, nets: { pin1: out, pin2: fb }, links: [["pin2", `${U}.pin5`, 0.2]], vias: [["pin1"]], viaOk: { pin1: outOk } })
+    place(`R_CM4_${tag}_FB2`, { part: fb2, at, R: 5, nets: { pin1: fb, pin2: G }, links: [["pin1", `R_CM4_${tag}_FB1.pin2`, 0.2]], vias: [["pin2"]], gapBody: 0.25 }) }
+  // pull-ups of the PMIC control lines and I2C0 beside their PMIC / buffer pin; the rest (and the fallback): top side in the free north-east corner, each pin on a via, the
+  // signal end joined to its ball (and the PMIC pin) on an inner layer, so nothing sits in the processor's signal escape;
+  // spaced 0.75 mm apart so each via has a way out on the inner layers
+  const v3v3 = (x: number, y: number) => x > -33.6 && y > 23.6 && y < 33.0 // layer-3 3V3 north of the VSYS island
+  for (const [name, part, b, to] of [["R_PU_RUN_PG", "R10K_0402", "B15", "VDD_3V3"], ["R_PU_NMI", "R10K_0402", "B18", "VDD_3V3"], ["R_PU_ID_SD", "R4K7_0402", "C17", "VDD_3V3"], ["R_PU_ID_SC", "R4K7_0402", "C16", "VDD_3V3"],
+    ["R_PU_WAKE", "R100K_0402", "C5", "VDDS_RTC"], ["R_PU_GPIO2", "R1K8_0402", "E18", "VDD_3V3"], ["R_PU_GPIO3", "R1K8_0402", "E17", "VDD_3V3"], ["R_PU_SDA0", "R1K8_0402", "D18", "VDD_3V3"],
+    ["R_PU_SCL0", "R1K8_0402", "D17", "VDD_3V3"], ["R_PU_SD_PWR_ON", "R10K_0402", "J18", "VDD_3V3"]] as const) {
+    const net = ballNet["U1." + b]; if (!ballVia("U1." + b)) { report.push(`!! power: ${name}: U1.${b} has no via`); continue }
+    // the PMIC-side lines first try a spot beside their PMIC / buffer pin, joined on the top layer: no extra inner-layer run
+    const local: Record<string, [Pt, [string, string, number?][], [string, string?][], Record<string, (x: number, y: number) => boolean>]> = {
+      R_PU_ID_SD: [{ x: -30.0, y: 12.5 }, [["pin1", "via:V_PMIC_SDA", 0.15]], [["pin2"]], { pin2: in3v3_3 }],
+      R_PU_ID_SC: [{ x: -29.0, y: 12.5 }, [["pin1", "via:V_PMIC_SCL", 0.15]], [["pin2"]], { pin2: in3v3_3 }],
+      R_PU_RUN_PG: [{ x: -33.5, y: 8.5 }, [["pin1", "U_RUNPG.pin4", 0.15]], [["pin2"]], { pin2: in3v3_3 }],
+      R_PU_NMI: [{ x: -23.6, y: 13.5 }, [["pin1", "via:V_PMIC_INT", 0.15]], [["pin2"]], { pin2: in3v3_3 }],
+      R_PU_WAKE: [{ x: -33.0, y: 19.6 }, [["pin1", "via:V_PMIC_WAKE", 0.15], ["pin2", "via:V_PMIC_VIO", 0.15]], [], {}] }
+    const lc = local[name]
+    if (lc && place(name, { part, at: lc[0], R: 4, nets: { pin1: net, pin2: to }, links: lc[1], vias: lc[2], viaOk: lc[3] })) continue
+    if (place(name, { part, at: { x: -30.5, y: 30.0 }, R: 7, gapBody: 0.75, nets: { pin1: net, pin2: to }, vias: [["pin1"], ["pin2"]], viaOk: { pin1: (x, y) => y > 23.6 && y < 33.0 && x > -36.3, pin2: to === "VDD_3V3" ? v3v3 : (x, y) => y > 23.6 && y < 33.0 && x > -36.3 } })) innerNets.push(net) }
+}
+for (const b of ["C6", "B5", "C5", "B18", "C16", "C17", "B15", ...SYSBOOT_BALLS, "E18", "E17", "D18", "D17", "J18"]) if (!ballVia("U1." + b)) report.push(`!! U1.${b}: no via`)
+innerNets.push("PMIC_POWER_EN", "RTC_PWRONRST_N", "EXT_WAKEUP", "NMI_N", "ID_SD", "ID_SC", "RUN_PG", "GLOBAL_EN")
+if (process.env.POWERONLY) { console.log(report.join("\n")); await Bun.write(import.meta.dir + "/plan-items.json", JSON.stringify({ items: B.items, bodies })); process.exit(0) }
+
 attach("C_CAP_RTC", "C1U_0402", "U1.D6", "GND"); attach("C_VBB_MPU", "C1U_0402", "U1.C10", "GND"); attach("C_SRAM_CORE", "C1U_0402", "U1.D9", "GND"); attach("C_SRAM_MPU", "C1U_0402", "U1.D11", "GND")
 attach("R_ZQ", "R240_0201", "U_DDR.L8", "GND"); attach("R_VTP", "R49R9_0402", "U1.J3", "GND"); attach("C_VDDS_RTC", "C100N_0402", "U1.D7", "GND")
 attachAll()
@@ -344,9 +520,10 @@ if (process.env.TOPUP) { const routes = await Bun.file(import.meta.dir + "/route
       for (const part of ["C100N_0201", "C100N_0402"]) { const q = anchored(`C_HS_CPU_S${++k}`, part, vv[0], "VDDS_DDR", "GND", "top", true); if (q) { report.push(`top-up: ${q.name} on top, sharing the vias of ${h.name} (note 7)`); break } } } }
   report.push(`top-up: DDR high-speed bypass CPU now ${hs().length}/20, worst distance ${Math.max(...hs().map(dist)).toFixed(2)} mm (limit 10.16)`)
   if (!parts.some((p) => p.name === "C_VREF_CPU")) { const v = vias.find((v) => v.ball === "U1.J4")!, p = free("C_VREF_CPU", "C100N_0201", v, "DDR_VREF", "GND", { anywhere: true, maxDist: 14, step: 0.05 }) ?? free("C_VREF_CPU", "C100N_0402", v, "DDR_VREF", "GND", { anywhere: true, maxDist: 14, step: 0.15 }); if (p) report.push(`top-up: C_VREF_CPU ${Math.hypot(p.x - v.x, p.y - v.y).toFixed(2)} mm from the VREF via of U1.J4`) }
-  free("C_BULK_1V8_2", "C10U_0603", U1("D10"), "VDD_1V8", "GND", { anywhere: true, maxDist: 8, viasPerPad: 2, step: 0.15 })
+  { const p = free("C_BULK_1V8_2", "C10U_0603", U1("D10"), "VDD_1V8", "GND", { anywhere: true, maxDist: 8, viasPerPad: 2, step: 0.15 }) ?? free("C_BULK_1V8_2", "C10U_0603", U1("D10"), "VDD_1V8", "GND", { anywhere: true, maxDist: 14, viasPerPad: 2, step: 0.15 })
+    if (p) report.push(`top-up: C_BULK_1V8_2 ${Math.hypot(p.x - U1("D10").x, p.y - U1("D10").y).toFixed(2)} mm from D10`) }
   for (const [net, near, n] of [["VDD_MPU", U1("G13"), 2], ["VDD_1V8", U1("H15"), 2], ["VDD_1V8", U1("R11"), 1], ["VDD_3V3", U1("P12"), 2], ["VDD_3V3", U1("E12"), 1]] as const) for (let i = 0; i < n; i++) { const name = `C_X_${net.slice(4)}_${parts.filter((p) => p.name.startsWith("C_X_" + net.slice(4))).length + 1}`
-    const p = free(name, "C100N_0402", near, net, "GND", { anywhere: true, maxDist: 6, step: 0.15 }); if (p) report.push(`top-up: ${name} (${net}) ${Math.hypot(p.x - near.x, p.y - near.y).toFixed(2)} mm from its ball`) } }
+    const p = free(name, "C100N_0402", near, net, "GND", { anywhere: true, maxDist: 6, step: 0.15 }) ?? free(name, "C100N_0402", near, net, "GND", { anywhere: true, maxDist: 10, step: 0.15 }); if (p) report.push(`top-up: ${name} (${net}) ${Math.hypot(p.x - near.x, p.y - near.y).toFixed(2)} mm from its ball`) } }
 
 // ---------- return-path capacitors at DDR layer changes ----------
 // A DDR signal that changes layer between an outer layer (referenced to GND) and layer 4 (referenced to the VDDS_DDR
@@ -376,6 +553,12 @@ if (process.env.TOPUP) { const routes = await Bun.file(import.meta.dir + "/route
       score: (p) => -100 * Math.min(served(p), RP.signalViasPerCap) + Math.hypot(p.x - d.x, p.y - d.y) })
     if (!p) { report.push(`!! return path: no room for a VDDS_DDR-GND capacitor near the layer change at (${d.x.toFixed(2)}, ${d.y.toFixed(2)})`); break } }
   report.push(`return-path capacitors: ${demands.length} DDR layer changes between GND and VDDS_DDR references, ${added} capacitors added, ${uncovered().length} left without one`) }
+
+// ---------- straps and pull-ups ----------
+todo.length = 0
+// SYSBOOT straps (10 k 0201 on each LCD_DATA ball), placed after the decoupling and DDR bypass so they only take the sites left
+SYSBOOT_BALLS.forEach((b, i) => attach(`R_SYSBOOT${i}`, "R10K_0201", "U1." + b, (SYSBOOT_VALUE >> i) & 1 ? "VDD_3V3" : "GND"))
+attachAll()
 
 // ---------- checks and output ----------
 // 4 x M2.5 mounting holes inset 3.5 mm from the edges (CM4 datasheet 3.1 item 1, Figure 4), 2.7 mm non-plated as in the

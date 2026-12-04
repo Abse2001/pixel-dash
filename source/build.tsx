@@ -14,6 +14,7 @@ import { A_0402WGF1001TCE } from "../imports/A_0402WGF1001TCE"
 import { TXM24M0004322DBCDO00T } from "./imports/TXM24M0004322DBCDO00T"
 import { CL05A105KA5NQNC } from "./imports/CL05A105KA5NQNC"
 import { DF40C_100DP_0_4V_51_ } from "./imports/DF40C_100DP_0_4V_51_"
+import { POWER_COMP } from "./imports/power-parts"
 import plan from "./plan.json"
 const COMP: Record<string, any> = { TMK063ABJ104KP_F, RC0201FR_07240RL, A_0402WGF499JTCE, CL05B104KO5NNNC, CL10A106KP8NNNC, A_0402CG150F500NT, A_0402WGF1001TCE, TXM24M0004322DBCDO00T, CL05A105KA5NQNC, DF40C_100DP_0_4V_51_ }
 const PART: Record<string, string> = { C100N_0201: "TMK063ABJ104KP_F", C100N_0402: "CL05B104KO5NNNC", C1U_0402: "CL05A105KA5NQNC", C10U_0603: "CL10A106KP8NNNC", C15P_0402: "A_0402CG150F500NT", R240_0201: "RC0201FR_07240RL", R49R9_0402: "A_0402WGF499JTCE", R1K_0402: "A_0402WGF1001TCE", XTAL_24M: "TXM24M0004322DBCDO00T", DF40_100: "DF40C_100DP_0_4V_51_" }
@@ -40,7 +41,7 @@ circuit.add(
     <group pcbX={-CX} pcbY={-CY}>
       <AM3354BZCZD80 name="U1" pcbX={-44.8} pcbY={15.15} />
       <MT41K512M16VRP_107_IT_P name="U_DDR" pcbX={-70} pcbY={15.15} pcbRotation={270} />
-      {(plan.parts as any[]).map((p) => { const C = COMP[PART[p.part]]; return <C key={p.name} name={p.name} pcbX={p.x} pcbY={p.y} pcbRotation={p.rot} layer={p.layer} {...(p.part === "XTAL_24M" ? { loadCapacitance: "12pF" } : {})} /> })}
+      {(plan.parts as any[]).map((p) => { const C = COMP[PART[p.part]] ?? POWER_COMP[p.part]; return <C key={p.name} name={p.name} pcbX={p.x} pcbY={p.y} pcbRotation={p.rot} layer={p.layer} {...(p.part === "XTAL_24M" ? { loadCapacitance: "12pF" } : {})} /> })}
       {(plan.holes as any[]).map((h, i) => <hole key={i} name={"H" + (i + 1)} pcbX={h.x} pcbY={h.y} diameter={h.d} />)}
       {netlist.map((t) => <trace key={t.key} from={t.from} to={t.to} />)}
     </group>

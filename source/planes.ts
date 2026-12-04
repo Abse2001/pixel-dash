@@ -15,27 +15,60 @@ const XB = +(process.env.XB ?? -46.4) // layer 3: VDDS_DDR west of this, 3V3 / 1
 // skeleton order: the nets with the fewest ways through first, the big planes last
 // the 3V3 balls N5, P5, P6, P7 sit west of the layer-3 split: this corner of layer 3 is 3V3 too
 // layer 3 north and south of the processor's 3V3/1V8 rows carries VDDS_DDR too, so DDR bypass capacitors there sit on their plane
-const DDRBAND = (x: number, y: number) => (x < -37.6 && (y > 19.25 || y < 10.15)) || (x < -41.6 && y > 12.0 && y < 18.35) // + the core-ball interior (no 3V3 balls there)
+// power tree (plan.ts): PMIC regions on layers 3 / 4, kept in step with the via predicates there
+// VSYS under the PMIC; its north-west corner (by the DCDC1 sense via) is VDDS_DDR, joined to the band north of the processor
+const inVsys3 = (x: number, y: number) => x > -33.3 && x < -24.9 && y > 13.1 && y < 23.2 && !(x < -32.0 && y > 18.0)
+// layer 4 east of the processor (x > -38.3) is split by hand: VDD_MPU in a strip down the processor's east edge to the
+// DCDC2 capacitor, VDD_CORE under the PMIC (its DCDC3 capacitor is south of it) and round the north of the strip into
+// the processor, 1V8 along the south and the east edge, +5 V in the north-east corner
+const EAST4 = -38.3
+const inMpu4 = (x: number, y: number) => x > EAST4 && ((x < -33.4 && y > 9.4 && y < 21.8) || (x < -31.0 && y > 19.6 && y < 21.8))
+const inCore4e = (x: number, y: number) => x > EAST4 && !inMpu4(x, y) && x < -26.3 && y > 9.4
+const in1v8_4 = (x: number, y: number) => x > -26.3 && y < 22.1
+const inVin4 = (x: number, y: number) => (x > -33.3 && y > 24.4) || y > 33.4 || (x < -63.2 && y > 23.9)
+const inCm1v8 = (x: number, y: number) => x < -60.3 && y > 31.6
+const inCm3v3 = (x: number, y: number) => x < -52.5 && y > 23.9 && !(x < -59.7 && y > 31.0)
+const DDRBAND = (x: number, y: number) => (x < -33.9 && y > 19.25 && !inVsys3(x, y)) || (x < -32.0 && x > -33.9 && y > 18.0 && y < 23.2) || (x < -37.6 && y < 10.15) || (x < -41.6 && y > 12.0 && y < 18.35) // + the core-ball interior (no 3V3 balls there)
 // layer 4 between the two chips is DDR signal copper only: referenced to VDDS_DDR (layer 3) and GND (layer 5), with no plane fill beside it
 const CHANNEL = (x: number, y: number) => x < -53 && x > -76 && y > 9 && y < 21
+const AROUND = new Set(["NMI_N", "RTC_PWRONRST_N"]), PMICBODY = (x: number, y: number) => x > -33.5 && x < -25.6 && y > 12.5 && y < 24.4
 const SW = (x: number, y: number) => x > -49.1 && x < XB && y > 10.9 && y < 12.0 // row P only: N6 above it is a 1V8 ball
+// planar order: the two lines to the PMIC's east pins go first, round the north of its PWR_EN pin (AROUND); then the lines to its west,
+// north and south pins; then the pull-up lines, which leave the processor northwards; GLOBAL_EN (from the far north-west) last
+const EARLY = ["NMI_N", "RTC_PWRONRST_N", "PMIC_POWER_EN", "EXT_WAKEUP", "VDDS_RTC", "ID_SD", "ID_SC", "RUN_PG", "SDA0", "SCL0", "GPIO2", "GPIO3", "SD_PWR_ON", "GLOBAL_EN"].filter((n) => n === "VDDS_RTC" || plan.innerNets.includes(n))
 const NETS: { name: string; layers: number[]; fill: Record<number, (x: number, y: number) => boolean> }[] = [
   { name: "GND", layers: [0], fill: { 0: () => true, 3: () => true } },
-  ...["VDDS_RTC", ...plan.innerNets].map((name: string) => ({ name, layers: [2, 1], fill: {} })),
+  // PMIC control and pull-up lines between the processor and the PMIC: thin traces in the layer-5 ground east of the DDR
+  // channel (layer 2 stays a solid ground; layers 3 and 4 stay whole for the supplies), layers 3 / 4 only where needed
+  ...EARLY.map((name) => ({ name, layers: [3, 2, 1], fill: {} })),
   { name: "DDR_VREF", layers: [1, 2], fill: {} }, // a trace, no fill: the channel between the chips on layer 4 carries DDR signals, and VREF copper beside them would pick up their noise
-  { name: "VDD_3V3", layers: [1, 2], fill: { 1: (x: number, y: number) => (x >= XB || SW(x, y)) && !DDRBAND(x, y) } },
-  { name: "VDD_1V8", layers: [1, 2], fill: { 2: (x: number, y: number) => x >= XB && y < 13 } }, // layer 3 east is the 3V3 plane; 1V8 fills the lower part of layer 4 and runs fattened feeds elsewhere
-  { name: "VDDS_DDR", layers: [1, 2], fill: { 1: (x: number, y: number) => (x < XB && !SW(x, y)) || DDRBAND(x, y) } },
-  { name: "VDD_MPU", layers: [2, 1], fill: { 2: (x: number, y: number) => !CHANNEL(x, y) } },
-  { name: "VDD_CORE", layers: [2, 1], fill: { 2: (x: number, y: number) => !CHANNEL(x, y) } },
+  { name: "VSYS", layers: [1, 2], fill: { 1: inVsys3 } }, // PMIC system rail: an island of layer 3 under the PMIC
+  { name: "CM4_1V8", layers: [1, 2], fill: { 1: inCm1v8 } }, // the carrier's 1.8 V / 3.3 V outputs (pins 88/90, 84/86): layer 3 north-west, carved out of VDDS_DDR
+  { name: "CM4_3V3", layers: [1, 2], fill: { 1: inCm3v3 } },
+  { name: "VIN_5V", layers: [2, 1], fill: { 2: inVin4 } }, // +5 V from the connector: layer 4 along the north edge
+  { name: "VDD_3V3", layers: [1, 2], fill: { 1: (x: number, y: number) => (x >= XB || SW(x, y)) && !DDRBAND(x, y) && !inVsys3(x, y) } },
+  { name: "VDDS_DDR", layers: [1, 2], fill: { 1: (x: number, y: number) => ((x < XB && !SW(x, y)) || DDRBAND(x, y)) && !inCm1v8(x, y) && !inCm3v3(x, y) } },
+  { name: "VDD_MPU", layers: [2, 1], fill: { 2: (x: number, y: number) => !CHANNEL(x, y) && (x > EAST4 ? inMpu4(x, y) : true) } },
+  { name: "VDD_CORE", layers: [2, 1], fill: { 2: (x: number, y: number) => !CHANNEL(x, y) && (x > EAST4 ? inCore4e(x, y) && !inVin4(x, y) && !in1v8_4(x, y) : true) } },
+  { name: "VDD_1V8", layers: [2, 1], fill: { 2: (x: number, y: number) => (x >= XB && y < 13 && (x < EAST4 || y < 9.4)) || in1v8_4(x, y) } }, // layer 3 east is the 3V3 plane; 1V8 fills the lower part of layer 4 and runs fattened feeds elsewhere
+  // the other control and pull-up lines: as above
+  ...[...new Set(["VDDS_RTC", ...plan.innerNets])].filter((n) => !EARLY.includes(n)).map((name: string) => ({ name, layers: [3, 2, 1], fill: {} })),
 ]
 const CENTRE4 = new Set(["VDD_CORE", "VDD_MPU"]), CENTRE3 = new Set(["VDDS_DDR"]) // who may cross the middle of the processor on layers 4 / 3 cheaply (layer 3 there is VDDS_DDR copper for the DDR bypass capacitors)
 const idx = new Map(NETS.map((n, i) => [n.name, i + 1]))
+// which supply's fill region each cell of each layer is (0 none or ground, -1 shared by several): a skeleton crossing
+// another supply's region pays for it, so the trunks stay inside their own regions and do not cut the others' fill
+const regionOf = LAYERS.map((_, l) => { const r = new Int8Array(NN); for (let j = 0; j < NY; j++) for (let i = 0; i < NX; i++) { let o = 0
+  for (const [ni, n] of NETS.entries()) { const f = n.fill[l]; if (!f || n.name === "GND" || !f(E.x0 + (i + 0.5) * P, E.y0 + (j + 0.5) * P)) continue; o = o === 0 ? ni + 1 : -1 }
+  r[j * NX + i] = o } return r })
 // ---------- vias ----------
-type V = { x: number; y: number; d: number; net: string }
-const vias: V[] = plan.vias.map((v: any) => ({ x: v.x, y: v.y, d: v.d, net: v.net }))
+type V = { x: number; y: number; d: number; net: string; route?: boolean; name?: string; ball?: string }
+const vias: V[] = plan.vias.map((v: any) => ({ x: v.x, y: v.y, d: v.d, net: v.net, name: v.name, ball: v.ball }))
 for (const it of items) if (it.kind === "ddrvia" && !vias.some((v) => Math.hypot(v.x - it.pts[0].x, v.y - it.pts[0].y) < 0.01)) vias.push({ x: it.pts[0].x, y: it.pts[0].y, d: it.r * 2, net: it.net })
-for (const [name, n] of Object.entries(routes.nets) as any) for (const v of n.vias) vias.push({ x: v.x, y: v.y, d: v.d, net: name })
+for (const [name, n] of Object.entries(routes.nets) as any) for (const v of n.vias) vias.push({ x: v.x, y: v.y, d: v.d, net: name, route: true })
+// a routed signal that also has inner copper (a pull-up joined on an inner layer): its ball via and route vias are already
+// joined by the outer-layer route, so the inner copper only has to reach the nearest of them
+const routed = new Set(Object.keys(routes.nets)), outerJoined = (v: V) => !!v.route || (!!v.ball && routed.has(v.net))
 // a plane net may also have to be reached at through vias of local parts joined by outer-layer traces only: none here
 const ci = (x: number) => Math.floor((x - E.x0) / P), cj = (y: number) => Math.floor((y - E.y0) / P)
 // ---------- static: who may have copper in a cell (0 anybody, k only net k, 127 nobody) ----------
@@ -70,15 +103,19 @@ for (const [ni, net] of NETS.entries()) { const k = ni + 1, mine = vias.filter((
   const connected = new Uint8Array(mine.length), byCell = new Map<number, number[]>(); mine.forEach((v, m) => { const c = cellOf(v); byCell.set(c, [...(byCell.get(c) ?? []), m]) })
   const claim = (l: number, c: number) => { const i = c % NX, j = (c / NX) | 0; for (let dj = -TK; dj <= TK; dj++) for (let di = -TK; di <= TK; di++) { const c2 = (j + dj) * NX + i + di; owner[l][c2] = k; trunk[l][c2] = 1 } }
   // start at a connector pin of the net when it has one
-  const start = Math.max(0, mine.findIndex((v) => plan.vias.some((p: any) => /^V_J/.test(p.name) && p.x === v.x && p.y === v.y)))
+  const isSrc = (v: V, re: RegExp) => plan.vias.some((p: any) => re.test(p.name) && p.x === v.x && p.y === v.y)
+  const start = Math.max(0, mine.findIndex((v) => isSrc(v, /^V_J/)))
   // cheapest-first search over every allowed layer at once; a reached via feeds all layers and the search goes on
   { const L = net.layers, dist = L.map(() => new Float32Array(NN).fill(1e9)), pred = L.map(() => new Int32Array(NN).fill(-1)), heap: number[] = [], key: number[] = []
     const hpush = (kk: number, n: number) => { let i = heap.length; heap.push(n); key.push(kk); while (i > 0) { const p = (i - 1) >> 1; if (key[p] <= key[i]) break; [heap[p], heap[i]] = [heap[i], heap[p]]; [key[p], key[i]] = [key[i], key[p]]; i = p } }
     const hpop = () => { const top = heap[0], tk = key[0], n = heap.pop()!, kk = key.pop()!; if (heap.length) { heap[0] = n; key[0] = kk; let i = 0; for (;;) { const a = 2 * i + 1, b = a + 1; let m = i; if (a < heap.length && key[a] < key[m]) m = a; if (b < heap.length && key[b] < key[m]) m = b; if (m === i) break; [heap[m], heap[i]] = [heap[i], heap[m]]; [key[m], key[i]] = [key[i], key[m]]; i = m } } return [top, tk] }
     const factor = (s: number, c: number) => { const l = L[s], x = cx(c % NX), y = cy((c / NX) | 0), centre = x > -48.0 && x < -41.6 && y > 11.9 && y < 18.4
-      return (s === 0 ? 1 : 4) * (centre && l === 2 && !CENTRE4.has(net.name) ? 30 : 1) * (centre && l === 1 && !CENTRE3.has(net.name) ? 8 : 1) }
+      const ro = regionOf[l][c]
+      const ctl = net.layers[0] === 3 // a control line: east of the processor it keeps to layer 5, leaving layers 3 / 4 whole for the supplies
+      if (AROUND.has(net.name) && PMICBODY(x, y)) return 1e6
+      return (l === 3 ? (CHANNEL(x, y) ? 1e4 : 1) : (s === 0 ? 1 : 4) * (ctl && x > EAST4 ? 1e3 : 1)) * (ro > 0 && ro !== k ? 20 : 1) * (centre && l === 2 && !CENTRE4.has(net.name) ? 30 : 1) * (centre && l === 1 && !CENTRE3.has(net.name) ? 8 : 1) }
     const feed = (m: number) => { connected[m] = 1; const c = cellOf(mine[m]); L.forEach((_, s) => { if (valid[s][c]) { dist[s][c] = 0; pred[s][c] = -1; hpush(0, s * NN + c) } }) }
-    feed(start)
+    if (mine.some(outerJoined)) mine.forEach((v, m) => { if (outerJoined(v)) feed(m) }); else feed(start) // a routed net grows from all of its outer-joined vias at once
     while (heap.length) { const [u, du] = hpop(), s = (u / NN) | 0, c = u % NN, l = L[s]; if (du > dist[s][c]) continue
       const i = c % NX, j = (c / NX) | 0
       for (const m of byCell.get(c) ?? []) if (!connected[m]) { const way: number[] = []; for (let b = c; b !== -1; b = pred[s][b]) { way.push(b); if (trunk[l][b] && owner[l][b] === k) break }
@@ -127,25 +164,27 @@ for (const [l] of LAYERS.entries()) { const own = owner[l], fillers = NETS.map((
       // copper of other nets near this via
       const R = v.d / 2 + 0.3; for (let j = Math.max(0, cj(v.y - R)); j <= Math.min(NY - 1, cj(v.y + R)); j++) for (let i = Math.max(0, ci(v.x - R)); i <= Math.min(NX - 1, ci(v.x + R)); i++) { const o = owner[l][j * NX + i]; if (!o || o === k) continue
         const g = Math.hypot(Math.max(Math.abs(cx(i) - v.x) - P / 2, 0), Math.max(Math.abs(cy(j) - v.y) - P / 2, 0)) - v.d / 2; if (g < minClear) minClear = g; if (g < 0.1) clearBad++ } }) })
-  for (const net of NETS) { const ms = vias.map((v, m) => [v, m] as const).filter(([v]) => v.net === net.name); if (!ms.length) continue; const roots = new Set(ms.map(([, m]) => find("v" + m)))
+  for (const net of NETS) { const ms = vias.map((v, m) => [v, m] as const).filter(([v]) => v.net === net.name); { const j = ms.filter(([v]) => outerJoined(v)); for (const [, m] of j.slice(1)) uni("v" + j[0][1], "v" + m) }; if (!ms.length) continue; const roots = new Set(ms.map(([, m]) => find("v" + m)))
     report.push(`check ${net.name}: ${ms.length} vias in ${roots.size} connected group${roots.size === 1 ? "" : "s !!"}`) }
   // different nets on one layer
   let minNet = 9; for (const [l] of LAYERS.entries()) for (let c = 0; c < NN; c++) { const o = owner[l][c]; if (!o) continue; const i = c % NX, j = (c / NX) | 0; for (let dj = 0; dj <= 4; dj++) for (let di = -4; di <= 4; di++) { const ii = i + di, jj = j + dj; if (ii < 0 || ii >= NX || jj >= NY) continue; const o2 = owner[l][jj * NX + ii]; if (o2 && o2 !== o) minNet = Math.min(minNet, Math.hypot(Math.max(Math.abs(di) - 1, 0), Math.max(dj - 1, 0)) * P) } }
   report.push(`check clearances: copper to foreign via pad min ${minClear.toFixed(3)} mm (${clearBad} cells below 0.10); copper of different nets on a layer min ${minNet > 8 ? ">0.2" : minNet.toFixed(3)} mm`) }
-{ // feed width: vias of a supply reached from its connector pins through copper at least 0.2 mm wide (4 cells), on any layer
-  for (const [ni, net] of NETS.entries()) { const k = ni + 1; if (!["VDD_3V3", "VDD_1V8", "VDD_CORE", "VDD_MPU", "VDDS_DDR"].includes(net.name)) continue
-    const mine = vias.filter((v) => v.net === net.name), wide = LAYERS.map((_, l) => { const core = new Uint8Array(NN), w = new Uint8Array(NN) // opening with a 4x4 square
+{ // feed width: vias of a supply reached from its source (the regulator's output capacitor via V_SRC_*, or the connector pins for +5 V) through copper at least 0.2 mm wide (4 cells), on any layer
+  for (const [ni, net] of NETS.entries()) { const k = ni + 1; if (!["VDD_3V3", "VDD_1V8", "VDD_CORE", "VDD_MPU", "VDDS_DDR", "VIN_5V", "CM4_3V3", "CM4_1V8"].includes(net.name)) continue
+    // regulator sense lines (PMIC FB pins, the bucks' divider tops) carry no current: not counted
+    const mine = vias.filter((v) => v.net === net.name && !/^V_PMIC_FB|^V_R_CM4_.*_FB1_/.test(v.name ?? "")), wide = LAYERS.map((_, l) => { const core = new Uint8Array(NN), w = new Uint8Array(NN) // opening with a 4x4 square
       for (let j = 0; j < NY - 3; j++) for (let i = 0; i < NX - 3; i++) { let ok = true; for (let dj = 0; dj < 4 && ok; dj++) for (let di = 0; di < 4; di++) if (owner[l][(j + dj) * NX + i + di] !== k) { ok = false; break } if (ok) core[j * NX + i] = 1 }
       for (let c = 0; c < NN; c++) if (core[c]) { const i = c % NX, j = (c / NX) | 0; for (let dj = 0; dj < 4; dj++) for (let di = 0; di < 4; di++) w[(j + dj) * NX + i + di] = 1 }
       return w })
     const seen = LAYERS.map(() => new Uint8Array(NN)), st: number[] = [], hit = new Set<number>()
     const near = (l: number, v: V) => { const c0 = cj(v.y) * NX + ci(v.x); for (let dj = -3; dj <= 3; dj++) for (let di = -3; di <= 3; di++) { const c = c0 + dj * NX + di; if (c >= 0 && c < NN && wide[l][c]) return c } return -1 }
     const enter = (m: number) => { if (hit.has(m)) return; hit.add(m); LAYERS.forEach((_, l) => { const c = near(l, mine[m]); if (c >= 0 && !seen[l][c]) { seen[l][c] = 1; st.push(l * NN + c) } }) }
-    mine.forEach((v, m) => { if (plan.vias.some((p: any) => /^V_J/.test(p.name) && p.x === v.x && p.y === v.y)) enter(m) })
+    const src = net.name === "VIN_5V" ? /^V_J/ : /^V_SRC_/
+    mine.forEach((v, m) => { if (plan.vias.some((p: any) => src.test(p.name) && p.x === v.x && p.y === v.y)) enter(m) })
     const at = new Map<number, number[]>(); mine.forEach((v, m) => LAYERS.forEach((_, l) => { const c = near(l, v); if (c >= 0) at.set(l * NN + c, [...(at.get(l * NN + c) ?? []), m]) }))
     while (st.length) { const u = st.pop()!, l = (u / NN) | 0, c = u % NN, i = c % NX, j = (c / NX) | 0; for (const m of at.get(u) ?? []) enter(m)
       for (let d = 0; d < 8; d += 2) { const ii = i + D8[d], jj = j + D8[d + 1]; if (ii < 0 || jj < 0 || ii >= NX || jj >= NY) continue; const c2 = jj * NX + ii; if (wide[l][c2] && !seen[l][c2]) { seen[l][c2] = 1; st.push(l * NN + c2) } } }
-    report.push(`feed width ${net.name}: ${hit.size}/${mine.length} vias reached from the connector pins through copper >= 0.2 mm wide` + (hit.size < mine.length ? ` (not: ${mine.map((v, m) => hit.has(m) ? '' : (v as any).name ?? '').filter(Boolean).slice(0, 14).join(' ')})` : '')) } }
+    report.push(`feed width ${net.name}: ${hit.size}/${mine.length} vias reached from the connector pins through copper >= 0.2 mm wide from its source` + (hit.size < mine.length ? ` (not: ${mine.map((v, m) => hit.has(m) ? '' : (v as any).name ?? '').filter(Boolean).slice(0, 14).join(' ')})` : '')) } }
 // ---------- polygons ----------
 function outlines(own: Int8Array, k: number) { // directed boundary edges with the region on the left, linked into loops
   const VX = NX + 1, next = new Map<number, number[]>(), add = (a: number, b: number) => { const l = next.get(a); if (l) l.push(b); else next.set(a, [b]) }

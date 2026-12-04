@@ -1,6 +1,7 @@
 # DC drop of each supply over all four inner layers at once (copper fill and skeletons on every layer, joined at the
 # net's vias; 0.1 mm plated barrel through 1.0 mm board, 25 um plating = about 2.5 mOhm per via, layer to layer pro rata).
-# Connector pin vias held at 0 V, load current drawn evenly at the chip's balls of that net. Sparse direct solve.
+# The regulator's output-capacitor via (V_SRC_*, the PMIC rails) held at 0 V, or the connector pin vias for a net without
+# one; load current drawn evenly at the chip's balls of that net. Sparse direct solve.
 # Usage: python3 module/irdrop3d.py [module dir] [NET ...]   (KMAP=prefix writes a current-density picture per net)
 import json, base64, os, sys, numpy as np
 import scipy.sparse as sp, scipy.sparse.linalg as spl
@@ -41,8 +42,9 @@ for net, loads in LOADS.items():
             if not on: miss += 1; continue
             cur[ix[on[0]][c]] -= amps / len(bv)
     fixed = np.zeros(n, bool)
+    src = 'V_SRC_' if any(v['name'].startswith('V_SRC_') for v in mine) else 'V_J'
     for v in mine:
-        if v['name'].startswith('V_J'):
+        if v['name'].startswith(src):
             j, i = cell(v)
             for l in range(4):
                 if own[l, j, i]: fixed[ix[l, j, i]] = True
@@ -58,7 +60,7 @@ for net, loads in LOADS.items():
     loss = ((gx ** 2 + gy ** 2) * RS).sum() * 1e3
     lost = int((cur[~live] != 0).sum())
     res[net] = dict(drop=max(balls), peak=float(K.max()), at=(round(x0 + i * P, 2), round(y0 + j * P, 2), f'inner{l + 1}'), hot=float((K > 1).sum() * P * P), loss=loss)
-    print(f"{net:9s} {sum(loads.values()):.2f} A: worst ball {max(balls):.1f} mV below the connector pins; plane loss {loss:.1f} mW; peak current density {K.max():.2f} A/mm at {res[net]['at']}; copper above 1 A/mm {res[net]['hot']:.2f} mm2"
+    print(f"{net:9s} {sum(loads.values()):.2f} A: worst ball {max(balls):.1f} mV below {'its regulator output via' if src == 'V_SRC_' else 'the connector pins'}; plane loss {loss:.1f} mW; peak current density {K.max():.2f} A/mm at {res[net]['at']}; copper above 1 A/mm {res[net]['hot']:.2f} mm2"
           + (f"; {miss} balls without copper" if miss else '') + (f"; {lost} balls not joined to the pins" if lost else ''), flush=True)
     if os.environ.get('KMAP'):
         from PIL import Image

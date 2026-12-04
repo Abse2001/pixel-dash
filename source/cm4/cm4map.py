@@ -33,8 +33,8 @@ def S(pin, net, b=None, mode=None, func="", note=""):
 for p, c in cm4.items():
     if c == "GND": S(p, "GND")
     elif c.startswith("+5V"): S(p, "VIN_5V", note="main power input from the carrier, 4.75-5.25 V; the six pins are joined on the module")
-    elif c.startswith("CM4_3.3V"): S(p, "VDD_3V3", note="CM4: 3.3 V output to the carrier (600 mA). Here: the module's 3.3 V rail")
-    elif c.startswith("CM4_1.8V"): S(p, "VDD_1V8", note="CM4: 1.8 V output to the carrier (600 mA). Here: the module's 1.8 V rail")
+    elif c.startswith("CM4_3.3V"): S(p, "CM4_3V3", note="CM4: 3.3 V output to the carrier, 600 mA. Here: its own TLV62569 buck (2 A) from +5 V, enabled by the module's VDD_3V3, so it is off while GLOBAL_EN is low")
+    elif c.startswith("CM4_1.8V"): S(p, "CM4_1V8", note="CM4: 1.8 V output to the carrier, 600 mA. Here: its own TLV62569 buck (2 A) from +5 V, enabled from CM4_3V3 through an RC delay (about 3 ms)")
 
 def F(pin, net, sig, b, func, note=""):
     bb, md = ball(sig, b); S(pin, net, bb, md, func, note)
@@ -42,12 +42,12 @@ def F(pin, net, sig, b, func, note=""):
 # USB0_VBUS (P15) is the AM335x's fail-safe VBUS comparator input, 0-5.25 V (SPRS717L 5.1 note, 5.4): it watches the 5 V input
 used["P15"] = "USB0_VBUS"
 # ---- Pi functions on their AM335x counterparts ----
-F(36, "ID_SD", "i2c0_sda", "C17", "I2C0 SDA (Pi ID_SD: HAT EEPROM bus)")
-F(35, "ID_SC", "i2c0_scl", "C16", "I2C0 SCL (Pi ID_SC)")
-F(58, "GPIO2", "I2C1_SDA", "E18", "I2C1 SDA (Pi SDA1)", "CM4 has a 1.8 kOhm pull-up on the module; not fitted here")
-F(56, "GPIO3", "I2C1_SCL", "E17", "I2C1 SCL (Pi SCL1)", "CM4 has a 1.8 kOhm pull-up on the module; not fitted here")
-F(82, "SDA0", "I2C2_SDA", "D18", "I2C2 SDA (Pi SDA0, camera/display bus)", "CM4 has a 1.8 kOhm pull-up on the module; not fitted here")
-F(80, "SCL0", "I2C2_SCL", "D17", "I2C2 SCL (Pi SCL0)", "CM4 has a 1.8 kOhm pull-up on the module; not fitted here")
+F(36, "ID_SD", "i2c0_sda", "C17", "I2C0 SDA (Pi ID_SD: HAT EEPROM bus)", "shared with the TPS65217 PMIC (I2C address 0x24), 4.7 kOhm pull-up to VDD_3V3 on the module")
+F(35, "ID_SC", "i2c0_scl", "C16", "I2C0 SCL (Pi ID_SC)", "shared with the TPS65217 PMIC, 4.7 kOhm pull-up to VDD_3V3 on the module")
+F(58, "GPIO2", "I2C1_SDA", "E18", "I2C1 SDA (Pi SDA1)", "1.8 kOhm pull-up to VDD_3V3 on the module, as on the CM4")
+F(56, "GPIO3", "I2C1_SCL", "E17", "I2C1 SCL (Pi SCL1)", "1.8 kOhm pull-up to VDD_3V3 on the module, as on the CM4")
+F(82, "SDA0", "I2C2_SDA", "D18", "I2C2 SDA (Pi SDA0, camera/display bus)", "1.8 kOhm pull-up to VDD_3V3 on the module (CM4: to CM4_3.3V)")
+F(80, "SCL0", "I2C2_SCL", "D17", "I2C2 SCL (Pi SCL0)", "1.8 kOhm pull-up to VDD_3V3 on the module (CM4: to CM4_3.3V)")
 F(55, "GPIO14", "uart0_txd", "E16", "UART0 TXD (Pi TXD0; AM335x ROM boot console)")
 F(51, "GPIO15", "uart0_rxd", "E15", "UART0 RXD (Pi RXD0)")
 F(37, "GPIO7", "spi0_cs1", "C15", "SPI0 CS1 (Pi SPI0_CE1)")
@@ -79,7 +79,7 @@ F(69, "SD_DAT2", "mmc0_dat2", "F18", "MMC0 DAT2")
 F(61, "SD_DAT3", "mmc0_dat3", "F17", "MMC0 DAT3")
 for p in (64, 68, 70, 72): S(p, None, note="NC: MMC0 is 4-bit")
 F(75, "SD_PWR_ON", "gpio0_16", "J18", "GPIO gpio0_16 (drive high to power the carrier's SD card)",
-  "the ball is pulled low after reset (SPRS717L Table 4-2): the carrier's SD switch stays off through the ROM boot unless a pull-up is fitted")
+  "10 kOhm pull-up to VDD_3V3 on the module (CM4 datasheet pin 75: needed to boot from the SD card), overriding the ball's internal pull-down so the carrier's SD switch is on through the ROM boot")
 # USB: CM4 USB 2.0 pair on USB0 (the ROM's USB boot port), OTG ID on USB0_ID
 F(105, "USB0_DP", "USB0_DP", "N17", "USB0 D+ (90 ohm pair)")
 F(103, "USB0_DM", "USB0_DM", "N18", "USB0 D-")
@@ -90,10 +90,11 @@ F(95, "PI_LED_NPWR", "gpio3_4", "J17", "GPIO gpio3_4", "active-low power LED dri
 F(97, "CAMERA_GPIO", "gpio0_29", "H18", "GPIO gpio0_29")
 # ---- control pins ----
 F(92, "RUN_PG", "porz", "B15", "AM335x PWRONRSTn (cold reset input)",
-  "CM4 RUN_PG: low resets the CPU, high = power good. Needs the module's power-good source and a 10 kOhm pull-up to 3.3 V (not on this board yet)")
+  "CM4 RUN_PG: low resets the CPU, high = power good. Driven by the PMIC PGOOD through an open-drain buffer (SN74LVC1G07), 10 kOhm pull-up to VDD_3V3: the carrier may also pull it low")
 F(100, "NEXTRST", "nRESETIN_OUT", "A10", "AM335x WARMRSTn (open-drain reset output with internal pull-up)",
   "low while the processor is in reset, released when it runs (CM4 nEXTRST)")
 
+S(99, "GLOBAL_EN", note="enable of the module power tree: the TPS22918 load switch between +5 V and the PMIC; 100 kOhm pull-up to +5 V on the module as on the CM4. Low cuts the PMIC input (lowest-power state); releasing it powers the module up again")
 # ---- not provided by this module ----
 for p, c in cm4.items():
     if p in M: continue
@@ -109,8 +110,7 @@ for p, c in cm4.items():
            "SD 1.8 V signalling is not supported (MMC0 runs at 3.3 V)" if c == "SD_VDD_OVERRIDE" else
            "no on-module EEPROM" if c == "EEPROM_nWP" else
            "no video DAC" if c == "VDAC_COMP" else
-           "no USB boot strap yet (needs a SYSBOOT strap on the module)" if c == "nRPIBOOT" else
-           "needs the module power tree (PMIC enable): not on this board yet" if c == "GLOBAL_EN" else "not connected")
+           "not supported: the AM3354 boot order is fixed by the SYSBOOT straps (MMC0, SPI0, UART0, USB0); with no bootable SD card the ROM falls through to UART0 and USB0 by itself" if c == "nRPIBOOT" else "not connected")
     S(p, None, note="NC: " + why)
 assert len(M) == 200, len(M)
 assert [p for p in M if M[p]["net"] == "GND"] == [p for p, c in cm4.items() if c == "GND"]
@@ -123,4 +123,4 @@ with open(fab + "/cm4-pinmap.csv", "w", newline="") as f:
     for p in sorted(M):
         v = M[p]; w.writerow([p, "J1" if p <= 100 else "J2", v["cm4"], v["net"] or "NC", v["ball"] or "", mux[v["ball"]]["pad"] if v["ball"] else "", "" if v["mode"] is None else v["mode"], v["func"], v["note"]])
 from collections import Counter
-print("pins", len(M), Counter("NC" if v["net"] is None else "GND" if v["net"] == "GND" else "power" if v["net"] in ("VIN_5V", "VDD_3V3", "VDD_1V8") else "signal" for v in M.values()), "signals", len(signals) + 1)
+print("pins", len(M), Counter("NC" if v["net"] is None else "GND" if v["net"] == "GND" else "power" if v["net"] in ("VIN_5V", "CM4_3V3", "CM4_1V8", "GLOBAL_EN") else "signal" for v in M.values()), "signals", len(signals) + 1)

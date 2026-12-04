@@ -129,7 +129,7 @@ for (let it = 1; it <= MAXIT; it++) { let failed = 0
   for (const n of nets) { if (!n.path) { nbad++; badNets.push(n.name + "(unrouted)"); continue } const { bad, padClash } = conflicts(n)
     for (const u of bad) { const l = u >= NN ? 1 : 0, c = u % NN; hist[l][c] = Math.min(hist[l][c] + 0.4, 6); histV[c] = Math.min(histV[c] + 0.2, 3) } if (padClash) histPad[n.pad!] += 1.5
     if (bad.length || padClash) { nbad++; badNets.push(n.name) } }
-  if (it % 5 === 0 || nbad === 0) console.log(`iter ${it}: ${nbad} nets in conflict, ${failed} unrouted, pres ${pres.toFixed(2)}, ${((performance.now() - t0) / 1e3).toFixed(0)}s ${nbad && nbad < 8 ? badNets.join(" ") : ""}`)
+  if (it % 5 === 0 || nbad === 0) console.log(`iter ${it}: ${nbad} nets in conflict, ${failed} unrouted, pres ${pres.toFixed(2)}, ${((performance.now() - t0) / 1e3).toFixed(0)}s ${nbad && nbad < 30 ? badNets.join(" ") : ""}`)
   if (nbad === 0) { solved = true; break }
   pres = Math.min(pres * 1.25, 25); for (let i = order.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [order[i], order[j]] = [order[j], order[i]] } }
 // ---------- output ----------
