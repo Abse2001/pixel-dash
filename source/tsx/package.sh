@@ -18,4 +18,5 @@ mkdir -p "$D/source/tsx" "$D/source/ddr"
 for f in build.tsx check.ts export.ts geom.ts plan.ts planes.ts route-signals.ts route.sh make.sh layers.py irdrop.py irdrop3d.py hs_loop.py plot.py plot-planes.py power-balls.json; do cp "module/$f" "$D/source/"; done
 cp module/tsx/{gen.ts,index.tsx,render.ts,package.sh} "$D/source/tsx/"; cp module/ddr/*.py "$D/source/ddr/"
 mkdir -p "$D/source/cm4"; cp module/cm4/*.py module/cm4/*.json "$D/source/cm4/"
+mkdir -p "$D/source/power"; cp module/power/ee2pads.py module/power/fp_*.json "$D/source/power/" # the power parts' land patterns (EasyEDA footprints by LCSC number) and their converter
 rm -f "$D/index.circuit.json"

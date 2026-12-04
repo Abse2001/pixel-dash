@@ -223,25 +223,27 @@ whose balls the DDR copper boxes in; the CM4 pin map uses none of those balls, s
 - DDR block unchanged from the previous release: every segment and via of the 50 DDR signals and DDR_ZQ in
   `board-data.json` is identical to release 0.5.2 (only the DDR_VTP calibration resistor's link differs: R_VTP sits
   6.6 mm from the J3 ball on the bottom side, linked by a routed trace).
-- Whole board (`check.ts`): 112/112 nets one piece, no shorts, minimum clearance 0.100 mm, drill walls >= 0.30 mm
-  apart, hole wall to other copper >= 0.200 mm, through vias only (571), and the CM4 checks above: all PASS.
+- Whole board (`check.ts`): 151/151 nets one piece, no shorts, minimum clearance 0.100 mm, drill walls >= 0.30 mm
+  apart, hole wall to other copper >= 0.200 mm, through vias only (738), and the CM4 checks above: all PASS.
 - The tscircuit build of `index.tsx` (`tsci build`, CLI 0.1.2487 / core 0.0.2464) passes the same whole-board check
-  (571 vias, 112/112 nets, the CM4 checks).
+  (738 vias, 151/151 nets, the CM4 checks; no tscircuit build errors).
 - Independent audit of the fabrication files (`audit-gerbers.py`: only the Gerbers and the drill file, parsed with
-  gerbonara, and the planned pad nets): 0 shorts, 0 opens over 112 nets, all 571 plated holes on copper on both
-  outer layers, solder mask and paste on all 804 net pads, every via outside a pad tented on both sides.
+  gerbonara, and the planned pad nets): 0 shorts, 0 opens over 151 nets, all 738 plated holes on copper on both
+  outer layers, solder mask and paste on all 1006 net pads, every via outside a pad tented on both sides.
 - Bypass counts and distances per Table 7-64/7-65 (`plan.ts`): processor 20 x 100 nF within 8.00 mm (315 mil) of
   400 mil, memory 12 within 0.57 mm (22 mil) of 150 mil, 2 x 10 uF bulk each.
 - Part spacing for JLCPCB assembly (their SMD minimum-spacing table: 0.15 mm between 0201/0402 parts, 0.18 mm with
-  an 0603, 1.0 mm from a chip to a BGA): pads of different parts >= 0.206 mm apart, parts >= 1.05 mm from the BGA
+  an 0603, 1.0 mm from a chip to a BGA): pads of different parts >= 0.184 mm apart (same net or not; the planner now enforces 0.18 mm), parts >= 1.05 mm from the BGA
   bodies on the same side. tscircuit's courtyard-overlap warnings are its own rule; JLCPCB's table names none.
-- Plane voltage drop (from release 0.5.2, not re-run for this layout; `irdrop3d.py`: all four inner layers joined at the vias, 17.5 um copper, plated 0.1 mm barrels;
-  `power-results.txt`): VDD_CORE 18.1 mV at 0.4 A (1.6 % of 1.1 V: layer 4 between the chips now carries DDR signals,
-  so the core copper reaches the processor around them), VDD_MPU 5.1 mV at 1 A, VDDS_DDR 2.3 mV at 0.6 A,
-  VDD_1V8 13 mV at 0.2 A, VDD_3V3 12 mV at 0.25 A.
-- DDR bypass connection (release 0.5.2, not re-run; `hs_loop.py`): 14 of the 20 processor HS capacitors have their VDDS_DDR via in the VDDS_DDR
-  fill on layer 3; plane spreading inductance 0.34-0.73 nH each, 67 pH for the fourteen in parallel including their
-  vias. The other six sit under the processor on VDDS_DDR ball vias that lie outside that fill and are not counted.
+- Plane voltage drop (`irdrop3d.py`, re-run on this layout: all four inner layers joined at the vias, 17.5 um copper,
+  plated 0.1 mm barrels, each rail held at its regulator's output-capacitor via; `power-results.txt`): VDD_CORE
+  21.5 mV at 0.4 A (2.0 % of 1.1 V), VDD_MPU 9.0 mV at 1 A, VDDS_DDR 3.5 mV at 0.6 A, VDD_1V8 28.9 mV at 0.2 A (1.6 %),
+  VDD_3V3 3.1 mV at 0.25 A. The DCDC2 / DCDC3 outputs each enter the planes through one 0.1 mm via (about 1.8 mOhm;
+  the current density peaks there, 7.8 A/mm at 1 A on VDD_MPU): fine at OPP100 currents, a second via is advisable
+  before running VDD_MPU at 1 A. DCDC1 and DCDC3 regulate at sense vias on their planes (FB1, FB3), not at the balls.
+- DDR bypass connection (`hs_loop.py`, re-run): all 20 processor HS capacitors reach the VDDS_DDR fill on layer 3;
+  plane spreading inductance 0.34-1.49 nH each, 64 pH for the twenty in parallel including their vias (36 pH on an
+  ideal plane).
 - DDR layers and vias: 44 nets change layer twice, 6 not at all (CK/CKn, DQS1/DQSn1, A14, D14); both members of
   every pair take the same vias. Lengths are matched as TI's tables state them, in copper length. Layer 4 is about
   19 % slower than the outer layers, so equal lengths on different layers are not equal delays: `si/results3.txt`
@@ -266,8 +268,9 @@ whose balls the DDR copper boxes in; the CM4 pin map uses none of those balls, s
   sites are inside the DDR fan-out.
 - R_VTP (49.9 ohm on the processor's DDR_VTP) sits 6.6 mm from the J3 ball on the bottom side, linked by a routed trace.
 - C_VDDS_RTC (100 nF on VDDS_RTC) sits 8.9 mm from the D7 ball, its net on an inner layer: the space north of the
-  processor is kept free of parts for the connector signals. Top-up decoupling that found no site: C_BULK_1V8_2,
-  C_X_MPU_1, C_X_3V3_3 (planner report).
+  processor is kept free of parts for the connector signals. The three top-up capacitors that had no site in the
+  previous build are placed further out: C_BULK_1V8_2 9.6 mm from D10, C_X_MPU_1 6.4 mm and C_X_3V3_3 7.7 mm from their
+  balls (planner report).
 - Crystal Y_OSC0: LCSC C362341 (24 MHz, 10 pF, 30 ohm, +/-10/+/-20 ppm, -40..85 C) replaced C439045 (out of stock);
   same land pattern. With the 15 pF capacitors and the short routed traces the load is about 9-10 pF, which suits a
   10 pF crystal (TI Table 6-2: ESR <= 48 ohm, +/-50 ppm total, C1/C2 12-24 pF).
