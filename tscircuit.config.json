@@ -1,1 +1,10 @@
-{"mainEntrypoint":"index.tsx","alwaysUseLatestTscircuitOnCloud":false}
+{
+  "mainEntrypoint": "index.tsx",
+  "alwaysUseLatestTscircuitOnCloud": false,
+  "ignoredFiles": [
+    "solver/**",
+    "source/pipeline/**",
+    "fab/**",
+    "**/__pycache__/**"
+  ]
+}

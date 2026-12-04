@@ -10,6 +10,9 @@ a TI TPS65217D PMIC makes every AM3354 / DDR3L rail in TI's sequence, two TLV625
 1.8 V outputs, and the boot straps, reset and the CM4's on-module pull-ups are on the board ("Power tree" and "Boot and
 reset" below). Not built or powered yet; see "Open items" for what is unverified.
 
+**Handoff:** `HANDOFF-1.6mm.md` (making this a 1.6 mm board: what changes, the specs, the tools); `solver/` holds the
+DDR router branches as patch sets; `source/pipeline/` is the working tree this package was built from.
+
 ## CM4 compatibility
 
 Sources: Raspberry Pi "Compute Module 4 Datasheet" (section 3.1 and Figure 4 p. 13, Table 6 pp. 16-21, section 5.1
