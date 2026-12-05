@@ -33,7 +33,7 @@ layout = [q for q in circuit if q['type'] != 'pcb_courtyard_overlap_error']
 destination.mkdir(parents=True, exist_ok=True)
 (destination / 'index.circuit.json').write_text(json.dumps(layout, separators=(',', ':')))
 (destination / 'package.json').write_text(json.dumps({
-    'name': '@tsci/abse.am3354-ddr3-module', 'version': '0.8.0', 'private': True,
+    'name': '@tsci/abse.am3354-ddr3-module', 'version': '0.8.4', 'private': True,
     'description': 'Validated AM3354 CM4 layout, 1 mm, manually selectable 1.8/3.3 V GPIO; editable native build source on GitHub',
 }, indent=2) + '\n')
 (destination / 'tscircuit.config.json').write_text(json.dumps({

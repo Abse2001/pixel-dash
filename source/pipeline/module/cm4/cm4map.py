@@ -80,10 +80,11 @@ F(61, "SD_DAT3", "mmc0_dat3", "F17", "MMC0 DAT3")
 for p in (64, 68, 70, 72): S(p, None, note="NC: MMC0 is 4-bit")
 F(75, "SD_PWR_ON", "gpio0_16", "J18", "GPIO gpio0_16 (drive high to power the carrier's SD card)",
   "10 kOhm pull-up to VDD_3V3 on the module (CM4 datasheet pin 75: needed to boot from the SD card), overriding the ball's internal pull-down so the carrier's SD switch is on through the ROM boot")
-# USB: CM4 USB 2.0 pair on USB0 (the ROM's USB boot port), OTG ID on USB0_ID
+# USB0 is peripheral-only. Carrier USB mux control must never drive AM335x analog ID.
 F(105, "USB0_DP", "USB0_DP", "N17", "USB0 D+ (90 ohm pair)")
 F(103, "USB0_DM", "USB0_DM", "N18", "USB0 D-")
-F(101, "USB0_ID", "USB0_ID", "P16", "USB0 ID (CM4: pulled up, grounded = host)")
+S(101, "USB_ID_CARRIER", func="carrier-only USB mux control; isolated from CPU",
+  note="CM4IO R8/R11 generate about 2.5 V with J11 attached. AM335x P16 analog USB0_ID must remain open for device boot and must never be driven by this voltage. Existing control copper has a 0.40 mm edge isolation gap; no bridge fitted. USB host hub unsupported.")
 # LEDs and camera enable: GPIOs, active-low LED drive as on the CM4
 F(21, "PI_NLED_ACTIVITY", "gpio3_1", "H17", "GPIO gpio3_1", "active-low activity LED drive (software)")
 F(95, "PI_LED_NPWR", "gpio3_4", "J17", "GPIO gpio3_4", "active-low power LED drive, buffered on the carrier (as on the CM4)")
@@ -125,7 +126,7 @@ for pin, entry in M.items():
         entry['note'] = 'NC on module: voltage selected manually by matching module and carrier solder selectors. Never fit both selectors on either board.'
     if entry['net'] in ('CM4_3V3','CM4_1V8'):
         entry['note'] = 'Module output to carrier; 600 mA combined across 3.3 V and 1.8 V. Sequenced by supervisors; verify startup/shutdown under actual load on prototype.'
-M[36]['note'] = M[35]['note'] = 'Fixed 3.3 V carrier I2C interface through TCA9517; CPU/PMIC side follows GPIO_IO.'
+M[36]['note'] = M[35]['note'] = 'I2C0 shared directly with TPS65217 at 0x24; pull-ups follow selected GPIO_IO. HAT devices must match that voltage. TCA9517 serves pins 80/82, not this bus.'
 M[92]['note'] = 'Carrier RUN_PG and cold-reset interface, isolated from selected CPU I/O voltage by open-drain buffers; carrier can pull low.'
 assert len(M) == 200, len(M)
 assert [p for p in M if M[p]["net"] == "GND"] == [p for p, c in cm4.items() if c == "GND"]

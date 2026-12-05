@@ -8,7 +8,7 @@ import argparse,base64,gzip,hashlib,json
 R=Path(__file__).resolve().parents[4]
 p=argparse.ArgumentParser(description=__doc__)
 p.add_argument('destination',type=Path)
-p.add_argument('--version',default='0.8.3')
+p.add_argument('--version',default='0.8.4')
 a=p.parse_args();dest=a.destination.resolve()
 if dest.exists() and any(dest.iterdir()):raise SystemExit('Destination must be empty')
 source=R/'index.circuit.json';raw=source.read_bytes();digest=hashlib.sha256(raw).hexdigest()
@@ -34,7 +34,7 @@ runtime.write_text(runtime.read_text()+'\nif (process.argv.includes("--compact-o
 exports = {"dist/index.js": 'import circuitJson from "./index/circuit.json" with { type: "json" }; export default circuitJson;\n', "dist/index.cjs": 'module.exports = require("./index/circuit.json");\n'}
 runtime.write_text(runtime.read_text()+'\nif (process.argv.includes("--compact-output")) for (const [path, content] of Object.entries('+json.dumps(exports)+')) await Bun.write(import.meta.dir + "/" + path, content)\n')
 runtime.write_text(runtime.read_text()+'\n// This is a display SVG in pixel coordinates, never fabrication or circuit data.\n// Four decimal places limit the preview-only rounding to 0.00005 pixel.\nif (process.argv.includes("--compact-output")) {\n const preview = Bun.file(import.meta.dir + "/dist/index/pcb.svg")\n if (!await preview.exists()) throw Error("PCB preview was not generated")\n const svg = await preview.text()\n const compact = svg.replace(/\\b(d|points|transform|x|y|x1|y1|x2|y2|cx|cy|r|rx|ry|width|height|stroke-width)="([^"]*)"/g,\n  (_, name, value) => name + \'="\' + value.replace(/-?\\d+\\.\\d{5,}(?:[eE][+-]?\\d+)?/g, n => Number(n).toFixed(4).replace(/\\.?0+$/, "")) + \'"\')\n await Bun.write(preview, compact)\n}\n')
-(dest/'package.json').write_text(json.dumps({'name':'@tsci/abse.am3354-ddr3-module','version':a.version,'private':True,'description':'Validated 1 mm AM3354 CM4 layout with manual 1.8/3.3 V GPIO selection; lossless build transport'},indent=2)+'\n')
+(dest/'package.json').write_text(json.dumps({'name':'@tsci/abse.am3354-ddr3-module','version':a.version,'private':True,'description':'Validated 1 mm AM3354 CM4 layout with manual 1.8/3.3 V GPIO selection and isolated device-only USB; lossless build transport'},indent=2)+'\n')
 (dest/'tscircuit.config.json').write_text(json.dumps({'mainEntrypoint':'index.circuit.json','alwaysUseLatestTscircuitOnCloud':False,'buildCommand':'bun assemble-layout.ts && tsci build index.circuit.json --pcb-only && bun assemble-layout.ts --compact-output','ignoredFiles':['index.circuit.json','dist/**','node_modules/**','bun.lock','bun.lockb','tsconfig.json']},indent=2)+'\n')
 sha=lambda path:hashlib.sha256(path.read_bytes()).hexdigest()
 paths=sorted(dest.iterdir());assert len(paths)==len(files)+4

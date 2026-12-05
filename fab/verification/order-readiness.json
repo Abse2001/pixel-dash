@@ -12,6 +12,14 @@
     },
     {
       "passed": true,
+      "check": "AM3354 analog USB-ID remains isolated from carrier pin101"
+    },
+    {
+      "passed": true,
+      "check": "Full comparison with 0.8.3 preserves every other trace, pad, via, pour and mounting hole"
+    },
+    {
+      "passed": true,
       "check": "Current combined preservation guard passes: PASS DDR FREEZE: original DDR routing, stackup, support parts and nearby copper preserved."
     },
     {
@@ -117,28 +125,43 @@
     {
       "passed": true,
       "check": "Retained DDR solver validation passes"
+    },
+    {
+      "passed": true,
+      "check": "Board-specific SPL/U-Boot, Linux, DTBs and SD image pass static build checks"
+    },
+    {
+      "passed": true,
+      "check": "BSP evidence matches all current software sources"
+    },
+    {
+      "passed": true,
+      "check": "Prototype evidence explicitly retains DDR calibration and first hardware boot requirements"
     }
   ],
   "artifactsSha256": {
-    "/workspace/pixel-dash/source/pipeline/module/dist/native-check.json": "3a7a9d3e67f7ecdc68ee4eafb25a10eeb285634c5b9049b5f9198712de6d9524",
-    "/workspace/pixel-dash/source/pipeline/module/dist/exact-native-connectivity.json": "4e54e109d26c6024a05c20766e3926914e8c242721b6bdbc11fe93da75094312",
-    "/workspace/pixel-dash/source/pipeline/module/dist/rail-drop-3.3v-carrier-3.3v.json": "1d99e162c73caf2b20a3e117cd19c13c09a7fad7261e3ee3d7ea356215e9d0bd",
-    "/workspace/pixel-dash/source/pipeline/module/dist/rail-drop-3.3v-carrier-1.8v.json": "16e6c2eff9c6b09b2a6b1d5c40fa77525915f3c2484b7144bc339ca0e4096ee4",
-    "/workspace/pixel-dash/source/pipeline/module/dist/rail-drop-1.8v-carrier-3.3v.json": "7f0861277399696e4a3f899da172b0589000fb81e6875f43017361fa414a6e03",
-    "/workspace/pixel-dash/source/pipeline/module/dist/rail-drop-1.8v-carrier-1.8v.json": "b6cd10ec0d3074dc6e1e6ae1e200ed03e1cecb6c0a093e84690e1ab23098fe9d",
-    "/workspace/pixel-dash/source/pipeline/module/dist/rail-drop-3.3v-carrier-3.3v-subset-9931ec0cad.json": "aaac17a5d3788ef3bab772599a7400a7aa4996b7ea12e33bfd82654b7b3d1b36",
-    "/workspace/pixel-dash/source/pipeline/module/dist/rail-drop-3.3v-carrier-1.8v-subset-c0a4f6ee17.json": "9a38d7e4d1e08c448cbaa7a7229780e1d4fe52a5d1b0ba7fc4f3c0034dfb7c98",
-    "/tmp/cm4-cam7-3.3/audit.json": "200c05416ac0ec91afceb0c7f3f2b52bfa689aec5f4740ddff0f61bf41c7d7fa",
-    "/tmp/cm4-cam7-3.3/assembly-option.json": "0d0b4009a34b2f41f3d4436a319d43f99df234097a341d812523392d08705640",
-    "/tmp/cm4-cam7-3.3/module-gerbers.zip": "6c46d4d3af67d829df96ecec3a8b1670f905b9417375393e029deb2489e96fba",
-    "/tmp/cm4-cam7-1.8/audit.json": "259e89efdd0b9e1214e355986eab1bfae432358246b5c9c2f5e8f80264590f32",
-    "/tmp/cm4-cam7-1.8/assembly-option.json": "f3cb05fb21a72b7e3f2ba9d121c434c34012bd45b4f67c0149e6f67f927ca636",
-    "/tmp/cm4-cam7-1.8/module-gerbers.zip": "bf38f553601a163237e48791998b77a55ed18b13411a3ae79a899ad5c64648f1",
-    "/workspace/pixel-dash/source/pipeline/module/dist/courtyard-exceptions.json": "2d46b35b7ecf2b4add7ba129f5a5ccb2ef33857b385dafa55de99d822fd05f7c",
-    "/workspace/cm4-tsci-release-manifest.json": "79f3d110dc98522ece3dd4fbd09d7e213d621e353eefeb4bba13215c0889f5f4",
-    "/workspace/cm4-tsci-release/tscircuit.config.json": "be885e26e706bc3ada00b4af86f983113ec657932652f84641a61dac0db27d0a",
-    "/workspace/cm4-tsci-final/dist/index/circuit.json": "9356c9fce3a20178a217582aaccc276f69fb27a0eee05ae469b2663b6ffee3d1",
+    "/workspace/pixel-dash/source/pipeline/module/dist/native-check.json": "8c3a96fb0f9bad7557cfea95a5ff40727ba771a9a98ab2cbccaabbe2401bb678",
+    "/workspace/pixel-dash/source/pipeline/module/dist/exact-native-connectivity.json": "e8dcef34866eec2abd3c9651320000e751d3d3b981bb42357fd610a3c456b249",
+    "/workspace/pixel-dash/source/pipeline/module/dist/usb-device-isolation.json": "15edcc22f82c633025d600cd274bc3a7d47f318ec4eb6a38d2109d07e46b4da0",
+    "/workspace/pixel-dash/source/pipeline/module/dist/linux-copper-delta.json": "e81212cfd53be15f951c703c85e257f545950a5a3d562b4e5b1b07c3fcfc1f48",
+    "/workspace/pixel-dash/source/pipeline/module/dist/rail-drop-3.3v-carrier-3.3v.json": "812d880db0c32f034f38cd4f5f2dc953374d37ac0696d6f9d2639c512d7f746e",
+    "/workspace/pixel-dash/source/pipeline/module/dist/rail-drop-3.3v-carrier-1.8v.json": "15a95c10f096f5a691b82a61b43a29dab53988a0450353763f0cf3eb47e54688",
+    "/workspace/pixel-dash/source/pipeline/module/dist/rail-drop-1.8v-carrier-3.3v.json": "30ebc63948eebbbae9ba7c33a53721035e890a0974c7d9a05506512a46d15acb",
+    "/workspace/pixel-dash/source/pipeline/module/dist/rail-drop-1.8v-carrier-1.8v.json": "07715bf9a6d9d349e662ca93f6cd355417fe91fbbed22dd3c4236047cf82d72d",
+    "/workspace/pixel-dash/source/pipeline/module/dist/rail-drop-3.3v-carrier-3.3v-subset-9931ec0cad.json": "06715fb8f6a217f56d3fefc5f13c48d382ec55dd0fe0e44fb65172682016731d",
+    "/workspace/pixel-dash/source/pipeline/module/dist/rail-drop-3.3v-carrier-1.8v-subset-c0a4f6ee17.json": "fa83195a9e3f9a7053932a0820cb2a0972c6bf7d3462688dec7318c70f27eac7",
+    "/tmp/cm4-linux-cam-3.3/audit.json": "0bf229fe5e1e67e6427779d31f8935d09a44c68fb5f4b5851ff0d9d98eae246f",
+    "/tmp/cm4-linux-cam-3.3/assembly-option.json": "0d0b4009a34b2f41f3d4436a319d43f99df234097a341d812523392d08705640",
+    "/tmp/cm4-linux-cam-3.3/module-gerbers.zip": "3d2ff204ac1c88b055ac6de1bf60a1c82fae69a8f67dbe66e2f1cef495ad9c37",
+    "/tmp/cm4-linux-cam-1.8/audit.json": "25f641636909f13ecfc80fa01ed4d07235a710a7a351b5ff6a5a4957f3d80bfd",
+    "/tmp/cm4-linux-cam-1.8/assembly-option.json": "f3cb05fb21a72b7e3f2ba9d121c434c34012bd45b4f67c0149e6f67f927ca636",
+    "/tmp/cm4-linux-cam-1.8/module-gerbers.zip": "6932a061158b576c41d99fef5f69aff052b668fcc0dc365aeccdc5f2fb5957b6",
+    "/workspace/pixel-dash/source/pipeline/module/dist/courtyard-exceptions.json": "ea77b5ff6a0a9b82f3ddd1cc8995f65e33d96ad2a15229ac1637d9b1bfc43abd",
+    "/workspace/cm4-linux-native-project-final-manifest.json": "f190acad2f1798ce80502edbbc4baab12321ac5ef73b51cb03a2c0b6a7130286",
+    "/workspace/cm4-linux-native-project-final/tscircuit.config.json": "be885e26e706bc3ada00b4af86f983113ec657932652f84641a61dac0db27d0a",
+    "/workspace/cm4-linux-native-cli/dist/index/circuit.json": "a8ad4b9aee7fed502e100b59d2d8f4b17baeb429fafd39353bb2325bec597124",
     "/workspace/pixel-dash/tscircuit.config.json": "fd3ea0be1f63c543f1d4c3f88c0ab4176375829acd84a29df15d84579dde21bc",
-    "/workspace/pixel-dash/source/pipeline/module/dist/ddr-validation.json": "63d56bacc7122535bee94f2de4729762e3d7e879796e7b90d41ffbd488072cbd"
+    "/workspace/pixel-dash/source/pipeline/module/dist/ddr-validation.json": "63d56bacc7122535bee94f2de4729762e3d7e879796e7b90d41ffbd488072cbd",
+    "/workspace/pixel-dash/source/pipeline/module/dist/linux-bsp-build.json": "6d13cf4bcbbb203d2c727eb1d2d821f1ac1435a1ac2464cba59b8159cd14b0c3"
   }
 }

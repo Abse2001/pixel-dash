@@ -24,7 +24,7 @@ for mode,source in [('3v3',a.assembly_3v3),('1v8',a.assembly_1v8)]:
   shutil.copy2(source/name,dest/name)
  shutil.copytree(source/'gerbers',dest/'gerbers')
 proof=target/'verification';proof.mkdir()
-for name in ['order-readiness.json','native-check.json','ddr-validation.json','courtyard-exceptions.json','freeze-negative-tests.json']:
+for name in ['order-readiness.json','native-check.json','ddr-validation.json','courtyard-exceptions.json','freeze-negative-tests.json','usb-device-isolation.json','linux-bsp-build.json','linux-copper-delta.json']:
  shutil.copy2(R/'dist'/name,proof/name)
 for gpio in ('3.3','1.8'):
  for carrier in ('3.3','1.8'):
@@ -43,6 +43,13 @@ shutil.copytree(R/'fab/views',target/'views')
 
 The local release gate passes. No assembled board has been powered or qualified.
 Use one complete assembly folder; never mix its BOM/CPL/paste with the other option.
+
+This revision isolates AM3354 analog USB0_ID from carrier pin101 with a 0.40 mm
+copper gap. USB0 is device-only; J11 may connect to a PC after assembled-board
+checks. The carrier USB host hub is unsupported. Older tscircuit 0.8.3 lacks
+this fix and must not be used for J11 boot. Linux BSP and first-board procedures
+are in `software/am3354-cm4/` on GitHub; they are not tscircuit build inputs.
+DDR calibration and hardware Linux boot remain unverified.
 
 | Assembly | Module fitted | Module empty | Official CM4 IO Board fitted | Carrier empty |
 |---|---|---|---|---|

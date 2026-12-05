@@ -44,7 +44,7 @@ These historical corners explain the precision-divider change. Current reports i
 
 ## Current verification result
 
-The applied local candidate passes the DDR/USB/SD/oscillator preservation guard, all 838 original-land locks, and the native board check: 165/165 functional nets connected, zero shorts, 1,131 physical pads and 871 through vias satisfy the physical checks, and all 200 carrier lands align. The disconnected traces can therefore be routed without changing protected copper. Fresh independent Gerber audits of both GPIO assembly options pass on this candidate.
+The applied local candidate passes the DDR/USB/SD/oscillator preservation guard, all 838 original-land locks, and the native board check: 166/166 functional nets connected, zero shorts, 1,131 physical pads and 871 through vias satisfy the physical checks, and all 200 carrier lands align. The disconnected traces can therefore be routed without changing protected copper. Fresh independent Gerber audits of both GPIO assembly options pass on this candidate.
 
 Restoring VIN copper and relocating added low-speed controls reduced primary input loss from approximately 512 mV to 71 mV at a combined 1.755 A modeled load. The SD power-control crossing now uses inner2/bottom instead of cutting the inner3 VIN feed. The widened carrier 1.8 V output has approximately 2.8 mV loss at 600 mA on the 0.025 mm grid. All four full DC cases, refined critical-rail checks, both independent final CAM audits and the exact-layout project build pass. The released prototype package is in `fab/`, with matching hashes and verification. Reports must match the final circuit and checker hashes; earlier intermediate reports are not acceptance evidence.
 
@@ -76,3 +76,20 @@ python3 source/pipeline/module/check-ddr-freeze.py
 The bundled solvers were restored locally at `/workspace/cm4-local-solver` and `/workspace/cm4-repair-solver`. The original DDR routing validator reported 50/50 connections, zero DRC issues, 3/3 bus groups and 3/3 pairs matched. That verdict does not independently check the physical return planes or certify CM4 carrier operation. Larger-via/thicker-board experiments remain outside the active repository and are not part of this 1.0 mm target.
 
 Sources: [Raspberry Pi CM4 datasheet](https://datasheets.raspberrypi.org/cm4/cm4-datasheet.pdf), [official CM4 IO Board design](https://datasheets.raspberrypi.org/cm4io/CM4IO-KiCAD.zip), [TLV62569 datasheet](https://www.ti.com/lit/ds/symlink/tlv62569.pdf), [AM335x datasheet](https://www.ti.com/lit/ds/symlink/am3354.pdf).
+
+
+## Linux bring-up revision, 0.8.4
+
+The USB0_ID control route is split by a 0.40 mm copper gap. AM3354 P16 is open
+for device boot; connector pin101 retains only its carrier-side stub. CM4IO
+R8/R11 present about 2.5 V to that pin with J11 attached, while AM335x analog ID
+must never see an external voltage source. Old release0.8.3 therefore must not
+be connected to J11. The revised board supports USB0 peripheral operation;
+the carrier USB host hub is unsupported. All original drills, physical pads,
+locked DDR/USB-data/SD/oscillator traces and reference copper remain unchanged.
+
+The board-specific Linux BSP is in `software/am3354-cm4/`. Cross-build/static
+verification is distinct from hardware qualification: no board has booted, and
+DDR PHY ratios, power/reset transients and USB enumeration require bench tests.
+I2C0 pins35/36 follow GPIO_IO and share PMIC address0x24; the fixed-voltage
+TCA9517 is on I2C2 pins80/82.

@@ -24,6 +24,26 @@ functions are left unconnected; full Raspberry Pi peripheral equivalence is not
 claimed. The authoritative assignment is `cm4/cm4-map.json` and the generated
 `pinmap.csv`, not a Broadcom GPIO register map.
 
+## Linux boot and USB device-only revision
+
+The board-specific SPL/U-Boot, Linux device tree, kernel configuration and
+Buildroot image are in [`software/am3354-cm4`](../../../software/am3354-cm4/README.md).
+The port selects the actual single-rank 1 GiB TwinDie geometry, TPS65217D 1.35 V
+DDR rail, 600 MHz CPU at 1.1 V, UART0 and carrier microSD. GPIO voltage selection
+remains manual. No physical board has booted; DDR PHY calibration is pending.
+
+A 0.40 mm copper gap isolates AM3354 P16 USB0_ID from CM4 pin101. The official
+carrier drives pin101 near 2.5 V through R8/R11 with J11 attached; TI explicitly
+forbids applying an external voltage to its analog USB-ID input. P16 now remains
+open, selecting USB device mode. The carrier independently switches its data
+path to J11. USB host hub operation is unsupported. The original control-route
+stubs and drill remain; no timing routes or reference planes were changed.
+`check-usb-device-isolation.py` checks the exact cut and independently
+reconstructed metal. **Do not connect J11 to the old 0.8.3 module revision.**
+
+I2C0 on ID_SC/ID_SD (CM4 pins35/36) is shared directly with the PMIC and follows
+GPIO_IO. TCA9517 translates I2C2 on SCL0/SDA0 (pins80/82) to fixed carrier 3.3 V.
+
 ## Preserved timing layout
 
 DDR routes, widths, vias, matched lengths, chip positions, support components,
@@ -119,7 +139,7 @@ https://jlcpcb.com/capabilities/Capab and the preserved `si/README.md`.
 
 ## Verification and first-board qualification
 
-The active native check reports 165/165 functional nets connected, zero shorts,
+The active native check reports 166/166 functional nets connected, zero shorts,
 1,131 physical pads and 871 through vias, including official carrier alignment,
 mounting clearances and underside component checks. Independent Gerber audits
 reconstruct the exported metal and drills and check all physical pads, mask,
@@ -173,7 +193,7 @@ manifest, `assemble-layout.ts` and the two project metadata files. The supported
 CI build command decompresses and verifies the complete entry's SHA256, then
 runs the official CLI to build the unchanged circuit JSON and previews. This
 changes only upload encoding: no coordinate, route, pour, pad or component is
-modified. Release 0.8.3 source files were downloaded and hash-verified, and their
+modified. Release 0.8.4 source files were downloaded and hash-verified, and their
 reassembled layout matches the accepted snapshot exactly. Earlier incomplete/failed cloud builds are not the released project.
 The native circuit output is kept compact and byte-identical to the accepted
 snapshot. The PCB display SVG is separately compacted to four decimal places in

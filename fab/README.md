@@ -3,6 +3,13 @@
 The local release gate passes. No assembled board has been powered or qualified.
 Use one complete assembly folder; never mix its BOM/CPL/paste with the other option.
 
+This revision isolates AM3354 analog USB0_ID from carrier pin101 with a 0.40 mm
+copper gap. USB0 is device-only; J11 may connect to a PC after assembled-board
+checks. The carrier USB host hub is unsupported. Older tscircuit 0.8.3 lacks
+this fix and must not be used for J11 boot. Linux BSP and first-board procedures
+are in `software/am3354-cm4/` on GitHub; they are not tscircuit build inputs.
+DDR calibration and hardware Linux boot remain unverified.
+
 | Assembly | Module fitted | Module empty | Official CM4 IO Board fitted | Carrier empty |
 |---|---|---|---|---|
 | gpio-3v3 (default) | R_GPIO_3V3 | R_GPIO_1V8 | R5 | R4 |

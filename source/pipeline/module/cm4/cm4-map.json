@@ -278,7 +278,7 @@
    "ball": "C16",
    "mode": 0,
    "func": "I2C0 SCL (Pi ID_SC)",
-   "note": "Fixed 3.3 V carrier I2C interface through TCA9517; CPU/PMIC side follows GPIO_IO."
+   "note": "I2C0 shared directly with TPS65217 at 0x24; pull-ups follow selected GPIO_IO. HAT devices must match that voltage. TCA9517 serves pins 80/82, not this bus."
   },
   "36": {
    "cm4": "ID_SD",
@@ -286,7 +286,7 @@
    "ball": "C17",
    "mode": 0,
    "func": "I2C0 SDA (Pi ID_SD: HAT EEPROM bus)",
-   "note": "Fixed 3.3 V carrier I2C interface through TCA9517; CPU/PMIC side follows GPIO_IO."
+   "note": "I2C0 shared directly with TPS65217 at 0x24; pull-ups follow selected GPIO_IO. HAT devices must match that voltage. TCA9517 serves pins 80/82, not this bus."
   },
   "37": {
    "cm4": "GPIO7",
@@ -802,11 +802,11 @@
   },
   "101": {
    "cm4": "USB_OTG_ID",
-   "net": "USB0_ID",
-   "ball": "P16",
-   "mode": 0,
-   "func": "USB0 ID (CM4: pulled up, grounded = host)",
-   "note": ""
+   "net": "USB_ID_CARRIER",
+   "ball": null,
+   "mode": null,
+   "func": "carrier-only USB mux control; isolated from CPU",
+   "note": "CM4IO R8/R11 generate about 2.5 V with J11 attached. AM335x P16 analog USB0_ID must remain open for device boot and must never be driven by this voltage. Existing control copper has a 0.40 mm edge isolation gap; no bridge fitted. USB host hub unsupported."
   },
   "102": {
    "cm4": "PCIe_CLK_nREQ",
@@ -1749,10 +1749,6 @@
   {
    "name": "USB0_DP",
    "ball": "N17"
-  },
-  {
-   "name": "USB0_ID",
-   "ball": "P16"
   },
   {
    "name": "VIN_5V",

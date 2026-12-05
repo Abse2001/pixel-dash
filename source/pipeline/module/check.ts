@@ -57,8 +57,15 @@ for (const v of cj.filter((e) => e.type === "pcb_via")) { let net = netOf(v)
   const names = new Set([...pc.values()]), required = [...new Set(["U1","U_DDR",...plan.parts.filter((p:any)=>p.part!=="TESTPOINT").map((p:any)=>p.name)])], miss = required.filter((n: string) => !names.has(n))
   ;(miss.length ? bad : ok)(`required parts present (${required.length} checked)${miss.length ? ": MISSING " + miss.join(" ") : ""}`)
   const cnt = new Map<string, number>(); for (const it of all) if (it.kind === "pad") cnt.set(it.net, (cnt.get(it.net) ?? 0) + 1)
-  const lone = [...cnt].filter(([n, k]) => k === 1 && !n.startsWith("open:") && !n.startsWith("NC:")).map(([n]) => n)
-  ;(lone.length ? bad : ok)(`no net ends at a single pad: ${lone.length ? lone.join(" ") : "none"}`) }
+  // The two USB-ID stubs deliberately have one manufactured pad each.
+  // Check the exact endpoints; never waive other single-pad nets.
+  const expectedOpen = new Map([["USB0_ID", "U1.P16"], ["USB_ID_CARRIER", "J2.pin1"]])
+  for (const [net, ref] of expectedOpen) {
+    const lands = all.filter(it => it.kind === "pad" && it.net === net)
+    ;(lands.length === 1 && lands[0].ref === ref ? ok : bad)(`deliberately isolated ${net}: only ${ref}`)
+  }
+  const lone = [...cnt].filter(([n, k]) => k === 1 && !n.startsWith("open:") && !n.startsWith("NC:") && !expectedOpen.has(n)).map(([n]) => n)
+  ;(lone.length ? bad : ok)(`no unexpected single-pad net: ${lone.length ? lone.join(" ") : "none"}`) }
 // ---------- clearance ----------
 { let min = 9, n = 0; const worst: string[] = []
   for (const a of all) for (const b of B.near(a, 0.2) as It[]) { if (b.id <= a.id || a.net === b.net || !a.layers.some((l) => b.layers.includes(l))) continue

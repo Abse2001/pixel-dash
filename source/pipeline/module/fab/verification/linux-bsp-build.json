@@ -1,0 +1,403 @@
+{
+  "passed": true,
+  "sourceFilesSha256": {
+    "build.sh": "38d14a51a9cb3f74f40041790e1295dea5ce5e7eb0e342773897101758566f90",
+    "external.desc": "c115291dd9c0c0c9810a2c3ee8c2c8bc783cea4a797e422a12b9a7a2a55898cc",
+    "verify.py": "65f778e8d4fc3bcf8138b2b59e2a18a761112fc74e8bac59997130240c46c81c",
+    "Config.in": "41ef613dfc47cfb3aeda603d685efbd5b0fe77999ad6773bd5876b4c5ada1b8f",
+    "external.mk": "d2bb20afa97561b3445446b8d9e8318f8ea9ceec34981086ee47a78347938b67",
+    "README.md": "6760957c563e9e8bc79807ef20c7d10f68595d25bd274b71cb9a222af747da10",
+    "board/linux.config": "9d3a6302eeecafaba9eb83460769d8ed447c6ec969cb881003e083410ec8c92f",
+    "board/genimage.cfg": "e65ff2796cbfce4d7077ce9d26305112790647764b5fdc88f224d062670cc661",
+    "configs/am3354_cm4_defconfig": "a6a09ab4ef767a1d953dcf0a993a0a19312664baf04c366780060768e261f16e",
+    "overlay/etc/init.d/S40usbnet": "994a051f1f0e4b5bfb76fd894f44331dbd04f1df24f668f6973ff8b464c7d1b1",
+    "board/dts/ti/omap/am3354-cm4.dts": "620e3b0072848bc30deadb1ceb1d807a7d3877f575a8fffe4893123fa38f8e55",
+    "patches/uboot/0002-ti-musb-peripheral-ops.patch": "14fa2b5c774d93b297b19854591cafb153a1847c320d269c951b4d535bd1c5ae",
+    "patches/uboot/0001-am3354-cm4-board.patch": "32a91060bc2f124906054e06be43e36b6de50f8c921688e1a599160437f3a66e"
+  },
+  "scope": "cross-build and static boot-artifact validation; not a hardware boot",
+  "hardwareBootTested": false,
+  "ddrPhyCalibrated": false,
+  "productionQualified": false,
+  "checks": [
+    {
+      "passed": true,
+      "check": "Compiled U-Boot source contains exact 0001-am3354-cm4-board.patch"
+    },
+    {
+      "passed": true,
+      "check": "Compiled U-Boot source contains exact 0002-ti-musb-peripheral-ops.patch"
+    },
+    {
+      "passed": true,
+      "check": "Both firmware stages use the canonical board DTS"
+    },
+    {
+      "passed": true,
+      "check": "All sixteen physical SYSBOOT resistors present"
+    },
+    {
+      "passed": true,
+      "check": "Physical SYSBOOT 0x4017: 24 MHz, MMC0/SPI0/UART0/USB0"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux SOC_AM33XX"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux HIGHMEM"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux DEVTMPFS"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux SERIAL_8250_OMAP"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux I2C_OMAP"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux MFD_TPS65217"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux REGULATOR_TPS65217"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux MMC_SDHCI"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux MMC_SDHCI_PLTFM"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux MMC_SDHCI_OMAP"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux EXT4_FS"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux NOP_USB_XCEIV"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux AM335X_PHY_USB"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux USB_MUSB_DSPS"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux USB_MUSB_GADGET"
+    },
+    {
+      "passed": true,
+      "check": "USB Ethernet/RNDIS module included"
+    },
+    {
+      "passed": true,
+      "check": "Initial CPU clock remains 600 MHz; suspend disabled"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot TARGET_AM3354_CM4"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot SPL_SYS_DCACHE_OFF"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot SPL_OF_CONTROL"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot SPL_MMC"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot OMAP_SERIAL"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot SPL_DM_SERIAL"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot SPL_FS_FAT"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot SPL_USB_ETHER"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot SPL_YMODEM_SUPPORT"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot CMD_BOOTZ"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot CMD_USB_MASS_STORAGE"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot USB_FUNCTION_MASS_STORAGE"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot CMD_DFU"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot DFU_OVER_USB"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot USB_GADGET_DOWNLOAD"
+    },
+    {
+      "passed": true,
+      "check": "No board EEPROM or NAND fallback"
+    },
+    {
+      "passed": true,
+      "check": "Only USB0 peripheral enabled"
+    },
+    {
+      "passed": true,
+      "check": "Bare SPL recovery image installed"
+    },
+    {
+      "passed": true,
+      "check": "SPL fits AM335x ROM SRAM download area"
+    },
+    {
+      "passed": true,
+      "check": "MLO load address/size and bare recovery SPL match exactly"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot legacy image header and payload CRCs"
+    },
+    {
+      "passed": true,
+      "check": "Linux compiled DTS source matches canonical board description"
+    },
+    {
+      "passed": true,
+      "check": "Linked Linux kernel contains TI SDHCI driver"
+    },
+    {
+      "passed": true,
+      "check": "Installed zImage matches compiled kernel"
+    },
+    {
+      "passed": true,
+      "check": "ARM Linux zImage header"
+    },
+    {
+      "passed": true,
+      "check": "Valid DTB am3354-cm4.dtb"
+    },
+    {
+      "passed": true,
+      "check": "Board identity am3354-cm4.dtb"
+    },
+    {
+      "passed": true,
+      "check": "UART0 retained am3354-cm4.dtb"
+    },
+    {
+      "passed": true,
+      "check": "Exactly one enabled SD controller am3354-cm4.dtb"
+    },
+    {
+      "passed": true,
+      "check": "SD fixed 3.3 V / 4-bit / 25 MHz; no unwired CD/WP am3354-cm4.dtb"
+    },
+    {
+      "passed": true,
+      "check": "Only USB0 device mode am3354-cm4.dtb"
+    },
+    {
+      "passed": true,
+      "check": "PMIC at I2C0 0x24 am3354-cm4.dtb"
+    },
+    {
+      "passed": true,
+      "check": "Linux memory geometry 1 GiB at 0x80000000"
+    },
+    {
+      "passed": true,
+      "check": "All seven PMIC rails remain enabled"
+    },
+    {
+      "passed": true,
+      "check": "TPS65217D DDR rail remains 1.35 V"
+    },
+    {
+      "passed": true,
+      "check": "Valid DTB u-boot.dtb"
+    },
+    {
+      "passed": true,
+      "check": "Board identity u-boot.dtb"
+    },
+    {
+      "passed": true,
+      "check": "UART0 retained u-boot.dtb"
+    },
+    {
+      "passed": true,
+      "check": "Exactly one enabled SD controller u-boot.dtb"
+    },
+    {
+      "passed": true,
+      "check": "SD fixed 3.3 V / 4-bit / 25 MHz; no unwired CD/WP u-boot.dtb"
+    },
+    {
+      "passed": true,
+      "check": "Only USB0 device mode u-boot.dtb"
+    },
+    {
+      "passed": true,
+      "check": "PMIC at I2C0 0x24 u-boot.dtb"
+    },
+    {
+      "passed": true,
+      "check": "Valid DTB u-boot-spl.dtb"
+    },
+    {
+      "passed": true,
+      "check": "Board identity u-boot-spl.dtb"
+    },
+    {
+      "passed": true,
+      "check": "UART0 retained u-boot-spl.dtb"
+    },
+    {
+      "passed": true,
+      "check": "Exactly one enabled SD controller u-boot-spl.dtb"
+    },
+    {
+      "passed": true,
+      "check": "SD fixed 3.3 V / 4-bit / 25 MHz; no unwired CD/WP u-boot-spl.dtb"
+    },
+    {
+      "passed": true,
+      "check": "Only USB0 device mode u-boot-spl.dtb"
+    },
+    {
+      "passed": true,
+      "check": "PMIC at I2C0 0x24 u-boot-spl.dtb"
+    },
+    {
+      "passed": true,
+      "check": "MBR signature"
+    },
+    {
+      "passed": true,
+      "check": "Boot filesystem is explicit FAT32, matching MBR type"
+    },
+    {
+      "passed": true,
+      "check": "FAT32 has a valid cluster count for ROM"
+    },
+    {
+      "passed": true,
+      "check": "Bootable FAT partition1, ext4 partition2, 1 MiB alignment"
+    },
+    {
+      "passed": true,
+      "check": "Whole on-card boot.vfat matches built filesystem"
+    },
+    {
+      "passed": true,
+      "check": "Whole on-card rootfs.ext4 matches built filesystem"
+    },
+    {
+      "passed": true,
+      "check": "FAT contains exact MLO"
+    },
+    {
+      "passed": true,
+      "check": "FAT contains exact u-boot.img"
+    },
+    {
+      "passed": true,
+      "check": "FAT contains exact zImage"
+    },
+    {
+      "passed": true,
+      "check": "FAT contains exact am3354-cm4.dtb"
+    },
+    {
+      "passed": true,
+      "check": "Active rootfs UART0 login"
+    },
+    {
+      "passed": true,
+      "check": "On-image etc/inittab matches finalized rootfs"
+    },
+    {
+      "passed": true,
+      "check": "On-image etc/init.d/S40usbnet matches finalized rootfs"
+    },
+    {
+      "passed": true,
+      "check": "USB gadget startup installed"
+    },
+    {
+      "passed": true,
+      "check": "USB Ethernet module installed in rootfs"
+    },
+    {
+      "passed": true,
+      "check": "GPIO/I2C/memory diagnostics installed"
+    }
+  ],
+  "artifacts": {
+    "rootfs.ext4": {
+      "bytes": 134217728,
+      "sha256": "5cc9cf9e5bb4d63b71c6035ae191b996aa8a0d8898099432565de843886d42f0"
+    },
+    "am3354-cm4.dtb": {
+      "bytes": 63749,
+      "sha256": "f3e7494a7746126c13ca9c283238450c6f8f62e7f57a509259ed169df7ae84f2"
+    },
+    "u-boot.img": {
+      "bytes": 386268,
+      "sha256": "6cca4548dd708f7110d29dc43496c9cdce257b4bf7f8c56aab904df2bb3d5ce6"
+    },
+    "sdcard.img": {
+      "bytes": 202375168,
+      "sha256": "6feae43e14b20d83fef950a4eba575198e26bd1a1304432737a05e245fb66db9"
+    },
+    "u-boot-spl.bin": {
+      "bytes": 87042,
+      "sha256": "965f1003d6c9a348103bf7b9210d1987f221b0c7bc6559ca20e15c101e99b601"
+    },
+    "zImage": {
+      "bytes": 3925944,
+      "sha256": "10a785df62bd0d6c75aa258ad4d709d58313d407dfa02f81499d615c1580087c"
+    },
+    "MLO": {
+      "bytes": 87562,
+      "sha256": "79ab042d6a4586f0f54c079f3c5a1653761d0f50d6faa77cfd6e1ce7f34fe8ee"
+    }
+  },
+  "checkerSha256": "65f778e8d4fc3bcf8138b2b59e2a18a761112fc74e8bac59997130240c46c81c"
+}

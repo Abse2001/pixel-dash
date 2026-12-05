@@ -1,0 +1,30 @@
+From: Abse board support <noreply@abse.local>
+Subject: [PATCH] TI MUSB: retain gadget interrupt ops and guard host-only driver
+
+--- a/drivers/usb/musb-new/ti-musb.c
++++ b/drivers/usb/musb-new/ti-musb.c
+@@ -145,6 +145,7 @@
+ }
+ #endif
+ 
++#if IS_ENABLED(CONFIG_USB_MUSB_HOST)
+ static int ti_musb_host_probe(struct udevice *dev)
+ {
+ 	struct musb_host_data *host = dev_get_priv(dev);
+@@ -209,6 +210,8 @@
+ 	.priv_auto	= sizeof(struct musb_host_data),
+ };
+ 
++#endif /* CONFIG_USB_MUSB_HOST */
++
+ #if CONFIG_IS_ENABLED(DM_USB_GADGET)
+ struct ti_musb_peripheral {
+ 	struct musb *periph;
+@@ -282,7 +285,6 @@
+ 	.ops	= &ti_musb_gadget_ops,
+ 	.probe = ti_musb_peripheral_probe,
+ 	.remove = ti_musb_peripheral_remove,
+-	.ops	= &musb_usb_ops,
+ 	.plat_auto	= sizeof(struct ti_musb_plat),
+ 	.priv_auto	= sizeof(struct ti_musb_peripheral),
+ 	.flags = DM_FLAG_PRE_RELOC,
