@@ -32,7 +32,7 @@ on a current-limited assembled prototype before relying on carrier operation.
 The production tscircuit entry is `index.circuit.json`: it preserves every native
 layout record exactly and builds through the official CLI without rerouting.
 Only reviewed courtyard diagnostic markers are omitted; their physical-body
-review is included with the verification reports. Tscircuit release 0.8.1 uses
+review is included with the verification reports. Tscircuit [release 0.8.3](https://tscircuit.com/abse/am3354-ddr3-module) uses
 13 build-required files: nine losslessly compressed layout fragments, an ordered
 checksum manifest, a small assembler and two project metadata files. Its build
 restores this exact entry before running the official CLI. Gerbers, fabrication

@@ -173,9 +173,17 @@ manifest, `assemble-layout.ts` and the two project metadata files. The supported
 CI build command decompresses and verifies the complete entry's SHA256, then
 runs the official CLI to build the unchanged circuit JSON and previews. This
 changes only upload encoding: no coordinate, route, pour, pad or component is
-modified. Release 0.8.1 source files were downloaded and hash-verified, and their
-reassembled layout matches the accepted snapshot exactly. The incomplete 0.8.0
-upload is not the released project. See `fab/verification/upload-transport.json`.
+modified. Release 0.8.3 source files were downloaded and hash-verified, and their
+reassembled layout matches the accepted snapshot exactly. Earlier incomplete/failed cloud builds are not the released project.
+The native circuit output is kept compact and byte-identical to the accepted
+snapshot. The PCB display SVG is separately compacted to four decimal places in
+pixel coordinates (at most 0.00005 pixel rounding), reducing the oversized preview
+from about 83 MB to 43 MB. XML structure and non-coordinate attributes are checked.
+This is only preview encoding; circuit and fabrication geometry are unchanged.
+Publish only from a clean staging directory containing the manifest-listed files;
+never push from a validation directory with generated output. The cloud build completed without errors, and its downloaded circuit file
+matches the accepted snapshot byte-for-byte. See
+`fab/verification/upload-transport.json`.
 
 The editable native design lives in this pipeline (`plan.json`, `routes.json`,
 `pours.json`, component footprints, `build.tsx` and the guards). The older root
