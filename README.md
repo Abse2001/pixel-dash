@@ -32,9 +32,11 @@ on a current-limited assembled prototype before relying on carrier operation.
 The production tscircuit entry is `index.circuit.json`: it preserves every native
 layout record exactly and builds through the official CLI without rerouting.
 Only reviewed courtyard diagnostic markers are omitted; their physical-body
-review is included with the verification reports. The tscircuit upload contains
-only this entry and the two project metadata files. Editable design and solver
-sources, fabrication data and verification evidence remain here on GitHub.
+review is included with the verification reports. Tscircuit release 0.8.1 uses
+13 build-required files: nine losslessly compressed layout fragments, an ordered
+checksum manifest, a small assembler and two project metadata files. Its build
+restores this exact entry before running the official CLI. Gerbers, fabrication
+files and engineering reports remain here on GitHub.
 
 The older root TSX/board-data exports are retained for history and are not the
 active build entry. `HANDOFF-1.6mm.md` is historical; this revision targets 1.0 mm.

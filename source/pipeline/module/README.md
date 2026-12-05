@@ -160,11 +160,22 @@ release evidence; `package-prototype.py` collects both audited assembly options.
 Use the repository root's `fab/README.md` for the released files and process.
 Historical 1.6 mm handoff instructions do not apply to this 1.0 mm revision.
 
-For tscircuit publication, use `tsx/package-build-only.py /empty/staging/path`.
-It stages exactly `index.circuit.json`, `package.json` and `tscircuit.config.json`.
-The manifest and reviewed diagnostic exceptions stay outside the upload folder.
-The official CLI build must retain every layout record exactly. Upload no
-Gerbers, engineering reports, solver files, dependencies or build output.
+For a canonical build-only snapshot, `tsx/package-build-only.py /empty/path`
+stages `index.circuit.json`, `package.json` and `tscircuit.config.json`. The
+registry rejects the full 53 MB entry and its archive with HTTP 413. Use
+`tsx/package-upload.py /empty/upload/path` for publication: it produces 13
+build-required files, each below 2.1 MB. Push that clean directory with
+`tsci push --no-compress`. No Gerbers, manufacturing files, reports, dependencies
+or generated output are uploaded.
+
+The transport consists of nine gzip/base64 fragments, their ordered checksum
+manifest, `assemble-layout.ts` and the two project metadata files. The supported
+CI build command decompresses and verifies the complete entry's SHA256, then
+runs the official CLI to build the unchanged circuit JSON and previews. This
+changes only upload encoding: no coordinate, route, pour, pad or component is
+modified. Release 0.8.1 source files were downloaded and hash-verified, and their
+reassembled layout matches the accepted snapshot exactly. The incomplete 0.8.0
+upload is not the released project. See `fab/verification/upload-transport.json`.
 
 The editable native design lives in this pipeline (`plan.json`, `routes.json`,
 `pours.json`, component footprints, `build.tsx` and the guards). The older root
