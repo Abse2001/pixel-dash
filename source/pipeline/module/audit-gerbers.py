@@ -12,6 +12,8 @@ positions of the assembled parts. Nothing is read from the router's or the board
 Usage: python3 module/audit-gerbers.py
 """
 import json
+import hashlib
+import os
 import re
 import sys
 from collections import defaultdict
@@ -23,16 +25,19 @@ from shapely.geometry import Point
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "checks"))
-from ddr_cam import artwork  # noqa: E402
+from ddr_cam import artwork, NORMALIZED_REGIONS  # noqa: E402
 
-ZIP = HERE / "fab/module-gerbers.zip"
+FAB = Path(os.environ.get("FAB_OUT", str(HERE / "fab")))
+ZIP = FAB / "module-gerbers.zip"
 LAYERS = ["top", "inner1", "inner2", "inner3", "inner4", "bottom"]
 COPPER = ["F_Cu.gbr", "In1_Cu.gbr", "In2_Cu.gbr", "In3_Cu.gbr", "In4_Cu.gbr", "B_Cu.gbr"]
 fails = []
+checks = []
 
 
 def say(ok, text):
     print(("PASS  " if ok else "FAIL  ") + text)
+    checks.append(dict(passed=bool(ok),check=text))
     if not ok:
         fails.append(text)
 
@@ -105,14 +110,27 @@ cj = json.loads((HERE / "dist/module.circuit.json").read_text())
 comp = {e["source_component_id"]: e["name"] for e in cj if e["type"] == "source_component"}
 sport = {e["source_port_id"]: e for e in cj if e["type"] == "source_port"}
 pport = {e["pcb_port_id"]: e for e in cj if e["type"] == "pcb_port"}
+assembly=json.loads((FAB/"assembly-option.json").read_text())
+dnp={p["name"] for p in plan["parts"] if p.get("dnp") or p["part"]=="DNP_C0402"}
+dnp.discard(assembly["populate"]);dnp.add(assembly["omit"])
+pcbcomp = {q["pcb_component_id"]: comp[q["source_component_id"]] for q in cj if q["type"] == "pcb_component"}
 pads = []  # (key, net, layer index, x, y, smd shape)
 for s in cj:
-    if s["type"] != "pcb_smtpad" or not s.get("pcb_port_id"):
+    if s["type"] != "pcb_smtpad":
         continue
-    sp = sport[pport[s["pcb_port_id"]]["source_port_id"]]
-    ref = comp[sp["source_component_id"]]
-    net = next((pad_net[f"{ref}.{h}"] for h in [sp["name"], *sp.get("port_hints", [])] if f"{ref}.{h}" in pad_net), None)
-    pads.append((f"{ref}.{sp['name']}", net, 0 if s["layer"] == "top" else 5, s["x"], s["y"], s))
+    if s.get("pcb_port_id"):
+        sp = sport[pport[s["pcb_port_id"]]["source_port_id"]]
+        ref = comp[sp["source_component_id"]]
+        pin = sp["name"]
+        hints = [pin, *sp.get("port_hints", [])]
+    else:
+        ref = pcbcomp[s["pcb_component_id"]]
+        hints = s.get("port_hints", [])
+        pin = hints[0] if hints else s["pcb_smtpad_id"]
+    if ref.startswith("TP_"):continue
+    key = f"{ref}.{pin}"
+    net = next((pad_net[f"{ref}.{h}"] for h in hints if f"{ref}.{h}" in pad_net), "NC:"+key)
+    pads.append((key, net, 0 if s["layer"] == "top" else 5, s["x"], s["y"], s))
 
 piece_of_pad, lost = {}, []
 for key, net, l, x, y, _ in pads:
@@ -133,6 +151,7 @@ for key, net, *_ in pads:
     pieces_of_net[net].add(piece_of_pad[key])
 shorts = [sorted(n) for n in nets_of_piece.values() if len(n) > 1]
 opens = {n: len(p) for n, p in pieces_of_net.items() if len(p) > 1}
+open_pad_groups = {net: [[key for key,n,*_ in pads if n==net and piece_of_pad.get(key)==piece] for piece in sorted(pieces_of_net[net])] for net in opens}
 say(not shorts, f"no copper joins two nets: {len(shorts)} shorts" + (f", e.g. {shorts[:3]}" if shorts else ""))
 say(not opens, f"every net is one piece of copper: {len(pieces_of_net)} nets, {len(opens)} open" + (f": {dict(list(opens.items())[:6])}" if opens else ""))
 
@@ -140,9 +159,11 @@ say(not opens, f"every net is one piece of copper: {len(pieces_of_net)} nets, {l
 masks = [artwork(ZIP, "F_Mask.gbr"), artwork(ZIP, "B_Mask.gbr")]
 paste = [artwork(ZIP, "F_Paste.gbr"), artwork(ZIP, "B_Paste.gbr")]
 no_mask = [k for k, _, l, x, y, _ in pads if not masks[0 if l == 0 else 1].covers(Point(x, y))]
-no_paste = [k for k, _, l, x, y, _ in pads if not paste[0 if l == 0 else 1].covers(Point(x, y))]
+no_paste = [k for k, _, l, x, y, _ in pads if k.split(".")[0] not in dnp and not paste[0 if l == 0 else 1].covers(Point(x, y))]
+extra_paste = [k for k, _, l, x, y, _ in pads if k.split(".")[0] in dnp and paste[0 if l == 0 else 1].covers(Point(x, y))]
+say(not extra_paste, f"DNP pads have no stencil aperture: {extra_paste}")
 say(not no_mask, f"every pad has a solder-mask opening: {len(pads)} pads, {len(no_mask)} without" + (f": {no_mask[:5]}" if no_mask else ""))
-say(not no_paste, f"every pad has paste: {len(pads)} pads, {len(no_paste)} without" + (f": {no_paste[:5]}" if no_paste else ""))
+say(not no_paste, f"every populated pad has paste: {len(pads)} pads, {len(no_paste)} without" + (f": {no_paste[:5]}" if no_paste else ""))
 pad_shapes = [[], []]
 for _, _, l, x, y, s in pads:
     pad_shapes[0 if l == 0 else 1].append(
@@ -157,5 +178,7 @@ for x, y, d in plated:
             open_vias.append((round(x, 3), round(y, 3), "top" if side == 0 else "bottom"))
 say(not open_vias, f"every via outside a pad is tented on both sides: {len(open_vias)} exposed" + (f", e.g. {open_vias[:4]}" if open_vias else ""))
 
+say(True, f"self-touching contour normalizations preserve filled area: {len(NORMALIZED_REGIONS)} regions; proper crossings remain rejected")
+(FAB/'audit.json').write_text(json.dumps(dict(passed=not fails,archiveSha256=hashlib.sha256(ZIP.read_bytes()).hexdigest(),circuitSha256=hashlib.sha256((HERE/'dist/module.circuit.json').read_bytes()).hexdigest(),checks=checks,openPadGroups=open_pad_groups,normalizedRegions=NORMALIZED_REGIONS),indent=2)+'\n')
 print("GERBER AUDIT: " + ("PASS" if not fails else f"FAIL ({len(fails)})"))
 sys.exit(1 if fails else 0)

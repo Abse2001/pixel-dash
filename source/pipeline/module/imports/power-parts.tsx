@@ -156,6 +156,187 @@ export const L2U2_1008 = (props: any) => (
     <smtpad portHints={["pin2"]} pcbX="1.1675mm" pcbY="-0.0mm" width="1.635mm" height="2.16mm" shape="rect" />
   </footprint>} />
 )
+// TPS3808G01DBVR, TI SBVS050N Table 5-1. Same DBV-6 pad numbering as TPS22918.
+POWER_FP.RESET_TPS3808 = POWER_FP.LS_TPS22918
+export const RESET_TPS3808 = (props: ChipProps) => (
+  <chip {...props} manufacturerPartNumber="TPS3808G01DBVR" supplierPartNumbers={{ jlcpcb: ["C19653"] }}
+    footprint={<footprint>{POWER_FP.RESET_TPS3808.pads.map((p) => (
+      <smtpad key={p.pin} portHints={[p.pin]} pcbX={`${p.x}mm`} pcbY={`${p.y}mm`}
+        width={`${p.w}mm`} height={`${p.h}mm`} shape="rect" />
+    ))}</footprint>} />
+)
+
+POWER_FP.RESET_TPS3808_G18 = POWER_FP.LS_TPS22918
+export const RESET_TPS3808_G18 = (props: ChipProps) => (
+  <chip {...props} manufacturerPartNumber="TPS3808G18DBVR" supplierPartNumbers={{ jlcpcb: ["C129330"] }}
+    footprint={<footprint>{POWER_FP.RESET_TPS3808_G18.pads.map((p) => (
+      <smtpad key={p.pin} portHints={[p.pin]} pcbX={`${p.x}mm`} pcbY={`${p.y}mm`}
+        width={`${p.w}mm`} height={`${p.h}mm`} shape="rect" />
+    ))}</footprint>} />
+)
+POWER_FP.RESET_TPS3808_G33 = POWER_FP.LS_TPS22918
+export const RESET_TPS3808_G33 = (props: ChipProps) => (
+  <chip {...props} manufacturerPartNumber="TPS3808G33DBVR" supplierPartNumbers={{ jlcpcb: ["C43698"] }}
+    footprint={<footprint>{POWER_FP.RESET_TPS3808_G33.pads.map((p) => (
+      <smtpad key={p.pin} portHints={[p.pin]} pcbX={`${p.x}mm`} pcbY={`${p.y}mm`}
+        width={`${p.w}mm`} height={`${p.h}mm`} shape="rect" />
+    ))}</footprint>} />
+)
+// DNP selector footprints carry no orderable part number in generated circuit data.
+// The assembly CSV also excludes them, preventing both supply links from being fitted.
+export const R0_0402 = ({ dnp, ...props }: any) => {
+  const footprint = <footprint>
+    <smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.54mm" shape="rect" />
+    <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.54mm" shape="rect" />
+  </footprint>
+  if (dnp) return <chip {...props} manufacturerPartNumber="DNP" footprint={footprint} />
+  return <resistor {...props} resistance="0" manufacturerPartNumber="PT0402-R-070RL"
+    supplierPartNumbers={{ jlcpcb: ["C2129351"] }} footprint={footprint} />
+}
+// Unassembled probe pad for the retained warm-reset stub.
+POWER_FP.TESTPOINT = { pads: [{ pin: "pin1", x: 0, y: 0, w: .1, h: .1 }], body: [.1, .1] }
+export const TESTPOINT = (props: any) => <chip {...props} footprint={<footprint><smtpad portHints={["pin1"]} pcbX={0} pcbY={0} radius={.05} shape="circle" /></footprint>} />
+// TI PW-14 and D-8 recommended land patterns, pin numbering viewed from the top.
+POWER_FP.LEVEL_TXU0104 = {
+  pads: [
+    ...Array.from({ length: 7 }, (_, i) => ({ pin: `pin${i + 1}`, x: -2.9, y: 1.9500000000000002 - i * 0.65, w: 1.5, h: 0.45 })),
+    ...Array.from({ length: 7 }, (_, i) => ({ pin: `pin${i + 8}`, x: 2.9, y: -1.9500000000000002 + i * 0.65, w: 1.5, h: 0.45 })),
+  ],
+  body: [4.6, 5.2],
+}
+export const LEVEL_TXU0104 = (props: ChipProps) => (
+  <chip {...props} manufacturerPartNumber="TXU0104PWR" supplierPartNumbers={{ jlcpcb: ["C2938871"] }}
+    footprint={<footprint>{POWER_FP.LEVEL_TXU0104.pads.map((p) => (
+      <smtpad key={p.pin} portHints={[p.pin]} pcbX={`${p.x}mm`} pcbY={`${p.y}mm`}
+        width={`${p.w}mm`} height={`${p.h}mm`} shape="rect" />
+    ))}</footprint>} />
+)
+POWER_FP.I2C_TCA9517 = {
+  pads: [
+    ...Array.from({ length: 4 }, (_, i) => ({ pin: `pin${i + 1}`, x: -2.7, y: 1.905 - i * 1.27, w: 1.55, h: 0.6 })),
+    ...Array.from({ length: 4 }, (_, i) => ({ pin: `pin${i + 5}`, x: 2.7, y: -1.905 + i * 1.27, w: 1.55, h: 0.6 })),
+  ],
+  body: [4.2, 5.1],
+}
+export const I2C_TCA9517 = (props: ChipProps) => (
+  <chip {...props} manufacturerPartNumber="TCA9517DR" supplierPartNumbers={{ jlcpcb: ["C182421"] }}
+    footprint={<footprint>{POWER_FP.I2C_TCA9517.pads.map((p) => (
+      <smtpad key={p.pin} portHints={[p.pin]} pcbX={`${p.x}mm`} pcbY={`${p.y}mm`}
+        width={`${p.w}mm`} height={`${p.h}mm`} shape="rect" />
+    ))}</footprint>} />
+)
+// Precision feedback resistors. 0.1%, 10 ppm/K. Confirm procurement before assembly.
+export const R90K9_0P1_0402 = (props: any) => (
+  <resistor {...props} resistance="90.9k" manufacturerPartNumber="RT0402BRB0790K9L"
+    footprint={<footprint>
+      <smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.54mm" shape="rect" />
+      <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.54mm" shape="rect" />
+    </footprint>} />
+)
+export const R20K2_0P1_0402 = (props: any) => (
+  <resistor {...props} resistance="20.2k" manufacturerPartNumber="RT0402BRB0720K2L"
+    footprint={<footprint>
+      <smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.54mm" shape="rect" />
+      <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.54mm" shape="rect" />
+    </footprint>} />
+)
+export const R20K_0P1_0402 = (props: any) => (
+  <resistor {...props} resistance="20k" manufacturerPartNumber="RT0402BRB0720KL"
+    footprint={<footprint>
+      <smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.54mm" shape="rect" />
+      <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.54mm" shape="rect" />
+    </footprint>} />
+)
+export const R10K_0P1_0402 = (props: any) => (
+  <resistor {...props} resistance="10k" manufacturerPartNumber="RT0402BRB0710KL"
+    footprint={<footprint>
+      <smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.54mm" shape="rect" />
+      <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.54mm" shape="rect" />
+    </footprint>} />
+)
+// Unpopulated delay capacitor: retain the saved copper lands, omit from assembly.
+export const DNP_C0402 = (props: any) => <chip {...props} manufacturerPartNumber="DNP" footprint={<footprint>
+  <smtpad portHints={["pin1"]} pcbX="-0.420116mm" pcbY="0mm" width="0.499999mm" height="0.540004mm" shape="rect" />
+  <smtpad portHints={["pin2"]} pcbX="0.420116mm" pcbY="0mm" width="0.499999mm" height="0.540004mm" shape="rect" />
+</footprint>} />
+// TI DBV-5 inverter and AOS SOT-23 transistor, top-view numbering per manufacturer drawings.
+POWER_FP.INV_LVC1G04 = POWER_FP.BUF_LVC1G07
+POWER_FP.NFET_AO3400 = { pads: [
+  { pin: "pin1", x: 1.3, y: -.95, w: 1.1, h: .6 },
+  { pin: "pin2", x: 1.3, y: .95, w: 1.1, h: .6 },
+  { pin: "pin3", x: -1.3, y: 0, w: 1.1, h: .6 },
+], body: [3.7, 3.1] }
+POWER_FP.C22U_0805 = { pads: [
+  { pin: "pin1", x: -1.05, y: 0, w: 1.2, h: 1.4 },
+  { pin: "pin2", x: 1.05, y: 0, w: 1.2, h: 1.4 },
+], body: [3.4, 1.45] }
+POWER_FP.R1_0805 = POWER_FP.C22U_0805
+// TI DRV0006A recommended lands, 0.65 mm pitch; pad 7 is the grounded thermal pad.
+POWER_FP.LDO_GPIO_1V8 = { pads: [
+  ...Array.from({length:3},(_,i)=>({pin:`pin${i+1}`,x:-.975,y:.65-i*.65,w:.45,h:.3})),
+  ...Array.from({length:3},(_,i)=>({pin:`pin${i+4}`,x:.975,y:-.65+i*.65,w:.45,h:.3})),
+  {pin:"pin7",x:0,y:0,w:1,h:1.6},
+], body:[2.4,2.05] }
+const ownChip = (fp: string, mpn: string, lcsc: string) => (props: any) => <chip {...props} manufacturerPartNumber={mpn} supplierPartNumbers={{ jlcpcb: [lcsc] }} footprint={<footprint>{POWER_FP[fp].pads.map((p) => <smtpad key={p.pin} portHints={[p.pin]} pcbX={p.x} pcbY={p.y} width={p.w} height={p.h} shape="rect" />)}</footprint>} />
+export const LDO_GPIO_1V8 = ownChip("LDO_GPIO_1V8","TLV75518PDRVR","C2868686")
+export const INV_LVC1G04 = ownChip("INV_LVC1G04", "SN74LVC1G04DBVR", "C7827")
+// Diodes DMN2053UW DS41138 Rev 2-2, p6: X=.47, Y=.60, C=.65, G=1.30, Y1=2.50 mm.
+// Standard top-view numbering: lower-left gate 1, lower-right source 2, upper drain 3.
+POWER_FP.NFET_DMN2053UW={pads:[{pin:"pin1",x:-.65,y:-.95,w:.47,h:.6},{pin:"pin2",x:.65,y:-.95,w:.47,h:.6},{pin:"pin3",x:0,y:.95,w:.47,h:.6}],body:[2.2,2.5]}
+export const NFET_DMN2053UW=ownChip("NFET_DMN2053UW","DMN2053UW-7","C2960346")
+// TI DCK0005A recommended land pattern: 2.2 mm row centers, .65 mm pitch, .95 x .4 mm lands.
+POWER_FP.BUF_LVC1G07_DCK={pads:[{pin:"pin1",x:-1.1,y:.65,w:.95,h:.4},{pin:"pin2",x:-1.1,y:0,w:.95,h:.4},{pin:"pin3",x:-1.1,y:-.65,w:.95,h:.4},{pin:"pin4",x:1.1,y:-.65,w:.95,h:.4},{pin:"pin5",x:1.1,y:.65,w:.95,h:.4}],body:[3.15,2.35]}
+POWER_FP.INV_LVC1G04_DCK=POWER_FP.BUF_LVC1G07_DCK
+export const BUF_LVC1G07_DCK=ownChip("BUF_LVC1G07_DCK","SN74LVC1G07DCKR","C7830")
+export const INV_LVC1G04_DCK=ownChip("INV_LVC1G04_DCK","SN74LVC1G04DCKR","C8207")
+export const NFET_AO3400 = ownChip("NFET_AO3400", "AO3400A", "C20917")
+export const C22U_0805 = ownChip("C22U_0805", "CL21A226MAQNNNE", "C45783")
+export const R1_0805 = ownChip("R1_0805", "0805W8F100KT5E", "C25271")
+export const R1K8_0201 = (props: any) => <resistor {...props} resistance="1.8k" manufacturerPartNumber="RC0201FR-071K8L" supplierPartNumbers={{ jlcpcb: ["C295785"] }} footprint={<footprint>
+  <smtpad portHints={["pin1"]} pcbX="-0.241554mm" pcbY="0mm" width="0.3031mm" height="0.324mm" shape="rect" />
+  <smtpad portHints={["pin2"]} pcbX="0.241554mm" pcbY="0mm" width="0.3031mm" height="0.324mm" shape="rect" />
+</footprint>} />
+export const R1K15_0P1_0402 = (props: any) => <resistor {...props} resistance="1.15k" manufacturerPartNumber="RN73C1E1K15BTDF" supplierPartNumbers={{jlcpcb:["C4138635"]}} footprint={<footprint>
+  <smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.54mm" shape="rect" />
+  <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.54mm" shape="rect" />
+</footprint>} />
+export const R255_0P1_0402 = (props: any) => <resistor {...props} resistance="255" manufacturerPartNumber="RQ73C1E255RBTD" supplierPartNumbers={{jlcpcb:["C2098862"]}} footprint={<footprint>
+  <smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.54mm" shape="rect" />
+  <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.54mm" shape="rect" />
+</footprint>} />
+export const R2K_0P1_0402 = (props: any) => <resistor {...props} resistance="2k" manufacturerPartNumber="RT0402BRB072KL" supplierPartNumbers={{ jlcpcb: ["C852373"] }} footprint={<footprint>
+  <smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.54mm" shape="rect" />
+  <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.54mm" shape="rect" />
+</footprint>} />
+export const R1K_0P1_0402 = (props: any) => <resistor {...props} resistance="1k" manufacturerPartNumber="RT0402BRB071KL" supplierPartNumbers={{ jlcpcb: ["C852354"] }} footprint={<footprint>
+  <smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.54mm" shape="rect" />
+  <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.54mm" shape="rect" />
+</footprint>} />
 // value, package, LCSC part, planner land pattern (null: POWER_FP)
 export const POWER_INFO: Record<string, [string, string, string, string | null]> = {"C2U2_0402": ["2.2uF", "0402", "C12530", "C0402"], "C4U7_0402": ["4.7uF", "0402", "C23733", "C0402"], "C1N_0402": ["1nF", "0402", "C1523", "C0402"], "R100K_0402": ["100k 1%", "0402", "C25741", "R0402"], "R10K_0402": ["10k 1%", "0402", "C25744", "R0402"], "R4K7_0402": ["4.7k 1%", "0402", "C25900", "R0402"], "R22K_0402": ["22k 1%", "0402", "C25768", "R0402"], "R20K_0402": ["20k 1%", "0402", "C25765", "R0402"], "R1K8_0402": ["1.8k 1%", "0402", "C25871", "R0402"], "R10K_0201": ["10k 1%", "0201", "C106225", "R0201"], "PMIC_TPS65217D": ["TPS65217DRSLR", "VQFN-48 6x6", "C702315", null], "LS_TPS22918": ["TPS22918DBVR", "SOT-23-6", "C131941", null], "BUCK_TLV62569": ["TLV62569DBVR", "SOT-23-5", "C141836", null], "BUF_LVC1G07": ["SN74LVC1G07DBVR", "SOT-23-5", "C7829", null], "L2U2_1008": ["2.2uH 1.3A", "1008", "C86092", null]}
-export const POWER_COMP: Record<string, any> = { PMIC_TPS65217D, LS_TPS22918, BUCK_TLV62569, BUF_LVC1G07, C2U2_0402, C4U7_0402, C1N_0402, R100K_0402, R10K_0402, R4K7_0402, R22K_0402, R20K_0402, R1K8_0402, R10K_0201, L2U2_1008 }
+POWER_INFO.R90K9_0P1_0402 = ["RT0402BRB0790K9L 90.9k 0.1% 10ppm/K", "0402", "", "R0402"]
+POWER_INFO.R20K2_0P1_0402 = ["RT0402BRB0720K2L 20.2k 0.1% 10ppm/K", "0402", "", "R0402"]
+POWER_INFO.R20K_0P1_0402 = ["RT0402BRB0720KL 20k 0.1% 10ppm/K", "0402", "", "R0402"]
+POWER_INFO.R10K_0P1_0402 = ["RT0402BRB0710KL 10k 0.1% 10ppm/K", "0402", "", "R0402"]
+POWER_INFO.RESET_TPS3808 = ["TPS3808G01DBVR", "SOT-23-6", "C19653", null]
+POWER_INFO.RESET_TPS3808_G18 = ["TPS3808G18DBVR", "SOT-23-6", "C129330", null]
+POWER_INFO.RESET_TPS3808_G33 = ["TPS3808G33DBVR", "SOT-23-6", "C43698", null]
+POWER_INFO.R0_0402 = ["PT0402-R-070RL 0R selector, 10mOhm max", "0402", "C2129351", "R0402"]
+POWER_INFO.DNP_C0402 = ["DNP", "0402", "", "C0402"]
+POWER_INFO.LEVEL_TXU0104 = ["TXU0104PWR", "TSSOP-14", "C2938871", null]
+POWER_INFO.I2C_TCA9517 = ["TCA9517DR", "SOIC-8", "C182421", null]
+POWER_INFO.TESTPOINT = ["Copper testpoint (no assembly)", "TP", "", null]
+POWER_INFO.LDO_GPIO_1V8 = ["TLV75518PDRVR 1.8V 500mA", "WSON-6 2x2", "C2868686", null]
+POWER_INFO.INV_LVC1G04 = ["SN74LVC1G04DBVR", "SOT-23-5", "C7827", null]
+POWER_INFO.NFET_DMN2053UW = ["DMN2053UW-7 20V N-MOSFET", "SOT323", "C2960346", null]
+POWER_INFO.NFET_AO3400 = ["AO3400A", "SOT-23", "C20917", null]
+POWER_INFO.C22U_0805 = ["22uF 25V X5R", "0805", "C45783", null]
+POWER_INFO.R1_0805 = ["1R 1% 0.125W pulse discharge", "0805", "C25271", null]
+POWER_INFO.R1K8_0201 = ["1.8k 1%", "0201", "C295785", "R0201"]
+POWER_INFO.R1K15_0P1_0402 = ["RN73C1E1K15BTDF 1.15k 0.1% 10ppm/K", "0402", "C4138635", "R0402"]
+POWER_INFO.R255_0P1_0402 = ["RQ73C1E255RBTD 255 0.1% 10ppm/K", "0402", "C2098862", "R0402"]
+POWER_INFO.R2K_0P1_0402 = ["RT0402BRB072KL 2k 0.1% 10ppm/K", "0402", "C852373", "R0402"]
+POWER_INFO.R1K_0P1_0402 = ["RT0402BRB071KL 1k 0.1% 10ppm/K", "0402", "C852354", "R0402"]
+POWER_INFO.BUF_LVC1G07_DCK=["SN74LVC1G07DCKR open-drain buffer","SC70-5","C7830",null]
+POWER_INFO.INV_LVC1G04_DCK=["SN74LVC1G04DCKR inverter","SC70-5","C8207",null]
+export const POWER_COMP: Record<string, any> = { BUF_LVC1G07_DCK, INV_LVC1G04_DCK, NFET_DMN2053UW, R255_0P1_0402, R2K_0P1_0402, R1K_0P1_0402, R1K15_0P1_0402, LDO_GPIO_1V8, INV_LVC1G04, NFET_AO3400, C22U_0805, R1_0805, R1K8_0201, LEVEL_TXU0104, I2C_TCA9517, DNP_C0402, TESTPOINT, RESET_TPS3808, RESET_TPS3808_G18, RESET_TPS3808_G33, R0_0402, R90K9_0P1_0402, R20K2_0P1_0402, R20K_0P1_0402, R10K_0P1_0402, PMIC_TPS65217D, LS_TPS22918, BUCK_TLV62569, BUF_LVC1G07, C2U2_0402, C4U7_0402, C1N_0402, R100K_0402, R10K_0402, R4K7_0402, R22K_0402, R20K_0402, R1K8_0402, R10K_0201, L2U2_1008 }

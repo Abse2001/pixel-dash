@@ -1,0 +1,144 @@
+{
+  "passed": true,
+  "scope": "local prototype fabrication readiness; hardware startup/transient/thermal/DDR qualification remains required",
+  "checks": [
+    {
+      "passed": true,
+      "check": "Current native board checks pass"
+    },
+    {
+      "passed": true,
+      "check": "All functional nets connected without shorts on current copper"
+    },
+    {
+      "passed": true,
+      "check": "Current combined preservation guard passes: PASS DDR FREEZE: original DDR routing, stackup, support parts and nearby copper preserved."
+    },
+    {
+      "passed": true,
+      "check": "Native original physical lands remain frozen"
+    },
+    {
+      "passed": true,
+      "check": "Complete DC bounds: GPIO 3.3 V / carrier 3.3 V"
+    },
+    {
+      "passed": true,
+      "check": "Complete DC bounds: GPIO 3.3 V / carrier 1.8 V"
+    },
+    {
+      "passed": true,
+      "check": "Complete DC bounds: GPIO 1.8 V / carrier 3.3 V"
+    },
+    {
+      "passed": true,
+      "check": "Complete DC bounds: GPIO 1.8 V / carrier 1.8 V"
+    },
+    {
+      "passed": true,
+      "check": "Refined critical-rail DC bounds: carrier 3.3 V"
+    },
+    {
+      "passed": true,
+      "check": "Refined critical-rail DC bounds: carrier 1.8 V"
+    },
+    {
+      "passed": true,
+      "check": "Independent 3.3 V assembly CAM audit matches archive/current circuit"
+    },
+    {
+      "passed": true,
+      "check": "3.3 V assembly option identifies one matching selector"
+    },
+    {
+      "passed": true,
+      "check": "3.3 V BOM has supplier codes for every line"
+    },
+    {
+      "passed": true,
+      "check": "3.3 V BOM/CPL populate exactly the chosen selector and same parts"
+    },
+    {
+      "passed": true,
+      "check": "Independent 1.8 V assembly CAM audit matches archive/current circuit"
+    },
+    {
+      "passed": true,
+      "check": "1.8 V assembly option identifies one matching selector"
+    },
+    {
+      "passed": true,
+      "check": "1.8 V BOM has supplier codes for every line"
+    },
+    {
+      "passed": true,
+      "check": "1.8 V BOM/CPL populate exactly the chosen selector and same parts"
+    },
+    {
+      "passed": true,
+      "check": "Both assembly archives contain the same fabrication layers"
+    },
+    {
+      "passed": true,
+      "check": "Assembly variants have identical copper, drills, outline and mask (generation timestamps excluded)"
+    },
+    {
+      "passed": true,
+      "check": "All 104 conservative courtyard overlaps pass the separate physical-body review"
+    },
+    {
+      "passed": true,
+      "check": "Publication manifest matches the current accepted native layout and packager"
+    },
+    {
+      "passed": true,
+      "check": "Publication staging contains exactly three build files and no generated/fabrication directories"
+    },
+    {
+      "passed": true,
+      "check": "All publication input hashes match the manifest"
+    },
+    {
+      "passed": true,
+      "check": "Published build entry uses the supported circuit-JSON path, preserving saved copper"
+    },
+    {
+      "passed": true,
+      "check": "All non-diagnostic native records are preserved exactly; only reviewed courtyard markers are omitted"
+    },
+    {
+      "passed": true,
+      "check": "Official tscircuit CLI build output preserves every publication record exactly"
+    },
+    {
+      "passed": true,
+      "check": "GitHub root layout and active entry point match the validated publication"
+    },
+    {
+      "passed": true,
+      "check": "Retained DDR solver validation passes"
+    }
+  ],
+  "artifactsSha256": {
+    "/workspace/pixel-dash/source/pipeline/module/dist/native-check.json": "3a7a9d3e67f7ecdc68ee4eafb25a10eeb285634c5b9049b5f9198712de6d9524",
+    "/workspace/pixel-dash/source/pipeline/module/dist/exact-native-connectivity.json": "4e54e109d26c6024a05c20766e3926914e8c242721b6bdbc11fe93da75094312",
+    "/workspace/pixel-dash/source/pipeline/module/dist/rail-drop-3.3v-carrier-3.3v.json": "1d99e162c73caf2b20a3e117cd19c13c09a7fad7261e3ee3d7ea356215e9d0bd",
+    "/workspace/pixel-dash/source/pipeline/module/dist/rail-drop-3.3v-carrier-1.8v.json": "16e6c2eff9c6b09b2a6b1d5c40fa77525915f3c2484b7144bc339ca0e4096ee4",
+    "/workspace/pixel-dash/source/pipeline/module/dist/rail-drop-1.8v-carrier-3.3v.json": "7f0861277399696e4a3f899da172b0589000fb81e6875f43017361fa414a6e03",
+    "/workspace/pixel-dash/source/pipeline/module/dist/rail-drop-1.8v-carrier-1.8v.json": "b6cd10ec0d3074dc6e1e6ae1e200ed03e1cecb6c0a093e84690e1ab23098fe9d",
+    "/workspace/pixel-dash/source/pipeline/module/dist/rail-drop-3.3v-carrier-3.3v-subset-9931ec0cad.json": "aaac17a5d3788ef3bab772599a7400a7aa4996b7ea12e33bfd82654b7b3d1b36",
+    "/workspace/pixel-dash/source/pipeline/module/dist/rail-drop-3.3v-carrier-1.8v-subset-c0a4f6ee17.json": "9a38d7e4d1e08c448cbaa7a7229780e1d4fe52a5d1b0ba7fc4f3c0034dfb7c98",
+    "/tmp/cm4-cam7-3.3/audit.json": "200c05416ac0ec91afceb0c7f3f2b52bfa689aec5f4740ddff0f61bf41c7d7fa",
+    "/tmp/cm4-cam7-3.3/assembly-option.json": "0d0b4009a34b2f41f3d4436a319d43f99df234097a341d812523392d08705640",
+    "/tmp/cm4-cam7-3.3/module-gerbers.zip": "6c46d4d3af67d829df96ecec3a8b1670f905b9417375393e029deb2489e96fba",
+    "/tmp/cm4-cam7-1.8/audit.json": "259e89efdd0b9e1214e355986eab1bfae432358246b5c9c2f5e8f80264590f32",
+    "/tmp/cm4-cam7-1.8/assembly-option.json": "f3cb05fb21a72b7e3f2ba9d121c434c34012bd45b4f67c0149e6f67f927ca636",
+    "/tmp/cm4-cam7-1.8/module-gerbers.zip": "bf38f553601a163237e48791998b77a55ed18b13411a3ae79a899ad5c64648f1",
+    "/workspace/pixel-dash/source/pipeline/module/dist/courtyard-exceptions.json": "2d46b35b7ecf2b4add7ba129f5a5ccb2ef33857b385dafa55de99d822fd05f7c",
+    "/workspace/cm4-tsci-release-manifest.json": "79f3d110dc98522ece3dd4fbd09d7e213d621e353eefeb4bba13215c0889f5f4",
+    "/workspace/cm4-tsci-release/tscircuit.config.json": "be885e26e706bc3ada00b4af86f983113ec657932652f84641a61dac0db27d0a",
+    "/workspace/cm4-tsci-final/dist/index/circuit.json": "9356c9fce3a20178a217582aaccc276f69fb27a0eee05ae469b2663b6ffee3d1",
+    "/workspace/pixel-dash/tscircuit.config.json": "fd3ea0be1f63c543f1d4c3f88c0ab4176375829acd84a29df15d84579dde21bc",
+    "/workspace/pixel-dash/source/pipeline/module/dist/ddr-validation.json": "63d56bacc7122535bee94f2de4729762e3d7e879796e7b90d41ffbd488072cbd"
+  }
+}

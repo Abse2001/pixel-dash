@@ -1,0 +1,29 @@
+"""Compare physical lands against the downloaded published 1 mm board, independently of current footprints."""
+import json,sys,math
+from pathlib import Path
+R=Path(__file__).resolve().parent
+
+def geometry(circuit,refs):
+ names={q['source_component_id']:q['name'] for q in circuit if q['type']=='source_component'}
+ components={q['pcb_component_id']:names.get(q.get('source_component_id')) for q in circuit if q['type']=='pcb_component'}
+ result={name:[] for name in refs}
+ for q in circuit:
+  if q['type']!='pcb_smtpad':continue
+  name=components.get(q['pcb_component_id'])
+  if name not in result:continue
+  if q['shape']=='circle':row=[q['layer'],'circle',q['x'],q['y'],q['radius']]
+  else:
+   a=math.radians(q.get('ccw_rotation',0));c,s=math.cos(a),math.sin(a)
+   corners=sorted((round(q['x']+dx*c-dy*s,9),round(q['y']+dx*s+dy*c,9)) for dx in (-q['width']/2,q['width']/2) for dy in (-q['height']/2,q['height']/2))
+   row=[q['layer'],'polygon',*sum((list(v) for v in corners),[])]
+  result[name].append([round(v,9) if isinstance(v,(int,float)) else v for v in row])
+ return {k:sorted(v) for k,v in result.items()}
+
+if __name__=='__main__':
+ lock=json.loads((R/'frozen-inputs/published-pad-lock.json').read_text());path=Path(sys.argv[1]) if len(sys.argv)>1 else R/'dist/module.circuit.json'
+ cj=json.loads(path.read_text());actual=geometry(cj,lock['lands']);bad=[name for name,lands in lock['lands'].items() if actual.get(name)!=lands]
+ board=next(q for q in cj if q['type']=='pcb_board')
+ if (board['width'],board['height'],board['num_layers'],board['thickness'])!=(55,40,6,1):bad.append('board dimensions/layers/thickness')
+ if bad:
+  print('FAIL RENDERED FREEZE: original physical lands changed: '+', '.join(bad));raise SystemExit(1)
+ print('PASS RENDERED FREEZE: '+str(sum(map(len,actual.values())))+' original lands preserved on '+str(len(actual))+' protected components, including CPU, DDR and both CM4 headers.')

@@ -1,0 +1,985 @@
+{
+  "passed": true,
+  "circuitSha256": "8e60c7d83f0fa8c2e4405cb8a1c2669d582c5056a4fee389f699111013c873c3",
+  "checkerSha256": "b975af47432327207edd6a33c99e457d1e4bcec5d3c6846e66fbd3705dee3287",
+  "bodyEnvelopesMm": {
+    "C100N_0201": [
+      0.66,
+      0.36
+    ],
+    "R240_0201": [
+      0.66,
+      0.36
+    ],
+    "C100N_0402": [
+      1.1,
+      0.6
+    ],
+    "C1U_0402": [
+      1.1,
+      0.6
+    ],
+    "C15P_0402": [
+      1.1,
+      0.6
+    ],
+    "R1K_0402": [
+      1.05,
+      0.55
+    ],
+    "R49R9_0402": [
+      1.05,
+      0.55
+    ],
+    "C10U_0603": [
+      1.75,
+      0.95
+    ],
+    "XTAL_24M": [
+      3.3,
+      2.6
+    ]
+  },
+  "minimumRequiredBodyGapMm": 0.1,
+  "minimumObservedBodyGapMm": 0.14626271138569633,
+  "scope": "Geometric body interference review; factory assembly process/courtyard approval remains separate",
+  "checks": [
+    {
+      "parts": [
+        "Y_OSC0",
+        "C_OSC0_IN"
+      ],
+      "gapMm": 0.5500000000000043,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "Y_OSC0",
+        "C_OSC0_OUT"
+      ],
+      "gapMm": 0.5500000000000043,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_PMIC_AC1",
+        "C_PMIC_AC2"
+      ],
+      "gapMm": 0.4499999999999958,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_PMIC_LDOIN",
+        "C_LS_IN"
+      ],
+      "gapMm": 0.7499999999999964,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_PMIC_LDOIN",
+        "C_PMIC_INT"
+      ],
+      "gapMm": 0.22499999999999787,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_LS_IN",
+        "C_CM4_PG3"
+      ],
+      "gapMm": 0.3249999999999993,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_PMIC_LS2",
+        "C_PMIC_BYP"
+      ],
+      "gapMm": 0.8500000000000014,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_PMIC_BYP",
+        "C_PMIC_INT"
+      ],
+      "gapMm": 0.22499999999999787,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_RUNPG",
+        "C_I2C_A"
+      ],
+      "gapMm": 0.34999999999999787,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_SRAM_CORE",
+        "C_F7"
+      ],
+      "gapMm": 0.3076703662272013,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_SRAM_CORE",
+        "C_F9"
+      ],
+      "gapMm": 0.5273440028112628,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_VBB_MPU",
+        "C_SRAM_MPU"
+      ],
+      "gapMm": 0.4646781184469777,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_VBB_MPU",
+        "C_B9"
+      ],
+      "gapMm": 0.47558075947195755,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "R_ZQ",
+        "C_HS_RAM_K8"
+      ],
+      "gapMm": 0.5232590180780491,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "R_VTP",
+        "C_RETURN_DDR_3"
+      ],
+      "gapMm": 0.24499999999999922,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_VREF_DQ",
+        "C_HS_RAM_H2"
+      ],
+      "gapMm": 0.3199000000000005,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_VREF_CA",
+        "C_HS_RAM_N9"
+      ],
+      "gapMm": 0.46990000000000975,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_N15",
+        "C_L14"
+      ],
+      "gapMm": 0.3502000000000027,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_N15",
+        "C_N16"
+      ],
+      "gapMm": 0.3641271055646556,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_P7",
+        "C_N6"
+      ],
+      "gapMm": 0.20009999999999906,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_P7",
+        "C_N8"
+      ],
+      "gapMm": 0.20010000000000613,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_P10",
+        "C_P11"
+      ],
+      "gapMm": 0.19980000000000328,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_P10",
+        "C_N9"
+      ],
+      "gapMm": 0.20009999999999906,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_P10",
+        "C_R10"
+      ],
+      "gapMm": 0.5340819457816507,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_P10",
+        "C_R11"
+      ],
+      "gapMm": 0.7778332468202528,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_P10",
+        "C_HS_CPU_U5"
+      ],
+      "gapMm": 0.4784523040369066,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_P11",
+        "C_N12"
+      ],
+      "gapMm": 0.20010000000000613,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_P11",
+        "C_R10"
+      ],
+      "gapMm": 0.5787954658327328,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_P11",
+        "C_R11"
+      ],
+      "gapMm": 0.5340780856576508,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_P11",
+        "C_HS_CPU_U5"
+      ],
+      "gapMm": 0.6382707459821971,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_L14",
+        "C_K13"
+      ],
+      "gapMm": 0.1997999999999891,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_F7",
+        "C_F9"
+      ],
+      "gapMm": 0.3499000000000052,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_F7",
+        "C_G6"
+      ],
+      "gapMm": 0.49525758954306176,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_F7",
+        "C_G7"
+      ],
+      "gapMm": 0.35020000000000445,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_F9",
+        "C_G10"
+      ],
+      "gapMm": 0.20010000000000613,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_F9",
+        "C_HS_CPU_U1"
+      ],
+      "gapMm": 0.6359685423633658,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_F11",
+        "C_F12"
+      ],
+      "gapMm": 0.20010000000000616,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_F11",
+        "C_H13"
+      ],
+      "gapMm": 0.49511616818682225,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_F11",
+        "C_G10"
+      ],
+      "gapMm": 0.1998000000000104,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_F12",
+        "C_H13"
+      ],
+      "gapMm": 0.35009999999999764,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_N6",
+        "C_L7"
+      ],
+      "gapMm": 0.5385536277846494,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_N8",
+        "C_N9"
+      ],
+      "gapMm": 0.19989999999999952,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_N8",
+        "C_L7"
+      ],
+      "gapMm": 0.5385536277846521,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_N9",
+        "C_HS_CPU_U4"
+      ],
+      "gapMm": 0.7633084847157494,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_N9",
+        "C_HS_CPU_U5"
+      ],
+      "gapMm": 0.3397950781246948,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_N12",
+        "C_K13"
+      ],
+      "gapMm": 0.5385536277846521,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_G6",
+        "C_K6"
+      ],
+      "gapMm": 0.4999000000000038,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_G6",
+        "C_G7"
+      ],
+      "gapMm": 0.20010000000000616,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_K6",
+        "C_G7"
+      ],
+      "gapMm": 0.5384607878016777,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_K6",
+        "C_L7"
+      ],
+      "gapMm": 0.20009999999999195,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_H13",
+        "C_J12"
+      ],
+      "gapMm": 0.19979999999999976,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_K13",
+        "C_J12"
+      ],
+      "gapMm": 0.49518688391354476,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_G7",
+        "C_HS_CPU_U1"
+      ],
+      "gapMm": 0.35628625543633063,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_G7",
+        "C_HS_CPU_U2"
+      ],
+      "gapMm": 0.7181636590291736,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_L7",
+        "C_HS_CPU_U2"
+      ],
+      "gapMm": 0.6364993164221346,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_G10",
+        "C_J12"
+      ],
+      "gapMm": 0.4946919041181138,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_J12",
+        "C_HS_CPU_U6"
+      ],
+      "gapMm": 0.32057964833643027,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_R10",
+        "C_R11"
+      ],
+      "gapMm": 0.14626271138569633,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_R10",
+        "C_HS_CPU_T16"
+      ],
+      "gapMm": 0.6310821787650212,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_R10",
+        "C_X_3V3_2"
+      ],
+      "gapMm": 0.5670425650714748,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_R11",
+        "C_X_1V8_3"
+      ],
+      "gapMm": 0.2877065214785226,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_RAM_K8",
+        "C_HS_RAM_H9"
+      ],
+      "gapMm": 0.7878680155965196,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_RAM_R1",
+        "C_HS_RAM_N1"
+      ],
+      "gapMm": 0.5,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_RAM_R9",
+        "C_HS_RAM_N9"
+      ],
+      "gapMm": 0.4999000000000109,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_RAM_G7",
+        "C_HS_RAM_H9"
+      ],
+      "gapMm": 0.46990000000000803,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_RAM_D2",
+        "C_HS_RAM_F1"
+      ],
+      "gapMm": 0.3199000000000005,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_U1",
+        "C_HS_CPU_U2"
+      ],
+      "gapMm": 0.3196926082763463,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_U2",
+        "C_HS_CPU_U3"
+      ],
+      "gapMm": 0.32512693095947276,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_X4",
+        "C_HS_CPU_U7"
+      ],
+      "gapMm": 0.6892435466459667,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_BULK_3V3",
+        "C_TX_A"
+      ],
+      "gapMm": 0.3250000000000002,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "R_VREF_TOP",
+        "R_VREF_BOT"
+      ],
+      "gapMm": 0.2499999999999991,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "R_VREF_TOP",
+        "C_VREF_DIV"
+      ],
+      "gapMm": 0.22499999999999964,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_U4",
+        "C_HS_CPU_U5"
+      ],
+      "gapMm": 0.23541916604267496,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_U4",
+        "C_HS_CPU_U6"
+      ],
+      "gapMm": 0.3416776672330873,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_U8",
+        "C_HS_CPU_T16"
+      ],
+      "gapMm": 0.5623982618113803,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_T10",
+        "C_HS_CPU_T11"
+      ],
+      "gapMm": 0.29999999999999716,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_T10",
+        "C_HS_CPU_T12"
+      ],
+      "gapMm": 0.6708203932499432,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_T10",
+        "C_X_3V3_2"
+      ],
+      "gapMm": 0.70000000000001,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_T11",
+        "C_HS_CPU_T12"
+      ],
+      "gapMm": 0.5000000000000071,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_T11",
+        "C_HS_CPU_T13"
+      ],
+      "gapMm": 0.1999999999999993,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_T11",
+        "C_HS_CPU_T14"
+      ],
+      "gapMm": 0.1999999999999993,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_T11",
+        "C_X_3V3_2"
+      ],
+      "gapMm": 0.6324871619250537,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_T12",
+        "C_HS_CPU_T14"
+      ],
+      "gapMm": 0.1999999999999993,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_T12",
+        "C_HS_CPU_T16"
+      ],
+      "gapMm": 0.1999999999999993,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_T12",
+        "C_X_3V3_2"
+      ],
+      "gapMm": 0.20009999999999725,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_T13",
+        "C_HS_CPU_T14"
+      ],
+      "gapMm": 0.5,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_T13",
+        "C_HS_CPU_T15"
+      ],
+      "gapMm": 0.1999999999999993,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_T13",
+        "C_HS_CPU_T17"
+      ],
+      "gapMm": 0.5385164807134502,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_T13",
+        "C_HS_CPU_T18"
+      ],
+      "gapMm": 0.670820393249944,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_T14",
+        "C_HS_CPU_T15"
+      ],
+      "gapMm": 0.5385164807134502,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_T14",
+        "C_HS_CPU_T16"
+      ],
+      "gapMm": 0.5000000000000071,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_T14",
+        "C_HS_CPU_T17"
+      ],
+      "gapMm": 0.1999999999999993,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_T15",
+        "C_HS_CPU_T17"
+      ],
+      "gapMm": 0.5,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_T15",
+        "C_HS_CPU_T18"
+      ],
+      "gapMm": 0.6000000000000085,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_T15",
+        "C_HS_CPU_T19"
+      ],
+      "gapMm": 0.20000000000000015,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_T15",
+        "C_HS_CPU_T20"
+      ],
+      "gapMm": 0.4472135954999631,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_T16",
+        "C_HS_CPU_T17"
+      ],
+      "gapMm": 0.5385164807134567,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_T17",
+        "C_HS_CPU_T19"
+      ],
+      "gapMm": 0.6324555320336773,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_T17",
+        "C_HS_CPU_T20"
+      ],
+      "gapMm": 0.20000000000000015,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_T18",
+        "C_HS_CPU_T19"
+      ],
+      "gapMm": 0.5099019513592854,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_HS_CPU_T19",
+        "C_HS_CPU_T20"
+      ],
+      "gapMm": 0.5000000000000071,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_X_MPU_1",
+        "C_X_1V8_1"
+      ],
+      "gapMm": 0.5001000000000104,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_X_1V8_1",
+        "C_X_1V8_2"
+      ],
+      "gapMm": 0.39051248379533055,
+      "overlapMm2": 0.0,
+      "passed": true
+    },
+    {
+      "parts": [
+        "C_CM4_PG1",
+        "C_BANK2_BULK"
+      ],
+      "gapMm": 0.45961940777125104,
+      "overlapMm2": 0.0,
+      "passed": true
+    }
+  ],
+  "failures": []
+}

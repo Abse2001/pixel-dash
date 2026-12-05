@@ -1,3 +1,4 @@
+import { guardedWrite } from "./assert-ddr-freeze"
 // Inner-layer copper for the module: L2 GND, L3 VDDS_DDR (west) + 3V3 / 1V8 (east), L4 DDR signals between the chips, core / MPU elsewhere, and the
 // few local nets that cannot run on the outer layers, L5 GND.
 // Every net first gets a 0.15 mm skeleton that reaches each of its vias (so connectivity never depends on the
@@ -213,7 +214,7 @@ function outlines(own: Int8Array, k: number) { // directed boundary edges with t
   return outers }
 const pours: any[] = []
 for (const [l, name] of LAYERS.entries()) for (const [ni, net] of NETS.entries()) for (const o of outlines(owner[l], ni + 1)) pours.push({ layer: name, net: net.name, outer: o.outer, holes: o.holes, area: +o.a.toFixed(2) })
-await Bun.write(dir + "/pours.json", JSON.stringify(pours))
+await guardedWrite(dir + "/pours.json", JSON.stringify(pours), "pours")
 report.push(`${pours.length} copper shapes, ${pours.reduce((s, p) => s + p.outer.length + p.holes.reduce((t: number, h: Pt[]) => t + h.length, 0), 0)} vertices`)
 for (const [l, name] of LAYERS.entries()) report.push(`${name}: ` + NETS.map((n, ni) => { const a = owner[l].reduce((s, v) => s + (v === ni + 1 ? 1 : 0), 0) * P * P; return a > 0.05 ? `${n.name} ${a.toFixed(0)} mm2` : "" }).filter(Boolean).join(", "))
 console.log(report.join("\n"))

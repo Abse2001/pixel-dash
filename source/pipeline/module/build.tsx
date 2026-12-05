@@ -1,3 +1,4 @@
+import { assertDdrFreeze, assertRenderedDdrFreeze } from "./assert-ddr-freeze"
 // Assembles the module: tscircuit renders the board, the two BGAs, the fixed DDR traces and every placed part;
 // the planner's vias and local traces, the routed connector signals and the inner-layer copper are then added to the
 // circuit JSON as plain PCB elements. Output: module/dist/module.circuit.json
@@ -16,6 +17,7 @@ import { CL05A105KA5NQNC } from "./imports/CL05A105KA5NQNC"
 import { DF40C_100DP_0_4V_51_ } from "./imports/DF40C_100DP_0_4V_51_"
 import { POWER_COMP } from "./imports/power-parts"
 import plan from "./plan.json"
+assertDdrFreeze()
 const COMP: Record<string, any> = { TMK063ABJ104KP_F, RC0201FR_07240RL, A_0402WGF499JTCE, CL05B104KO5NNNC, CL10A106KP8NNNC, A_0402CG150F500NT, A_0402WGF1001TCE, TXM24M0004322DBCDO00T, CL05A105KA5NQNC, DF40C_100DP_0_4V_51_ }
 const PART: Record<string, string> = { C100N_0201: "TMK063ABJ104KP_F", C100N_0402: "CL05B104KO5NNNC", C1U_0402: "CL05A105KA5NQNC", C10U_0603: "CL10A106KP8NNNC", C15P_0402: "A_0402CG150F500NT", R240_0201: "RC0201FR_07240RL", R49R9_0402: "A_0402WGF499JTCE", R1K_0402: "A_0402WGF1001TCE", XTAL_24M: "TXM24M0004322DBCDO00T", DF40_100: "DF40C_100DP_0_4V_51_" }
 const dir = import.meta.dir, E = plan.edge, CX = (E.x0 + E.x1) / 2, CY = (E.y0 + E.y1) / 2
@@ -35,13 +37,15 @@ const sel = (pad: string) => { const [ref, pin] = pad.split("."); return `.${ref
 const netlist: { key: string; from: string; to: string }[] = []
 const pourNets = new Set(pours.map((p) => p.net))
 for (const [net, pads] of padsOfNet) { if (pads.length === 2 && !pourNets.has(net)) netlist.push({ key: net, from: sel(pads[0]), to: sel(pads[1]) }); else for (const pad of pads) netlist.push({ key: `${net}:${pad}`, from: sel(pad), to: `net.${net}` }) }
+for(const p of plan.parts as any[]) if(!(COMP[PART[p.part]] ?? POWER_COMP[p.part])) throw Error("Missing component renderer: "+p.name+" / "+p.part)
 const t0 = performance.now(), circuit = new Circuit()
+circuit.schematicDisabled = true
 circuit.add(
   <board width={E.x1 - E.x0} height={E.y1 - E.y0} layers={6} thickness={1.0} routingDisabled schAutoLayoutEnabled={false} minTraceWidth={0.09} minTraceToPadEdgeClearance={0.1} minViaHoleDiameter={0.1} minViaPadDiameter={0.25} isViaInPadAllowed={true} title="AM3354 DDR3L compute module">
     <group pcbX={-CX} pcbY={-CY}>
       <AM3354BZCZD80 name="U1" pcbX={-44.8} pcbY={15.15} />
       <MT41K512M16VRP_107_IT_P name="U_DDR" pcbX={-70} pcbY={15.15} pcbRotation={270} />
-      {(plan.parts as any[]).map((p) => { const C = COMP[PART[p.part]] ?? POWER_COMP[p.part]; return <C key={p.name} name={p.name} pcbX={p.x} pcbY={p.y} pcbRotation={p.rot} layer={p.layer} {...(p.part === "XTAL_24M" ? { loadCapacitance: "12pF" } : {})} /> })}
+      {(plan.parts as any[]).map((p) => { const C = COMP[PART[p.part]] ?? POWER_COMP[p.part]; return <C key={p.name} name={p.name} pcbX={p.x} pcbY={p.y} pcbRotation={p.rot} layer={p.layer} {...(p.dnp ? { dnp: true } : {})} {...(p.part === "XTAL_24M" ? { loadCapacitance: "12pF" } : {})} /> })}
       {(plan.holes as any[]).map((h, i) => <hole key={i} name={"H" + (i + 1)} pcbX={h.x} pcbY={h.y} diameter={h.d} />)}
       {netlist.map((t) => <trace key={t.key} from={t.from} to={t.to} />)}
     </group>
@@ -68,7 +72,7 @@ for (const [name, r] of Object.entries(routes.nets) as any) { // layer runs that
   let run: any[] = []
   const flush = () => { if (run.length > 1) routed(run, 0.1, name); run = [] }
   for (const s of r.segs) { const last = run[run.length - 1], first = s.pts[0]
-    if (last && last.layer !== s.layer && Math.hypot(last.x - first.x, last.y - first.y) < 1e-3 && r.vias.some((v: any) => Math.hypot(v.x - first.x, v.y - first.y) < 1e-3)) run.push({ via: true, x: first.x, y: first.y, from: last.layer, to: s.layer })
+    if (last && last.layer !== s.layer && Math.hypot(last.x - first.x, last.y - first.y) < 1e-3 && [...r.vias, ...plan.vias].some((v: any) => Math.hypot(v.x - first.x, v.y - first.y) < 1e-3)) run.push({ via: true, x: first.x, y: first.y, from: last.layer, to: s.layer })
     else flush()
     run.push(...s.pts.map((p: any) => ({ x: p.x, y: p.y, layer: s.layer }))) }
   flush(); for (const v of r.vias) via(v, name) }
@@ -108,7 +112,12 @@ for (const p of [...pours].sort((a, b) => b.area - a.area)) cj.push({ type: "pcb
     v.subcircuit_id = link.sub; v.subcircuit_connectivity_map_key = link.key; const t = at.get(key(v.net_name, v.x, v.y)); if (t) { v.pcb_trace_id = t; onTrace++ } }
   for (const p of cj) { if (p.type !== "pcb_copper_pour") continue; const link = links.get(p.net_name); if (link) { p.subcircuit_id = link.sub; if (link.netId) p.source_net_id = link.netId } }
   console.log(`netlist: ${padsOfNet.size} nets (${srcNet.size} source_net, ${srcTraces.length} source_trace), ${ended} traces ending on a pad, ${onTrace} vias on a trace` + (unlinked.length ? `; NOT linked: ${unlinked.join(", ")}` : "")) }
+// Virtual route anchors carry netlist endpoints; they have no manufactured lands or stencil openings.
+const virtualSources=new Set(cj.filter(e=>e.type==="source_component"&&e.name?.startsWith("TP_")).map(e=>e.source_component_id))
+const virtualComponents=new Set(cj.filter(e=>e.type==="pcb_component"&&virtualSources.has(e.source_component_id)).map(e=>e.pcb_component_id))
+for(let i=cj.length-1;i>=0;i--)if(["pcb_smtpad","pcb_solder_paste"].includes(cj[i].type)&&virtualComponents.has(cj[i].pcb_component_id))cj.splice(i,1)
 await Bun.write(dir + "/dist/module.circuit.json", JSON.stringify(cj))
+assertRenderedDdrFreeze()
 const count = (t: string) => cj.filter((e) => e.type === t).length
 console.log(`rendered in ${((performance.now() - t0) / 1e3).toFixed(0)}s: components ${count("pcb_component")}, pads ${count("pcb_smtpad")}, traces ${count("pcb_trace")}, vias ${count("pcb_via")}, pours ${count("pcb_copper_pour")}; errors ${JSON.stringify(kinds)}`)
 for (const e of errs.slice(0, 5)) console.log("  ", (e.message ?? "").slice(0, 200))

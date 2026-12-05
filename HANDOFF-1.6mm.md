@@ -1,5 +1,7 @@
 # Handoff: make the AM3354 CM4 module a 1.6 mm board
 
+Historical handoff: the current local task retains the published **1.0 mm** board and freezes the DDR layout. Do not apply this 1.6 mm conversion to that task. See [the current review](CM4-COMPATIBILITY-REVIEW.md).
+
 Goal: the same module (AM3354 + DDR3L, CM4 form factor, version 0.7.0 in this branch) ordered from JLCPCB as a
 **6-layer 1.6 mm** board. Today it is 1.0 mm because every via is a 0.1 mm hole, and JLCPCB offers 0.1 mm holes only
 on boards of 1.0 mm or less (ENIG). At 1.6 mm the smallest via is **0.15 mm hole / 0.25 mm pad**.

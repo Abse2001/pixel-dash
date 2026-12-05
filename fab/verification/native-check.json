@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "failures": 0,
+  "checks": [
+    "PASS  all planned physical lands present (202 components)",
+    "PASS  rendered pads match the planned positions (1131 pads, worst offset 0.0000 mm; 210 pads without a net)",
+    "PASS  required parts present (202 checked)",
+    "PASS  no net ends at a single pad: none",
+    "PASS  outer and via copper of different nets >= 0.09 mm apart: 0 below, minimum 0.100 mm",
+    "PASS  pads of different parts on the same side >= 0.18 mm apart (JLCPCB 0402-0402 spacing; 0.15 mm pad rule): minimum 0.184 mm (C_PMIC_OUT2.pin2 / R_PU_RUN_PG.pin1)",
+    "PASS  drill holes >= 0.30 mm wall to wall: 0 pairs closer, minimum 0.300 mm at (25.16, 2.40) RTC_PWRONRST_N/NMI_N (871 holes)",
+    "PASS  through vias only (no blind or buried vias): 871 vias, 0 that do not span top to bottom, 0 layer changes of a trace without a via record",
+    "PASS  via hole wall to copper of other nets >= 0.20 mm (outer layers and via pads): 0 below, minimum 0.200 mm at (4.50, 8.80) GPIO14 / GPIO15 trace",
+    "PASS  top-side parts >= 1.0 mm from the BGA bodies: minimum 1.05 mm (Y_OSC0.pin2)",
+    "PASS  component pads clear 5 mm mounting-screw keepouts: minimum 0.650 mm at U_CARRIER_LEVEL.pin12",
+    "PASS  via copper >= 0.50 mm from mounting-hole walls: 0 violations",
+    "PASS  inner copper keeps >= 0.10 mm from the via pads of other nets: 0 violations (798 copper shapes)",
+    "PASS  inner-layer signal traces keep >= 0.10 mm from plane copper: 0 violations",
+    "PASS  no copper of different nets touches (0 contacts)",
+    "PASS  every net is one connected piece: 165/165 nets",
+    "PASS  all 39 CM4 connector signals reach their pin",
+    "PASS  CM4 outline 55 x 40 mm (datasheet 3.1): board 55 x 40 mm",
+    "PASS  4 mounting holes, 2.7 mm, at the CM4IO footprint's positions (3.5 mm inset): 4 holes, 0 missing",
+    "PASS  CM4 connectors: 200 header pads on the bottom side over their CM4IO receptacle lands (worst offset 0.0000 mm, 0 on the wrong row, 0 not on the bottom)",
+    "PASS  CM4 pin nets: all 200 pins as the pin map (cm4/cm4-map.json); GND and +5 V pins as the datasheet and the CM4IO carrier",
+    "PASS  every routed signal ends on its CM4 pin"
+  ],
+  "circuitSha256": "8e60c7d83f0fa8c2e4405cb8a1c2669d582c5056a4fee389f699111013c873c3",
+  "checkerSha256": "af44df58c7d2cb60fa790b47bbccfee6e0351b73271042d95c3d8f9cbae13210",
+  "inputsSha256": {
+    "plan": "c8304287566b828a3c903db2c412d38f7623cfc88d9a3ca94250712bc120cbb7",
+    "routes": "c400a1ee5421aeed8550446154d2247c0f90b95c0c10c46772f322b4018395cc",
+    "pours": "64099076477ca8a183392beef13fdaa91baa956c6798ee4bac689b92cf909e70"
+  }
+}

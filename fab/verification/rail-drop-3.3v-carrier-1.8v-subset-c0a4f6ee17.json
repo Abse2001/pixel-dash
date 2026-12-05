@@ -1,0 +1,55 @@
+{
+  "mode": "3.3",
+  "carrierLoadRail": "1.8",
+  "scope": "CM4_1V8",
+  "pitchMm": 0.0125,
+  "copperTemperatureC": 85.0,
+  "selectorMpn": "PT0402-R-070RL",
+  "selectorMaxResistanceOhm": 0.011,
+  "solverSha256": "c17caa6c1a88bcd2444bb86682f02a874ddcbb9a47fc2b82923cd6e53158b358",
+  "circuitSha256": "8e60c7d83f0fa8c2e4405cb8a1c2669d582c5056a4fee389f699111013c873c3",
+  "planSha256": "c8304287566b828a3c903db2c412d38f7623cfc88d9a3ca94250712bc120cbb7",
+  "assumptions": "85.0 C copper, nominal 17.5 um inner/35 um outer, 18 um via plating; DC only; 1.25 A PMIC input stress; 600 mA on one carrier output; approximate layer depths. Regulator feedback references included. Main LDO corners conservatively combine 2% accuracy, 1% line, 1% load; GPIO LDO uses 2%. Excludes connector contact resistance and transient ripple.",
+  "rails": {
+    "CM4_1V8": {
+      "copperLossMw": 2.7227396688288614,
+      "kclResidualA": 2.042810365310288e-14,
+      "currentA": 0.60061,
+      "worstDcDropMv": 2.916887546995314,
+      "maxSinkDeltaMv": 0.0,
+      "source": "V_SRC_CM4_1V8",
+      "feedbackReference": "R_CM4_1V8_FB1.pin1",
+      "pitchMm": 0.0125,
+      "loadPointDeltaMv": {
+        "J1.pin88": -2.916887546995314,
+        "J1.pin90": -2.913050975296874,
+        "U_CM4_PG1.pin5": -2.276288941158607,
+        "R_CM4_1V8_FB1.pin1": 0.0
+      },
+      "worstLoadPoints": [
+        {
+          "name": "J1.pin88",
+          "deltaMv": -2.916887546995314
+        },
+        {
+          "name": "J1.pin90",
+          "deltaMv": -2.913050975296874
+        },
+        {
+          "name": "U_CM4_PG1.pin5",
+          "deltaMv": -2.276288941158607
+        },
+        {
+          "name": "R_CM4_1V8_FB1.pin1",
+          "deltaMv": 0.0
+        }
+      ],
+      "lowDcAtConnector": 1.7570087052249306,
+      "highDcAtConnector": 1.8402458756948967,
+      "highNoLoad": 1.8402458756948967,
+      "remainingLowBudgetMv": 2.0087052249307433,
+      "remainingHighBudgetMv": 4.754124305103247
+    }
+  },
+  "dcFailures": []
+}

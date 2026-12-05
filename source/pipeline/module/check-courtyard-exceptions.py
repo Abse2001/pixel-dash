@@ -1,0 +1,42 @@
+"""Review the 104 conservative courtyard overlaps against maximum body envelopes.
+
+This checks physical interference, not a factory's preferred placement courtyard.
+All electrical pad clearances are checked separately. Sizes are millimetres and
+include conservative package/tolerance allowances above nominal 0201/0402/0603
+and TXM3225 bodies; unsupported packages are never waived automatically.
+"""
+from pathlib import Path
+import hashlib,json
+from shapely.geometry import box
+from shapely.affinity import rotate
+R=Path(__file__).resolve().parent
+circuit=R/'dist/module.circuit.json';cj=json.loads(circuit.read_text());plan=json.loads((R/'plan.json').read_text())
+sizes={'C100N_0201':(.66,.36),'R240_0201':(.66,.36),
+       'C100N_0402':(1.1,.6),'C1U_0402':(1.1,.6),'C15P_0402':(1.1,.6),
+       'R1K_0402':(1.05,.55),'R49R9_0402':(1.05,.55),
+       'C10U_0603':(1.75,.95),'XTAL_24M':(3.3,2.6)}
+sc={q['source_component_id']:q['name'] for q in cj if q['type']=='source_component'}
+pc={q['pcb_component_id']:q for q in cj if q['type']=='pcb_component'}
+parts={q['name']:q for q in plan['parts']};rows=[];failures=[]
+def body(part):
+ w,h=sizes[part['part']];x,y=part['x'],part['y']
+ return rotate(box(x-w/2,y-h/2,x+w/2,y+h/2),part['rot'],origin=(x,y))
+for error in (q for q in cj if 'error' in q['type']):
+ if error['type']!='pcb_courtyard_overlap_error':
+  failures.append(error);continue
+ a,b=[parts[sc[pc[key]['source_component_id']]] for key in error['pcb_component_ids']]
+ if a['part'] not in sizes or b['part'] not in sizes:
+  failures.append(dict(reason='Unknown body envelope',parts=[a['name'],b['name']]));continue
+ first,second=body(a),body(b);gap=first.distance(second);area=first.intersection(second).area
+ passed=a['layer']!=b['layer'] or (area==0 and gap>=.1)
+ row=dict(parts=[a['name'],b['name']],gapMm=gap,overlapMm2=area,passed=passed)
+ rows.append(row)
+ if not passed:failures.append(row)
+if len(rows)!=104:failures.append(dict(reason='Courtyard diagnostic count changed; review required',count=len(rows)))
+sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+report=dict(passed=not failures,circuitSha256=sha(circuit),checkerSha256=sha(Path(__file__)),
+ bodyEnvelopesMm=sizes,minimumRequiredBodyGapMm=.1,minimumObservedBodyGapMm=min(q['gapMm'] for q in rows),
+ scope='Geometric body interference review; factory assembly process/courtyard approval remains separate',checks=rows,failures=failures)
+(R/'dist/courtyard-exceptions.json').write_text(json.dumps(report,indent=2)+'\n')
+print(('PASS' if not failures else 'FAIL'),len(rows),'courtyard exceptions; minimum conservative body gap',report['minimumObservedBodyGapMm'],'mm')
+raise SystemExit(bool(failures))

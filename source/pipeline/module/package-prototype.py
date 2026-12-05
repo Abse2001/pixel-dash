@@ -1,0 +1,91 @@
+"""Collect the passing prototype fabrication variants and matching release evidence."""
+from pathlib import Path
+import argparse,hashlib,json,shutil
+R=Path(__file__).resolve().parent
+p=argparse.ArgumentParser(description=__doc__)
+p.add_argument('destination',type=Path)
+p.add_argument('--assembly-3v3',type=Path,required=True)
+p.add_argument('--assembly-1v8',type=Path,required=True)
+p.add_argument('--project-manifest',type=Path,required=True)
+a=p.parse_args();target=a.destination.resolve()
+if target.exists() and any(target.iterdir()):raise SystemExit('Destination must be empty')
+sha=lambda path:hashlib.sha256(path.read_bytes()).hexdigest()
+circuit=sha(R/'dist/module.circuit.json');gate=json.loads((R/'dist/order-readiness.json').read_text())
+if not gate['passed']:raise SystemExit('Readiness gate has not passed')
+# Every artifact used by the gate must still be identical.
+for path,digest in gate['artifactsSha256'].items():
+ if sha(Path(path))!=digest:raise SystemExit('Acceptance evidence changed: '+path)
+target.mkdir(parents=True,exist_ok=True)
+for mode,source in [('3v3',a.assembly_3v3),('1v8',a.assembly_1v8)]:
+ audit=json.loads((source/'audit.json').read_text())
+ if not audit['passed'] or audit['circuitSha256']!=circuit or audit['archiveSha256']!=sha(source/'module-gerbers.zip'):raise SystemExit('CAM audit mismatch')
+ dest=target/('gpio-'+mode);dest.mkdir()
+ for name in ['module-gerbers.zip','bom.csv','cpl.csv','pinmap.csv','assembly-option.json','assembly-pads.csv','audit.json']:
+  shutil.copy2(source/name,dest/name)
+ shutil.copytree(source/'gerbers',dest/'gerbers')
+proof=target/'verification';proof.mkdir()
+for name in ['order-readiness.json','native-check.json','ddr-validation.json','courtyard-exceptions.json','freeze-negative-tests.json']:
+ shutil.copy2(R/'dist'/name,proof/name)
+for gpio in ('3.3','1.8'):
+ for carrier in ('3.3','1.8'):
+  name=f'rail-drop-{gpio}v-carrier-{carrier}v.json';shutil.copy2(R/'dist'/name,proof/name)
+for carrier,scope in [('3.3','VIN_5V,VDD_3V3,GPIO_IO,CM4_3V3'),('1.8','CM4_1V8')]:
+ suffix=hashlib.sha256(scope.encode()).hexdigest()[:10]
+ name=f'rail-drop-3.3v-carrier-{carrier}v-subset-{suffix}.json';shutil.copy2(R/'dist'/name,proof/name)
+exact=json.loads((R/'dist/exact-native-connectivity.json').read_text())
+summary={k:v for k,v in exact.items() if k!='components'}
+summary['fullReportSha256']=sha(R/'dist/exact-native-connectivity.json')
+(proof/'exact-connectivity-summary.json').write_text(json.dumps(summary,indent=2)+'\n')
+shutil.copy2(a.project_manifest,proof/'publication-manifest.json')
+shutil.copy2(R/'power-results.txt',proof/'power-results.txt')
+shutil.copytree(R/'fab/views',target/'views')
+(target/'README.md').write_text('''# Validated 1.0 mm prototype fabrication package
+
+The local release gate passes. No assembled board has been powered or qualified.
+Use one complete assembly folder; never mix its BOM/CPL/paste with the other option.
+
+| Assembly | Module fitted | Module empty | Official CM4 IO Board fitted | Carrier empty |
+|---|---|---|---|---|
+| gpio-3v3 (default) | R_GPIO_3V3 | R_GPIO_1V8 | R5 | R4 |
+| gpio-1v8 | R_GPIO_1V8 | R_GPIO_3V3 | R4 | R5 |
+
+Change both selectors only while unpowered. Use YAGEO PT0402-R-070RL,
+LCSC C2129351, maximum 10 milliohms; generic 50 milliohm jumpers are not equivalent.
+GPIO_VREF pin 78 is isolated. External peripherals must match the selected voltage.
+
+## Required factory process
+
+55 x 40 mm, six layers, 1.0 mm, ENIG, 0.10 mm through drills,
+epoxy-filled/copper-capped via-in-pad. Preserve the checked stackup and all locked
+copper. Do not enlarge DDR vias, change layer spacing, or repair locked copper.
+Outer prepreg: 1080 or 3313 (2116 only under the existing SI cases); no 7628.
+Ask the factory to confirm this actual six-layer stackup and fine-drill/via-in-pad
+process before submitting the order. A 1 mm thickness quote alone does not confirm
+these processes or their cost. See the repository module README and si/README.md.
+
+The 104 conservative courtyard overlaps were reviewed against maximum body
+envelopes: no physical body overlap, minimum calculated gap about 0.146 mm.
+The full review is in verification/courtyard-exceptions.json. The assembly factory
+must accept this dense placement/process; do not move locked support components.
+
+## Qualification and limitations
+
+Carrier output load: 600 mA total across 3.3 V and 1.8 V. DC reports cover both
+GPIO options, temperature/tolerance corners and PCB distribution; connector contact
+loss, ripple and transients require measurements. GPIO load limits also apply.
+
+Before relying on carrier operation, measure startup/shutdown, rapid restart,
+reset delay, output/GPIO levels, thermal performance and DDR operation on a
+current-limited prototype. Confirm connector seating, standoffs and screw engagement:
+this board is 1.0 mm; the official CM4 PCB is 1.2 mm. AM335x bootloader, DDR setup,
+pin mux and operating-system support are required. Raspberry Pi firmware does not
+run this module, and unsupported CM4 peripherals remain unconnected.
+
+Both assembly folders use identical copper/drills/mask/outline; only selector
+population and top paste differ. Each contains the audited fabrication ZIP, BOM,
+CPL, pin map, placement-pad orientation data and independent CAM audit.
+The release manifest hashes every supplied artifact. No actual order was placed.
+''')
+files={str(path.relative_to(target)):sha(path) for path in sorted(target.rglob('*')) if path.is_file()}
+(target/'release-manifest.json').write_text(json.dumps(dict(status='validated prototype package; factory process confirmation and bench qualification required',nativeCircuitSha256=circuit,filesSha256=files),indent=2)+'\n')
+print('Packaged two validated prototype assembly options:',target)

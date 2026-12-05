@@ -6,8 +6,8 @@
 # Functions: the AM3354 peripheral that matches the Pi's own function on that pin where one exists (I2C1 on GPIO2/3,
 # SPI0 on GPIO7-11, UART0 on GPIO14/15, eHRPWM1 on GPIO12/13, McASP0 on the PCM pins GPIO18-21, CLKOUT2 on GPCLK0,
 # I2C0 on ID_SD/ID_SC, I2C2 on SCL0/SDA0, MMC0 on the CM4Lite SD pins, USB0 on the USB pair). Every ball/mode pair is
-# checked against the AM335x pin-attribute table (SPRS717L Table 4-2, parsed into am3354-mux.json). All I/O banks run
-# at 3.3 V (VDDSHVx on VDD_3V3).
+# checked against the AM335x pin-attribute table (SPRS717L Table 4-2, parsed into am3354-mux.json).
+# GPIO0-27 use manually selected 1.8/3.3 V; fixed carrier interfaces use translators.
 # HDMI, MIPI CSI/DSI, PCIe, Ethernet (no PHY), the video DAC and the wireless controls have no counterpart: NC.
 import json, os, csv, sys
 D = os.path.dirname(os.path.abspath(__file__))
@@ -91,8 +91,8 @@ F(97, "CAMERA_GPIO", "gpio0_29", "H18", "GPIO gpio0_29")
 # ---- control pins ----
 F(92, "RUN_PG", "porz", "B15", "AM335x PWRONRSTn (cold reset input)",
   "CM4 RUN_PG: low resets the CPU, high = power good. Driven by the PMIC PGOOD through an open-drain buffer (SN74LVC1G07), 10 kOhm pull-up to VDD_3V3: the carrier may also pull it low")
-F(100, "NEXTRST", "nRESETIN_OUT", "A10", "AM335x WARMRSTn (open-drain reset output with internal pull-up)",
-  "low while the processor is in reset, released when it runs (CM4 nEXTRST)")
+S(100, "NEXTRST_OUT", func="delayed open-drain carrier reset output",
+  note="TPS3808G01 holds low during RUN_PG/warm reset; 1 uF timing capacitor delays release beyond 1 s")
 
 S(99, "GLOBAL_EN", note="enable of the module power tree: the TPS22918 load switch between +5 V and the PMIC; 100 kOhm pull-up to +5 V on the module as on the CM4. Low cuts the PMIC input (lowest-power state); releasing it powers the module up again")
 # ---- not provided by this module ----
@@ -112,6 +112,21 @@ for p, c in cm4.items():
            "no video DAC" if c == "VDAC_COMP" else
            "not supported: the AM3354 boot order is fixed by the SYSBOOT straps (MMC0, SPI0, UART0, USB0); with no bootable SD card the ROM falls through to UART0 and USB0 by itself" if c == "nRPIBOOT" else "not connected")
     S(p, None, note="NC: " + why)
+# These carrier pins use fixed-voltage translators; the CPU-side nets stay internal.
+for pin in (21, 75, 80, 82, 95, 97):
+    old = M[pin]
+    M[pin] = dict(old, net=old["net"] + "_OUT", ball=None, mode=None,
+                  note="Fixed 3.3 V carrier interface through a level translator. CPU ball " + old["ball"] + "; software: " + old["func"])
+# Final implementation notes supersede descriptions of the original baseline.
+for pin, entry in M.items():
+    if entry['net'] and entry['net'].startswith('GPIO') and entry['net'][4:].isdigit():
+        entry['note'] = 'GPIO0-27 common voltage selection: module R_GPIO_3V3 fitted / R_GPIO_1V8 absent matches carrier R5 fitted / R4 absent (3.3 V); reverse both for 1.8 V. Change only while unpowered.'
+    if entry['cm4'] == 'GPIO_VREF':
+        entry['note'] = 'NC on module: voltage selected manually by matching module and carrier solder selectors. Never fit both selectors on either board.'
+    if entry['net'] in ('CM4_3V3','CM4_1V8'):
+        entry['note'] = 'Module output to carrier; 600 mA combined across 3.3 V and 1.8 V. Sequenced by supervisors; verify startup/shutdown under actual load on prototype.'
+M[36]['note'] = M[35]['note'] = 'Fixed 3.3 V carrier I2C interface through TCA9517; CPU/PMIC side follows GPIO_IO.'
+M[92]['note'] = 'Carrier RUN_PG and cold-reset interface, isolated from selected CPU I/O voltage by open-drain buffers; carrier can pull low.'
 assert len(M) == 200, len(M)
 assert [p for p in M if M[p]["net"] == "GND"] == [p for p, c in cm4.items() if c == "GND"]
 signals = sorted({v["net"]: v["ball"] for v in M.values() if v["ball"]}.items())

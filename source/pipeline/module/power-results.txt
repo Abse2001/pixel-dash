@@ -1,28 +1,38 @@
-VDD_CORE  0.40 A: worst ball 21.5 mV below its regulator output via; plane loss 8.4 mW; peak current density 3.38 A/mm at (-41.6, 11.4, 'inner3'); copper above 1 A/mm 1.50 mm2
-VDD_MPU   1.00 A: worst ball 9.0 mV below its regulator output via; plane loss 8.0 mW; peak current density 7.82 A/mm at (-34.5, 10.65, 'inner3'); copper above 1 A/mm 1.32 mm2
-VDDS_DDR  0.60 A: worst ball 3.5 mV below its regulator output via; plane loss 2.0 mW; peak current density 4.10 A/mm at (-34.5, 22.75, 'inner2'); copper above 1 A/mm 0.03 mm2
-VDD_3V3   0.25 A: worst ball 3.1 mV below its regulator output via; plane loss 0.6 mW; peak current density 1.73 A/mm at (-24.0, 18.15, 'inner2'); copper above 1 A/mm 0.01 mm2
-VDD_1V8   0.20 A: worst ball 28.9 mV below its regulator output via; plane loss 3.7 mW; peak current density 1.42 A/mm at (-24.0, 16.65, 'inner3'); copper above 1 A/mm 0.09 mm2
-processor DDR bypass capacitors: plane spreading inductance VDDS_DDR (inner2) over GND (inner1), d = 0.1 mm (126 pH per square)
-capacitor            real copper | ideal plane | added by the webs
-C_HS_CPU_U8             1490 pH |     257 pH |  +1233 pH
-C_HS_CPU_T10            1458 pH |     259 pH |  +1199 pH
-C_HS_CPU_T12            1439 pH |     260 pH |  +1179 pH
-C_HS_CPU_T16            1396 pH |     253 pH |  +1143 pH
-C_HS_CPU_T11            1353 pH |     264 pH |  +1088 pH
-C_HS_CPU_T14            1314 pH |     261 pH |  +1053 pH
-C_HS_CPU_T17            1292 pH |     258 pH |  +1034 pH
-C_HS_CPU_T20            1282 pH |     261 pH |  +1021 pH
-C_HS_CPU_T13            1265 pH |     292 pH |   +972 pH
-C_HS_CPU_T15            1193 pH |     282 pH |   +911 pH
-C_HS_CPU_T19            1143 pH |     281 pH |   +862 pH
-C_HS_CPU_T18            1007 pH |     323 pH |   +684 pH
-C_HS_CPU_U7              736 pH |     243 pH |   +493 pH
-C_HS_CPU_X4              728 pH |     252 pH |   +475 pH
-C_HS_CPU_U6              521 pH |     318 pH |   +203 pH
-C_HS_CPU_U5              487 pH |     311 pH |   +176 pH
-C_HS_CPU_U4              449 pH |     307 pH |   +142 pH
-C_HS_CPU_U3              382 pH |     289 pH |    +93 pH
-C_HS_CPU_U1              339 pH |     275 pH |    +65 pH
-C_HS_CPU_U2              336 pH |     277 pH |    +60 pH
-all 20 in parallel incl. 450 pH of via per capacitor: real 64 pH, ideal 36 pH
+CURRENT LOCAL PROTOTYPE VERIFICATION — NO HARDWARE MEASUREMENTS
+Circuit SHA256: 8e60c7d83f0fa8c2e4405cb8a1c2669d582c5056a4fee389f699111013c873c3
+DC checker SHA256: c17caa6c1a88bcd2444bb86682f02a874ddcbb9a47fc2b82923cd6e53158b358
+All four complete cases pass: GPIO 1.8/3.3 V x 600 mA on carrier 1.8/3.3 V.
+0.025 mm grid; 85 C copper; 17.5 um inner / 35 um outer; 18 um via plating.
+Selected GPIO bank load 250 mA; main 3.3 V LDO load 380 mA; PMIC input stress 1.25 A.
+Carrier 600 mA is a combined output limit. Connector contact loss and transient ripple are excluded.
+
+Rail                      Max load A    Max PCB drop mV    Low DC V    High DC V
+CM4_1V8                     0.600610           2.843802    1.757082     1.840248
+CM4_3V3                     0.617689           5.063971    3.228461     3.381238
+GPIO_1V8                    0.250000          13.738137    1.750262     1.836000
+GPIO_IO 1.8 V               0.250000          13.751202    1.733761     1.836000
+GPIO_IO 3.3 V               0.250000          13.915537    3.137430     3.432000
+PMIC_AC                     1.250000           6.824423           -            -
+PMIC_LDO2                   0.050000          10.264270    3.157736     3.432000
+VDDS_DDR                    0.600000          13.134586    1.309865     1.390500
+VDDS_RTC                    0.006020           1.606377    1.726394     1.872000
+VDD_1V8                     0.175000          12.314685    1.715685     1.872000
+VDD_3V3                     0.380000          14.025031    3.153975     3.432000
+VDD_CORE                    0.400000          15.128279    1.062872     1.133000
+VDD_MPU                     1.000000          11.085438    1.066915     1.133000
+VIN_5V                      1.755132          71.403028           -            -
+VSYS                        1.281000          17.269296           -            -
+
+Finer-grid critical checks: 0.0125 mm; same circuit and checker.
+  VDD_3V3: 14.066746 mV, modeled limits pass
+  GPIO_IO: 14.146483 mV, modeled limits pass
+  CM4_3V3: 4.904130 mV, modeled limits pass
+  VIN_5V: 70.686766 mV, modeled limits pass
+  CM4_1V8: 2.916888 mV, modeled limits pass
+
+GPIO selectors: PT0402-R-070RL; 11 mOhm modeled including allowance.
+Full source reports: dist/rail-drop-*.json; independent CAM reports accompany each assembly archive.
+DDR routing and protected reference copper remain frozen. No new picosecond timing certification is claimed.
+Fresh bypass sheet-Laplacian comparison is diagnostic only; see dist/ddr-bypass-comparison.json.
+First-board startup/shutdown/reset, loaded voltages/ripple, DDR operation and thermal qualification remain required.
+Historical previous-release power/inductance summary is preserved in power-results-baseline.txt.

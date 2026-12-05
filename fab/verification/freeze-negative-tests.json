@@ -1,0 +1,32 @@
+[
+  {
+    "case": "unchanged baseline",
+    "pass_": true,
+    "exitCode": 0,
+    "output": "PASS DDR FREEZE: original DDR routing, stackup, support parts and nearby copper preserved.\n"
+  },
+  {
+    "case": "one-micrometre DDR support move",
+    "pass_": true,
+    "exitCode": 1,
+    "output": "FAIL DDR FREEZE: DDR support parts\nFAIL DDR FREEZE: Nearby component placements\nBlocked: retain the published DDR layout; do not accept a changed timing baseline.\n"
+  },
+  {
+    "case": "one-micrometre SD route move",
+    "pass_": true,
+    "exitCode": 1,
+    "output": "FAIL DDR FREEZE: Unchanged high-speed routed copper: SD_CLK\nBlocked: retain the published DDR layout; do not accept a changed timing baseline.\n"
+  },
+  {
+    "case": "new drill beside USB",
+    "pass_": true,
+    "exitCode": 1,
+    "output": "FAIL DDR FREEZE: New drill beside protected USB/SD/oscillator copper: NEGATIVE_TEST\nBlocked: retain the published DDR layout; do not accept a changed timing baseline.\n"
+  },
+  {
+    "case": "cut USB reference copper",
+    "pass_": true,
+    "exitCode": 1,
+    "output": "FAIL DDR FREEZE: USB/SD/oscillator reference copper: USB0_DM inner1\nFAIL DDR FREEZE: USB/SD/oscillator reference copper: USB0_DP inner1\nFAIL DDR FREEZE: USB/SD/oscillator reference copper: USB0_DP inner1\nFAIL DDR FREEZE: USB/SD/oscillator reference copper: USB0_DP inner1\nFAIL DDR FREEZE: USB/SD/oscillator reference copper: USB0_DP inner1\nBlocked: retain the published DDR layout; do not accept a changed timing baseline.\n"
+  }
+]

@@ -1,3 +1,4 @@
+import { guardedWrite } from "./assert-ddr-freeze"
 // Routes the connector signals (processor ball -> its CM4 connector pin) on the two outer layers around the fixed
 // DDR block and the placed parts. Negotiated congestion on a 0.1 mm grid: every net is ripped up and re-routed with
 // rising penalties for shared space until no two nets conflict. Output: module/routes.json.
@@ -148,7 +149,7 @@ for (const n of nets) { if (!n.path) continue; const pad = sigPads[n.pad!], segs
     if (MODE === "inner" && pv && Math.hypot(pv.x - b0.x, pv.y - b0.y) > 1e-3) { for (let k = vias.length - 1; k >= 0; k--) if (Math.hypot(vias[k].x - b0.x, vias[k].y - b0.y) < 0.02) vias.splice(k, 1)
       for (const g of segs) for (const q of g.pts) if (Math.hypot(q.x - b0.x, q.y - b0.y) < 0.02) { q.x = pv.x; q.y = pv.y } } }
   out.nets[n.name] = { ball: plan.signals.find((s: any) => s.name === n.name).ball, conn: pad.conn, pin: pad.pin, segs, vias, length: +segs.reduce((s, g) => s + g.pts.slice(1).reduce((t, p, i) => t + Math.hypot(p.x - g.pts[i].x, p.y - g.pts[i].y), 0), 0).toFixed(2) } }
-if (solved || process.env.KEEP) await Bun.write(dir + "/routes.json", JSON.stringify(out))
+if (solved || process.env.KEEP) await guardedWrite(dir + "/routes.json", JSON.stringify(out), "routes")
 const L = nets.filter((n) => n.path).map((n) => out.nets[n.name]) as any[]
 console.log(`${solved ? "SOLVED" : "NOT SOLVED"}: ${L.length}/${nets.length} nets, ${L.reduce((s, n) => s + n.vias.length, 0)} vias, total ${L.reduce((s, n) => s + n.length, 0).toFixed(0)} mm, longest ${Math.max(...L.map((n) => n.length))} mm; J1 ${L.filter((n) => n.conn === "J1").length}, J2 ${L.filter((n) => n.conn === "J2").length}`)
 console.log("unrouted:", nets.filter((n) => !n.path).map((n) => `${n.name}(${plan.signals.find((s: any) => s.name === n.name).ball})`).join(" "))

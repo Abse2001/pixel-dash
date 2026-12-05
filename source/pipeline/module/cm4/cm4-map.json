@@ -162,11 +162,11 @@
   },
   "21": {
    "cm4": "Pi_nLED_Activity",
-   "net": "PI_NLED_ACTIVITY",
-   "ball": "H17",
-   "mode": 7,
+   "net": "PI_NLED_ACTIVITY_OUT",
+   "ball": null,
+   "mode": null,
    "func": "GPIO gpio3_1",
-   "note": "active-low activity LED drive (software)"
+   "note": "Fixed 3.3 V carrier interface through a level translator. CPU ball H17; software: GPIO gpio3_1"
   },
   "22": {
    "cm4": "GND",
@@ -190,7 +190,7 @@
    "ball": "L17",
    "mode": 7,
    "func": "GPIO gpio2_18",
-   "note": ""
+   "note": "GPIO0-27 common voltage selection: module R_GPIO_3V3 fitted / R_GPIO_1V8 absent matches carrier R5 fitted / R4 absent (3.3 V); reverse both for 1.8 V. Change only while unpowered."
   },
   "25": {
    "cm4": "GPIO21",
@@ -198,7 +198,7 @@
    "ball": "D12",
    "mode": 0,
    "func": "McASP0 AXR0 (Pi PCM_DOUT)",
-   "note": ""
+   "note": "GPIO0-27 common voltage selection: module R_GPIO_3V3 fitted / R_GPIO_1V8 absent matches carrier R5 fitted / R4 absent (3.3 V); reverse both for 1.8 V. Change only while unpowered."
   },
   "26": {
    "cm4": "GPIO19",
@@ -206,7 +206,7 @@
    "ball": "B13",
    "mode": 0,
    "func": "McASP0 FSX (Pi PCM_FS); mode 1 = eHRPWM0B",
-   "note": ""
+   "note": "GPIO0-27 common voltage selection: module R_GPIO_3V3 fitted / R_GPIO_1V8 absent matches carrier R5 fitted / R4 absent (3.3 V); reverse both for 1.8 V. Change only while unpowered."
   },
   "27": {
    "cm4": "GPIO20",
@@ -214,7 +214,7 @@
    "ball": "D13",
    "mode": 0,
    "func": "McASP0 AXR1 (Pi PCM_DIN)",
-   "note": ""
+   "note": "GPIO0-27 common voltage selection: module R_GPIO_3V3 fitted / R_GPIO_1V8 absent matches carrier R5 fitted / R4 absent (3.3 V); reverse both for 1.8 V. Change only while unpowered."
   },
   "28": {
    "cm4": "GPIO13",
@@ -222,7 +222,7 @@
    "ball": "T14",
    "mode": 6,
    "func": "eHRPWM1B (Pi PWM1)",
-   "note": ""
+   "note": "GPIO0-27 common voltage selection: module R_GPIO_3V3 fitted / R_GPIO_1V8 absent matches carrier R5 fitted / R4 absent (3.3 V); reverse both for 1.8 V. Change only while unpowered."
   },
   "29": {
    "cm4": "GPIO16",
@@ -230,7 +230,7 @@
    "ball": "L18",
    "mode": 7,
    "func": "GPIO gpio3_10",
-   "note": ""
+   "note": "GPIO0-27 common voltage selection: module R_GPIO_3V3 fitted / R_GPIO_1V8 absent matches carrier R5 fitted / R4 absent (3.3 V); reverse both for 1.8 V. Change only while unpowered."
   },
   "30": {
    "cm4": "GPIO6",
@@ -238,7 +238,7 @@
    "ball": "K17",
    "mode": 7,
    "func": "GPIO gpio0_28",
-   "note": ""
+   "note": "GPIO0-27 common voltage selection: module R_GPIO_3V3 fitted / R_GPIO_1V8 absent matches carrier R5 fitted / R4 absent (3.3 V); reverse both for 1.8 V. Change only while unpowered."
   },
   "31": {
    "cm4": "GPIO12",
@@ -246,7 +246,7 @@
    "ball": "U14",
    "mode": 6,
    "func": "eHRPWM1A (Pi PWM0)",
-   "note": ""
+   "note": "GPIO0-27 common voltage selection: module R_GPIO_3V3 fitted / R_GPIO_1V8 absent matches carrier R5 fitted / R4 absent (3.3 V); reverse both for 1.8 V. Change only while unpowered."
   },
   "32": {
    "cm4": "GND",
@@ -270,7 +270,7 @@
    "ball": "K18",
    "mode": 7,
    "func": "GPIO gpio3_9",
-   "note": ""
+   "note": "GPIO0-27 common voltage selection: module R_GPIO_3V3 fitted / R_GPIO_1V8 absent matches carrier R5 fitted / R4 absent (3.3 V); reverse both for 1.8 V. Change only while unpowered."
   },
   "35": {
    "cm4": "ID_SC",
@@ -278,7 +278,7 @@
    "ball": "C16",
    "mode": 0,
    "func": "I2C0 SCL (Pi ID_SC)",
-   "note": "shared with the TPS65217 PMIC, 4.7 kOhm pull-up to VDD_3V3 on the module"
+   "note": "Fixed 3.3 V carrier I2C interface through TCA9517; CPU/PMIC side follows GPIO_IO."
   },
   "36": {
    "cm4": "ID_SD",
@@ -286,7 +286,7 @@
    "ball": "C17",
    "mode": 0,
    "func": "I2C0 SDA (Pi ID_SD: HAT EEPROM bus)",
-   "note": "shared with the TPS65217 PMIC (I2C address 0x24), 4.7 kOhm pull-up to VDD_3V3 on the module"
+   "note": "Fixed 3.3 V carrier I2C interface through TCA9517; CPU/PMIC side follows GPIO_IO."
   },
   "37": {
    "cm4": "GPIO7",
@@ -294,7 +294,7 @@
    "ball": "C15",
    "mode": 0,
    "func": "SPI0 CS1 (Pi SPI0_CE1)",
-   "note": ""
+   "note": "GPIO0-27 common voltage selection: module R_GPIO_3V3 fitted / R_GPIO_1V8 absent matches carrier R5 fitted / R4 absent (3.3 V); reverse both for 1.8 V. Change only while unpowered."
   },
   "38": {
    "cm4": "GPIO11",
@@ -302,7 +302,7 @@
    "ball": "A17",
    "mode": 0,
    "func": "SPI0 SCLK (Pi SPI0_SCLK)",
-   "note": ""
+   "note": "GPIO0-27 common voltage selection: module R_GPIO_3V3 fitted / R_GPIO_1V8 absent matches carrier R5 fitted / R4 absent (3.3 V); reverse both for 1.8 V. Change only while unpowered."
   },
   "39": {
    "cm4": "GPIO8",
@@ -310,7 +310,7 @@
    "ball": "A16",
    "mode": 0,
    "func": "SPI0 CS0 (Pi SPI0_CE0)",
-   "note": ""
+   "note": "GPIO0-27 common voltage selection: module R_GPIO_3V3 fitted / R_GPIO_1V8 absent matches carrier R5 fitted / R4 absent (3.3 V); reverse both for 1.8 V. Change only while unpowered."
   },
   "40": {
    "cm4": "GPIO9",
@@ -318,7 +318,7 @@
    "ball": "B17",
    "mode": 0,
    "func": "SPI0 D0 (Pi SPI0_MISO; AM335x D0/D1 direction is set in software)",
-   "note": ""
+   "note": "GPIO0-27 common voltage selection: module R_GPIO_3V3 fitted / R_GPIO_1V8 absent matches carrier R5 fitted / R4 absent (3.3 V); reverse both for 1.8 V. Change only while unpowered."
   },
   "41": {
    "cm4": "GPIO25",
@@ -326,7 +326,7 @@
    "ball": "C18",
    "mode": 7,
    "func": "GPIO gpio0_7",
-   "note": ""
+   "note": "GPIO0-27 common voltage selection: module R_GPIO_3V3 fitted / R_GPIO_1V8 absent matches carrier R5 fitted / R4 absent (3.3 V); reverse both for 1.8 V. Change only while unpowered."
   },
   "42": {
    "cm4": "GND",
@@ -350,7 +350,7 @@
    "ball": "B16",
    "mode": 0,
    "func": "SPI0 D1 (Pi SPI0_MOSI)",
-   "note": ""
+   "note": "GPIO0-27 common voltage selection: module R_GPIO_3V3 fitted / R_GPIO_1V8 absent matches carrier R5 fitted / R4 absent (3.3 V); reverse both for 1.8 V. Change only while unpowered."
   },
   "45": {
    "cm4": "GPIO24",
@@ -358,7 +358,7 @@
    "ball": "A15",
    "mode": 7,
    "func": "GPIO gpio0_19",
-   "note": ""
+   "note": "GPIO0-27 common voltage selection: module R_GPIO_3V3 fitted / R_GPIO_1V8 absent matches carrier R5 fitted / R4 absent (3.3 V); reverse both for 1.8 V. Change only while unpowered."
   },
   "46": {
    "cm4": "GPIO22",
@@ -366,7 +366,7 @@
    "ball": "M17",
    "mode": 7,
    "func": "GPIO gpio0_0",
-   "note": ""
+   "note": "GPIO0-27 common voltage selection: module R_GPIO_3V3 fitted / R_GPIO_1V8 absent matches carrier R5 fitted / R4 absent (3.3 V); reverse both for 1.8 V. Change only while unpowered."
   },
   "47": {
    "cm4": "GPIO23",
@@ -374,7 +374,7 @@
    "ball": "A14",
    "mode": 7,
    "func": "GPIO gpio3_21",
-   "note": ""
+   "note": "GPIO0-27 common voltage selection: module R_GPIO_3V3 fitted / R_GPIO_1V8 absent matches carrier R5 fitted / R4 absent (3.3 V); reverse both for 1.8 V. Change only while unpowered."
   },
   "48": {
    "cm4": "GPIO27",
@@ -382,7 +382,7 @@
    "ball": "M18",
    "mode": 7,
    "func": "GPIO gpio0_1",
-   "note": ""
+   "note": "GPIO0-27 common voltage selection: module R_GPIO_3V3 fitted / R_GPIO_1V8 absent matches carrier R5 fitted / R4 absent (3.3 V); reverse both for 1.8 V. Change only while unpowered."
   },
   "49": {
    "cm4": "GPIO18",
@@ -390,7 +390,7 @@
    "ball": "A13",
    "mode": 0,
    "func": "McASP0 ACLKX (Pi PCM_CLK); mode 1 = eHRPWM0A",
-   "note": ""
+   "note": "GPIO0-27 common voltage selection: module R_GPIO_3V3 fitted / R_GPIO_1V8 absent matches carrier R5 fitted / R4 absent (3.3 V); reverse both for 1.8 V. Change only while unpowered."
   },
   "50": {
    "cm4": "GPIO17",
@@ -398,7 +398,7 @@
    "ball": "B12",
    "mode": 7,
    "func": "GPIO gpio3_18",
-   "note": ""
+   "note": "GPIO0-27 common voltage selection: module R_GPIO_3V3 fitted / R_GPIO_1V8 absent matches carrier R5 fitted / R4 absent (3.3 V); reverse both for 1.8 V. Change only while unpowered."
   },
   "51": {
    "cm4": "GPIO15",
@@ -406,7 +406,7 @@
    "ball": "E15",
    "mode": 0,
    "func": "UART0 RXD (Pi RXD0)",
-   "note": ""
+   "note": "GPIO0-27 common voltage selection: module R_GPIO_3V3 fitted / R_GPIO_1V8 absent matches carrier R5 fitted / R4 absent (3.3 V); reverse both for 1.8 V. Change only while unpowered."
   },
   "52": {
    "cm4": "GND",
@@ -430,7 +430,7 @@
    "ball": "D14",
    "mode": 3,
    "func": "CLKOUT2 (Pi GPCLK0)",
-   "note": ""
+   "note": "GPIO0-27 common voltage selection: module R_GPIO_3V3 fitted / R_GPIO_1V8 absent matches carrier R5 fitted / R4 absent (3.3 V); reverse both for 1.8 V. Change only while unpowered."
   },
   "55": {
    "cm4": "GPIO14",
@@ -438,7 +438,7 @@
    "ball": "E16",
    "mode": 0,
    "func": "UART0 TXD (Pi TXD0; AM335x ROM boot console)",
-   "note": ""
+   "note": "GPIO0-27 common voltage selection: module R_GPIO_3V3 fitted / R_GPIO_1V8 absent matches carrier R5 fitted / R4 absent (3.3 V); reverse both for 1.8 V. Change only while unpowered."
   },
   "56": {
    "cm4": "GPIO3",
@@ -446,7 +446,7 @@
    "ball": "E17",
    "mode": 3,
    "func": "I2C1 SCL (Pi SCL1)",
-   "note": "1.8 kOhm pull-up to VDD_3V3 on the module, as on the CM4"
+   "note": "GPIO0-27 common voltage selection: module R_GPIO_3V3 fitted / R_GPIO_1V8 absent matches carrier R5 fitted / R4 absent (3.3 V); reverse both for 1.8 V. Change only while unpowered."
   },
   "57": {
    "cm4": "SD_CLK",
@@ -462,7 +462,7 @@
    "ball": "E18",
    "mode": 3,
    "func": "I2C1 SDA (Pi SDA1)",
-   "note": "1.8 kOhm pull-up to VDD_3V3 on the module, as on the CM4"
+   "note": "GPIO0-27 common voltage selection: module R_GPIO_3V3 fitted / R_GPIO_1V8 absent matches carrier R5 fitted / R4 absent (3.3 V); reverse both for 1.8 V. Change only while unpowered."
   },
   "59": {
    "cm4": "GND",
@@ -594,11 +594,11 @@
   },
   "75": {
    "cm4": "SD_PWR_ON",
-   "net": "SD_PWR_ON",
-   "ball": "J18",
-   "mode": 7,
+   "net": "SD_PWR_ON_OUT",
+   "ball": null,
+   "mode": null,
    "func": "GPIO gpio0_16 (drive high to power the carrier's SD card)",
-   "note": "10 kOhm pull-up to VDD_3V3 on the module (CM4 datasheet pin 75: needed to boot from the SD card), overriding the ball's internal pull-down so the carrier's SD switch is on through the ROM boot"
+   "note": "Fixed 3.3 V carrier interface through a level translator. CPU ball J18; software: GPIO gpio0_16 (drive high to power the carrier's SD card)"
   },
   "76": {
    "cm4": "Reserved",
@@ -622,7 +622,7 @@
    "ball": null,
    "mode": null,
    "func": "",
-   "note": "NC: the module's I/O is fixed at 3.3 V; the carrier must tie GPIO_VREF to CM4_3.3V (1.8 V GPIO is not supported)"
+   "note": "NC on module: voltage selected manually by matching module and carrier solder selectors. Never fit both selectors on either board."
   },
   "79": {
    "cm4": "+5V (Input)",
@@ -634,11 +634,11 @@
   },
   "80": {
    "cm4": "SCL0",
-   "net": "SCL0",
-   "ball": "D17",
-   "mode": 3,
+   "net": "SCL0_OUT",
+   "ball": null,
+   "mode": null,
    "func": "I2C2 SCL (Pi SCL0)",
-   "note": "1.8 kOhm pull-up to VDD_3V3 on the module (CM4: to CM4_3.3V)"
+   "note": "Fixed 3.3 V carrier interface through a level translator. CPU ball D17; software: I2C2 SCL (Pi SCL0)"
   },
   "81": {
    "cm4": "+5V (Input)",
@@ -650,11 +650,11 @@
   },
   "82": {
    "cm4": "SDA0",
-   "net": "SDA0",
-   "ball": "D18",
-   "mode": 3,
+   "net": "SDA0_OUT",
+   "ball": null,
+   "mode": null,
    "func": "I2C2 SDA (Pi SDA0, camera/display bus)",
-   "note": "1.8 kOhm pull-up to VDD_3V3 on the module (CM4: to CM4_3.3V)"
+   "note": "Fixed 3.3 V carrier interface through a level translator. CPU ball D18; software: I2C2 SDA (Pi SDA0, camera/display bus)"
   },
   "83": {
    "cm4": "+5V (Input)",
@@ -670,7 +670,7 @@
    "ball": null,
    "mode": null,
    "func": "",
-   "note": "CM4: 3.3 V output to the carrier, 600 mA. Here: its own TLV62569 buck (2 A) from +5 V, enabled by the module's VDD_3V3, so it is off while GLOBAL_EN is low"
+   "note": "Module output to carrier; 600 mA combined across 3.3 V and 1.8 V. Sequenced by supervisors; verify startup/shutdown under actual load on prototype."
   },
   "85": {
    "cm4": "+5V (Input)",
@@ -686,7 +686,7 @@
    "ball": null,
    "mode": null,
    "func": "",
-   "note": "CM4: 3.3 V output to the carrier, 600 mA. Here: its own TLV62569 buck (2 A) from +5 V, enabled by the module's VDD_3V3, so it is off while GLOBAL_EN is low"
+   "note": "Module output to carrier; 600 mA combined across 3.3 V and 1.8 V. Sequenced by supervisors; verify startup/shutdown under actual load on prototype."
   },
   "87": {
    "cm4": "+5V (Input)",
@@ -702,7 +702,7 @@
    "ball": null,
    "mode": null,
    "func": "",
-   "note": "CM4: 1.8 V output to the carrier, 600 mA. Here: its own TLV62569 buck (2 A) from +5 V, enabled from CM4_3V3 through an RC delay (about 3 ms)"
+   "note": "Module output to carrier; 600 mA combined across 3.3 V and 1.8 V. Sequenced by supervisors; verify startup/shutdown under actual load on prototype."
   },
   "89": {
    "cm4": "WL_nDisable",
@@ -718,7 +718,7 @@
    "ball": null,
    "mode": null,
    "func": "",
-   "note": "CM4: 1.8 V output to the carrier, 600 mA. Here: its own TLV62569 buck (2 A) from +5 V, enabled from CM4_3V3 through an RC delay (about 3 ms)"
+   "note": "Module output to carrier; 600 mA combined across 3.3 V and 1.8 V. Sequenced by supervisors; verify startup/shutdown under actual load on prototype."
   },
   "91": {
    "cm4": "BT_nDisable",
@@ -734,7 +734,7 @@
    "ball": "B15",
    "mode": 0,
    "func": "AM335x PWRONRSTn (cold reset input)",
-   "note": "CM4 RUN_PG: low resets the CPU, high = power good. Driven by the PMIC PGOOD through an open-drain buffer (SN74LVC1G07), 10 kOhm pull-up to VDD_3V3: the carrier may also pull it low"
+   "note": "Carrier RUN_PG and cold-reset interface, isolated from selected CPU I/O voltage by open-drain buffers; carrier can pull low."
   },
   "93": {
    "cm4": "nRPIBOOT",
@@ -754,11 +754,11 @@
   },
   "95": {
    "cm4": "PI_LED_nPWR",
-   "net": "PI_LED_NPWR",
-   "ball": "J17",
-   "mode": 7,
+   "net": "PI_LED_NPWR_OUT",
+   "ball": null,
+   "mode": null,
    "func": "GPIO gpio3_4",
-   "note": "active-low power LED drive, buffered on the carrier (as on the CM4)"
+   "note": "Fixed 3.3 V carrier interface through a level translator. CPU ball J17; software: GPIO gpio3_4"
   },
   "96": {
    "cm4": "AnalogIP0",
@@ -770,11 +770,11 @@
   },
   "97": {
    "cm4": "Camera_GPIO",
-   "net": "CAMERA_GPIO",
-   "ball": "H18",
-   "mode": 7,
+   "net": "CAMERA_GPIO_OUT",
+   "ball": null,
+   "mode": null,
    "func": "GPIO gpio0_29",
-   "note": ""
+   "note": "Fixed 3.3 V carrier interface through a level translator. CPU ball H18; software: GPIO gpio0_29"
   },
   "98": {
    "cm4": "GND",
@@ -794,11 +794,11 @@
   },
   "100": {
    "cm4": "nEXTRST",
-   "net": "NEXTRST",
-   "ball": "A10",
-   "mode": 0,
-   "func": "AM335x WARMRSTn (open-drain reset output with internal pull-up)",
-   "note": "low while the processor is in reset, released when it runs (CM4 nEXTRST)"
+   "net": "NEXTRST_OUT",
+   "ball": null,
+   "mode": null,
+   "func": "delayed open-drain carrier reset output",
+   "note": "TPS3808G01 holds low during RUN_PG/warm reset; 1 uF timing capacitor delays release beyond 1 s"
   },
   "101": {
    "cm4": "USB_OTG_ID",
@@ -1603,10 +1603,6 @@
  },
  "signals": [
   {
-   "name": "CAMERA_GPIO",
-   "ball": "H18"
-  },
-  {
    "name": "GPIO10",
    "ball": "B16"
   },
@@ -1719,28 +1715,8 @@
    "ball": "C17"
   },
   {
-   "name": "NEXTRST",
-   "ball": "A10"
-  },
-  {
-   "name": "PI_LED_NPWR",
-   "ball": "J17"
-  },
-  {
-   "name": "PI_NLED_ACTIVITY",
-   "ball": "H17"
-  },
-  {
    "name": "RUN_PG",
    "ball": "B15"
-  },
-  {
-   "name": "SCL0",
-   "ball": "D17"
-  },
-  {
-   "name": "SDA0",
-   "ball": "D18"
   },
   {
    "name": "SD_CLK",
@@ -1765,10 +1741,6 @@
   {
    "name": "SD_DAT3",
    "ball": "F17"
-  },
-  {
-   "name": "SD_PWR_ON",
-   "ball": "J18"
   },
   {
    "name": "USB0_DM",

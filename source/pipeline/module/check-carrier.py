@@ -1,0 +1,81 @@
+"""Electrical population and carrier checks; complements actual copper DRC, not hardware qualification."""
+import json
+import os
+from pathlib import Path
+R=Path(__file__).resolve().parent
+p=json.loads(Path(os.environ.get('CARRIER_PLAN',str(R/'plan.json'))).read_text());m=json.loads((R/'cm4/cm4-map.json').read_text());d=json.loads((R/'cm4/io-domains.json').read_text())
+parts={q['name']:q for q in p['parts']};fail=[]
+def check(ok,message):
+ print(('PASS ' if ok else 'FAIL ')+message)
+ if not ok:fail.append(message)
+# Independently associate carrier GPIO balls with their TI I/O supply bank.
+gpios=[s for s in m['signals'] if s['name'].startswith('GPIO') or s['name'] in ('ID_SC','ID_SD')]
+check(len(gpios)==28,'all GPIO0–27 including GPIO0/1 ID lines have a CPU mapping')
+for s in gpios:
+ bank=d['signals'][s['ball']];balls=[b for b,n in d['supplies'].items() if n==bank]
+ check(bool(balls) and all(p['ballNet'].get('U1.'+b)=='GPIO_IO' for b in balls),s['name']+' '+s['ball']+' '+bank+' follows selected voltage')
+for bank,net in [('VDDSHV2','PMIC_LDO2'),('VDDSHV4','VDD_3V3')]:
+ check(all(p['ballNet'].get('U1.'+b)==net for b,n in d['supplies'].items() if n==bank),bank+' retains fixed 3.3 V')
+check(p['ballNet']['U1.N15']=='VDD_3V3' and p['ballNet']['U1.R15']=='VDD_3V3','USB analog supplies retain fixed 3.3 V')
+check(m['pins']['78']['net'] is None,'CM4 GPIO_VREF pin 78 remains isolated; matched selectors required')
+check(parts['R_GPIO_3V3']['nets']=={'pin1':'VDD_3V3','pin2':'GPIO_IO'} and parts['R_GPIO_1V8']['nets']=={'pin1':'GPIO_1V8','pin2':'GPIO_IO'},'selector rails are independent and share only their selected output')
+check(not parts['R_GPIO_3V3'].get('dnp') and parts['R_GPIO_1V8'].get('dnp'),'default population selects 3.3 V only')
+for opt in ('3.3','1.8'):
+ path=R/'fab'/('gpio-'+opt+'v')/'assembly-option.json'
+ if path.exists():
+  a=json.loads(path.read_text());check(a['populate']!=a['omit'] and a['gpioVolts']==opt,'assembly export '+opt+' V selects exactly one link')
+check(all(parts[n]['nets']['pin3']=='VDDS_RTC' and parts[n]['nets']['pin6']=='VDDS_RTC' for n in ('U_CM4_PG1','U_CM4_PG3')),'carrier supervisors use the early 1.8 V RTC rail and assert reset before carrier outputs start')
+check(parts['U_CM4_PG3']['nets']['pin5']=='CM4_3V3' and parts['U_CM4_PG1']['nets']['pin5']=='CM4_1V8','supervisors sense the carrier rails independently of their own early supply')
+check(parts['U_CPU_COLD']['nets']['pin5']=='GPIO_IO' and parts['R_CPU_PORZ']['nets']['pin2']=='GPIO_IO','CPU reset input is pulled to its selected I/O voltage')
+check(parts['U_CPU_WARM']['nets']['pin5']=='GPIO_IO' and parts['R_WARM_RAW']['nets']['pin2']=='GPIO_IO','warm-reset raw side follows its I/O supply')
+check(parts['U_CARRIER_I2C']['nets']['pin1']=='GPIO_IO' and parts['U_CARRIER_I2C']['nets']['pin8']=='CM4_3V3','I2C translator bridges selected CPU and fixed carrier domains')
+check(parts['U_CARRIER_LEVEL']['nets']['pin1']=='GPIO_IO' and parts['U_CARRIER_LEVEL']['nets']['pin14']=='CM4_3V3','control translator bridges selected CPU and fixed carrier domains')
+boots=[q for q in p['parts'] if q['name'].startswith('R_SYSBOOT')]
+check(len(boots)==16 and all(q['part']=='R1K8_0201' for q in boots),'all 16 SYSBOOT straps override worst-case TI internal pulls at 1.8 V')
+check(243e-6*1800<.35*1.8 and 1.8-210e-6*1800>.65*1.8,'1.8 V SYSBOOT worst-case DC low/high satisfy TI thresholds')
+check(not any(q['layer']=='bottom' and q['name'].startswith(('U_CPU_','U_CARRIER_','U_GPIO_','Q_CARRIER_')) for q in p['parts']),'new active devices stay off carrier-facing underside')
+# Conservative body bounds using rendered package sizes, not copper pad envelopes.
+cj=json.loads((R/'dist/module.circuit.json').read_text())
+names={q['source_component_id']:q['name'] for q in cj if q['type']=='source_component'}
+cx=(p['edge']['x0']+p['edge']['x1'])/2;cy=(p['edge']['y0']+p['edge']['y1'])/2
+carrier=json.loads((R/'cm4/cm4io-under-module.json').read_text())['components']
+collisions=[]
+for q in cj:
+ if q['type']!='pcb_component' or q.get('layer')!='bottom':continue
+ name=names.get(q.get('source_component_id'),'')
+ if name.startswith(('TP_','J')):continue
+ x=q['center']['x']+cx;y=q['center']['y']+cy;w=q['width'];h=q['height']
+ a=(x-w/2-.1,y-h/2-.1,x+w/2+.1,y+h/2+.1)
+ for c in carrier:
+  k=c['local_bounds'];b=(p['edge']['x0']+3.5-k[3],p['edge']['y1']-3.5-k[2],p['edge']['x0']+3.5-k[1],p['edge']['y1']-3.5-k[0])
+  if a[0]<b[2] and a[2]>b[0] and a[1]<b[3] and a[3]>b[1]:collisions.append(name+' / '+c['reference'])
+check(not collisions,'no underside body overlap with official carrier U13/R4/R5: '+str(collisions))
+height={'C100N_0402':.7,'C100N_0201':.4,'C10U_0603':.9,'C1U_0402':.7,'C2U2_0402':.7,'R1K8_0201':.26,'R240_0201':.26,'R49R9_0402':.4,'R1K_0402':.4}
+unknown=[q['name'] for q in p['parts'] if q['layer']=='bottom' and q['part'] not in ('DF40_100','TESTPOINT') and (q['part'] not in height or height[q['part']]+.1>=1.5)]
+check(not unknown,'underside passive height plus 0.1 mm allowance fits 1.5 mm mating gap: '+str(unknown))
+# Plug and receptacle land rows differ by 0.37 mm; mating centers and along-row pitch must match.
+# DF40C-100DP module rows: 2.71 mm. Official carrier DS rows: 3.08 mm.
+receptacle=json.loads((R/'cm4/cm4io-receptacle.json').read_text())
+components={q['pcb_component_id']:names.get(q.get('source_component_id')) for q in cj if q['type']=='pcb_component'}
+sp={q['source_port_id']:q for q in cj if q['type']=='source_port'};pp={q['pcb_port_id']:q for q in cj if q['type']=='pcb_port'}
+errors=[];seen=set()
+for q in cj:
+ if q['type']!='pcb_smtpad' or components.get(q['pcb_component_id']) not in ('J1','J2') or not q.get('pcb_port_id'):continue
+ port=sp[pp[q['pcb_port_id']]['source_port_id']];ref=components[q['pcb_component_id']]
+ label=next(h for h in [port['name']]+port.get('port_hints',[]) if h.startswith('pin') and h[3:].isdigit())
+ n=int(label[3:]);pin=n+(100 if ref=='J2' else 0);seen.add(pin);kx,ky=receptacle['pads'][str(pin)]
+ x=p['edge']['x0']+3.5-ky;y=p['edge']['y1']-3.5-kx+(-.185 if n%2 else .185)
+ if q['layer']!='bottom' or abs(q['x']+cx-x)>.001 or abs(q['y']+cy-y)>.001:errors.append(pin)
+check(len(seen)==200 and not errors,'all 200 rendered module plug lands align with the official carrier receptacle pin numbers: '+str(errors[:12]))
+hole_errors=[]
+for kx,ky in receptacle['holes']:
+ x=p['edge']['x0']+3.5-ky;y=p['edge']['y1']-3.5-kx
+ if not any(abs(h['x']-x)<.001 and abs(h['y']-y)<.001 and h['d']==receptacle['drill'] for h in p['holes']):hole_errors.append((x,y))
+check(not hole_errors,'four 2.7 mm mounting holes match official carrier coordinates')
+roles={str(int(q['pin'][3:])+(100 if q['conn']=='J2' else 0)):q['role'] for q in p['pins']}
+wrong=[]
+for pin,net in receptacle['carrierNets'].items():
+ if net=='GND' and roles[pin]!='GND' or net.lower() in ('/+5v','+5v') and roles[pin]!='VIN_5V':wrong.append(pin)
+check(not wrong,'official carrier GND and 5 V pins have the correct module roles: '+str(wrong))
+print('Hardware startup, shutdown, thermal and signal-integrity qualification still require an assembled prototype.')
+raise SystemExit(bool(fail))
