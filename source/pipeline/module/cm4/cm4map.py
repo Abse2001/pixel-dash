@@ -8,7 +8,7 @@
 # I2C0 on ID_SD/ID_SC, I2C2 on SCL0/SDA0, MMC0 on the CM4Lite SD pins, USB0 on the USB pair). Every ball/mode pair is
 # checked against the AM335x pin-attribute table (SPRS717L Table 4-2, parsed into am3354-mux.json).
 # GPIO0-27 use manually selected 1.8/3.3 V; fixed carrier interfaces use translators.
-# HDMI, MIPI CSI/DSI, PCIe, Ethernet (no PHY), the video DAC and the wireless controls have no counterpart: NC.
+# HDMI0 is driven by the on-module IT66121FN; HDMI1, MIPI CSI/DSI, PCIe, Ethernet (no PHY), the video DAC and the wireless controls have no counterpart: NC.
 import json, os, csv, sys
 D = os.path.dirname(os.path.abspath(__file__))
 mux = json.load(open(D + "/am3354-mux.json"))
@@ -96,6 +96,14 @@ S(100, "NEXTRST_OUT", func="delayed open-drain carrier reset output",
   note="TPS3808G01 holds low during RUN_PG/warm reset; 1 uF timing capacitor delays release beyond 1 s")
 
 S(99, "GLOBAL_EN", note="enable of the module power tree: the TPS22918 load switch between +5 V and the PMIC; 100 kOhm pull-up to +5 V on the module as on the CM4. Low cuts the PMIC input (lowest-power state); releasing it powers the module up again")
+# ---- HDMI0 from the on-module IT66121FN transmitter (LCD controller RGB565 -> HDMI 1.3) ----
+for p, c in cm4.items():
+    if c.startswith("HDMI0_"):
+        S(p, c, func="IT66121FN " + ("TMDS output" if "_TX" in c or "_CLK" in c else "HDMI control line"),
+          note={"HDMI0_SDA": "DDC SDA, 1.8 kOhm pull-up to +5 V and ESD diode on the module (as on the CM4)",
+                "HDMI0_SCL": "DDC SCL, 1.8 kOhm pull-up to +5 V and ESD diode on the module (as on the CM4)",
+                "HDMI0_CEC": "CEC, 27 kOhm pull-up to VDD_3V3 and ESD diode on the module (as on the CM4)",
+                "HDMI0_HOTPLUG": "hot-plug detect input, 100 kOhm pull-down and ESD diode on the module (as on the CM4)"}.get(c, "100 ohm differential TMDS pair from the transmitter; the carrier provides the connector"))
 # ---- not provided by this module ----
 for p, c in cm4.items():
     if p in M: continue

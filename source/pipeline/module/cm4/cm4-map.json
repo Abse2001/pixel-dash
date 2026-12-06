@@ -1202,11 +1202,11 @@
   },
   "151": {
    "cm4": "HDMI0_CEC",
-   "net": null,
+   "net": "HDMI0_CEC",
    "ball": null,
    "mode": null,
-   "func": "",
-   "note": "NC: no HDMI on the AM3354"
+   "func": "IT66121FN HDMI control line",
+   "note": "CEC, 27 kOhm pull-up to VDD_3V3 and ESD diode on the module (as on the CM4)"
   },
   "152": {
    "cm4": "HDMI1_TX1_P",
@@ -1218,11 +1218,11 @@
   },
   "153": {
    "cm4": "HDMI0_HOTPLUG",
-   "net": null,
+   "net": "HDMI0_HOTPLUG",
    "ball": null,
    "mode": null,
-   "func": "",
-   "note": "NC: no HDMI on the AM3354"
+   "func": "IT66121FN HDMI control line",
+   "note": "hot-plug detect input, 100 kOhm pull-down and ESD diode on the module (as on the CM4)"
   },
   "154": {
    "cm4": "HDMI1_TX1_N",
@@ -1354,11 +1354,11 @@
   },
   "170": {
    "cm4": "HDMI0_TX2_P",
-   "net": null,
+   "net": "HDMI0_TX2_P",
    "ball": null,
    "mode": null,
-   "func": "",
-   "note": "NC: no HDMI on the AM3354"
+   "func": "IT66121FN TMDS output",
+   "note": "100 ohm differential TMDS pair from the transmitter; the carrier provides the connector"
   },
   "171": {
    "cm4": "DSI0_C_P",
@@ -1370,11 +1370,11 @@
   },
   "172": {
    "cm4": "HDMI0_TX2_N",
-   "net": null,
+   "net": "HDMI0_TX2_N",
    "ball": null,
    "mode": null,
-   "func": "",
-   "note": "NC: no HDMI on the AM3354"
+   "func": "IT66121FN TMDS output",
+   "note": "100 ohm differential TMDS pair from the transmitter; the carrier provides the connector"
   },
   "173": {
    "cm4": "GND",
@@ -1402,11 +1402,11 @@
   },
   "176": {
    "cm4": "HDMI0_TX1_P",
-   "net": null,
+   "net": "HDMI0_TX1_P",
    "ball": null,
    "mode": null,
-   "func": "",
-   "note": "NC: no HDMI on the AM3354"
+   "func": "IT66121FN TMDS output",
+   "note": "100 ohm differential TMDS pair from the transmitter; the carrier provides the connector"
   },
   "177": {
    "cm4": "DSI1_D0_P",
@@ -1418,11 +1418,11 @@
   },
   "178": {
    "cm4": "HDMI0_TX1_N",
-   "net": null,
+   "net": "HDMI0_TX1_N",
    "ball": null,
    "mode": null,
-   "func": "",
-   "note": "NC: no HDMI on the AM3354"
+   "func": "IT66121FN TMDS output",
+   "note": "100 ohm differential TMDS pair from the transmitter; the carrier provides the connector"
   },
   "179": {
    "cm4": "GND",
@@ -1450,11 +1450,11 @@
   },
   "182": {
    "cm4": "HDMI0_TX0_P",
-   "net": null,
+   "net": "HDMI0_TX0_P",
    "ball": null,
    "mode": null,
-   "func": "",
-   "note": "NC: no HDMI on the AM3354"
+   "func": "IT66121FN TMDS output",
+   "note": "100 ohm differential TMDS pair from the transmitter; the carrier provides the connector"
   },
   "183": {
    "cm4": "DSI1_D1_P",
@@ -1466,11 +1466,11 @@
   },
   "184": {
    "cm4": "HDMI0_TX0_N",
-   "net": null,
+   "net": "HDMI0_TX0_N",
    "ball": null,
    "mode": null,
-   "func": "",
-   "note": "NC: no HDMI on the AM3354"
+   "func": "IT66121FN TMDS output",
+   "note": "100 ohm differential TMDS pair from the transmitter; the carrier provides the connector"
   },
   "185": {
    "cm4": "GND",
@@ -1498,11 +1498,11 @@
   },
   "188": {
    "cm4": "HDMI0_CLK_P",
-   "net": null,
+   "net": "HDMI0_CLK_P",
    "ball": null,
    "mode": null,
-   "func": "",
-   "note": "NC: no HDMI on the AM3354"
+   "func": "IT66121FN TMDS output",
+   "note": "100 ohm differential TMDS pair from the transmitter; the carrier provides the connector"
   },
   "189": {
    "cm4": "DSI1_C_P",
@@ -1514,11 +1514,11 @@
   },
   "190": {
    "cm4": "HDMI0_CLK_N",
-   "net": null,
+   "net": "HDMI0_CLK_N",
    "ball": null,
    "mode": null,
-   "func": "",
-   "note": "NC: no HDMI on the AM3354"
+   "func": "IT66121FN TMDS output",
+   "note": "100 ohm differential TMDS pair from the transmitter; the carrier provides the connector"
   },
   "191": {
    "cm4": "GND",
@@ -1586,19 +1586,19 @@
   },
   "199": {
    "cm4": "HDMI0_SDA",
-   "net": null,
+   "net": "HDMI0_SDA",
    "ball": null,
    "mode": null,
-   "func": "",
-   "note": "NC: no HDMI on the AM3354"
+   "func": "IT66121FN HDMI control line",
+   "note": "DDC SDA, 1.8 kOhm pull-up to +5 V and ESD diode on the module (as on the CM4)"
   },
   "200": {
    "cm4": "HDMI0_SCL",
-   "net": null,
+   "net": "HDMI0_SCL",
    "ball": null,
    "mode": null,
-   "func": "",
-   "note": "NC: no HDMI on the AM3354"
+   "func": "IT66121FN HDMI control line",
+   "note": "DDC SCL, 1.8 kOhm pull-up to +5 V and ESD diode on the module (as on the CM4)"
   }
  },
  "signals": [
