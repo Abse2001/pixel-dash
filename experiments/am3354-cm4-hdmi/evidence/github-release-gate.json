@@ -1,0 +1,67 @@
+{
+  "status": "EXPERIMENT ONLY \u2014 NOT READY TO ORDER",
+  "candidate": "/workspace/cm4-hdmi-preserved/models/hdmi-support-ground-repaired-v2",
+  "circuitSha256": "3792718af7602517a5bb3b6604a532faa99b492aa8d5cb2f9ae364345e3a8121",
+  "productionCommit": "f6cdcc307ed9bca1f9130128ee178e07d87ce526",
+  "checks": [
+    {
+      "name": "Exact rendered all-net connectivity",
+      "status": "FAIL",
+      "evidence": {
+        "GPIO_IO": 3,
+        "HDMI_1V2": 5,
+        "HDMI_ENTEST": 2,
+        "HDMI_REXT": 2,
+        "VDD_3V3": 5,
+        "VIN_5V": 2
+      }
+    },
+    {
+      "name": "Zero native shorts",
+      "status": "PASS",
+      "count": 0
+    },
+    {
+      "name": "Original hard copper and protected planes preserved",
+      "status": "PASS"
+    },
+    {
+      "name": "Latest three ground stitches physical spacing",
+      "status": "PASS"
+    },
+    {
+      "name": "Entire current board DRC / CAM",
+      "status": "NOT COMPLETE"
+    },
+    {
+      "name": "All four power modes with actual HDMI and secure-selector loads",
+      "status": "NOT RUN; earlier power checkpoint has different circuit and solder-link selector"
+    },
+    {
+      "name": "HDMI/LCD timing, impedance, skew and return-path qualification",
+      "status": "NOT COMPLETE"
+    },
+    {
+      "name": "Official CM4 IO carrier 3D clearance",
+      "status": "NOT COMPLETE"
+    },
+    {
+      "name": "Secure selector, warning silk, VIN5 neck repair",
+      "status": "NOT COMPLETE"
+    },
+    {
+      "name": "HDMI Linux driver, DT, image build and video validation",
+      "status": "NOT COMPLETE"
+    },
+    {
+      "name": "Final supplier BOM, paste/mask, assembly/CAM",
+      "status": "NOT COMPLETE"
+    }
+  ],
+  "allRequiredChecksPassed": false,
+  "pushAuthorizedByUserOnlyAfterAllChecksPass": true,
+  "pushed": false,
+  "experimentPushAuthorized": true,
+  "productionPushAuthorized": false,
+  "authorization": "User explicitly authorized an experimental GitHub branch after reviewing failed acceptance gates; no tscircuit publication."
+}

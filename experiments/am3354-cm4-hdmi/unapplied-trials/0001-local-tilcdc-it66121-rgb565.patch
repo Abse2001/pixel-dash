@@ -1,0 +1,63 @@
+--- a/drivers/gpu/drm/tilcdc/tilcdc_external.c
++++ b/drivers/gpu/drm/tilcdc/tilcdc_external.c
+@@ -9,6 +9,7 @@
+ 
+ #include <drm/drm_atomic_helper.h>
+ #include <drm/drm_bridge.h>
++#include <drm/drm_bridge_connector.h>
+ #include <drm/drm_of.h>
+ #include <drm/drm_simple_kms_helper.h>
+ 
+@@ -94,16 +95,21 @@
+ 
+ 	priv->external_encoder->possible_crtcs = BIT(0);
+ 
+-	ret = drm_bridge_attach(priv->external_encoder, bridge, NULL, 0);
++	ret = drm_bridge_attach(priv->external_encoder, bridge, NULL,
++				DRM_BRIDGE_ATTACH_NO_CONNECTOR);
+ 	if (ret)
+ 		return ret;
+ 
+ 	tilcdc_crtc_set_panel_info(priv->crtc, &panel_info_default);
+ 
+ 	priv->external_connector =
+-		tilcdc_encoder_find_connector(ddev, priv->external_encoder);
+-	if (!priv->external_connector)
+-		return -ENODEV;
++		drm_bridge_connector_init(ddev, priv->external_encoder);
++	if (IS_ERR(priv->external_connector))
++		return PTR_ERR(priv->external_connector);
++	ret = drm_connector_attach_encoder(priv->external_connector,
++					  priv->external_encoder);
++	if (ret)
++		return ret;
+ 
+ 	return 0;
+ }
+--- a/drivers/gpu/drm/tilcdc/tilcdc_drv.c
++++ b/drivers/gpu/drm/tilcdc/tilcdc_drv.c
+@@ -286,6 +286,13 @@
+ 				ARRAY_SIZE(tilcdc_legacy_formats);
+ 			bpp = 16; /* This is just a guess */
+ 		}
++	}
++
++	/* Local prototype: only the RGB565 bits are wired to the HDMI bridge. */
++	if (of_property_read_bool(node, "abse,rgb565-only")) {
++		priv->pixelformats = tilcdc_rev1_formats;
++		priv->num_pixelformats = ARRAY_SIZE(tilcdc_rev1_formats);
++		bpp = 16;
+ 	}
+ 
+ 	if (of_property_read_u32(node, "max-bandwidth", &priv->max_bandwidth))
+--- a/drivers/gpu/drm/tilcdc/Kconfig
++++ b/drivers/gpu/drm/tilcdc/Kconfig
+@@ -2,6 +2,8 @@
+ config DRM_TILCDC
+ 	tristate "DRM Support for TI LCDC Display Controller"
+ 	depends on DRM && OF && ARM
++	select DRM_DISPLAY_HELPER
++	select DRM_BRIDGE_CONNECTOR
+ 	select DRM_KMS_HELPER
+ 	select DRM_GEM_DMA_HELPER
+ 	select DRM_BRIDGE
