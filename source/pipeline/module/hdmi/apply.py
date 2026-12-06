@@ -7,7 +7,7 @@ from shapely.ops import unary_union
 from shapely.strtree import STRtree
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from model import base, b2p, p2b, CX, CY, J2_HDMI, U1_HDMI, LAY
-from parts import PARTS, MOVED, FP, FP_OF_PART, pads_of
+from parts import PARTS, MOVED, FP, FP_OF_PART, pads_of, OUTLINE
 from design import REMOVE_VIA_NAMES_EXTRA, J2_GND_VIA_MOVE
 
 HERE = os.path.dirname(os.path.abspath(__file__)); MOD = os.path.dirname(HERE)
@@ -58,12 +58,17 @@ def main():
             plan["paths"].append(dict(net=c["net"], layer=c["layer"], w=c["w"], pts=pts))
             newcu[c["layer"]].append((c["net"], LineString(c["pts"]).buffer(c["w"] / 2, 8)))
     for name, (ptype, fp, x, y, rot, layer, nets) in PARTS.items():
-        for pin, (ax, ay, w, h) in pads_of(fp, x, y, rot).items():
+        for pin, (ax, ay, w, h) in pads_of(fp, x, y, rot, layer).items():
             newcu[layer].append((nets.get(pin, "NC"), box(ax - w / 2, ay - h / 2, ax + w / 2, ay + h / 2)))
     for name, (x, y, rot, layer) in MOVED.items():
         p = byname[name]
         for pin, (ax, ay, w, h) in pads_of(FP_OF_PART[p["part"]], x, y, rot).items():
             newcu[layer].append((p["nets"].get(pin, "NC"), box(ax - w / 2, ay - h / 2, ax + w / 2, ay + h / 2)))
+    # the tab: board outline and its ground pours
+    plan["outline"] = [dict(zip("xy", b2p(x, y))) for x, y in OUTLINE]
+    for o in design.tab_pours():
+        p = o["geom"]
+        pours.append(dict(layer=o["layers"][0], net="GND", outer=[dict(zip("xy", b2p(x, y))) for x, y in p.exterior.coords[:-1]], holes=[], area=p.area))
     # pours: cut back from new copper of other nets (in plan coordinates)
     out = []
     ncut = 0

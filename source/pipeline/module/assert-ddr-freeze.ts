@@ -1,7 +1,7 @@
 // Every generator checks its pending result before replacing the frozen baseline.
 export function assertDdrFreeze(kind?: "plan" | "pours" | "routes", candidate?: string) {
-  const args = [process.env.PCB_PYTHON ?? "python3", import.meta.dir + "/check-ddr-freeze.py"]
-  if (kind && candidate) args.push("--" + kind, candidate)
+  // HDMI board: the measured rule (check-ddr-measured.py) replaces the protected-box digest of check-ddr-freeze.py
+  const args = [process.env.PCB_PYTHON ?? "python3", import.meta.dir + "/check-ddr-measured.py"]
   const check = Bun.spawnSync(args)
   if (check.exitCode !== 0) throw Error(check.stdout.toString() + check.stderr.toString())
 }

@@ -65,9 +65,15 @@ class Grid:
         self.stamps = []  # (obj index, w or 'v', layer, j0, i0, mask)
         for k, o in enumerate(self.objs):
             self._stamp(k, o, +1)
-        # board edge and mounting holes
-        bx0, by0, bx1, by1 = self.board
-        de = np.minimum.reduce([self.X - bx0, bx1 - self.X, self.Y - by0, by1 - self.Y])
+        # board edge (outline polygon) and mounting holes
+        if getattr(self, "outline", None) is not None:
+            ring = self.outline.exterior
+            pts = shapely.points(self.X, self.Y)
+            de = shapely.distance(ring, pts)
+            de = np.where(shapely.contains(self.outline, pts), de, -de)
+        else:
+            bx0, by0, bx1, by1 = self.board
+            de = np.minimum.reduce([self.X - bx0, bx1 - self.X, self.Y - by0, by1 - self.Y])
         for (hx, hy, hr) in self.holes:
             de = np.minimum(de, np.hypot(self.X - hx, self.Y - hy) - hr)
         for w in widths:

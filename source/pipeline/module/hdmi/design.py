@@ -7,11 +7,28 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from model import *
 from parts import PARTS, MOVED, FP, FP_OF_PART, pads_of
 
-REMOVE_VIA_NAMES_EXTRA = {"V_SYSBOOT4_496"}
-J2_GND_VIA_MOVE = {f"V_J2_pin{k}": -18.55 for k in (98, 92, 86, 80, 74, 68, 62, 56)}
-# J2 pin 61 (ground, north row) lies under the transmitter's east lands: its via goes, a bottom stub in the connector
-# gap joins its pad to pin 55's (ground) pad and via
-REMOVE_VIA_NAMES_EXTRA = REMOVE_VIA_NAMES_EXTRA | {"V_J2_pin61"}
+REMOVE_VIA_NAMES_EXTRA = set()
+J2_GND_VIA_MOVE = {}
+LIFT_SYSBOOT = os.environ.get("LIFT_SYSBOOT") == "1"
+
+
+def vin_south_leg(g):
+    """the thin tapered south leg of the bottom VIN_5V loop under J2's south pads (x -13.94..-2.49): it crosses the
+    TMDS stubs into the tab; the loop's north leg (y -12.7) and its two side runs keep VIN_5V joined"""
+    if g["net"] != "VIN_5V" or g["layer"] != "bottom": return False
+    pts = [p2b(q["x"], q["y"]) for q in g["pts"]]
+    return all(-13.95 <= x <= -2.48 and -19.2 <= y <= -18.6 for x, y in pts)
+
+
+def tab_pours():
+    """ground on inner1, inner2 and inner4 of the tab (0.3 mm from the tab edge); inner1/inner4 overlap the board's
+    ground planes at the old edge, inner2 stops 0.3 mm short of the VDDS_DDR plane there"""
+    from parts import TAB
+    x0, y0, x1, y1 = TAB
+    out = []
+    for L, top in (("inner1", -19.5), ("inner2", -20.0), ("inner4", -19.5)):
+        out.append(dict(geom=box(x0 + 0.3, y0 + 0.3, x1 - 0.3, top), net="GND", layers=[L], kind="pour", ref="tab", ddr=False, new=True))
+    return out
 
 
 def edited(circuit_path):
@@ -21,9 +38,8 @@ def edited(circuit_path):
     gone_vias = [v for v in plan["vias"] if any(v["name"].startswith(f"V_{m}_") for m in moved) or v["name"] in REMOVE_VIA_NAMES_EXTRA]
     # the LCD data lines (SYSBOOT straps) are routed again with the transmitter: their local escape traces and
     # mid-route vias go; ball vias (P_U1_*), strap-resistor vias and their inner pours stay
-    gone_vias += [v for v in plan["vias"] if v["net"].startswith("SYSBOOT") and v["name"].startswith("V_SYSBOOT")]
-    # the stray GPIO_IO stitch via under the transmitter's north-east corner
-    gone_vias += [v for v in plan["vias"] if v["net"] == "GPIO_IO" and abs(v["x"] - CX + 4.9) < 0.02 and abs(v["y"] - CY + 9.29) < 0.02]
+    if LIFT_SYSBOOT:
+        gone_vias += [v for v in plan["vias"] if v["net"].startswith("SYSBOOT") and v["name"].startswith("V_SYSBOOT")]
     gone_xy = [p2b(v["x"], v["y"]) for v in gone_vias]
     moved_pads = [o for o in objs if o["kind"] == "pad" and o["ref"].split(".")[0] in moved]
     moved_pad_geoms = [o["geom"] for o in moved_pads]
@@ -34,7 +50,7 @@ def edited(circuit_path):
     gone_paths = []
     for g in plan["paths"]:
         pts = [p2b(q["x"], q["y"]) for q in g["pts"]]
-        if g["net"].startswith("SYSBOOT") or touches(pts[0]) or touches(pts[-1]):
+        if (LIFT_SYSBOOT and g["net"].startswith("SYSBOOT")) or vin_south_leg(g) or touches(pts[0]) or touches(pts[-1]):
             gone_paths.append(g)
     gone_segs = set()
     for g in gone_paths:
@@ -48,6 +64,10 @@ def edited(circuit_path):
             removed["pads"] += 1; continue
         if o["kind"] == "via" and any(math.hypot(o["xy"][0] - x, o["xy"][1] - y) < 0.02 for x, y in gone_xy):
             removed["vias"] += 1; continue
+        if o["kind"] == "trace" and o["net"] == "VIN_5V" and o["layers"] == ["bottom"]:
+            b = o["geom"].bounds
+            if b[0] >= -13.95 - 0.3 and b[2] <= -2.48 + 0.3 and b[1] >= -19.2 - 0.3 and b[3] <= -18.6 + 0.3 and (b[2] - b[0]) < 1.2:
+                removed["segs"] += 1; continue
         if o["kind"] == "trace":
             ls = o["geom"]
             hit = False
@@ -71,12 +91,13 @@ def edited(circuit_path):
     lands = []
     plan_parts = {p["name"]: p for p in plan["parts"]}
     for name, (ptype, fp, x, y, rot, layer, nets) in PARTS.items():
-        for pin, (ax, ay, w, h) in pads_of(fp, x, y, rot).items():
+        for pin, (ax, ay, w, h) in pads_of(fp, x, y, rot, layer).items():
             lands.append(dict(geom=box(ax - w / 2, ay - h / 2, ax + w / 2, ay + h / 2), net=nets.get(pin, f"NC:{name}.{pin}"), layers=[layer], kind="pad", ref=f"{name}.{pin}", ddr=False, new=True))
     for name, (x, y, rot, layer) in MOVED.items():
         p = plan_parts[name]
         for pin, (ax, ay, w, h) in pads_of(FP_OF_PART[p["part"]], x, y, rot).items():
             lands.append(dict(geom=box(ax - w / 2, ay - h / 2, ax + w / 2, ay + h / 2), net=p["nets"].get(pin, f"NC:{name}.{pin}"), layers=[layer], kind="pad", ref=f"{name}.{pin}", ddr=False, new=True))
+    objs += tab_pours()
     return dict(cj=cj, plan=plan, routes=routes, pn=pn, objs=objs, holes=holes, lands=lands, removed=removed,
                 gone_vias=[v["name"] for v in gone_vias], gone_paths=gone_paths)
 

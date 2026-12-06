@@ -141,9 +141,12 @@ const inPour = (q: any, k: number) => q.x > pb[k].x0 && q.x < pb[k].x1 && q.y > 
 // lies along the north edge: X = west edge + 3.5 - y_kicad, Y = north edge - 3.5 - x_kicad.
 { const ref = await Bun.file(dir + "/cm4/cm4io-receptacle.json").json(), map = (await Bun.file(dir + "/cm4/cm4-map.json").json()).pins
   const cm4Name: Record<string, string> = Object.fromEntries(((await Bun.file(dir + "/cm4/cm4-pins.json").json()) as any[]).map((r) => [String(r.pin), r.cm4]))
-  const board = cj.find((e) => e.type === "pcb_board"), w = board.width, h = board.height
-  ;(Math.abs(w - 55) < 1e-6 && Math.abs(h - 40) < 1e-6 ? ok : bad)(`CM4 outline 55 x 40 mm (datasheet 3.1): board ${w} x ${h} mm`)
-  const X0 = board.center.x - w / 2 + CX, Y1 = board.center.y + h / 2 + CY
+  const board = cj.find((e) => e.type === "pcb_board")
+  // the CM4 55 x 40 mm rectangle (datasheet 3.1); on the HDMI board plus the tab south of J2 over the CM4IO's free area
+  const W = E.x1 - E.x0, H = E.y1 - E.y0, out = (plan as any).outline as { x: number; y: number }[] | undefined
+  const tabOk = !out || (out.length === 8 && [[E.x0, E.y1], [E.x1, E.y1], [E.x1, E.y0], [E.x0, E.y0]].every(([x, y]) => out.some((p) => Math.abs(p.x - x) < 1e-6 && Math.abs(p.y - y) < 1e-6)) && out.every((p) => p.y >= E.y0 - 10.5 - 1e-6 && p.x >= E.x0 + 7.5 - 1e-6 || (p.y >= E.y0 - 1e-6)))
+  ;(Math.abs(W - 55) < 1e-6 && Math.abs(H - 40) < 1e-6 && tabOk ? ok : bad)(`CM4 outline 55 x 40 mm (datasheet 3.1)${out ? " plus the HDMI tab south of J2 (x >= " + (E.x0 + 7.5) + ", at most 10.5 mm deep)" : ""}: core ${W} x ${H} mm`)
+  const X0 = E.x0, Y1 = E.y1
   const toBoard = (kx: number, ky: number) => ({ x: X0 + 3.5 - ky, y: Y1 - 3.5 - kx })
   const holes = cj.filter((e) => e.type === "pcb_hole").map((e) => ({ x: e.x + CX, y: e.y + CY, d: e.hole_diameter }))
   const holeMiss = (ref.holes as number[][]).map(([kx, ky]) => toBoard(kx, ky)).filter((q) => !holes.some((o) => Math.hypot(o.x - q.x, o.y - q.y) < 0.01 && Math.abs(o.d - ref.drill) < 1e-6))

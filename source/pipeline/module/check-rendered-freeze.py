@@ -23,7 +23,14 @@ if __name__=='__main__':
  lock=json.loads((R/'frozen-inputs/published-pad-lock.json').read_text());path=Path(sys.argv[1]) if len(sys.argv)>1 else R/'dist/module.circuit.json'
  cj=json.loads(path.read_text());actual=geometry(cj,lock['lands']);bad=[name for name,lands in lock['lands'].items() if actual.get(name)!=lands]
  board=next(q for q in cj if q['type']=='pcb_board')
- if (board['width'],board['height'],board['num_layers'],board['thickness'])!=(55,40,6,1):bad.append('board dimensions/layers/thickness')
+ # HDMI board: the CM4 55 x 40 mm rectangle plus the approved tab south of J2 (hdmi/parts.py OUTLINE)
+ out=board.get('outline')
+ if out:
+  from shapely.geometry import Polygon,box
+  P=Polygon([(p['x'],p['y']) for p in out])
+  if not P.buffer(1e-6).contains(box(-27.5,-20,27.5,20)):bad.append('CM4 55 x 40 mm area not inside the outline')
+ elif (board['width'],board['height'])!=(55,40):bad.append('board dimensions')
+ if (board['num_layers'],board['thickness'])!=(6,1):bad.append('board layers/thickness')
  if bad:
   print('FAIL RENDERED FREEZE: original physical lands changed: '+', '.join(bad));raise SystemExit(1)
  print('PASS RENDERED FREEZE: '+str(sum(map(len,actual.values())))+' original lands preserved on '+str(len(actual))+' protected components, including CPU, DDR and both CM4 headers.')

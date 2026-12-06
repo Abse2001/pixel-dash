@@ -20,8 +20,11 @@ def setup(circuit):
     bad = [b for b in check_lands(D, fobjs) if not (b[5] == "pour")]
     if bad:
         print("fixed copper conflicts:"); [print("  ", b) for b in bad[:40]]
-    W = (-24.6, -19.9, 6.6, -3.6)
+    from parts import OUTLINE
+    from shapely.geometry import Polygon
+    W = (-24.6, -30.8, 6.6, -3.6)
     G = GR.Grid(W[0], W[1], W[2], W[3], D["holes"], (-27.5, -20.0, 27.5, 20.0))
+    G.outline = Polygon(OUTLINE)
     win = box(W[0] - 1, W[1] - 1, W[2] + 1, W[3] + 1)
     for o in D["objs"]:
         if not o["geom"].intersects(win): continue

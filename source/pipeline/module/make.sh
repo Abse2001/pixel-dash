@@ -5,7 +5,7 @@ cd "$(dirname "$0")/.."
 export PCB_PYTHON="${PCB_PYTHON:-python3}"
 # Frozen layout replay: retain the published DDR core, bypassing, connector routes and planes.
 # Controlled non-DDR layout changes must pass check-ddr-freeze.py before replacing these inputs.
-"$PCB_PYTHON" module/check-ddr-freeze.py
+"$PCB_PYTHON" module/check-ddr-measured.py   # measured DDR freeze (HDMI board; replaces the box digest)
 "$PCB_PYTHON" module/cm4/cm4map.py module/fab
 bun module/build.tsx               # module/dist/module.circuit.json
 bun module/check.ts                # whole-board check

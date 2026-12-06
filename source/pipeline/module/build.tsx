@@ -16,10 +16,16 @@ import { TXM24M0004322DBCDO00T } from "./imports/TXM24M0004322DBCDO00T"
 import { CL05A105KA5NQNC } from "./imports/CL05A105KA5NQNC"
 import { DF40C_100DP_0_4V_51_ } from "./imports/DF40C_100DP_0_4V_51_"
 import { POWER_COMP } from "./imports/power-parts"
+// HDMI block, imported from the JLCPCB/EasyEDA library (tsci import --jlcpcb --use-exact-footprint)
+import { MS7210 } from "./imports/MS7210"
+import { TLV75512PDBVR } from "./imports/TLV75512PDBVR"
+import { PESD5V0S1UL_315 } from "./imports/PESD5V0S1UL_315"
+import { A_0402WGF2702TCE } from "./imports/A_0402WGF2702TCE"
+import { A_0402WGF5601TCE } from "./imports/A_0402WGF5601TCE"
 import plan from "./plan.json"
 assertDdrFreeze()
-const COMP: Record<string, any> = { TMK063ABJ104KP_F, RC0201FR_07240RL, A_0402WGF499JTCE, CL05B104KO5NNNC, CL10A106KP8NNNC, A_0402CG150F500NT, A_0402WGF1001TCE, TXM24M0004322DBCDO00T, CL05A105KA5NQNC, DF40C_100DP_0_4V_51_ }
-const PART: Record<string, string> = { C100N_0201: "TMK063ABJ104KP_F", C100N_0402: "CL05B104KO5NNNC", C1U_0402: "CL05A105KA5NQNC", C10U_0603: "CL10A106KP8NNNC", C15P_0402: "A_0402CG150F500NT", R240_0201: "RC0201FR_07240RL", R49R9_0402: "A_0402WGF499JTCE", R1K_0402: "A_0402WGF1001TCE", XTAL_24M: "TXM24M0004322DBCDO00T", DF40_100: "DF40C_100DP_0_4V_51_" }
+const COMP: Record<string, any> = { MS7210, TLV75512PDBVR, PESD5V0S1UL_315, A_0402WGF2702TCE, A_0402WGF5601TCE, TMK063ABJ104KP_F, RC0201FR_07240RL, A_0402WGF499JTCE, CL05B104KO5NNNC, CL10A106KP8NNNC, A_0402CG150F500NT, A_0402WGF1001TCE, TXM24M0004322DBCDO00T, CL05A105KA5NQNC, DF40C_100DP_0_4V_51_ }
+const PART: Record<string, string> = { MS7210: "MS7210", TLV75512PDBVR: "TLV75512PDBVR", PESD5V0S1UL: "PESD5V0S1UL_315", R27K_0402: "A_0402WGF2702TCE", R5K6_0402: "A_0402WGF5601TCE", C100N_0201: "TMK063ABJ104KP_F", C100N_0402: "CL05B104KO5NNNC", C1U_0402: "CL05A105KA5NQNC", C10U_0603: "CL10A106KP8NNNC", C15P_0402: "A_0402CG150F500NT", R240_0201: "RC0201FR_07240RL", R49R9_0402: "A_0402WGF499JTCE", R1K_0402: "A_0402WGF1001TCE", XTAL_24M: "TXM24M0004322DBCDO00T", DF40_100: "DF40C_100DP_0_4V_51_" }
 const dir = import.meta.dir, E = plan.edge, CX = (E.x0 + E.x1) / 2, CY = (E.y0 + E.y1) / 2
 const routes = (await Bun.file(dir + "/routes.json").exists()) ? await Bun.file(dir + "/routes.json").json() : { nets: {} }
 const pours: any[] = (await Bun.file(dir + "/pours.json").exists()) ? await Bun.file(dir + "/pours.json").json() : []
@@ -41,7 +47,7 @@ for(const p of plan.parts as any[]) if(!(COMP[PART[p.part]] ?? POWER_COMP[p.part
 const t0 = performance.now(), circuit = new Circuit()
 circuit.schematicDisabled = true
 circuit.add(
-  <board width={E.x1 - E.x0} height={E.y1 - E.y0} layers={6} thickness={1.0} routingDisabled schAutoLayoutEnabled={false} minTraceWidth={0.09} minTraceToPadEdgeClearance={0.1} minViaHoleDiameter={0.1} minViaPadDiameter={0.25} isViaInPadAllowed={true} title="AM3354 DDR3L compute module">
+  <board {...((plan as any).outline ? { outline: (plan as any).outline.map((p: any) => ({ x: p.x - CX, y: p.y - CY })) } : { width: E.x1 - E.x0, height: E.y1 - E.y0 })} layers={6} thickness={1.0} routingDisabled schAutoLayoutEnabled={false} minTraceWidth={0.09} minTraceToPadEdgeClearance={0.1} minViaHoleDiameter={0.1} minViaPadDiameter={0.25} isViaInPadAllowed={true} title="AM3354 DDR3L compute module">
     <group pcbX={-CX} pcbY={-CY}>
       <AM3354BZCZD80 name="U1" pcbX={-44.8} pcbY={15.15} />
       <MT41K512M16VRP_107_IT_P name="U_DDR" pcbX={-70} pcbY={15.15} pcbRotation={270} />
