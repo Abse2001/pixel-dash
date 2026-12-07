@@ -1,3 +1,4 @@
+import json, os
 # Copper model of the published board (rendered circuit JSON, board coordinates) with the net of every pad, and the
 # edits the HDMI addition makes before routing: parts moved out of the transmitter's place, their own vias/paths
 # removed, four J2 ground vias moved within their own pads.
@@ -10,6 +11,10 @@ MOD = os.path.dirname(HERE)
 CX, CY = -50.2, 17.0  # plan -> board: (x - CX, y - CY)
 LAY = ["top", "inner1", "inner2", "inner3", "inner4", "bottom"]
 DDR_PARTS = ('C_HS_', 'C_BULK_DDR', 'C_VREF', 'R_VREF', 'C_RETURN_DDR', 'R_ZQ', 'R_VTP', 'Y_OSC0', 'C_OSC0')
+# DDR bypass capacitors (GND / VDDS_DDR lands): new copper keeps 0.2 mm (twice the 0.1 mm rule) from their lands; the
+# DDR-net parts (VREF, ZQ, VTP) and the oscillator keep the 0.5 mm of DDR copper
+BYPASS_PARTS = ('C_HS_', 'C_BULK_DDR', 'C_RETURN_DDR')
+BYPASS_GAP = 0.2 + 0.012
 
 
 BASE_COMMIT = "f6cdcc307ed9bca1f9130128ee178e07d87ce526"  # published am3354-ddr3-module 0.8.4
@@ -51,7 +56,7 @@ def pad_nets(plan, routes):
 
 # AM3354 balls taken by the transmitter: LCD controller sync/clock/enable (mode 0) and four GPMC balls in GPIO mode
 U1_HDMI = {"U1.V5": "LCD_PCLK", "U1.R6": "LCD_DE", "U1.R5": "LCD_HSYNC", "U1.U5": "LCD_VSYNC",
-           "U1.V6": "HDMI_RST_N", "U1.V7": "HDMI_I2C_SDA", "U1.V8": "HDMI_I2C_SCL", "U1.V9": "HDMI_INT_N"}
+           **{"U1." + b: n for b, n in __import__("parts").CTRL_BALLS.items()}}
 
 
 # CM4 HDMI0 pins (datasheet table 6) on J2 (local pin = CM4 pin - 100)
@@ -92,7 +97,8 @@ def load_board(circuit_path):
     for ref, label, layer, g in rendered_pads(cj):
         net = pn.get(f"{ref}.{label}")
         objs.append(dict(geom=g, net=net or f"NC:{ref}.{label}", layers=[layer], kind="pad", ref=f"{ref}.{label}",
-                         ddr=is_ddr(net) or ref.startswith(DDR_PARTS)))
+                         ddr=is_ddr(net) or (ref.startswith(DDR_PARTS) and not ref.startswith(BYPASS_PARTS)),
+                         gap=BYPASS_GAP if ref.startswith(BYPASS_PARTS) and not is_ddr(net) else None))
     for e in cj:
         t = e["type"]
         if t == "pcb_trace":
@@ -110,3 +116,39 @@ def load_board(circuit_path):
             objs.append(dict(geom=g, net=e.get("net_name"), layers=[e["layer"]], kind="pour", ref="", ddr=is_ddr(e.get("net_name"))))
     holes = [(e["x"], e["y"], e["hole_diameter"] / 2) for e in cj if e["type"] == "pcb_hole"]
     return cj, plan, routes, pn, objs, holes
+
+
+# pours new copper may cut back (router, apply.py and verify.py share this rule): planes and wide rails (>= 15 mm2) and
+# the GPIO_IO / VDD_1V8 power islands under the processor; DDR pours and narrow signal strips are never cut
+CARVE_NETS = {"GPIO_IO", "VDD_1V8"}
+
+
+# pours that are connections (cutting them would split their net): hdmi/nocarve.json lists [net, layer, x, y] (a point
+# inside the pour, board coordinates); the router keeps out of them like any other copper
+try:
+    NOCARVE = [tuple(r) for r in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "nocarve.json")))]
+except FileNotFoundError:
+    NOCARVE = []
+
+
+def carvable_pour(net, area, ddr=False, geom=None, layer=None):
+    # non-DDR pours may be cut back, except the connection strips of NOCARVE; verify.py / check.ts prove each net is
+    # one piece
+    if ddr or (net or "").startswith("DDR_"): return False
+    if geom is not None:
+        from shapely.geometry import Point
+        for n, l, x, y in NOCARVE:
+            if n == net and l == layer and geom.contains(Point(x, y)): return False
+    return True
+
+
+# reference copper within 0.4 mm (plan view) of a DDR trace stays as published (check-ddr-measured.py rule 4): pour
+# cut-backs never reach into this zone (new copper keeps 0.512 mm from DDR copper, so 0.11 mm remains to the pour)
+DDR_REF = 0.4 + 0.002
+_ZONE = {}
+def ddr_keep_zone(objs):
+    k = id(objs)
+    if k not in _ZONE:
+        from shapely.ops import unary_union
+        _ZONE[k] = unary_union([o["geom"] for o in objs if o["kind"] == "trace" and o.get("ddr")]).buffer(DDR_REF, 8)
+    return _ZONE[k]

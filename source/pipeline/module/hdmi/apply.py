@@ -8,10 +8,25 @@ from shapely.strtree import STRtree
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from model import base, b2p, p2b, CX, CY, J2_HDMI, U1_HDMI, LAY
 from parts import PARTS, MOVED, FP, FP_OF_PART, pads_of, OUTLINE
-from design import REMOVE_VIA_NAMES_EXTRA, J2_GND_VIA_MOVE
+from design import REMOVE_VIA_NAMES_EXTRA, J2_GND_VIA_MOVE, VIA_MOVE
 
 HERE = os.path.dirname(os.path.abspath(__file__)); MOD = os.path.dirname(HERE)
 CLEAR = 0.13  # pour pull-back from new copper (0.10 mm rule + margin)
+
+
+def valid_parts(g):
+    """polygons of g in plan coordinates, rounded to 1 nm as the pipeline stores them, each valid after rounding
+    (a ring touching itself at a point after rounding is split into valid pieces)"""
+    from shapely import set_precision, make_valid
+    out = []
+    for p in getattr(g, "geoms", [g]):
+        if p.is_empty or p.geom_type != "Polygon" or p.area < 0.003: continue
+        r = Polygon([(round(x + CX, 6), round(y + CY, 6)) for x, y in p.exterior.coords], [[(round(x + CX, 6), round(y + CY, 6)) for x, y in h.coords] for h in p.interiors])
+        if not r.is_valid:
+            r = set_precision(make_valid(r), 1e-6)
+        for s in getattr(r, "geoms", [r]):
+            if s.geom_type == "Polygon" and not s.is_empty and s.area >= 0.003 and s.is_valid: out.append(s)
+    return out
 
 
 def main():
@@ -24,6 +39,9 @@ def main():
     gone_paths = [json.dumps(g, sort_keys=True) for g in D["gone_paths"]]
     plan["vias"] = [v for v in plan["vias"] if v["name"] not in gone]
     plan["paths"] = [g for g in plan["paths"] if json.dumps(g, sort_keys=True) not in gone_paths]
+    for v in plan["vias"]:
+        if v["name"] in VIA_MOVE:
+            v["x"], v["y"] = (round(c, 6) for c in b2p(*VIA_MOVE[v["name"]]))
     for v in plan["vias"]:
         if v["name"] in J2_GND_VIA_MOVE:
             v["y"] = round(J2_GND_VIA_MOVE[v["name"]] + CY, 6)
@@ -57,36 +75,53 @@ def main():
             pts = [dict(zip("xy", b2p(px, py))) for px, py in c["pts"]]
             plan["paths"].append(dict(net=c["net"], layer=c["layer"], w=c["w"], pts=pts))
             newcu[c["layer"]].append((c["net"], LineString(c["pts"]).buffer(c["w"] / 2, 8)))
+    for name, (mx, my) in VIA_MOVE.items():  # a moved via cuts the pours of other nets like new copper
+        net = next(v["net"] for v in plan["vias"] if v["name"] == name)
+        for L in LAY: newcu[L].append((net, Point(mx, my).buffer(0.15, 16)))
     for name, (ptype, fp, x, y, rot, layer, nets) in PARTS.items():
         for pin, (ax, ay, w, h) in pads_of(fp, x, y, rot, layer).items():
             newcu[layer].append((nets.get(pin, "NC"), box(ax - w / 2, ay - h / 2, ax + w / 2, ay + h / 2)))
     for name, (x, y, rot, layer) in MOVED.items():
         p = byname[name]
-        for pin, (ax, ay, w, h) in pads_of(FP_OF_PART[p["part"]], x, y, rot).items():
+        for pin, (ax, ay, w, h) in pads_of(FP_OF_PART[p["part"]], x, y, rot, layer).items():
             newcu[layer].append((p["nets"].get(pin, "NC"), box(ax - w / 2, ay - h / 2, ax + w / 2, ay + h / 2)))
     # the tab: board outline and its ground pours
     plan["outline"] = [dict(zip("xy", b2p(x, y))) for x, y in OUTLINE]
-    for o in design.tab_pours():
+    for o in [o for o in D["objs"] if o.get("ref") == "tab"]:
         p = o["geom"]
         pours.append(dict(layer=o["layers"][0], net="GND", outer=[dict(zip("xy", b2p(x, y))) for x, y in p.exterior.coords[:-1]], holes=[], area=p.area))
     # pours: cut back from new copper of other nets (in plan coordinates)
     out = []
     ncut = 0
+    from model import ddr_keep_zone
+    zone = ddr_keep_zone(D["objs"])
     for q in pours:
-        if q["net"].startswith("DDR_"):
-            out.append(q); continue
+        from model import carvable_pour
+        if not carvable_pour(q["net"], 0, False, Polygon([(v["x"] - CX, v["y"] - CY) for v in q["outer"]]).buffer(0), q["layer"]):
+            out.append(q); continue  # DDR pours and narrow inner strips are never cut (negotiate.CARVE_MIN_AREA)
         poly = Polygon([(v["x"] - CX, v["y"] - CY) for v in q["outer"]], [[(v["x"] - CX, v["y"] - CY) for v in h] for h in q["holes"]])
         cut = [g.buffer(CLEAR, 8) for n, g in newcu[q["layer"]] if n != q["net"] and g.intersects(poly.buffer(CLEAR + 0.01))]
         if not cut:
             out.append(q); continue
         ncut += 1
-        rest = poly.buffer(0).difference(unary_union(cut))
-        for p in getattr(rest, "geoms", [rest]):
-            if p.is_empty or p.geom_type != "Polygon" or p.area < 0.003: continue
-            p = p.buffer(0)
-            out.append(dict(layer=q["layer"], net=q["net"], outer=[dict(x=round(x + CX, 6), y=round(y + CY, 6)) for x, y in p.exterior.coords[:-1]],
-                            holes=[[dict(x=round(x + CX, 6), y=round(y + CY, 6)) for x, y in h.coords[:-1]] for h in p.interiors], area=p.area))
+        rest = poly.buffer(0).difference(unary_union(cut).difference(zone))
+        for p in valid_parts(rest):
+            out.append(dict(layer=q["layer"], net=q["net"], outer=[dict(x=x, y=y) for x, y in p.exterior.coords[:-1]],
+                            holes=[[dict(x=x, y=y) for x, y in h.coords[:-1]] for h in p.interiors], area=p.area))
     print(f"pours: {len(pours)} -> {len(out)} ({ncut} cut back)")
+    # the planner's pad model (check.ts compares rendered pads with it): the published model, moved parts at their new
+    # lands, new parts added (plan coordinates)
+    model = json.load(open(MOD + "/local-carrier-pending.json"))["model"]
+    gone_refs = set(MOVED)
+    model["items"] = [q for q in model["items"] if not (q.get("ref") and q["ref"].split(".")[0] in gone_refs)]
+    model["bodies"] = [b for b in model["bodies"] if b.get("ref") not in gone_refs]
+    def pad_items(name, fp, x, y, rot, layer, nets):
+        for pin, (ax, ay, w, h) in pads_of(fp, x, y, rot, layer).items():
+            pts = [dict(zip("xy", b2p(ax + sx * w / 2, ay + sy * h / 2))) for sx, sy in ((-1, -1), (1, -1), (1, 1), (-1, 1))]
+            model["items"].append(dict(pts=pts, r=0, layers=[layer], net=nets.get(pin, "NC"), kind="pad", ref=f"{name}.{pin}"))
+    for name, (ptype, fp, x, y, rot, layer, nets) in PARTS.items(): pad_items(name, fp, x, y, rot, layer, nets)
+    for name, (x, y, rot, layer) in MOVED.items(): pad_items(name, FP_OF_PART[byname[name]["part"]], x, y, rot, layer, byname[name]["nets"])
+    json.dump(model, open(MOD + "/plan-items.json", "w"))
     json.dump(plan, open(MOD + "/plan.json", "w"), indent=1)
     json.dump(out, open(MOD + "/pours.json", "w"))
     print("plan:", len(plan["parts"]), "parts,", len(plan["vias"]), "vias,", len(plan["paths"]), "paths")

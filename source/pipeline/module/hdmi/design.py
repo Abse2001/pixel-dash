@@ -5,10 +5,13 @@ from shapely.geometry import Point, LineString, box
 from shapely.strtree import STRtree
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from model import *
-from parts import PARTS, MOVED, FP, FP_OF_PART, pads_of
+from parts import PARTS, MOVED, FP, FP_OF_PART, pads_of, LIFT_NETS
 
 REMOVE_VIA_NAMES_EXTRA = set()
 J2_GND_VIA_MOVE = {}
+# vias moved inside their own lands (board coordinates): C_HS_CPU_T18's VDDS_DDR via-in-pad slides 0.14 mm within the
+# capacitor's land, opening the channel south of balls T3/U3/T4/U4 (the capacitor, its lands and its net are unchanged)
+VIA_MOVE = {}
 LIFT_SYSBOOT = os.environ.get("LIFT_SYSBOOT") == "1"
 
 
@@ -40,6 +43,7 @@ def edited(circuit_path):
     # mid-route vias go; ball vias (P_U1_*), strap-resistor vias and their inner pours stay
     if LIFT_SYSBOOT:
         gone_vias += [v for v in plan["vias"] if v["net"].startswith("SYSBOOT") and v["name"].startswith("V_SYSBOOT")]
+    gone_vias += [v for v in plan["vias"] if v["net"] in LIFT_NETS and not v["name"].startswith("P_U1_")]
     gone_xy = [p2b(v["x"], v["y"]) for v in gone_vias]
     moved_pads = [o for o in objs if o["kind"] == "pad" and o["ref"].split(".")[0] in moved]
     moved_pad_geoms = [o["geom"] for o in moved_pads]
@@ -50,13 +54,19 @@ def edited(circuit_path):
     gone_paths = []
     for g in plan["paths"]:
         pts = [p2b(q["x"], q["y"]) for q in g["pts"]]
-        if (LIFT_SYSBOOT and g["net"].startswith("SYSBOOT")) or vin_south_leg(g) or touches(pts[0]) or touches(pts[-1]):
+        if (LIFT_SYSBOOT and g["net"].startswith("SYSBOOT")) or g["net"] in LIFT_NETS or vin_south_leg(g) or touches(pts[0]) or touches(pts[-1]):
             gone_paths.append(g)
     gone_segs = set()
     for g in gone_paths:
         pts = [p2b(q["x"], q["y"]) for q in g["pts"]]
         for a, b in zip(pts, pts[1:]):
             gone_segs.add((g["net"], g["layer"], round(a[0], 3), round(a[1], 3), round(b[0], 3), round(b[1], 3)))
+    # rendered segments of a removed path: every segment of that net and layer lying inside the path (its width + 0.03)
+    gone_zone = {}
+    for g in gone_paths:
+        pts = [p2b(q["x"], q["y"]) for q in g["pts"]]
+        z = (LineString(pts) if len(pts) > 1 else Point(pts[0])).buffer(g["w"] / 2 + 0.03, 8)
+        k = (g["net"], g["layer"]); gone_zone[k] = z if k not in gone_zone else gone_zone[k].union(z)
     keep = []
     removed = dict(vias=0, segs=0, pads=0)
     for o in objs:
@@ -68,18 +78,16 @@ def edited(circuit_path):
             b = o["geom"].bounds
             if b[0] >= -13.95 - 0.3 and b[2] <= -2.48 + 0.3 and b[1] >= -19.2 - 0.3 and b[3] <= -18.6 + 0.3 and (b[2] - b[0]) < 1.2:
                 removed["segs"] += 1; continue
-        if o["kind"] == "trace":
-            ls = o["geom"]
-            hit = False
-            for (net, layer, ax, ay, bx, by) in gone_segs:
-                if o["net"] == net and o["layers"][0] == layer:
-                    seg = LineString([(ax, ay), (bx, by)])
-                    if ls.hausdorff_distance(seg.buffer((ls.area / max(seg.length, 1e-6)) / 2 if seg.length else 0.05)) < 0.03:
-                        hit = True; break
-            if hit:
-                removed["segs"] += 1; continue
+        if o["kind"] == "trace" and (o["net"], o["layers"][0]) in gone_zone and gone_zone[(o["net"], o["layers"][0])].contains(o["geom"]):
+            removed["segs"] += 1; continue
         keep.append(o)
     objs = keep
+    for name, (nx, ny) in VIA_MOVE.items():
+        v = next(v for v in plan["vias"] if v["name"] == name)
+        x, y = p2b(v["x"], v["y"])
+        for o in objs:
+            if o["kind"] == "via" and math.hypot(o["xy"][0] - x, o["xy"][1] - y) < 0.02:
+                o["xy"] = (nx, ny); o["geom"] = Point(nx, ny).buffer(0.15, 16); o["new"] = True
     # J2 ground vias moved further into their own pads
     for name, ny in J2_GND_VIA_MOVE.items():
         v = next(v for v in plan["vias"] if v["name"] == name)
@@ -95,9 +103,16 @@ def edited(circuit_path):
             lands.append(dict(geom=box(ax - w / 2, ay - h / 2, ax + w / 2, ay + h / 2), net=nets.get(pin, f"NC:{name}.{pin}"), layers=[layer], kind="pad", ref=f"{name}.{pin}", ddr=False, new=True))
     for name, (x, y, rot, layer) in MOVED.items():
         p = plan_parts[name]
-        for pin, (ax, ay, w, h) in pads_of(FP_OF_PART[p["part"]], x, y, rot).items():
+        for pin, (ax, ay, w, h) in pads_of(FP_OF_PART[p["part"]], x, y, rot, layer).items():
             lands.append(dict(geom=box(ax - w / 2, ay - h / 2, ax + w / 2, ay + h / 2), net=p["nets"].get(pin, f"NC:{name}.{pin}"), layers=[layer], kind="pad", ref=f"{name}.{pin}", ddr=False, new=True))
-    objs += tab_pours()
+    # the tab's ground pours keep 0.3 mm from copper of other nets already on their layer (the old edge strips)
+    from shapely.ops import unary_union
+    for t in tab_pours():
+        L = t["layers"][0]
+        other = [o["geom"] for o in objs if L in o["layers"] and o["net"] != "GND" and o["geom"].intersects(t["geom"].buffer(0.4))]
+        g = t["geom"].difference(unary_union(other).buffer(0.3, 8)) if other else t["geom"]
+        parts = [p for p in getattr(g, "geoms", [g]) if p.geom_type == "Polygon" and p.area > 1.0]
+        for p in parts: objs.append(dict(t, geom=p))
     return dict(cj=cj, plan=plan, routes=routes, pn=pn, objs=objs, holes=holes, lands=lands, removed=removed,
                 gone_vias=[v["name"] for v in gone_vias], gone_paths=gone_paths)
 
@@ -113,7 +128,7 @@ def check_lands(D, extra=()):
             for k in tree.query(n["geom"].buffer(0.6)):
                 o = old[int(k)]
                 if o["net"] == n["net"]: continue
-                need = 0.5 if o["ddr"] else 0.1
+                need = 0.5 if o["ddr"] else (0.2 if o.get("gap") else 0.1)
                 d = n["geom"].distance(o["geom"])
                 if d < need - 1e-9 and not (o["kind"] == "pour" and not o["ddr"]):
                     bad.append((round(d, 3), need, L, n["ref"], n["net"], o["kind"], o["ref"], o["net"]))

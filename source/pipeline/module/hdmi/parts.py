@@ -31,6 +31,7 @@ FP = {
     "R0402": two(0.4328, 0.5657, 0.54),
     "C0402": two(0.4201, 0.5, 0.54),
     "C0201": two(0.2743, 0.3684, 0.324),
+    "R0201": two(0.2416, 0.3031, 0.324),  # measured on the rendered R1K8_0201
 }
 
 
@@ -54,7 +55,7 @@ def hd_nets():
     n = {f"pin{i}": "GND" for i in list(range(2, 8)) + [32, 41, 42, 43, 50, 52, 59, 60, 61, 65]}
     n.update({"pin1": "GPIO_IO", "pin34": "GPIO_IO", "pin13": "VDD_3V3", "pin19": "VDD_3V3"})
     n.update({f"pin{i}": "HDMI_1V2" for i in (8, 18, 23, 28, 35)})
-    n.update({"pin10": "HDMI_INT_N", "pin11": "HDMI_I2C_SDA", "pin12": "HDMI_I2C_SCL", "pin14": "HDMI0_HOTPLUG",
+    n.update({"pin11": "HDMI_I2C_SDA", "pin12": "HDMI_I2C_SCL", "pin14": "HDMI0_HOTPLUG",
               "pin15": "HDMI0_SDA", "pin16": "HDMI0_SCL", "pin17": "HDMI0_CEC", "pin20": "HDMI_REXT", "pin33": "HDMI_RST_N"})
     n.update({"pin21": "HDMI0_CLK_N", "pin22": "HDMI0_CLK_P", "pin24": "HDMI0_TX0_N", "pin25": "HDMI0_TX0_P",
               "pin26": "HDMI0_TX1_N", "pin27": "HDMI0_TX1_P", "pin29": "HDMI0_TX2_N", "pin30": "HDMI0_TX2_P"})
@@ -77,9 +78,9 @@ PARTS = {
     "C_HDMI_1V2_OUT": ("C2U2_0402", "C0402", -17.0, -23.8, 0, "bottom", {"pin1": "HDMI_1V2", "pin2": "GND"}),
     # supply-pin bypass, 100 nF next to each supply pin: west pins 1/8/13 on the bottom beside the lands, the north and
     # east supply pins on the top side above their in-pad vias
-    "C_HDMI_P1": ("C100N_0201", "C0201", -14.45, CY - 3.75, 0, "bottom", {"pin1": "GPIO_IO", "pin2": "GND"}),
-    "C_HDMI_P8": ("C100N_0201", "C0201", -14.45, CY - 0.25, 0, "bottom", {"pin1": "HDMI_1V2", "pin2": "GND"}),
-    "C_HDMI_P13": ("C100N_0201", "C0201", -14.45, CY + 2.25, 0, "bottom", {"pin1": "VDD_3V3", "pin2": "GND"}),
+    "C_HDMI_P1": ("C100N_0201", "C0201", -14.55, CY - 3.75, 0, "bottom", {"pin1": "GPIO_IO", "pin2": "GND"}),
+    "C_HDMI_P8": ("C100N_0201", "C0201", -14.55, CY - 0.25, 0, "bottom", {"pin1": "HDMI_1V2", "pin2": "GND"}),
+    "C_HDMI_P13": ("C100N_0201", "C0201", -14.55, CY + 2.25, 0, "bottom", {"pin1": "VDD_3V3", "pin2": "GND"}),
     "C_HDMI_P18": ("C100N_0402", "C0402", -13.4, -20.85, 180, "top", {"pin1": "HDMI_1V2", "pin2": "GND"}),
     "C_HDMI_P19": ("C100N_0402", "C0402", -10.2, -20.85, 180, "top", {"pin1": "VDD_3V3", "pin2": "GND"}),
     "C_HDMI_P23": ("C100N_0402", "C0402", -8.6, -20.85, 180, "top", {"pin1": "HDMI_1V2", "pin2": "GND"}),
@@ -96,12 +97,30 @@ PARTS = {
     "R_HDMI_SDA_PU": ("R1K8_0402", "R0402", -18.5, -25.0, 90, "top", {"pin1": "HDMI0_SDA", "pin2": "VIN_5V"}),
     "R_HDMI_HPD_PD": ("R100K_0402", "R0402", -16.5, -27.5, 90, "top", {"pin1": "HDMI0_HOTPLUG", "pin2": "GND"}),
     "R_HDMI_CEC_PU": ("R27K_0402", "R0402", -18.5, -27.5, 90, "top", {"pin1": "HDMI0_CEC", "pin2": "VDD_3V3"}),
-    # host side (GPIO_IO domain): bit-banged I2C on GPMC_AD1/AD5, interrupt on GPMC_CSn2, reset on GPMC_CSn0 held low
+    # host side (GPIO_IO domain): bit-banged I2C and reset on balls V6..V8 (GPIO mode), reset held low
     # until Linux releases it
     "R_HDMI_I2C_SDA_PU": ("R4K7_0402", "R0402", -1.5, -22.0, 90, "top", {"pin1": "HDMI_I2C_SDA", "pin2": "GPIO_IO"}),
     "R_HDMI_I2C_SCL_PU": ("R4K7_0402", "R0402", -0.5, -22.0, 90, "top", {"pin1": "HDMI_I2C_SCL", "pin2": "GPIO_IO"}),
-    "R_HDMI_INT_PU": ("R10K_0402", "R0402", 0.5, -22.0, 90, "top", {"pin1": "HDMI_INT_N", "pin2": "GPIO_IO"}),
     "R_HDMI_RST_PD": ("R10K_0402", "R0402", 1.5, -22.0, 90, "top", {"pin1": "HDMI_RST_N", "pin2": "GND"}),
 }
-MOVED = {}
-FP_OF_PART = {}
+# boot-strap pull resistors moved off the AM3354 fanout onto their LCD lines in the tab: their ground/IO vias and
+# the SYSBOOT2 bottom run under the ball field leave room for the escapes of LCD_DATA6/10, LCD_HSYNC and LCD_VSYNC
+# (straps are DC: the resistor may sit anywhere on the line)
+MOVED = {"R_SYSBOOT2": (2.6, -22.0, 90, "top"), "R_SYSBOOT6": (3.3, -22.0, 90, "top"),
+         "R_SYSBOOT7": (4.0, -22.0, 90, "top"), "R_SYSBOOT10": (4.7, -22.0, 90, "top"),
+         "R_SYSBOOT13": (2.6, -23.4, 90, "top"), "R_SYSBOOT14": (3.3, -23.4, 90, "top"), "R_SYSBOOT15": (4.0, -23.4, 90, "top"),
+         "R_SYSBOOT12": (4.7, -23.4, 90, "top"),
+         # DDR bypass capacitor under the processor moved 0.6 mm south (same balls, same VDDS_DDR / GND pair): its two
+         # via-in-pad vias sealed the pocket south of balls T3/U3/T4/U4 on every layer
+         "C_HS_CPU_T18": (0.2, -9.75, 0, "bottom")}
+# strap nets whose local escapes (traces and mid-route vias; the ball vias stay) go with their resistor: they cross
+# the only via sites south of balls V5..V9 (LCD_PCLK and the transmitter's control lines)
+LIFT_NETS = {"SYSBOOT12", "SYSBOOT13", "SYSBOOT14", "SYSBOOT15"}
+FP_OF_PART = {"R1K8_0201": "R0201", "C100N_0402": "C0402"}
+
+# the transmitter's control lines are plain GPIOs on balls V6..V9 (GPMC pins, GPIO_IO domain); which ball carries which
+# line is free, chosen for an uncrossed escape between LCD_PCLK (V5) and the oscillator (V10)
+import os as _os
+# the interrupt output (pin 10) is left open: no escape was left for a fourth line between LCD_PCLK and the
+# oscillator; the driver polls the transmitter's status (hot-plug, interrupt flags) over I2C
+CTRL_BALLS = dict(zip(("V6", "V7", "V8"), _os.environ.get("HDMI_CTRL", "HDMI_I2C_SDA,HDMI_RST_N,HDMI_I2C_SCL").split(",")))

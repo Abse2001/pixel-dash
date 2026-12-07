@@ -21,7 +21,13 @@ def geometry(circuit,refs):
 
 if __name__=='__main__':
  lock=json.loads((R/'frozen-inputs/published-pad-lock.json').read_text());path=Path(sys.argv[1]) if len(sys.argv)>1 else R/'dist/module.circuit.json'
- cj=json.loads(path.read_text());actual=geometry(cj,lock['lands']);bad=[name for name,lands in lock['lands'].items() if actual.get(name)!=lands]
+ cj=json.loads(path.read_text());actual=geometry(cj,lock['lands'])
+ # HDMI board (owner-approved): parts listed in hdmi/parts.py MOVED (the SYSBOOT strap resistors, moved onto their
+ # LCD lines in the tab) may change position; they keep their land count. CPU, DDR and the CM4 headers never move.
+ sys.path.insert(0,str(R/'hdmi'));from parts import MOVED
+ bad=[name for name,lands in lock['lands'].items() if name not in MOVED and actual.get(name)!=lands]
+ bad+=[name+' (may not move)' for name in MOVED if name in ('U1','U_DDR','J1','J2')]
+ bad+=[name+' (land count changed)' for name in MOVED if name in lock['lands'] and len(actual.get(name,[]))!=len(lock['lands'][name])]
  board=next(q for q in cj if q['type']=='pcb_board')
  # HDMI board: the CM4 55 x 40 mm rectangle plus the approved tab south of J2 (hdmi/parts.py OUTLINE)
  out=board.get('outline')
@@ -33,4 +39,4 @@ if __name__=='__main__':
  if (board['num_layers'],board['thickness'])!=(6,1):bad.append('board layers/thickness')
  if bad:
   print('FAIL RENDERED FREEZE: original physical lands changed: '+', '.join(bad));raise SystemExit(1)
- print('PASS RENDERED FREEZE: '+str(sum(map(len,actual.values())))+' original lands preserved on '+str(len(actual))+' protected components, including CPU, DDR and both CM4 headers.')
+ print('PASS RENDERED FREEZE: '+str(sum(len(v) for k,v in actual.items() if k not in MOVED))+' original lands preserved on '+str(len([k for k in actual if k not in MOVED]))+' components, including CPU, DDR and both CM4 headers; moved by design: '+', '.join(sorted(MOVED))+'.')

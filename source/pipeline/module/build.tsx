@@ -62,7 +62,8 @@ const cj: any[] = circuit.getCircuitJson().filter((e: any) => e.type !== "pcb_si
 const errs = cj.filter((e) => e.type.includes("error")); const kinds: Record<string, number> = {}; for (const e of errs) kinds[e.type] = (kinds[e.type] ?? 0) + 1
 // ---------- add the planned copper ----------
 const ALL = ["top", "inner1", "inner2", "inner3", "inner4", "bottom"]; let n = 0
-const via = (v: any, net: string) => cj.push({ type: "pcb_via", pcb_via_id: `m_via_${n++}`, x: v.x - CX, y: v.y - CY, hole_diameter: 0.1, outer_diameter: v.d, layers: ALL, from_layer: "top", to_layer: "bottom", net_name: net })
+const VIA_HOLE = 0.1 // JLCPCB: 0.1 / 0.2 mm vias allowed for boards <= 1.0 mm thick with ENIG or OSP (this board: 1.0 mm, ENIG)
+const via = (v: any, net: string) => cj.push({ type: "pcb_via", pcb_via_id: `m_via_${n++}`, x: v.x - CX, y: v.y - CY, hole_diameter: VIA_HOLE, outer_diameter: v.d, layers: ALL, from_layer: "top", to_layer: "bottom", net_name: net })
 /** one pcb_trace through its layer changes, as core writes a routed trace: wire points and, between two layers, a via point */
 const routed = (pts: { x: number; y: number; layer?: string; via?: boolean; from?: string; to?: string }[], w: number, net: string) => cj.push({ type: "pcb_trace", pcb_trace_id: `m_trace_${n++}`, net_name: net,
   route: pts.map((p) => p.via ? { route_type: "via", x: p.x - CX, y: p.y - CY, from_layer: p.from, to_layer: p.to } : { route_type: "wire", x: p.x - CX, y: p.y - CY, width: w, layer: p.layer }) })

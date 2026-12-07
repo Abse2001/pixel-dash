@@ -5,7 +5,8 @@ import os, sys
 from shapely.geometry import Point, LineString
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from design import edited, LAY
-from parts import PARTS, CX, CY, pads_of
+from parts import PARTS, MOVED, CX, CY, pads_of, CTRL_BALLS
+BALL = {n: b for b, n in CTRL_BALLS.items()}
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 L = {n: k for k, n in enumerate(LAY)}
@@ -61,6 +62,24 @@ for n in (21, 22, 24, 25, 26, 27, 29, 30):
 for i in range(5):
     for j in range(5):
         V("GND", CX - 2.4 + 1.2 * i, CY - 2.4 + 1.2 * j)
+# ---- filled vias in the lands of CEC (pin 17), DVDD12 (pin 18) and AVDD33 (pin 19): the only exit of the north-west corner is shared
+# otherwise (the lane between the west lands and the exposed pad); via-in-pad is the board's filled/capped process ----
+for n in (17, 18, 19):
+    x, y, w, h = HP[f"pin{n}"]
+    V(NETS[f"pin{n}"], x, y + 0.05)
+# ---- processor escapes pinned to the four free via sites between balls R4-V5 (top stub ball -> via): LCD_HSYNC (R5),
+# SYSBOOT6 (T3, leaving from the ball's east side, > 0.5 mm from DDR_A10) and LCD_VSYNC (U5); SYSBOOT10 has its ball via ----
+# LCD_HSYNC takes the free site between R4/R5/T4/T5 (inner3 exit to the north-east); SYSBOOT6 and SYSBOOT10 leave
+# through the pocket south of T3/U3 (top channel and inner3 channel, opened by C_HS_CPU_T18's via moved in its land)
+for net, a, b in (("LCD_HSYNC", [(1.8, -6.25)], (1.4, -6.65)), ("LCD_VSYNC", [(1.8, -7.85)], (1.4, -7.45))):
+    T(net, "top", a + [b]); V(net, *b)
+# ---- C_HS_CPU_T18 at its new place: via-in-pad to the planes, as before ----
+V("GND", -0.2201, -9.75); V("VDDS_DDR", 0.6201, -9.75)
+# ---- the V-row balls' vias in ball order (west to east) in the free row south of the bypass capacitors: the routes
+# ball -> via and via -> transmitter cannot cross ----
+VROW = {"LCD_PCLK": (1.0, -10.65), "HDMI_I2C_SDA": (1.6, -10.65), "HDMI_RST_N": (2.2, -10.65), "HDMI_I2C_SCL": (2.8, -10.65)}
+for net, (x, y) in VROW.items():
+    FIXED.append(dict(kind="via", net=net, x=x, y=y, ref="PV_" + net))
 # ---- unused inputs and the address strap tied into the exposed pad ----
 for n in list(range(2, 8)) + [32, 41, 42, 43, 50, 52, 59, 60, 61]:
     (x, y), (sx, sy) = inner_end(f"pin{n}")
@@ -73,7 +92,7 @@ def fixed_objs():
         if f["kind"] == "trace":
             out.append(dict(geom=LineString(f["pts"]).buffer(f["w"] / 2, 8), net=f["net"], layers=[f["layer"]], kind="trace", ref="fixed", ddr=False, new=True))
         else:
-            out.append(dict(geom=Point(f["x"], f["y"]).buffer(0.15, 16), net=f["net"], layers=list(LAY), kind="via", ref="fixed", ddr=False, new=True, xy=(f["x"], f["y"])))
+            out.append(dict(geom=Point(f["x"], f["y"]).buffer(0.15, 16), net=f["net"], layers=list(LAY), kind="via", ref=f.get("ref", "fixed"), ddr=False, new=True, xy=(f["x"], f["y"])))
     return out
 
 
@@ -84,11 +103,15 @@ def tasks():
     for n in list(range(36, 41)) + list(range(44, 50)) + [53, 54, 55, 57, 58]:
         t.append((NETS[f"pin{n}"], 0.1, [land(f"U_HDMI.pin{n}")], "net"))
     for n, ball in ((51, "V5"), (62, "R6"), (63, "R5"), (64, "U5")):
-        t.append((NETS[f"pin{n}"], 0.1, [land(f"U_HDMI.pin{n}")], [land(f"U1.{ball}")]))
-    t += [("HDMI_RST_N", 0.1, [land("U_HDMI.pin33")], [land("U1.V6")]), ("HDMI_RST_N", 0.1, [land("R_HDMI_RST_PD.pin1")], "net"),
-          ("HDMI_I2C_SDA", 0.1, [land("U_HDMI.pin11")], [land("U1.V7")]), ("HDMI_I2C_SDA", 0.1, [land("R_HDMI_I2C_SDA_PU.pin1")], "net"),
-          ("HDMI_I2C_SCL", 0.1, [land("U_HDMI.pin12")], [land("U1.V8")]), ("HDMI_I2C_SCL", 0.1, [land("R_HDMI_I2C_SCL_PU.pin1")], "net"),
-          ("HDMI_INT_N", 0.1, [land("U_HDMI.pin10")], [land("U1.V9")]), ("HDMI_INT_N", 0.1, [land("R_HDMI_INT_PU.pin1")], "net")]
+        # HSYNC / VSYNC: their pinned escape is part of the net's copper, so the route joins the net
+        if n == 51:
+            t += [("LCD_PCLK", 0.1, [land("U1.V5")], [land("PV_LCD_PCLK")]), ("LCD_PCLK", 0.1, [land("U_HDMI.pin51")], [land("PV_LCD_PCLK")])]
+            continue
+        t.append((NETS[f"pin{n}"], 0.1, [land(f"U_HDMI.pin{n}")], "net" if n in (63, 64) else [land(f"U1.{ball}")]))
+    # V-row nets: ball -> its pinned via, transmitter pin -> that via, pull resistor -> net
+    for net, pin, res in (("HDMI_RST_N", 33, "R_HDMI_RST_PD"), ("HDMI_I2C_SDA", 11, "R_HDMI_I2C_SDA_PU"), ("HDMI_I2C_SCL", 12, "R_HDMI_I2C_SCL_PU")):
+        t += [(net, 0.1, [land("U1." + BALL[net])], [land("PV_" + net)]), (net, 0.1, [land(f"U_HDMI.pin{pin}")], [land("PV_" + net)]),
+              (net, 0.1, [land(f"{res}.pin1")], "net")]
     for net, pin, j2 in (("HDMI0_SCL", 16, "pin100"), ("HDMI0_SDA", 15, "pin99"), ("HDMI0_HOTPLUG", 14, "pin53"), ("HDMI0_CEC", 17, "pin51")):
         t.append((net, 0.1, [land(f"J2.{j2}")], [land(f"U_HDMI.pin{pin}")]))
     for d, r in (("D_HDMI_SCL", "R_HDMI_SCL_PU"), ("D_HDMI_SDA", "R_HDMI_SDA_PU"), ("D_HDMI_HPD", "R_HDMI_HPD_PD"), ("D_HDMI_CEC", "R_HDMI_CEC_PU")):
@@ -101,8 +124,9 @@ def tasks():
                 "C_HDMI_P35.pin1", "U_HDMI.pin35"):
         t.append(("HDMI_1V2", 0.2, [land(ref)], "net"))
     for ref in ("U_HDMI_1V2.pin1", "U_HDMI_1V2.pin3", "C_HDMI_1V2_IN.pin1", "C_HDMI_P13.pin1", "U_HDMI.pin13", "C_HDMI_P19.pin1", "U_HDMI.pin19", "R_HDMI_CEC_PU.pin2"):
-        t.append(("VDD_3V3", 0.2, [land(ref)], "net"))
-    for ref in ("C_HDMI_P1.pin1", "U_HDMI.pin1", "C_HDMI_P34.pin1", "U_HDMI.pin34", "R_HDMI_I2C_SDA_PU.pin2", "R_HDMI_I2C_SCL_PU.pin2", "R_HDMI_INT_PU.pin2"):
+        # AVDD33 / DVDD33 lands draw tens of mA: 0.15 mm fits between the west lands and the exposed pad
+        t.append(("VDD_3V3", 0.15 if ref.startswith("U_HDMI.") else 0.2, [land(ref)], "net"))
+    for ref in ("C_HDMI_P1.pin1", "U_HDMI.pin1", "C_HDMI_P34.pin1", "U_HDMI.pin34", "R_HDMI_I2C_SDA_PU.pin2", "R_HDMI_I2C_SCL_PU.pin2"):
         t.append(("GPIO_IO", 0.2, [land(ref)], "net"))
     for ref in ("R_HDMI_SCL_PU.pin2", "R_HDMI_SDA_PU.pin2"):
         t.append(("VIN_5V", 0.2, [land(ref)], "net"))
@@ -110,4 +134,11 @@ def tasks():
         for pin, net in nets.items():
             if net == "GND" and name != "U_HDMI":
                 t.append(("GND", 0.2, [land(f"{name}.{pin}")], "net"))
+    base_nets = {"C_HS_CPU_T18": None, "R_SYSBOOT2": ("SYSBOOT2", "GPIO_IO"), "R_SYSBOOT6": ("SYSBOOT6", "GND"), "R_SYSBOOT7": ("SYSBOOT7", "GND"), "R_SYSBOOT10": ("SYSBOOT10", "GND"),
+                 "R_SYSBOOT13": ("SYSBOOT13", "GND"), "R_SYSBOOT14": ("SYSBOOT14", "GPIO_IO"), "R_SYSBOOT15": ("SYSBOOT15", "GND"),
+                 "R_SYSBOOT12": ("SYSBOOT12", "GND")}
+    for name in MOVED:
+        if base_nets.get(name) is None: continue
+        n1, n2 = base_nets[name]
+        t.append((n1, 0.1, [land(f"{name}.pin1")], "net")); t.append((n2, 0.2, [land(f"{name}.pin2")], "net"))
     return t

@@ -11,12 +11,38 @@ from comps import components
 from design import check_lands
 
 LAY = GR.LAY
+CLEANUP = 4
+TOUCH = 0.045  # goal cells: within (trace half width - margin) of the goal copper
+
+
+CARVE_MIN_AREA = 15.0  # mm2: planes and the wide inner3 rails (VDD_3V3, GPIO_IO) may be cut back; narrow strips are connections (verify.py proves no split)
+
+
+def carvable(o):
+    from model import carvable_pour
+    if o["kind"] != "pour": return False
+    if os.environ.get("REPAIR") and o["geom"].area < float(os.environ.get("REPAIR_CARVE_MIN", 40)):
+        return False  # repair routes cross only planes: cutting another strip would split that one
+    return carvable_pour(o["net"], o["geom"].area, o["ddr"], o["geom"], o["layers"][0])
+
+
+# nets with no published copper: the land every connection of the net joins
+ANCHOR = {"HDMI_1V2": "U_HDMI_1V2.pin5", "HDMI_REXT": "R_HDMI_REXT.pin1"}
 
 
 def setup(circuit):
     R.CIRCUIT = circuit
     D = R.edited_cache()
     fobjs = R.fixed_objs()
+    if os.environ.get("REPAIR"):
+        # repair mode: pours cut back from the kept copper as apply.py will write them; cut-off pieces as starts
+        from shapely.geometry import shape
+        from carve import carve
+        from repair import new_copper
+        D["objs"] = carve(D["objs"], new_copper(json.load(open(os.environ["KEEP_COPPER"])), D))
+        rp = json.load(open(os.environ["REPAIR"]))
+        for l in rp["lands"]:
+            D["lands"].append(dict(geom=shape(l["geom"]), net=l["net"], layers=l["layers"], kind=l["kind"], ref=l["ref"], ddr=False, new=True))
     bad = [b for b in check_lands(D, fobjs) if not (b[5] == "pour")]
     if bad:
         print("fixed copper conflicts:"); [print("  ", b) for b in bad[:40]]
@@ -28,16 +54,36 @@ def setup(circuit):
     win = box(W[0] - 1, W[1] - 1, W[2] + 1, W[3] + 1)
     for o in D["objs"]:
         if not o["geom"].intersects(win): continue
-        G.add(o["geom"], o["net"], [R.L[x] for x in o["layers"]], ddr=o["ddr"], pour=o["kind"] == "pour", carve=o["kind"] == "pour" and not o["ddr"], kind=o["kind"])
+        g = G.add(o["geom"], o["net"], [R.L[x] for x in o["layers"]], ddr=o["ddr"], pour=o["kind"] == "pour", carve=carvable(o), kind=o["kind"], gap=o.get("gap"))
+        g["new"] = bool(o.get("new"))
     for o in D["lands"] + fobjs:
-        G.add(o["geom"], o["net"], [R.L[x] for x in o["layers"]], kind=o["kind"])
+        g = G.add(o["geom"], o["net"], [R.L[x] for x in o["layers"]], kind=o["kind"])
+        g["new"] = True
     G.build(widths=(0.1, 0.15, 0.2))
+    # reference copper within 0.4 mm (plan view) of a DDR trace is never cut back: new traces keep out of that zone
+    # on every layer (+ the 0.09 mm copper gap to the pour left there)
+    from model import DDR_REF
+    for o in D["objs"]:
+        if o["kind"] == "trace" and o.get("ddr") and o["geom"].intersects(win):
+            for w in G.widths:
+                c = G._cells(o["geom"], DDR_REF + GR.GAP + w / 2)
+                if c:
+                    j0, i0, m = c
+                    for l in range(6):
+                        if not o["layers"] or R.L[o["layers"][0]] != l:
+                            G.tb[w][l, j0:j0 + m.shape[0], i0:i0 + m.shape[1]][m] += 1
     sec = json.load(open(os.path.join(os.path.dirname(R.HERE), "frozen-inputs/protected-secondary.json")))
     for w in sec["windows"]:
         a, b = (w["a"]["x"] + 50.2, w["a"]["y"] - 17.0), (w["b"]["x"] + 50.2, w["b"]["y"] - 17.0)
         g = LineString([a, b]) if a != b else Point(a)
         c = G._cells(g, w["radius"] / math.cos(math.pi / 16) + 0.275)
         if c: j0, i0, m = c; G.vb[j0:j0 + m.shape[0], i0:i0 + m.shape[1]][m] += 1000
+        # the window's reference copper on its layer stays as published: no new trace within the pour cut-back of it
+        from shapely.geometry import Polygon as _Poly
+        poly = _Poly([(q["x"] + 50.2, q["y"] - 17.0) for q in w["polygon"]]).intersection(box(w["box"][0] + 50.2, w["box"][1] - 17.0, w["box"][2] + 50.2, w["box"][3] - 17.0))
+        for wd in G.widths:
+            c = G._cells(poly, 0.14 + GR.GAP + wd / 2)
+            if c: j0, i0, m = c; G.tb[wd][R.L[w["layer"]], j0:j0 + m.shape[0], i0:i0 + m.shape[1]][m] += 1000
     return D, G, fobjs
 
 
@@ -48,10 +94,19 @@ def static_comps(net):
     return _SC[net]
 
 
+def anchor_comp(net, comps, find):
+    """one object of the net's anchor: its largest component with published copper, else the ANCHOR land"""
+    pub = [c for c in comps if any(not o.get("new") for o in c["objs"])]
+    if pub:
+        return next(o for o in max(pub, key=lambda c: c["area"])["objs"])
+    land = find(ANCHOR[net])
+    return min((o for c in comps for o in c["objs"]), key=lambda o: o["geom"].distance(land["geom"]) + (0 if o["geom"].intersects(land["geom"]) else 1))
+
+
 def obj_masks(o):
     k = id(o)
     if k not in _OM:
-        c = _G._cells(o["geom"], 0.0)
+        c = _G._cells(o["geom"], TOUCH)  # a trace centre within half a width of the copper touches it
         if c is None: _OM[k] = None; return None
         if o["kind"] == "pour":
             inner = _G._cells(o["geom"].buffer(-0.03), 0.0)
@@ -89,11 +144,12 @@ class Dyn:
             self.netV[net] = np.zeros((G.ny, G.nx), np.int8)
         if "masks" not in obj:
             ms = []
+            gap = GR.VGAP if obj["kind"] == "via" else GR.GAP
             for l in obj["layers"]:
                 for w in G.widths:
-                    c = G._cells(obj["geom"], GR.GAP + w / 2)
+                    c = G._cells(obj["geom"], gap + w / 2)
                     if c: ms.append((w, l) + c)
-            c = G._cells(obj["geom"], GR.GAP + GR.VIA_D / 2)
+            c = G._cells(obj["geom"], GR.VGAP + GR.VIA_D / 2)
             if c: ms.append(("v", None) + c)
             obj["masks"] = ms
         for (w, l, j0, i0, m) in obj["masks"]:
@@ -110,30 +166,49 @@ class Dyn:
         return t, v
 
 
-def negotiate(circuit, iters=40, only=None):
+def negotiate(circuit, iters=int(os.environ.get("ITERS", 40)), only=None):
     global _G
     D, G, fobjs = setup(circuit)
     _G = G
+    # incremental repair: copper of an earlier run kept as fixed obstacles/net copper, except the listed pieces
+    keep = os.environ.get("KEEP_COPPER")
+    if keep:
+        prev = json.load(open(keep))
+        drop = json.loads(os.environ.get("DROP", "[]"))  # [[net, index-in-routed or -1 for the whole net], ...]
+        dropnets = {d[0] for d in drop if d[1] == -1}; dropidx = {d[1] for d in drop if d[1] >= 0}
+        kept = [c for k, c in enumerate(prev["routed"]) if c["net"] not in dropnets and k not in dropidx]
+        for c in kept:
+            if c["kind"] == "via":
+                g = Point(c["x"], c["y"]).buffer(0.15, 16); ls = list(range(6))
+            else:
+                g = LineString(c["pts"]).buffer(c["w"] / 2, 8); ls = [LAY.index(c["layer"])]
+            G.add_live(g, c["net"], ls, kind=c["kind"])
+        G._kept = kept
     lands = {o["ref"]: o for o in D["lands"]}
+    lands.update({o["ref"]: o for o in fobjs if o.get("ref", "fixed") != "fixed"})
     find = lambda ref: lands.get(ref) or next(q for q in D["objs"] if q["kind"] == "pad" and q["ref"] == ref)
     tl = R.tasks()
     if only: tl = [x for x in tl if x[0] in only]
+    if os.environ.get("REPAIR"):
+        tl = [(net, w, [("land", r) for r in (ref if isinstance(ref, list) else [ref])], "net") for net, w, ref in json.load(open(os.environ["REPAIR"]))["tasks"]]
+    if os.environ.get("SEED"):
+        import random; random.Random(int(os.environ["SEED"])).shuffle(tl)
     dyn = Dyn(G)
     hist_t = np.zeros((6, G.ny, G.nx), np.float32); hist_v = np.zeros((G.ny, G.nx), np.float32)
     own = {}
     routes = [None] * len(tl)   # list of copper objs
     paths = [None] * len(tl)
-    def cells(refs):
+    def cells(refs, grow=0.0):
         st = []
         for _, ref in refs:
             o = find(ref)
-            c = G._cells(o["geom"].buffer(-0.02) if o["geom"].area > 0.01 else o["geom"], 0.0)
+            c = G._cells(o["geom"] if grow else (o["geom"].buffer(-0.02) if o["geom"].area > 0.01 else o["geom"]), grow)
             j0, i0, m = c
             for (j, i) in np.argwhere(m):
                 for l in o["layers"]: st.append((R.L[l], j0 + j, i0 + i))
         return st
     for it in range(iters):
-        pres = 0.6 * (1.6 ** it)
+        pres = 0.6 * (1.6 ** it) if it < iters - CLEANUP else 1e5
         t0 = time.time(); fails = []; joined = 0
         for k, (net, w, starts, goal) in enumerate(tl):
             wk = min(G.widths, key=lambda v: abs(v - w))
@@ -153,7 +228,8 @@ def negotiate(circuit, iters=40, only=None):
                 dyn_objs = [o for kk, r in enumerate(routes) if r and kk != k and tl[kk][0] == net for o in r]
                 groups = merge_groups(comps_static, dyn_objs)
                 sg = [find(r) for _, r in starts]
-                main = max(groups, key=lambda g: g["area"])
+                anchor = anchor_comp(net, comps_static, find)
+                main = next(g for g in groups if any(o is anchor for o in g["objs"]))
                 touch = lambda o: any(o["geom"].distance(s["geom"]) < 1e-3 and set(o["layers"]) & set(R.L[x] for x in s["layers"]) for s in sg)
                 if any(touch(o) for o in main["objs"]):
                     joined += 1; routes[k] = []; paths[k] = []; continue
@@ -166,13 +242,13 @@ def negotiate(circuit, iters=40, only=None):
                     if inner is not None:
                         jj, ii, mm = inner; gv[jj:jj + mm.shape[0], ii:ii + mm.shape[1]] |= mm
             else:
-                for l, j, i in cells(goal): gm[l, j, i] = True
+                for l, j, i in cells(goal, TOUCH): gm[l, j, i] = True
             key = (net, wk)
             if key not in own: own[key] = G.own_mask(net, wk)
             tb, vb = own[key]
             ot, ov = dyn.other(net, wk)
             cost_t = pres * ot + hist_t; cost_v = pres * ov * 2 + hist_v
-            path = GR.astar_cost(G, net, wk, st, gm, gv, tb, vb, cost_t, cost_v)
+            path = GR.astar_cost(G, net, wk, st, gm, gv, tb, vb, cost_t, cost_v, layers=[0, 1, 3, 4, 5] if os.environ.get("REPAIR") else GR.SIG)
             if path is None:
                 fails.append(k); continue
             runs, vias = GR.path_to_copper(G, path, wk)
@@ -185,18 +261,19 @@ def negotiate(circuit, iters=40, only=None):
             for o in objs: dyn.stamp(o, +1)
             routes[k] = objs; paths[k] = [(l, j, i) for (l, j, i) in path]
         # conflicts
-        nconf = 0
+        nconf = 0; conf_names = []
         for k, (net, w, _, _) in enumerate(tl):
             if not paths[k]: continue
             wk = min(G.widths, key=lambda v: abs(v - w))
             ot, ov = dyn.other(net, wk)
             bad = [(l, j, i) for (l, j, i) in paths[k] if ot[l, j, i] > 0] + [(None, j, i) for (j, i) in route_vias(paths[k]) if ov[j, i] > 0]
             if bad:
-                nconf += 1
+                nconf += 1; conf_names.append(net + ":" + tl[k][2][0][1])
                 for (l, j, i) in bad:
                     if l is None: hist_v[j, i] += 0.5
                     else: hist_t[l, j, i] += 0.3
         print(f"round {it}: {nconf} conflicting, {len(fails)} failed, {joined} already joined, {time.time()-t0:.0f}s", flush=True)
+        if fails: print("   failed now:", [tl[k][0] + ":" + tl[k][2][0][1] for k in fails], flush=True)
         if nconf == 0 and not fails:
             break
     out = []
@@ -207,7 +284,9 @@ def negotiate(circuit, iters=40, only=None):
             else:
                 out.append(dict(kind="via", net=o["net"], x=round(o["xy"][0], 4), y=round(o["xy"][1], 4)))
     failed = [tl[k][0] + ":" + tl[k][2][0][1] for k in fails]
-    json.dump(dict(fixed=R.FIXED, routed=out, fails=failed), open(R.HERE + "/copper.json", "w"), indent=0)
+    print("conflicting:", conf_names)
+    if getattr(G, "_kept", None) is not None: out = G._kept + out
+    json.dump(dict(fixed=R.FIXED, routed=out, fails=failed, conflicts=conf_names), open(os.environ.get("COPPER_OUT", R.HERE + "/copper.json"), "w"), indent=0)
     print("failed:", failed)
     return D, G, out, failed
 

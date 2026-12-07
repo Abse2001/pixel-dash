@@ -12,7 +12,8 @@ from shapely.geometry import Point, LineString, box, Polygon
 LAY = ["top", "inner1", "inner2", "inner3", "inner4", "bottom"]
 SIG = [0, 3, 5]
 P = 0.05
-GAP = 0.1 + 0.012
+GAP = 0.09 + 0.002  # trace / pad spacing: JLCPCB multilayer 0.09 mm (BGA fan-outs)
+VGAP = 0.1 + 0.012  # anything to a via pad: 0.1 mm, which keeps the 0.2 mm via-hole-to-copper rule
 DDR_GAP = 0.5 + 0.012
 VIA_D, VIA_H = 0.3, 0.1
 EDGE = 0.3
@@ -36,8 +37,8 @@ class Grid:
     def xy(self, j, i):
         return self.x0 + i * P, self.y0 + j * P
 
-    def add(self, geom, net, layers, ddr=False, pour=False, carve=False, kind=""):
-        self.objs.append(dict(geom=geom, net=net, layers=list(layers), ddr=ddr, pour=pour, carve=carve, kind=kind))
+    def add(self, geom, net, layers, ddr=False, pour=False, carve=False, kind="", gap=None):
+        self.objs.append(dict(geom=geom, net=net, layers=list(layers), ddr=ddr, pour=pour, carve=carve, kind=kind, gap=gap))
         return self.objs[-1]
 
     # ---------- stamps ----------
@@ -79,15 +80,16 @@ class Grid:
         for w in widths:
             self.tb[w][:, de < EDGE + w / 2] += 1000
         self.vb[de < EDGE + VIA_D / 2] += 1000
-        # traces only on the signal layers
+        # traces only on the signal layers (repair routes may also use the plane layers, carving the planes)
+        import os as _os
         for w in widths:
             for l in range(L):
-                if l not in SIG:
+                if l not in SIG and not _os.environ.get("REPAIR"):
                     self.tb[w][l] += 1000
 
     def _stamp(self, k, o, sgn):
         g = o["geom"]
-        gap = DDR_GAP if o["ddr"] else GAP
+        gap = DDR_GAP if o["ddr"] else (o.get("gap") or (VGAP if o.get("kind") == "via" else GAP))
         for l in o["layers"]:
             for w in self.widths:
                 c = self._cells(g, gap + w / 2)
@@ -104,7 +106,7 @@ class Grid:
         # where the antipad is cut): via stamp on all layers of the object
         if o["carve"] and o["pour"]:
             return
-        c = self._cells(g, (DDR_GAP if o["ddr"] else GAP) + VIA_D / 2)
+        c = self._cells(g, max(gap, VGAP) + VIA_D / 2)
         if c is not None:
             j0, i0, m = c
             self.vb[j0:j0 + m.shape[0], i0:i0 + m.shape[1]][m] += sgn
