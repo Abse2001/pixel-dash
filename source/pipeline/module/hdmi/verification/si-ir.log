@@ -1,0 +1,17 @@
+== DDR via holes
+DDR reference-plane via holes: 216 new vias, 0 near DDR traces; worst reflection 0.000 mV (budget 13.5), worst coupling 0.000 mV (budget 10): PASS
+== LCD/TMDS
+worst skew 110 ps = 0.81 % of the 13.47 ns pixel period (setup/hold of the controller and transmitter are in ns)
+ slew  VDD   Z0   Rs   C   | valid after | overshoot | undershoot | verdict
+LCD verdict (pads at SLEWCTRL = slow): PASS
+== DDR SI
+RESULT: PASS - drive settings that pass on every build: 40 ohm, 48 ohm, 60 ohm; worst flight-time skew to clock/strobe: ADDR/CTRL + CK 49.2 ps, byte 0 21.8 ps, byte 1 42.3 ps
+== IR GPIO 3.3 carrier 3.3
+DC failures: []
+== IR GPIO 3.3 carrier 1.8
+DC failures: []
+== IR GPIO 1.8 carrier 3.3
+DC failures: []
+== IR GPIO 1.8 carrier 1.8
+DC failures: []
+== SIDONE

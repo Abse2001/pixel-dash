@@ -21,7 +21,8 @@ epoxy-filled via-in-pad and dense-assembly notes in `fab/README.md` still apply.
 
 ## Circuit
 
-- MS7210 (QFN-56) with a TLV75512 1.2 V LDO (C2877864), local decoupling and
+- MS7210 (QFN-56) with a TLV75512PDRVR 1.2 V LDO (WSON-6, 0.8 mm tall, C2866903; the SOT-23-5
+  version is too tall for the 1.5 mm underside gap), local decoupling and
   PESD5V0S1UL ESD (C85402) on hot-plug and CEC.
 - Control lines are plain AM3354 GPIOs (GPMC pins, GPIO_IO domain):
   - ball V6: HDMI_I2C_SDA, 4.7k pull-up to GPIO_IO;
@@ -50,6 +51,7 @@ epoxy-filled via-in-pad and dense-assembly notes in `fab/README.md` still apply.
 | U_CM4_PG1, C_CM4_PG1 (CM4 1.8 V supervisor) | moved to (11.8, -12.7) beside the intact 1.8 V sense strip; the old strip is crossed by the LCD bus on every layer |
 | C_BANK2_BULK (PMIC_LDO2 10 uF) | moved to the bottom side at (5.25, -13.95) on the intact PMIC_LDO2 strip |
 | C_HDMI_P34/P35 | 0.03 mm, to keep the 0.18 mm pad spacing |
+| R_HDMI_CEC_PU | 0.1 mm, for 0.1 mm body clearance to the CEC ESD diode |
 
 ## DDR rule
 
@@ -75,6 +77,19 @@ unchanged. `check-ddr-measured.py` enforces:
 | LCD bus SI (`si/lcd_si.py`) | PASS, worst skew 110 ps = 0.81 % of the 13.47 ns pixel period |
 | TMDS (J2 to MS7210 stubs) | PASS, worst reflection 1.5 % (limit 7 %), intra-pair skew <= 0.3 ps |
 | IR drop (`check-rail-drop.py`, 0.025 mm grid), all 4 GPIO x carrier options | PASS |
+| `check-rendered-connectivity.py` | PASS, 187 nets, 0 disconnected, 0 shorts |
+| `check-carrier.py` (plug alignment, holes, underside height in the 1.5 mm gap) | PASS |
+| `check-courtyard-exceptions.py` | PASS, 112 overlaps reviewed by body envelope, minimum body gap 0.146 mm |
+| `check-usb-device-isolation.py` | PASS |
+| `check-package-copper-freeze.py` | PASS |
+
+These checks do not apply to this variant, by design:
+
+- `check-ddr-freeze.py` compares digests of the pre-HDMI DDR block. It is replaced
+  by `check-ddr-measured.py` (see `make.sh`).
+- `check-linux-copper-delta.py` requires every pad to match the 0.8.3 board, and
+  the HDMI parts add pads.
+- `check-order-readiness.py` builds on both of those.
 
 Two IR results to note:
 

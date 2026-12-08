@@ -27,6 +27,7 @@ def two(px, w, h):
 FP = {
     "MS7210": imported("MS7210.tsx"),
     "TLV75512": imported("TLV75512PDBVR.tsx"),
+    "TLV75512_DRV": imported("TLV75512PDRVR.tsx"),  # WSON-6 2x2 mm, 0.8 mm tall: fits the 1.5 mm underside gap
     "PESD": imported("PESD5V0S1UL_315.tsx"),
     "R0402": two(0.4328, 0.5657, 0.54),
     "C0402": two(0.4201, 0.5, 0.54),
@@ -77,7 +78,7 @@ def hd_nets():
 PARTS = {
     "U_HDMI": ("MS7210", "MS7210", CX, CY, 270, "bottom", hd_nets()),
     # 1.2 V for the transmitter's DVDD12/AVDD12 from VDD_3V3
-    "U_HDMI_1V2": ("TLV75512PDBVR", "TLV75512", -17.0, -26.0, 0, "bottom", {"pin1": "VDD_3V3", "pin2": "GND", "pin3": "VDD_3V3", "pin5": "HDMI_1V2"}),
+    "U_HDMI_1V2": ("TLV75512PDRVR", "TLV75512_DRV", -18.3, -21.6, 0, "bottom", {"pin1": "HDMI_1V2", "pin3": "GND", "pin4": "VDD_3V3", "pin6": "VDD_3V3", "pin7": "GND"}),
     "C_HDMI_1V2_IN": ("C1U_0402", "C0402", -17.0, -28.2, 0, "bottom", {"pin1": "VDD_3V3", "pin2": "GND"}),
     "C_HDMI_1V2_OUT": ("C2U2_0402", "C0402", -17.0, -23.8, 0, "bottom", {"pin1": "HDMI_1V2", "pin2": "GND"}),
     # supply-pin bypass, 100 nF next to each supply pin: west pins 1/8/13 on the bottom beside the lands, the north and
@@ -100,7 +101,7 @@ PARTS = {
     "R_HDMI_SCL_PU": ("R1K8_0402", "R0402", -16.5, -25.0, 90, "top", {"pin1": "HDMI0_SCL", "pin2": "VIN_5V"}),
     "R_HDMI_SDA_PU": ("R1K8_0402", "R0402", -18.5, -25.0, 90, "top", {"pin1": "HDMI0_SDA", "pin2": "VIN_5V"}),
     "R_HDMI_HPD_PD": ("R100K_0402", "R0402", -16.5, -27.5, 90, "top", {"pin1": "HDMI0_HOTPLUG", "pin2": "GND"}),
-    "R_HDMI_CEC_PU": ("R27K_0402", "R0402", -18.5, -27.5, 90, "top", {"pin1": "HDMI0_CEC", "pin2": "VDD_3V3"}),
+    "R_HDMI_CEC_PU": ("R27K_0402", "R0402", -18.6, -27.5, 90, "top", {"pin1": "HDMI0_CEC", "pin2": "VDD_3V3"}),
     # host side (GPIO_IO domain): bit-banged I2C and reset on balls V6..V8 (GPIO mode), reset held low
     # until Linux releases it
     "R_HDMI_I2C_SDA_PU": ("R4K7_0402", "R0402", -1.5, -22.0, 90, "top", {"pin1": "HDMI_I2C_SDA", "pin2": "GPIO_IO"}),

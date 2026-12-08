@@ -117,11 +117,11 @@ def tasks():
         t.append((net, 0.1, [land(f"{d}.pin1")], "net")); t.append((net, 0.1, [land(f"{r}.pin1")], "net"))
     t.append(("HDMI_REXT", 0.1, [land("U_HDMI.pin20")], [land("R_HDMI_REXT.pin1")]))
     # supplies: each land to the net's copper (pours, vias, earlier routes)
-    t.append(("HDMI_1V2", 0.2, [land("U_HDMI_1V2.pin5")], [land("C_HDMI_1V2_OUT.pin1")]))
+    t.append(("HDMI_1V2", 0.2, [land("U_HDMI_1V2.pin1")], [land("C_HDMI_1V2_OUT.pin1")]))
     for ref in ("C_HDMI_P8.pin1", "U_HDMI.pin8", "C_HDMI_P18.pin1", "U_HDMI.pin18", "C_HDMI_P23.pin1", "U_HDMI.pin23", "C_HDMI_P28.pin1", "U_HDMI.pin28",
                 "C_HDMI_P35.pin1", "U_HDMI.pin35"):
         t.append(("HDMI_1V2", 0.2, [land(ref)], "net"))
-    for ref in ("U_HDMI_1V2.pin1", "U_HDMI_1V2.pin3", "C_HDMI_1V2_IN.pin1", "C_HDMI_P13.pin1", "U_HDMI.pin13", "C_HDMI_P19.pin1", "U_HDMI.pin19", "R_HDMI_CEC_PU.pin2"):
+    for ref in ("U_HDMI_1V2.pin6", "U_HDMI_1V2.pin4", "C_HDMI_1V2_IN.pin1", "C_HDMI_P13.pin1", "U_HDMI.pin13", "C_HDMI_P19.pin1", "U_HDMI.pin19", "R_HDMI_CEC_PU.pin2"):
         # AVDD33 / DVDD33 lands draw tens of mA: 0.15 mm fits between the west lands and the exposed pad
         t.append(("VDD_3V3", 0.15 if ref.startswith("U_HDMI.") else 0.2, [land(ref)], "net"))
     for ref in ("C_HDMI_P1.pin1", "U_HDMI.pin1", "C_HDMI_P34.pin1", "U_HDMI.pin34", "R_HDMI_I2C_SDA_PU.pin2", "R_HDMI_I2C_SCL_PU.pin2"):
