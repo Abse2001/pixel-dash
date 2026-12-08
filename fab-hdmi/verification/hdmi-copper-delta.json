@@ -1,0 +1,293 @@
+{
+  "passed": true,
+  "baselineCommit": "fd210f3",
+  "circuitSha256": "d7fedd65565d96610ec5da3ae2295b38597ae5f6df56cfb862ef92e4cf48ba45",
+  "checkerSha256": "01d52a31694322b64cc9d9d235da9e35b629b18a65deee0690edfbf7bc5395bb",
+  "changedComponents": [
+    "C_BANK2_BULK",
+    "C_CM4_PG1",
+    "C_HDMI_1V2_IN",
+    "C_HDMI_1V2_OUT",
+    "C_HDMI_P1",
+    "C_HDMI_P13",
+    "C_HDMI_P18",
+    "C_HDMI_P19",
+    "C_HDMI_P23",
+    "C_HDMI_P28",
+    "C_HDMI_P34",
+    "C_HDMI_P35",
+    "C_HDMI_P8",
+    "C_HS_CPU_T18",
+    "D_HDMI_CEC",
+    "D_HDMI_HPD",
+    "D_HDMI_SCL",
+    "D_HDMI_SDA",
+    "R_HDMI_CEC_PU",
+    "R_HDMI_HPD_PD",
+    "R_HDMI_I2C_SCL_PU",
+    "R_HDMI_I2C_SDA_PU",
+    "R_HDMI_REXT",
+    "R_HDMI_RST_PD",
+    "R_HDMI_SCL_PU",
+    "R_HDMI_SDA_PU",
+    "R_SYSBOOT10",
+    "R_SYSBOOT11",
+    "R_SYSBOOT12",
+    "R_SYSBOOT13",
+    "R_SYSBOOT14",
+    "R_SYSBOOT15",
+    "R_SYSBOOT2",
+    "R_SYSBOOT3",
+    "R_SYSBOOT6",
+    "R_SYSBOOT7",
+    "U_CM4_PG1",
+    "U_HDMI",
+    "U_HDMI_1V2"
+  ],
+  "viasAdded": 216,
+  "viasRemoved": 25,
+  "traces": {
+    "bottom": {
+      "removedMm2": 5.3207,
+      "addedMm2": 29.8105,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 0.0
+    },
+    "inner1": {
+      "removedMm2": 0.0,
+      "addedMm2": 4.5145,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 0.0
+    },
+    "inner2": {
+      "removedMm2": 0.0,
+      "addedMm2": 3.5841,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 0.0
+    },
+    "inner3": {
+      "removedMm2": 0.0,
+      "addedMm2": 40.3807,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 0.0
+    },
+    "inner4": {
+      "removedMm2": 0.0,
+      "addedMm2": 5.1003,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 0.0
+    },
+    "top": {
+      "removedMm2": 1.2847,
+      "addedMm2": 39.991,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 0.0
+    }
+  },
+  "pours": {
+    "bottom/GPIO_IO": {
+      "removedMm2": 0.6295,
+      "addedMm2": 0.0,
+      "isolatedIslandsMm2": 0.0,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 1e-06
+    },
+    "bottom/VDD_3V3": {
+      "removedMm2": 0.0487,
+      "addedMm2": 0.0,
+      "isolatedIslandsMm2": 0.0,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 1e-06
+    },
+    "bottom/VDD_CORE": {
+      "removedMm2": 0.0021,
+      "addedMm2": 0.0,
+      "isolatedIslandsMm2": 0.0,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 1e-06
+    },
+    "inner1/CPU_PORZ": {
+      "removedMm2": 0.2393,
+      "addedMm2": 0.0,
+      "isolatedIslandsMm2": 0.0,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 1e-06
+    },
+    "inner1/GND": {
+      "removedMm2": 19.9926,
+      "addedMm2": 238.3667,
+      "isolatedIslandsMm2": 0.0,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 2.5e-05
+    },
+    "inner1/GPIO_IO": {
+      "removedMm2": 1.0399,
+      "addedMm2": 0.0,
+      "isolatedIslandsMm2": 0.0,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 3e-06
+    },
+    "inner1/PMIC_LDO2": {
+      "removedMm2": 0.1737,
+      "addedMm2": 0.0,
+      "isolatedIslandsMm2": 0.0,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 0.0
+    },
+    "inner1/VDD_3V3": {
+      "removedMm2": 2.2299,
+      "addedMm2": 0.0,
+      "isolatedIslandsMm2": 0.0,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 1.2e-05
+    },
+    "inner2/CPU_PORZ": {
+      "removedMm2": 0.0225,
+      "addedMm2": 0.0,
+      "isolatedIslandsMm2": 0.0,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 2e-06
+    },
+    "inner2/GND": {
+      "removedMm2": 0.0,
+      "addedMm2": 237.4459,
+      "isolatedIslandsMm2": 0.0,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 0.0
+    },
+    "inner2/GPIO_IO": {
+      "removedMm2": 0.0329,
+      "addedMm2": 0.0,
+      "isolatedIslandsMm2": 0.0,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 4e-06
+    },
+    "inner2/SD_PWR_ON": {
+      "removedMm2": 0.0007,
+      "addedMm2": 0.0,
+      "isolatedIslandsMm2": 0.0,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 0.0
+    },
+    "inner2/SYSBOOT9": {
+      "removedMm2": 0.2188,
+      "addedMm2": 0.0,
+      "isolatedIslandsMm2": 0.0,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 0.0
+    },
+    "inner2/VDDS_DDR": {
+      "removedMm2": 18.3864,
+      "addedMm2": 0.0,
+      "isolatedIslandsMm2": 0.0006,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 6e-06
+    },
+    "inner2/VDD_3V3": {
+      "removedMm2": 0.8007,
+      "addedMm2": 0.0,
+      "isolatedIslandsMm2": 0.0,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 2.1e-05
+    },
+    "inner3/CM4_1V8": {
+      "removedMm2": 0.7543,
+      "addedMm2": 0.0,
+      "isolatedIslandsMm2": 0.0,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 0.0
+    },
+    "inner3/GPIO_IO": {
+      "removedMm2": 4.8946,
+      "addedMm2": 0.0,
+      "isolatedIslandsMm2": 0.0001,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 2e-06
+    },
+    "inner3/VDD_1V8": {
+      "removedMm2": 7.8577,
+      "addedMm2": 0.0,
+      "isolatedIslandsMm2": 0.0,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 1.7e-05
+    },
+    "inner3/VDD_3V3": {
+      "removedMm2": 3.4265,
+      "addedMm2": 0.0,
+      "isolatedIslandsMm2": 0.0,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 4e-06
+    },
+    "inner4/GND": {
+      "removedMm2": 19.87,
+      "addedMm2": 243.5238,
+      "isolatedIslandsMm2": 0.0,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 2.5e-05
+    },
+    "inner4/GPIO_1V8": {
+      "removedMm2": 0.0324,
+      "addedMm2": 0.0,
+      "isolatedIslandsMm2": 0.0,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 0.0
+    },
+    "inner4/GPIO_IO": {
+      "removedMm2": 0.6073,
+      "addedMm2": 0.0,
+      "isolatedIslandsMm2": 0.0,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 0.0
+    },
+    "inner4/PI_LED_NPWR": {
+      "removedMm2": 0.371,
+      "addedMm2": 0.0,
+      "isolatedIslandsMm2": 0.0,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 2e-06
+    },
+    "inner4/SYSBOOT11": {
+      "removedMm2": 0.0876,
+      "addedMm2": 0.0,
+      "isolatedIslandsMm2": 0.0,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 0.0
+    },
+    "inner4/SYSBOOT3": {
+      "removedMm2": 0.0914,
+      "addedMm2": 0.0,
+      "isolatedIslandsMm2": 0.0,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 0.0
+    },
+    "inner4/SYSBOOT8": {
+      "removedMm2": 0.0009,
+      "addedMm2": 0.0,
+      "isolatedIslandsMm2": 0.0,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 0.0
+    },
+    "inner4/VDD_3V3": {
+      "removedMm2": 0.0006,
+      "addedMm2": 0.0,
+      "isolatedIslandsMm2": 0.0,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 0.0
+    },
+    "top/GPIO_IO": {
+      "removedMm2": 6.6595,
+      "addedMm2": 0.0,
+      "isolatedIslandsMm2": 0.0002,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 3e-06
+    },
+    "top/VDD_3V3": {
+      "removedMm2": 1.1859,
+      "addedMm2": 0.0,
+      "isolatedIslandsMm2": 0.0,
+      "unexplainedRemovedMm2": 0.0,
+      "unexplainedAddedMm2": 1e-06
+    }
+  },
+  "failures": []
+}

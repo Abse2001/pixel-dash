@@ -1,0 +1,39 @@
+== copper delta
+PASS HDMI physical delta vs fd210f3: pads changed only on 39 HDMI/moved parts; 216 vias added, 25 removed; every pour/trace change explained by the HDMI copper
+== GATE
+PASS Current native board checks pass
+PASS All functional nets connected without shorts on current copper
+PASS AM3354 analog USB-ID remains isolated from carrier pin101
+PASS Full comparison with the pre-HDMI board: every trace, pad, via, pour and hole change is documented HDMI copper
+PASS Measured DDR rule (SI-proven 0.25 mm plane clearance) passes: es/pours >= 0.521 mm and vias >= 0.649 mm from DDR copper (trace SYSBOOT12 top; via V_HDMI_28 LCD_HSYNC) and >= 0.230 mm from DDR bypass lands; reference planes within 0.25 mm of DDR 
+PASS Native original physical lands remain frozen
+PASS Complete DC bounds: GPIO 3.3 V / carrier 3.3 V
+PASS Complete DC bounds: GPIO 3.3 V / carrier 1.8 V
+PASS Complete DC bounds: GPIO 1.8 V / carrier 3.3 V
+PASS Complete DC bounds: GPIO 1.8 V / carrier 1.8 V
+PASS Refined critical-rail DC bounds: carrier 3.3 V
+PASS Refined critical-rail DC bounds: carrier 1.8 V
+PASS Independent 3.3 V assembly CAM audit matches archive/current circuit
+PASS 3.3 V assembly option identifies one matching selector
+PASS 3.3 V BOM has supplier codes for every line
+PASS 3.3 V BOM/CPL populate exactly the chosen selector and same parts
+PASS Independent 1.8 V assembly CAM audit matches archive/current circuit
+PASS 1.8 V assembly option identifies one matching selector
+PASS 1.8 V BOM has supplier codes for every line
+PASS 1.8 V BOM/CPL populate exactly the chosen selector and same parts
+PASS Both assembly archives contain the same fabrication layers
+PASS Assembly variants have identical copper, drills, outline and mask (generation timestamps excluded)
+PASS All 112 conservative courtyard overlaps pass the separate physical-body review
+PASS Publication manifest matches the current accepted native layout and packager
+PASS Publication staging contains exactly three build files and no generated/fabrication directories
+PASS All publication input hashes match the manifest
+PASS Published build entry uses the supported circuit-JSON path, preserving saved copper
+PASS All non-diagnostic native records are preserved exactly; only reviewed courtyard markers are omitted
+PASS Official tscircuit CLI build output preserves every publication record exactly
+PASS GitHub root layout and active entry point match the validated publication
+PASS Retained DDR solver validation passes
+PASS Board-specific SPL/U-Boot, Linux, DTBs and SD image pass static build checks
+PASS BSP evidence matches all current software sources
+PASS Prototype evidence explicitly retains DDR calibration and first hardware boot requirements
+READY FOR LOCAL PROTOTYPE FABRICATION PACKAGE
+== GATEDONE

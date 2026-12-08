@@ -1,0 +1,38 @@
+CURRENT LOCAL PROTOTYPE VERIFICATION — NO HARDWARE MEASUREMENTS
+Circuit SHA256: 8e60c7d83f0fa8c2e4405cb8a1c2669d582c5056a4fee389f699111013c873c3
+DC checker SHA256: c17caa6c1a88bcd2444bb86682f02a874ddcbb9a47fc2b82923cd6e53158b358
+All four complete cases pass: GPIO 1.8/3.3 V x 600 mA on carrier 1.8/3.3 V.
+0.025 mm grid; 85 C copper; 17.5 um inner / 35 um outer; 18 um via plating.
+Selected GPIO bank load 250 mA; main 3.3 V LDO load 380 mA; PMIC input stress 1.25 A.
+Carrier 600 mA is a combined output limit. Connector contact loss and transient ripple are excluded.
+
+Rail                      Max load A    Max PCB drop mV    Low DC V    High DC V
+CM4_1V8                     0.600610           2.843802    1.757082     1.840248
+CM4_3V3                     0.617689           5.063971    3.228461     3.381238
+GPIO_1V8                    0.250000          13.738137    1.750262     1.836000
+GPIO_IO 1.8 V               0.250000          13.751202    1.733761     1.836000
+GPIO_IO 3.3 V               0.250000          13.915537    3.137430     3.432000
+PMIC_AC                     1.250000           6.824423           -            -
+PMIC_LDO2                   0.050000          10.264270    3.157736     3.432000
+VDDS_DDR                    0.600000          13.134586    1.309865     1.390500
+VDDS_RTC                    0.006020           1.606377    1.726394     1.872000
+VDD_1V8                     0.175000          12.314685    1.715685     1.872000
+VDD_3V3                     0.380000          14.025031    3.153975     3.432000
+VDD_CORE                    0.400000          15.128279    1.062872     1.133000
+VDD_MPU                     1.000000          11.085438    1.066915     1.133000
+VIN_5V                      1.755132          71.403028           -            -
+VSYS                        1.281000          17.269296           -            -
+
+Finer-grid critical checks: 0.0125 mm; same circuit and checker.
+  VDD_3V3: 14.066746 mV, modeled limits pass
+  GPIO_IO: 14.146483 mV, modeled limits pass
+  CM4_3V3: 4.904130 mV, modeled limits pass
+  VIN_5V: 70.686766 mV, modeled limits pass
+  CM4_1V8: 2.916888 mV, modeled limits pass
+
+GPIO selectors: PT0402-R-070RL; 11 mOhm modeled including allowance.
+Full source reports: dist/rail-drop-*.json; independent CAM reports accompany each assembly archive.
+DDR routing and protected reference copper remain frozen. No new picosecond timing certification is claimed.
+Fresh bypass sheet-Laplacian comparison is diagnostic only; see dist/ddr-bypass-comparison.json.
+First-board startup/shutdown/reset, loaded voltages/ripple, DDR operation and thermal qualification remain required.
+Historical previous-release power/inductance summary is preserved in power-results-baseline.txt.

@@ -1,0 +1,90 @@
+"""HDMI-board release gate: the same acceptance evidence as check-order-readiness.py, with the three
+HDMI substitutions (187 nets, measured DDR rule, documented HDMI copper delta). Never places an order."""
+from pathlib import Path
+import argparse,csv,hashlib,io,json,subprocess,sys
+from zipfile import ZipFile
+R=Path(__file__).resolve().parent;ROOT=R.parents[2]
+parser=argparse.ArgumentParser()
+parser.add_argument('--assembly-3v3',type=Path,required=True)
+parser.add_argument('--assembly-1v8',type=Path,required=True)
+parser.add_argument('--project',type=Path,required=True)
+parser.add_argument('--project-manifest',type=Path,required=True)
+parser.add_argument('--build-output',type=Path,required=True)
+args=parser.parse_args();checks=[];artifacts={}
+def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
+def need(ok,message):
+ checks.append(dict(passed=bool(ok),check=message))
+ if not ok:raise ValueError(message)
+def read(path):
+ artifacts[str(path)]=sha(path)
+ return json.loads(path.read_text())
+try:
+ inputs={k:sha(R/(k+'.json')) for k in ('plan','routes','pours')}
+ circuit=sha(R/'dist/module.circuit.json');solver=sha(R/'check-rail-drop.py')
+ q=read(R/'dist/native-check.json')
+ need(q['passed'] and q['circuitSha256']==circuit and q['inputsSha256']==inputs and q['checkerSha256']==sha(R/'check.ts'),'Current native board checks pass')
+ q=read(R/'dist/exact-native-connectivity.json')
+ need(q['pass_'] and q['circuitSha256']==circuit and q['inputsSha256']==inputs and q['netCount']==187,'All functional nets connected without shorts on current copper')
+ q=read(R/'dist/usb-device-isolation.json')
+ need(q['passed'] and q['circuitSha256']==circuit and q['checkerSha256']==sha(R/'check-usb-device-isolation.py') and q['minimumCopperGapMm']>=.399999,'AM3354 analog USB-ID remains isolated from carrier pin101')
+ q=read(R/'dist/hdmi-copper-delta.json')
+ need(q['passed'] and q['circuitSha256']==circuit and q['checkerSha256']==sha(R/'check-hdmi-copper-delta.py'),'Full comparison with the pre-HDMI board: every trace, pad, via, pour and hole change is documented HDMI copper')
+ result=subprocess.run([sys.executable,str(R/'check-ddr-measured.py')],capture_output=True,text=True)
+ need(result.returncode==0,'Measured DDR rule (SI-proven 0.25 mm plane clearance) passes: '+result.stdout.strip()[-200:])
+ result=subprocess.run([sys.executable,str(R/'check-rendered-freeze.py')],capture_output=True,text=True)
+ need(result.returncode==0,'Native original physical lands remain frozen')
+ for gpio in ('3.3','1.8'):
+  for carrier in ('3.3','1.8'):
+   q=read(R/'dist'/f'rail-drop-{gpio}v-carrier-{carrier}v.json')
+   need(q['scope']=='all' and not q.get('diagnosticOnly') and not q['dcFailures'] and q['circuitSha256']==circuit and q['solverSha256']==solver and q['pitchMm']<=.025 and q['mode']==gpio and q['carrierLoadRail']==carrier,f'Complete DC bounds: GPIO {gpio} V / carrier {carrier} V')
+ for carrier,scope in [('3.3','VIN_5V,VDD_3V3,GPIO_IO,CM4_3V3'),('1.8','CM4_1V8')]:
+  suffix=hashlib.sha256(scope.encode()).hexdigest()[:10]
+  q=read(R/'dist'/f'rail-drop-3.3v-carrier-{carrier}v-subset-{suffix}.json')
+  need(q['scope']==scope and not q.get('diagnosticOnly') and not q['dcFailures'] and q['pitchMm']<=.0125 and q['circuitSha256']==circuit and q['solverSha256']==solver,f'Refined critical-rail DC bounds: carrier {carrier} V')
+ archives=[]
+ for gpio,directory in [('3.3',args.assembly_3v3),('1.8',args.assembly_1v8)]:
+  audit=read(directory/'audit.json');archive=directory/'module-gerbers.zip'
+  need(audit['passed'] and audit['archiveSha256']==sha(archive) and audit['circuitSha256']==circuit,f'Independent {gpio} V assembly CAM audit matches archive/current circuit')
+  option=read(directory/'assembly-option.json');fitted='R_GPIO_3V3' if gpio=='3.3' else 'R_GPIO_1V8';omitted='R_GPIO_1V8' if gpio=='3.3' else 'R_GPIO_3V3'
+  need(option['gpioVolts']==gpio and option['populate']==fitted and option['omit']==omitted,f'{gpio} V assembly option identifies one matching selector')
+  bom=list(csv.DictReader(io.StringIO((directory/'bom.csv').read_text())))
+  need(all(row['LCSC Part #'].strip() for row in bom),f'{gpio} V BOM has supplier codes for every line')
+  populated={ref.strip() for row in bom for ref in row['Designator'].split(',')}
+  cpl={row['Designator'].strip() for row in csv.DictReader(io.StringIO((directory/'cpl.csv').read_text()))}
+  need(fitted in populated and omitted not in populated and populated==cpl,f'{gpio} V BOM/CPL populate exactly the chosen selector and same parts')
+  artifacts[str(archive)]=sha(archive)
+  with ZipFile(archive) as z:archives.append({Path(name).name:z.read(name) for name in z.namelist()})
+ need(archives[0].keys()==archives[1].keys(),'Both assembly archives contain the same fabrication layers')
+ def fabrication_payload(content):
+  # Only export-time comments differ; keep every drawing/drill command exact.
+  timestamps=(b'%TF.CreationDate,',b'G04 Created by tscircuit (builder) date ',b'; #@! TF.CreationDate,',b'; DRILL file {tscircuit} date ')
+  return b'\n'.join(line for line in content.splitlines() if not line.startswith(timestamps))
+ need(all(fabrication_payload(archives[0][name])==fabrication_payload(archives[1][name]) for name in archives[0] if 'Paste' not in name),'Assembly variants have identical copper, drills, outline and mask (generation timestamps excluded)')
+ review=read(R/'dist/courtyard-exceptions.json')
+ need(review['passed'] and review['circuitSha256']==circuit and review['checkerSha256']==sha(R/'check-courtyard-exceptions.py'),'All 112 conservative courtyard overlaps pass the separate physical-body review')
+ project=args.project;manifest=read(args.project_manifest)
+ need(manifest['passed'] and manifest['entrypointKind']=='prebuilt-circuit-json' and manifest['nativeSha256']==circuit and manifest['checkerSha256']==sha(R/'tsx/package-build-only.py'),'Publication manifest matches the current accepted native layout and packager')
+ allowed={'index.circuit.json','package.json','tscircuit.config.json'}
+ need({q.name for q in project.iterdir() if q.is_file()}==allowed and not any(q.is_dir() for q in project.iterdir()),'Publication staging contains exactly three build files and no generated/fabrication directories')
+ need(all(sha(project/name)==manifest['filesSha256'][name] for name in allowed),'All publication input hashes match the manifest')
+ config=read(project/'tscircuit.config.json')
+ need(config['mainEntrypoint']=='index.circuit.json','Published build entry uses the supported circuit-JSON path, preserving saved copper')
+ original=json.loads((R/'dist/module.circuit.json').read_text());layout=json.loads((project/'index.circuit.json').read_text())
+ omitted=[q for q in original if q['type']=='pcb_courtyard_overlap_error']
+ need(len(omitted)==112 and omitted==manifest['omittedDiagnosticRecords'] and layout==[q for q in original if q['type']!='pcb_courtyard_overlap_error'],'All non-diagnostic native records are preserved exactly; only reviewed courtyard markers are omitted')
+ built=read(args.build_output)
+ need(built==layout,'Official tscircuit CLI build output preserves every publication record exactly')
+ need(sha(ROOT/'index.circuit.json')==sha(project/'index.circuit.json') and read(ROOT/'tscircuit.config.json')['mainEntrypoint']=='index.circuit.json','GitHub root layout and active entry point match the validated publication')
+ need(read(R/'dist/ddr-validation.json')['pass'],'Retained DDR solver validation passes')
+ q=read(R/'dist/linux-bsp-build.json')
+ need(q['passed'] and q['checkerSha256']==sha(ROOT/'software/am3354-cm4/verify.py'),'Board-specific SPL/U-Boot, Linux, DTBs and SD image pass static build checks')
+ need(all(sha(ROOT/'software/am3354-cm4'/name)==digest for name,digest in q['sourceFilesSha256'].items()),'BSP evidence matches all current software sources')
+ need(not q['hardwareBootTested'] and not q['ddrPhyCalibrated'] and not q['productionQualified'],'Prototype evidence explicitly retains DDR calibration and first hardware boot requirements')
+except Exception as exc:
+ if not checks or checks[-1]['passed']:checks.append(dict(passed=False,check=str(exc)))
+passed=all(q['passed'] for q in checks)
+report=dict(passed=passed,scope='local prototype fabrication readiness; hardware startup/transient/thermal/DDR qualification remains required',checks=checks,artifactsSha256=artifacts)
+(R/'dist/order-readiness-hdmi.json').write_text(json.dumps(report,indent=2)+'\n')
+for q in checks:print(('PASS ' if q['passed'] else 'FAIL ')+q['check'],flush=True)
+print('READY FOR LOCAL PROTOTYPE FABRICATION PACKAGE' if passed else 'MANUFACTURING HOLD REMAINS',flush=True)
+raise SystemExit(0 if passed else 1)

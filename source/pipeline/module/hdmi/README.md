@@ -5,14 +5,24 @@ AM3354 LCD controller (24-bit RGB parallel, PCLK on ball V5) drives a MacroSilic
 MS7210 HDMI transmitter (JLCPCB/LCSC C2914249) on a tab south of J2. The MS7210
 drives the CM4 HDMI0 pins on J2, so the carrier's HDMI connector works unchanged.
 
-**Status: routed to spec, all checks and simulations pass. No board has been made
-or powered.** The published release gate (`check-order-readiness.py`) is for the
-pre-HDMI board. It requires copper identical to 0.8.3, which this variant
-intentionally changes, so it does not apply here. The `fab/gpio-3v3` and
-`fab/gpio-1v8` folders are the old pre-HDMI release. **The HDMI fabrication files
-are the ones in `fab/` itself** (`module-gerbers.zip`, `gerbers/`, `bom.csv`,
-`cpl.csv`, `pinmap.csv`, `assembly-option.json`): the GPIO 3.3 V assembly option,
-with R_GPIO_3V3 fitted and R_GPIO_1V8 omitted.
+**Status: routed to spec; every check, simulation and the HDMI release gate pass.
+No board has been made or powered.** The HDMI release package is `fab-hdmi/` at
+the repository root: two complete assembly folders (`gpio-3v3`, `gpio-1v8`), each
+with its audited Gerber ZIP, BOM, CPL and CAM audit, plus `verification/`. The
+root `fab/` folder is the old pre-HDMI release. `module/fab/` holds the plain
+GPIO 3.3 V export of this board.
+
+The HDMI release gate is `check-order-readiness-hdmi.py`. It requires the same
+evidence as the pre-HDMI gate `check-order-readiness.py`, with three substitutions:
+
+| Pre-HDMI gate | HDMI gate |
+|---|---|
+| 166 connected nets | 187 connected nets |
+| `check-ddr-freeze.py` (DDR block digests identical) | `check-ddr-measured.py` (DDR copper unchanged; new copper clearances measured; SI-proven 0.25 mm plane rule) |
+| `check-linux-copper-delta.py` (identical to 0.8.3) | `check-hdmi-copper-delta.py` (compared with the pre-HDMI board `fd210f3`: every pad, via, trace, pour and hole change is HDMI copper listed in `hdmi/`) |
+| 104 courtyard overlaps | 112 (8 more, around the transmitter cluster) |
+
+The pre-HDMI checks are unchanged and still describe the pre-HDMI board.
 
 ## Factory process
 
@@ -82,14 +92,16 @@ unchanged. `check-ddr-measured.py` enforces:
 | `check-courtyard-exceptions.py` | PASS, 112 overlaps reviewed by body envelope, minimum body gap 0.146 mm |
 | `check-usb-device-isolation.py` | PASS |
 | `check-package-copper-freeze.py` | PASS |
+| `check-hdmi-copper-delta.py` | PASS |
+| Refined IR (0.0125 mm grid): VIN_5V, VDD_3V3, GPIO_IO, CM4_3V3 at 3.3 V carrier load; CM4_1V8 at 1.8 V | PASS |
+| Gerber CAM audit (`audit-gerbers.py`), both assembly options | PASS |
+| Official tscircuit CLI build of the staged project (local only, not published) | PASS, all 11754 records identical |
+| `check-order-readiness-hdmi.py` (release gate) | PASS: READY FOR LOCAL PROTOTYPE FABRICATION PACKAGE |
+| `check-locked-routing-feasibility.py` (read-only diagnostic) | runs; 0 disconnected rendered-metal groups |
 
-These checks do not apply to this variant, by design:
-
-- `check-ddr-freeze.py` compares digests of the pre-HDMI DDR block. It is replaced
-  by `check-ddr-measured.py` (see `make.sh`).
-- `check-linux-copper-delta.py` requires every pad to match the 0.8.3 board, and
-  the HDMI parts add pads.
-- `check-order-readiness.py` builds on both of those.
+The Gerber audit found four 0.02 mm gaps where bottom traces ended at the
+rounded tips of MS7210 pads (HDMI_I2C_SCL, VDD_3V3 to AVDD33, HDMI0_CEC,
+HDMI0_SDA). The traces now end inside the pads.
 
 Two IR results to note:
 

@@ -1,4 +1,4 @@
-"""Review the 104 conservative courtyard overlaps against maximum body envelopes.
+"""Review the 104 (pre-HDMI) or 112 (HDMI) conservative courtyard overlaps against maximum body envelopes.
 
 This checks physical interference, not a factory's preferred placement courtyard.
 All electrical pad clearances are checked separately. Sizes are millimetres and
@@ -35,8 +35,9 @@ for error in (q for q in cj if 'error' in q['type']):
  row=dict(parts=[a['name'],b['name']],gapMm=gap,overlapMm2=area,passed=passed)
  rows.append(row)
  if not passed:failures.append(row)
-# 104 reviewed on the pre-HDMI board; the HDMI variant adds its transmitter cluster (all reviewed by body envelope)
-if len(rows)!=int(os.environ.get('COURTYARD_COUNT','112')):failures.append(dict(reason='Courtyard diagnostic count changed; review required',count=len(rows)))
+# 104 reviewed on the pre-HDMI board; the HDMI variant adds 8 around its transmitter cluster (all reviewed by body envelope)
+hdmi=any(q['type']=='source_component' and q['name']=='U_HDMI' for q in cj)
+if len(rows)!=(112 if hdmi else 104):failures.append(dict(reason='Courtyard diagnostic count changed; review required',count=len(rows)))
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 report=dict(passed=not failures,circuitSha256=sha(circuit),checkerSha256=sha(Path(__file__)),
  bodyEnvelopesMm=sizes,minimumRequiredBodyGapMm=.1,minimumObservedBodyGapMm=min(q['gapMm'] for q in rows),

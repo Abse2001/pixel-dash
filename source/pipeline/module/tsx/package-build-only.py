@@ -24,7 +24,9 @@ circuit = json.loads(native.read_text())
 # Record them in the external evidence rather than uploading error markers as
 # part of the production layout. Any other error blocks publication.
 errors = [q for q in circuit if 'error' in q['type']]
-if len(errors) != 104 or any(q['type'] != 'pcb_courtyard_overlap_error' for q in errors):
+# The HDMI variant adds 8 reviewed overlaps around its transmitter cluster.
+hdmi = any(q['type'] == 'source_component' and q['name'] == 'U_HDMI' for q in circuit)
+if len(errors) != (112 if hdmi else 104) or any(q['type'] != 'pcb_courtyard_overlap_error' for q in errors):
     raise SystemExit('Unexpected native diagnostics: review before publishing')
 review = json.loads((R / 'dist/courtyard-exceptions.json').read_text())
 if not review['passed'] or review['circuitSha256'] != sha(native) or review['checkerSha256'] != sha(R / 'check-courtyard-exceptions.py'):
@@ -33,8 +35,8 @@ layout = [q for q in circuit if q['type'] != 'pcb_courtyard_overlap_error']
 destination.mkdir(parents=True, exist_ok=True)
 (destination / 'index.circuit.json').write_text(json.dumps(layout, separators=(',', ':')))
 (destination / 'package.json').write_text(json.dumps({
-    'name': '@tsci/abse.am3354-ddr3-module', 'version': '0.8.4', 'private': True,
-    'description': 'Validated AM3354 CM4 layout, 1 mm, manually selectable 1.8/3.3 V GPIO; editable native build source on GitHub',
+    'name': '@tsci/abse.am3354-ddr3-module', 'version': '0.9.0' if hdmi else '0.8.4', 'private': True,
+    'description': 'Validated AM3354 CM4 layout, 1 mm, manually selectable 1.8/3.3 V GPIO' + (', MS7210 HDMI' if hdmi else '') + '; editable native build source on GitHub',
 }, indent=2) + '\n')
 (destination / 'tscircuit.config.json').write_text(json.dumps({
     'mainEntrypoint': 'index.circuit.json', 'alwaysUseLatestTscircuitOnCloud': False,

@@ -7,10 +7,11 @@ p.add_argument('destination',type=Path)
 p.add_argument('--assembly-3v3',type=Path,required=True)
 p.add_argument('--assembly-1v8',type=Path,required=True)
 p.add_argument('--project-manifest',type=Path,required=True)
+p.add_argument('--hdmi',action='store_true',help='HDMI board: use check-order-readiness-hdmi.py evidence')
 a=p.parse_args();target=a.destination.resolve()
 if target.exists() and any(target.iterdir()):raise SystemExit('Destination must be empty')
 sha=lambda path:hashlib.sha256(path.read_bytes()).hexdigest()
-circuit=sha(R/'dist/module.circuit.json');gate=json.loads((R/'dist/order-readiness.json').read_text())
+circuit=sha(R/'dist/module.circuit.json');GATE='order-readiness-hdmi.json' if a.hdmi else 'order-readiness.json';gate=json.loads((R/'dist'/GATE).read_text())
 if not gate['passed']:raise SystemExit('Readiness gate has not passed')
 # Every artifact used by the gate must still be identical.
 for path,digest in gate['artifactsSha256'].items():
@@ -24,7 +25,7 @@ for mode,source in [('3v3',a.assembly_3v3),('1v8',a.assembly_1v8)]:
   shutil.copy2(source/name,dest/name)
  shutil.copytree(source/'gerbers',dest/'gerbers')
 proof=target/'verification';proof.mkdir()
-for name in ['order-readiness.json','native-check.json','ddr-validation.json','courtyard-exceptions.json','freeze-negative-tests.json','usb-device-isolation.json','linux-bsp-build.json','linux-copper-delta.json']:
+for name in ([GATE,'native-check.json','ddr-validation.json','courtyard-exceptions.json','usb-device-isolation.json','linux-bsp-build.json','hdmi-copper-delta.json'] if a.hdmi else ['order-readiness.json','native-check.json','ddr-validation.json','courtyard-exceptions.json','freeze-negative-tests.json','usb-device-isolation.json','linux-bsp-build.json','linux-copper-delta.json']):
  shutil.copy2(R/'dist'/name,proof/name)
 for gpio in ('3.3','1.8'):
  for carrier in ('3.3','1.8'):
@@ -93,6 +94,22 @@ population and top paste differ. Each contains the audited fabrication ZIP, BOM,
 CPL, pin map, placement-pad orientation data and independent CAM audit.
 The release manifest hashes every supplied artifact. No actual order was placed.
 ''')
+if a.hdmi:
+ readme=target/'README.md';text=readme.read_text().replace('The 104 conservative courtyard overlaps','The 112 conservative courtyard overlaps (104 original, 8 at the HDMI cluster)')
+ text=text.replace('# Validated 1.0 mm prototype fabrication package','# Validated 1.0 mm prototype fabrication package (HDMI board)')
+ text+='''
+## HDMI variant
+
+This package is the HDMI board: MS7210 HDMI transmitter on the tab, driven from the
+AM3354 24-bit LCD bus, with its own TLV75512 1.2 V regulator, DDC/CEC/HPD level
+handling and ESD (source/pipeline/module/hdmi/README.md). The release gate is
+check-order-readiness-hdmi.py: 187 connected nets, the measured DDR rule
+(check-ddr-measured.py) and the documented HDMI copper delta against the pre-HDMI
+board (check-hdmi-copper-delta.py). TMDS, LCD-bus and DDR SI are simulated only;
+an HDMI monitor test on assembled hardware is still required, and the Linux device
+tree does not yet enable the MS7210 output.
+'''
+ readme.write_text(text)
 files={str(path.relative_to(target)):sha(path) for path in sorted(target.rglob('*')) if path.is_file()}
 (target/'release-manifest.json').write_text(json.dumps(dict(status='validated prototype package; factory process confirmation and bench qualification required',nativeCircuitSha256=circuit,filesSha256=files),indent=2)+'\n')
 print('Packaged two validated prototype assembly options:',target)
