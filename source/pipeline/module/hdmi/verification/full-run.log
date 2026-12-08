@@ -1,0 +1,45 @@
+== verify
+nets checked: 58
+SPLIT ('GND', 4, [['C_B9.pin2', 'C_BANK2_BULK.pin2', 'C_BULK_1V8.pin2'], ['C_HS_CPU_U4.pin1', 'C_K13.pin2', 'C_L14.pin2'], ['C_HS_CPU_U5.pin1', 'U1.M10'], []])
+splits 1 spacing violations 0
+violations 0
+== apply + build
+pours: 801 -> 885 (61 cut back)
+plan: 234 parts, 835 vias, 1114 paths
+build exit 0
+== checks
+PASS DDR FREEZE (measured): DDR copper, support parts, stackup and USB/SD/oscillator copper unchanged; new traces/pours >= 0.521 mm and vias >= 0.649 mm from DDR copper (trace SYSBOOT12 top; via V_HDMI_28 LCD_HSYNC) and >= 0.230 mm from DDR bypass lands; reference planes within 0.25 mm of DDR traces
+PASS RENDERED FREEZE: 816 original lands preserved on 94 components, including CPU, DDR and both CM4 headers; moved by design: C_BANK2_BULK, C_CM4_PG1, C_HS_CPU_T18, R_SYSBOOT10, R_SYSBOOT11, R_SYSBOOT12, R_SYSBOOT13, R_SYSBOOT14, R_SYSBOOT15, R_SYSBOOT2, R_SYSBOOT3, R_SYSBOOT6, R_SYSBOOT7, U_CM4_PG
+24
+MODULE RESULT: PASS
+== SI
+worst skew 110 ps = 0.81 % of the 13.47 ns pixel period (setup/hold of the controller and transmitter are in ns)
+ slew  VDD   Z0   Rs   C   | valid after | overshoot | undershoot | verdict
+LCD verdict (pads at SLEWCTRL = slow): PASS
+TMDS: worst reflection 1.5 % (HDMI TDR limit for a source: 100 ohm +-15 % = 7 %)
+LCD_HSYNC via beside DDR_A15 (0.31 mm, inner3): coupling coefficient 0.026, exposure 2.1 ps; noise on A15 0.60 mV (budget 10 mV of the 45 mV DDR3L AC135-DC90 margin), on HSYNC 0.6 mV: PASS
+== DDR via holes
+DDR reference-plane via holes: 213 new vias, 0 near DDR traces; worst reflection 0.000 mV (budget 13.5), worst coupling 0.000 mV (budget 10): PASS
+== LCD SI full
+
+TMDS stubs (bottom, J2 pad -> MS7210 land), 0.1 mm lines at 0.4 mm pitch: Zdiff 107/119 ohm (1080/3313 prepreg)
+ CLK: P 1.05 mm, N 1.11 mm, intra-pair skew 0.3 ps
+ TX0: P 0.95 mm, N 0.97 mm, intra-pair skew 0.1 ps
+ TX1: P 1.00 mm, N 1.05 mm, intra-pair skew 0.3 ps
+ TX2: P 0.95 mm, N 0.95 mm, intra-pair skew 0.0 ps
+ inter-pair spread 0.9 ps (HDMI 1.4 source budget: 0.15 Tbit intra-pair = 101 ps, 0.2 Tpixel inter-pair)
+ Zdiff 107: stub 6.4 ps, line rho +0.035, seen by a 75 ps edge as 0.6 % reflection
+ Zdiff 119: stub 6.4 ps, line rho +0.087, seen by a 75 ps edge as 1.5 % reflection
+TMDS: worst reflection 1.5 % (HDMI TDR limit for a source: 100 ohm +-15 % = 7 %)
+
+LCD_HSYNC via beside DDR_A15 (0.31 mm, inner3): coupling coefficient 0.026, exposure 2.1 ps; noise on A15 0.60 mV (budget 10 mV of the 45 mV DDR3L AC135-DC90 margin), on HSYNC 0.6 mV: PASS
+== DDR SI
+RESULT: PASS - drive settings that pass on every build: 40 ohm, 48 ohm, 60 ohm; worst flight-time skew to clock/strobe: ADDR/CTRL + CK 49.2 ps, byte 0 21.8 ps, byte 1 42.3 ps
+== IR drop
+VDDS_RTC: 1.658 mV at 0.00602 A
+VIN_5V: 82.731 mV at 1.7551321088990006 A
+PMIC_AC: 6.783 mV at 1.25 A
+VSYS: 16.851 mV at 1.2810000000000001 A
+DC failures: []
+PASS modeled DC bounds; transient/thermal qualification remains required.
+== DONE

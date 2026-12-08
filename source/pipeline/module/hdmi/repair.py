@@ -10,7 +10,7 @@ from carve import carve
 from model import LAY
 
 from shapely.geometry import box
-WIN = box(-24.0, -30.2, 6.0, -4.2)  # negotiate.setup window (-24.6, -30.8, 6.6, -3.6) less a margin
+WIN = box(*json.loads(os.environ["REPAIR_WIN"])) if os.environ.get("REPAIR_WIN") else box(-24.0, -30.2, 6.0, -4.2)  # negotiate.setup window (-24.6, -30.8, 6.6, -3.6) less a margin
 POWER = ("GND", "VDD", "VIN", "CM4_1V8", "CM4_3V3", "PMIC", "GPIO_IO", "HDMI_1V2", "VDDS")
 
 
@@ -38,6 +38,7 @@ def main():
     cut_nets = {o["net"] for o in cut if o["kind"] == "pour"} | {o["net"] for o in D["objs"] if o["kind"] == "pour"}
     lands, tasks = [], []
     k = 0
+    cut_nets |= {o["net"] for o in new}  # and every net with new copper or new lands (connections the router left open)
     for net in sorted(n for n in cut_nets if n and not n.startswith(("DDR_", "NC"))):
         before = pieces(D["objs"] + new, net)
         after = pieces(cut + new, net)

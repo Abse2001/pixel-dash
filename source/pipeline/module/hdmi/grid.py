@@ -15,6 +15,7 @@ P = 0.05
 GAP = 0.09 + 0.002  # trace / pad spacing: JLCPCB multilayer 0.09 mm (BGA fan-outs)
 VGAP = 0.1 + 0.012  # anything to a via pad: 0.1 mm, which keeps the 0.2 mm via-hole-to-copper rule
 DDR_GAP = 0.5 + 0.012
+DDR_VIA_GAP = 0.3 + 0.012
 VIA_D, VIA_H = 0.3, 0.1
 EDGE = 0.3
 
@@ -84,7 +85,7 @@ class Grid:
         import os as _os
         for w in widths:
             for l in range(L):
-                if l not in SIG and not _os.environ.get("REPAIR"):
+                if l not in SIG and not (_os.environ.get("REPAIR") or (_os.environ.get("PLANE_ROUTE") and l in (1, 4))):
                     self.tb[w][l] += 1000
 
     def _stamp(self, k, o, sgn):
@@ -106,7 +107,9 @@ class Grid:
         # where the antipad is cut): via stamp on all layers of the object
         if o["carve"] and o["pour"]:
             return
-        c = self._cells(g, max(gap, VGAP) + VIA_D / 2)
+        # a new via may come to 0.3 mm of DDR copper (measured freeze rule; crosstalk in si/lcd_si.py), traces 0.5 mm
+        vgap = (DDR_VIA_GAP if o["ddr"] else max(gap, VGAP))
+        c = self._cells(g, vgap + VIA_D / 2)
         if c is not None:
             j0, i0, m = c
             self.vb[j0:j0 + m.shape[0], i0:i0 + m.shape[1]][m] += sgn
@@ -288,6 +291,7 @@ def astar_cost(G, net, w, starts, goal, goalv, tb, vb, cost_t, cost_v, via_cost=
             v = max(0.0, d * P - 0.3); hcache[key] = v
         return v
     dist, par, heap = {}, {}, []
+    starts = [s for s in starts if s[0] in layers]
     for s in starts:
         dist[s] = 0.0; par[s] = None
         heapq.heappush(heap, (H(s[1], s[2]), 0.0, s))

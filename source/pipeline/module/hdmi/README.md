@@ -1,0 +1,98 @@
+# HDMI variant (MS7210 on a tab south of J2)
+
+This branch adds an HDMI output to the 55 x 40 mm AM3354 CM4-format module. The
+AM3354 LCD controller (24-bit RGB parallel, PCLK on ball V5) drives a MacroSilicon
+MS7210 HDMI transmitter (JLCPCB/LCSC C2914249) on a tab south of J2. The MS7210
+drives the CM4 HDMI0 pins on J2, so the carrier's HDMI connector works unchanged.
+
+**Status: routed to spec, all checks and simulations pass. No board has been made
+or powered.** The published release gate (`check-order-readiness.py`) is for the
+pre-HDMI board. It requires copper identical to 0.8.3, which this variant
+intentionally changes, so it does not apply here. The `fab/gpio-3v3` and
+`fab/gpio-1v8` folders are the old pre-HDMI release. **The HDMI fabrication files
+are the ones in `fab/` itself** (`module-gerbers.zip`, `gerbers/`, `bom.csv`,
+`cpl.csv`, `pinmap.csv`, `assembly-option.json`): the GPIO 3.3 V assembly option,
+with R_GPIO_3V3 fitted and R_GPIO_1V8 omitted.
+
+## Factory process
+
+6 layers, 1.0 mm, ENIG, 0.10 mm through drills with 0.30 mm pads. The stackup,
+epoxy-filled via-in-pad and dense-assembly notes in `fab/README.md` still apply.
+
+## Circuit
+
+- MS7210 (QFN-56) with a TLV75512 1.2 V LDO (C2877864), local decoupling and
+  PESD5V0S1UL ESD (C85402) on hot-plug and CEC.
+- Control lines are plain AM3354 GPIOs (GPMC pins, GPIO_IO domain):
+  - ball V6: HDMI_I2C_SDA, 4.7k pull-up to GPIO_IO;
+  - ball V7: HDMI_I2C_SCL, 4.7k pull-up;
+  - ball V8: HDMI_RST_N, 10k pull-down, so the MS7210 is held in reset until
+    Linux releases it. The CPU drives reset.
+
+  SCL and RST were swapped between V7 and V8 so the two escapes do not cross;
+  the device tree must use this mapping. The selection is `CTRL_BALLS` in
+  `parts.py`.
+- The MS7210 interrupt output is not connected (no escape was left between
+  LCD_PCLK and the oscillator). The driver polls hot-plug and interrupt status
+  over I2C.
+- The SYSBOOT strap resistors on LCD data lines (R_SYSBOOT2/3/6/7/10..15) moved
+  to the tab beside the MS7210. Their nets and values are unchanged.
+- Linux needs an MS7210 bridge driver, or a userspace init over the bit-banged
+  I2C, plus the LCD pin mux at slow slew (SLEWCTRL = slow; that is what the LCD
+  SI below assumes).
+
+## Parts moved by design (`MOVED` in `parts.py`)
+
+| Part | Why |
+|---|---|
+| R_SYSBOOT2/3/6/7/10..15 | the escape pocket under balls T3..V5 needed their vias |
+| C_HS_CPU_T18 | moved 0.6 mm south (same balls, same VDDS_DDR/GND pair); its via-in-pad sealed the pocket |
+| U_CM4_PG1, C_CM4_PG1 (CM4 1.8 V supervisor) | moved to (11.8, -12.7) beside the intact 1.8 V sense strip; the old strip is crossed by the LCD bus on every layer |
+| C_BANK2_BULK (PMIC_LDO2 10 uF) | moved to the bottom side at (5.25, -13.95) on the intact PMIC_LDO2 strip |
+| C_HDMI_P34/P35 | 0.03 mm, to keep the 0.18 mm pad spacing |
+
+## DDR rule
+
+DDR copper, DDR bypass parts, the stackup and the USB/SD/oscillator copper are
+unchanged. `check-ddr-measured.py` enforces:
+
+- new traces and pours stay at least 0.5 mm from DDR copper (achieved: 0.521 mm);
+- new vias stay at least 0.3 mm from DDR copper (achieved: 0.649 mm);
+- new copper stays at least 0.2 mm from DDR bypass lands;
+- reference planes within 0.25 mm of DDR traces are unchanged (the owner's
+  decision, narrowed from 0.4 mm and proved by the SI below);
+- no new drill sits in a USB, SD or oscillator window.
+
+## Results on this copper (`hdmi/copper.json`)
+
+| Check | Result |
+|---|---|
+| `check.ts` whole-board check (connectivity, spacing, drills, pads, keep-outs) | PASS |
+| `check-ddr-measured.py` | PASS |
+| `check-rendered-freeze.py` (816 original lands) | PASS |
+| DDR SI (`si/ddr_si3.py`) | PASS at 40, 48 and 60 ohm drive; worst skew ADDR/CTRL+CK 49.2 ps, byte 0 21.8 ps, byte 1 42.3 ps |
+| DDR reference-plane via holes (`si/ddr_antipad.py`) | PASS, no new via near a DDR trace |
+| LCD bus SI (`si/lcd_si.py`) | PASS, worst skew 110 ps = 0.81 % of the 13.47 ns pixel period |
+| TMDS (J2 to MS7210 stubs) | PASS, worst reflection 1.5 % (limit 7 %), intra-pair skew <= 0.3 ps |
+| IR drop (`check-rail-drop.py`, 0.025 mm grid), all 4 GPIO x carrier options | PASS |
+
+Two IR results to note:
+
+- GPIO_IO is 3.1383 V against a 3.135 V minimum (1.7354 V against 1.71 V in the 1.8 V option).
+- VDD_1V8 is 1.7157 V against a 1.71 V minimum.
+
+The reports and check logs are in `hdmi/verification/`.
+
+GPIO_IO regained its margin through a 0.6 mm bottom-layer GPIO_IO link east of
+the CPU, which bypasses a thin inner3 trace.
+
+## Rebuilding
+
+`hdmi/copper.json` is the final routed copper. To rebuild, run from
+`source/pipeline`:
+
+```
+python3 module/hdmi/apply.py && bun module/build.tsx && bun module/check.ts
+python3 module/check-ddr-measured.py && python3 module/check-rendered-freeze.py
+bun module/export.ts && python3 module/layers.py
+```

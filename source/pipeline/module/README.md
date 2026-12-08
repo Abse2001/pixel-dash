@@ -1,5 +1,10 @@
 # AM3354 module for the official CM4 IO Board
 
+> **HDMI branch:** this branch adds an MS7210 HDMI transmitter. See
+> [`hdmi/README.md`](hdmi/README.md); its fabrication files are in `fab/` itself.
+> The `fab/gpio-3v3` and `fab/gpio-1v8` folders and the release text below describe
+> the earlier board without HDMI.
+
 Local 1.0 mm, six-layer revision of `Abse2001/pixel-dash`, branch
 `am3354-cm4-drop-in`. The compatibility baseline is commit
 `dbfda3aaafb15c3a81eec5155486564b805d5aa0`.

@@ -10,7 +10,7 @@
 import json, math, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 HERE = os.path.dirname(os.path.abspath(__file__))
-PS_PER_MM = {"top": 5.8, "bottom": 5.8, "inner3": 7.0}  # eff. er 3.0 (microstrip, zo_fd.py) / 4.4 (stripline)
+PS_PER_MM = {"top": 5.8, "bottom": 5.8, "inner1": 7.0, "inner2": 7.0, "inner3": 7.0, "inner4": 7.0}  # eff. er 3.0 (microstrip, zo_fd.py) / 4.4 (stripline)
 DT = 1e-12
 
 

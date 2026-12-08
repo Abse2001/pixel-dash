@@ -32,6 +32,10 @@ FP = {
     "C0402": two(0.4201, 0.5, 0.54),
     "C0201": two(0.2743, 0.3684, 0.324),
     "R0201": two(0.2416, 0.3031, 0.324),  # measured on the rendered R1K8_0201
+    "C0603": {"pin1": (-0.7, 0, 0.8, 0.9), "pin2": (0.7, 0, 0.8, 0.9)},  # measured on the published C10U_0603
+    # TPS3808 supervisor, SOT-23-6 (lands measured on the published board: 0.95 mm pitch, rows 2.7 mm apart)
+    "SOT23_6": {"pin1": (1.35, -0.95, 1.1, 0.6), "pin2": (1.35, 0, 1.1, 0.6), "pin3": (1.35, 0.95, 1.1, 0.6),
+                "pin4": (-1.35, 0.95, 1.1, 0.6), "pin5": (-1.35, 0, 1.1, 0.6), "pin6": (-1.35, -0.95, 1.1, 0.6)},
 }
 
 
@@ -85,8 +89,8 @@ PARTS = {
     "C_HDMI_P19": ("C100N_0402", "C0402", -10.2, -20.85, 180, "top", {"pin1": "VDD_3V3", "pin2": "GND"}),
     "C_HDMI_P23": ("C100N_0402", "C0402", -8.6, -20.85, 180, "top", {"pin1": "HDMI_1V2", "pin2": "GND"}),
     "C_HDMI_P28": ("C100N_0402", "C0402", -7.0, -20.85, 180, "top", {"pin1": "HDMI_1V2", "pin2": "GND"}),
-    "C_HDMI_P34": ("C100N_0402", "C0402", -3.3, -21.05, 180, "bottom", {"pin1": "GPIO_IO", "pin2": "GND"}),
-    "C_HDMI_P35": ("C100N_0402", "C0402", -3.3, -21.85, 180, "bottom", {"pin1": "HDMI_1V2", "pin2": "GND"}),
+    "C_HDMI_P34": ("C100N_0402", "C0402", -3.27, -21.05, 180, "bottom", {"pin1": "GPIO_IO", "pin2": "GND"}),
+    "C_HDMI_P35": ("C100N_0402", "C0402", -3.27, -21.85, 180, "bottom", {"pin1": "HDMI_1V2", "pin2": "GND"}),
     "R_HDMI_REXT": ("R5K6_0402", "R0402", -11.8, -20.85, 180, "top", {"pin1": "HDMI_REXT", "pin2": "GND"}),
     # CM4 HDMI0 control lines: the module's own pull resistors and ESD as on the CM4 (datasheet pins 151/153/199/200)
     "D_HDMI_SCL": ("PESD5V0S1UL", "PESD", -15.5, -25.0, 90, "top", {"pin1": "HDMI0_SCL", "pin2": "GND"}),
@@ -110,17 +114,25 @@ MOVED = {"R_SYSBOOT2": (2.6, -22.0, 90, "top"), "R_SYSBOOT6": (3.3, -22.0, 90, "
          "R_SYSBOOT7": (4.0, -22.0, 90, "top"), "R_SYSBOOT10": (4.7, -22.0, 90, "top"),
          "R_SYSBOOT13": (2.6, -23.4, 90, "top"), "R_SYSBOOT14": (3.3, -23.4, 90, "top"), "R_SYSBOOT15": (4.0, -23.4, 90, "top"),
          "R_SYSBOOT12": (4.7, -23.4, 90, "top"),
+         # the last two strap resistors under the processor's south edge go to the tab too (their 4 vias were the escape
+         # pocket's only free via sites)
+         "R_SYSBOOT3": (5.4, -22.0, 90, "top"), "R_SYSBOOT11": (5.4, -23.4, 90, "top"),
          # DDR bypass capacitor under the processor moved 0.6 mm south (same balls, same VDDS_DDR / GND pair): its two
          # via-in-pad vias sealed the pocket south of balls T3/U3/T4/U4 on every layer
-         "C_HS_CPU_T18": (0.2, -9.75, 0, "bottom")}
+         "C_HS_CPU_T18": (0.2, -9.75, 0, "bottom"),
+         # the CM4 1.8 V supervisor and its capacitor go next to the 1.8 V test load (R_CARRIER_DUMP): the published
+         # 1.8 V sense strip along the processor's south edge is crossed by the LCD bus to the tab on every layer
+         "U_CM4_PG1": (11.8, -12.7, 90, "top"), "C_CM4_PG1": (12.6, -15.1, 0, "top"),
+         # bank-2 bulk capacitor beside the intact PMIC_LDO2 strip (its old strip piece is cut off by the LCD bus)
+         "C_BANK2_BULK": (5.25, -13.95, 180, "bottom")}
 # strap nets whose local escapes (traces and mid-route vias; the ball vias stay) go with their resistor: they cross
 # the only via sites south of balls V5..V9 (LCD_PCLK and the transmitter's control lines)
 LIFT_NETS = {"SYSBOOT12", "SYSBOOT13", "SYSBOOT14", "SYSBOOT15"}
-FP_OF_PART = {"R1K8_0201": "R0201", "C100N_0402": "C0402"}
+FP_OF_PART = {"R1K8_0201": "R0201", "C100N_0402": "C0402", "RESET_TPS3808_G18": "SOT23_6", "C10U_0603": "C0603"}
 
 # the transmitter's control lines are plain GPIOs on balls V6..V9 (GPMC pins, GPIO_IO domain); which ball carries which
 # line is free, chosen for an uncrossed escape between LCD_PCLK (V5) and the oscillator (V10)
 import os as _os
 # the interrupt output (pin 10) is left open: no escape was left for a fourth line between LCD_PCLK and the
 # oscillator; the driver polls the transmitter's status (hot-plug, interrupt flags) over I2C
-CTRL_BALLS = dict(zip(("V6", "V7", "V8"), _os.environ.get("HDMI_CTRL", "HDMI_I2C_SDA,HDMI_RST_N,HDMI_I2C_SCL").split(",")))
+CTRL_BALLS = dict(zip(("V6", "V7", "V8"), _os.environ.get("HDMI_CTRL", "HDMI_I2C_SDA,HDMI_I2C_SCL,HDMI_RST_N").split(",")))

@@ -126,7 +126,7 @@ CARVE_NETS = {"GPIO_IO", "VDD_1V8"}
 # pours that are connections (cutting them would split their net): hdmi/nocarve.json lists [net, layer, x, y] (a point
 # inside the pour, board coordinates); the router keeps out of them like any other copper
 try:
-    NOCARVE = [tuple(r) for r in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "nocarve.json")))]
+    NOCARVE = [tuple(r) for r in json.load(open(os.environ.get("NOCARVE_FILE") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "nocarve.json")))]
 except FileNotFoundError:
     NOCARVE = []
 
@@ -144,7 +144,7 @@ def carvable_pour(net, area, ddr=False, geom=None, layer=None):
 
 # reference copper within 0.4 mm (plan view) of a DDR trace stays as published (check-ddr-measured.py rule 4): pour
 # cut-backs never reach into this zone (new copper keeps 0.512 mm from DDR copper, so 0.11 mm remains to the pour)
-DDR_REF = 0.4 + 0.002
+DDR_REF = 0.25 + 0.002
 _ZONE = {}
 def ddr_keep_zone(objs):
     k = id(objs)

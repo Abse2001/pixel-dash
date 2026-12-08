@@ -3,7 +3,7 @@
 #    counting published copper (traces, vias, pours) — except pieces that were already separate on the published board
 #  - new copper keeps 0.1 mm from other-net copper on its layer (new vs new and new vs published)
 import json, os, sys
-from shapely.geometry import Point, LineString
+from shapely.geometry import box, Point, LineString
 from shapely.strtree import STRtree
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import route as R
@@ -25,18 +25,20 @@ from model import carvable_pour, ddr_keep_zone
 _zone = ddr_keep_zone(D["objs"])
 from shapely.ops import unary_union
 cut_objs = []
+cut_nets = set()
 for o in D["objs"]:
     if o["kind"] == "pour" and carvable_pour(o["net"], o["geom"].area, o.get("ddr"), o["geom"], o["layers"][0]):
         L = o["layers"][0]
         cutters = [n["geom"].buffer(0.13, 8) for n in new if L in n["layers"] and n["net"] != o["net"] and n["geom"].intersects(o["geom"].buffer(0.14))]
         if cutters:
-            rest = o["geom"].difference(unary_union(cutters).difference(_zone))
+            cut_nets.add(o["net"])
+            cu_ = unary_union(cutters); rest = o["geom"].difference(cu_.difference(_zone.intersection(box(*cu_.bounds))))
             for p in getattr(rest, "geoms", [rest]):
                 if p.geom_type == "Polygon" and p.area >= 0.003: cut_objs.append(dict(o, geom=p))
             continue
     cut_objs.append(o)
 D["objs"] = cut_objs
-nets = {o["net"] for o in new + lands}
+nets = {o["net"] for o in new + lands} | cut_nets
 allobjs = D["objs"] + lands + new
 bad = []
 base_pieces = {}
@@ -48,7 +50,7 @@ for net in sorted(nets):
     if len(pieces) > 1:
         # pieces holding only published copper that was a separate piece on the published board are not ours
         withnew = [c for c in pieces if any(o.get("new") for o in c)]
-        if len(withnew) >= 1 and len(pieces) > 1:
+        if (len(withnew) >= 1 or net in cut_nets) and len(pieces) > 1:
             desc = [sorted({o.get("ref") or o["kind"] for o in c if o.get("kind") == "pad"})[:3] for c in pieces]
             bad.append((net, len(pieces), desc))
 print("nets checked:", len(nets))

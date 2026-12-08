@@ -104,7 +104,7 @@ def main():
         if not cut:
             out.append(q); continue
         ncut += 1
-        rest = poly.buffer(0).difference(unary_union(cut).difference(zone))
+        cu_ = unary_union(cut); rest = poly.buffer(0).difference(cu_.difference(zone.intersection(box(*cu_.bounds))))
         for p in valid_parts(rest):
             out.append(dict(layer=q["layer"], net=q["net"], outer=[dict(x=x, y=y) for x, y in p.exterior.coords[:-1]],
                             holes=[[dict(x=x, y=y) for x, y in h.coords[:-1]] for h in p.interiors], area=p.area))

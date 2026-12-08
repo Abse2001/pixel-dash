@@ -1,3 +1,4 @@
+from shapely.geometry import box
 # Pours cut back from new copper of other nets, as apply.py writes them (0.13 mm around every new trace, via and land of
 # another net; pieces under 0.003 mm2 dropped). Board coordinates, on the copper model of design.edited().
 from shapely.ops import unary_union
@@ -15,7 +16,7 @@ def carve(objs, new):
             L = o["layers"][0]
             cutters = [n["geom"].buffer(CLEAR, 8) for n in new if L in n["layers"] and n["net"] != o["net"] and n["geom"].intersects(o["geom"].buffer(CLEAR + 0.01))]
             if cutters:
-                rest = o["geom"].difference(unary_union(cutters).difference(zone))
+                cu_ = unary_union(cutters); rest = o["geom"].difference(cu_.difference(zone.intersection(box(*cu_.bounds))))
                 for p in getattr(rest, "geoms", [rest]):
                     if p.geom_type == "Polygon" and p.area >= 0.003:
                         out.append(dict(o, geom=p))

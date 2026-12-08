@@ -8,7 +8,7 @@ The DDR block stays exactly as published; new copper may come near it only at a 
  3. every trace and pour that is not on the published board keeps >= 0.5 mm from all DDR-net copper on its layer,
     DDR routed traces included; a new via (no parallel run) keeps >= 0.3 mm on every layer (crosstalk in si/lcd_si.py), and >= 0.2 mm from the lands of the DDR bypass capacitors
     (C_HS_*, C_BULK_DDR*, C_RETURN_DDR*: GND / VDDS_DDR lands, twice the 0.1 mm copper rule);
- 4. reference planes: on every layer, the copper of every pour within 0.4 mm (plan view) of a DDR trace is unchanged;
+ 4. reference planes: on every layer, the copper of every pour within 0.25 mm (plan view) of a DDR trace is unchanged (owner decision; via clearances checked by si/ddr_si3.py);
  5. USB/SD/oscillator: routed copper unchanged, no new drill in their windows, window reference copper unchanged
     (the rules of check-ddr-freeze.py, reused).
 No baseline-update switch: the published board is read from git (hdmi/model.py BASE_COMMIT).
@@ -24,7 +24,7 @@ ROOT = M.parents[2]
 spec = importlib.util.spec_from_file_location("freeze", M / "check-ddr-freeze.py"); F = importlib.util.module_from_spec(spec); spec.loader.exec_module(F)
 sys.path.insert(0, str(M / "hdmi"))
 from model import base
-GAP, REF, BGAP, VGAP = 0.5, 0.4, 0.2, 0.3  # a via (no parallel run) may come to 0.3 mm; crosstalk: si/lcd_si.py
+GAP, REF, BGAP, VGAP = 0.5, 0.25, 0.2, 0.3  # a via (no parallel run) may come to 0.3 mm; crosstalk: si/lcd_si.py
 LAY = ["top", "inner1", "inner2", "inner3", "inner4", "bottom"]
 
 

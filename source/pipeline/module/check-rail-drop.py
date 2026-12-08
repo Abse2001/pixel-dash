@@ -47,7 +47,7 @@ if _diagnostic:
 nx=round((e['x1']-e['x0'])/P);ny=round((e['y1']-e['y0'])/P)
 xs=e['x0']-cx+(np.arange(nx)+.5)*P;ys=e['y0']-cy+(np.arange(ny)+.5)*P;X,Y=np.meshgrid(xs,ys)
 loads={'VDD_CORE':{'U1':.4},'VDD_MPU':{'U1':1.0},'VDDS_DDR':{'U1':.25,'U_DDR':.35},'VDD_1V8':{'U1':.175},'PMIC_LDO2':{'U1':.05},'VDD_3V3':{'U1':.13},'GPIO_IO':{'U1':.25},'GPIO_1V8':{},'CM4_3V3':{'V_J1_pin84':.3,'V_J1_pin86':.3},'CM4_1V8':{'V_J1_pin88':.3,'V_J1_pin90':.3}}
-loads['VDDS_RTC']={'U1':.005,'V_PMIC_VIO':.001,'V_U_CM4_PG3_pin6':.00001,'V_U_CM4_PG1_pin6':.00001}
+loads['VDDS_RTC']={'U1':.005,'V_PMIC_VIO':.001,'V_U_CM4_PG3_pin6':.00001,'U_CM4_PG1.pin6':.00001}
 loads['VDD_3V3']['V_R_GPIO_3V3_pin1' if mode=='3.3' else 'V_U_GPIO_1V8_pin6']=.25
 if mode=='1.8':loads['GPIO_1V8']={'V_R_GPIO_1V8_pin1':.25}
 sources={'VDDS_RTC':'U_PMIC.pin3','GPIO_IO':('R_GPIO_3V3.pin2' if mode=='3.3' else 'R_GPIO_1V8.pin2'),'GPIO_1V8':'U_GPIO_1V8.pin1','PMIC_LDO2':'U_PMIC.pin1','VDD_3V3':'U_PMIC.pin43','VDD_1V8':'U_PMIC.pin40','VIN_5V':['J1.pin'+str(i) for i in (77,79,81,83,85,87)],'PMIC_AC':'U_LS.pin6','VSYS':['U_PMIC.pin7','U_PMIC.pin8']}

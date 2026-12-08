@@ -104,7 +104,9 @@ def edited(circuit_path):
     for name, (x, y, rot, layer) in MOVED.items():
         p = plan_parts[name]
         for pin, (ax, ay, w, h) in pads_of(FP_OF_PART[p["part"]], x, y, rot, layer).items():
-            lands.append(dict(geom=box(ax - w / 2, ay - h / 2, ax + w / 2, ay + h / 2), net=p["nets"].get(pin, f"NC:{name}.{pin}"), layers=[layer], kind="pad", ref=f"{name}.{pin}", ddr=False, new=True))
+            from model import BYPASS_PARTS, BYPASS_GAP
+            lands.append(dict(geom=box(ax - w / 2, ay - h / 2, ax + w / 2, ay + h / 2), net=p["nets"].get(pin, f"NC:{name}.{pin}"), layers=[layer], kind="pad", ref=f"{name}.{pin}", ddr=False, new=True,
+                              gap=BYPASS_GAP if name.startswith(BYPASS_PARTS) else None))
     # the tab's ground pours keep 0.3 mm from copper of other nets already on their layer (the old edge strips)
     from shapely.ops import unary_union
     for t in tab_pours():
