@@ -38,7 +38,7 @@ try:
  need(len(straps)==16 and all(part['part']=='R1K8_0201' for part in straps.values()),'All sixteen physical SYSBOOT resistors present')
  value=sum((part['nets']['pin2']=='GPIO_IO')<<bit for bit,part in straps.items())
  need(value==0x4017,'Physical SYSBOOT 0x4017: 24 MHz, MMC0/SPI0/UART0/USB0')
- for name in ['SOC_AM33XX','HIGHMEM','DEVTMPFS','SERIAL_8250_OMAP','I2C_OMAP','MFD_TPS65217','REGULATOR_TPS65217','MMC_SDHCI','MMC_SDHCI_PLTFM','MMC_SDHCI_OMAP','EXT4_FS','NOP_USB_XCEIV','AM335X_PHY_USB','USB_MUSB_DSPS','USB_MUSB_GADGET']:
+ for name in ['SOC_AM33XX','HIGHMEM','DEVTMPFS','SERIAL_8250_OMAP','I2C_OMAP','MFD_TPS65217','REGULATOR_TPS65217','MMC_SDHCI','MMC_SDHCI_PLTFM','MMC_SDHCI_OMAP','EXT4_FS','NOP_USB_XCEIV','AM335X_PHY_USB','USB_MUSB_DSPS','USB_MUSB_GADGET','I2C_GPIO','DRM','DRM_TILCDC','DRM_PANEL_SIMPLE','DRM_FBDEV_EMULATION']:
   need(k.get('CONFIG_'+name)=='y','Built-in Linux '+name)
  need(k.get('CONFIG_USB_ETH')=='m' and k.get('CONFIG_USB_ETH_RNDIS')=='y','USB Ethernet/RNDIS module included')
  need(k.get('CONFIG_CPU_FREQ')!='y' and k.get('CONFIG_SUSPEND')!='y','Initial CPU clock remains 600 MHz; suspend disabled')
@@ -70,6 +70,9 @@ try:
    need(nodes['/memory@80000000']['reg']==struct.pack('>II',0x80000000,0x40000000),'Linux memory geometry 1 GiB at 0x80000000')
    regulators=[props for path,props in nodes.items() if '/regulators/' in path]
    need(len(regulators)==7 and all('regulator-always-on' in props for props in regulators),'All seven PMIC rails remain enabled')
+   lcdc=compat(nodes,'ti,am33xx-tilcdc');need(len(lcdc)==1 and val(lcdc[0][1],'status')=='okay' and val(lcdc[0][1],'blue-and-red-wiring')=='straight','LCD controller enabled for RGB565 to the MS7210')
+   panel=compat(nodes,'panel-dpi');need(len(panel)==1 and panel[0][1].get('label')==b'ms7210-rgb-input\0' and nodes[panel[0][0]+'/panel-timing']['clock-frequency']==struct.pack('>I',74250000),'MS7210 RGB input described at 1280x720p60')
+   need(len(compat(nodes,'i2c-gpio'))==1,'HDMI control I2C bus (balls V6/V7) present')
    ddr=next(props for props in regulators if val(props,'regulator-name')=='vdds-ddr');need(ddr['regulator-min-microvolt']==struct.pack('>I',1350000) and ddr['regulator-max-microvolt']==struct.pack('>I',1350000),'TPS65217D DDR rail remains 1.35 V')
  image=images/'sdcard.img'
  with image.open('rb') as f:

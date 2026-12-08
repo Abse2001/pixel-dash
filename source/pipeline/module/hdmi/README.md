@@ -1,7 +1,7 @@
 # HDMI variant (MS7210 on a tab south of J2)
 
 This branch adds an HDMI output to the 55 x 40 mm AM3354 CM4-format module. The
-AM3354 LCD controller (24-bit RGB parallel, PCLK on ball V5) drives a MacroSilicon
+AM3354 LCD controller (16-bit RGB565 parallel on LCD_DATA[15:0], PCLK on ball V5) drives a MacroSilicon
 MS7210 HDMI transmitter (JLCPCB/LCSC C2914249) on a tab south of J2. The MS7210
 drives the CM4 HDMI0 pins on J2, so the carrier's HDMI connector works unchanged.
 

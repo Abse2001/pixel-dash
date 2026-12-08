@@ -1,19 +1,19 @@
 {
   "passed": true,
   "sourceFilesSha256": {
-    "build.sh": "38d14a51a9cb3f74f40041790e1295dea5ce5e7eb0e342773897101758566f90",
-    "external.desc": "c115291dd9c0c0c9810a2c3ee8c2c8bc783cea4a797e422a12b9a7a2a55898cc",
-    "verify.py": "65f778e8d4fc3bcf8138b2b59e2a18a761112fc74e8bac59997130240c46c81c",
-    "Config.in": "41ef613dfc47cfb3aeda603d685efbd5b0fe77999ad6773bd5876b4c5ada1b8f",
+    "verify.py": "68003c0bb485013ae23b3ed5a15d8c7def93d739ba3107e6ef47c0522130363d",
     "external.mk": "d2bb20afa97561b3445446b8d9e8318f8ea9ceec34981086ee47a78347938b67",
-    "README.md": "6760957c563e9e8bc79807ef20c7d10f68595d25bd274b71cb9a222af747da10",
-    "board/linux.config": "9d3a6302eeecafaba9eb83460769d8ed447c6ec969cb881003e083410ec8c92f",
+    "README.md": "750dae21d7662e98a80c97efc24ee066732e264b08ae6bc43f095be60972aa88",
+    "Config.in": "41ef613dfc47cfb3aeda603d685efbd5b0fe77999ad6773bd5876b4c5ada1b8f",
+    "external.desc": "c115291dd9c0c0c9810a2c3ee8c2c8bc783cea4a797e422a12b9a7a2a55898cc",
+    "build.sh": "38d14a51a9cb3f74f40041790e1295dea5ce5e7eb0e342773897101758566f90",
     "board/genimage.cfg": "e65ff2796cbfce4d7077ce9d26305112790647764b5fdc88f224d062670cc661",
+    "board/linux.config": "7ab3281af7be66914d94438dd2d2a10eacf93416631d5a22eb69a10a1140e32c",
     "configs/am3354_cm4_defconfig": "a6a09ab4ef767a1d953dcf0a993a0a19312664baf04c366780060768e261f16e",
-    "overlay/etc/init.d/S40usbnet": "994a051f1f0e4b5bfb76fd894f44331dbd04f1df24f668f6973ff8b464c7d1b1",
-    "board/dts/ti/omap/am3354-cm4.dts": "620e3b0072848bc30deadb1ceb1d807a7d3877f575a8fffe4893123fa38f8e55",
+    "patches/uboot/0001-am3354-cm4-board.patch": "41d98325cf3963a4ba86c1b7bbb11d2dae941cca466adc252944939bac9e0607",
     "patches/uboot/0002-ti-musb-peripheral-ops.patch": "14fa2b5c774d93b297b19854591cafb153a1847c320d269c951b4d535bd1c5ae",
-    "patches/uboot/0001-am3354-cm4-board.patch": "32a91060bc2f124906054e06be43e36b6de50f8c921688e1a599160437f3a66e"
+    "overlay/etc/init.d/S40usbnet": "994a051f1f0e4b5bfb76fd894f44331dbd04f1df24f668f6973ff8b464c7d1b1",
+    "board/dts/ti/omap/am3354-cm4.dts": "82ae77da899ec9d3bf20d4c60f8244630dddefbf7cb5b3960c48a9a23ece26c6"
   },
   "scope": "cross-build and static boot-artifact validation; not a hardware boot",
   "hardwareBootTested": false,
@@ -99,6 +99,26 @@
     {
       "passed": true,
       "check": "Built-in Linux USB_MUSB_GADGET"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux I2C_GPIO"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux DRM"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux DRM_TILCDC"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux DRM_PANEL_SIMPLE"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux DRM_FBDEV_EMULATION"
     },
     {
       "passed": true,
@@ -246,6 +266,18 @@
     },
     {
       "passed": true,
+      "check": "LCD controller enabled for RGB565 to the MS7210"
+    },
+    {
+      "passed": true,
+      "check": "MS7210 RGB input described at 1280x720p60"
+    },
+    {
+      "passed": true,
+      "check": "HDMI control I2C bus (balls V6/V7) present"
+    },
+    {
+      "passed": true,
       "check": "TPS65217D DDR rail remains 1.35 V"
     },
     {
@@ -372,32 +404,32 @@
   "artifacts": {
     "rootfs.ext4": {
       "bytes": 134217728,
-      "sha256": "5cc9cf9e5bb4d63b71c6035ae191b996aa8a0d8898099432565de843886d42f0"
+      "sha256": "59463e3328535ef0ec2330d7fd58bdc9a40a0514b992206711378b246e500c29"
     },
-    "am3354-cm4.dtb": {
-      "bytes": 63749,
-      "sha256": "f3e7494a7746126c13ca9c283238450c6f8f62e7f57a509259ed169df7ae84f2"
+    "zImage": {
+      "bytes": 4224120,
+      "sha256": "8464361790f90cc1dbd151038bb3d89fe106f907bed5f85b92a4209177abfba3"
     },
     "u-boot.img": {
-      "bytes": 386268,
-      "sha256": "6cca4548dd708f7110d29dc43496c9cdce257b4bf7f8c56aab904df2bb3d5ce6"
+      "bytes": 388188,
+      "sha256": "ce6fe9a9c42673ee00c0e1659b5eb4265febfe5bc71ccbfaf3f478ae99663522"
     },
-    "sdcard.img": {
-      "bytes": 202375168,
-      "sha256": "6feae43e14b20d83fef950a4eba575198e26bd1a1304432737a05e245fb66db9"
+    "am3354-cm4.dtb": {
+      "bytes": 65206,
+      "sha256": "df037a0d5eca9670f77bf7c4f293e5bcd6e0375f1d11ecbf422a51fca856c421"
     },
     "u-boot-spl.bin": {
       "bytes": 87042,
-      "sha256": "965f1003d6c9a348103bf7b9210d1987f221b0c7bc6559ca20e15c101e99b601"
-    },
-    "zImage": {
-      "bytes": 3925944,
-      "sha256": "10a785df62bd0d6c75aa258ad4d709d58313d407dfa02f81499d615c1580087c"
+      "sha256": "eb24563201923923e7a13df66db978515be6b19023373a6cc602de3a573c7cfe"
     },
     "MLO": {
       "bytes": 87562,
-      "sha256": "79ab042d6a4586f0f54c079f3c5a1653761d0f50d6faa77cfd6e1ce7f34fe8ee"
+      "sha256": "e5a39dcab4dbe62fd30be36d59c650a6655a5fb08b5476d4bd67537b3a7599ef"
+    },
+    "sdcard.img": {
+      "bytes": 202375168,
+      "sha256": "2455e057abcf859ba411369ccb2be54ff4b5be08b354479b5dec27019b8993f7"
     }
   },
-  "checkerSha256": "65f778e8d4fc3bcf8138b2b59e2a18a761112fc74e8bac59997130240c46c81c"
+  "checkerSha256": "68003c0bb485013ae23b3ed5a15d8c7def93d739ba3107e6ef47c0522130363d"
 }

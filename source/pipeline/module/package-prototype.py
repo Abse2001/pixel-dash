@@ -101,13 +101,15 @@ if a.hdmi:
 ## HDMI variant
 
 This package is the HDMI board: MS7210 HDMI transmitter on the tab, driven from the
-AM3354 24-bit LCD bus, with its own TLV75512 1.2 V regulator, DDC/CEC/HPD level
+AM3354 16-bit RGB565 LCD bus, with its own TLV75512 1.2 V regulator, DDC/CEC/HPD level
 handling and ESD (source/pipeline/module/hdmi/README.md). The release gate is
 check-order-readiness-hdmi.py: 187 connected nets, the measured DDR rule
 (check-ddr-measured.py) and the documented HDMI copper delta against the pre-HDMI
 board (check-hdmi-copper-delta.py). TMDS, LCD-bus and DDR SI are simulated only;
 an HDMI monitor test on assembled hardware is still required, and the Linux device
-tree does not yet enable the MS7210 output.
+image enables the LCD controller at 1280x720p60 and the HDMI control bus, but
+has no MS7210 driver: the transmitter's registers must be set over I2C before
+anything is shown (software/am3354-cm4/README.md).
 '''
  readme.write_text(text)
 files={str(path.relative_to(target)):sha(path) for path in sorted(target.rglob('*')) if path.is_file()}

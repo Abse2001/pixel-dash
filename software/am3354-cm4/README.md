@@ -24,8 +24,34 @@ suspend are disabled for initial qualification.
 There is no eMMC or other on-module boot storage. Use the carrier's microSD slot.
 ROM SYSBOOT = 0x4017 selects MMC0, SPI0, UART0, then USB0; the crystal is 24 MHz.
 nRPIBOOT does not change that order. Raspberry Pi `rpiboot`, Pi boot firmware and
-Pi device trees cannot boot this processor. Carrier HDMI, Ethernet RJ45,
-CSI/DSI, PCIe, wireless and USB host hub are not supported by this image.
+Pi device trees cannot boot this processor. Ethernet RJ45, CSI/DSI, PCIe,
+wireless and USB host hub are not supported by this image.
+
+## HDMI (HDMI board only)
+
+On the HDMI board the AM3354 LCD controller drives a MacroSilicon MS7210
+transmitter, which drives the carrier's HDMI0 connector. The image enables:
+
+- the LCD controller (`tilcdc`, DRM) with `blue-and-red-wiring = "straight"`:
+  16-bit RGB565 on LCD_DATA[15:0], matching the board wiring
+  (LCD_DATA[15:11] red, [10:5] green, [4:0] blue). The framebuffer console runs
+  at 16 bpp. Use RGB565 in user space: 24/32-bit formats would drive pins that
+  are not connected;
+- a fixed 1280x720p60 mode (74.25 MHz), described as the MS7210's RGB input
+  (`panel-dpi`). There is no EDID or hot-plug handling;
+- the MS7210 control bus as a bit-banged I2C bus (`i2c-gpio`, about 100 kHz):
+  SDA ball V6 (gpio1_29), SCL ball V7 (gpio1_1). Find its bus number with
+  `i2cdetect -l`;
+- the MS7210 reset, ball V8 (gpio1_5), named `HDMI_RST_N`. A 10 kohm pull-down
+  holds the transmitter in reset; release it with `gpioset -c gpiochip1 HDMI_RST_N=1`.
+
+There is no MS7210 driver. The transmitter must be configured over I2C (from
+MacroSilicon's register documentation) before a monitor shows anything. Its
+interrupt pin is not connected, so hot-plug has to be polled. The pixel-clock
+edge (`pixelclk-active = <0>`: data changes on the falling edge) and the
+supported modes must be checked against the MS7210 datasheet and on hardware.
+On the pre-HDMI board these pins are unconnected; the LCD outputs are harmless
+there, but this device tree is written for the HDMI board.
 
 ## Build
 
