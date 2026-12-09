@@ -15,6 +15,12 @@ VIA_MOVE = {}
 LIFT_SYSBOOT = os.environ.get("LIFT_SYSBOOT") == "1"
 
 
+def vin_bottom_loop(g):
+    """the bottom-side VIN_5V loop along the south and west edges (128.5 mm, necked to 0.1 mm in places): removed;
+    VIN_5V reaches its loads through the inner3 plane (IR drop 82 mV of 100 mV). The J1 pin stubs stay."""
+    return g["net"] == "VIN_5V" and g["layer"] == "bottom" and g.get("from") is None
+
+
 def vin_south_leg(g):
     """the thin tapered south leg of the bottom VIN_5V loop under J2's south pads (x -13.94..-2.49): it crosses the
     TMDS stubs into the tab; the loop's north leg (y -12.7) and its two side runs keep VIN_5V joined"""
@@ -24,6 +30,10 @@ def vin_south_leg(g):
 
 
 def tab_pours():
+    return []  # no tab: the board is the CM4 rectangle
+
+
+def _tab_pours_rejected():
     """ground on inner1, inner2 and inner4 of the tab (0.3 mm from the tab edge); inner1/inner4 overlap the board's
     ground planes at the old edge, inner2 stops 0.3 mm short of the VDDS_DDR plane there"""
     from parts import TAB
@@ -54,7 +64,7 @@ def edited(circuit_path):
     gone_paths = []
     for g in plan["paths"]:
         pts = [p2b(q["x"], q["y"]) for q in g["pts"]]
-        if (LIFT_SYSBOOT and g["net"].startswith("SYSBOOT")) or g["net"] in LIFT_NETS or vin_south_leg(g) or touches(pts[0]) or touches(pts[-1]):
+        if (LIFT_SYSBOOT and g["net"].startswith("SYSBOOT")) or g["net"] in LIFT_NETS or vin_bottom_loop(g) or touches(pts[0]) or touches(pts[-1]):
             gone_paths.append(g)
     gone_segs = set()
     for g in gone_paths:
@@ -74,10 +84,8 @@ def edited(circuit_path):
             removed["pads"] += 1; continue
         if o["kind"] == "via" and any(math.hypot(o["xy"][0] - x, o["xy"][1] - y) < 0.02 for x, y in gone_xy):
             removed["vias"] += 1; continue
-        if o["kind"] == "trace" and o["net"] == "VIN_5V" and o["layers"] == ["bottom"]:
-            b = o["geom"].bounds
-            if b[0] >= -13.95 - 0.3 and b[2] <= -2.48 + 0.3 and b[1] >= -19.2 - 0.3 and b[3] <= -18.6 + 0.3 and (b[2] - b[0]) < 1.2:
-                removed["segs"] += 1; continue
+        if o["kind"] == "trace" and o["net"] == "VIN_5V" and o["layers"] == ["bottom"] and o["geom"].bounds[3] < 15.0:
+            removed["segs"] += 1; continue  # the VIN_5V bottom loop (the J1 stubs, north of y 15, stay)
         if o["kind"] == "trace" and (o["net"], o["layers"][0]) in gone_zone and gone_zone[(o["net"], o["layers"][0])].contains(o["geom"]):
             removed["segs"] += 1; continue
         keep.append(o)

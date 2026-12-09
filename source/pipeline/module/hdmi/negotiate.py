@@ -29,7 +29,7 @@ def carvable(o):
 
 
 # nets with no published copper: the land every connection of the net joins
-ANCHOR = {"HDMI_1V2": "U_HDMI_1V2.pin5", "HDMI_REXT": "R_HDMI_REXT.pin1"}
+ANCHOR = {"HDMI_1V2": "U_HDMI_1V2.pin1", "HDMI_REXT": "R_HDMI_REXT.pin1"}
 
 
 def setup(circuit):

@@ -1,6 +1,7 @@
-# Stage 2 inputs: hand-placed copper at the transmitter (TMDS stubs from J2's pads straight into the MS7210's north
-# lands on the bottom side, exposed-pad ground vias, ground ties of the unused inputs) and the connection list for
-# the negotiated router (negotiate.py). Board coordinates.
+# Stage 2 inputs: hand-placed copper at the transmitter (exposed-pad ground vias, ground ties of the unused inputs,
+# the processor-side HSYNC escape) and the connection list for the negotiated router (negotiate.py), which also
+# routes the TMDS pairs from the transmitter's east lands to J2's south-row HDMI pads. Board coordinates.
+# The MS7210 is on the top side in the south-west corner, inside the CM4 outline.
 import os, sys
 from shapely.geometry import Point, LineString
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -29,7 +30,7 @@ def V(net, x, y):
 
 
 NETS = PARTS["U_HDMI"][6]
-HP = pads_of("MS7210", CX, CY, 270, "bottom")  # pin -> (x, y, w, h)
+HP = pads_of("MS7210", CX, CY, 0, "top")  # pin -> (x, y, w, h)
 
 
 def inner_end(pin, d=0.05):
@@ -51,22 +52,34 @@ def outer_end(pin, d=0.05):
     return (x, y + s * (h / 2 - d))
 
 
-# ---- TMDS: J2's south-row HDMI pads (bottom, outer end at y -18.65) straight into the transmitter's north lands ----
-J2X = {"HDMI0_CLK_N": -10.3, "HDMI0_CLK_P": -9.9, "HDMI0_TX0_N": -9.1, "HDMI0_TX0_P": -8.7, "HDMI0_TX1_N": -7.9,
-       "HDMI0_TX1_P": -7.5, "HDMI0_TX2_N": -6.7, "HDMI0_TX2_P": -6.3}
-for n in (21, 22, 24, 25, 26, 27, 29, 30):
-    net = NETS[f"pin{n}"]
-    ox, oy = outer_end(f"pin{n}")
-    T(net, "bottom", [(J2X[net], -18.55), (J2X[net], -18.8), (ox, oy + 0.15), (ox, oy)])
-# ---- exposed pad: 5 x 5 ground vias ----
-for i in range(5):
-    for j in range(5):
-        V("GND", CX - 2.4 + 1.2 * i, CY - 2.4 + 1.2 * j)
-# ---- filled vias in the lands of CEC (pin 17), DVDD12 (pin 18) and AVDD33 (pin 19): the only exit of the north-west corner is shared
-# otherwise (the lane between the west lands and the exposed pad); via-in-pad is the board's filled/capped process ----
-for n in (17, 18, 19):
+# ---- filled vias in the supply lands (the board's filled/capped via-in-pad process): each supply pin drops straight
+# to its bypass capacitor on the bottom and to the inner layers, instead of competing for the corridor ----
+SUPPLY_PINS = (1, 8, 13, 18, 19, 23, 28, 34, 35)
+for n in SUPPLY_PINS:
     x, y, w, h = HP[f"pin{n}"]
-    V(NETS[f"pin{n}"], x, y + 0.05)
+    V(NETS[f"pin{n}"], x, y)
+# ---- filled vias in the used signal lands of the north (red/green data, reset) and west (PCLK, blue data, syncs)
+# rows and the I2C pins: the north lands face the DDR keep-out and the west lands the mounting hole, so their lines
+# drop to an inner layer under the package and leave east toward the processor ----
+SIGNAL_VIA_PINS = (11, 12, 33, 36, 37, 38, 39, 40, 44, 45, 46, 47, 48, 49, 51, 53, 54, 55, 57, 58, 62, 63, 64)
+for n in SIGNAL_VIA_PINS:
+    x, y, w, h = HP[f"pin{n}"]
+    V(NETS[f"pin{n}"], x, y)
+# ---- exposed pad: ground vias wherever they clear the bottom-side lands and the fixed vias ----
+def _epad_vias():
+    from shapely.geometry import Point as _P
+    D = edited_cache()
+    others = [l["geom"] for l in D["lands"] if l["layers"] == ["bottom"] and l["net"] != "GND"]
+    others += [_P(f["x"], f["y"]).buffer(0.15) for f in FIXED if f["kind"] == "via" and f["net"] != "GND"]
+    out = []
+    for i in range(9):
+        for j in range(9):
+            x, y = CX - 3.2 + 0.8 * i, CY - 3.2 + 0.8 * j
+            p = _P(x, y)
+            if all(g.distance(p) >= 0.15 + 0.2 for g in others) and all(p.distance(_P(a, b)) >= 0.7 for a, b in out): out.append((x, y))
+    return out
+for x, y in _epad_vias()[:16]:
+    V("GND", x, y)
 # ---- processor escapes pinned to the four free via sites between balls R4-V5 (top stub ball -> via): LCD_HSYNC (R5),
 # SYSBOOT6 (T3, leaving from the ball's east side, > 0.5 mm from DDR_A10) and LCD_VSYNC (U5); SYSBOOT10 has its ball via ----
 # LCD_HSYNC takes the free site between R4/R5/T4/T5 (inner3 exit to the north-east); SYSBOOT6 and SYSBOOT10 leave
@@ -82,7 +95,7 @@ VROW = {"LCD_PCLK": (1.0, -10.65), "HDMI_I2C_SDA": (1.6, -10.65), "HDMI_RST_N": 
 # ---- unused inputs and the address strap tied into the exposed pad ----
 for n in list(range(2, 8)) + [32, 41, 42, 43, 50, 52, 59, 60, 61]:
     (x, y), (sx, sy) = inner_end(f"pin{n}")
-    T("GND", "bottom", [(x, y), (x + sx * 0.6, y + sy * 0.6)], 0.15)
+    T("GND", "top", [(x, y), (x + sx * 0.6, y + sy * 0.6)], 0.15)
 
 
 def fixed_objs():
@@ -115,6 +128,11 @@ def tasks():
     for d, r in (("D_HDMI_SCL", "R_HDMI_SCL_PU"), ("D_HDMI_SDA", "R_HDMI_SDA_PU"), ("D_HDMI_HPD", "R_HDMI_HPD_PD"), ("D_HDMI_CEC", "R_HDMI_CEC_PU")):
         net = PARTS[d][6]["pin1"]
         t.append((net, 0.1, [land(f"{d}.pin1")], "net")); t.append((net, 0.1, [land(f"{r}.pin1")], "net"))
+    J2_TMDS = {"HDMI0_CLK_N": "pin90", "HDMI0_CLK_P": "pin88", "HDMI0_TX0_N": "pin84", "HDMI0_TX0_P": "pin82",
+               "HDMI0_TX1_N": "pin78", "HDMI0_TX1_P": "pin76", "HDMI0_TX2_N": "pin72", "HDMI0_TX2_P": "pin70"}
+    for n in (21, 22, 24, 25, 26, 27, 29, 30):
+        net = NETS[f"pin{n}"]
+        t.append((net, 0.1, [land(f"U_HDMI.pin{n}")], [land(f"J2.{J2_TMDS[net]}")]))
     t.append(("HDMI_REXT", 0.1, [land("U_HDMI.pin20")], [land("R_HDMI_REXT.pin1")]))
     # supplies: each land to the net's copper (pours, vias, earlier routes)
     t.append(("HDMI_1V2", 0.2, [land("U_HDMI_1V2.pin1")], [land("C_HDMI_1V2_OUT.pin1")]))
@@ -132,11 +150,10 @@ def tasks():
         for pin, net in nets.items():
             if net == "GND" and name != "U_HDMI":
                 t.append(("GND", 0.2, [land(f"{name}.{pin}")], "net"))
-    base_nets = {"C_HS_CPU_T18": None, "R_SYSBOOT2": ("SYSBOOT2", "GPIO_IO"), "R_SYSBOOT6": ("SYSBOOT6", "GND"), "R_SYSBOOT7": ("SYSBOOT7", "GND"), "R_SYSBOOT10": ("SYSBOOT10", "GND"),
-                 "R_SYSBOOT13": ("SYSBOOT13", "GND"), "R_SYSBOOT14": ("SYSBOOT14", "GPIO_IO"), "R_SYSBOOT15": ("SYSBOOT15", "GND"),
-                 "R_SYSBOOT12": ("SYSBOOT12", "GND"), "R_SYSBOOT3": ("SYSBOOT3", "GND"), "R_SYSBOOT11": ("SYSBOOT11", "GND")}
-    base_nets["U_CM4_PG1"] = {"pin1": ("RUN_PG", 0.1), "pin2": ("GND", 0.2), "pin3": ("VDDS_RTC", 0.1), "pin5": ("CM4_1V8", 0.1), "pin6": ("VDDS_RTC", 0.1)}
-    base_nets["C_CM4_PG1"] = ("VDDS_RTC", "GND")
+    base_nets = {"C_BANK2_BULK": ("PMIC_LDO2", "GND"), "C_HS_CPU_T18": None, "R_SYSBOOT2": ("SYSBOOT2", "GPIO_IO"), "R_SYSBOOT6": ("SYSBOOT6", "GND"),
+                 "R_SYSBOOT7": ("SYSBOOT7", "GND"), "R_SYSBOOT10": ("SYSBOOT10", "GND"), "R_SYSBOOT13": ("SYSBOOT13", "GND"),
+                 "R_SYSBOOT14": ("SYSBOOT14", "GPIO_IO"), "R_SYSBOOT15": ("SYSBOOT15", "GND"), "R_SYSBOOT12": ("SYSBOOT12", "GND"),
+                 "R_SYSBOOT3": ("SYSBOOT3", "GND"), "R_SYSBOOT11": ("SYSBOOT11", "GND")}
     for name in MOVED:
         if base_nets.get(name) is None: continue
         if isinstance(base_nets[name], dict):

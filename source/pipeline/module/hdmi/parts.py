@@ -5,10 +5,10 @@ import math, os, re
 HERE = os.path.dirname(os.path.abspath(__file__))
 IMP = os.path.join(os.path.dirname(HERE), "imports")
 
-# board outline: the CM4 55 x 40 mm plus a tab south of J2 over the CM4IO's free area (no carrier part within
-# x -20..27.5, y -20..-34 in this frame; cm4io: J2 jumper header from x -21.2, J9 from y -35.4)
+# board outline: the plain CM4 55 x 40 mm rectangle. Nothing may extend past it (check-carrier.py). The first
+# HDMI attempt used a tab south of J2 (TAB below); it is rejected and kept only for reference.
 TAB = (-20.0, -30.4, 6.0, -20.0)
-OUTLINE = [(-27.5, 20.0), (27.5, 20.0), (27.5, -20.0), (TAB[2], -20.0), (TAB[2], TAB[1]), (TAB[0], TAB[1]), (TAB[0], -20.0), (-27.5, -20.0)]
+OUTLINE = [(-27.5, 20.0), (27.5, 20.0), (27.5, -20.0), (-27.5, -20.0)]
 
 
 def imported(fname):
@@ -53,7 +53,7 @@ def pads_of(fp, x, y, rot, layer="top"):
     return out
 
 
-CX, CY = -9.0, -24.3  # MS7210, bottom side, 270 deg: TMDS row north under J2's HDMI pads
+CX, CY = -17.3, -14.0  # MS7210, top side, 0 deg, south-west corner: TMDS lands (east) face J2's HDMI pads
 
 
 def hd_nets():
@@ -75,57 +75,58 @@ def hd_nets():
 
 
 # name: (plan part type, footprint, x, y, rot, layer, nets)
+# The transmitter sits on the top side in the south-west corner (x -22.15..-12.45, y -18.85..-9.15 over its lands);
+# its supply bypass, regulator and REXT are on the bottom under it, where the VIN_5V loop used to run.
 PARTS = {
-    "U_HDMI": ("MS7210", "MS7210", CX, CY, 270, "bottom", hd_nets()),
+    "U_HDMI": ("MS7210", "MS7210", CX, CY, 0, "top", hd_nets()),
     # 1.2 V for the transmitter's DVDD12/AVDD12 from VDD_3V3
-    "U_HDMI_1V2": ("TLV75512PDRVR", "TLV75512_DRV", -18.3, -21.6, 0, "bottom", {"pin1": "HDMI_1V2", "pin3": "GND", "pin4": "VDD_3V3", "pin6": "VDD_3V3", "pin7": "GND"}),
-    "C_HDMI_1V2_IN": ("C1U_0402", "C0402", -17.0, -28.2, 0, "bottom", {"pin1": "VDD_3V3", "pin2": "GND"}),
-    "C_HDMI_1V2_OUT": ("C2U2_0402", "C0402", -17.0, -23.8, 0, "bottom", {"pin1": "HDMI_1V2", "pin2": "GND"}),
-    # supply-pin bypass, 100 nF next to each supply pin: west pins 1/8/13 on the bottom beside the lands, the north and
-    # east supply pins on the top side above their in-pad vias
-    "C_HDMI_P1": ("C100N_0201", "C0201", -14.55, CY - 3.75, 0, "bottom", {"pin1": "GPIO_IO", "pin2": "GND"}),
-    "C_HDMI_P8": ("C100N_0201", "C0201", -14.55, CY - 0.25, 0, "bottom", {"pin1": "HDMI_1V2", "pin2": "GND"}),
-    "C_HDMI_P13": ("C100N_0201", "C0201", -14.55, CY + 2.25, 0, "bottom", {"pin1": "VDD_3V3", "pin2": "GND"}),
-    "C_HDMI_P18": ("C100N_0402", "C0402", -13.4, -20.85, 180, "top", {"pin1": "HDMI_1V2", "pin2": "GND"}),
-    "C_HDMI_P19": ("C100N_0402", "C0402", -10.2, -20.85, 180, "top", {"pin1": "VDD_3V3", "pin2": "GND"}),
-    "C_HDMI_P23": ("C100N_0402", "C0402", -8.6, -20.85, 180, "top", {"pin1": "HDMI_1V2", "pin2": "GND"}),
-    "C_HDMI_P28": ("C100N_0402", "C0402", -7.0, -20.85, 180, "top", {"pin1": "HDMI_1V2", "pin2": "GND"}),
-    "C_HDMI_P34": ("C100N_0402", "C0402", -3.27, -21.05, 180, "bottom", {"pin1": "GPIO_IO", "pin2": "GND"}),
-    "C_HDMI_P35": ("C100N_0402", "C0402", -3.27, -21.85, 180, "bottom", {"pin1": "HDMI_1V2", "pin2": "GND"}),
-    "R_HDMI_REXT": ("R5K6_0402", "R0402", -11.8, -20.85, 180, "top", {"pin1": "HDMI_REXT", "pin2": "GND"}),
-    # CM4 HDMI0 control lines: the module's own pull resistors and ESD as on the CM4 (datasheet pins 151/153/199/200)
-    "D_HDMI_SCL": ("PESD5V0S1UL", "PESD", -15.5, -25.0, 90, "top", {"pin1": "HDMI0_SCL", "pin2": "GND"}),
-    "D_HDMI_SDA": ("PESD5V0S1UL", "PESD", -17.5, -25.0, 90, "top", {"pin1": "HDMI0_SDA", "pin2": "GND"}),
-    "D_HDMI_HPD": ("PESD5V0S1UL", "PESD", -15.5, -27.5, 90, "top", {"pin1": "HDMI0_HOTPLUG", "pin2": "GND"}),
-    "D_HDMI_CEC": ("PESD5V0S1UL", "PESD", -17.5, -27.5, 90, "top", {"pin1": "HDMI0_CEC", "pin2": "GND"}),
-    "R_HDMI_SCL_PU": ("R1K8_0402", "R0402", -16.5, -25.0, 90, "top", {"pin1": "HDMI0_SCL", "pin2": "VIN_5V"}),
-    "R_HDMI_SDA_PU": ("R1K8_0402", "R0402", -18.5, -25.0, 90, "top", {"pin1": "HDMI0_SDA", "pin2": "VIN_5V"}),
-    "R_HDMI_HPD_PD": ("R100K_0402", "R0402", -16.5, -27.5, 90, "top", {"pin1": "HDMI0_HOTPLUG", "pin2": "GND"}),
-    "R_HDMI_CEC_PU": ("R27K_0402", "R0402", -18.6, -27.5, 90, "top", {"pin1": "HDMI0_CEC", "pin2": "VDD_3V3"}),
-    # host side (GPIO_IO domain): bit-banged I2C and reset on balls V6..V8 (GPIO mode), reset held low
-    # until Linux releases it
-    "R_HDMI_I2C_SDA_PU": ("R4K7_0402", "R0402", -1.5, -22.0, 90, "top", {"pin1": "HDMI_I2C_SDA", "pin2": "GPIO_IO"}),
-    "R_HDMI_I2C_SCL_PU": ("R4K7_0402", "R0402", -0.5, -22.0, 90, "top", {"pin1": "HDMI_I2C_SCL", "pin2": "GPIO_IO"}),
-    "R_HDMI_RST_PD": ("R10K_0402", "R0402", 1.5, -22.0, 90, "top", {"pin1": "HDMI_RST_N", "pin2": "GND"}),
+    "U_HDMI_1V2": ("TLV75512PDRVR", "TLV75512_DRV", -19.0, -13.2, 0, "bottom", {"pin1": "HDMI_1V2", "pin3": "GND", "pin4": "VDD_3V3", "pin6": "VDD_3V3", "pin7": "GND"}),
+    "C_HDMI_1V2_IN": ("C1U_0402", "C0402", -20.9, -13.2, 90, "bottom", {"pin1": "VDD_3V3", "pin2": "GND"}),
+    "C_HDMI_1V2_OUT": ("C2U2_0402", "C0402", -19.0, -11.4, 0, "bottom", {"pin1": "HDMI_1V2", "pin2": "GND"}),
+    # supply-pin bypass, 100 nF under each supply land on the bottom
+    "C_HDMI_P1": ("C100N_0201", "C0201", -21.0501, -18.2007, 270, "bottom", {"pin1": "GPIO_IO", "pin2": "GND"}),
+    "C_HDMI_P8": ("C100N_0201", "C0201", -17.5499, -18.2007, 270, "bottom", {"pin1": "HDMI_1V2", "pin2": "GND"}),
+    "C_HDMI_P13": ("C100N_0201", "C0201", -15.0501, -18.2007, 270, "bottom", {"pin1": "VDD_3V3", "pin2": "GND"}),
+    "C_HDMI_P18": ("C100N_0201", "C0201", -13.0993, -17.2499, 0, "bottom", {"pin1": "HDMI_1V2", "pin2": "GND"}),
+    "C_HDMI_P19": ("C100N_0201", "C0201", -13.0993, -16.7501, 0, "bottom", {"pin1": "VDD_3V3", "pin2": "GND"}),
+    "C_HDMI_P23": ("C100N_0402", "C0402", -13.2451, -14.7501, 0, "bottom", {"pin1": "HDMI_1V2", "pin2": "GND"}),
+    "C_HDMI_P28": ("C100N_0402", "C0402", -13.2451, -12.2499, 0, "bottom", {"pin1": "HDMI_1V2", "pin2": "GND"}),
+    "C_HDMI_P34": ("C100N_0201", "C0201", -14.0501, -9.7993, 90, "bottom", {"pin1": "GPIO_IO", "pin2": "GND"}),
+    "C_HDMI_P35": ("C100N_0201", "C0201", -14.5499, -9.7993, 90, "bottom", {"pin1": "HDMI_1V2", "pin2": "GND"}),
+    "R_HDMI_REXT": ("R5K6_0402", "R0402", -13.8, -15.85, 0, "bottom", {"pin1": "HDMI_REXT", "pin2": "GND"}),
+    # CM4 HDMI0 control lines: pull resistors and ESD as on the CM4, next to their J2 pins (placed clear of every land and body)
+    "D_HDMI_SCL": ("PESD5V0S1UL", "PESD", -12.25, -19.3, 0, "bottom", {"pin1": "HDMI0_SCL", "pin2": "GND"}),
+    "D_HDMI_SDA": ("PESD5V0S1UL", "PESD", -11.75, -14.8, 0, "bottom", {"pin1": "HDMI0_SDA", "pin2": "GND"}),
+    "D_HDMI_HPD": ("PESD5V0S1UL", "PESD", -4.75, -14.55, 90, "bottom", {"pin1": "HDMI0_HOTPLUG", "pin2": "GND"}),
+    "D_HDMI_CEC": ("PESD5V0S1UL", "PESD", -3.5, -13.3, 0, "bottom", {"pin1": "HDMI0_CEC", "pin2": "GND"}),
+    "R_HDMI_SCL_PU": ("R1K8_0402", "R0402", -13.5, -18.55, 90, "bottom", {"pin1": "HDMI0_SCL", "pin2": "VIN_5V"}),
+    "R_HDMI_SDA_PU": ("R1K8_0402", "R0402", -12.25, -13.8, 0, "bottom", {"pin1": "HDMI0_SDA", "pin2": "VIN_5V"}),
+    "R_HDMI_HPD_PD": ("R100K_0402", "R0402", -5.5, -14.3, 90, "bottom", {"pin1": "HDMI0_HOTPLUG", "pin2": "GND"}),
+    "R_HDMI_CEC_PU": ("R27K_0402", "R0402", -1.25, -16.8, 90, "top", {"pin1": "HDMI0_CEC", "pin2": "VDD_3V3"}),
+    # host side (GPIO_IO domain): bit-banged I2C and reset on balls V6..V8 (GPIO mode), reset held low until Linux
+    # releases it; beside the processor's south-west corner
+    "R_HDMI_I2C_SDA_PU": ("R4K7_0402", "R0402", -11.2, -12.0, 90, "top", {"pin1": "HDMI_I2C_SDA", "pin2": "GPIO_IO"}),
+    "R_HDMI_I2C_SCL_PU": ("R4K7_0402", "R0402", -10.4, -12.0, 90, "top", {"pin1": "HDMI_I2C_SCL", "pin2": "GPIO_IO"}),
+    "R_HDMI_RST_PD": ("R10K_0402", "R0402", -9.6, -12.0, 90, "top", {"pin1": "HDMI_RST_N", "pin2": "GND"}),
 }
-# boot-strap pull resistors moved off the AM3354 fanout onto their LCD lines in the tab: their ground/IO vias and
-# the SYSBOOT2 bottom run under the ball field leave room for the escapes of LCD_DATA6/10, LCD_HSYNC and LCD_VSYNC
-# (straps are DC: the resistor may sit anywhere on the line)
-MOVED = {"R_SYSBOOT2": (2.6, -22.0, 90, "top"), "R_SYSBOOT6": (3.3, -22.0, 90, "top"),
-         "R_SYSBOOT7": (4.0, -22.0, 90, "top"), "R_SYSBOOT10": (4.7, -22.0, 90, "top"),
-         "R_SYSBOOT13": (2.6, -23.4, 90, "top"), "R_SYSBOOT14": (3.3, -23.4, 90, "top"), "R_SYSBOOT15": (4.0, -23.4, 90, "top"),
-         "R_SYSBOOT12": (4.7, -23.4, 90, "top"),
-         # the last two strap resistors under the processor's south edge go to the tab too (their 4 vias were the escape
-         # pocket's only free via sites)
-         "R_SYSBOOT3": (5.4, -22.0, 90, "top"), "R_SYSBOOT11": (5.4, -23.4, 90, "top"),
+# moved parts: the bank-2 bulk capacitor leaves the transmitter's corner for the bottom beside the intact
+# PMIC_LDO2 strip (as in the first attempt)
+MOVED = {"C_BANK2_BULK": (5.25, -13.95, 180, "bottom"),
          # DDR bypass capacitor under the processor moved 0.6 mm south (same balls, same VDDS_DDR / GND pair): its two
          # via-in-pad vias sealed the pocket south of balls T3/U3/T4/U4 on every layer
          "C_HS_CPU_T18": (0.2, -9.75, 0, "bottom"),
-         # the CM4 1.8 V supervisor and its capacitor go next to the 1.8 V test load (R_CARRIER_DUMP): the published
-         # 1.8 V sense strip along the processor's south edge is crossed by the LCD bus to the tab on every layer
-         "U_CM4_PG1": (11.8, -12.7, 90, "top"), "C_CM4_PG1": (12.6, -15.1, 0, "top"),
-         # bank-2 bulk capacitor beside the intact PMIC_LDO2 strip (its old strip piece is cut off by the LCD bus)
-         "C_BANK2_BULK": (5.25, -13.95, 180, "bottom")}
+         # boot-strap pull resistors moved off the AM3354 fanout onto their LCD lines, in a row between the processor's
+         # south-west corner and the transmitter, on the bottom mid-way (straps are DC: the resistor may sit anywhere on the line)
+         "R_SYSBOOT2": (-5.5, -12.4, 90, "bottom"),
+         "R_SYSBOOT3": (-6.25, -12.4, 90, "bottom"),
+         "R_SYSBOOT6": (-4.75, -12.4, 90, "bottom"),
+         "R_SYSBOOT7": (-5.5, -11.4, 0, "bottom"),
+         "R_SYSBOOT10": (-6.5, -13.4, 0, "bottom"),
+         "R_SYSBOOT11": (-4.0, -12.4, 90, "bottom"),
+         "R_SYSBOOT12": (-6.25, -11.15, 90, "bottom"),
+         "R_SYSBOOT13": (-4.25, -11.4, 0, "bottom"),
+         "R_SYSBOOT14": (-5.25, -10.65, 0, "bottom"),
+         "R_SYSBOOT15": (-6.5, -14.15, 0, "bottom")}
 # strap nets whose local escapes (traces and mid-route vias; the ball vias stay) go with their resistor: they cross
 # the only via sites south of balls V5..V9 (LCD_PCLK and the transmitter's control lines)
 LIFT_NETS = {"SYSBOOT12", "SYSBOOT13", "SYSBOOT14", "SYSBOOT15"}
