@@ -37,15 +37,35 @@ A thickness quote alone does not confirm these requirements or their cost.
 Validate power sequencing, reset, levels, temperature, DDR and mechanical seating
 on a current-limited assembled prototype before relying on carrier operation.
 
-The production tscircuit entry is `index.circuit.json`: it preserves every native
-layout record exactly and builds through the official CLI without rerouting.
-Only reviewed courtyard diagnostic markers are omitted; their physical-body
-review is included with the verification reports. Tscircuit [release 0.8.4](https://tscircuit.com/abse/am3354-ddr3-module) uses
-13 build-required files: nine losslessly compressed layout fragments, an ordered
-checksum manifest, a small assembler and two project metadata files. Its build
-restores this exact entry before running the official CLI. Gerbers, fabrication
-files and engineering reports remain here on GitHub.
+## tscircuit project (TSX)
 
-The older root TSX/board-data exports are retained for history and are not the
-active build entry. `HANDOFF-1.6mm.md` is historical; this revision targets 1.0 mm.
+The tscircuit entry is `index.tsx` (`tscircuit.config.json`). It places every part of
+the released 0.9.1 board, declares the netlist (each pad joined to its named net) and
+adds the released copper as saved data: traces (`<pcbtrace>`), vias and pours
+(`<copperpour>`), from `board-data/` (pieces under 400 kB, generated from the release
+`index.circuit.json` by `source/pipeline/module/tsx/gen-board-data.ts`). Nothing is
+routed or moved. `source/pipeline/module/tsx/compare.py` checks a render against the
+release: every pad, trace segment, via and the pour copper of each layer and net.
+
+- 230 pours of the release (385 mm2, e.g. 115 mm2 of VDD_MPU on inner 3) are not reached
+  by any pad, via or trace of their net (`source/pipeline/module/tsx/floating-pours.json`).
+  tscircuit deletes such floating copper, so they are drawn on nets of their own,
+  `FLOAT_<net>`: the copper stays as released. Connecting or removing them is a layout decision.
+- Pour rings under 1e-8 mm2 (697 sub-micron holes, 40 specks; tscircuit's minimum
+  copper island) are left out; they stopped tscircuit's DRC from completing.
+- The nine virtual `TP_*` route anchors (no lands in the release) are not parts of the TSX board.
+
+The schematic is drawn on eight A4 `<schematicsheet>`s (`schematic/`): processor, clock /
+boot straps / reset, DDR3L, power tree, CM4 3.3 V / 1.8 V outputs, carrier interface,
+CM4 connectors and decoupling. Every part has a sheet and an explicit position; nets are
+shown with net labels.
+
+`source/pipeline/module/tsx/tsci-checks.sh` runs tscircuit's checks on `index.tsx`
+(`tsci build` DRC, `tsci check shorts`, `netlist`, `source`, `pin_specification`,
+`placement`, `schematic-placement`) and fails on any short or DRC error; outputs go to
+`checks/tsci/`. `index.circuit.json` is kept as the released reference board and is
+not uploaded (`ignoredFiles`). The older pipeline TSX files under
+`source/pipeline/module/tsx/` (gen.ts, index.tsx, package scripts) are kept for history.
+
+`HANDOFF-1.6mm.md` is historical; this revision targets 1.0 mm.
 No order has been placed.

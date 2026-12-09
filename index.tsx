@@ -1,7 +1,7 @@
-// AM3354 + DDR3L compute module as a tscircuit board.
-// Parts, netlist, saved routing and planes all come from board-data.json (written by gen.ts from the checked
-// board). Nothing is routed here: the two <autoroutingphase> elements carry the copper as saved paths, which
-// tscircuit takes in place of a router's result, so the PCB records are the ones it writes for routed copper.
+// AM3354 + DDR3L compute module (Raspberry Pi CM4 form factor, 55 x 40 mm, 6 layers) as a tscircuit board.
+// Parts and their placement, the netlist, the routed copper, vias and pours come from board-data/ (written by
+// source/pipeline/module/tsx/gen-board-data.ts from the released, checked board). Nothing is autorouted or moved:
+// the copper is placed as saved. The schematic (schematic/) is drawn on tscircuit schematic sheets.
 import { AM3354BZCZD80 } from "./imports/AM3354BZCZD80"
 import { MT41K512M16VRP_107_IT_P } from "./imports/MT41K512M16VRP_107_IT_P"
 import { TMK063ABJ104KP_F } from "./imports/TMK063ABJ104KP_F"
@@ -15,7 +15,8 @@ import { TXM24M0004322DBCDO00T } from "./imports/TXM24M0004322DBCDO00T"
 import { CL05A105KA5NQNC } from "./imports/CL05A105KA5NQNC"
 import { DF40C_100DP_0_4V_51_ } from "./imports/DF40C_100DP_0_4V_51_"
 import { POWER_COMP } from "./imports/power-parts"
-import data from "./board-data.json"
+import data from "./board-data"
+import { SHEETS, schProps } from "./schematic"
 
 const COMPONENT: Record<string, any> = {
   C100N_0201: TMK063ABJ104KP_F,
@@ -28,31 +29,43 @@ const COMPONENT: Record<string, any> = {
   R1K_0402: A_0402WGF1001TCE,
   XTAL_24M: TXM24M0004322DBCDO00T,
   DF40_100: DF40C_100DP_0_4V_51_,
-  ...POWER_COMP, // PMIC, load switch, bucks, buffer and their passives
+  ...POWER_COMP, // PMIC, load switch, bucks, supervisors, level shifting and their passives
 }
-const E = data.edge
-const CX = (E.x0 + E.x1) / 2
-const CY = (E.y0 + E.y1) / 2
+// board outline in the placement frame (plan.json): parts are placed relative to its centre
+const EDGE = { x0: -77.7, x1: -22.7, y0: -3, y1: 37 }
+const CX = (EDGE.x0 + EDGE.x1) / 2
+const CY = (EDGE.y0 + EDGE.y1) / 2
+const HOLES = [
+  { x: -74.2, y: 0.5 },
+  { x: -26.2, y: 0.5 },
+  { x: -74.2, y: 33.5 },
+  { x: -26.2, y: 33.5 },
+]
+const outline = (xs: number[]) => Array.from({ length: xs.length / 2 }, (_, i) => ({ x: xs[2 * i], y: xs[2 * i + 1] }))
 
 export default () => (
   <board
-    width={E.x1 - E.x0}
-    height={E.y1 - E.y0}
+    width={EDGE.x1 - EDGE.x0}
+    height={EDGE.y1 - EDGE.y0}
     layers={6}
     thickness={1.0}
+    routingDisabled
     schAutoLayoutEnabled={false}
+    schMaxTraceDistance={0.3}
     minTraceWidth={0.09}
     minTraceToPadEdgeClearance={0.1}
     minViaHoleDiameter={0.1}
     minViaPadDiameter={0.25}
     isViaInPadAllowed={true}
-    placementDrcChecksDisabled={true}
     title="AM3354 DDR3L compute module"
   >
+    {SHEETS.map((s) => (
+      <schematicsheet key={s.name} name={s.name} displayName={s.displayName} sheetIndex={s.index} sheetSize="A4" />
+    ))}
     <group pcbX={-CX} pcbY={-CY}>
-      <AM3354BZCZD80 name="U1" pcbX={-44.8} pcbY={15.15} />
-      <MT41K512M16VRP_107_IT_P name="U_DDR" pcbX={-70} pcbY={15.15} pcbRotation={270} />
-      {(data.parts as any[]).map((p) => {
+      <AM3354BZCZD80 name="U1" pcbX={-44.8} pcbY={15.15} {...schProps("U1")} />
+      <MT41K512M16VRP_107_IT_P name="U_DDR" pcbX={-70} pcbY={15.15} pcbRotation={270} {...schProps("U_DDR")} />
+      {data.parts.map((p) => {
         const Part = COMPONENT[p.part]
         return (
           <Part
@@ -62,45 +75,46 @@ export default () => (
             pcbY={p.y}
             pcbRotation={p.rot}
             layer={p.layer}
+            {...(p.dnp ? { dnp: true } : {})}
             {...(p.part === "XTAL_24M" ? { loadCapacitance: "12pF" } : {})}
+            {...schProps(p.name)}
           />
         )
       })}
-      {(data.holes as any[]).map((h, i) => (
-        <hole key={`H${i + 1}`} name={`H${i + 1}`} pcbX={h.x} pcbY={h.y} diameter={h.d} />
+      {HOLES.map((h, i) => (
+        <hole key={`H${i + 1}`} name={`H${i + 1}`} pcbX={h.x} pcbY={h.y} diameter={2.7} />
       ))}
-      {(data.netlist as any[]).map((t) => (
-        <trace key={t.name} name={t.name} from={t.from} to={t.to} />
-      ))}
-      {(data.vias as any[]).map((v) => (
-        <via
-          key={v.name}
-          name={v.name}
-          pcbX={v.x}
-          pcbY={v.y}
-          fromLayer="top"
-          toLayer="bottom"
-          holeDiameter={v.hole}
-          outerDiameter={v.d}
-          connectsTo={v.pad ?? `net.${v.net}`}
-        />
-      ))}
-      {(data.pours as any[]).map((p, i) => (
-        // a pour's outline is in board coordinates, not the group's
-        <copperpour
-          key={`pour${i}`}
-          connectsTo={`net.${p.net}`}
-          layer={p.layer}
-          outline={p.outline.map((q: any) => ({ x: q.x - CX, y: q.y - CY }))}
-          // the outline already keeps its clearances (planes.ts); tscircuit only has to place it
-          clearance={0.001}
-          coveredWithSolderMask={true}
-        />
-      ))}
-      {/* plane-net pads: each pad to the via that takes it into its plane */}
-      <autoroutingphase phaseIndex={0} autorouter="fanout" fanoutPourNetMap={data.pourMap as any} pcbTracePaths={data.drops as any} />
-      {/* signals: complete routes, pad to pad */}
-      <autoroutingphase phaseIndex={1} pcbTracePaths={data.routes as any} />
     </group>
+    {/* netlist: every pad to its net */}
+    {data.ports.map((p, i) => (
+      <trace key={`n${i}`} from={p.sel} to={`net.${p.net}`} />
+    ))}
+    {/* saved copper, board coordinates */}
+    {data.traces.map((t, i) => (
+      <pcbtrace key={`t${i}`} route={t.route} source_trace_id={t.st} />
+    ))}
+    {data.vias.map((v, i) => (
+      <via
+        key={`v${i}`}
+        pcbX={v.x}
+        pcbY={v.y}
+        fromLayer="top"
+        toLayer="bottom"
+        holeDiameter={v.hole}
+        outerDiameter={v.d}
+        connectsTo={`net.${v.net}`}
+      />
+    ))}
+    {data.pours.map((p, i) => (
+      // the outline already keeps its clearances; tscircuit only has to place it
+      <copperpour
+        key={`p${i}`}
+        connectsTo={`net.${p.net}`}
+        layer={p.layer}
+        outline={outline(p.outline)}
+        clearance={0}
+        coveredWithSolderMask={true}
+      />
+    ))}
   </board>
 )

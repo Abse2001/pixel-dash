@@ -22,7 +22,7 @@ export const df40HeaderPads = [
 ]
 
 export const DF40C_100DP_0_4V_51_ = (props: ChipProps<typeof pinLabels>) => (
-  <chip
+  <connector
     pinLabels={pinLabels}
     supplierPartNumbers={{ jlcpcb: ["C531031"] }}
     manufacturerPartNumber="DF40C-100DP-0.4V(51)"

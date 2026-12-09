@@ -1,10 +1,15 @@
 {
-  "mainEntrypoint": "index.circuit.json",
+  "mainEntrypoint": "index.tsx",
   "alwaysUseLatestTscircuitOnCloud": false,
   "ignoredFiles": [
     "solver/**",
     "source/pipeline/**",
     "fab/**",
-    "**/__pycache__/**"
-  ]
+    "**/__pycache__/**",
+    "index.circuit.json",
+    "checks/**",
+    ".tmp/**",
+    ".tscircuit/**"
+  ],
+  "buildCommand": "bunx tscircuit build index.tsx --preview-images"
 }
