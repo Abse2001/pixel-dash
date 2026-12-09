@@ -4,7 +4,7 @@
 # instead of the 0.1 mm copper rule, on every layer it occupies, and a new via keeps that 0.5 mm on all layers.
 # Signal layers: top, inner3, bottom. inner1/inner4 (ground) and inner2 (VDDS_DDR) carry no new traces: a new via only
 # cuts an antipad there. Non-DDR pours on the signal layers may be crossed at a price; they are carved afterwards.
-import heapq, math
+import heapq, math, os
 import numpy as np
 import shapely
 from shapely.geometry import Point, LineString, box, Polygon
@@ -274,7 +274,7 @@ def simplify(pts):
     return out
 
 
-def astar_cost(G, net, w, starts, goal, goalv, tb, vb, cost_t, cost_v, via_cost=1.0, carve_cost=3.0, layers=SIG, max_exp=4_000_000):
+def astar_cost(G, net, w, starts, goal, goalv, tb, vb, cost_t, cost_v, via_cost=1.0, carve_cost=3.0, layers=SIG, max_exp=int(os.environ.get("MAX_EXP", 4_000_000))):
     """A* with hard blocks (tb, vb: >0 blocked) and soft prices (cost_t[l], cost_v: extra mm per cell / per via)"""
     ny, nx = G.ny, G.nx
     INF = 1e18

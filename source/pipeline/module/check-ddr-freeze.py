@@ -128,7 +128,7 @@ def routed_geometry(routes, box):
 
 def equivalent_copper_parts(parts):
     # Explicit same-land-pattern resistor substitutions; critical DDR parts remain exact.
-    aliases = {'R1K15_0P1_0402':'R100K_0402', 'R255_0P1_0402':'R22K_0402', 'R2K_0P1_0402':'R20K_0402', 'R1K_0P1_0402':'R10K_0402', 'R90K9_0P1_0402': 'R100K_0402', 'R20K2_0P1_0402': 'R22K_0402',
+    aliases = {'R16K2_0P1_0402':'R100K_0402', 'R3K6_0P1_0402':'R22K_0402', 'R2K_0P1_0402':'R20K_0402', 'R1K_0P1_0402':'R10K_0402', 'R90K9_0P1_0402': 'R100K_0402', 'R20K2_0P1_0402': 'R22K_0402',
                'R1K8_0201': 'R10K_0201', 'DNP_C0402': 'C100N_0402', 'R20K_0P1_0402': 'R20K_0402', 'R10K_0P1_0402': 'R10K_0402'}
     parts = [dict(p, nets=dict(p['nets'], pin1='VDD_3V3')) if p['name'] in ('C_P10', 'C_P11') and p['nets'].get('pin1') == 'PMIC_LDO2' else p for p in parts]
     return [dict(p, part=aliases.get(p['part'], p['part'])) if not p['name'].startswith(PREFIXES) else p for p in parts]

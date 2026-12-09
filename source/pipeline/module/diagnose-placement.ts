@@ -5,7 +5,7 @@ import { FP, PARTS, padsOf } from "./layout-parts"
 import { disc, rect, gap, seg } from "./geom"
 import { guardedWrite } from "./assert-ddr-freeze"
 const dir = import.meta.dir
-const precision: any = { R_CM4_3V3_FB1: "R1K15_0P1_0402", R_CM4_3V3_FB2: "R255_0P1_0402", R_CM4_1V8_FB1: "R2K_0P1_0402", R_CM4_1V8_FB2: "R1K_0P1_0402" }
+const precision: any = { R_CM4_3V3_FB1: "R16K2_0P1_0402", R_CM4_3V3_FB2: "R3K6_0P1_0402", R_CM4_1V8_FB1: "R2K_0P1_0402", R_CM4_1V8_FB2: "R1K_0P1_0402" }
 for (const p of plan.parts) if (precision[p.name]) p.part = precision[p.name]
 const reclassifiedVias: any[] = []
 const oldSdPull = plan.parts.find((p:any)=>p.name==="R_PU_SD_PWR_ON")

@@ -11,7 +11,7 @@ const referenceWindowNear=(w:any,x:number,y:number,m:number)=>{
   return gap(disc(x,y,0),seg(w.a,w.b,0))<=w.radius/Math.cos(Math.PI/16)+m
 }
 const referenceNear=(x:number,y:number,m:number)=>secondary.windows.some((w:any)=>referenceWindowNear(w,x,y,m))
-const precision: any = { R_CM4_3V3_FB1: "R1K15_0P1_0402", R_CM4_3V3_FB2: "R255_0P1_0402", R_CM4_1V8_FB1: "R2K_0P1_0402", R_CM4_1V8_FB2: "R1K_0P1_0402" }
+const precision: any = { R_CM4_3V3_FB1: "R16K2_0P1_0402", R_CM4_3V3_FB2: "R3K6_0P1_0402", R_CM4_1V8_FB1: "R2K_0P1_0402", R_CM4_1V8_FB2: "R1K_0P1_0402" }
 for (const p of plan.parts) if (precision[p.name]) p.part = precision[p.name]
 const reclassifiedVias: any[] = []
 const oldSdPull = plan.parts.find((p:any)=>p.name==="R_PU_SD_PWR_ON")

@@ -171,8 +171,10 @@ for net,ls in loads.items():
   res[net]['maximumDistributionDropMv']=100.
   if drop>100.:fails.append(net+': power-feed distribution loss')
  if net.startswith('CM4_'):
-  top,bottom=(1150,255) if net=='CM4_3V3' else (2000,1000);tol=.001+65*.00001
-  low=.588*(1+top*(1-tol)/(bottom*(1+tol)))-top*100e-9;high=.612*(1+top*(1+tol)/(bottom*(1-tol)))+top*100e-9
+  # 0.1 % parts; tempco over 65 K: CM4_3V3 top 10 ppm/K (PTFR0402B16K2N9), bottom 25 ppm/K (ARG02BTC3601)
+  top,bottom=(16200,3600) if net=='CM4_3V3' else (2000,1000)
+  tol_t=.001+65*.00001;tol_b=.001+65*(.000025 if net=='CM4_3V3' else .00001)
+  low=.588*(1+top*(1-tol_t)/(bottom*(1+tol_b)))-top*100e-9;high=.612*(1+top*(1+tol_t)/(bottom*(1-tol_b)))+top*100e-9
   nominal=3.3 if net=='CM4_3V3' else 1.8;connector=[res[net]['loadPointDeltaMv'][tag] for tag in ls if tag.startswith('J1.')];lo_delta=min(connector);hi_delta=max(0.,max(connector))
   res[net].update(lowDcAtConnector=low+lo_delta/1000,highDcAtConnector=high+hi_delta/1000,highNoLoad=high,remainingLowBudgetMv=(low-nominal*.975)*1000+lo_delta,remainingHighBudgetMv=(nominal*1.025-high)*1000-hi_delta)
   if low+lo_delta/1000<nominal*.975 or high+hi_delta/1000>nominal*1.025:fails.append(net)

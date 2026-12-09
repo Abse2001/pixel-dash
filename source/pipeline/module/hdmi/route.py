@@ -62,8 +62,23 @@ for n in SUPPLY_PINS:
 # rows and the I2C pins: the north lands face the DDR keep-out and the west lands the mounting hole, so their lines
 # drop to an inner layer under the package and leave east toward the processor ----
 SIGNAL_VIA_PINS = (11, 12, 33, 36, 37, 38, 39, 40, 44, 45, 46, 47, 48, 49, 51, 53, 54, 55, 57, 58, 62, 63, 64)
+# Pins 36-39 sit over the inner3 DDR_VREF strip (frozen DDR copper; check-ddr-measured rule 3: a new via keeps
+# >= 0.3 mm from DDR copper on every layer, a new trace >= 0.5 mm on its layer). Their vias move off the strip:
+# 36 to its land's north end, 37 a 0.25 mm dogbone, 38 along y -8.9 to the west side of the strip, 39 to its
+# land's inner end. Positions found by a search against the edited board (all >= 0.31 mm from DDR copper).
+VREF_ESCAPE = {
+    36: [(-15.05, -9.2)],
+    37: [(-15.5499, -9.2), (-15.4, -9.0)],
+    38: [(-16.0501, -9.2), (-16.0501, -8.9), (-17.7, -8.9)],
+    39: [(-16.5499, -9.75)],
+}
 for n in SIGNAL_VIA_PINS:
     x, y, w, h = HP[f"pin{n}"]
+    if n in VREF_ESCAPE:
+        pts = VREF_ESCAPE[n]
+        T(NETS[f"pin{n}"], "top", [(x, y)] + pts)
+        V(NETS[f"pin{n}"], *pts[-1])
+        continue
     V(NETS[f"pin{n}"], x, y)
 # ---- exposed pad: ground vias wherever they clear the bottom-side lands and the fixed vias ----
 def _epad_vias():
@@ -86,6 +101,23 @@ for x, y in _epad_vias()[:16]:
 # through the pocket south of T3/U3 (top channel and inner3 channel, opened by C_HS_CPU_T18's via moved in its land)
 for net, a, b in (("LCD_HSYNC", [(1.8, -6.25)], (1.4, -6.65)),):
     T(net, "top", a + [b]); V(net, *b)
+# ---- processor pocket escapes (hand-placed: exact-geometry grid search at 0.025 mm, then straightened where the
+# straight segment keeps every clearance): the ball
+# vias of SYSBOOT6/7/10 and balls U5 (VSYNC), V5 (PCLK), V6-V8 (transmitter I2C and reset) leave the BGA's south-west
+# corner on separate layers to a via row south
+# of it. Traces start inside their land on the side away from DDR_A10 (new copper keeps >= 0.5 mm, check-ddr-measured
+# rule 3); exit vias keep >= 0.55 mm from DDR/oscillator copper (the router's own via margin) and >= 0.65 mm from
+# each other (a line passes between two); the negotiated
+# router held the pocket one channel short. ----
+import os as _os_r
+POCKET = {"LCD_PCLK": {"segs": [["top", [[1.8, -8.75], [1.8, -10.45]]]], "exit": [1.8, -10.45], "vias": []}, "LCD_VSYNC": {"segs": [["top", [[1.8, -7.75], [1.675, -7.625]]], ["inner1", [[1.675, -7.625], [1.2, -8.1], [1.175, -8.15], [1.175, -8.4], [1.275, -8.5], [1.3, -8.55], [1.3, -8.8], [1.2, -8.9], [0.875, -10.375]]]], "exit": [0.875, -10.375], "vias": [[1.675, -7.625]]}, "HDMI_I2C_SCL": {"segs": [["top", [[3.4, -8.75], [3.4, -10.05], [2.975, -10.475]]]], "exit": [2.975, -10.475], "vias": []}, "SYSBOOT10": {"segs": [["inner1", [[0.3, -7.85], [0.475, -8.175], [0.5, -8.55], [0.5, -9.425], [0.325, -9.625], [0.225, -10.35]]]], "exit": [0.225, -10.35], "vias": []}, "HDMI_RST_N": {"segs": [["top", [[4.2, -8.75], [4.425, -9.675]]], ["inner1", [[4.425, -9.675], [3.975, -10.125], [2.875, -11.125]]]], "exit": [2.875, -11.125], "vias": [[4.425, -9.675]]}, "HDMI_I2C_SDA": {"segs": [["top", [[2.6, -8.75], [2.625, -8.95], [2.625, -10.55], [2.25, -10.925]]]], "exit": [2.25, -10.925], "vias": []}, "SYSBOOT6": {"segs": [["inner4", [[0.2, -7.15], [0.5, -7.75], [0.5, -9.425], [-0.025, -10.0], [-0.425, -10.375]]]], "exit": [-0.425, -10.375], "vias": []}, "SYSBOOT7": {"segs": [["inner3", [[1.0, -7.15], [0.7, -7.75], [0.7, -9.4], [0.9, -9.6], [1.175, -10.275], [1.3, -10.875]]]], "exit": [1.3, -10.875], "vias": []}}
+for _n, _e in ([kv for kv in POCKET.items() if kv[0] not in _os_r.environ.get("POCKET_SKIP", "").split(",")] if not _os_r.environ.get("NO_POCKET") else []):
+    for _l, _pts in _e["segs"]:
+        T(_n, _l, [tuple(p) for p in _pts])
+    for _v in _e.get("vias", []):
+        V(_n, *_v)  # dogbone: the ball's top stub drops to an inner layer here
+    V(_n, *_e["exit"])
+_POCKET_ON = set() if _os_r.environ.get("NO_POCKET") else set(POCKET) - set(_os_r.environ.get("POCKET_SKIP", "").split(","))
 # ---- C_HS_CPU_T18 at its new place: via-in-pad to the planes, as before ----
 V("GND", -0.2201, -9.75); V("VDDS_DDR", 0.6201, -9.75)
 # ---- the V-row balls' vias in ball order (west to east) in the free row south of the bypass capacitors: the routes
@@ -117,12 +149,13 @@ def tasks():
     for n, ball in ((51, "V5"), (62, "R6"), (63, "R5"), (64, "U5")):
         # HSYNC / VSYNC: their pinned escape is part of the net's copper, so the route joins the net
         if n == 51:
-            t += [("LCD_PCLK", 0.1, [land("U_HDMI.pin51")], [land("U1.V5")])]
+            # with its pinned pocket escape the ball's copper reaches a via row: join the net there
+            t += [("LCD_PCLK", 0.1, [land("U_HDMI.pin51")], "net" if "LCD_PCLK" in _POCKET_ON else [land("U1.V5")])]
             continue
         t.append((NETS[f"pin{n}"], 0.1, [land(f"U_HDMI.pin{n}")], "net" if n in (63, 64) else [land(f"U1.{ball}")]))
     # V-row nets: ball -> its pinned via, transmitter pin -> that via, pull resistor -> net
     for net, pin, res in (("HDMI_RST_N", 33, "R_HDMI_RST_PD"), ("HDMI_I2C_SDA", 11, "R_HDMI_I2C_SDA_PU"), ("HDMI_I2C_SCL", 12, "R_HDMI_I2C_SCL_PU")):
-        t += [(net, 0.1, [land(f"U_HDMI.pin{pin}")], [land("U1." + BALL[net])]), (net, 0.1, [land(f"{res}.pin1")], "net")]
+        t += [(net, 0.1, [land(f"U_HDMI.pin{pin}")], "net" if net in _POCKET_ON else [land("U1." + BALL[net])]), (net, 0.1, [land(f"{res}.pin1")], "net")]
     for net, pin, j2 in (("HDMI0_SCL", 16, "pin100"), ("HDMI0_SDA", 15, "pin99"), ("HDMI0_HOTPLUG", 14, "pin53"), ("HDMI0_CEC", 17, "pin51")):
         t.append((net, 0.1, [land(f"J2.{j2}")], [land(f"U_HDMI.pin{pin}")]))
     for d, r in (("D_HDMI_SCL", "R_HDMI_SCL_PU"), ("D_HDMI_SDA", "R_HDMI_SDA_PU"), ("D_HDMI_HPD", "R_HDMI_HPD_PD"), ("D_HDMI_CEC", "R_HDMI_CEC_PU")):

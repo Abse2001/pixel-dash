@@ -250,8 +250,9 @@ def negotiate(circuit, iters=int(os.environ.get("ITERS", 40)), only=None):
                     mk = obj_masks(o)
                     if mk is None: continue
                     (j0, i0, m), inner = mk
+                    GL = (0, 1, 3, 4, 5) if (os.environ.get("REPAIR") or os.environ.get("PLANE_ROUTE")) else GR.SIG
                     for l in o["layers"]:
-                        if l in GR.SIG: gm[l, j0:j0 + m.shape[0], i0:i0 + m.shape[1]] |= m
+                        if l in GL: gm[l, j0:j0 + m.shape[0], i0:i0 + m.shape[1]] |= m  # goal on every routed layer
                     if inner is not None:
                         jj, ii, mm = inner; gv[jj:jj + mm.shape[0], ii:ii + mm.shape[1]] |= mm
             else:
@@ -261,6 +262,7 @@ def negotiate(circuit, iters=int(os.environ.get("ITERS", 40)), only=None):
             tb, vb = own[key]
             ot, ov = dyn.other(net, wk)
             cost_t = pres * ot + hist_t; cost_v = pres * ov * 2 + hist_v
+            if os.environ.get("DEBUG_TASK") == net: print("DBG", net, wk, len(st), int(gm.sum()), int(gv.sum()), [int(gm[l].sum()) for l in range(6)], len(goal_objs) if goal == "net" else -1, flush=True)
             path = GR.astar_cost(G, net, wk, st, gm, gv, tb, vb, cost_t, cost_v, layers=[0, 1, 3, 4, 5] if (os.environ.get("REPAIR") or os.environ.get("PLANE_ROUTE")) else GR.SIG)
             if path is None:
                 fails.append(k); continue
