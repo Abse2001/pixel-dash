@@ -1,19 +1,21 @@
 {
   "passed": true,
   "sourceFilesSha256": {
-    "verify.py": "68003c0bb485013ae23b3ed5a15d8c7def93d739ba3107e6ef47c0522130363d",
+    "verify.py": "9870d11d95fcd78708375b3ef25807c0e9275318b4be40b230786ab8eb4757a2",
     "external.mk": "d2bb20afa97561b3445446b8d9e8318f8ea9ceec34981086ee47a78347938b67",
-    "README.md": "750dae21d7662e98a80c97efc24ee066732e264b08ae6bc43f095be60972aa88",
+    "README.md": "f936f27c355e1d1c8814fc4bcd0b481759bb05fa0c88c4a6602cb7b83d391e92",
     "Config.in": "41ef613dfc47cfb3aeda603d685efbd5b0fe77999ad6773bd5876b4c5ada1b8f",
     "external.desc": "c115291dd9c0c0c9810a2c3ee8c2c8bc783cea4a797e422a12b9a7a2a55898cc",
     "build.sh": "38d14a51a9cb3f74f40041790e1295dea5ce5e7eb0e342773897101758566f90",
     "board/genimage.cfg": "e65ff2796cbfce4d7077ce9d26305112790647764b5fdc88f224d062670cc661",
     "board/linux.config": "7ab3281af7be66914d94438dd2d2a10eacf93416631d5a22eb69a10a1140e32c",
     "configs/am3354_cm4_defconfig": "a6a09ab4ef767a1d953dcf0a993a0a19312664baf04c366780060768e261f16e",
-    "patches/uboot/0001-am3354-cm4-board.patch": "41d98325cf3963a4ba86c1b7bbb11d2dae941cca466adc252944939bac9e0607",
+    "patches/uboot/0001-am3354-cm4-board.patch": "adb2398a7e67ca6b85a1ffa38b1fa025b425448f405b1d040ac0b92c43281611",
     "patches/uboot/0002-ti-musb-peripheral-ops.patch": "14fa2b5c774d93b297b19854591cafb153a1847c320d269c951b4d535bd1c5ae",
+    "overlay/usr/sbin/ms7210-init": "c8f0d2aea6b516d067f2613d62f8d3aeacddbd35d6190cb442f4d510afa8a65c",
+    "overlay/etc/init.d/S60ms7210": "fc51900786b57628201477d790207e4182144f44f5752240e7421992729d6ef4",
     "overlay/etc/init.d/S40usbnet": "994a051f1f0e4b5bfb76fd894f44331dbd04f1df24f668f6973ff8b464c7d1b1",
-    "board/dts/ti/omap/am3354-cm4.dts": "82ae77da899ec9d3bf20d4c60f8244630dddefbf7cb5b3960c48a9a23ece26c6"
+    "board/dts/ti/omap/am3354-cm4.dts": "195e551ba3b484007492785fb61c79f163a906a330da61819cacf05828388835"
   },
   "scope": "cross-build and static boot-artifact validation; not a hardware boot",
   "hardwareBootTested": false,
@@ -399,12 +401,24 @@
     {
       "passed": true,
       "check": "GPIO/I2C/memory diagnostics installed"
+    },
+    {
+      "passed": true,
+      "check": "MS7210 HDMI init installed: usr/sbin/ms7210-init"
+    },
+    {
+      "passed": true,
+      "check": "MS7210 HDMI init installed: etc/init.d/S60ms7210"
+    },
+    {
+      "passed": true,
+      "check": "Tools used by ms7210-init installed"
     }
   ],
   "artifacts": {
     "rootfs.ext4": {
       "bytes": 134217728,
-      "sha256": "59463e3328535ef0ec2330d7fd58bdc9a40a0514b992206711378b246e500c29"
+      "sha256": "be2ceeab248f17d1649e8630acf6b96baca90840ad91c5ca049a637bca8a69cf"
     },
     "zImage": {
       "bytes": 4224120,
@@ -412,24 +426,24 @@
     },
     "u-boot.img": {
       "bytes": 388188,
-      "sha256": "ce6fe9a9c42673ee00c0e1659b5eb4265febfe5bc71ccbfaf3f478ae99663522"
+      "sha256": "269d67c39eebd143ef960d8edc30ac14ad89c1c9134d99516abdaf76c9e5d8b6"
     },
     "am3354-cm4.dtb": {
       "bytes": 65206,
-      "sha256": "df037a0d5eca9670f77bf7c4f293e5bcd6e0375f1d11ecbf422a51fca856c421"
+      "sha256": "418564362f379b21403ab70721cf1353bcc0ee76b659dcc56546913f6858b83e"
     },
     "u-boot-spl.bin": {
       "bytes": 87042,
-      "sha256": "eb24563201923923e7a13df66db978515be6b19023373a6cc602de3a573c7cfe"
+      "sha256": "ad389d1cab891689b28ec753e61795e63be12d09ce7ee6cd8febd43c0bf5588e"
     },
     "MLO": {
       "bytes": 87562,
-      "sha256": "e5a39dcab4dbe62fd30be36d59c650a6655a5fb08b5476d4bd67537b3a7599ef"
+      "sha256": "476efe1f28f4a6f0780f6418dea48952585df7aea7146a7e7d01abf70b6021ce"
     },
     "sdcard.img": {
       "bytes": 202375168,
-      "sha256": "2455e057abcf859ba411369ccb2be54ff4b5be08b354479b5dec27019b8993f7"
+      "sha256": "e6dfb51363dcedb3e7e9c1ed3213774f7d5aa1962f200eaaffba2324860a0d5e"
     }
   },
-  "checkerSha256": "68003c0bb485013ae23b3ed5a15d8c7def93d739ba3107e6ef47c0522130363d"
+  "checkerSha256": "9870d11d95fcd78708375b3ef25807c0e9275318b4be40b230786ab8eb4757a2"
 }

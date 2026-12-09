@@ -100,6 +100,9 @@ try:
  need((root/'etc/init.d/S40usbnet').read_bytes()==(board/'overlay/etc/init.d/S40usbnet').read_bytes(),'USB gadget startup installed')
  need(any((root/'lib/modules').rglob('g_ether.ko*')),'USB Ethernet module installed in rootfs')
  need(all((root/name).exists() for name in ['usr/bin/gpioinfo','usr/bin/memtester','usr/sbin/i2cdetect']),'GPIO/I2C/memory diagnostics installed')
+ for name in ['usr/sbin/ms7210-init','etc/init.d/S60ms7210']:
+  need((root/name).read_bytes()==(board/'overlay'/name).read_bytes() and (root/name).stat().st_mode&0o111,'MS7210 HDMI init installed: '+name)
+ need(all((root/name).exists() for name in ['usr/sbin/i2ctransfer','usr/bin/gpiofind','usr/bin/gpioset','bin/usleep']),'Tools used by ms7210-init installed')
 except Exception as exc:
  if not checks or checks[-1]['passed']:checks.append(dict(passed=False,check=str(exc)))
 passed=all(x['passed'] for x in checks)

@@ -61,6 +61,7 @@ check-order-readiness-hdmi.py: 187 connected nets, the measured DDR rule
 (check-ddr-measured.py) and the documented HDMI copper delta against the pre-HDMI
 board (check-hdmi-copper-delta.py). TMDS, LCD-bus and DDR SI are simulated only;
 an HDMI monitor test on assembled hardware is still required, and the Linux device
-image enables the LCD controller at 1280x720p60 and the HDMI control bus, but
-has no MS7210 driver: the transmitter's registers must be set over I2C before
-anything is shown (software/am3354-cm4/README.md).
+image enables the LCD controller at 1280x720p60 and programs the MS7210 at boot
+with ms7210-init. Its register table comes from a public MS7210 design with the
+same input, not from MacroSilicon documentation, so the first monitor test is the
+proof (software/am3354-cm4/README.md).

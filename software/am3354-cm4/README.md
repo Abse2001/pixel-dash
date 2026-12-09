@@ -37,19 +37,38 @@ transmitter, which drives the carrier's HDMI0 connector. The image enables:
   (LCD_DATA[15:11] red, [10:5] green, [4:0] blue). The framebuffer console runs
   at 16 bpp. Use RGB565 in user space: 24/32-bit formats would drive pins that
   are not connected;
-- a fixed 1280x720p60 mode (74.25 MHz), described as the MS7210's RGB input
-  (`panel-dpi`). There is no EDID or hot-plug handling;
+- a fixed 1280x720p60 mode (74.25 MHz, active-low HSYNC/VSYNC, active-high DE),
+  described as the MS7210's RGB input (`panel-dpi`). There is no EDID or hot-plug
+  handling;
 - the MS7210 control bus as a bit-banged I2C bus (`i2c-gpio`, about 100 kHz):
-  SDA ball V6 (gpio1_29), SCL ball V7 (gpio1_1). Find its bus number with
-  `i2cdetect -l`;
+  SDA ball V6 (gpio1_29), SCL ball V7 (gpio1_1). The MS7210's SA pin is tied to
+  GND, so it answers at 0x2B (0x56 8-bit) with 16-bit register addresses;
 - the MS7210 reset, ball V8 (gpio1_5), named `HDMI_RST_N`. A 10 kohm pull-down
-  holds the transmitter in reset; release it with `gpioset -c gpiochip1 HDMI_RST_N=1`.
+  holds the transmitter in reset until software releases it.
 
-There is no MS7210 driver. The transmitter must be configured over I2C (from
-MacroSilicon's register documentation) before a monitor shows anything. Its
-interrupt pin is not connected, so hot-plug has to be polled. The pixel-clock
-edge (`pixelclk-active = <0>`: data changes on the falling edge) and the
-supported modes must be checked against the MS7210 datasheet and on hardware.
+`/usr/sbin/ms7210-init` resets and programs the transmitter; `/etc/init.d/S60ms7210`
+runs it at boot when the device tree has the `i2c-hdmi` bus (log in
+`/var/log/ms7210-init.log`). Options: `--dry-run` prints every `i2ctransfer`
+command, `--bus N` overrides the bus, `--no-reset` skips the reset pulse. Re-run it
+after connecting a monitor if needed.
+
+The register table is **not** from MacroSilicon documentation. It is the
+50-write sequence of a public MS7210 FPGA design
+(github.com/ccank/dynamic_vision_720p, `rtl/hdmi/i2c_ms7210_cfg.v`) that drives the
+same input: RGB565 expanded to 24 bits with the low bits zero, 1280x720 at
+74.25 MHz, active-low syncs, DE, address 0x2B, 16-bit register addresses. The
+script replays it exactly, with its timing (reset, 5 ms settle, 6 ms pause before
+the 21st write). The register meanings are undocumented here. The MS7210
+interrupt pin is not connected, so there is no hot-plug handling.
+
+To check on hardware:
+
+- `ms7210-init` reports "MS7210 answers": the reset, 1.2 V rail and I2C work;
+- picture stable: if not, try `pixelclk-active = <1>` in the device tree (that
+  design delays the clock 45 degrees after data changes on the rising edge, which
+  does not settle which edge the MS7210 samples);
+- colours: red/blue swapped means the 16-bit wiring assumption is wrong.
+
 On the pre-HDMI board these pins are unconnected; the LCD outputs are harmless
 there, but this device tree is written for the HDMI board.
 

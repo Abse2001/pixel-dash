@@ -28,7 +28,7 @@
    clock-frequency = <74250000>;
    hactive = <1280>; hfront-porch = <110>; hsync-len = <40>; hback-porch = <220>;
    vactive = <720>; vfront-porch = <5>; vsync-len = <5>; vback-porch = <20>;
-   hsync-active = <1>; vsync-active = <1>; de-active = <1>;
+   hsync-active = <0>; vsync-active = <0>; de-active = <1>;  /* as in the reference MS7210 setup (ms7210-init) */
    pixelclk-active = <0>;  /* data driven on the falling edge, sampled on the rising edge */
   };
  };
