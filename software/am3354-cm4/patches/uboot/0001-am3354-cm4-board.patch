@@ -48,7 +48,7 @@ Subject: [PATCH] AM3354 CM4: explicit PMIC, DDR, SD, UART and USB device support
 +dtb-$(CONFIG_TARGET_AM3354_CM4) += am3354-cm4.dtb
 --- /dev/null
 +++ b/arch/arm/dts/am3354-cm4.dts
-@@ -0,0 +1,133 @@
+@@ -0,0 +1,68 @@
 +// SPDX-License-Identifier: GPL-2.0-only
 +/dts-v1/;
 +#include "am33xx.dtsi"
@@ -65,33 +65,6 @@ Subject: [PATCH] AM3354 CM4: explicit PMIC, DDR, SD, UART and USB device support
 +  regulator-max-microvolt = <3300000>;
 +  gpio = <&gpio0 16 GPIO_ACTIVE_HIGH>; enable-active-high;
 +  regulator-boot-on; regulator-always-on; startup-delay-us = <10000>;
-+ };
-+ /* MS7210 HDMI transmitter on the HDMI board: RGB565 from the LCD controller
-+  * (LCD_DATA[15:11] -> R7..R3, [10:5] -> G7..G2, [4:0] -> B7..B3), fixed 1280x720 at 60 Hz.
-+  * The MS7210 has no Linux driver here; it is held in reset (HDMI_RST_N, gpio1_5) until
-+  * software configures it over the bit-banged HDMI I2C bus below. */
-+ hdmi_tx_in: panel-hdmi-tx {
-+  compatible = "abse,am3354-cm4-ms7210-rgb", "panel-dpi";
-+  label = "ms7210-rgb-input";
-+  power-supply = <&ldo4_reg>;
-+  port { hdmi_tx_ep: endpoint { remote-endpoint = <&lcdc_ep>; }; };
-+  panel-timing {  /* CEA-861 1280x720p60 */
-+   clock-frequency = <74250000>;
-+   hactive = <1280>; hfront-porch = <110>; hsync-len = <40>; hback-porch = <220>;
-+   vactive = <720>; vfront-porch = <5>; vsync-len = <5>; vback-porch = <20>;
-+   hsync-active = <0>; vsync-active = <0>; de-active = <1>;  /* as in the reference MS7210 setup (ms7210-init) */
-+   pixelclk-active = <0>;  /* data driven on the falling edge, sampled on the rising edge */
-+  };
-+ };
-+ /* HDMI control bus: ball V6 gpmc_csn0 = gpio1_29 (SDA), ball V7 gpmc_ad1 = gpio1_1 (SCL);
-+  * 4.7 kohm pull-ups to GPIO_IO on the board. */
-+ hdmi_i2c: i2c-hdmi {
-+  compatible = "i2c-gpio";
-+  pinctrl-names = "default"; pinctrl-0 = <&hdmi_ctrl_pins>;
-+  sda-gpios = <&gpio1 29 (GPIO_ACTIVE_HIGH | GPIO_OPEN_DRAIN)>;
-+  scl-gpios = <&gpio1 1 (GPIO_ACTIVE_HIGH | GPIO_OPEN_DRAIN)>;
-+  i2c-gpio,delay-us = <5>;  /* about 100 kHz */
-+  #address-cells = <1>; #size-cells = <0>;
 + };
 +};
 +&am33xx_pinmux {
@@ -111,33 +84,6 @@ Subject: [PATCH] AM3354 CM4: explicit PMIC, DDR, SD, UART and USB device support
 +  AM33XX_PADCONF(AM335X_PIN_MMC0_CLK, PIN_INPUT_PULLUP, MUX_MODE0)
 +  AM33XX_PADCONF(AM335X_PIN_MMC0_CMD, PIN_INPUT_PULLUP, MUX_MODE0)
 +  AM33XX_PADCONF(AM335X_PIN_MII1_TXD3, PIN_OUTPUT_PULLUP, MUX_MODE7)
-+ >; };
-+ lcdc_pins: pinmux-lcdc { pinctrl-single,pins = <
-+  AM33XX_PADCONF(AM335X_PIN_LCD_DATA0, PIN_OUTPUT, MUX_MODE0)
-+  AM33XX_PADCONF(AM335X_PIN_LCD_DATA1, PIN_OUTPUT, MUX_MODE0)
-+  AM33XX_PADCONF(AM335X_PIN_LCD_DATA2, PIN_OUTPUT, MUX_MODE0)
-+  AM33XX_PADCONF(AM335X_PIN_LCD_DATA3, PIN_OUTPUT, MUX_MODE0)
-+  AM33XX_PADCONF(AM335X_PIN_LCD_DATA4, PIN_OUTPUT, MUX_MODE0)
-+  AM33XX_PADCONF(AM335X_PIN_LCD_DATA5, PIN_OUTPUT, MUX_MODE0)
-+  AM33XX_PADCONF(AM335X_PIN_LCD_DATA6, PIN_OUTPUT, MUX_MODE0)
-+  AM33XX_PADCONF(AM335X_PIN_LCD_DATA7, PIN_OUTPUT, MUX_MODE0)
-+  AM33XX_PADCONF(AM335X_PIN_LCD_DATA8, PIN_OUTPUT, MUX_MODE0)
-+  AM33XX_PADCONF(AM335X_PIN_LCD_DATA9, PIN_OUTPUT, MUX_MODE0)
-+  AM33XX_PADCONF(AM335X_PIN_LCD_DATA10, PIN_OUTPUT, MUX_MODE0)
-+  AM33XX_PADCONF(AM335X_PIN_LCD_DATA11, PIN_OUTPUT, MUX_MODE0)
-+  AM33XX_PADCONF(AM335X_PIN_LCD_DATA12, PIN_OUTPUT, MUX_MODE0)
-+  AM33XX_PADCONF(AM335X_PIN_LCD_DATA13, PIN_OUTPUT, MUX_MODE0)
-+  AM33XX_PADCONF(AM335X_PIN_LCD_DATA14, PIN_OUTPUT, MUX_MODE0)
-+  AM33XX_PADCONF(AM335X_PIN_LCD_DATA15, PIN_OUTPUT, MUX_MODE0)
-+  AM33XX_PADCONF(AM335X_PIN_LCD_VSYNC, PIN_OUTPUT_PULLDOWN, MUX_MODE0)
-+  AM33XX_PADCONF(AM335X_PIN_LCD_HSYNC, PIN_OUTPUT_PULLDOWN, MUX_MODE0)
-+  AM33XX_PADCONF(AM335X_PIN_LCD_PCLK, PIN_OUTPUT_PULLDOWN, MUX_MODE0)
-+  AM33XX_PADCONF(AM335X_PIN_LCD_AC_BIAS_EN, PIN_OUTPUT_PULLDOWN, MUX_MODE0)
-+ >; };
-+ hdmi_ctrl_pins: pinmux-hdmi-ctrl { pinctrl-single,pins = <
-+  AM33XX_PADCONF(AM335X_PIN_GPMC_CSN0, PIN_INPUT, MUX_MODE7)  /* V6 gpio1_29 HDMI_I2C_SDA */
-+  AM33XX_PADCONF(AM335X_PIN_GPMC_AD1, PIN_INPUT, MUX_MODE7)   /* V7 gpio1_1 HDMI_I2C_SCL */
-+  AM33XX_PADCONF(AM335X_PIN_GPMC_AD5, PIN_OUTPUT_PULLDOWN, MUX_MODE7)  /* V8 gpio1_5 HDMI_RST_N */
 + >; };
 +};
 +&uart0 { status = "okay"; pinctrl-names = "default"; pinctrl-0 = <&uart0_pins>; };
@@ -169,18 +115,7 @@ Subject: [PATCH] AM3354 CM4: explicit PMIC, DDR, SD, UART and USB device support
 +&usb1 { status = "disabled"; };
 +&cppi41dma { status = "okay"; };
 +&mac { status = "disabled"; };
-+&lcdc { status = "okay"; pinctrl-names = "default"; pinctrl-0 = <&lcdc_pins>;
-+ blue-and-red-wiring = "straight";  /* RGB565 on LCD_DATA[15:0]; fbdev uses 16 bpp */
-+ port { lcdc_ep: endpoint { remote-endpoint = <&hdmi_tx_ep>; }; };
-+};
-+/* HDMI_RST_N (ball V8, gpio1_5) has a 10 kohm pull-down: the MS7210 stays in reset until
-+ * user space releases it, e.g. gpioset -c gpiochip1 HDMI_RST_N=1. */
-+&gpio1 { gpio-line-names =
-+ "", "HDMI_I2C_SCL", "", "", "", "HDMI_RST_N", "", "",
-+ "", "", "", "", "", "", "", "",
-+ "", "", "", "", "", "", "", "",
-+ "", "", "", "", "", "HDMI_I2C_SDA", "", "";
-+};
++&lcdc { status = "disabled"; };
 +&tscadc { status = "disabled"; };
 --- /dev/null
 +++ b/arch/arm/dts/am3354-cm4-u-boot.dtsi

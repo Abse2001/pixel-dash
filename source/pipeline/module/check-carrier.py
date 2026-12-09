@@ -79,5 +79,20 @@ wrong=[]
 for pin,net in receptacle['carrierNets'].items():
  if net=='GND' and roles[pin]!='GND' or net.lower() in ('/+5v','+5v') and roles[pin]!='VIN_5V':wrong.append(pin)
 check(not wrong,'official carrier GND and 5 V pins have the correct module roles: '+str(wrong))
+# Raspberry Pi CM4 form factor: the module is exactly 55 x 40 mm. Nothing may extend past it
+# (a protruding tab would sit over carrier parts). Outline, copper and part centres must lie inside.
+board=[q for q in cj if q['type']=='pcb_board'][0]
+outline=board.get('outline') or []
+xs=[v['x'] for v in outline] or [board['center']['x']-board['width']/2,board['center']['x']+board['width']/2]
+ys=[v['y'] for v in outline] or [board['center']['y']-board['height']/2,board['center']['y']+board['height']/2]
+check(abs(board['width']-55)<1e-6 and abs(board['height']-40)<1e-6 and abs(min(xs)+27.5)<1e-6 and abs(max(xs)-27.5)<1e-6 and abs(min(ys)+20)<1e-6 and abs(max(ys)-20)<1e-6,
+ f'board outline is the 55 x 40 mm CM4 shape (found {max(xs)-min(xs):.3f} x {max(ys)-min(ys):.3f} mm)')
+pts=[]
+for q in cj:
+ if q['type'] in ('pcb_smtpad','pcb_via','pcb_plated_hole','pcb_hole','pcb_component'):pts.append((q.get('x',q.get('center',{}).get('x')),q.get('y',q.get('center',{}).get('y')),q['type']))
+ elif q['type']=='pcb_trace':pts+=[(r['x'],r['y'],'pcb_trace') for r in q['route']]
+ elif q['type']=='pcb_copper_pour':pts+=[(v['x'],v['y'],'pcb_copper_pour') for v in q['brep_shape']['outer_ring']['vertices']]
+outside=[(round(x,3),round(y,3),t) for x,y,t in pts if x is not None and (abs(x)>27.5+1e-6 or abs(y)>20+1e-6)]
+check(not outside,f'every pad, via, hole, trace, pour and part lies inside the CM4 outline: {len(outside)} outside'+(f', e.g. {outside[:3]}' if outside else ''))
 print('Hardware startup, shutdown, thermal and signal-integrity qualification still require an assembled prototype.')
 raise SystemExit(bool(fail))

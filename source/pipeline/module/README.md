@@ -1,9 +1,10 @@
 # AM3354 module for the official CM4 IO Board
 
-> **HDMI branch:** this branch adds an MS7210 HDMI transmitter. See
-> [`hdmi/README.md`](hdmi/README.md); its fabrication files are in `fab/` itself.
-> The `fab/gpio-3v3` and `fab/gpio-1v8` folders and the release text below describe
-> the earlier board without HDMI.
+> **HDMI branch.** The first HDMI attempt (`hdmi/`) placed the MS7210 on a tab outside
+> the CM4 outline. It is **rejected and withdrawn**: the module must stay inside
+> 55 x 40 mm. The repository root, `fab/` and the Linux image are the CM4-shaped
+> release below, without HDMI. `check-carrier.py` now fails any board that is not
+> exactly 55 x 40 mm or has copper or parts outside it.
 
 Local 1.0 mm, six-layer revision of `Abse2001/pixel-dash`, branch
 `am3354-cm4-drop-in`. The compatibility baseline is commit

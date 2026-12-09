@@ -5,12 +5,14 @@ AM3354 LCD controller (16-bit RGB565 parallel on LCD_DATA[15:0], PCLK on ball V5
 MS7210 HDMI transmitter (JLCPCB/LCSC C2914249) on a tab south of J2. The MS7210
 drives the CM4 HDMI0 pins on J2, so the carrier's HDMI connector works unchanged.
 
-**Status: routed to spec; every check, simulation and the HDMI release gate pass.
-No board has been made or powered.** The HDMI release package is `fab-hdmi/` at
-the repository root: two complete assembly folders (`gpio-3v3`, `gpio-1v8`), each
-with its audited Gerber ZIP, BOM, CPL and CAM audit, plus `verification/`. The
-root `fab/` folder is the old pre-HDMI release. `module/fab/` holds the plain
-GPIO 3.3 V export of this board.
+**Status: REJECTED. Do not order or publish this layout.** The tab extends the
+board to 55 x 50.4 mm, 10.4 mm past the CM4 outline, where it would sit over carrier
+parts. The module must stay inside 55 x 40 mm. The `fab-hdmi/` package, the HDMI
+root layout and the HDMI Linux changes were withdrawn; tscircuit 0.9.0 (the tab
+layout) is superseded by 0.9.1 (the CM4-shaped board). This directory is kept as
+the record of the attempt: the circuit, control wiring, MS7210 register
+sequence (`ms7210-init`, in git history) and checks can be reused by a layout
+that fits inside the outline.
 
 The HDMI release gate is `check-order-readiness-hdmi.py`. It requires the same
 evidence as the pre-HDMI gate `check-order-readiness.py`, with three substitutions:
