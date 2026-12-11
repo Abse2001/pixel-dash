@@ -12,6 +12,8 @@ The strongest local routing checkpoint is experimental commit `7f989cb` on `hdmi
 
 ## Routing checkpoints and verification history
 
+- The pending SCL trial adds a 0.47 mm long, 0.12 mm wide top-layer GPIO_IO bridge across the measured copper gap near `(-2.16, -12.5)` and diverts SYSBOOT6 around it. The copper model reports 11 split nets with zero spacing violations. SYSBOOT6 has its processor and pull-down connected, with the transmitter pad still open. Acceptance requires exact rendered connectivity showing that the bridge restores the detached GPIO_IO group and preserves all other connections.
+
 - Preferred routing base is experimental commit `03b1b73`, with the widened TMDS trunks, alternate 3.3 V rail and transmitter GPIO_IO pin join. It passes the native physical checks and has 21 open nets and zero shorts. The LCD_PCLK-connected trial `6b7d06c` has 22 open nets and retains the TX1 return compromise recorded below.
 - The local `hdmi-55x40-rotated-experiment` branch at `d197680` contains the rotated transmitter, relocated bypass capacitors and raw routing checkpoint `source/pipeline/module/hdmi/wip/rotated-decoupling-reset-candidate.json`. The published root layout is the pre-HDMI routing base.
 - HDMI reset moved to AM3354 ball L15 (GPIO2_20). The reconnected checkpoint passed the measured DDR and protected-copper freeze at 0.518 mm trace, 0.316 mm via and 0.211 mm bypass-land clearance. It has zero spacing violations and 30 split nets in the fast copper model, including power, DDC and SYSBOOT.
