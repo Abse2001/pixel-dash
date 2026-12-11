@@ -4,15 +4,15 @@ Branch `am3354-cm4-hdmi-55x40`. **Manufacturing hold.** The rotated candidate pa
 
 ## Current native-verified checkpoint
 
-The strongest local routing checkpoint is experimental commit `7f989cb` on `hdmi-55x40-rotated-experiment`. Its copper and placement record are in `source/pipeline/module/hdmi/wip/ms7210-180-12-open-vin-pullup-complete-trial.json` and the matching `.placement.json`. It passes native physical checks, the measured DDR and protected-copper freeze, the DDR via-hole diagnostic, and all 118 exact courtyard reviews. Its measured TMDS reference projections match the preceding verified geometry.
+The strongest local routing checkpoint is experimental commit `abed75e` on `hdmi-55x40-rotated-experiment`. Its copper and placement record are in `source/pipeline/module/hdmi/wip/ms7210-180-11-open-scl-sysboot6-gpio-priority-narrow-trial.json` and the matching `.placement.json`. It passes native physical checks, the measured DDR and protected-copper freeze, the DDR via-hole diagnostic, and all 118 exact courtyard reviews. Its measured TMDS reference projections match the preceding verified geometry.
 
-- **Connectivity** · 175 of 187 nets connected and zero shorts. The open nets are GPIO_IO, HDMI0_SCL, HDMI_I2C_SDA, HDMI_RST_N, SYSBOOT0/3/6/7/10/12/13 and VDD_3V3.
+- **Connectivity** · 176 of 187 nets connected and zero shorts. The open nets are GPIO_IO, HDMI_I2C_SDA, HDMI_RST_N, SYSBOOT0/3/6/7/10/12/13 and VDD_3V3.
 - **Power** · GPIO_IO has three pieces. The transmitter 1.2 V rail and ground are connected. The 3.3 V rail has four pieces and the 5 V rail is fully connected.
 - **Release** · Complete all open connections, confirm exact topology, rerun full power and signal-integrity checks on the intended 1.0 mm six-layer stackup, and complete the fabrication and assembly review. The experimental artwork remains under the manufacturing hold.
 
 ## Routing checkpoints and verification history
 
-- The pending SCL trial adds a 0.47 mm long, 0.12 mm wide top-layer GPIO_IO bridge across the measured copper gap near `(-2.16, -12.5)` and diverts SYSBOOT6 around it. The copper model reports 11 split nets with zero spacing violations. SYSBOOT6 has its processor and pull-down connected, with the transmitter pad still open. Acceptance requires exact rendered connectivity showing that the bridge restores the detached GPIO_IO group and preserves all other connections.
+- Experimental commit `abed75e` closes HDMI SCL and restores the detached eight-pad GPIO_IO supply group with a 0.47 mm long, 0.12 mm wide top-layer bridge. Exact rendered connectivity confirms GPIO_IO has its original 50-pad group and two isolated bypass pads. The SYSBOOT6 detour connects processor U1.T3 to its pull-down, with transmitter U_HDMI.pin48 still open. The prior native checkpoint `7f989cb` connects the SYSBOOT6 pull-down and transmitter pad, with U1.T3 open. A direct search could not reach the remaining pad from `abed75e`. The guarded repair now tries relocating local copper. The native checks pass the minimum copper and drill spacing, the measured freeze, and the 118 courtyard reviews. Measured TMDS projections are unchanged.
 
 - Preferred routing base is experimental commit `03b1b73`, with the widened TMDS trunks, alternate 3.3 V rail and transmitter GPIO_IO pin join. It passes the native physical checks and has 21 open nets and zero shorts. The LCD_PCLK-connected trial `6b7d06c` has 22 open nets and retains the TX1 return compromise recorded below.
 - The local `hdmi-55x40-rotated-experiment` branch at `d197680` contains the rotated transmitter, relocated bypass capacitors and raw routing checkpoint `source/pipeline/module/hdmi/wip/rotated-decoupling-reset-candidate.json`. The published root layout is the pre-HDMI routing base.
