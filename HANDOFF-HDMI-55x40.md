@@ -294,3 +294,5 @@ Neither of the direct processor-to-resistor searches for SYSBOOT7 and SYSBOOT11 
 The no-removal batch joined the SYSBOOT11 transmitter pad to its pull-down. The copper model reports 14 open nets and zero spacing violations, and SYSBOOT11 drops from three groups to two. Its processor endpoint remains open. The batch excluded a separate attempt that would split VDDS_DDR. The partial route is checkpointed in experimental commit `e4d1291` with native and reference checks running.
 
 The five-net no-removal batch finished with SYSBOOT11 as its only partial improvement. The new route keeps the measured TMDS reference projections unchanged. A fresh fine-grid trial starts from U1.U4 and targets the newly connected SYSBOOT11 copper instead of the isolated original resistor pad. Native verification of the partial route remains in progress.
+
+A fresh 8.159 mm inner4 route connects U1.U4 to the SYSBOOT11 transmitter and pull-down group without adding a via. The full copper model reports 13 open nets and zero spacing violations. No new power or ground split is reported. The trial is checkpointed in experimental commit `43f9772` and running through native verification.
