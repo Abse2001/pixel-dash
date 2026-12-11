@@ -1,0 +1,118 @@
+Command: DDR_STACKUP=JLC06101H-3313 OPENBLAS_NUM_THREADS=1 python3 ddr_si3.py
+layer impedance (0.102 mm trace) and velocity:
+  outer microstrip, prepreg 3313:  63.3 ohm, 5.857 ps/mm
+  layer-4 stripline, JLC06101H-3313 middle prepreg (core 0.25 mm below, 0.2028 mm above):  65.9 ohm, 6.938 ps/mm
+
+flight time ball to ball (ps): each layer at its own velocity, vias by their barrel and capacitance; spread inside the class and the largest distance from its clock / strobe
+  ADDR/CTRL + CK  3313/JLC06101H-3313:  245.5 (DDR_A14) ..  315.1 (DDR_A13), spread  69.6 ps, worst to its clock/strobe  47.5 ps
+  byte 0          3313/JLC06101H-3313:  171.8 (DDR_DQM0) ..  191.3 (DDR_DQS0), spread  19.5 ps, worst to its clock/strobe  18.9 ps
+  byte 1          3313/JLC06101H-3313:  104.6 (DDR_DQS1) ..  145.9 (DDR_D13), spread  41.3 ps, worst to its clock/strobe  41.3 ps
+
+ADDR/CTRL, DDR3-800 (2.5 ns per bit), PRBS7 victim between two aggressors, 100 bits, rise 250 ps. Levels at the memory ball, bit window from the clock's arrival.
+
+DDR_A11: top 8.14 + layer 4 33.78 + bottom 0.00 mm, 2 vias; neighbour gap 0.1 mm for 7.2 mm, 0.2 for 4.8, 0.3 for 14.0, wider for 16.0
+  prepreg/inner  Rs | AC135 reached after (<= 2100 ps) | holds high >= (0.765) | holds low <= (0.585) | over / under (<= 0.4 V) | worst of 6 cases (2 die loads x 3 aggressor patterns)
+  3313/JLC06101H-3313   34 |   401 ps | 0.810 V | 0.540 V | 0.425 / 0.425 V | FAIL
+  3313/JLC06101H-3313   40 |   413 ps | 0.810 V | 0.540 V | 0.321 / 0.321 V | OK
+  3313/JLC06101H-3313   48 |   430 ps | 0.810 V | 0.540 V | 0.203 / 0.203 V | OK
+  3313/JLC06101H-3313   60 |   461 ps | 0.810 V | 0.540 V | 0.114 / 0.116 V | OK
+
+DDR_A4: top 3.53 + layer 4 0.00 + bottom 38.39 mm, 2 vias; neighbour gap 0.1 mm for 1.2 mm, 0.2 for 18.8, 0.3 for 9.6, wider for 12.4
+  prepreg/inner  Rs | AC135 reached after (<= 2100 ps) | holds high >= (0.765) | holds low <= (0.585) | over / under (<= 0.4 V) | worst of 6 cases (2 die loads x 3 aggressor patterns)
+  3313/JLC06101H-3313   34 |   372 ps | 0.810 V | 0.540 V | 0.377 / 0.377 V | OK
+  3313/JLC06101H-3313   40 |   386 ps | 0.810 V | 0.540 V | 0.274 / 0.274 V | OK
+  3313/JLC06101H-3313   48 |   405 ps | 0.810 V | 0.540 V | 0.158 / 0.158 V | OK
+  3313/JLC06101H-3313   60 |   434 ps | 0.810 V | 0.540 V | 0.111 / 0.111 V | OK
+
+DDR_A13: top 0.00 + layer 4 41.93 + bottom 0.00 mm, 2 vias; neighbour gap 0.1 mm for 0.4 mm, 0.2 for 2.0, 0.3 for 14.4, wider for 25.2
+  prepreg/inner  Rs | AC135 reached after (<= 2100 ps) | holds high >= (0.765) | holds low <= (0.585) | over / under (<= 0.4 V) | worst of 6 cases (2 die loads x 3 aggressor patterns)
+  3313/JLC06101H-3313   34 |   410 ps | 0.810 V | 0.540 V | 0.410 / 0.410 V | FAIL
+  3313/JLC06101H-3313   40 |   423 ps | 0.810 V | 0.540 V | 0.305 / 0.305 V | OK
+  3313/JLC06101H-3313   48 |   442 ps | 0.810 V | 0.540 V | 0.188 / 0.188 V | OK
+  3313/JLC06101H-3313   60 |   472 ps | 0.810 V | 0.540 V | 0.061 / 0.061 V | OK
+
+DDR_A6: top 24.71 + layer 4 17.22 + bottom 0.00 mm, 2 vias; neighbour gap 0.1 mm for 1.2 mm, 0.2 for 15.2, 0.3 for 3.6, wider for 22.0
+  prepreg/inner  Rs | AC135 reached after (<= 2100 ps) | holds high >= (0.765) | holds low <= (0.585) | over / under (<= 0.4 V) | worst of 6 cases (2 die loads x 3 aggressor patterns)
+  3313/JLC06101H-3313   34 |   383 ps | 0.810 V | 0.540 V | 0.371 / 0.371 V | OK
+  3313/JLC06101H-3313   40 |   399 ps | 0.810 V | 0.540 V | 0.267 / 0.267 V | OK
+  3313/JLC06101H-3313   48 |   419 ps | 0.810 V | 0.540 V | 0.151 / 0.151 V | OK
+  3313/JLC06101H-3313   60 |   449 ps | 0.810 V | 0.540 V | 0.096 / 0.097 V | OK
+
+DDR_BA1: top 11.36 + layer 4 0.00 + bottom 30.56 mm, 2 vias; neighbour gap 0.1 mm for 0.4 mm, 0.2 for 20.0, 0.3 for 6.0, wider for 15.6
+  prepreg/inner  Rs | AC135 reached after (<= 2100 ps) | holds high >= (0.765) | holds low <= (0.585) | over / under (<= 0.4 V) | worst of 6 cases (2 die loads x 3 aggressor patterns)
+  3313/JLC06101H-3313   34 |   370 ps | 0.810 V | 0.540 V | 0.371 / 0.372 V | OK
+  3313/JLC06101H-3313   40 |   384 ps | 0.810 V | 0.540 V | 0.271 / 0.272 V | OK
+  3313/JLC06101H-3313   48 |   401 ps | 0.810 V | 0.540 V | 0.155 / 0.155 V | OK
+  3313/JLC06101H-3313   60 |   426 ps | 0.810 V | 0.540 V | 0.104 / 0.100 V | OK
+
+processor ADDR/CTRL output impedance settings that pass every simulated net and case, per build:
+  outer 3313, JLC06101H-3313 middle prepreg: 40 ohm, 48 ohm, 60 ohm
+
+CK / CKn pair as routed (top 41.93 mm, layer 4 0.00 mm, 0 vias), 400 MHz, complementary drive; differential level at the memory ball (DDR3L VIHdiff(AC) >= 0.27 V)
+  outer 3313 Rs 34: differential peak 1.729 / -1.729 V, +-0.27 V reached after 205 ps of each 1250 ps half period, single-ended over/under 0.189/0.189 V OK
+  outer 3313 Rs 40: differential peak 1.534 / -1.534 V, +-0.27 V reached after 219 ps of each 1250 ps half period, single-ended over/under 0.092/0.092 V OK
+  outer 3313 Rs 48: differential peak 1.355 / -1.355 V, +-0.27 V reached after 240 ps of each 1250 ps half period, single-ended over/under 0.003/0.003 V OK
+
+byte 0 DDR_D4: top 3.92 + layer 4 20.35 + bottom 0.00 mm, 2 vias; DDR3-800 data, 120 bits
+  write: drive  ODT | AC160 reached after (<= 1000 ps) | holds high | holds low | over / under | worst of 1 builds x 2 aggressor patterns
+  write   34    60 |   188 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   34   120 |   200 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   34   off |   211 ps | 0.835 V | 0.515 V | 0.382 / 0.386 V | OK
+  write   40    60 |   201 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   40   120 |   210 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   40   off |   223 ps | 0.835 V | 0.515 V | 0.282 / 0.282 V | OK
+  write   48    60 |   215 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   48   120 |   222 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   48   off |   236 ps | 0.835 V | 0.515 V | 0.163 / 0.160 V | OK
+  read: drive  ODT | AC160 reached after (<= 1000 ps) | holds high | holds low | over / under | worst of 1 builds x 2 aggressor patterns
+  read    34   off |   259 ps | 0.835 V | 0.515 V | 0.331 / 0.337 V | OK
+  read    40   off |   271 ps | 0.835 V | 0.515 V | 0.238 / 0.240 V | OK
+
+byte 0 DDR_D3: top 3.22 + layer 4 21.04 + bottom 0.00 mm, 2 vias; DDR3-800 data, 120 bits
+  write: drive  ODT | AC160 reached after (<= 1000 ps) | holds high | holds low | over / under | worst of 1 builds x 2 aggressor patterns
+  write   34    60 |   174 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   34   120 |   197 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   34   off |   212 ps | 0.835 V | 0.515 V | 0.372 / 0.375 V | OK
+  write   40    60 |   196 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   40   120 |   209 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   40   off |   224 ps | 0.835 V | 0.515 V | 0.275 / 0.275 V | OK
+  write   48    60 |   213 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   48   120 |   221 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   48   off |   237 ps | 0.835 V | 0.515 V | 0.159 / 0.156 V | OK
+  read: drive  ODT | AC160 reached after (<= 1000 ps) | holds high | holds low | over / under | worst of 1 builds x 2 aggressor patterns
+  read    34   off |   259 ps | 0.835 V | 0.515 V | 0.316 / 0.320 V | OK
+  read    40   off |   271 ps | 0.835 V | 0.515 V | 0.222 / 0.224 V | OK
+
+byte 1 DDR_D11: top 3.15 + layer 4 0.00 + bottom 14.84 mm, 2 vias; DDR3-800 data, 120 bits
+  write: drive  ODT | AC160 reached after (<= 1000 ps) | holds high | holds low | over / under | worst of 1 builds x 2 aggressor patterns
+  write   34    60 |   204 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   34   120 |   218 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   34   off |   231 ps | 0.835 V | 0.515 V | 0.253 / 0.251 V | OK
+  write   40    60 |   212 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   40   120 |   228 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   40   off |   243 ps | 0.835 V | 0.515 V | 0.158 / 0.156 V | OK
+  write   48    60 |   225 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   48   120 |   242 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   48   off |   259 ps | 0.835 V | 0.515 V | 0.092 / 0.090 V | OK
+  read: drive  ODT | AC160 reached after (<= 1000 ps) | holds high | holds low | over / under | worst of 1 builds x 2 aggressor patterns
+  read    34   off |   279 ps | 0.835 V | 0.515 V | 0.238 / 0.237 V | OK
+  read    40   off |   291 ps | 0.835 V | 0.515 V | 0.141 / 0.139 V | OK
+
+byte 1 DDR_D13: top 2.10 + layer 4 15.77 + bottom 0.00 mm, 2 vias; DDR3-800 data, 120 bits
+  write: drive  ODT | AC160 reached after (<= 1000 ps) | holds high | holds low | over / under | worst of 1 builds x 2 aggressor patterns
+  write   34    60 |   226 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   34   120 |   241 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   34   off |   250 ps | 0.835 V | 0.515 V | 0.307 / 0.303 V | OK
+  write   40    60 |   242 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   40   120 |   251 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   40   off |   261 ps | 0.835 V | 0.515 V | 0.201 / 0.197 V | OK
+  write   48    60 |   254 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   48   120 |   261 ps | 0.835 V | 0.515 V | 0.000 / 0.000 V | OK
+  write   48   off |   274 ps | 0.835 V | 0.515 V | 0.081 / 0.078 V | OK
+  read: drive  ODT | AC160 reached after (<= 1000 ps) | holds high | holds low | over / under | worst of 1 builds x 2 aggressor patterns
+  read    34   off |   297 ps | 0.835 V | 0.515 V | 0.270 / 0.274 V | OK
+  read    40   off |   307 ps | 0.835 V | 0.515 V | 0.173 / 0.175 V | OK
+
+data settings that pass every simulated net and build: write 34 ohm / ODT 60, 34 ohm / ODT 120, 34 ohm / ODT off, 40 ohm / ODT 60, 40 ohm / ODT 120, 40 ohm / ODT off, 48 ohm / ODT 60, 48 ohm / ODT 120, 48 ohm / ODT off; read memory 34 ohm, memory 40 ohm
+
+RESULT: PASS - drive settings that pass on every build: 40 ohm, 48 ohm, 60 ohm; worst flight-time skew to clock/strobe: ADDR/CTRL + CK 47.5 ps, byte 0 18.9 ps, byte 1 41.3 ps

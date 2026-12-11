@@ -77,3 +77,8 @@ cross-section are 0.035 mm outer and 0.0152 mm inner. [JLCPCB impedance calculat
 
 Run the DDR model with this cross-section using `DDR_STACKUP=JLC06101H-3313 python3 ddr_si3.py`.
 The model uses a layer-4 depth of 0.6077 mm and a layer-6 depth of 0.9974 mm from the L1 copper centre.
+
+The named-preset DDR3-800 run passes the simulated address and control, clock, and data cases at the
+drive settings reported in the run. Worst estimated skew to the relevant clock or strobe is 47.5 ps for
+address and control, 18.9 ps for byte 0, and 41.3 ps for byte 1. Hardware bring-up still requires DDR
+calibration. [Simulation output](jlc06101h-3313-ddr-results.txt)
