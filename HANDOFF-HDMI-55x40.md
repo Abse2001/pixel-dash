@@ -2,7 +2,15 @@
 
 Branch `am3354-cm4-hdmi-55x40`. **Manufacturing hold.** The rotated candidate passes the measured freeze. Routing connectivity and TMDS signal integrity still block release.
 
-## Current candidate
+## Current native-verified checkpoint
+
+The strongest local routing checkpoint is experimental commit `3b82ade` on `hdmi-55x40-rotated-experiment`. Its copper and placement record are in `source/pipeline/module/hdmi/wip/ms7210-180-14-open-sysboot2-gpio-branch-trial.json` and the matching `.placement.json`. It passes native physical checks, the measured DDR and protected-copper freeze, the DDR via-hole diagnostic, and all 118 exact courtyard reviews. Its measured TMDS reference projections match the preceding verified geometry.
+
+- **Connectivity** · 173 of 187 nets connected and zero shorts. The open nets are GPIO_IO, HDMI0_SCL, HDMI_I2C_SDA, HDMI_RST_N, SYSBOOT0/3/6/7/10/11/12/13, VDD_3V3 and VIN_5V.
+- **Power** · GPIO_IO has three pieces. The transmitter 1.2 V rail and ground are connected. The 3.3 V rail has four pieces and the 5 V rail still lacks the connector SDA pull-up feed.
+- **Release** · Complete all open connections, confirm exact topology, rerun full power and signal-integrity checks on the intended 1.0 mm six-layer stackup, and complete the fabrication and assembly review. The experimental artwork remains under the manufacturing hold.
+
+## Routing checkpoints and verification history
 
 - Preferred routing base is experimental commit `03b1b73`, with the widened TMDS trunks, alternate 3.3 V rail and transmitter GPIO_IO pin join. It passes the native physical checks and has 21 open nets and zero shorts. The LCD_PCLK-connected trial `6b7d06c` has 22 open nets and retains the TX1 return compromise recorded below.
 - The local `hdmi-55x40-rotated-experiment` branch at `d197680` contains the rotated transmitter, relocated bypass capacitors and raw routing checkpoint `source/pipeline/module/hdmi/wip/rotated-decoupling-reset-candidate.json`. The published root layout is the pre-HDMI routing base.
