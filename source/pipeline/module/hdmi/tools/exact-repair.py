@@ -39,6 +39,10 @@ drill_keepout = unary_union([
     .buffer(w["radius"] / math.cos(math.pi / 16) + 0.276, 32)
     for w in windows
 ])
+# Match the mounting-hole copper clearance and via drill separation in check.ts.
+mounting_via_keepout = unary_union([
+    Point(x, y).buffer(radius + 0.651, 32) for x, y, radius in D["holes"]
+])
 POWER=("GND","VDD","VIN","CM4_1V8","CM4_3V3","PMIC","GPIO_IO","HDMI_1V2","VDDS")
 isddr=lambda o: o.get("ddr") or o["net"].startswith("DDR_")
 new=new_copper(cu,D)
@@ -138,8 +142,10 @@ def join1(net,src,others,W,PAD):
     blk=mask([g.buffer(tneed(o)+W/2,16) for o,g in oth if LAY[L] in o["layers"]])
     inside=mask([o["geom"].buffer(-W/2-0.005) for o in own if LAY[L] in o["layers"] and o["kind"]!="via"])
     B[L]=(blk&~inside)|mask([g.buffer(0.132 + W/2, 16) for g in protected[LAY[L]]])
+  via_spacing = [o["geom"].buffer(0.251, 16) for o in near if o["kind"] == "via"]
   VB=mask([g.buffer(vneed(o)+0.15,16) for o,g in oth]
-          + [g.buffer(0.282, 16) for pours in protected.values() for g in pours] + [drill_keepout])
+          + [g.buffer(0.282, 16) for pours in protected.values() for g in pours]
+          + via_spacing + [drill_keepout, mounting_via_keepout])
   S={L:mask([o["geom"].buffer(-0.02) for o in src if LAY[L] in o["layers"]])&~B[L] for L in USE}
   G={L:mask([o["geom"].buffer(-0.02) for c in others for o in c if LAY[L] in o["layers"]]) for L in USE}
   if not any(G[L].any() for L in USE): return "nogoal"

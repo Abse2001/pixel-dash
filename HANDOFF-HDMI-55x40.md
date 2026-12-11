@@ -12,6 +12,13 @@ Branch `am3354-cm4-hdmi-55x40`. **Manufacturing hold.** The copper precheck pass
 - The diagnostic render has 117 courtyard markers. With the Hirose connector envelope and the Nexperia SOD882 maximum package dimensions, three actual envelope overlaps remain: J2 with C_HDMI_P18, C_HDMI_P19 and R_HDMI_REXT. The ESD diode height check passes at 0.50 mm maximum package height plus the existing 0.10 mm allowance. See the JLCPCB C85402 datasheet, Figure 10.
 - The HDMI BSP is restored from `8a53d52`. Shell syntax and the MS7210 dry run passed, including all 50 register writes. Compiled BSP verification is pending. The replay script retains the 16.2 kΩ and 3.6 kΩ feedback divider from `7ea274c`.
 
+## Rotated placement experiment
+
+- Local branch `hdmi-55x40-rotated-experiment`, commit `d208135`, contains the placement and fanout prototype. Its MS7210 is at `(-16.55, -13.8)`, rotated 90°. It gives the southwest mounting screw clearance by moving the supervisor capacitor C_CM4_PG1 and shifts C_HDMI_P18, C_HDMI_P19 and R_HDMI_REXT west of the J2 body.
+- The placement-only render passed the measured freeze, carrier outline and alignment checks. All 117 courtyard records meet the 0.10 mm geometric body gap, with a minimum gap of 0.1193 mm. Zero rendered pads intersect the 5 mm mounting-screw keepouts. The courtyard count still requires review against the final routed board.
+- The transmitter fanout uses 32 vias and 12 short traces that shift the via away from its pad. The full fixed seed passed the overlap, published spacing, DDR clearance, mounting-hole and drill separation probes. Routing, circuit connectivity, TMDS analysis and electrical verification remain pending for this experiment.
+- The HDMI release gate now checks carrier mechanics, DDR via effects and LCD/TMDS SI. It checks that the copper used for SI matches the board inputs checked by the native build. The repair router also applies the existing mounting-hole and drill spacing rules while choosing vias.
+
 ## Goal and constraints
 
 - Route the MS7210 HDMI transmitter inside the CM4 board shape (55 x 40). Nothing may stick out; the tab layout was

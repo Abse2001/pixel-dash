@@ -4,6 +4,8 @@ from pathlib import Path
 import argparse,csv,hashlib,io,json,subprocess,sys
 from zipfile import ZipFile
 R=Path(__file__).resolve().parent;ROOT=R.parents[2]
+sys.path.insert(0,str(R/'hdmi'))
+from model import b2p
 parser=argparse.ArgumentParser()
 parser.add_argument('--assembly-3v3',type=Path,required=True)
 parser.add_argument('--assembly-1v8',type=Path,required=True)
@@ -33,6 +35,28 @@ try:
  need(result.returncode==0,'Measured DDR rule (SI-proven 0.25 mm plane clearance) passes: '+result.stdout.strip()[-200:])
  result=subprocess.run([sys.executable,str(R/'check-rendered-freeze.py')],capture_output=True,text=True)
  need(result.returncode==0,'Native original physical lands remain frozen')
+ routed=read(R/'hdmi/copper.json')
+ plan=read(R/'plan.json')
+ traces=[]; vias=[]
+ for shape in routed['fixed']+routed['routed']:
+  if shape['kind']=='via':
+   x,y=b2p(shape['x'],shape['y'])
+   vias.append(dict(name=f'V_HDMI_{len(vias)}',x=x,y=y,net=shape['net'],d=.3,hole=.1))
+  else:
+   pts=[dict(zip(('x','y'),b2p(*point))) for point in shape['pts']]
+   traces.append(dict(net=shape['net'],layer=shape['layer'],w=shape['w'],pts=pts))
+ need(bool(traces) and bool(vias) and plan['paths'][-len(traces):]==traces and
+      [via for via in plan['vias'] if via['name'].startswith('V_HDMI_')]==vias,
+      'LCD and TMDS geometry matches the current native board inputs')
+ for script, description in (
+  ('check-carrier.py', 'CM4 outline, alignment and underside clearances pass'),
+  ('si/ddr_antipad.py', 'DDR reference-plane via impact is within limits'),
+  ('si/lcd_si.py', 'LCD and TMDS signal-integrity checks pass'),
+ ):
+  result=subprocess.run([sys.executable,str(R/script)],capture_output=True,text=True)
+  output=(result.stdout+result.stderr).strip().splitlines()
+  detail=' | '.join(line for line in output if 'FAIL' in line or 'verdict' in line)
+  need(result.returncode==0,description+(': '+(detail or ' | '.join(output[-3:])) if result.returncode else ''))
  for gpio in ('3.3','1.8'):
   for carrier in ('3.3','1.8'):
    q=read(R/'dist'/f'rail-drop-{gpio}v-carrier-{carrier}v.json')
