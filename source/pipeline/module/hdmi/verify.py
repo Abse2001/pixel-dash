@@ -58,7 +58,6 @@ for net in sorted(nets):
 print("nets checked:", len(nets))
 for b in bad: print("SPLIT", b)
 # spacing
-tree_objs = [o for o in D["objs"] + lands if o["kind"] != "pour" or not o.get("carve_ok")]
 viol = []
 for L in LAY:
     olds = [o for o in D["objs"] + lands if L in o["layers"]]
@@ -70,9 +69,18 @@ for L in LAY:
             if o["net"] == n["net"]: continue
             d = n["geom"].distance(o["geom"])
             if d < 0.1 - 2e-3: viol.append((round(d, 3), L, n["net"], o["net"], o["kind"], o.get("ref")))
+    new_tree = STRtree([o["geom"] for o in news])
     for i, a in enumerate(news):
-        for b in news[:i]:
-            if a["net"] != b["net"] and a["geom"].distance(b["geom"]) < 0.1 - 2e-3:
-                viol.append((round(a["geom"].distance(b["geom"]), 3), L, a["net"], b["net"], "new", ""))
+        xmin, ymin, xmax, ymax = a["geom"].bounds
+        nearby = box(xmin - 0.1, ymin - 0.1, xmax + 0.1, ymax + 0.1)
+        for k in new_tree.query(nearby):
+            j = int(k)
+            if j >= i or a["net"] == news[j]["net"]:
+                continue
+            b = news[j]
+            d = a["geom"].distance(b["geom"])
+            if d < 0.1 - 2e-3:
+                viol.append((round(d, 3), L, a["net"], b["net"], "new", ""))
 for v in sorted(set(viol))[:30]: print("SPACING", v)
 print("splits", len(bad), "spacing violations", len(set(viol)))
+sys.exit(1 if bad or viol else 0)
