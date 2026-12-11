@@ -58,6 +58,26 @@ loads['CM4_1V8']={'J1.pin88':.3 if carrier_load=='1.8' else 0.,'J1.pin90':.3 if 
 loads['VIN_5V']={'U_LS.pin1':1.25,'C_CM4_3V3_IN.pin1':sum(loads['CM4_3V3'].values())*3.3/(4.75*.85),'C_CM4_1V8_IN.pin1':sum(loads['CM4_1V8'].values())*1.8/(4.75*.85)}
 loads['PMIC_AC']={'U_PMIC.pin10':.625,'U_PMIC.pin12':.625}
 loads['VSYS']={'U_PMIC.pin39':.175,'U_PMIC.pin42':.38,'U_PMIC.pin21':.275,'U_PMIC.pin22':.275,'U_PMIC.pin32':.12,'U_PMIC.pin2':.056}
+
+if any(q['type']=='source_component' and q['name']=='U_HDMI' for q in cj):
+ # MS7210 B/0, table 9.2, maximum domain currents at 1080p60.
+ # The table gives domain totals, apportioned here across the pins on each domain.
+ loads['HDMI_1V2']={f'U_HDMI.pin{pin}':.02086/3 for pin in (8,18,35)}
+ loads['HDMI_1V2'].update({f'U_HDMI.pin{pin}':.04362/2 for pin in (23,28)})
+ sources['HDMI_1V2']='U_HDMI_1V2.pin1'
+ loads['VDD_3V3'].update({
+  'U_HDMI.pin13':.00010, 'U_HDMI.pin19':.00775,
+  # TLV755P ground-current allowance uses the full-load scale of figure 5-17.
+  'U_HDMI_1V2.pin4':sum(loads['HDMI_1V2'].values())+.001,
+  'R_HDMI_CEC_PU.pin2':3.465/(27000*.99),
+ })
+ loads['VIN_5V'].update({f'R_HDMI_{signal}_PU.pin2':5.25/(1800*.99) for signal in ('SCL','SDA')})
+ io_current,io_high=(.00248,3.465) if mode=='3.3' else (.00062,1.89)
+ loads['GPIO_IO'].update({f'U_HDMI.pin{pin}':io_current/2 for pin in (1,34)})
+ loads['GPIO_IO'].update({f'R_HDMI_I2C_{signal}_PU.pin2':io_high/(4700*.99) for signal in ('SCL','SDA')})
+ gpio_total=sum(loads['GPIO_IO'].values())
+ loads['VDD_3V3']['V_R_GPIO_3V3_pin1' if mode=='3.3' else 'V_U_GPIO_1V8_pin6']=gpio_total
+ if mode=='1.8':loads['GPIO_1V8']['V_R_GPIO_1V8_pin1']=gpio_total
 feedback={'VDD_CORE':'U_PMIC.pin29','VDD_MPU':'U_PMIC.pin24','VDDS_DDR':'U_PMIC.pin19','CM4_3V3':'R_CM4_3V3_FB1.pin1','CM4_1V8':'R_CM4_1V8_FB1.pin1'}
 comp={q['source_component_id']:q['name'] for q in cj if q['type']=='source_component'}
 ports={q['source_port_id']:q for q in cj if q['type']=='source_port'}
@@ -178,6 +198,12 @@ for net,ls in loads.items():
   nominal=3.3 if net=='CM4_3V3' else 1.8;connector=[res[net]['loadPointDeltaMv'][tag] for tag in ls if tag.startswith('J1.')];lo_delta=min(connector);hi_delta=max(0.,max(connector))
   res[net].update(lowDcAtConnector=low+lo_delta/1000,highDcAtConnector=high+hi_delta/1000,highNoLoad=high,remainingLowBudgetMv=(low-nominal*.975)*1000+lo_delta,remainingHighBudgetMv=(nominal*1.025-high)*1000-hi_delta)
   if low+lo_delta/1000<nominal*.975 or high+hi_delta/1000>nominal*1.025:fails.append(net)
+ elif net=='HDMI_1V2':
+  # TLV755P section 5.5: combine accuracy and load regulation in a 2% DC estimate.
+  low=1.2*.98-drop/1000;high=1.2*1.02+max(0.,res[net]['maxSinkDeltaMv'])/1000
+  limits=(1.08,1.32)  # MS7210 table 9.2, DVDD12 and AVDD12.
+  res[net].update(lowDc=low,highDc=high,allowed=limits)
+  if low<limits[0] or high>limits[1]:fails.append(net)
  elif net in ('VDD_CORE','VDD_MPU','VDDS_DDR','VDD_1V8','VDD_3V3','PMIC_LDO2','VDDS_RTC','GPIO_1V8'):
   nominal={'VDD_CORE':1.1,'VDD_MPU':1.1,'VDDS_DDR':1.35,'VDD_1V8':1.8,'VDD_3V3':3.3,'PMIC_LDO2':3.3,'VDDS_RTC':1.8,'GPIO_1V8':1.8}[net]
   low=nominal*(.98 if net in feedback or net=='GPIO_1V8' else .96);high=nominal*(1.03 if net in feedback else 1.02 if net=='GPIO_1V8' else 1.04)
@@ -190,7 +216,7 @@ for net,ls in loads.items():
 if 'GPIO_IO' in res and 'rasterDisconnectedLoadCells' not in res['GPIO_IO']:
  upstream='VDD_3V3' if mode=='3.3' else 'GPIO_1V8';tag='V_R_GPIO_3V3_pin1' if mode=='3.3' else 'V_R_GPIO_1V8_pin1'
  if upstream in res and 'lowDc' in res[upstream]:
-  nominal=3.3 if mode=='3.3' else 1.8;low=res[upstream]['lowDc']-.25*.011-res['GPIO_IO']['worstDcDropMv']/1000;high=res[upstream]['highDc']+max(0.,res['GPIO_IO']['maxSinkDeltaMv'])/1000
+  nominal=3.3 if mode=='3.3' else 1.8;low=res[upstream]['lowDc']-sum(loads['GPIO_IO'].values())*.011-res['GPIO_IO']['worstDcDropMv']/1000;high=res[upstream]['highDc']+max(0.,res['GPIO_IO']['maxSinkDeltaMv'])/1000
   limits=(3.135,3.465) if mode=='3.3' else (1.71,1.89);res['GPIO_IO'].update(lowDc=low,highDc=high,allowed=limits,selectorMaxResistanceOhm=.011)
   if low<limits[0] or high>limits[1]:fails.append('GPIO_IO')
 scope=os.environ.get('RAILS')
@@ -202,7 +228,10 @@ if _diagnostic:
 assert hashlib.sha256((R/'dist/module.circuit.json').read_bytes()).hexdigest()==_circuit_sha, 'Circuit changed during DC analysis'
 for _kind,_sha in _native['inputsSha256'].items():
  assert hashlib.sha256((R/(_kind+'.json')).read_bytes()).hexdigest()==_sha, 'Inputs changed during DC analysis'
-out.write_text(json.dumps({'mode':mode,'carrierLoadRail':carrier_load,'scope':scope or 'all','pitchMm':P,'copperTemperatureC':TEMP,'selectorMpn':'PT0402-R-070RL','selectorMaxResistanceOhm':.011,'solverSha256':_solver_sha,'circuitSha256':_circuit_sha,'planSha256':_native['inputsSha256']['plan'],'assumptions':f'{TEMP} C copper, nominal 17.5 um inner/35 um outer, 18 um via plating; DC only; 1.25 A PMIC input stress; 600 mA on one carrier output; approximate layer depths. Regulator feedback references included. Main LDO corners conservatively combine 2% accuracy, 1% line, 1% load; GPIO LDO uses 2%. Excludes connector contact resistance and transient ripple.','rails':res,'dcFailures':fails},indent=2)+'\n')
+assumptions=f'{TEMP} C copper, nominal 17.5 um inner/35 um outer, 18 um via plating; DC only; 1.25 A PMIC input stress; 600 mA on one carrier output; approximate layer depths. Regulator feedback references included. Main LDO corners conservatively combine 2% accuracy, 1% line, 1% load; GPIO LDO uses 2%. Excludes connector contact resistance and transient ripple.'
+if 'HDMI_1V2' in loads:
+ assumptions+=' HDMI includes MS7210 table 9.2 1080p60 maximum domain currents apportioned across the corresponding pins, both DDC and host I2C pull-ups low, and a 1 mA TLV755P ground-current allowance. HDMI 1.2 V regulator accuracy and load regulation use a combined 2% DC estimate.'
+out.write_text(json.dumps({'mode':mode,'carrierLoadRail':carrier_load,'scope':scope or 'all','pitchMm':P,'copperTemperatureC':TEMP,'selectorMpn':'PT0402-R-070RL','selectorMaxResistanceOhm':.011,'solverSha256':_solver_sha,'circuitSha256':_circuit_sha,'planSha256':_native['inputsSha256']['plan'],'assumptions':assumptions,'rails':res,'dcFailures':fails},indent=2)+'\n')
 print('DC failures:',fails,flush=True)
 if _diagnostic:
  _report=json.loads(out.read_text());_report.update(diagnosticOnly=True,pendingProgressSha256=_progress_sha)
