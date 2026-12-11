@@ -140,11 +140,13 @@ def join1(net,src,others,W,PAD):
     gs=[g for g in gs if g is not None and not g.is_empty]
     if not gs: return np.zeros(XX.shape,bool)
     u=unary_union(gs); shapely.prepare(u); return shapely.contains_xy(u,XX,YY)|shapely.intersects_xy(u,XX,YY)
-  near=[o for o in allc+live if o["geom"].intersects(win)]
+  # Rasterize obstacles just outside the window too: their clearance
+  # envelopes can reach the grid even when their copper does not.
+  padded_win = win.buffer(0.7 + W / 2)
+  near=[o for o in allc+live if o["geom"].intersects(padded_win)]
   oth=[(o,obst(o)) for o in near if o["net"]!=net]; oth=[(o,g) for o,g in oth if g is not None]
   own=[o for o in near if o["net"]==net]
   B={}
-  padded_win = win.buffer(0.3)
   protected = {
       layer: [geom for other_net, geom in pours if other_net != net and geom.intersects(padded_win)]
       for layer, pours in protected_pours.items()
