@@ -115,6 +115,7 @@ def simplify(pts):
   out.append(pts[-1]); return out
 added=[]; failed=[]; LAST={}
 def join(net,src,others,W):
+  LAST.pop("hits", None)
   for pad in (PAD,2*PAD,4*PAD):
     r=join1(net,src,others,W,pad)
     if r!="nogoal": return r
@@ -228,7 +229,7 @@ def connect(net,widths=None):
   """join the pieces of net; returns the list of pieces that stayed apart"""
   comps=[list(c) for c in pieces(allc+live,net) if any(o["geom"].intersects(RW) for o in c)]
   if widths is None: widths=tuple(float(w) for w in os.environ["WIDTHS"].split(",")) if os.environ.get("WIDTHS") else (0.2,0.15,0.1) if net.startswith(POWER) else (0.1,)
-  stuck=[]; bad=[]
+  stuck={}
   while len(comps)>1:
     comps.sort(key=lambda c: sum(o["geom"].area for o in c))
     src=next((c for c in comps if id(c) not in stuck),None)
@@ -248,7 +249,7 @@ def connect(net,widths=None):
       if runs: break
     desc=sorted({o.get("ref") for o in src if o["kind"]=="pad" and o.get("ref")})[:3]
     if not runs:
-      bad.append((desc,dict(LAST.get("hits",{})))); stuck.append(id(src)); continue
+      stuck[id(src)]=(desc,dict(LAST.get("hits",{}))); continue
     add=[]
     for a,b in zip(runs,runs[1:]):
       v=dict(kind="via",net=net,x=b[1][0][0],y=b[1][0][1]); add.append(dict(net=net,kind="via",geom=Point(v["x"],v["y"]).buffer(0.15,16),layers=list(LAY),new=True,_c=v))
@@ -260,9 +261,10 @@ def connect(net,widths=None):
     end=runs[-1]; EP=Point(end[1][-1]); EL=LAY[end[0]]
     dst=next(c for c in others if any(EL in o["layers"] and o["geom"].buffer(0.03).contains(EP) for o in c))
     print("   joined",net,desc,"w",W,[(LAY[L],len(p),round(LineString(p).length,2) if len(p)>1 else 0) for L,p in runs],flush=True)
+    stuck.pop(id(dst),None)
     comps=[c for c in comps if c is not src and c is not dst]+[src+dst+add]
-  # a lone "main piece" left stuck only because the others failed is not a second failure
-  return bad[:-1] if len(bad)>1 and len(comps)==len(bad) else bad
+  # When every remaining component is stuck, report the joins needed to reach the main piece.
+  return list(stuck.values())[:-1] if len(comps)>1 else []
 def ripcands(net,bad,hitsonly=False):
   sig={o["net"] for o in live if not o["net"].startswith(POWER+NORIP)}-{net}
   out=[]
