@@ -204,7 +204,10 @@ if __name__ == "__main__":
     # ---- CK / CKn: the pair as routed, complementary drive, 400 MHz ----
     cells, vias, per = cells_of_cached("DDR_CK")
     print(f"\nCK / CKn pair as routed (top {per['top']:.2f} mm, layer 4 {per['inner3']:.2f} mm, {len(vias)} vias), 400 MHz, complementary drive; differential level at the memory ball (DDR3L VIHdiff(AC) >= 0.27 V)")
-    ckc = [dict(outer=o, inner=i, Rs=rs, Cdie=1.5e-12, pat=None) for (o, i), rs in itertools.product(combos, (34, 40, 48)) if i == "thin" or per["inner3"] > 0]
+    # CK is entirely on the outer copper. For the generic sweep, omit duplicate
+    # inner assumptions. A specified supplier stack already has one combination.
+    clock_builds = combos if stackup or per["inner3"] > 0 else [(o, "thin") for o in OUTER]
+    ckc = [dict(outer=o, inner=i, Rs=rs, Cdie=1.5e-12, pat=None) for (o, i), rs in itertools.product(clock_builds, (34, 40, 48))]
     clk = [k % 2 for k in range(80)]
     o2, b2, s2 = simulate(ckc, [(k, 0.1) for k, _ in cells], vias, 2, lambda m, l: clk if l == 0 else [1 - x for x in clk], 80, 1.25e-9, 200e-12)
     ckok = True
@@ -221,7 +224,8 @@ if __name__ == "__main__":
     # ---- data bytes: DQ against its strobe, write (processor drives, memory ODT) and read (memory drives) ----
     # DDR3-800 data: 1.25 ns per bit, rise 150 ps; DDR3L DQ input levels VIH/VIL(AC160), DC90 (JESD79-3-1A).
     DQB = int(os.environ.get("DQ_BITS", 120)); dqok = True; dq_settings = {}
-    builds = [(o, i) for o in ("1080", "2116") for i in INNER]  # the extremes of the outer prepreg
+    # Run the specified supplier stack or the extremes of the generic outer prepreg sweep.
+    builds = combos if stackup else [(o, i) for o in ("1080", "2116") for i in INNER]
     for byte, strobe in (("0", "DDR_DQS0"), ("1", "DDR_DQS1")):
         members = [n for n in routes if n.startswith("DDR_D") and not n.startswith("DDR_DQ") and n[5:].isdigit() and (int(n[5:]) // 8) == int(byte)] + [f"DDR_DQM{byte}"]
         victims = list(dict.fromkeys([max(members, key=score), max(members, key=lambda n: mm(n, "sl"))]))
