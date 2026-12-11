@@ -138,3 +138,7 @@ Everything lives in `source/pipeline/module/hdmi/` (run all tools from that dire
 - Out-of-stock part swaps are committed here (7ea274c); rail-drop check must be rerun in the pipeline, BOM re-exported.
 - Branch `am3354-cm4-tsx-schematic`: TSX entry + schematic sheets; 104 courtyard errors still fail tsci-checks.sh.
 - VIN_5V bottom loop removal on the release; 230 floating pour islands on the release (may need sign-off).
+
+### 19-open-net power and control trials
+
+Two new VDD_3V3 links from the separate power experiment also fit the centered fixed-via layout. The copper model joins the U_HDMI pin 13 bypass branch to the pin 19 supply branch, reducing VDD_3V3 from seven to five pieces. The resulting `ms7210-180-19-open-power-merge-3.json` in `/workspace/hdmi-runs` still reports 19 open nets and zero spacing violations. The next VDD_3V3 link crosses SYSBOOT4 and SYSBOOT6. The proposed GPIO_IO link crosses SYSBOOT13. Both links were excluded from this merge. A fresh power search starts from the five-piece VDD_3V3 trial with the original fixed vias. A separate control search starts from the centered 19-open candidate. Native clearance confirmation for the centered base and verification of the added power geometry are pending.
