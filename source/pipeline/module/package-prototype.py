@@ -25,7 +25,7 @@ for mode,source in [('3v3',a.assembly_3v3),('1v8',a.assembly_1v8)]:
   shutil.copy2(source/name,dest/name)
  shutil.copytree(source/'gerbers',dest/'gerbers')
 proof=target/'verification';proof.mkdir()
-for name in ([GATE,'native-check.json','ddr-validation.json','courtyard-exceptions.json','usb-device-isolation.json','linux-bsp-build.json','hdmi-copper-delta.json'] if a.hdmi else ['order-readiness.json','native-check.json','ddr-validation.json','courtyard-exceptions.json','freeze-negative-tests.json','usb-device-isolation.json','linux-bsp-build.json','linux-copper-delta.json']):
+for name in ([GATE,'native-check.json','ddr-validation.json','jlc06101h-3313-ddr-release.log','courtyard-exceptions.json','usb-device-isolation.json','linux-bsp-build.json','hdmi-copper-delta.json'] if a.hdmi else ['order-readiness.json','native-check.json','ddr-validation.json','courtyard-exceptions.json','freeze-negative-tests.json','usb-device-isolation.json','linux-bsp-build.json','linux-copper-delta.json']):
  shutil.copy2(R/'dist'/name,proof/name)
 for gpio in ('3.3','1.8'):
  for carrier in ('3.3','1.8'):
@@ -95,12 +95,23 @@ CPL, pin map, placement-pad orientation data and independent CAM audit.
 The release manifest hashes every supplied artifact. No actual order was placed.
 ''')
 if a.hdmi:
- readme=target/'README.md';text=readme.read_text().replace('The 104 conservative courtyard overlaps','The 112 conservative courtyard overlaps (104 original, 8 at the HDMI cluster)')
+ readme=target/'README.md'
+ review=json.loads((proof/'courtyard-exceptions.json').read_text())
+ text=readme.read_text().replace(
+  'The 104 conservative courtyard overlaps were reviewed against maximum body\n'
+  'envelopes: no physical body overlap, minimum calculated gap about 0.146 mm.',
+  f"The physical-body review covers {len(review['checks'])} courtyard markers. "
+  f"The minimum calculated body gap is {review['minimumObservedBodyGapMm']:.3f} mm.")
+ text=text.replace(
+  'Outer prepreg: 1080 or 3313 (2116 only under the existing SI cases); no 7628.',
+  'Use the JLCPCB JLC06101H-3313 stackup. The supplier preset specifies 1.03 mm\n'
+  'finished thickness (±10%), 35 µm outer copper and 15.2 µm inner copper.\n'
+  'The DDR verification log is in verification/jlc06101h-3313-ddr-release.log.')
  text=text.replace('# Validated 1.0 mm prototype fabrication package','# Validated 1.0 mm prototype fabrication package (HDMI board)')
  text+='''
 ## HDMI variant
 
-This package is the HDMI board: MS7210 HDMI transmitter on the tab, driven from the
+This package is the HDMI board: MS7210 HDMI transmitter inside the CM4 outline, driven from the
 AM3354 16-bit RGB565 LCD bus, with its own TLV75512 1.2 V regulator, DDC/CEC/HPD level
 handling and ESD (source/pipeline/module/hdmi/README.md). The release gate is
 check-order-readiness-hdmi.py: 187 connected nets, the measured DDR rule

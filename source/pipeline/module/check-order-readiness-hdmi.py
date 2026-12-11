@@ -1,7 +1,7 @@
 """HDMI-board release gate: the same acceptance evidence as check-order-readiness.py, with the three
 HDMI substitutions (187 nets, measured DDR rule, documented HDMI copper delta). Never places an order."""
 from pathlib import Path
-import argparse,csv,hashlib,io,json,subprocess,sys
+import argparse,csv,hashlib,io,json,os,subprocess,sys
 from zipfile import ZipFile
 R=Path(__file__).resolve().parent;ROOT=R.parents[2]
 sys.path.insert(0,str(R/'hdmi'))
@@ -100,6 +100,19 @@ try:
  need(built==layout,'Official tscircuit CLI build output preserves every publication record exactly')
  need(sha(ROOT/'index.circuit.json')==sha(project/'index.circuit.json') and read(ROOT/'tscircuit.config.json')['mainEntrypoint']=='index.circuit.json','GitHub root layout and active entry point match the validated publication')
  need(read(R/'dist/ddr-validation.json')['pass'],'Retained DDR solver validation passes')
+ ddr_env = os.environ.copy()
+ for override in ('NB', 'NETS', 'DQ_BITS', 'SKEW_ONLY', 'PER_NET'):
+  ddr_env.pop(override, None)
+ ddr_env.update(DDR_STACKUP='JLC06101H-3313', OPENBLAS_NUM_THREADS='1')
+ ddr_model = R/'si/ddr_si3.py'
+ ddr_result = subprocess.run([sys.executable, str(ddr_model)], env=ddr_env, capture_output=True, text=True)
+ ddr_log = R/'dist/jlc06101h-3313-ddr-release.log'
+ ddr_log.write_text(ddr_result.stdout + ddr_result.stderr)
+ for dependency in (ddr_model, R/'si/zo_fd.py', R/'ddr/ddr-cpu-ram.routed.json', R/'ddr/net-names.json', ddr_log):
+  artifacts[str(dependency)] = sha(dependency)
+ verdicts = [line for line in ddr_result.stdout.splitlines() if line.startswith('RESULT: ')]
+ need(ddr_result.returncode == 0 and len(verdicts) == 1 and verdicts[0].startswith('RESULT: PASS - '),
+      'DDR signal integrity passes on JLC06101H-3313')
  q=read(R/'dist/linux-bsp-build.json')
  need(q['passed'] and q['checkerSha256']==sha(ROOT/'software/am3354-cm4/verify.py'),'Board-specific SPL/U-Boot, Linux, DTBs and SD image pass static build checks')
  need(all(sha(ROOT/'software/am3354-cm4'/name)==digest for name,digest in q['sourceFilesSha256'].items()),'BSP evidence matches all current software sources')
