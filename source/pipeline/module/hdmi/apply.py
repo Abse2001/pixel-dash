@@ -98,13 +98,22 @@ def main():
     ncut = 0
     from model import ddr_keep_zone
     zone = ddr_keep_zone(D["objs"])
+    copper_by_layer = {
+        layer: STRtree([geometry for _, geometry in copper])
+        for layer, copper in newcu.items()
+    }
     for q in pours:
         from model import carvable_pour
         if not carvable_pour(q["net"], 0, False, Polygon([(v["x"] - CX, v["y"] - CY) for v in q["outer"]]).buffer(0), q["layer"]):
             out.append(q); continue  # DDR pours and narrow inner strips are never cut (negotiate.CARVE_MIN_AREA)
         poly = Polygon([(v["x"] - CX, v["y"] - CY) for v in q["outer"]], [[(v["x"] - CX, v["y"] - CY) for v in h] for h in q["holes"]])
         nearby = poly.buffer(CLEAR + 0.01)
-        cut = [g.buffer(CLEAR, 8) for n, g in newcu[q["layer"]] if n != q["net"] and g.intersects(nearby)]
+        layer = q["layer"]
+        copper = newcu[layer]
+        matches = copper_by_layer[layer].query(nearby, predicate="intersects")
+        # Keep the original cutter order so rebuilding yields the same pour records.
+        cut = [copper[i][1].buffer(CLEAR, 8) for i in sorted(matches)
+               if copper[i][0] != q["net"]]
         if not cut:
             out.append(q); continue
         ncut += 1
