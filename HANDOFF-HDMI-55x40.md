@@ -14,9 +14,10 @@ Branch `am3354-cm4-hdmi-55x40`. **Manufacturing hold.** The copper precheck pass
 
 ## Rotated placement experiment
 
-- Local branch `hdmi-55x40-rotated-experiment`, commit `d208135`, contains the placement and fanout prototype. Its MS7210 is at `(-16.55, -13.8)`, rotated 90°. It gives the southwest mounting screw clearance by moving the supervisor capacitor C_CM4_PG1 and shifts C_HDMI_P18, C_HDMI_P19 and R_HDMI_REXT west of the J2 body.
+- Local branch `hdmi-55x40-rotated-experiment`, commits `d208135` and `e8d6b89`, contains the placement and fanout prototype. Its MS7210 is at `(-16.55, -13.8)`, rotated 90°. It gives the southwest mounting screw clearance by moving the supervisor capacitor C_CM4_PG1 and shifts C_HDMI_P18, C_HDMI_P19 and R_HDMI_REXT west of the J2 body.
 - The placement-only render passed the measured freeze, carrier outline and alignment checks. All 117 courtyard records meet the 0.10 mm geometric body gap, with a minimum gap of 0.1193 mm. Zero rendered pads intersect the 5 mm mounting-screw keepouts. The courtyard count still requires review against the final routed board.
-- The transmitter fanout uses 32 vias and 12 short traces that shift the via away from its pad. The full fixed seed passed the overlap, published spacing, DDR clearance, mounting-hole and drill separation probes. Routing, circuit connectivity, TMDS analysis and electrical verification remain pending for this experiment.
+- The transmitter fanout first used 32 vias and 12 short traces that shift the via away from its pad. The full fixed seed passed the overlap, published spacing, DDR clearance, mounting-hole and drill separation probes. Commit `e8d6b89` adds a legal TX0_N escape. Its 33-via seed passed overlap, published spacing and DDR clearance.
+- The first independent-conductor routing probe connected seven TMDS conductors before the TX0_N escape was added. CLK needs routing as a pair, and TX1 and TX2 need matched transitions. A 0.110 mm trace with 0.150 mm edge gap models at 95.5–109.7 Ω differential on the outer-layer prepreg cases and 93.7–104.5 Ω on inner3. These are ideal cross-sections. Route-specific verification still needs actual reference planes, fanout and via transitions.
 - The HDMI release gate now checks carrier mechanics, DDR via effects and LCD/TMDS SI. It checks that the copper used for SI matches the board inputs checked by the native build. The repair router also applies the existing mounting-hole and drill spacing rules while choosing vias.
 
 ## Goal and constraints
