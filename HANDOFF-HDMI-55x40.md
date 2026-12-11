@@ -328,3 +328,5 @@ The corrected SCL transmitter search included both endpoints but found no route.
 Two bottom-layer 1.2 V shapes limit the existing transmitter SCL escape. Temporarily cutting them back shortened the closest reachable bottom-layer gap to the SCL pull-up from about 10.4 mm to 2.405 mm. The route remains open. The trial is diagnostic only while we check the remaining corridor and whether the 1.2 V links can be preserved or restored.
 
 The remaining local bottom-layer SCL gap crosses the existing C_HDMI_P1 supply pad and HDMI REXT resistor pad. Both lands remain in the verified placement.
+
+The local bypass scan found no screened C_HDMI_P1 position that clears the SCL corridor. Rotating R_HDMI_REXT 90° at its existing location keeps its signal pad connected but isolates its ground together with C_HDMI_P1 ground. With that rotation and the temporary 1.2 V cut-back, a 13.407 mm bottom-layer candidate connects the SCL transmitter to its pull-up. The candidate is undergoing copper verification and ground recovery. The connector-side tie and 1.2 V recovery are still required.
