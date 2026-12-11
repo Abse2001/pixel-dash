@@ -1,4 +1,8 @@
-# HDMI variant (MS7210 on a tab south of J2)
+# HDMI routing and release checks
+
+The 55 × 40 mm layout is on manufacturing hold. See the [active handoff](../../../../HANDOFF-HDMI-55x40.md) for the current routing candidates and checks.
+
+## Withdrawn tab layout
 
 This branch adds an HDMI output to the 55 x 40 mm AM3354 CM4-format module. The
 AM3354 LCD controller (16-bit RGB565 parallel on LCD_DATA[15:0], PCLK on ball V5) drives a MacroSilicon
@@ -14,15 +18,17 @@ the record of the attempt: the circuit, control wiring, MS7210 register
 sequence (`ms7210-init`, in git history) and checks can be reused by a layout
 that fits inside the outline.
 
-The HDMI release gate is `check-order-readiness-hdmi.py`. It requires the same
-evidence as the pre-HDMI gate `check-order-readiness.py`, with three substitutions:
+## Release gate
+
+The HDMI release gate is `check-order-readiness-hdmi.py`. It uses the pre-HDMI gate as its baseline with these changes:
 
 | Pre-HDMI gate | HDMI gate |
 |---|---|
 | 166 connected nets | 187 connected nets |
 | `check-ddr-freeze.py` (DDR block digests identical) | `check-ddr-measured.py` (DDR copper unchanged; new copper clearances measured; SI-proven 0.25 mm plane rule) |
 | `check-linux-copper-delta.py` (identical to 0.8.3) | `check-hdmi-copper-delta.py` (compared with the pre-HDMI board `fd210f3`: every pad, via, trace, pour and hole change is HDMI copper listed in `hdmi/`) |
-| 104 courtyard overlaps | 112 (8 more, around the transmitter cluster) |
+| 104 courtyard overlaps | Exact HDMI component pairs in `reviewed-courtyard-pairs.txt`, with a separate body-clearance check |
+| Retained DDR routing validation | Retained routing validation and a full signal-integrity run on `JLC06101H-3313` |
 
 The pre-HDMI checks are unchanged and still describe the pre-HDMI board.
 
