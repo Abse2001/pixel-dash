@@ -1,15 +1,16 @@
 # Handoff: HDMI (MS7210) inside the 55 x 40 CM4 outline
 
-Branch `am3354-cm4-hdmi-55x40`. **Manufacturing hold.** The copper precheck passes. The measured freeze and TMDS checks still block release.
+Branch `am3354-cm4-hdmi-55x40`. **Manufacturing hold.** The rotated candidate passes the measured freeze. Routing connectivity and TMDS signal integrity still block release.
 
 ## Current candidate
 
 - The local `hdmi-55x40-rotated-experiment` branch at `d197680` contains the rotated transmitter, relocated bypass capacitors and raw routing checkpoint `source/pipeline/module/hdmi/wip/rotated-decoupling-reset-candidate.json`. The published root layout is the pre-HDMI routing base.
-- HDMI reset moved to AM3354 ball L15 (GPIO2_20). The inner3 escape passed the measured DDR and protected-copper freeze at 0.518 mm trace, 0.328 mm via and 0.211 mm bypass-land clearance. That freeze was measured before reconnecting the transmitter-side reset branch. The reconnected checkpoint has zero spacing violations and 30 split nets in the fast copper model, including power, DDC and SYSBOOT.
+- HDMI reset moved to AM3354 ball L15 (GPIO2_20). The reconnected checkpoint passed the measured DDR and protected-copper freeze at 0.518 mm trace, 0.316 mm via and 0.211 mm bypass-land clearance. It has zero spacing violations and 30 split nets in the fast copper model, including power, DDC and SYSBOOT.
 - The clearance trial using the relocated capacitor placement passed native outline, mounting, connector, spacing and short checks. Every capacitor supply pad is within 1.23 mm of its supply via. All 117 native courtyard markers passed the maximum-body review at 0.125 mm minimum gap. The experimental release tools bind that review to the exact component pairs and circuit hash.
+- In the cut-back pours, the inner2 VDDS_DDR plane covers 92–94% of the TX0/TX2 inner1 centreline lengths and 91–93% of the TX1 inner3 centrelines. The adjacent inner4 GND pour covers 64–74% of TX1. CLK on inner4 has no continuous adjacent reference plane, and its maximum sampled centreline distance to coplanar GND is 0.423 mm. These geometry measurements locate discontinuities for electrical analysis.
 - The L15 board-specific firmware rebuild and final route validation are in progress. TMDS multilayer signal integrity and the final fabrication release checks remain open.
 
-## Latest checkpoint
+## Earlier unrotated checkpoint
 
 - The copper from `f021309` had three split nets and zero spacing violations. Repaired GND, VDD_3V3 and VIN_5V. `verify.py` on the current `copper.json`, including new lands in pour cut-back, reports 56 nets checked, zero splits and zero spacing violations.
 - The exact repair search now covers the 55 × 40 mm board with a 0.3 mm centreline inset. The old search window missed two GND pieces and three VIN_5V pieces. The repair search now enforces the DDR bypass land clearance on traces and vias and excludes the protected USB, SD and oscillator regions.
