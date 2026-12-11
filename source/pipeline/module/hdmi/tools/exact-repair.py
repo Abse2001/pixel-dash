@@ -114,6 +114,16 @@ def simplify(pts):
     if abs(d1[0]*d2[1]-d1[1]*d2[0])>1e-9: out.append(a)
   out.append(pts[-1]); return out
 added=[]; failed=[]; LAST={}
+DEPTH=int(os.environ.get("DEPTH",2))
+MAX_EXP=int(os.environ.get("MAX_EXP",0))
+
+def save_partial():
+  partial=OUT+".part"
+  temporary=partial+".tmp"
+  with open(temporary,"w") as f:
+    json.dump(dict(cu,routed=[o["_c"] for o in live],conflicts=[],fails=list(failed)),f)
+  os.replace(temporary,partial)
+
 def join(net,src,others,W):
   LAST.pop("hits", None)
   for pad in (PAD,2*PAD,4*PAD):
@@ -174,6 +184,8 @@ def join1(net,src,others,W,PAD):
         if cur is None or cur[0]!=L: cur=[L,[q]]; runs.append(cur)
         else: cur[1].append(q)
       return runs
+    if MAX_EXP and len(closed)>=MAX_EXP:
+      break
     if not VB[j,i]:
       for L2 in USE:
         if L2!=L and not B[L2][j,i]:
@@ -184,7 +196,7 @@ def join1(net,src,others,W,PAD):
       if not(0<=jj<ny and 0<=ii<nx) or B[L][jj,ii]: continue
       nk=(L,jj,ii); nc=c+(1.414 if dj and di else 1)*LC.get(L,1)
       if nc<seen.get(nk,1e9): seen[nk]=nc; prev[nk]=k; heapq.heappush(pq,(nc+float(HH[nk[1],nk[2]]),nk))
-  if int(os.environ.get("DEPTH",2))>0 or os.environ.get("XDEBUG"):
+  if DEPTH>0 or os.environ.get("XDEBUG"):
     # cheapest way through: blocked cells cost 400 each; name the copper the path has to cross
     pq=[];seen={};prev={};closed=set()
     for L in USE:
@@ -197,6 +209,7 @@ def join1(net,src,others,W,PAD):
       closed.add(k)
       L,j,i=k
       if G[L][j,i]: end=k; break
+      if MAX_EXP and len(closed)>=MAX_EXP: break
       for L2 in USE:
         if L2!=L:
           nk=(L2,j,i); nc=c+12+(4000 if VB[j,i] else 0)+(400 if B[L2][j,i] else 0)
@@ -263,6 +276,8 @@ def connect(net,widths=None):
     print("   joined",net,desc,"w",W,[(LAY[L],len(p),round(LineString(p).length,2) if len(p)>1 else 0) for L,p in runs],flush=True)
     stuck.pop(id(dst),None)
     comps=[c for c in comps if c is not src and c is not dst]+[src+dst+add]
+    if DEPTH==0:
+      save_partial()
   # When every remaining component is stuck, report the joins needed to reach the main piece.
   return list(stuck.values())[:-1] if len(comps)>1 else []
 def ripcands(net,bad,hitsonly=False):
@@ -330,12 +345,11 @@ for net in sorted({o["net"] for o in cut if o["kind"]=="pour"}|{o["net"] for o i
   if n0<=1: continue
   print(net,n0,"pieces",flush=True)
   snap=list(live)
-  depth=int(os.environ.get("DEPTH",2))
-  if not solve(net,depth):
-    if depth>0:
+  if not solve(net,DEPTH):
+    if DEPTH>0:
       live[:]=snap; connect(net)
     failed.append(net)
-  json.dump(dict(cu,routed=[o['_c'] for o in live],conflicts=[],fails=list(failed)),open(OUT+'.part','w'))
+  save_partial()
 cu["routed"]=[o["_c"] for o in live]
 cu["conflicts"]=[]; cu["fails"]=failed
 json.dump(cu,open(OUT,"w")); print("failed",failed)
