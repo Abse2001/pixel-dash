@@ -184,7 +184,7 @@ def join1(net,src,others,W,PAD):
       if not(0<=jj<ny and 0<=ii<nx) or B[L][jj,ii]: continue
       nk=(L,jj,ii); nc=c+(1.414 if dj and di else 1)*LC.get(L,1)
       if nc<seen.get(nk,1e9): seen[nk]=nc; prev[nk]=k; heapq.heappush(pq,(nc+float(HH[nk[1],nk[2]]),nk))
-  if True:
+  if int(os.environ.get("DEPTH",2))>0 or os.environ.get("XDEBUG"):
     # cheapest way through: blocked cells cost 400 each; name the copper the path has to cross
     pq=[];seen={};prev={};closed=set()
     for L in USE:
@@ -330,8 +330,11 @@ for net in sorted({o["net"] for o in cut if o["kind"]=="pour"}|{o["net"] for o i
   if n0<=1: continue
   print(net,n0,"pieces",flush=True)
   snap=list(live)
-  if not solve(net,int(os.environ.get("DEPTH",2))):
-    live[:]=snap; connect(net); failed.append(net)
+  depth=int(os.environ.get("DEPTH",2))
+  if not solve(net,depth):
+    if depth>0:
+      live[:]=snap; connect(net)
+    failed.append(net)
   json.dump(dict(cu,routed=[o['_c'] for o in live],conflicts=[],fails=list(failed)),open(OUT+'.part','w'))
 cu["routed"]=[o["_c"] for o in live]
 cu["conflicts"]=[]; cu["fails"]=failed
