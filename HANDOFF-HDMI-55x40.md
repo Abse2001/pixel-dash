@@ -46,7 +46,7 @@ Everything lives in `source/pipeline/module/hdmi/` (run all tools from that dire
 
 | File | What it is |
 |---|---|
-| `copper.json` | **Current best copper.** Passes the copper precheck. |
+| `copper.json` | Earlier unrotated copper on the requested branch. See Current candidate for the rotated worktree snapshots. |
 | `wip/copper_seq3.json` | Original handoff snapshot from `f021309`. |
 | `wip/copper_zero.json` | Router output before pour-split repair: 0 geometric conflicts, 12 nets split by the pour cut-back. |
 | `wip/copper_lc.json` | Intermediate: copper_zero plus the repairs that did not need inner2. |
