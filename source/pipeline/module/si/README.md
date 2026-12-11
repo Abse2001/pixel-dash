@@ -6,8 +6,7 @@ module) and asks for an analysis with the actual board. Two levels of analysis a
 ## Trace impedance (`zo_fd.py`, `zo_results.txt`)
 
 2D finite-difference field solution of the outer DDR trace as routed: 0.102 mm wide, 35 um copper, 15 um solder mask,
-over the layer-2 ground. JLCPCB publishes no impedance-controlled 1.0 mm 6-layer stack, so every prepreg they use is
-computed:
+over the layer-2 ground. These prepreg cases bracket the early design analysis:
 
 | L1-L2 prepreg | Z0 single | CK pair (0.1 mm gap) Zdiff |
 |---|---|---|
@@ -45,8 +44,7 @@ DDR neighbour rounded down, a via at each layer change) and is judged at the mem
 arrival sets. Five address/control nets are simulated: the two with the most close-coupled length, the one with the
 most layer-4 length, the one most evenly split between layers and the one with the most outer-layer length.
 
-Layer 4 (`zo_fd.solve_strip`): JLCPCB publishes no layer table for its 1.0 mm 6-layer build, so two inner builds are
-computed. A 0.102 mm trace is 54.7 ohm with a 0.25 mm core below and 0.109 mm prepreg above, 65.9 ohm with a 0.2 mm
+Layer 4 (`zo_fd.solve_strip`): The baseline analysis uses two estimated inner builds. A 0.102 mm trace is 54.7 ohm with a 0.25 mm core below and 0.109 mm prepreg above, 65.9 ohm with a 0.2 mm
 core and 0.27 mm prepreg (TI: 50-75), and runs at 6.93-6.99 ps/mm against 5.79-5.87 ps/mm on the outer layers.
 
 Result:
@@ -61,3 +59,21 @@ Result:
   and from six nets (CK/CKn, DQS1/DQSn1, A14, D14) changing layer not at all while the rest change twice. TI states
   its rules in length, and the processor's DDR timing budget is not published, so these figures are given as they
   are, not judged. The two-layer route of 0.4.x had all nets on the outer layers with two vias each.
+
+
+## Supplier six-layer preset
+
+JLCPCB’s public impedance calculator lists `JLC06101H-3313` for nominal 1.0 mm FR-4 with 1 oz outer copper and
+0.5 oz inner copper. It specifies a finished thickness of 1.03 mm ±10%. The copper thicknesses used in the
+cross-section are 0.035 mm outer and 0.0152 mm inner. [JLCPCB impedance calculator](https://jlcpcb.com/pcb-impedance-calculator)
+
+| Dielectric interval | Material | Thickness (mm) | Relative permittivity |
+|---|---|---:|---:|
+| L1–L2 | 3313 prepreg | 0.0994 | 4.10 |
+| L2–L3 | Core | 0.2500 | 4.23 |
+| L3–L4 | 7628 prepreg | 0.2028 | 4.40 |
+| L4–L5 | Core | 0.2500 | 4.23 |
+| L5–L6 | 3313 prepreg | 0.0994 | 4.10 |
+
+Run the DDR model with this cross-section using `DDR_STACKUP=JLC06101H-3313 python3 ddr_si3.py`.
+The model uses a layer-4 depth of 0.6077 mm and a layer-6 depth of 0.9974 mm from the L1 copper centre.

@@ -12,7 +12,9 @@
 # The address / command levels are judged at the memory ball in the bit window set by the CLOCK's arrival (CK runs on
 # the top layer), so a net that is slower than the clock because it runs on layer 4 loses that time from its setup.
 # Also printed: the flight time of every DDR net and its skew inside its class, from the same field solutions.
-# Usage: python3 module/si/ddr_si3.py   (NB=bits, NETS=comma list to override the nets picked)
+# Usage: python3 module/si/ddr_si3.py
+# Set DDR_STACKUP=JLC06101H-3313 to run the supplier's nominal 1.0 mm preset.
+# NB=bits and NETS=comma list override the simulation length and selected nets.
 import json, math, os, sys, itertools
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -24,6 +26,15 @@ OUTER = {"1080": (0.0764, 3.91), "3313": (0.0994, 4.10), "2116": (0.1194, 4.16)}
 INNER = {"thin": dict(Hb=0.25, erb=4.6, Ht=0.1088, ert=4.16), "thick": dict(Hb=0.2, erb=4.6, Ht=0.27, ert=4.2)}  # layer 4: core below, prepreg above
 GAPS = (0.1, 0.2, 0.3, 0.408)
 LAYER_Z = {"top": 0.0, "inner3": 0.524, "bottom": 0.904}  # depth of each signal layer in the 1.0 mm board, mm
+stackup = os.environ.get("DDR_STACKUP")
+if stackup == "JLC06101H-3313":
+    # JLCPCB's calculator specifies 35 µm outer and 15.2 µm inner copper.
+    # Layer depths are measured from the centre of L1 to the other copper centres.
+    OUTER = {"3313": (0.0994, 4.10)}
+    INNER = {stackup: dict(Hb=0.25, erb=4.23, Ht=0.2028, ert=4.40)}
+    LAYER_Z = {"top": 0.0, "inner3": 0.6077, "bottom": 0.9974}
+elif stackup:
+    raise SystemExit(f"Unknown DDR_STACKUP: {stackup}")
 CVIA = 0.25e-12
 RAC = 2 * np.sqrt(np.pi * 400e6 * 4e-7 * np.pi * 1.72e-8) / (W * 1e-3) * 1.4  # ohm/m at 400 MHz, signal + return
 
