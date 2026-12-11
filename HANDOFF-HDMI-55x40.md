@@ -12,7 +12,9 @@ The strongest local routing checkpoint is experimental commit `b4bd77e` on `hdmi
 
 ## Routing checkpoints and verification history
 
-- An earlier inner4 SYSBOOT13 route closed the strap in the copper model on `b4bd77e`, but split GND and SYSBOOT8 and caused five copper spacing violations. It was excluded. A new local search targets the processor breakout to the existing SYSBOOT13 bottom stub without disturbing the completed transmitter-to-strap connection.
+- OpenEMS v0.0.35 and its dependencies now run from the isolated `/workspace/hdmi-em-tools` directory. The Python bindings ran a 35,937-cell FDTD fixture and returned finite, nonzero port data. The fixture stops at a short timestep cap and serves only as an installation check. The local dependency copies include compatibility edits for the plot-only import and deprecated NumPy aliases. The board-specific transition geometry, ports, mesh convergence and calibrated TMDS results are still pending.
+
+- An earlier inner4 SYSBOOT13 route closed the strap in the copper model on `b4bd77e`, but split GND and SYSBOOT8 and caused five copper spacing violations. It was excluded. A new local search targets the processor breakout to the existing SYSBOOT13 bottom stub without disturbing the completed transmitter-to-strap connection. It found no path, with a 4.790 mm nearest screened gap on bottom.
 
 - Two historical host SDA paths were replayed against `b4bd77e`. One connects all three endpoints in the copper model with 34 spacing violations. The shorter alternative joins processor and transmitter with 13 spacing violations and leaves the pull-up open. Both were excluded. A fresh search preserving the current 3.3 V copper found no transmitter-to-pull-up path. The nearest screened top-layer gap was 6.646 mm.
 
