@@ -22,7 +22,15 @@ for _kind,_sha in _native['inputsSha256'].items():
 mode=os.environ.get('GPIO_OPTION','3.3');assert mode in ('3.3','1.8')
 _selector=next(q for q in cj if q['type']=='source_component' and q['name']=='R_GPIO_3V3')
 assert _selector.get('manufacturer_part_number')=='PT0402-R-070RL', 'Rebuild with the specified low-resistance selector before DC acceptance'
-layers=['top','inner1','inner2','inner3','inner4','bottom'];depth=[0,.1,.4,.6,.9,1.0]
+layers=['top','inner1','inner2','inner3','inner4','bottom']
+hdmi = any(q['type']=='source_component' and q['name']=='U_HDMI' for q in cj)
+if hdmi:
+ # JLC06101H-3313 copper centre depths and nominal inner copper thickness.
+ depth=[0,.1245,.3897,.6077,.8729,.9974]
+ inner_copper_um=15.2
+else:
+ depth=[0,.1,.4,.6,.9,1.0]
+ inner_copper_um=17.5
 TEMP=float(os.environ.get('COPPER_TEMP','85'));RHO=1.72e-8*(1+.00393*(TEMP-20))
 P=float(os.environ.get('IR_PITCH','.05'));e=p['edge'];cx=(e['x0']+e['x1'])/2;cy=(e['y0']+e['y1'])/2
 _diagnostic=os.environ.get('RAIL_DIAGNOSTIC_PROGRESS')=='1'
@@ -59,7 +67,7 @@ loads['VIN_5V']={'U_LS.pin1':1.25,'C_CM4_3V3_IN.pin1':sum(loads['CM4_3V3'].value
 loads['PMIC_AC']={'U_PMIC.pin10':.625,'U_PMIC.pin12':.625}
 loads['VSYS']={'U_PMIC.pin39':.175,'U_PMIC.pin42':.38,'U_PMIC.pin21':.275,'U_PMIC.pin22':.275,'U_PMIC.pin32':.12,'U_PMIC.pin2':.056}
 
-if any(q['type']=='source_component' and q['name']=='U_HDMI' for q in cj):
+if hdmi:
  # MS7210 B/0, table 9.2, maximum domain currents at 1080p60.
  # The table gives domain totals, apportioned here across the pins on each domain.
  loads['HDMI_1V2']={f'U_HDMI.pin{pin}':.02086/3 for pin in (8,18,35)}
@@ -133,7 +141,7 @@ for net,ls in loads.items():
   a=np.asarray(a).ravel();b=np.asarray(b).ravel();gg=np.broadcast_to(g,a.shape)
   rows.extend([a,b,a,b]);cols.extend([a,b,b,a]);vals.extend([gg,gg,-gg,-gg])
  for l in range(6):
-  G=(35e-6 if l in (0,5) else 17.5e-6)/RHO
+  G=(35e-6 if l in (0,5) else inner_copper_um*1e-6)/RHO
   for ax in (0,1):
    a=ix[l];b=np.roll(a,-1,axis=ax);mask=(a>=0)&(b>=0)
    if ax==0:mask[-1,:]=False
@@ -228,9 +236,9 @@ if _diagnostic:
 assert hashlib.sha256((R/'dist/module.circuit.json').read_bytes()).hexdigest()==_circuit_sha, 'Circuit changed during DC analysis'
 for _kind,_sha in _native['inputsSha256'].items():
  assert hashlib.sha256((R/(_kind+'.json')).read_bytes()).hexdigest()==_sha, 'Inputs changed during DC analysis'
-assumptions=f'{TEMP} C copper, nominal 17.5 um inner/35 um outer, 18 um via plating; DC only; 1.25 A PMIC input stress; 600 mA on one carrier output; approximate layer depths. Regulator feedback references included. Main LDO corners conservatively combine 2% accuracy, 1% line, 1% load; GPIO LDO uses 2%. Excludes connector contact resistance and transient ripple.'
+assumptions=f'{TEMP} C copper, nominal {inner_copper_um:g} um inner/35 um outer, 18 um via plating; DC only; 1.25 A PMIC input stress; 600 mA on one carrier output; approximate layer depths. Regulator feedback references included. Main LDO corners conservatively combine 2% accuracy, 1% line, 1% load; GPIO LDO uses 2%. Excludes connector contact resistance and transient ripple.'
 if 'HDMI_1V2' in loads:
- assumptions+=' HDMI includes MS7210 table 9.2 1080p60 maximum domain currents apportioned across the corresponding pins, both DDC and host I2C pull-ups low, and a 1 mA TLV755P ground-current allowance. HDMI 1.2 V regulator accuracy and load regulation use a combined 2% DC estimate.'
+ assumptions+=' HDMI uses the JLC06101H-3313 copper stackup and includes MS7210 table 9.2 1080p60 maximum domain currents apportioned across the corresponding pins, both DDC and host I2C pull-ups low, and a 1 mA TLV755P ground-current allowance. HDMI 1.2 V regulator accuracy and load regulation use a combined 2% DC estimate.'
 out.write_text(json.dumps({'mode':mode,'carrierLoadRail':carrier_load,'scope':scope or 'all','pitchMm':P,'copperTemperatureC':TEMP,'selectorMpn':'PT0402-R-070RL','selectorMaxResistanceOhm':.011,'solverSha256':_solver_sha,'circuitSha256':_circuit_sha,'planSha256':_native['inputsSha256']['plan'],'assumptions':assumptions,'rails':res,'dcFailures':fails},indent=2)+'\n')
 print('DC failures:',fails,flush=True)
 if _diagnostic:
