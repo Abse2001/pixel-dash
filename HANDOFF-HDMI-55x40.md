@@ -4,10 +4,10 @@ Branch `am3354-cm4-hdmi-55x40`. **Manufacturing hold.** The rotated candidate pa
 
 ## Current native-verified checkpoint
 
-The strongest local routing checkpoint is experimental commit `e53e178` on `hdmi-55x40-rotated-experiment`. Its copper and placement record are in `source/pipeline/module/hdmi/wip/ms7210-180-13-open-sysboot11-complete-trial.json` and the matching `.placement.json`. It passes native physical checks, the measured DDR and protected-copper freeze, the DDR via-hole diagnostic, and all 118 exact courtyard reviews. Its measured TMDS reference projections match the preceding verified geometry.
+The strongest local routing checkpoint is experimental commit `7f989cb` on `hdmi-55x40-rotated-experiment`. Its copper and placement record are in `source/pipeline/module/hdmi/wip/ms7210-180-12-open-vin-pullup-complete-trial.json` and the matching `.placement.json`. It passes native physical checks, the measured DDR and protected-copper freeze, the DDR via-hole diagnostic, and all 118 exact courtyard reviews. Its measured TMDS reference projections match the preceding verified geometry.
 
-- **Connectivity** · 174 of 187 nets connected and zero shorts. The open nets are GPIO_IO, HDMI0_SCL, HDMI_I2C_SDA, HDMI_RST_N, SYSBOOT0/3/6/7/10/12/13, VDD_3V3 and VIN_5V.
-- **Power** · GPIO_IO has three pieces. The transmitter 1.2 V rail and ground are connected. The 3.3 V rail has four pieces and the 5 V rail still lacks the connector SDA pull-up feed.
+- **Connectivity** · 175 of 187 nets connected and zero shorts. The open nets are GPIO_IO, HDMI0_SCL, HDMI_I2C_SDA, HDMI_RST_N, SYSBOOT0/3/6/7/10/12/13 and VDD_3V3.
+- **Power** · GPIO_IO has three pieces. The transmitter 1.2 V rail and ground are connected. The 3.3 V rail has four pieces and the 5 V rail is fully connected.
 - **Release** · Complete all open connections, confirm exact topology, rerun full power and signal-integrity checks on the intended 1.0 mm six-layer stackup, and complete the fabrication and assembly review. The experimental artwork remains under the manufacturing hold.
 
 ## Routing checkpoints and verification history
@@ -314,3 +314,5 @@ The 5 V pull-up relocation scan found no screened position. A second experiment 
 The guarded 5 V escape trial routed replacements for both cut straps, using 0.85 mm on inner3 for SYSBOOT15 and 0.87 mm on bottom for SYSBOOT4. The 5 V feed remains open while routing continues. The restored-strap snapshot is undergoing independent copper verification and a narrower 0.0125 mm grid search for the remaining pull-up branch. The native baseline stays at 13 opens.
 
 The guarded batch completed VIN_5V using a 12.9 mm inner1 feed to the new pull-up escape, while restoring both SYSBOOT4 and SYSBOOT15. Independent copper verification reports 12 open nets and zero spacing violations, with no new rail or ground splits. The measured TMDS reference projections are unchanged. Experimental commit `54f1fa6` records the candidate, and native verification is running.
+
+The 5 V revision is now native-verified at 175 of 187 nets connected with zero shorts. All native physical checks, all 118 courtyard pairs and the DDR via-hole check pass. Experimental commit `7f989cb` records matched reports. A scoped 5 V rail-drop diagnostic is running. A separate SCL trial has a 1.104 mm connector-to-pull-up trace after temporarily clearing the neighboring SYSBOOT5 and SYSBOOT6 escapes. The transmitter endpoint and affected straps must be verified before accepting it.
