@@ -22,24 +22,9 @@ for c in cu["fixed"] + cu["routed"]:
 lands = [dict(o, new=True) for o in D["lands"]]
 cutting_copper = new + lands
 # pours cut back from new copper of other nets exactly as apply.py does (0.13 mm), then split into pieces
-from model import carvable_pour, ddr_keep_zone
-_zone = ddr_keep_zone(D["objs"])
-from shapely.ops import unary_union
-cut_objs = []
+from carve import carve
 cut_nets = set()
-for o in D["objs"]:
-    if o["kind"] == "pour" and carvable_pour(o["net"], o["geom"].area, o.get("ddr"), o["geom"], o["layers"][0]):
-        L = o["layers"][0]
-        nearby = o["geom"].buffer(0.14)
-        cutters = [n["geom"].buffer(0.13, 8) for n in cutting_copper if L in n["layers"] and n["net"] != o["net"] and n["geom"].intersects(nearby)]
-        if cutters:
-            cut_nets.add(o["net"])
-            cu_ = unary_union(cutters); rest = o["geom"].difference(cu_.difference(_zone.intersection(box(*cu_.bounds))))
-            for p in getattr(rest, "geoms", [rest]):
-                if p.geom_type == "Polygon" and p.area >= 0.003: cut_objs.append(dict(o, geom=p))
-            continue
-    cut_objs.append(o)
-D["objs"] = cut_objs
+D["objs"] = carve(D["objs"], cutting_copper, cut_nets=cut_nets)
 nets = {o["net"] for o in new + lands} | cut_nets
 allobjs = D["objs"] + lands + new
 bad = []
