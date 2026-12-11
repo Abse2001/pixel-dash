@@ -344,3 +344,5 @@ The joint SYSBOOT6 audit found that the router treated the entire pre-carve DDR 
 Native checks confirm 176 of 187 nets connected and zero shorts on the complete-SCL trial. All native physical checks, all 118 courtyard reviews, the DDR via-hole diagnostic and TMDS reference replay pass. SYSBOOT6 still has three disconnected groups on this trial, so the 12-open layout remains the baseline for repairs that need its original strap topology.
 
 None of the three SYSBOOT6-only via shifts completed SCL. The best bottom-layer gap was 0.621 mm. A joint scan with the best SYSBOOT6 position found 36 sites for the adjacent SYSBOOT5 via. Two distinct SYSBOOT5 positions are now undergoing an SCL route check. Native evidence for the separate complete-SCL trial is recorded in experimental commit `6ee0b76`.
+
+Moving both strap vias left a 0.608 mm minimum screened bottom-layer SCL gap. The connector-side scan found no short through-via escape from J2.pin100 outside its land. The separate full-SCL geometry is now testing the two processor-side SYSBOOT6 links independently to see whether either can be routed while retaining the SCL closure.
