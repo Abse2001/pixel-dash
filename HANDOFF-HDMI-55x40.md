@@ -284,3 +284,5 @@ Adding only the earlier L15 via leaves the copper model at 14 opens and zero spa
 Reusing the full old reset processor branch and its intermediate via introduced two spacing violations against SYSBOOT2, opened CM4_1V8 and VDD_1V8, and split another GPIO_IO section. The conservative prefix scan found no reusable length away from the L15 via on inner3 with existing power copper protected. Neither trial was merged. A separate fine-grid route now targets SYSBOOT13 on the current native checkpoint.
 
 The wide fine-grid SYSBOOT13 search found no route between the existing processor and transmitter groups. A bottom-side placement scan now tests whether the original strap resistor can meet both signal groups at its signal pad while retaining ground on the other pad. Both reset pull-down placement scans finished with zero sites.
+
+The SYSBOOT13 bottom-side placement scan found no site that reached both signal groups and ground. The 0.15 mm diagnostic for the transmitter-to-main 3.3 V branch also found no route in its tested window. A new guarded batch on the current native geometry checks SYSBOOT0, SYSBOOT7 and SYSBOOT10–12 without removing existing routes.
