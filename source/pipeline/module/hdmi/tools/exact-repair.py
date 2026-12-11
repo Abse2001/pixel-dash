@@ -339,7 +339,9 @@ def solve(net,depth,widths=None,ind="   "):
     print(ind,net,"joined but",vs,"not all re-routed",flush=True); live[:]=snap
   return False
 _ord=os.environ.get("ORDER","").split(",")
-for net in sorted({o["net"] for o in cut if o["kind"]=="pour"}|{o["net"] for o in live}|{o["net"] for o in new[:NF]},key=lambda n:(_ord.index(n) if n in _ord else 99,n)):
+# A newly placed part may introduce a net with two bare lands and no routed copper yet.
+route_nets = {o["net"] for o in new} | {o["net"] for o in cut if o["kind"] == "pour"}
+for net in sorted(route_nets,key=lambda n:(_ord.index(n) if n in _ord else 99,n)):
   if not net or net.startswith(("DDR_","NC")) or (ONLY and net not in ONLY): continue
   n0=len([c for c in pieces(allc+live,net) if any(o["geom"].intersects(RW) for o in c)])
   if n0<=1: continue
