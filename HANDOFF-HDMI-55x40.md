@@ -4,9 +4,9 @@ Branch `am3354-cm4-hdmi-55x40`. **Manufacturing hold.** The rotated candidate pa
 
 ## Current native-verified checkpoint
 
-The strongest local routing checkpoint is experimental commit `3b82ade` on `hdmi-55x40-rotated-experiment`. Its copper and placement record are in `source/pipeline/module/hdmi/wip/ms7210-180-14-open-sysboot2-gpio-branch-trial.json` and the matching `.placement.json`. It passes native physical checks, the measured DDR and protected-copper freeze, the DDR via-hole diagnostic, and all 118 exact courtyard reviews. Its measured TMDS reference projections match the preceding verified geometry.
+The strongest local routing checkpoint is experimental commit `e53e178` on `hdmi-55x40-rotated-experiment`. Its copper and placement record are in `source/pipeline/module/hdmi/wip/ms7210-180-13-open-sysboot11-complete-trial.json` and the matching `.placement.json`. It passes native physical checks, the measured DDR and protected-copper freeze, the DDR via-hole diagnostic, and all 118 exact courtyard reviews. Its measured TMDS reference projections match the preceding verified geometry.
 
-- **Connectivity** · 173 of 187 nets connected and zero shorts. The open nets are GPIO_IO, HDMI0_SCL, HDMI_I2C_SDA, HDMI_RST_N, SYSBOOT0/3/6/7/10/11/12/13, VDD_3V3 and VIN_5V.
+- **Connectivity** · 174 of 187 nets connected and zero shorts. The open nets are GPIO_IO, HDMI0_SCL, HDMI_I2C_SDA, HDMI_RST_N, SYSBOOT0/3/6/7/10/12/13, VDD_3V3 and VIN_5V.
 - **Power** · GPIO_IO has three pieces. The transmitter 1.2 V rail and ground are connected. The 3.3 V rail has four pieces and the 5 V rail still lacks the connector SDA pull-up feed.
 - **Release** · Complete all open connections, confirm exact topology, rerun full power and signal-integrity checks on the intended 1.0 mm six-layer stackup, and complete the fabrication and assembly review. The experimental artwork remains under the manufacturing hold.
 
@@ -298,3 +298,5 @@ The five-net no-removal batch finished with SYSBOOT11 as its only partial improv
 A fresh 8.159 mm inner4 route connects U1.U4 to the SYSBOOT11 transmitter and pull-down group without adding a via. The full copper model reports 13 open nets and zero spacing violations. No new power or ground split is reported. The trial is checkpointed in experimental commit `43f9772` and running through native verification.
 
 The SYSBOOT11 transmitter-to-pull-down checkpoint passes every native physical check, all 118 courtyard reviews and the DDR via-hole diagnostic. It still has 14 open nets and zero shorts. Experimental commit `e1e5871` records the matched reports. The separate 13-open revision preserves the measured TMDS reference projections and is still in native verification. Targeted processor-to-resistor searches for SYSBOOT10 and SYSBOOT12 now use that trial geometry.
+
+Native verification confirms the full SYSBOOT11 closure at 174 of 187 nets connected, zero shorts, and all physical, courtyard and DDR via-hole checks passing. The measured TMDS reference projections still match. The updated reports are tied to experimental commit `e53e178`. The direct SYSBOOT10 processor-to-resistor search found no path. The SYSBOOT12 processor-side search found no legal grid cell at its source pad and the transmitter-side search found no route in its tested window.
