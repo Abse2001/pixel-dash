@@ -19,17 +19,15 @@ accepted = json.loads((R / 'dist/native-check.json').read_text())
 if not accepted['passed'] or accepted['circuitSha256'] != sha(native):
     raise SystemExit('Native layout has no matching passing board check')
 circuit = json.loads(native.read_text())
-# These are diagnostic records, not PCB geometry. The native build retains all
-# 104 known courtyard overlaps; the independent body/clearance checks pass.
-# Record them in the external evidence rather than uploading error markers as
-# part of the production layout. Any other error blocks publication.
 errors = [q for q in circuit if 'error' in q['type']]
-# The HDMI variant adds 8 reviewed overlaps around its transmitter cluster.
 hdmi = any(q['type'] == 'source_component' and q['name'] == 'U_HDMI' for q in circuit)
-if len(errors) != (112 if hdmi else 104) or any(q['type'] != 'pcb_courtyard_overlap_error' for q in errors):
+if any(q['type'] != 'pcb_courtyard_overlap_error' for q in errors):
     raise SystemExit('Unexpected native diagnostics: review before publishing')
 review = json.loads((R / 'dist/courtyard-exceptions.json').read_text())
-if not review['passed'] or review['circuitSha256'] != sha(native) or review['checkerSha256'] != sha(R / 'check-courtyard-exceptions.py'):
+if (not review['passed'] or review['circuitSha256'] != sha(native)
+        or review['checkerSha256'] != sha(R / 'check-courtyard-exceptions.py')
+        or len(review['checks']) != len(errors)
+        or (hdmi and review['reviewedPairsSha256'] != sha(R / 'hdmi/reviewed-courtyard-pairs.txt'))):
     raise SystemExit('Matching physical review of courtyard exceptions is required')
 layout = [q for q in circuit if q['type'] != 'pcb_courtyard_overlap_error']
 destination.mkdir(parents=True, exist_ok=True)

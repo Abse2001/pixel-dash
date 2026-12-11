@@ -85,7 +85,7 @@ try:
   return b'\n'.join(line for line in content.splitlines() if not line.startswith(timestamps))
  need(all(fabrication_payload(archives[0][name])==fabrication_payload(archives[1][name]) for name in archives[0] if 'Paste' not in name),'Assembly variants have identical copper, drills, outline and mask (generation timestamps excluded)')
  review=read(R/'dist/courtyard-exceptions.json')
- need(review['passed'] and review['circuitSha256']==circuit and review['checkerSha256']==sha(R/'check-courtyard-exceptions.py'),'All 112 conservative courtyard overlaps pass the separate physical-body review')
+ need(review['passed'] and review['circuitSha256']==circuit and review['checkerSha256']==sha(R/'check-courtyard-exceptions.py') and review['reviewedPairsSha256']==sha(R/'hdmi/reviewed-courtyard-pairs.txt'),'All reviewed courtyard overlaps pass the separate physical-body review')
  project=args.project;manifest=read(args.project_manifest)
  need(manifest['passed'] and manifest['entrypointKind']=='prebuilt-circuit-json' and manifest['nativeSha256']==circuit and manifest['checkerSha256']==sha(R/'tsx/package-build-only.py'),'Publication manifest matches the current accepted native layout and packager')
  allowed={'index.circuit.json','package.json','tscircuit.config.json'}
@@ -95,7 +95,7 @@ try:
  need(config['mainEntrypoint']=='index.circuit.json','Published build entry uses the supported circuit-JSON path, preserving saved copper')
  original=json.loads((R/'dist/module.circuit.json').read_text());layout=json.loads((project/'index.circuit.json').read_text())
  omitted=[q for q in original if q['type']=='pcb_courtyard_overlap_error']
- need(len(omitted)==112 and omitted==manifest['omittedDiagnosticRecords'] and layout==[q for q in original if q['type']!='pcb_courtyard_overlap_error'],'All non-diagnostic native records are preserved exactly; only reviewed courtyard markers are omitted')
+ need(len(omitted)==len(review['checks']) and omitted==manifest['omittedDiagnosticRecords'] and layout==[q for q in original if q['type']!='pcb_courtyard_overlap_error'],'All non-diagnostic native records are preserved exactly; only reviewed courtyard markers are omitted')
  built=read(args.build_output)
  need(built==layout,'Official tscircuit CLI build output preserves every publication record exactly')
  need(sha(ROOT/'index.circuit.json')==sha(project/'index.circuit.json') and read(ROOT/'tscircuit.config.json')['mainEntrypoint']=='index.circuit.json','GitHub root layout and active entry point match the validated publication')

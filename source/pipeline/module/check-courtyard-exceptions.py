@@ -1,4 +1,4 @@
-"""Review the 104 (pre-HDMI) or 112 (HDMI) conservative courtyard overlaps against maximum body envelopes.
+"""Review the conservative courtyard overlaps on the pre-HDMI and HDMI boards against maximum body envelopes.
 
 This checks physical interference, not a factory's preferred placement courtyard.
 All electrical pad clearances are checked separately. Sizes are millimetres and
@@ -37,11 +37,20 @@ for error in (q for q in cj if 'error' in q['type']):
  row=dict(parts=[a['name'],b['name']],gapMm=gap,overlapMm2=area,passed=passed)
  rows.append(row)
  if not passed:failures.append(row)
-# 104 reviewed on the pre-HDMI board; the HDMI variant adds 8 around its transmitter cluster (all reviewed by body envelope)
 hdmi=any(q['type']=='source_component' and q['name']=='U_HDMI' for q in cj)
-if len(rows)!=(112 if hdmi else 104):failures.append(dict(reason='Courtyard diagnostic count changed; review required',count=len(rows)))
+pair_manifest=R/'hdmi/reviewed-courtyard-pairs.txt'
+if hdmi:
+ expected=sorted(tuple(line.split()) for line in pair_manifest.read_text().splitlines())
+ observed=sorted(tuple(sorted(row['parts'])) for row in rows)
+ if observed!=expected:
+  failures.append(dict(reason='Courtyard diagnostic pairs changed; review required',
+                       unexpected=sorted(set(observed)-set(expected)),
+                       missing=sorted(set(expected)-set(observed))))
+elif len(rows)!=104:
+ failures.append(dict(reason='Courtyard diagnostic count changed; review required',count=len(rows)))
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 report=dict(passed=not failures,circuitSha256=sha(circuit),checkerSha256=sha(Path(__file__)),
+ reviewedPairsSha256=sha(pair_manifest) if hdmi else None,
  bodyEnvelopesMm=sizes,minimumRequiredBodyGapMm=.1,minimumObservedBodyGapMm=min(q['gapMm'] for q in rows),
  scope='Geometric body interference review; factory assembly process/courtyard approval remains separate',checks=rows,failures=failures)
 (R/'dist/courtyard-exceptions.json').write_text(json.dumps(report,indent=2)+'\n')
