@@ -47,6 +47,9 @@ def main():
             v["y"] = round(J2_GND_VIA_MOVE[v["name"]] + CY, 6)
     # parts
     byname = {p["name"]: p for p in plan["parts"]}
+    # Keep the branch's in-stock feedback divider when replaying the published plan.
+    byname["R_CM4_3V3_FB1"]["part"] = "R16K2_0P1_0402"
+    byname["R_CM4_3V3_FB2"]["part"] = "R3K6_0P1_0402"
     for name, (x, y, rot, layer) in MOVED.items():
         p = byname[name]; px, py = b2p(x, y); p.update(x=px, y=py, rot=rot, layer=layer)
         p.pop("ddrOutsideBounds", None)
@@ -100,7 +103,8 @@ def main():
         if not carvable_pour(q["net"], 0, False, Polygon([(v["x"] - CX, v["y"] - CY) for v in q["outer"]]).buffer(0), q["layer"]):
             out.append(q); continue  # DDR pours and narrow inner strips are never cut (negotiate.CARVE_MIN_AREA)
         poly = Polygon([(v["x"] - CX, v["y"] - CY) for v in q["outer"]], [[(v["x"] - CX, v["y"] - CY) for v in h] for h in q["holes"]])
-        cut = [g.buffer(CLEAR, 8) for n, g in newcu[q["layer"]] if n != q["net"] and g.intersects(poly.buffer(CLEAR + 0.01))]
+        nearby = poly.buffer(CLEAR + 0.01)
+        cut = [g.buffer(CLEAR, 8) for n, g in newcu[q["layer"]] if n != q["net"] and g.intersects(nearby)]
         if not cut:
             out.append(q); continue
         ncut += 1

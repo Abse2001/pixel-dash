@@ -14,7 +14,8 @@ def carve(objs, new):
     for o in objs:
         if o["kind"] == "pour" and carvable_pour(o["net"], o["geom"].area, o.get("ddr"), o["geom"], o["layers"][0]):
             L = o["layers"][0]
-            cutters = [n["geom"].buffer(CLEAR, 8) for n in new if L in n["layers"] and n["net"] != o["net"] and n["geom"].intersects(o["geom"].buffer(CLEAR + 0.01))]
+            nearby = o["geom"].buffer(CLEAR + 0.01)
+            cutters = [n["geom"].buffer(CLEAR, 8) for n in new if L in n["layers"] and n["net"] != o["net"] and n["geom"].intersects(nearby)]
             if cutters:
                 cu_ = unary_union(cutters); rest = o["geom"].difference(cu_.difference(zone.intersection(box(*cu_.bounds))))
                 for p in getattr(rest, "geoms", [rest]):

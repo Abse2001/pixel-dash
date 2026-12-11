@@ -1,6 +1,16 @@
 # Handoff: HDMI (MS7210) inside the 55 x 40 CM4 outline
 
-Branch `am3354-cm4-hdmi-55x40`. **Not order-ready**: routing is repaired but the check pipeline has not been run on it.
+Branch `am3354-cm4-hdmi-55x40`. **Manufacturing hold.** The copper precheck passes. The measured freeze and TMDS checks still block release.
+
+## Latest checkpoint
+
+- The copper from `f021309` had three split nets and zero spacing violations. Repaired GND, VDD_3V3 and VIN_5V. `verify.py` on the current `copper.json`, including new lands in pour cut-back, reports 56 nets checked, zero splits and zero spacing violations.
+- The exact repair search now covers the 55 × 40 mm board with a 0.3 mm centreline inset. The old search window missed two GND pieces and three VIN_5V pieces. The repair search now enforces the DDR bypass land clearance on traces and vias and excludes the protected USB, SD and oscillator regions.
+- The GND bottom trace that was 0.095 mm from a DDR bypass land has been replaced with a top trace. The PI_LED_NPWR reroute moved two drills out of the protected windows, including the via at (4.2796, -10.4) that failed the bypass-land clearance. Four drills still intersect the protected windows: HDMI_RST_N at (4.425, -9.675), CM4_1V8 at (5.775, -14.675) and (5.05, -9.2), and LCD_DE at (4.8199, -10.0201). Protected inner1 oscillator and inner4 USB reference pours still need attention after rerouting.
+- LCD bus SI passed with slow slew and 132 ps worst skew. The prior TMDS stub model estimated 8.7% reflection against a 7% limit. This 55 × 40 mm layout routes TMDS on multiple layers and uses vias. Its impedance and transitions require route-specific analysis. The SI script now fails when the bottom-layer-only model is inapplicable or its limits are exceeded.
+- A diagnostic render with the protected-window copper trimmed passed the measured freeze, carrier outline and alignment, rendered land freeze and DDR antipad SI. The native check found opens on the diagnostic, J2 pad spacing, drill spacing, mounting-screw and mounting-hole clearances, and inner trace-to-pour spacing. Three duplicate drills were removed from the checkpoint. The native outline test now enforces the rectangular CM4 outline and rejects the retired tab.
+- The diagnostic render has 117 courtyard markers. With the Hirose connector envelope and the Nexperia SOD882 maximum package dimensions, three actual envelope overlaps remain: J2 with C_HDMI_P18, C_HDMI_P19 and R_HDMI_REXT. The ESD diode height check passes at 0.50 mm maximum package height plus the existing 0.10 mm allowance. See the JLCPCB C85402 datasheet, Figure 10.
+- The HDMI BSP is restored from `8a53d52`. Shell syntax and the MS7210 dry run passed, including all 50 register writes. Compiled BSP verification is pending. The replay script retains the 16.2 kΩ and 3.6 kΩ feedback divider from `7ea274c`.
 
 ## Goal and constraints
 
@@ -17,7 +27,8 @@ Everything lives in `source/pipeline/module/hdmi/` (run all tools from that dire
 
 | File | What it is |
 |---|---|
-| `copper.json` = `wip/copper_seq3.json` | **Current best copper** (identical files). |
+| `copper.json` | **Current best copper.** Passes the copper precheck. |
+| `wip/copper_seq3.json` | Original handoff snapshot from `f021309`. |
 | `wip/copper_zero.json` | Router output before pour-split repair: 0 geometric conflicts, 12 nets split by the pour cut-back. |
 | `wip/copper_lc.json` | Intermediate: copper_zero plus the repairs that did not need inner2. |
 | `route.py` | Tasks and pinned escapes (`POCKET`) the copper was routed with. |
@@ -33,15 +44,12 @@ Everything lives in `source/pipeline/module/hdmi/` (run all tools from that dire
 - **Not confirmed:** `verify.py` (full split check, 10+ min) was interrupted and must be rerun. Repair traces cut new
   slots into pours, so new splits are possible; VIN_5V showed 4 pieces in an earlier verify and was not re-checked.
 
-## Next steps
+## Remaining work
 
-1. `python3 verify.py` -> must print `splits 0 spacing violations 0`.
-   If nets are split: `XCACHE=<dir> USE=0,1,2,3,4,5 DEPTH=3 POWERRIP=GPIO_IO python3 -u tools/exact-repair.py
-   copper.json out.json NET,...`, then probes, then verify again. Run repairs **one process, sequentially**:
-   parallel runs produced links that collided when merged (PI_LED_NPWR every time).
+1. Reroute the copper that cuts protected reference pours and relocate the offending vias with the existing clearance rules. Re-run the probes and `verify.py`. Run repairs **one process at a time** because parallel candidates collided when merged.
 2. `apply.py`, build, then the full pipeline: check.ts, DDR measured/freeze, carrier + outline, courtyard,
    SI (LCD bus, TMDS, DDR), IR drop for all combinations, exports/audits, HDMI gate, tsci checks.
-3. Restore the HDMI BSP (git history), package, commit, push. Ask before publishing.
+3. Build and verify the restored HDMI BSP, package the passing board, commit and push. Ask before publishing.
 
 ## Things to judge in the checks
 

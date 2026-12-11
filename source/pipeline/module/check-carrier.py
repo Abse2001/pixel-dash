@@ -52,7 +52,8 @@ for q in cj:
 check(not collisions,'no underside body overlap with official carrier U13/R4/R5: '+str(collisions))
 height={'C100N_0402':.7,'C100N_0201':.4,'C10U_0603':.9,'C1U_0402':.7,'C2U2_0402':.7,'R1K8_0201':.26,'R240_0201':.26,'R49R9_0402':.4,'R1K_0402':.4,
         # HDMI variant underside parts (maximum package heights): MS7210 QFN-56 0.9 mm, TLV75512PDRVR WSON-6 0.8 mm, 0402 passives
-        'MS7210':.9,'TLV75512PDRVR':.8,'C2U2_0402':.7,'R1K8_0402':.4,'R4K7_0402':.4,'R10K_0402':.4,'R100K_0402':.4,'R27K_0402':.4,'R5K6_0402':.4}
+        'MS7210':.9,'TLV75512PDRVR':.8,'C2U2_0402':.7,'R1K8_0402':.4,'R4K7_0402':.4,'R10K_0402':.4,'R100K_0402':.4,'R27K_0402':.4,'R5K6_0402':.4,
+        'PESD5V0S1UL':.50}  # Nexperia PESD5V0S1UL datasheet, Fig. 10, SOD882 maximum A
 unknown=[q['name'] for q in p['parts'] if q['layer']=='bottom' and q['part'] not in ('DF40_100','TESTPOINT') and (q['part'] not in height or height[q['part']]+.1>=1.5)]
 check(not unknown,'underside passive height plus 0.1 mm allowance fits 1.5 mm mating gap: '+str(unknown))
 # Plug and receptacle land rows differ by 0.37 mm; mating centers and along-row pitch must match.

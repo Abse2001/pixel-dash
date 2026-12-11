@@ -105,12 +105,20 @@ def main():
     # TMDS
     tm = sorted(n for n in set(nets.values()) if n.startswith("HDMI0_") and ("_P" in n or "_N" in n))
     T = lengths(cu, set(tm))
-    print("\nTMDS stubs (bottom, J2 pad -> MS7210 land), 0.1 mm lines at 0.4 mm pitch: Zdiff 107/119 ohm (1080/3313 prepreg)")
+    print("\nTMDS lengths from J2 to the MS7210")
+    worst_pair_skew = 0.0
     for lane in ("CLK", "TX0", "TX1", "TX2"):
         p, m = T[f"HDMI0_{lane}_P"], T[f"HDMI0_{lane}_N"]
-        print(f" {lane}: P {p['mm']:.2f} mm, N {m['mm']:.2f} mm, intra-pair skew {abs(p['ps'] - m['ps']):.1f} ps")
+        pair_skew = abs(p["ps"] - m["ps"])
+        worst_pair_skew = max(worst_pair_skew, pair_skew)
+        print(f" {lane}: P {p['mm']:.2f} mm, N {m['mm']:.2f} mm, intra-pair skew {pair_skew:.1f} ps")
     sk = max(v["ps"] for v in T.values()) - min(v["ps"] for v in T.values())
     print(f" inter-pair spread {sk:.1f} ps (HDMI 1.4 source budget: 0.15 Tbit intra-pair = 101 ps, 0.2 Tpixel inter-pair)")
+    tmds_copper = [c for c in cu["fixed"] + cu["routed"] if c["net"] in tm]
+    if any(c["kind"] != "trace" or c["layer"] != "bottom" or c["w"] != 0.1 for c in tmds_copper):
+        print("TMDS verdict: FAIL — routed geometry requires a multilayer impedance and via model.")
+        return fails + 1 + via_crosstalk()
+    print("TMDS impedance model: bottom-layer 0.1 mm traces at 0.4 mm pitch, 1080/3313 prepreg")
     # one leg: 50 ohm odd-mode environment on both sides (CM4IO + cable), stub at Zodd = Zdiff/2, fast 75 ps edge
     worst_r = 0.0
     for zd in (107.3, 119.0):
@@ -120,6 +128,9 @@ def main():
         worst_r = max(worst_r, eff)
         print(f" Zdiff {zd:.0f}: stub {td * 1e12:.1f} ps, line rho {rho:+.3f}, seen by a 75 ps edge as {100 * eff:.1f} % reflection")
     print(f"TMDS: worst reflection {100 * worst_r:.1f} % (HDMI TDR limit for a source: 100 ohm +-15 % = 7 %)")
+    tmds_ok = worst_r <= 0.07 and worst_pair_skew <= 101 and sk <= 0.2 * tpix * 1e12
+    print(f"TMDS verdict: {'PASS' if tmds_ok else 'FAIL'}")
+    fails += not tmds_ok
     fails += via_crosstalk()
     return fails
 

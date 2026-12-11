@@ -20,6 +20,7 @@ for c in cu["fixed"] + cu["routed"]:
     else:
         new.append(dict(geom=LineString(c["pts"]).buffer(c["w"] / 2, 8), net=c["net"], layers=[c["layer"]], kind="trace", new=True))
 lands = [dict(o, new=True) for o in D["lands"]]
+cutting_copper = new + lands
 # pours cut back from new copper of other nets exactly as apply.py does (0.13 mm), then split into pieces
 from model import carvable_pour, ddr_keep_zone
 _zone = ddr_keep_zone(D["objs"])
@@ -29,7 +30,8 @@ cut_nets = set()
 for o in D["objs"]:
     if o["kind"] == "pour" and carvable_pour(o["net"], o["geom"].area, o.get("ddr"), o["geom"], o["layers"][0]):
         L = o["layers"][0]
-        cutters = [n["geom"].buffer(0.13, 8) for n in new if L in n["layers"] and n["net"] != o["net"] and n["geom"].intersects(o["geom"].buffer(0.14))]
+        nearby = o["geom"].buffer(0.14)
+        cutters = [n["geom"].buffer(0.13, 8) for n in cutting_copper if L in n["layers"] and n["net"] != o["net"] and n["geom"].intersects(nearby)]
         if cutters:
             cut_nets.add(o["net"])
             cu_ = unary_union(cutters); rest = o["geom"].difference(cu_.difference(_zone.intersection(box(*cu_.bounds))))

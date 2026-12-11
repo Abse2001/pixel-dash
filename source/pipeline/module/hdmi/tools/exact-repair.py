@@ -1,19 +1,44 @@
 # exact-geometry repair of nets split by the pour cut-back: each cut-off piece is joined to another piece of its net
 # on a 0.025 mm grid; all other copper (pours already cut back as apply.py writes them) is an obstacle, except planes
 # (carvable pours >= REPAIR_CARVE_MIN outside the DDR keep zone), which the new trace may cross.
-import sys,json,os,heapq; sys.path.insert(0,os.getcwd())
+import sys,json,os,heapq,math; sys.path.insert(0,os.getcwd())
 import numpy as np, shapely
 import route as R
-from model import carvable_pour, ddr_keep_zone, LAY
+from model import BYPASS_GAP, CX, CY, MOD, carvable_pour, ddr_keep_zone, LAY
+from parts import OUTLINE
 from carve import carve
 from repair import new_copper, pieces
-from shapely.geometry import Point, LineString, box
+from shapely.geometry import Point, LineString, Polygon, box
 from shapely.ops import unary_union
 R.CIRCUIT='../../../../index.circuit.json'
 D=R.edited_cache()
 cu=json.load(open(sys.argv[1])); OUT=sys.argv[2]; ONLY=set(sys.argv[3].split(",")) if len(sys.argv)>3 else None
 USE=[int(x) for x in os.environ.get("USE","0,1,3,4,5").split(",")]; LC={2:float(os.environ.get("L2COST",3))}; H=0.025; CL=0.1; MINA=float(os.environ.get("REPAIR_CARVE_MIN",40)); PAD=float(os.environ.get("PADWIN",5))
-RW=box(-24.0,-30.2,6.0,-4.2); Z=ddr_keep_zone(D["objs"])
+edge_x, edge_y = zip(*OUTLINE)
+edge_margin = 0.3
+RW = box(min(edge_x) + edge_margin, min(edge_y) + edge_margin,
+         max(edge_x) - edge_margin, max(edge_y) - edge_margin)
+Z=ddr_keep_zone(D["objs"])
+with open(os.path.join(MOD, "frozen-inputs/protected-secondary.json")) as f:
+    windows = json.load(f)["windows"]
+reference_zones = {
+    layer: unary_union([
+        Polygon([(p["x"] - CX, p["y"] - CY) for p in w["polygon"]])
+        for w in windows if w["layer"] == layer
+    ]) for layer in LAY
+}
+protected_pours = {layer: [] for layer in LAY}
+for obj in D["objs"]:
+    if obj["kind"] == "pour":
+        layer = obj["layers"][0]
+        region = reference_zones[layer]
+        if obj["geom"].intersects(region):
+            protected_pours[layer].append((obj["net"], obj["geom"].intersection(region)))
+drill_keepout = unary_union([
+    LineString([(w[k]["x"] - CX, w[k]["y"] - CY) for k in ("a", "b")])
+    .buffer(w["radius"] / math.cos(math.pi / 16) + 0.276, 32)
+    for w in windows
+])
 POWER=("GND","VDD","VIN","CM4_1V8","CM4_3V3","PMIC","GPIO_IO","HDMI_1V2","VDDS")
 isddr=lambda o: o.get("ddr") or o["net"].startswith("DDR_")
 new=new_copper(cu,D)
@@ -30,17 +55,19 @@ allc=cut+new[:NF]+new[NF+NR:]
 from shapely.strtree import STRtree
 _pl=[o for o in D["objs"] if o["kind"]=="pour" and not isddr(o) and o["geom"].area>=MINA and carvable_pour(o["net"],o["geom"].area,o.get("ddr"),o["geom"],o["layers"][0])]
 _pt=STRtree([o["geom"] for o in _pl])
+_plane_buffers=[o["geom"].buffer(1e-6) for o in _pl]
 for o in cut:
   if o["kind"]!="pour" or o["geom"].is_empty: continue
   rp=o["geom"].representative_point()
-  o["plane"]=any(_pl[int(i)]["net"]==o["net"] and _pl[int(i)]["layers"]==o["layers"] and _pl[int(i)]["geom"].buffer(1e-6).contains(rp) for i in _pt.query(rp))
+  o["plane"]=any(_pl[int(i)]["net"]==o["net"] and _pl[int(i)]["layers"]==o["layers"] and _plane_buffers[int(i)].contains(rp) for i in _pt.query(rp))
 # floating islands (pour pieces touching no pad, via or trace of their net) connect nothing: a trace may cross them
 _nb=[o for o in allc+live if o["kind"]!="pour"]; _nt=STRtree([o["geom"] for o in _nb])
 _fl=0
 for o in cut:
   if o["kind"]!="pour" or o.get("plane") or isddr(o) or o["geom"].is_empty: continue
   L0=o["layers"][0]
-  if not any(_nb[int(i)]["net"]==o["net"] and L0 in _nb[int(i)]["layers"] and _nb[int(i)]["geom"].distance(o["geom"])<1e-6 for i in _pt.query(o["geom"].buffer(0.01)) if False) and not any(_nb[int(i)]["net"]==o["net"] and L0 in _nb[int(i)]["layers"] and _nb[int(i)]["geom"].distance(o["geom"])<1e-6 for i in _nt.query(o["geom"].buffer(0.01))):
+  nearby = _nt.query(o["geom"], predicate="dwithin", distance=1e-6)
+  if not any(_nb[int(i)]["net"]==o["net"] and L0 in _nb[int(i)]["layers"] and _nb[int(i)]["geom"].distance(o["geom"])<1e-6 for i in nearby):
     o["plane"]=True; o["floating"]=True; _fl+=1
 print("floating islands",_fl,flush=True)
 print("plane fragments",sum(1 for o in cut if o.get("plane")),"strip pours",sum(1 for o in cut if o["kind"]=="pour" and not o.get("plane")),flush=True)
@@ -73,9 +100,9 @@ def obst(o):
     g=o["geom"].intersection(Z); return None if (g.is_empty or g.area<1e-6) else g
   return o["geom"]
 def vneed(o):
-  need=0.3 if isddr(o) else CL
-  if str(o.get("ref","")).split(".")[0].startswith(("C_HS_","C_BULK_DDR","C_RETURN_DDR")): need=max(need,0.2)
-  return need
+  return max(0.3 if isddr(o) else CL, BYPASS_GAP if o.get("gap") else CL)
+def tneed(o):
+  return max(0.5 if isddr(o) else CL, BYPASS_GAP if o.get("gap") else CL)
 def simplify(pts):
   out=[pts[0]]
   for a,b in zip(pts[1:],pts[2:]):
@@ -90,7 +117,8 @@ def join(net,src,others,W):
   return None
 def join1(net,src,others,W,PAD):
   b=unary_union([o["geom"] for o in src]).intersection(RW).bounds
-  X0,Y0,X1,Y1=max(b[0]-PAD,-24),max(b[1]-PAD,-30.2),min(b[2]+PAD,6),min(b[3]+PAD,-4.2)
+  x0, y0, x1, y1 = RW.bounds
+  X0,Y0,X1,Y1=max(b[0]-PAD,x0),max(b[1]-PAD,y0),min(b[2]+PAD,x1),min(b[3]+PAD,y1)
   win=box(X0,Y0,X1,Y1)
   xs=np.arange(X0,X1+1e-9,H); ys=np.arange(Y0,Y1+1e-9,H); XX,YY=np.meshgrid(xs,ys); ny,nx=XX.shape
   def mask(gs):
@@ -101,11 +129,17 @@ def join1(net,src,others,W,PAD):
   oth=[(o,obst(o)) for o in near if o["net"]!=net]; oth=[(o,g) for o,g in oth if g is not None]
   own=[o for o in near if o["net"]==net]
   B={}
+  padded_win = win.buffer(0.3)
+  protected = {
+      layer: [geom for other_net, geom in pours if other_net != net and geom.intersects(padded_win)]
+      for layer, pours in protected_pours.items()
+  }
   for L in USE:
-    blk=mask([g.buffer((0.5 if isddr(o) else CL)+W/2,16) for o,g in oth if LAY[L] in o["layers"]])
+    blk=mask([g.buffer(tneed(o)+W/2,16) for o,g in oth if LAY[L] in o["layers"]])
     inside=mask([o["geom"].buffer(-W/2-0.005) for o in own if LAY[L] in o["layers"] and o["kind"]!="via"])
-    B[L]=blk&~inside
-  VB=mask([g.buffer(vneed(o)+0.15,16) for o,g in oth])
+    B[L]=(blk&~inside)|mask([g.buffer(0.132 + W/2, 16) for g in protected[LAY[L]]])
+  VB=mask([g.buffer(vneed(o)+0.15,16) for o,g in oth]
+          + [g.buffer(0.282, 16) for pours in protected.values() for g in pours] + [drill_keepout])
   S={L:mask([o["geom"].buffer(-0.02) for o in src if LAY[L] in o["layers"]])&~B[L] for L in USE}
   G={L:mask([o["geom"].buffer(-0.02) for c in others for o in c if LAY[L] in o["layers"]]) for L in USE}
   if not any(G[L].any() for L in USE): return "nogoal"
@@ -173,7 +207,7 @@ def join1(net,src,others,W,PAD):
         p=Point(float(xs[i]),float(ys[j]))
         if B[L][j,i]:
           for o,g in oth:
-            if LAY[L] in o["layers"] and g.distance(p)<(0.5 if isddr(o) else CL)+W/2:
+            if LAY[L] in o["layers"] and g.distance(p)<tneed(o)+W/2:
               key=(o["net"],o["kind"],LAY[L],round(o["geom"].area,1),"new" if o.get("new") else "pub"); hits.setdefault(key,(round(p.x,2),round(p.y,2)))
         if L!=Lp and VB[j,i]:
           for o,g in oth:
