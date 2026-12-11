@@ -12,6 +12,8 @@ The strongest local routing checkpoint is experimental commit `b4bd77e` on `hdmi
 
 ## Routing checkpoints and verification history
 
+- The first board-specific OpenEMS preview uses the J2 clock transition from the verified `b4bd77e` render. The extraction binds the native circuit and connectivity hashes, clips a 3.8 × 3.8 mm window, and exports exact planar copper on all six layers, with 10,486 mesh input triangles and 12 vias. The two clock vias are 0.400 mm apart. The initial model uses the published dielectric dimensions, PEC copper sheets, assumed 20 µm via plating, and two uncalibrated 100 Ω differential ports. It is an exploratory model. Port calibration, mesh and boundary convergence, copper and dielectric loss, solder mask and connector effects, and the other transitions still require qualification. Workspace files are under `/workspace/hdmi-em-tools`.
+
 - OpenEMS v0.0.35 and its dependencies now run from the isolated `/workspace/hdmi-em-tools` directory. The Python bindings ran a 35,937-cell FDTD fixture and returned finite, nonzero port data. The fixture stops at a short timestep cap and serves only as an installation check. The local dependency copies include compatibility edits for the plot-only import and deprecated NumPy aliases. The board-specific transition geometry, ports, mesh convergence and calibrated TMDS results are still pending.
 
 - An earlier inner4 SYSBOOT13 route closed the strap in the copper model on `b4bd77e`, but split GND and SYSBOOT8 and caused five copper spacing violations. It was excluded. A new local search targets the processor breakout to the existing SYSBOOT13 bottom stub without disturbing the completed transmitter-to-strap connection. It found no path, with a 4.790 mm nearest screened gap on bottom.
