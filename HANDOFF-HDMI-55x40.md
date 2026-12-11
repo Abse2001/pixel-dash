@@ -326,3 +326,5 @@ The SYSBOOT6 follow-up found no route to its pull-down and no replacement via wi
 The corrected SCL transmitter search included both endpoints but found no route. Its nearest reachable point on bottom was 10.371 mm from the connector group, near the existing transmitter via. The alternate through-via scan found no screened site around U_HDMI.pin16 with the current component placement and copper.
 
 Two bottom-layer 1.2 V shapes limit the existing transmitter SCL escape. Temporarily cutting them back shortened the closest reachable bottom-layer gap to the SCL pull-up from about 10.4 mm to 2.405 mm. The route remains open. The trial is diagnostic only while we check the remaining corridor and whether the 1.2 V links can be preserved or restored.
+
+The remaining local bottom-layer SCL gap crosses the existing C_HDMI_P1 supply pad and HDMI REXT resistor pad. Both lands remain in the verified placement.
