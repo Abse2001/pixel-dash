@@ -13,7 +13,7 @@ from shapely.ops import unary_union
 R.CIRCUIT='../../../../index.circuit.json'
 D=R.edited_cache()
 cu=json.load(open(sys.argv[1])); OUT=sys.argv[2]; ONLY=set(sys.argv[3].split(",")) if len(sys.argv)>3 else None
-USE=[int(x) for x in os.environ.get("USE","0,1,3,4,5").split(",")]; LC={2:float(os.environ.get("L2COST",3))}; H=0.025; CL=0.1; MINA=float(os.environ.get("REPAIR_CARVE_MIN",40)); PAD=float(os.environ.get("PADWIN",5))
+USE=[int(x) for x in os.environ.get("USE","0,1,3,4,5").split(",")]; LC={2:float(os.environ.get("L2COST",3))}; H=0.025; CL=0.104; MINA=float(os.environ.get("REPAIR_CARVE_MIN",40)); PAD=float(os.environ.get("PADWIN",5))
 edge_x, edge_y = zip(*OUTLINE)
 edge_margin = 0.3
 RW = box(min(edge_x) + edge_margin, min(edge_y) + edge_margin,
@@ -119,9 +119,10 @@ def obst(o):
     g=o["geom"].intersection(Z); return None if (g.is_empty or g.area<1e-6) else g
   return o["geom"]
 def vneed(o):
-  return max(0.3 if isddr(o) else CL, BYPASS_GAP if o.get("gap") else CL)
+  # Leave margin for polygon approximations and coordinate round-tripping.
+  return max(0.303 if isddr(o) else CL, BYPASS_GAP + .003 if o.get("gap") else CL)
 def tneed(o):
-  return max(0.5 if isddr(o) else CL, BYPASS_GAP if o.get("gap") else CL)
+  return max(0.503 if isddr(o) else CL, BYPASS_GAP + .003 if o.get("gap") else CL)
 def simplify(pts):
   out=[pts[0]]
   for a,b in zip(pts[1:],pts[2:]):
