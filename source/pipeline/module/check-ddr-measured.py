@@ -13,7 +13,7 @@ The DDR block stays exactly as published; new copper may come near it only at a 
     (the rules of check-ddr-freeze.py, reused).
 No baseline-update switch: the published board is read from git (hdmi/model.py BASE_COMMIT).
 """
-import hashlib, importlib.util, json, math, sys
+import argparse, hashlib, importlib.util, json, math, sys
 from pathlib import Path
 from shapely.geometry import LineString, Point, Polygon
 from shapely.ops import unary_union
@@ -32,13 +32,17 @@ def poly(q):
     return Polygon([(v["x"], v["y"]) for v in q["outer"]], [[(v["x"], v["y"]) for v in h] for h in q.get("holes", [])]).buffer(0)
 
 
-def main():
+def main(candidate=None):
     fails = []
     manifest = json.loads((M / "ddr/frozen-layout.json").read_text())
     for rel, h in manifest["files"].items():
         if hashlib.sha256((ROOT / rel).read_bytes()).hexdigest() != h: fails.append("frozen input changed: " + rel)
     bplan, broutes, bpours = base("plan"), base("routes"), base("pours")
-    plan = json.loads((M / "plan.json").read_text()); routes = json.loads((M / "routes.json").read_text()); pours = json.loads((M / "pours.json").read_text())
+    inputs = {kind: M / f"{kind}.json" for kind in ("plan", "routes", "pours")}
+    if candidate is not None:
+        kind, path = candidate
+        inputs[kind] = Path(path)
+    plan, routes, pours = (json.loads(inputs[kind].read_text()) for kind in ("plan", "routes", "pours"))
     ddr = lambda n: n.startswith("DDR_")
     key = lambda o: json.dumps(o, sort_keys=True)
     # 2. DDR copper and support parts unchanged
@@ -177,4 +181,9 @@ def main():
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--candidate", nargs=2, metavar=("KIND", "PATH"))
+    args = parser.parse_args()
+    if args.candidate and args.candidate[0] not in ("plan", "routes", "pours"):
+        parser.error("candidate KIND must be plan, routes, or pours")
+    raise SystemExit(main(args.candidate))
