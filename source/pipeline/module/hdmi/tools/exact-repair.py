@@ -4,8 +4,8 @@
 import sys,json,os,heapq,math; sys.path.insert(0,os.getcwd())
 import numpy as np, shapely
 import route as R
-from model import BYPASS_GAP, CX, CY, MOD, carvable_pour, ddr_keep_zone, LAY
-from parts import OUTLINE
+from model import BYPASS_GAP, BYPASS_PARTS, CX, CY, MOD, carvable_pour, ddr_keep_zone, LAY
+from parts import MOVED, OUTLINE
 from carve import carve
 from repair import new_copper, pieces
 from shapely.geometry import Point, LineString, Polygon, box
@@ -43,6 +43,21 @@ drill_keepout = unary_union([
 mounting_via_keepout = unary_union([
     Point(x, y).buffer(radius + 0.651, 32) for x, y, radius in D["holes"]
 ])
+# The measured release check uses planner land polygons, which can extend
+# beyond the rendered pads used for connectivity. Moved lands come from D.
+bypass_lands = {layer: [] for layer in LAY}
+with open(os.path.join(MOD, "local-carrier-pending.json")) as f:
+    planner_items = json.load(f)["model"]["items"]
+for pad in planner_items:
+    ref = pad.get("ref") or ""
+    if pad.get("kind") != "pad" or not ref.startswith(BYPASS_PARTS) or ref.split(".")[0] in MOVED:
+        continue
+    points = [(p["x"] - CX, p["y"] - CY) for p in pad["pts"]]
+    shape = Polygon(points) if len(points) > 2 else Point(points[0]).buffer(pad["r"])
+    bypass_lands[pad["layers"][0]].append((pad["net"], shape))
+for pad in D["lands"]:
+    if (pad.get("ref") or "").startswith(BYPASS_PARTS):
+        bypass_lands[pad["layers"][0]].append((pad["net"], pad["geom"]))
 POWER=("GND","VDD","VIN","CM4_1V8","CM4_3V3","PMIC","GPIO_IO","HDMI_1V2","VDDS")
 isddr=lambda o: o.get("ddr") or o["net"].startswith("DDR_")
 new=new_copper(cu,D)
@@ -151,13 +166,19 @@ def join1(net,src,others,W,PAD):
       layer: [geom for other_net, geom in pours if other_net != net and geom.intersects(padded_win)]
       for layer, pours in protected_pours.items()
   }
+  bypass = {
+      layer: [geom for other_net, geom in lands if other_net != net and geom.intersects(padded_win)]
+      for layer, lands in bypass_lands.items()
+  }
   for L in USE:
     blk=mask([g.buffer(tneed(o)+W/2,16) for o,g in oth if LAY[L] in o["layers"]])
     inside=mask([o["geom"].buffer(-W/2-0.005) for o in own if LAY[L] in o["layers"] and o["kind"]!="via"])
-    B[L]=(blk&~inside)|mask([g.buffer(0.132 + W/2, 16) for g in protected[LAY[L]]])
+    B[L]=(blk&~inside)|mask([g.buffer(0.132 + W/2, 16) for g in protected[LAY[L]]]
+                           + [g.buffer(BYPASS_GAP + W/2, 16) for g in bypass[LAY[L]]])
   via_spacing = [o["geom"].buffer(0.251, 16) for o in near if o["kind"] == "via"]
   VB=mask([g.buffer(vneed(o)+0.15,16) for o,g in oth]
           + [g.buffer(0.282, 16) for pours in protected.values() for g in pours]
+          + [g.buffer(BYPASS_GAP + .15, 16) for lands in bypass.values() for g in lands]
           + via_spacing + [drill_keepout, mounting_via_keepout])
   S={L:mask([o["geom"].buffer(-0.02) for o in src if LAY[L] in o["layers"]])&~B[L] for L in USE}
   G={L:mask([o["geom"].buffer(-0.02) for c in others for o in c if LAY[L] in o["layers"]]) for L in USE}
