@@ -2,6 +2,13 @@
 
 Branch `am3354-cm4-hdmi-55x40`. **Manufacturing hold.** The copper precheck passes. The measured freeze and TMDS checks still block release.
 
+## Current candidate
+
+- The local `hdmi-55x40-rotated-experiment` branch at `d197680` contains the rotated transmitter, relocated bypass capacitors and raw routing checkpoint `source/pipeline/module/hdmi/wip/rotated-decoupling-reset-candidate.json`. The published root layout is the pre-HDMI routing base.
+- HDMI reset moved to AM3354 ball L15 (GPIO2_20). The inner3 escape passed the measured DDR and protected-copper freeze at 0.518 mm trace, 0.328 mm via and 0.211 mm bypass-land clearance. That freeze was measured before reconnecting the transmitter-side reset branch. The reconnected checkpoint has zero spacing violations and 30 split nets in the fast copper model, including power, DDC and SYSBOOT.
+- The clearance trial using the relocated capacitor placement passed native outline, mounting, connector, spacing and short checks. Every capacitor supply pad is within 1.23 mm of its supply via. All 117 native courtyard markers passed the maximum-body review at 0.125 mm minimum gap. The experimental release tools bind that review to the exact component pairs and circuit hash.
+- The L15 board-specific firmware rebuild and final route validation are in progress. TMDS multilayer signal integrity and the final fabrication release checks remain open.
+
 ## Latest checkpoint
 
 - The copper from `f021309` had three split nets and zero spacing violations. Repaired GND, VDD_3V3 and VIN_5V. `verify.py` on the current `copper.json`, including new lands in pour cut-back, reports 56 nets checked, zero splits and zero spacing violations.
