@@ -262,6 +262,8 @@ The clock extraction also supports a compact input for future simulations. It us
 
 TX1 and TX2 full-path diagnostic inputs now have verified compact copper outlines. TX1 uses 1,385 instead of 7,254 outlines, with all 246 layer/net groups matching the nominal Yee samples. TX2 uses 1,348 instead of 6,429, with all 233 groups matching. Both band-limited runs are queued sequentially as solver capacity becomes available. They use the exact 206-net extraction and remain diagnostic until calibrated and converged HDMI evidence is available.
 
+A separate EM mesh sensitivity preserves the port anchors and nominal 0.085 mm maximum lateral step while increasing the minimum separation for inserted via anchors from 0.011 to 0.017 mm. Across all four lanes it raises the smallest lateral cells from 12.4–13.0 µm to 17.0–17.6 µm while retaining 12–16 sampled interior nodes per selected signal or return barrel. This is a candidate for a longer stable time step. The active and queued baseline solves use the original anchors.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
