@@ -138,6 +138,12 @@ The combined trial `/workspace/hdmi-runs/lcd-201-hsync-de-vsync-sysboot1-native/
 
 On the independently rendered SYSBOOT1 route, the 22 pF ±5% sweep gives 12.3% worst excursion over 48 waveform groups and provisional 0.615 ns setup and 4.118 ns hold. The 27 pF ±5% option gives 7.5%, 0.180 ns and 4.170 ns. C1555 (0402CG220J500NT) is listed as a basic 0402 C0G part with stock in the public search, making 22 pF the preferred next build for timing margin. The combined geometry currently uses 27 pF at SYSBOOT1. Wider 0402 and 0201 placement scans are underway for the other seven undamped data lines.
 
+Native verification of the combined damper trial completes at 201/201 nets with zero copper contacts. The carrier checks pass. The courtyard manifest requires review of four new LCD_DE capacitor pairs. Their measured body gaps are 0.246–0.622 mm and each passes the conservative body gap check. All three extracted HSYNC paths match the standalone HSYNC trial byte for byte. Native connectivity and these checks were performed with the placeholder 0201 land patterns.
+
+The public catalog lists Murata GRM0335C1H200JA01D (C76923), a stocked 0201 20 pF C0G capacitor. With the extracted VSYNC route and 20 pF ±5%, the provisional model gives 14.9% worst excursion in 48 waveform groups, 0.842 ns setup and 4.082 ns hold. The LCD_DE direct 20 pF sweep reaches 25.5%, and the preliminary 33 pF model has negative setup margin. A 10 Ω series resistor in the 20 pF shunt gives 14.5% nominal excursion and 0.878 ns modeled setup on the extracted route. The tolerance sweep and physical resistor placement search are underway. The 0402 HSYNC scan on the original LCD_DE-damper layout found no reachable placement.
+
+The extended TX0 run has passed 206,000 steps, near −12 dB residual. It remains outside the −50 dB convergence gate.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
