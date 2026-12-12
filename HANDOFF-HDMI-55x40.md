@@ -178,6 +178,10 @@ The 206-net build passed its pre-render DDR freeze check and entered native rend
 
 The DDR checker now reuses serialized baseline geometry and pour unions in commit `d6d935c`. The revised checker passes on the active layout. A cached-check trial on the 206-net inputs also passes, with 0.500 mm minimum trace/pour clearance to DDR copper, 0.311 mm via-to-DDR clearance and 0.201 mm to DDR bypass lands. The native renderer is still computing the board. SYSBOOT7 extraction and waveform analysis are queued against the rendered result.
 
+The SYSBOOT7 propagation estimate at a 32 ps source tap gives 19.8% peak excursion across all 96 waveform groups for the fitted 33 Ω/20 pF tolerance corners. This is a preliminary result. The exact rendered extraction is still required because the modeled excursion is close to the 20% limit.
+
+The lossless TX0 diagnostic now has an 11.199 ns port history. It still shows uncalibrated apparent gain at some frequencies. Median residual energy over the 300,000–400,000, 400,000–500,000 and latest post-500,000 step windows is −12.47, −12.83 and −12.74 dB respectively. These observations show that simply extending the run has not closed the convergence gap. The 205-net lossy model remains in progress.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
