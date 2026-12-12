@@ -108,6 +108,8 @@ The combination with the receiver-side LCD_DE damper passes native verification 
 
 The widened-board TX0 FDTD run reached 72,000 steps with −10.69 dB residual against −50 dB and slight apparent gain at 742.5 MHz and 1 GHz. The earlier lossy TX0 diagnostic also reached its iteration cap. Neither is release evidence. The extended 600,000-step TX0 run has started on the 200-net geometry. The project remains on manufacturing hold pending LCD bus and HDMI qualification.
 
+The native 201-net LCD_DE path gives 169, 5, 14 and 2 ps modeled line legs. The 33 Ω/15 pF tolerance sweep across 96 TI driver cases gives 8.2% maximum excursion. Against the 200-net clock waveform the provisional minimum setup/hold margins are 1.332 ns/3.877 ns. The 201-net clock field comparison, both CAM audits and the six DC scopes are running on the matched artwork. The initial HSYNC source site did not connect the first leg. The pending longer HDMI run still controls the HDMI release decision.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
