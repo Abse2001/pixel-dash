@@ -260,6 +260,8 @@ The older 200-net lossless TX0 run reached its 600,000-step cap at −12.63 dB r
 
 The clock extraction also supports a compact input for future simulations. It uses 1,532 outlines instead of 7,959, preserves the copper union to the same 0.00000001 mm² per-group tolerance and passes the occupancy comparison at every nominal Yee sampling location in all 278 layer/net groups. The running clock solve uses the original input. The exact TX0 solve uses its verified compact input and is constructing the FDTD operator.
 
+TX1 and TX2 full-path diagnostic inputs now have verified compact copper outlines. TX1 uses 1,385 instead of 7,254 outlines, with all 246 layer/net groups matching the nominal Yee samples. TX2 uses 1,348 instead of 6,429, with all 233 groups matching. Both band-limited runs are queued sequentially as solver capacity becomes available. They use the exact 206-net extraction and remain diagnostic until calibrated and converged HDMI evidence is available.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
