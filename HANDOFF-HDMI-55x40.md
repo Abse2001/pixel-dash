@@ -24,6 +24,10 @@ All four full DC cases and both finer critical-rail cases pass on the native-ver
 
 The 197-net revision with the existing C285151 0402 capacitors is routed and passes native connectivity, carrier checks, and physical review of all 121 courtyard pairs. The additional J2/C_LCD_RC15 pair has a 0.505 mm body gap. The trial is `/workspace/hdmi-runs/lcd-rc-0402-escape-native/`, with its Gerber audits, DC checks, and geometry-backed LCD waveform analysis underway. The 0201 comparison left all eight local TMDS launch windows unchanged, but the full TX0 window changes slightly because it includes the SYSBOOT15 damper. Full-path data must match the selected artwork.
 
+On the C285151 trial, the first carrier report flagged two underside capacitors because the part was absent from the height table. Rechecking with a conservative 1.10 mm package-height envelope, plus the existing 0.10 mm allowance, passes the 1.50 mm mating-gap check. The full DC cases, USB isolation, and physical copper-delta guard pass. The latest LCD model gives at least 0.229 V overshoot margin and 0.819 ns setup margin for the three shunts. All eight local TMDS extraction windows match the active layout. The full TX0 window still changes and requires a matched run.
+
+At the TX0 connector, the 0.52 mm antipad improved the 10 GHz diagnostic excursion to 9.99%, compared with 10.50% at 0.40 mm and 11.71% before those edits. It remains above the 7% screen and is an EM-only experiment. The C285151 revision's full-path TX1 diagnostic is now running.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
