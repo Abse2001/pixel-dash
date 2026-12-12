@@ -204,6 +204,8 @@ The first full 206-net DC case, GPIO 3.3 V with the carrier 3.3 V load, passes w
 
 The exact rendered circuit, layout inputs, native/connectivity reports, mechanical evidence, SYSBOOT7 summary and grouped TMDS copper comparison are preserved in `/workspace/hdmi-runs/lcd-206-verified-layout-snapshot.tar.gz`. All 18 archive files were hash-compared with their local source files. The companion `.sha256` identifies the complete snapshot. This is the verified layout checkpoint. Fabrication release remains on hold.
 
+An additional TX0 diagnostic is queued on the exact 206-net extraction with the grouped-verified port footprints. It uses a 2.5 GHz center and 2.5 GHz Gaussian bandwidth to test whether excitation above the 5 GHz reporting band contributes to the long tail. It retains the −50 dB convergence threshold and uses a 48,000-step diagnostic budget. It will start after the older lossless solve exits so it does not compete with both full-path runs. It is a sensitivity test and cannot independently qualify HDMI.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
