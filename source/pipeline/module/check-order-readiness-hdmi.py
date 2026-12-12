@@ -26,7 +26,7 @@ try:
  q=read(R/'dist/native-check.json')
  need(q['passed'] and q['circuitSha256']==circuit and q['inputsSha256']==inputs and q['checkerSha256']==sha(R/'check.ts'),'Current native board checks pass')
  q=read(R/'dist/exact-native-connectivity.json')
- need(q['pass_'] and q['circuitSha256']==circuit and q['inputsSha256']==inputs and q['netCount']==188,'All functional nets connected without shorts on current copper')
+ need(q['pass_'] and q['circuitSha256']==circuit and q['inputsSha256']==inputs and q['netCount']==191,'All 191 functional nets connected without shorts on current copper')
  q=read(R/'dist/usb-device-isolation.json')
  need(q['passed'] and q['circuitSha256']==circuit and q['checkerSha256']==sha(R/'check-usb-device-isolation.py') and q['minimumCopperGapMm']>=.399999,'AM3354 analog USB-ID remains isolated from carrier pin101')
  q=read(R/'dist/hdmi-copper-delta.json')
@@ -61,6 +61,10 @@ try:
   for carrier in ('3.3','1.8'):
    q=read(R/'dist'/f'rail-drop-{gpio}v-carrier-{carrier}v.json')
    need(q['scope']=='all' and not q.get('diagnosticOnly') and not q['dcFailures'] and q['circuitSha256']==circuit and q['solverSha256']==solver and q['pitchMm']<=.025 and q['mode']==gpio and q['carrierLoadRail']==carrier,f'Complete DC bounds: GPIO {gpio} V / carrier {carrier} V')
+   for analog,minimum,maximum in [('HDMI_AVDD33',2.97,3.63),('HDMI_AVDD12',1.08,1.32)]:
+    rail=q['rails'].get(analog,{})
+    need(minimum<=rail.get('lowDc',0)<=rail.get('highDc',float('inf'))<=maximum,
+         f'{analog} meets its filtered voltage range: GPIO {gpio} V / carrier {carrier} V')
  for carrier,scope in [('3.3','VIN_5V,VDD_3V3,GPIO_IO,CM4_3V3'),('1.8','CM4_1V8')]:
   suffix=hashlib.sha256(scope.encode()).hexdigest()[:10]
   q=read(R/'dist'/f'rail-drop-3.3v-carrier-{carrier}v-subset-{suffix}.json')
