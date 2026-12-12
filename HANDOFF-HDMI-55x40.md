@@ -2,11 +2,13 @@
 
 **Active layout · 193/193 nets · manufacturing hold**
 
-The active module inputs are in commit `7798eb1` on `am3354-cm4-hdmi-55x40`. Native verification found zero opens and shorts, 0.2000 mm minimum routed-edge copper clearance, the specified 55 × 40 mm outline and all four carrier mounting holes. All 120 reviewed courtyard diagnostics pass the independent body-envelope check, with a 0.13 mm minimum gap. USB0_ID remains isolated from carrier pin 101 by 0.400 mm.
+The active module inputs are in commit `3fccce5` on `am3354-cm4-hdmi-55x40`. Native verification found zero opens and shorts, 0.2000 mm minimum routed-edge copper clearance, the specified 55 × 40 mm outline and all four carrier mounting holes. All 120 reviewed courtyard diagnostics pass the independent body-envelope check, with a 0.13 mm minimum gap. USB0_ID remains isolated from carrier pin 101 by 0.400 mm.
 
 The local TLV75533PDRVR at the west side supplies HDMI digital 3.3 V, the 1.2 V regulator and the analog bead input. It takes power from VIN_5V and enable from GPIO_IO. The HDMI analog rails each have their own bead and bypass network. SYSBOOT8 and SYSBOOT12 use 33 Ω receiver series termination, with the boot straps on the AM3354 side.
 
-All four 0.025 mm DC combinations of GPIO voltage and carrier load rail pass. Verification logs and preliminary exports are under `/workspace/hdmi-runs/lcd-avdd-local-3v3-screened-caps-native/`. Both independent CAM audits and the finer 3.3 V critical-rail solve were started on these inputs. Eight exact-copper TMDS launch models were extracted from this revision. Copper in all eight extraction windows changed since the earlier simulations, so those earlier results cannot qualify this revision. Launch reruns use both horizontal fixtures and aligned vertical connector fixtures where they fit. Full-path LCD/TMDS acceptance and manufacturing release remain open.
+All four 0.025 mm DC combinations of GPIO voltage and carrier load rail pass. The first layout opened the VIN_5V link to the local regulator in the independent 3.3 V Gerber audit. The active revision extends that link into both the regulator input land and the existing via. Native, mechanical and USB isolation checks pass on the repaired revision. Its independent Gerber audits and finer-grid DC runs are in `/workspace/hdmi-runs/lcd-avdd-local-3v3-vin-pad-overlap-native/`. The 3313 DDR simulation passes with 40 Ω, 48 Ω or 60 Ω address/control drive, and the native DDR antipad check passes at 2.501 mV reflection and 2.740 mV coupling.
+
+Exact-copper TMDS launch simulations started on the previous revision in `lcd-avdd-local-3v3-screened-caps-native/tmds-inputs/`. Compare all eight launch windows with the active revision before using any of those results. LCD path sampling measured about 399 ps on SYSBOOT10 and 307 ps on SYSBOOT9. The first SYSBOOT10 33 Ω receiver termination trial must reconnect its pull-down on the processor side. Full-path LCD/TMDS acceptance and manufacturing release remain open.
 
 ## Routing history
 
