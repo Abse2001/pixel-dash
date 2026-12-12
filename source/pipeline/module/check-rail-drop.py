@@ -94,8 +94,18 @@ if hdmi:
  loads['VDD_3V3']['V_R_GPIO_3V3_pin1' if mode=='3.3' else 'V_U_GPIO_1V8_pin6']=gpio_total
  if mode=='1.8':loads['GPIO_1V8']['V_R_GPIO_1V8_pin1']=gpio_total
  parts_by_name={part['name']:part for part in p['parts']}
+ hdmi_3v3_parent='VDD_3V3'
+ if 'U_HDMI_3V3' in parts_by_name:
+  ldo=parts_by_name['U_HDMI_3V3']
+  assert ldo['part']=='TLV75533PDRVR'
+  assert ldo['nets']=={'pin1':'HDMI_3V3','pin3':'GND','pin4':'GPIO_IO','pin6':'VIN_5V','pin7':'GND'}
+  hdmi_3v3_parent='HDMI_3V3'
+  loads[hdmi_3v3_parent]={tag:loads['VDD_3V3'].pop(tag) for tag in ('U_HDMI.pin13','U_HDMI.pin19',f'U_HDMI_1V2.{input_pin}')}
+  sources[hdmi_3v3_parent]='U_HDMI_3V3.pin1'
+  loads['VIN_5V']['U_HDMI_3V3.pin6']=sum(loads[hdmi_3v3_parent].values())+.001
+  loads['GPIO_IO']['U_HDMI_3V3.pin4']=.000001
  for name,upstream,filtered,pins,limits in (
-  ('FB_HDMI_AVDD33','VDD_3V3','HDMI_AVDD33',(19,),(2.97,3.63)),
+  ('FB_HDMI_AVDD33',hdmi_3v3_parent,'HDMI_AVDD33',(19,),(2.97,3.63)),
   ('FB_HDMI_AVDD12','HDMI_1V2','HDMI_AVDD12',(23,28),(1.08,1.32)),
  ):
   if name not in parts_by_name:continue
@@ -226,10 +236,10 @@ for net,ls in loads.items():
   nominal=3.3 if net=='CM4_3V3' else 1.8;connector=[res[net]['loadPointDeltaMv'][tag] for tag in ls if tag.startswith('J1.')];lo_delta=min(connector);hi_delta=max(0.,max(connector))
   res[net].update(lowDcAtConnector=low+lo_delta/1000,highDcAtConnector=high+hi_delta/1000,highNoLoad=high,remainingLowBudgetMv=(low-nominal*.975)*1000+lo_delta,remainingHighBudgetMv=(nominal*1.025-high)*1000-hi_delta)
   if low+lo_delta/1000<nominal*.975 or high+hi_delta/1000>nominal*1.025:fails.append(net)
- elif net=='HDMI_1V2':
+ elif net in ('HDMI_1V2','HDMI_3V3'):
   # TLV755P section 5.5: combine accuracy and load regulation in a 2% DC estimate.
-  low=1.2*.98-drop/1000;high=1.2*1.02+max(0.,res[net]['maxSinkDeltaMv'])/1000
-  limits=(1.08,1.32)  # MS7210 table 9.2, DVDD12 and AVDD12.
+  nominal,limits=(1.2,(1.08,1.32)) if net=='HDMI_1V2' else (3.3,(2.97,3.63))
+  low=nominal*.98-drop/1000;high=nominal*1.02+max(0.,res[net]['maxSinkDeltaMv'])/1000
   res[net].update(lowDc=low,highDc=high,allowed=limits)
   if low<limits[0] or high>limits[1]:fails.append(net)
  elif net in ('VDD_CORE','VDD_MPU','VDDS_DDR','VDD_1V8','VDD_3V3','PMIC_LDO2','VDDS_RTC','GPIO_1V8'):
@@ -251,6 +261,15 @@ if 'GPIO_IO' in res and 'rasterDisconnectedLoadCells' not in res['GPIO_IO']:
   high=rail['highNoLoad']+max(0.,res['GPIO_IO']['maxSinkDeltaMv'])/1000
   limits=(3.135,3.465) if mode=='3.3' else (1.71,1.89);res['GPIO_IO'].update(lowDc=low,highDc=high,allowed=limits,selectorMaxResistanceOhm=.011,upstreamTap=tag,upstreamTapLowDc=tap_low)
   if low<limits[0] or high>limits[1]:fails.append('GPIO_IO')
+if 'HDMI_3V3' in res:
+ assert 'VIN_5V' in res and 'GPIO_IO' in res and 'lowDc' in res['GPIO_IO'], 'Include VIN_5V, GPIO_IO and the selected IO upstream rail'
+ source=res['VIN_5V']['loadPointDeltaMv']['U_HDMI_3V3.pin6']
+ vin=4.75+source/1000
+ enable=res['GPIO_IO']['lowDc']
+ res['HDMI_3V3'].update(minimumInputDc=vin,minimumEnableDc=enable)
+ # Max 358 mV dropout at 500 mA over temperature plus headroom.
+ if vin<3.75 or enable<1.1:fails.append('HDMI_3V3: input or enable headroom')
+
 # Bound AVDD through the catalog bead at a conservative hot DCR.
 # Upstream lowDc already uses the worst loadpoint, including the bead input.
 for filtered,(upstream,tap,limits) in analog_beads.items():

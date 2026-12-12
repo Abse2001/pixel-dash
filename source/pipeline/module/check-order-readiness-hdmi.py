@@ -1,5 +1,5 @@
 """HDMI-board release gate: the same acceptance evidence as check-order-readiness.py, with the three
-HDMI substitutions (188 nets, measured DDR rule, documented HDMI copper delta). Never places an order."""
+HDMI substitutions (193 nets, measured DDR rule, documented HDMI copper delta)."""
 from pathlib import Path
 import argparse,csv,hashlib,io,json,os,subprocess,sys
 from zipfile import ZipFile
@@ -26,7 +26,7 @@ try:
  q=read(R/'dist/native-check.json')
  need(q['passed'] and q['circuitSha256']==circuit and q['inputsSha256']==inputs and q['checkerSha256']==sha(R/'check.ts'),'Current native board checks pass')
  q=read(R/'dist/exact-native-connectivity.json')
- need(q['pass_'] and q['circuitSha256']==circuit and q['inputsSha256']==inputs and q['netCount']==191,'All 191 functional nets connected without shorts on current copper')
+ need(q['pass_'] and q['circuitSha256']==circuit and q['inputsSha256']==inputs and q['netCount']==193,'All 193 functional nets connected without shorts on current copper')
  q=read(R/'dist/usb-device-isolation.json')
  need(q['passed'] and q['circuitSha256']==circuit and q['checkerSha256']==sha(R/'check-usb-device-isolation.py') and q['minimumCopperGapMm']>=.399999,'AM3354 analog USB-ID remains isolated from carrier pin101')
  q=read(R/'dist/hdmi-copper-delta.json')
@@ -61,6 +61,10 @@ try:
   for carrier in ('3.3','1.8'):
    q=read(R/'dist'/f'rail-drop-{gpio}v-carrier-{carrier}v.json')
    need(q['scope']=='all' and not q.get('diagnosticOnly') and not q['dcFailures'] and q['circuitSha256']==circuit and q['solverSha256']==solver and q['pitchMm']<=.025 and q['mode']==gpio and q['carrierLoadRail']==carrier,f'Complete DC bounds: GPIO {gpio} V / carrier {carrier} V')
+   regulator=q['rails'].get('HDMI_3V3',{})
+   need(2.97<=regulator.get('lowDc',0)<=regulator.get('highDc',float('inf'))<=3.63
+        and regulator.get('minimumInputDc',0)>=3.75 and regulator.get('minimumEnableDc',0)>=1.1,
+        f'HDMI 3.3 V regulator and its input/enable headroom meet DC bounds: GPIO {gpio} V / carrier {carrier} V')
    for analog,minimum,maximum in [('HDMI_AVDD33',2.97,3.63),('HDMI_AVDD12',1.08,1.32)]:
     rail=q['rails'].get(analog,{})
     need(minimum<=rail.get('lowDc',0)<=rail.get('highDc',float('inf'))<=maximum,
