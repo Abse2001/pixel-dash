@@ -212,6 +212,8 @@ The final routed-centerline delay screen estimates intra-pair skew of 7.195 ps o
 
 Public catalog spot-check for the 206-net prototype lists 27 AM3354 processors (C128768), 119 DDR3L devices (C2831669), 1,719 MS7210 transmitters (C2914249), and 6,211 DF40 connectors (C531031). Those listings are point-in-time counts. The sampled exact-SKU responses for the four damping passives did not report stock quantities, although broader catalog results listed C1555, C107002 and C76923 stock. No stock has been reserved. Both fabrication audits and the remaining full DC cases are still running.
 
+The second full 206-net DC case, GPIO 3.3 V with the carrier 1.8 V load, passes all 17 modeled rails. The 1.8 V GPIO full-board cases and two refined critical-rail cases remain in progress alongside fabrication and HDMI checks.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
