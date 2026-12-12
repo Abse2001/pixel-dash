@@ -1,10 +1,14 @@
 # Handoff: HDMI (MS7210) inside the 55 x 40 CM4 outline
 
-Branch `am3354-cm4-hdmi-55x40`. **Manufacturing hold.** The rotated candidate passes the measured freeze. Five open nets block routing completion. Power, signal-integrity and fabrication qualification remain before release.
+Branch `am3354-cm4-hdmi-55x40`. **Manufacturing hold.** The rotated candidate passes the measured freeze. Four open nets block routing completion. Power, signal-integrity and fabrication qualification remain before release.
 
 ## Current native-verified checkpoint
 
-The strongest local routing checkpoint is experimental commit `91d1c07` on `hdmi-55x40-rotated-experiment`. The `ms7210-180-V8-sda-V17-reset-5-open-porz-trial` files under `source/pipeline/module/hdmi/wip/` preserve matching copper, placement and courtyard review. Native and exact checks confirm 183 of 188 nets connected, zero shorts, and all 120 courtyard reviews passing. The measured and rendered DDR freeze checks pass. SYSBOOT3, LCD_VSYNC, SYSBOOT9, ground and CPU_PORZ are connected. The remaining opens are SYSBOOT0/7/10/12/13. New widened diagnostics still found no connection for SYSBOOT0 or SYSBOOT13, with nearest gaps of 5.325 mm on top and 4.815 mm on bottom respectively.
+The strongest local routing checkpoint is experimental commit `4ea50fa` on `hdmi-55x40-rotated-experiment`. The `ms7210-180-V8-sda-V17-reset-4-open-sysboot0-trial` files under `source/pipeline/module/hdmi/wip/` preserve matching copper, placement and courtyard review. Native and exact checks confirm 184 of 188 nets connected, zero shorts, and 120 courtyard reviews passing. Drill clearances and the measured and rendered DDR freeze checks pass. SYSBOOT0, SYSBOOT8, HDMI_I2C_SCL and HDMI0_SDA are connected. The remaining opens are SYSBOOT7/10/12/13.
+
+Direct processor-to-transmitter searches for SYSBOOT7/10/12 on the four-open geometry found no route. SYSBOOT12 has no screened launch grid points, and its repour-aware in-pad scan found no alternate via. DDR_A10 copper and the supply and ground pours bound that escape.
+
+The preceding five-open checkpoint is experimental commit `91d1c07` on `hdmi-55x40-rotated-experiment`. The `ms7210-180-V8-sda-V17-reset-5-open-porz-trial` files under `source/pipeline/module/hdmi/wip/` preserve matching copper, placement and courtyard review. Native and exact checks confirm 183 of 188 nets connected, zero shorts, and all 120 courtyard reviews passing. The measured and rendered DDR freeze checks pass. SYSBOOT3, LCD_VSYNC, SYSBOOT9, ground and CPU_PORZ are connected. The remaining opens are SYSBOOT0/7/10/12/13. New widened diagnostics still found no connection for SYSBOOT0 or SYSBOOT13, with nearest gaps of 5.325 mm on top and 4.815 mm on bottom respectively.
 
 The SYSBOOT13 bottom span crosses existing strap, host SCL and hot-plug copper. A repour-aware in-pad screen found no alternate U1.V3 escape. The screened-via diagnostic identifies an inner2 detour competing with host SCL and the SYSBOOT9 pour. The first targeted cutback preserved the 4.815 mm minimum bottom-layer gap and did not close SYSBOOT13.
 
@@ -18,7 +22,7 @@ The reverse-order trial reconnects LCD_DE on inner1 after temporarily removing 1
 
 The LCD_DE-first SYSBOOT13 geometry has no screened through-via sites in the processor-side gap window. The closest rejected sites overlap protected DDR bypass ground lands or their drill clearances. The SYSBOOT0 top-span audit crosses DDR_A14 and the HDMI transmitter pad row. A separate SYSBOOT0 diagnostic limited to screened via transitions identifies a bottom SYSBOOT8 crossing and an inner2 host SCL crossing.
 
-A new SYSBOOT0 trial uses 11.341 mm of bottom copper. It restores SYSBOOT8 first, then host SCL, then HDMI DDC SDA. The copper verifier confirms four opens and zero spacing violations, with only SYSBOOT7/10/12/13 remaining. The trial is staged for native and exact connectivity, drill clearance, frozen DDR and courtyard checks.
+A new SYSBOOT0 trial uses 11.341 mm of bottom copper. It restores SYSBOOT8 first, then host SCL, then HDMI DDC SDA. The copper verifier confirms four opens and zero spacing violations, with only SYSBOOT7/10/12/13 remaining. The native results are recorded above.
 
 The preceding six-open checkpoint is experimental commit `5bcd485` on `hdmi-55x40-rotated-experiment`. The `ms7210-180-V8-sda-V17-reset-6-open-trial` files under `source/pipeline/module/hdmi/wip/` preserve matching copper, placement and courtyard review. Native and exact checks confirm 182 of 188 nets connected, zero shorts, and all 120 courtyard reviews passing. Only SYSBOOT0/3/7/10/12/13 remain open. The hardware trial uses SDA on V8 (GPIO1_5) and reset on V17 (GPIO1_27). The BSP still uses V6 and L15, so the matching pin mapping changes remain required before release.
 
