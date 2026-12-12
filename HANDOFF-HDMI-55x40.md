@@ -1,16 +1,12 @@
 # Handoff: HDMI (MS7210) inside the 55 x 40 CM4 outline
 
-**Active layout · 193/193 nets · manufacturing hold**
+**Active layout · 194/194 nets · manufacturing hold**
 
-The active module inputs are in commit `3fccce5` on `am3354-cm4-hdmi-55x40`. Native verification found zero opens and shorts, 0.2000 mm minimum routed-edge copper clearance, the specified 55 × 40 mm outline and all four carrier mounting holes. All 120 reviewed courtyard diagnostics pass the independent body-envelope check, with a 0.13 mm minimum gap. USB0_ID remains isolated from carrier pin 101 by 0.400 mm.
+The active board inputs are at `199b9e2` on `am3354-cm4-hdmi-55x40`. The native connectivity, both independent CAM audits, four full DC cases, two finer critical-rail checks, USB isolation, carrier mechanical checks and DDR preservation pass. The copper-to-routed-edge clearance is at least 0.20 mm. The supplier-stackup DDR simulation passes, and the DDR geometry remains frozen.
 
-The local TLV75533PDRVR at the west side supplies HDMI digital 3.3 V, the 1.2 V regulator and the analog bead input. It takes power from VIN_5V and enable from GPIO_IO. The HDMI analog rails each have their own bead and bypass network. SYSBOOT8 and SYSBOOT12 use 33 Ω receiver series termination, with the boot straps on the AM3354 side.
+SYSBOOT10 now has a 33 Ω receiver series resistor. Its pull-down is on the MS7210 side of that resistor. The boot check includes both resistors at their 1% tolerance and a 1.71 V low supply corner. The sampled copper path and diagnostic wave model give 0.600 V peak overshoot at 90 Ω versus 1.003 V on the prior layout and a 0.660 V limit. SYSBOOT8 and SYSBOOT12 retain their 33 Ω resistors.
 
-Both GPIO assembly Gerber audits pass with zero opens or shorts on the active revision. The first export opened the VIN_5V link to the local regulator. The active revision extends this trace into both the regulator input land and the existing via. All four 0.025 mm DC combinations and both 0.0125 mm critical-rail scopes pass. The rendered copper delta against the previous CM4 release is fully accounted for. The 3313 DDR simulation passes with 40 Ω, 48 Ω or 60 Ω address/control drive, and the native DDR antipad check passes at 2.501 mV reflection and 2.740 mV coupling. Evidence is under `/workspace/hdmi-runs/lcd-avdd-local-3v3-vin-pad-overlap-native/`.
-
-Six of the eight TMDS launch windows match the immediately preceding simulation revision. The clock and TX0 transmitter windows changed by 0.000013 mm² of top VIN_5V each, and reruns are queued on the active geometry. The uncalibrated fixture results remain diagnostic. LCD path sampling found about 399 ps on SYSBOOT10 and 307 ps on SYSBOOT9. The conservative SYSBOOT10 model gives 1.003 V peak at 90 Ω with no termination and 0.608 V with 33 Ω, against a 0.660 V limit. At 90 Ω, undamped SYSBOOT6, SYSBOOT9 and SYSBOOT15 also exceed the modeled limit.
-
-A separate 194-net SYSBOOT10 termination trial passes native checks and the updated boot-strap topology and voltage checks. R_SYSBOOT10 is on the MS7210 side of the 33 Ω series resistor, so the boot threshold check includes both resistor tolerances and uses a 1.71 V low supply corner. Its evidence is under `/workspace/hdmi-runs/lcd-sysboot10-receiver-side-strap-native/`. It remains a separate trial pending its Gerber audits and electrical validation. Full-path LCD/TMDS acceptance and manufacturing release remain open.
+Evidence is under `/workspace/hdmi-runs/lcd-sysboot10-receiver-side-strap-native/`. All eight local TMDS launch extraction windows are geometrically identical to the preceding 193-net layout. The quantitative LCD/TMDS release checks remain open. In the 90 Ω LCD diagnostic SYSBOOT6, SYSBOOT9 and SYSBOOT15 still exceed the modeled limit. The supplier-stackup models and local EMI simulations remain diagnostic pending full-path validation.
 
 ## Routing history
 
