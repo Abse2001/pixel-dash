@@ -294,10 +294,12 @@ export const INV_LVC1G04_DCK=ownChip("INV_LVC1G04_DCK","SN74LVC1G04DCKR","C8207"
 export const NFET_AO3400 = ownChip("NFET_AO3400", "AO3400A", "C20917")
 export const C22U_0805 = ownChip("C22U_0805", "CL21A226MAQNNNE", "C45783")
 export const R1_0805 = ownChip("R1_0805", "0805W8F100KT5E", "C25271")
-export const R1K8_0201 = (props: any) => <resistor {...props} resistance="1.8k" manufacturerPartNumber="RC0201FR-071K8L" supplierPartNumbers={{ jlcpcb: ["C295785"] }} footprint={<footprint>
+const yageoRc0201Footprint = <footprint>
   <smtpad portHints={["pin1"]} pcbX="-0.241554mm" pcbY="0mm" width="0.3031mm" height="0.324mm" shape="rect" />
   <smtpad portHints={["pin2"]} pcbX="0.241554mm" pcbY="0mm" width="0.3031mm" height="0.324mm" shape="rect" />
-</footprint>} />
+</footprint>
+export const R1K8_0201 = (props: any) => <resistor {...props} resistance="1.8k" manufacturerPartNumber="RC0201FR-071K8L" supplierPartNumbers={{ jlcpcb: ["C295785"] }} footprint={yageoRc0201Footprint} />
+export const R33_0201 = (props: any) => <resistor {...props} resistance="33" manufacturerPartNumber="RC0201FR-0733RL" supplierPartNumbers={{ jlcpcb: ["C295794"] }} footprint={yageoRc0201Footprint} />
 export const R16K2_0P1_0402 = (props: any) => <resistor {...props} resistance="16.2k" manufacturerPartNumber="PTFR0402B16K2N9" supplierPartNumbers={{jlcpcb:["C2693061"]}} footprint={<footprint>
   <smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.54mm" shape="rect" />
   <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.54mm" shape="rect" />
@@ -335,13 +337,14 @@ POWER_INFO.NFET_AO3400 = ["AO3400A", "SOT-23", "C20917", null]
 POWER_INFO.C22U_0805 = ["22uF 25V X5R", "0805", "C45783", null]
 POWER_INFO.R1_0805 = ["1R 1% 0.125W pulse discharge", "0805", "C25271", null]
 POWER_INFO.R1K8_0201 = ["1.8k 1%", "0201", "C295785", "R0201"]
+POWER_INFO.R33_0201 = ["33R 1%", "0201", "C295794", "R0201"]
 POWER_INFO.R16K2_0P1_0402 = ["PTFR0402B16K2N9 16.2k 0.1% 10ppm/K", "0402", "C2693061", "R0402"]
 POWER_INFO.R3K6_0P1_0402 = ["ARG02BTC3601 3.6k 0.1% 25ppm/K", "0402", "C5137158", "R0402"]
 POWER_INFO.R2K_0P1_0402 = ["RT0402BRB072KL 2k 0.1% 10ppm/K", "0402", "C852373", "R0402"]
 POWER_INFO.R1K_0P1_0402 = ["RT0402BRB071KL 1k 0.1% 10ppm/K", "0402", "C852354", "R0402"]
 POWER_INFO.BUF_LVC1G07_DCK=["SN74LVC1G07DCKR open-drain buffer","SC70-5","C7830",null]
 POWER_INFO.INV_LVC1G04_DCK=["SN74LVC1G04DCKR inverter","SC70-5","C8207",null]
-export const POWER_COMP: Record<string, any> = { BUF_LVC1G07_DCK, INV_LVC1G04_DCK, NFET_DMN2053UW, R3K6_0P1_0402, R2K_0P1_0402, R1K_0P1_0402, R16K2_0P1_0402, LDO_GPIO_1V8, INV_LVC1G04, NFET_AO3400, C22U_0805, R1_0805, R1K8_0201, LEVEL_TXU0104, I2C_TCA9517, DNP_C0402, TESTPOINT, RESET_TPS3808, RESET_TPS3808_G18, RESET_TPS3808_G33, R0_0402, R90K9_0P1_0402, R20K2_0P1_0402, R20K_0P1_0402, R10K_0P1_0402, PMIC_TPS65217D, LS_TPS22918, BUCK_TLV62569, BUF_LVC1G07, C2U2_0402, C4U7_0402, C1N_0402, R100K_0402, R10K_0402, R4K7_0402, R22K_0402, R20K_0402, R1K8_0402, R10K_0201, L2U2_1008 }
+export const POWER_COMP: Record<string, any> = { BUF_LVC1G07_DCK, INV_LVC1G04_DCK, NFET_DMN2053UW, R3K6_0P1_0402, R2K_0P1_0402, R1K_0P1_0402, R16K2_0P1_0402, LDO_GPIO_1V8, INV_LVC1G04, NFET_AO3400, C22U_0805, R1_0805, R1K8_0201, R33_0201, LEVEL_TXU0104, I2C_TCA9517, DNP_C0402, TESTPOINT, RESET_TPS3808, RESET_TPS3808_G18, RESET_TPS3808_G33, R0_0402, R90K9_0P1_0402, R20K2_0P1_0402, R20K_0P1_0402, R10K_0P1_0402, PMIC_TPS65217D, LS_TPS22918, BUCK_TLV62569, BUF_LVC1G07, C2U2_0402, C4U7_0402, C1N_0402, R100K_0402, R10K_0402, R4K7_0402, R22K_0402, R20K_0402, R1K8_0402, R10K_0201, L2U2_1008 }
 
 // ---- HDMI transmitter block (on-module IT66121FN, see hdmi/parts.py) ----
 // IT66121FN QFN-64 9 x 9 mm, 0.5 mm pitch (ITE datasheet rev 0.99 fig. 17: b 0.18-0.30, L 0.30-0.50, EP 3.58/3.78/3.98).
