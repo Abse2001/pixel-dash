@@ -134,6 +134,10 @@ The SYSBOOT1 direct-capacitor trial at (-8.104, -10.508) mm passes native connec
 
 At 180,978 steps the extended 200-net TX0 run had about −11 dB residual, with −50 dB required by the current convergence gate. The audited 201-net artwork changes about 0.255 mm² of bottom ground copper in the TX0 and clock extraction windows, so it needs matching full-path HDMI evidence. The manufacturing hold remains active.
 
+The combined trial `/workspace/hdmi-runs/lcd-201-hsync-de-vsync-sysboot1-native/` fits the HSYNC RC damper and LCD_DE, VSYNC and SYSBOOT1 direct caps in one routing model. It reports zero split nets and the same ten previously reviewed spacing diagnostics reported by the individual trials. Native verification and exact path extraction are underway. LCD_DE and VSYNC still use 0201 geometry placeholders. The public assembly catalog search found no matching 22 pF or 33 pF 0201 capacitor, so stock and a production land pattern remain unverified for both.
+
+On the independently rendered SYSBOOT1 route, the 22 pF ±5% sweep gives 12.3% worst excursion over 48 waveform groups and provisional 0.615 ns setup and 4.118 ns hold. The 27 pF ±5% option gives 7.5%, 0.180 ns and 4.170 ns. C1555 (0402CG220J500NT) is listed as a basic 0402 C0G part with stock in the public search, making 22 pF the preferred next build for timing margin. The combined geometry currently uses 27 pF at SYSBOOT1. Wider 0402 and 0201 placement scans are underway for the other seven undamped data lines.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
