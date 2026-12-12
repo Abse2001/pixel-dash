@@ -274,6 +274,8 @@ The exact TX0 diagnostic reported 1,303 steps after 18m25s of time stepping, abo
 
 A 742.5 Mb/s pulse reconstruction from the earlier 200-net TX0 port history gives a normalized center sample of 0.986 and adjacent-symbol samples no larger than 0.008 in the tested windows. The raw in-band transfer still exceeds unity and the reference run did not converge. This is a provisional board-path diagnostic for the 720p timing case, not evidence of a passing HDMI eye on the 206-net layout.
 
+The normal and throughput-trial TX0 inputs export byte-identical 3D geometry XML. A separate XML comparison confirms identical clock mesh, dielectric materials, source, ports, probes and all 91 via barrels between the original and compact runs. The copper union and sampled occupancy checks were performed separately. A follow-on comparison is queued to measure first-block solver speed and overlapping port sample differences when the short trial finishes.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
