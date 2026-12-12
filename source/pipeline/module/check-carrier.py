@@ -72,6 +72,9 @@ check(not collisions,'no underside body overlap with official carrier U13/R4/R5:
 height={'C100N_0402':.7,'C100N_0201':.4,'C10U_0603':.9,'C1U_0402':.7,'C2U2_0402':.7,'R1K8_0201':.26,'R33_0201':.30,'R240_0201':.26,'R49R9_0402':.4,'R1K_0402':.4,
         # HDMI variant underside parts (maximum package heights): MS7210 QFN-56 0.9 mm, TLV75512PDRVR WSON-6 0.8 mm, 0402 passives
         'MS7210':.9,'TLV75512PDRVR':.8,'C2U2_0402':.7,'R1K8_0402':.4,'R4K7_0402':.4,'R10K_0402':.4,'R100K_0402':.4,'R27K_0402':.4,'R5K6_0402':.4,
+        # C285151's library model uses a 0.25 mm Z offset. Use 1.10 mm as
+        # a conservative height envelope for this 1.0 x 0.5 mm C0G package.
+        'C15P_0402':1.1,
         'FB90_0402':.80,'PESD5V0S1UL':.50}  # TDK MPZ1005 package and Nexperia SOD882 height bounds
 unknown=[q['name'] for q in p['parts'] if q['layer']=='bottom' and q['part'] not in ('DF40_100','TESTPOINT') and (q['part'] not in height or height[q['part']]+.1>=1.5)]
 check(not unknown,'underside passive height plus 0.1 mm allowance fits 1.5 mm mating gap: '+str(unknown))
