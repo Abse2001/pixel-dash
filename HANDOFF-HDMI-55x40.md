@@ -220,6 +220,8 @@ The 206-net CAM export was restarted through an aperture lookup cache in the iso
 
 Both 206-net assembly previews have 53 catalog BOM lines and 265 placements, with an LCSC code for every line. Each placement matches the exact rendered board position, layer and rotation. Both BOMs match their placement lists. The only population difference is the selected 3.3 V or 1.8 V GPIO link. The preview and comparison log are in the candidate directory. The Gerber and stencil audits still run separately.
 
+The third full 206-net DC case, GPIO 1.8 V with the carrier 3.3 V load, passes all 18 modeled rails. At the low corner, GPIO_IO is 1.735430 V, HDMI_3V3 is 3.232461 V, HDMI_AVDD33 is 3.231982 V and HDMI_AVDD12 is 1.171428 V. The fourth full case and refined replays remain pending. The cached CAM converter also reproduces all 17 audited 205-net 1.8 V files after excluding timestamps, matching the earlier 3.3 V equivalence result.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
