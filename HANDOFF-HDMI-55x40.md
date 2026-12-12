@@ -36,6 +36,8 @@ The widened HDMI trial now passes native verification at 197/197 nets and zero s
 
 A local field solve sampled the rendered reference copper along SYSBOOT2, SYSBOOT10, SYSBOOT11 and SYSBOOT12. The segmented LCD waveform diagnostic stays within the 0.660 V overshoot limit at nominal modeled impedance. At +10% impedance, with a 110 Ω fallback for gaps between samples, SYSBOOT2 reaches 0.676 V and SYSBOOT11 reaches 0.712 V. SYSBOOT10 and SYSBOOT12 remain under the limit with their installed series resistors. Denser field sampling and independent 0402 damper routing trials for SYSBOOT2 and SYSBOOT11 are underway. The 110 Ω fallback and +10% scale are sensitivity assumptions. These results do not establish fabrication tolerances or close LCD sign-off.
 
+The denser LCD screen uses 7.5 µm cells at 1.50 mm stations. It reproduces the +10% impedance sensitivity on SYSBOOT2 (0.685 V) and SYSBOOT11 (0.716 V), against 0.660 V. The first traces between each damping resistor and capacitor routed on top. The signal pickup and ground connections still need to clear routing and native checks.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
