@@ -306,7 +306,7 @@ In the 0.612 ns of common port history available at comparison, the earlier 200-
 
 TX1 reached 1,830 steps in 12m04s, with its second block at 0.3733 seconds per step. At 27.295 fs per step this block advances about 0.073 ps of simulated time per wall second. The current CLK and TX0 runs reached 5,216 and 7,818 steps respectively and are still in excitation. The geometrically equivalent wider-band lossy TX0 run reached roughly 0.65 ns simulated time, about 0.08 ns past excitation, with residual −11.38 dB. The transient is still above the convergence criterion.
 
-The wider-band TX0 loss run reached 36,456 steps, about 0.699 ns of modeled time and 0.126 ns past the excitation endpoint. The energy is −11.19 dB at this checkpoint. In the interval from 0.574 to 0.687 ns, its residual was 0.44–0.73 dB below the earlier lossless run at matching time steps. The return copper differs between those models, so that comparison cannot isolate dielectric loss or establish later convergence. Exact-layout diagnostics continue and the manufacturing hold remains.
+The wider-band TX0 loss run reached 41,664 steps, about 0.799 ns of modeled time and 0.226 ns past excitation. Residual energy varied from −11.47 to −11.87 dB over 0.749–0.799 ns and finished that window at −11.72 dB. At the same five time steps the residual was 0.88–0.99 dB below the earlier lossless run. The return copper differs between those models, so the comparison cannot isolate dielectric loss. The result remains above the −50 dB convergence criterion.
 
 ## Routing history
 
