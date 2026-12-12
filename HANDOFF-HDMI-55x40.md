@@ -116,6 +116,10 @@ Both GPIO Gerber audits pass on the 201-net trial with zero opens and shorts. Af
 
 At their existing taps, the package-loaded nominal shunt models give 15.1% for SYSBOOT6 and 13.9% for SYSBOOT9. SYSBOOT15 gives 28.4% with its original 15 pF and 14.4% with the catalog-listed 27 pF, with unchanged resistor and footprint. Tolerance and matched timing checks are running for the SYSBOOT15 value change. This change is not included in the audited 201-net board.
 
+The wider 0.50 mm maximum sync trace trial reaches 34.7% HSYNC and 48.6% VSYNC excursion in the field-based screen. It is excluded. A 27 pF direct-capacitor diagnostic at a short receiver stub gives 14.5% HSYNC and 17.2% VSYNC, with worst absolute stable crossings around 5.35 ns. The first placements did not connect their signal legs. A receiver-side HSYNC RC trial is testing the existing LCD_DE shunt site separately to determine whether the controls need a joint placement change. The current verified 201-net artwork retains its LCD_DE damper.
+
+The existing SYSBOOT15 footprint with C107002 (27 pF ±5%) gives 15.6% worst excursion over 96 package-loaded tolerance cases. The provisional minimum setup and hold margins are 0.279 ns and 3.959 ns against the matched 201-net clock path. A value-only rebuild is in progress. SYSBOOT1's wider ground search and SYSBOOT13's first signal route stay open. The extended TX0 run has passed 60,000 steps and still carries substantial residual energy.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
