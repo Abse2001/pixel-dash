@@ -192,6 +192,10 @@ The late lossless TX0 port spectrum still contains persistent peaks, including r
 
 The extracted SYSBOOT7 waveform model passes the provisional 20% limit with 19.5% maximum excursion across all 96 fitted 33 Ω/20 pF tolerance waveform groups. The minimum clock-relative setup and hold margins are 0.915 ns and 3.860 ns. The model uses approximately 34/163/1/5 ps line legs. The TX0 copper, window, layers and via geometry also match between the 205-net and 206-net renders, so the same dielectric-loss diagnostic applies to that exact TX0 geometry. Full-path HDMI convergence and the latest paired CAM/DC verification remain open.
 
+The final grouped full-path TMDS comparison finds identical clock and all three data-pair copper geometries and via coordinates between the 205-net and 206-net layouts, to a symmetric-difference reporting tolerance of 0.00000001 mm². The corrected comparison combines all polygon records for each layer and net before comparing them. Both TX0 fixture neighborhoods also match their source geometry under that grouped comparison. This preserves applicability of the simulations to the extracted copper. It does not resolve the full-path convergence requirement.
+
+A separate DC-input comparison finds that the frame, ball map, connector pins and planned vias are identical. Of 65 modeled rail geometry groups, only the GPIO_IO pour records differ. The 206-net DC replay reports 7.562 mV so far on GPIO_IO at 0.25 A in its first nominal build case. The full DC decision and both Gerber audits remain in progress.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
