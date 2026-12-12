@@ -214,6 +214,10 @@ Public catalog spot-check for the 206-net prototype lists 27 AM3354 processors (
 
 The second full 206-net DC case, GPIO 3.3 V with the carrier 1.8 V load, passes all 17 modeled rails. The 1.8 V GPIO full-board cases and two refined critical-rail cases remain in progress alongside fabrication and HDMI checks.
 
+The clock, TX1 and TX2 diagnostic port locations match the exact 206-net copper and vias within 0.15 mm of each port. Each terminal spans 0.050 mm of continuous copper on its assigned net, with no coordinate shifts. All four exact native lane inputs pass OpenEMS port and mesh setup at a maximum 0.085 mm lateral step, including signal and nearby ground via-barrel sampling. These setup checks produce no S-parameter or HDMI qualification result. Logs are in the candidate’s `tmds-full-path/` directory.
+
+The 206-net CAM export was restarted through an aperture lookup cache in the isolated builder. On the audited 205-net input, the cached converter reproduced all 17 Gerber and drill files byte for byte after ignoring generation timestamps. Both DDR guards and independent Gerber audits remain in the 206-net export workflow.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
