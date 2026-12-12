@@ -23,7 +23,12 @@ R = Path(__file__).resolve().parent; ROOT = R.parents[2]
 sys.path.insert(0, str(R / 'hdmi'))
 BASE = 'fd210f3'  # released USB-ID isolation board (root index.circuit.json before the HDMI work)
 old = json.loads(subprocess.check_output(['git', 'show', BASE + ':index.circuit.json'], cwd=ROOT))
-new = json.loads((R / 'dist/module.circuit.json').read_text())
+circuit_path = R / 'dist/module.circuit.json'
+circuit_bytes = circuit_path.read_bytes()
+circuit_hash = hashlib.sha256(circuit_bytes).hexdigest()
+checker_hash = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
+new = json.loads(circuit_bytes)
+del circuit_bytes
 import parts as HP
 TOL = 0.02
 CLEAR = 0.13
@@ -41,8 +46,6 @@ def pad_geom(q):
 fails = []
 changed = set(HP.PARTS) | set(HP.MOVED)
 # pads, per component
-for cj, tag in ((old, 'old'), (new, 'new')):
-    pass
 cn_old, cn_new = comp_names(old), comp_names(new)
 def pads_by_comp(cj, cn):
     out = {}
@@ -114,8 +117,6 @@ for g in D['gone_paths']:
     pts = [(p['x'] - (base_plan['edge']['x0'] + base_plan['edge']['x1']) / 2, p['y'] - (base_plan['edge']['y0'] + base_plan['edge']['y1']) / 2) for p in g['pts']]
     gg = LineString(pts).buffer(g['w'] / 2 + TOL) if len(pts) > 1 else Point(pts[0]).buffer(g['w'] / 2 + TOL)
     gone_geom.setdefault(g['layer'], []).append(gg)
-routes_gone = []
-for o in D['objs_removed'] if 'objs_removed' in D else []: routes_gone.append(o)
 trace_report = {}
 for L in sorted(set(to) | set(tn)):
     a, b = to.get(L, Polygon()), tn.get(L, Polygon())
@@ -143,33 +144,33 @@ tab = Polygon(HP.OUTLINE).difference(box(-27.5, -20.0, 27.5, 20.0))
 pour_report = {}
 cutters = {L: unary_union([g.buffer(CLEAR + TOL, 8) for l, g in newcu + lands if l in ('all', L)]) for L in ('top', 'inner1', 'inner2', 'inner3', 'inner4', 'bottom')}
 gone_all = {L: unary_union(gone_geom.get(L, []) + [Point(x, y).buffer(0.15 + CLEAR + TOL) for x, y in gone_xy + moved_from]) for L in cutters}
-moved_land_old = {}
-for name in HP.MOVED:
-    for q in old:
-        pass
+allowed_cutback = {layer: unary_union([cutters[layer], gone_all[layer]]) for layer in cutters}
+cutback_margin = {layer: geometry.buffer(2 * TOL) for layer, geometry in allowed_cutback.items()}
+removed_land_margin = {layer: geometry.buffer(0.05) for layer, geometry in gone_all.items()}
 for k in sorted(set(qo) | set(qn), key=str):
     L, net = k
     a, b = qo.get(k, Polygon()), qn.get(k, Polygon())
     rem, add = a.difference(b), b.difference(a)
     if rem.area < 1e-4 and add.area < 1e-4: continue
     # a pour piece left without pad, via or trace of its net is removed whole (apply.py): allow islands that the cut isolated
-    allow = unary_union([cutters[L], gone_all[L]])
-    r_out = rem.difference(allow)
+    r_out = rem.difference(allowed_cutback[L])
     # whole islands isolated by the cut: their remaining area is bounded by the cut on every side
     isl = 0.0
     for p in getattr(r_out, 'geoms', [r_out]):
         if p.is_empty: continue
-        if p.buffer(TOL).boundary.difference(allow.buffer(2 * TOL)).length < 0.05 or p.area < 0.003: isl += p.area
+        if p.area < 0.003 or p.buffer(TOL).boundary.difference(cutback_margin[L]).length < 0.05: isl += p.area
     unexplained_rem = r_out.area - isl
     # documented tab ground pours (design.tab_pours) reach 0.5 mm past the old edge on inner1/inner4 to join the board planes
     tab_l = unary_union([tab] + [o['geom'] for o in design.tab_pours() if net == o['net'] and L in o['layers']])
-    unexplained_add = add.difference(tab_l.buffer(TOL)).difference(gone_all[L].buffer(0.05)).area
+    unexplained_add = add.difference(tab_l.buffer(TOL)).difference(removed_land_margin[L]).area
     pour_report[f'{L}/{net}'] = dict(removedMm2=round(rem.area, 4), addedMm2=round(add.area, 4), isolatedIslandsMm2=round(isl, 4), unexplainedRemovedMm2=round(unexplained_rem, 6), unexplainedAddedMm2=round(unexplained_add, 6))
     if unexplained_rem > 2e-3: fails.append(f'pour {L}/{net}: {unexplained_rem:.4f} mm2 removed outside the HDMI cut-back')
     if unexplained_add > 2e-3: fails.append(f'pour {L}/{net}: {unexplained_add:.4f} mm2 added outside the tab')
 
 sha = lambda p: hashlib.sha256(Path(p).read_bytes()).hexdigest()
-report = dict(passed=not fails, baselineCommit=BASE, circuitSha256=sha(R / 'dist/module.circuit.json'), checkerSha256=sha(__file__),
+if sha(circuit_path) != circuit_hash or sha(__file__) != checker_hash:
+    raise SystemExit('The circuit or checker changed during the copper comparison')
+report = dict(passed=not fails, baselineCommit=BASE, circuitSha256=circuit_hash, checkerSha256=checker_hash,
               changedComponents=sorted(changed), viasAdded=sum(added_v.values()), viasRemoved=sum(removed_v.values()),
               traces=trace_report, pours=pour_report, failures=fails)
 (R / 'dist/hdmi-copper-delta.json').write_text(json.dumps(report, indent=2) + '\n')
