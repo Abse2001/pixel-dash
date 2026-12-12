@@ -258,6 +258,8 @@ At the eight tracked impedance extremes, scaling all dielectric thicknesses toge
 
 The older 200-net lossless TX0 run reached its 600,000-step cap at −12.63 dB residual versus the −50 dB criterion. Its final uncalibrated |Sdd11| at 4 GHz is 0.24704. The numerical result is inconclusive and uses the earlier return geometry. The exact 206-net band-limited TX0 diagnostic has now started. Its copper representation combines 7,471 input outlines into 1,434 while preserving the unioned copper within 0.00000001 mm² in each of 263 layer/net groups. An independent raster comparison finds zero changes in occupancy on the nominal Yee sampling locations in all 263 groups. The saved native layout, via geometry, dielectric, ports and mesh are unchanged.
 
+The clock extraction also supports a compact input for future simulations. It uses 1,532 outlines instead of 7,959, preserves the copper union to the same 0.00000001 mm² per-group tolerance and passes the occupancy comparison at every nominal Yee sampling location in all 278 layer/net groups. The running clock solve uses the original input. The exact TX0 solve uses its verified compact input and is constructing the FDTD operator.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
