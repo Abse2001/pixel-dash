@@ -170,6 +170,10 @@ The 205-net catalog build passes both GPIO Gerber audits, all four full DC cases
 
 SYSBOOT7 receiver-side and source-side placement searches found candidates that connect the signal and ground legs. The RC interconnect remains open on those router trials. A straight copper candidate selected by geometric clearance is undergoing an independent copper check. The extended lossless TX0 run passed 578,000 of 600,000 steps around −13 dB residual. The 205-net lossy diagnostic completed operator setup and entered time stepping.
 
+The straight 0.10 mm SYSBOOT7 resistor-to-capacitor trace closes the source-side layout in the copper model. Its stocked trial parts are 33 Ω C295794 and 20 pF C76923. The merged `lcd-206-catalog-s7` model has zero split nets and the same ten preliminary spacing diagnostics as the prior candidate. Native render, exact SYSBOOT7 extraction, waveform simulation, CAM and DC checks are underway or queued. The preliminary 33 Ω/20 pF tolerance screen gives 20.6% excursion with a 25 ps tap and 19.4% with a 35 ps tap, so selection depends on the extracted route. The 205-net build remains the latest CAM- and DC-audited trial.
+
+The older lossless TX0 simulation has exceeded 581,000 of 600,000 steps and remains near −14 dB residual against the −50 dB convergence target. The matching 205-net dielectric-loss run has started time stepping. A four-lane copper comparison for the 206-net render is queued to determine which extraction inputs, if any, can carry over.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
