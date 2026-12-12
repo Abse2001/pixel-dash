@@ -50,6 +50,8 @@ compact_parts = {
     'C_CM4_PG1', 'C_HDMI_3V3_IN', 'C_HDMI_3V3_OUT', 'C_HDMI_AVDD12_23',
     'C_HDMI_AVDD12_28', 'C_HDMI_AVDD33', 'D_HDMI_CEC_BIAS', 'FB_HDMI_AVDD12',
     'FB_HDMI_AVDD33', 'R_LCD_TERM12_TRIAL', 'R_LCD_TERM8', 'R_LCD_TERM10', 'U_HDMI_3V3',
+    'R_LCD_RC6', 'R_LCD_RC9', 'R_LCD_RC15',
+    'C_LCD_RC6', 'C_LCD_RC9', 'C_LCD_RC15',
 }
 changed = set(HP.PARTS) | set(HP.MOVED) | compact_parts
 # pads, per component
