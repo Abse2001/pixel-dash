@@ -1,6 +1,12 @@
 # Handoff: HDMI (MS7210) inside the 55 x 40 CM4 outline
 
-**Active layout · 197/197 nets · manufacturing hold**
+**Manufacturing hold · 206-net prototype candidate**
+
+The 55 × 40 mm candidate has 206 connected functional nets and zero opens or shorts. Both GPIO assembly options passed independent Gerber audits, and all four full-board and both refined DC cases passed. The carrier fit, frozen DDR geometry, physical component clearances and USB ID isolation also passed. [Verified native layout snapshot](/workspace/hdmi-runs/lcd-206-verified-layout-snapshot.tar.gz) · [Audit and fabrication archive manifest](/workspace/hdmi-runs/lcd-206-catalog-s7-native/audited-cam-manifest.json)
+
+Full-path HDMI signal integrity is the release blocker. Nominal and stackup sensitivity checks put the sampled transmission-line sections inside the 85–115 Ω window. The 200-net reference run reached its step limit without convergence. Exact-layout CLK, TX0 and TX1 diagnostics and the geometrically equivalent wider-band TX0 run are active. TX2 is queued. Keep the candidate on hold until the full-path result meets the release requirements.
+
+## Active branch artwork and verification history
 
 The active layout is commit `f93aab9` on `am3354-cm4-hdmi-55x40`. It adds 33 Ω/15 pF LCD damping on SYSBOOT6, SYSBOOT9 and SYSBOOT15 with JLCPCB part C285151. Both assembly Gerber audits pass with zero opens and shorts. Native connectivity, the carrier mechanical checks, both BOM/CPL populations, all six DC cases, USB isolation and the physical copper-delta guard also pass. The board remains 55 × 40 mm with 0.20 mm copper-to-edge clearance. The frozen DDR checks pass. Reports and preliminary packages are in `/workspace/hdmi-runs/lcd-rc-0402-escape-native/`. The manufacturing hold stays in force while LCD and TMDS signal integrity are validated for release.
 
