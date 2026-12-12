@@ -222,6 +222,10 @@ Both 206-net assembly previews have 53 catalog BOM lines and 265 placements, wit
 
 The third full 206-net DC case, GPIO 1.8 V with the carrier 3.3 V load, passes all 18 modeled rails. At the low corner, GPIO_IO is 1.735430 V, HDMI_3V3 is 3.232461 V, HDMI_AVDD33 is 3.231982 V and HDMI_AVDD12 is 1.171428 V. The fourth full case and refined replays remain pending. The cached CAM converter also reproduces all 17 audited 205-net 1.8 V files after excluding timestamps, matching the earlier 3.3 V equivalence result.
 
+The exact 206-net 0.0125 mm critical-rail replay for the carrier CM4_1V8 case passes, with 3.239 mV maximum modeled drop and zero DC failures at 0.60061 A. The other refined scope and the final full-board case are running.
+
+A TX0 mesh footprint screen finds samples on all 22 signal copper polygons. The current mesh gives zero interior node samples to seven ground via barrels, including vias near the launches. A separate mesh with anchors at the three nearest ground vias to each port gives 16–19 interior samples to all six selected return barrels, compared with zero to two on the original mesh. It passes mesh and port setup and reduces the total zero-sample ground count to four. This is a candidate sensitivity mesh. The queued excitation comparison retains the original grid so it can be compared to the wider-band lossy run.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
