@@ -50,10 +50,10 @@ for q in cj:
   k=c['local_bounds'];b=(p['edge']['x0']+3.5-k[3],p['edge']['y1']-3.5-k[2],p['edge']['x0']+3.5-k[1],p['edge']['y1']-3.5-k[0])
   if a[0]<b[2] and a[2]>b[0] and a[1]<b[3] and a[3]>b[1]:collisions.append(name+' / '+c['reference'])
 check(not collisions,'no underside body overlap with official carrier U13/R4/R5: '+str(collisions))
-height={'C100N_0402':.7,'C100N_0201':.4,'C10U_0603':.9,'C1U_0402':.7,'C2U2_0402':.7,'R1K8_0201':.26,'R240_0201':.26,'R49R9_0402':.4,'R1K_0402':.4,
+height={'C100N_0402':.7,'C100N_0201':.4,'C10U_0603':.9,'C1U_0402':.7,'C2U2_0402':.7,'R1K8_0201':.26,'R33_0201':.30,'R240_0201':.26,'R49R9_0402':.4,'R1K_0402':.4,
         # HDMI variant underside parts (maximum package heights): MS7210 QFN-56 0.9 mm, TLV75512PDRVR WSON-6 0.8 mm, 0402 passives
         'MS7210':.9,'TLV75512PDRVR':.8,'C2U2_0402':.7,'R1K8_0402':.4,'R4K7_0402':.4,'R10K_0402':.4,'R100K_0402':.4,'R27K_0402':.4,'R5K6_0402':.4,
-        'PESD5V0S1UL':.50}  # Nexperia PESD5V0S1UL datasheet, Fig. 10, SOD882 maximum A
+        'FB90_0402':.80,'PESD5V0S1UL':.50}  # TDK MPZ1005 package and Nexperia SOD882 height bounds
 unknown=[q['name'] for q in p['parts'] if q['layer']=='bottom' and q['part'] not in ('DF40_100','TESTPOINT') and (q['part'] not in height or height[q['part']]+.1>=1.5)]
 check(not unknown,'underside passive height plus 0.1 mm allowance fits 1.5 mm mating gap: '+str(unknown))
 # Plug and receptacle land rows differ by 0.37 mm; mating centers and along-row pitch must match.
@@ -91,7 +91,10 @@ check(abs(board['width']-55)<1e-6 and abs(board['height']-40)<1e-6 and abs(min(x
 pts=[]
 for q in cj:
  if q['type'] in ('pcb_smtpad','pcb_via','pcb_plated_hole','pcb_hole','pcb_component'):pts.append((q.get('x',q.get('center',{}).get('x')),q.get('y',q.get('center',{}).get('y')),q['type']))
- elif q['type']=='pcb_trace':pts+=[(r['x'],r['y'],'pcb_trace') for r in q['route']]
+ elif q['type']=='pcb_trace':
+  for r in q['route']:
+   radius=r.get('width',0)/2
+   pts.extend((r['x']+dx,r['y']+dy,'pcb_trace') for dx,dy in ((-radius,0),(radius,0),(0,-radius),(0,radius)))
  elif q['type']=='pcb_copper_pour':pts+=[(v['x'],v['y'],'pcb_copper_pour') for v in q['brep_shape']['outer_ring']['vertices']]
 outside=[(round(x,3),round(y,3),t) for x,y,t in pts if x is not None and (abs(x)>27.5+1e-6 or abs(y)>20+1e-6)]
 check(not outside,f'every pad, via, hole, trace, pour and part lies inside the CM4 outline: {len(outside)} outside'+(f', e.g. {outside[:3]}' if outside else ''))
