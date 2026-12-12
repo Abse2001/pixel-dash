@@ -90,6 +90,10 @@ The completed 240 Ω receiver-series timing screens for SYSBOOT8, SYSBOOT10 and 
 
 The active-artwork TX1 full-link diagnostic reached its 72,000-step cap at −7.36 dB residual versus −50 dB required. It reports apparent gain at 742.5 MHz and 1 GHz. It is excluded from release evidence. The widened-artwork TX0 solver remains in progress. Native extraction of both launch sets will quantify which windows change with the combined clock and damper edits.
 
+On the 200-net combined board, both exact sampled clock paths and the sampled clock impedance section table match the verified clock-only trial byte for byte. For SYSBOOT2 and SYSBOOT11, all six sampled driver, tap and receiver path files match their respective native trials byte for byte. The matched-region timing inputs therefore transfer within the existing model assumptions. The first complete DC case (3.3 V GPIO and 3.3 V carrier load) passes. The remaining CAM and DC jobs are pending.
+
+The prior TX1 EM port data spans 1.375 ns at a 19.23 fs integration step. That interval covers only about one period at the lowest reported frequency. A 600,000-step run was queued with the 200-net board's extracted TX0 link and unchanged 0.085 mm nominal mesh resolution, with the same convergence criterion. It should give about 11.5 ns at a comparable timestep. The result still requires numerical convergence, calibration and checks on the other links. A receiver-side shunt alternative for LCD_DE is in routing at its existing receiver escape.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
