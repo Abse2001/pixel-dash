@@ -242,6 +242,10 @@ A 7.5 µm quasi-static cross section at the SYSBOOT3/SYSBOOT7 projection estimat
 
 The 1.8 V fabrication export is complete and its independent Gerber audit is running. Comparing the two export ZIPs confirms that 16 artwork and drill files match after timestamp normalization and that only the front paste differs. The five 1.8 V assembly files match the verified preview byte for byte.
 
+The finer 5 µm LCD crossing screen reports 89.1 Ω unloaded and 60.1 Ω with the crossing trace held at AC ground, adding 0.039 pF/mm at that section. The 5 µm and 7.5 µm results agree on the direction of the local loading effect.
+
+On the extended 200-net lossless TX0 history, an uncalibrated 75 ps step reconstruction gives peak negative excursions of 7.37%, 8.18% and 8.76% at 6, 8 and 10 GHz taper limits. The full-path TX0 window, layer order and vias match the 206-net extraction. Top and bottom ground and some neighboring LCD copper differ, so this older reconstruction cannot qualify the 206-net board. Its closest existing full-path loss diagnostic is the 205-net run with the verified equivalent TX0 extraction.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
