@@ -268,6 +268,8 @@ The exact compact TX0 run has entered the FDTD engine with 2,218,944 cells and a
 
 A second transmitter return-via screen relaxed the existing bottom ground contact requirement to a top-to-inner-layer ground connection. It still found zero no-carve candidates on the tested 0.05 mm grid for all four pairs. Any closer through return via in these windows would need a copper change, a wider site search or a different launch arrangement. The exact TX0 run has opened its voltage/current probe files and written the first time-domain sample.
 
+The original clock solve is still building its FDTD operator, so a separate clock run now tests the verified compact geometry on the same mesh, ports and materials. Both use separate output paths. The guarded return-via search also tests sites that could remove eligible copper outside the frozen regions. Its first completed lane, CLK, has zero screened sites. The other lanes remain in progress.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
