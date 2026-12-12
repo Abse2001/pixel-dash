@@ -308,6 +308,8 @@ TX1 reached 1,830 steps in 12m04s, with its second block at 0.3733 seconds per s
 
 The wider-band TX0 loss run reached 41,664 steps, about 0.799 ns of modeled time and 0.226 ns past excitation. Residual energy varied from −11.47 to −11.87 dB over 0.749–0.799 ns and finished that window at −11.72 dB. At the same five time steps the residual was 0.88–0.99 dB below the earlier lossless run. The return copper differs between those models, so the comparison cannot isolate dielectric loss. The result remains above the −50 dB convergence criterion.
 
+At a common 0.911 ns port horizon, the current wider-band TX0 model's raw reflected and received peaks after 0.750 ns were 1.31% and 0.80% of the incident peak. The older model gave 1.51% and 0.90% at the same horizon. The current raw transfer magnitude at 1 GHz changed from 0.9650 to 0.9545 when the analysis window grew from 0.750 to 0.911 ns. The short, uncalibrated port record is still window-sensitive and the 0.911 ns endpoint is shorter than one 742.5 MHz cycle. The full-field residual was −12.62 dB at 47,523 steps.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
