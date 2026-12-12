@@ -190,6 +190,8 @@ The verified 206-net copper gives SYSBOOT7 path estimates of 35.3 ps CPU-to-damp
 
 The late lossless TX0 port spectrum still contains persistent peaks, including roughly 6.1 GHz and 2.75 GHz at the receive port. This is a diagnostic on the raw port history. It does not establish the physical source of the modes or replace converged HDMI S-parameters.
 
+The extracted SYSBOOT7 waveform model passes the provisional 20% limit with 19.5% maximum excursion across all 96 fitted 33 Ω/20 pF tolerance waveform groups. The minimum clock-relative setup and hold margins are 0.915 ns and 3.860 ns. The model uses approximately 34/163/1/5 ps line legs. The TX0 copper, window, layers and via geometry also match between the 205-net and 206-net renders, so the same dielectric-loss diagnostic applies to that exact TX0 geometry. Full-path HDMI convergence and the latest paired CAM/DC verification remain open.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
