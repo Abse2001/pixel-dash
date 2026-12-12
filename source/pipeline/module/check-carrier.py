@@ -1,5 +1,6 @@
 """Electrical population and carrier checks; complements actual copper DRC, not hardware qualification."""
 import json
+import math
 import os
 from pathlib import Path
 R=Path(__file__).resolve().parent
@@ -89,14 +90,30 @@ ys=[v['y'] for v in outline] or [board['center']['y']-board['height']/2,board['c
 check(abs(board['width']-55)<1e-6 and abs(board['height']-40)<1e-6 and abs(min(xs)+27.5)<1e-6 and abs(max(xs)-27.5)<1e-6 and abs(min(ys)+20)<1e-6 and abs(max(ys)-20)<1e-6,
  f'board outline is the 55 x 40 mm CM4 shape (found {max(xs)-min(xs):.3f} x {max(ys)-min(ys):.3f} mm)')
 pts=[]
+copper_edge=[]
+def edge_gap(x,y,half_width=0.,half_height=0.):
+ return min(x-min(xs)-half_width,max(xs)-x-half_width,y-min(ys)-half_height,max(ys)-y-half_height)
 for q in cj:
  if q['type'] in ('pcb_smtpad','pcb_via','pcb_plated_hole','pcb_hole','pcb_component'):pts.append((q.get('x',q.get('center',{}).get('x')),q.get('y',q.get('center',{}).get('y')),q['type']))
+ if q['type']=='pcb_smtpad':
+  w=q.get('width',2*q.get('radius',0))/2;h=q.get('height',2*q.get('radius',0))/2
+  theta=math.radians(q.get('ccw_rotation',0));c,s=abs(math.cos(theta)),abs(math.sin(theta))
+  copper_edge.append((edge_gap(q['x'],q['y'],c*w+s*h,s*w+c*h),q['type']))
+ elif q['type']=='pcb_via':
+  radius=q['outer_diameter']/2
+  copper_edge.append((edge_gap(q['x'],q['y'],radius,radius),q['type']))
  elif q['type']=='pcb_trace':
   for r in q['route']:
    radius=r.get('width',0)/2
    pts.extend((r['x']+dx,r['y']+dy,'pcb_trace') for dx,dy in ((-radius,0),(radius,0),(0,-radius),(0,radius)))
- elif q['type']=='pcb_copper_pour':pts+=[(v['x'],v['y'],'pcb_copper_pour') for v in q['brep_shape']['outer_ring']['vertices']]
+   if r.get('route_type')=='wire':copper_edge.append((edge_gap(r['x'],r['y'],radius,radius),q['type']))
+ elif q['type']=='pcb_copper_pour':
+  verts=q['brep_shape']['outer_ring']['vertices']
+  pts.extend((v['x'],v['y'],'pcb_copper_pour') for v in verts)
+  copper_edge.extend((edge_gap(v['x'],v['y']),q['type']) for v in verts)
 outside=[(round(x,3),round(y,3),t) for x,y,t in pts if x is not None and (abs(x)>27.5+1e-6 or abs(y)>20+1e-6)]
 check(not outside,f'every pad, via, hole, trace, pour and part lies inside the CM4 outline: {len(outside)} outside'+(f', e.g. {outside[:3]}' if outside else ''))
+minimum,kind=min(copper_edge)
+check(minimum>=.2-1e-6,f'copper clearance to routed board edge is at least 0.20 mm: {minimum:.4f} mm at {kind}')
 print('Hardware startup, shutdown, thermal and signal-integrity qualification still require an assembled prototype.')
 raise SystemExit(bool(fail))
