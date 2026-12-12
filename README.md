@@ -1,5 +1,12 @@
 # AM3354 CM4 module — 1.0 mm Linux bring-up prototype
 
+**HDMI branch prototype.** The active `index.circuit.json` contains the routed
+55 × 40 mm MS7210 HDMI candidate. All 206 functional nets are connected, both
+GPIO CAM audits passed, and the official local tscircuit build passed. HDMI
+signal integrity remains unverified. Keep fabrication on hold. See the
+[HDMI handoff](HANDOFF-HDMI-55x40.md) for the current evidence. The release
+information and fabrication links below describe the earlier non-HDMI board.
+
 55 × 40 mm, six layers, AM3354 + 1 GB DDR3L, powered from the official CM4
 carrier's +5 V input. GPIO0–27 support a manually selected 1.8 V or 3.3 V bank
 supply. Unsupported CM4 features remain unconnected. A board-specific AM335x Linux BSP is included in
