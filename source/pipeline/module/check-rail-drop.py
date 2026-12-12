@@ -72,12 +72,18 @@ if hdmi:
  # The table gives domain totals, apportioned here across the pins on each domain.
  loads['HDMI_1V2']={f'U_HDMI.pin{pin}':.02086/3 for pin in (8,18,35)}
  loads['HDMI_1V2'].update({f'U_HDMI.pin{pin}':.04362/2 for pin in (23,28)})
- sources['HDMI_1V2']='U_HDMI_1V2.pin1'
+ regulator=next(part['part'] for part in p['parts'] if part['name']=='U_HDMI_1V2')
+ input_pin,output_pin={
+  'TLV75512PDRVR':('pin6','pin1'),
+  'TLV75512PDBVR':('pin1','pin5'),
+ }[regulator]
+ sources['HDMI_1V2']=f'U_HDMI_1V2.{output_pin}'
+ cec_supply_pin='D_HDMI_CEC_BIAS.pin2' if any(part['name']=='D_HDMI_CEC_BIAS' for part in p['parts']) else 'R_HDMI_CEC_PU.pin2'
  loads['VDD_3V3'].update({
   'U_HDMI.pin13':.00010, 'U_HDMI.pin19':.00775,
   # TLV755P ground-current allowance uses the full-load scale of figure 5-17.
-  'U_HDMI_1V2.pin4':sum(loads['HDMI_1V2'].values())+.001,
-  'R_HDMI_CEC_PU.pin2':3.465/(27000*.99),
+  f'U_HDMI_1V2.{input_pin}':sum(loads['HDMI_1V2'].values())+.001,
+  cec_supply_pin:3.465/(27000*.99),
  })
  loads['VIN_5V'].update({f'R_HDMI_{signal}_PU.pin2':5.25/(1800*.99) for signal in ('SCL','SDA')})
  io_current,io_high=(.00248,3.465) if mode=='3.3' else (.00062,1.89)
@@ -216,7 +222,8 @@ for net,ls in loads.items():
   nominal={'VDD_CORE':1.1,'VDD_MPU':1.1,'VDDS_DDR':1.35,'VDD_1V8':1.8,'VDD_3V3':3.3,'PMIC_LDO2':3.3,'VDDS_RTC':1.8,'GPIO_1V8':1.8}[net]
   low=nominal*(.98 if net in feedback or net=='GPIO_1V8' else .96);high=nominal*(1.03 if net in feedback else 1.02 if net=='GPIO_1V8' else 1.04)
   limits=(1.056,1.144) if net in ('VDD_CORE','VDD_MPU') else (1.283,1.418) if net=='VDDS_DDR' else (1.71,1.89) if nominal==1.8 else (3.135,3.465)
-  res[net].update(lowDc=low-drop/1000,highDc=high+max(0.,res[net]['maxSinkDeltaMv'])/1000,allowed=limits)
+  res[net].update(lowDc=low-drop/1000,highDc=high+max(0.,res[net]['maxSinkDeltaMv'])/1000,
+                  lowAtReference=low,highNoLoad=high,allowed=limits)
   if low-drop/1000<limits[0] or high+max(0.,res[net]['maxSinkDeltaMv'])/1000>limits[1]:fails.append(net)
 
 # Couple the selected GPIO rail through the specified PT0402 link.
@@ -224,8 +231,11 @@ for net,ls in loads.items():
 if 'GPIO_IO' in res and 'rasterDisconnectedLoadCells' not in res['GPIO_IO']:
  upstream='VDD_3V3' if mode=='3.3' else 'GPIO_1V8';tag='V_R_GPIO_3V3_pin1' if mode=='3.3' else 'V_R_GPIO_1V8_pin1'
  if upstream in res and 'lowDc' in res[upstream]:
-  nominal=3.3 if mode=='3.3' else 1.8;low=res[upstream]['lowDc']-sum(loads['GPIO_IO'].values())*.011-res['GPIO_IO']['worstDcDropMv']/1000;high=res[upstream]['highDc']+max(0.,res['GPIO_IO']['maxSinkDeltaMv'])/1000
-  limits=(3.135,3.465) if mode=='3.3' else (1.71,1.89);res['GPIO_IO'].update(lowDc=low,highDc=high,allowed=limits,selectorMaxResistanceOhm=.011)
+  rail=res[upstream]
+  tap_low=rail['lowAtReference']+rail['loadPointDeltaMv'][tag]/1000
+  low=tap_low-sum(loads['GPIO_IO'].values())*.011-res['GPIO_IO']['worstDcDropMv']/1000
+  high=rail['highNoLoad']+max(0.,res['GPIO_IO']['maxSinkDeltaMv'])/1000
+  limits=(3.135,3.465) if mode=='3.3' else (1.71,1.89);res['GPIO_IO'].update(lowDc=low,highDc=high,allowed=limits,selectorMaxResistanceOhm=.011,upstreamTap=tag,upstreamTapLowDc=tap_low)
   if low<limits[0] or high>limits[1]:fails.append('GPIO_IO')
 scope=os.environ.get('RAILS')
 suffix=('-subset-'+hashlib.sha256(scope.encode()).hexdigest()[:10]) if scope else ''

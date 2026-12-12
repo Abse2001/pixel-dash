@@ -41,9 +41,9 @@ transmitter, which drives the carrier's HDMI0 connector. The image enables:
   described as the MS7210's RGB input (`panel-dpi`). There is no EDID or hot-plug
   handling;
 - the MS7210 control bus as a bit-banged I2C bus (`i2c-gpio`, about 100 kHz):
-  SDA ball V6 (gpio1_29), SCL ball V7 (gpio1_1). The MS7210's SA pin is tied to
+  SDA ball V8 (gpio1_5), SCL ball V7 (gpio1_1). The MS7210's SA pin is tied to
   GND, so it answers at 0x2B (0x56 8-bit) with 16-bit register addresses;
-- the MS7210 reset, ball V8 (gpio1_5), named `HDMI_RST_N`. A 10 kohm pull-down
+- the MS7210 reset, ball V17 (gpio1_27), named `HDMI_RST_N`. A 10 kohm pull-down
   holds the transmitter in reset until software releases it.
 
 `/usr/sbin/ms7210-init` resets and programs the transmitter; `/etc/init.d/S60ms7210`

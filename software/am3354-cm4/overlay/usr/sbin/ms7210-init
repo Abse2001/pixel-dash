@@ -3,9 +3,9 @@
 # 1280x720p60 RGB input that the AM3354 LCD controller drives (HDMI board only).
 #
 # Board facts (source/pipeline/module/hdmi/parts.py, board/dts/.../am3354-cm4.dts):
-#   - I2C: bit-banged bus "i2c-hdmi" (SDA ball V6 gpio1_29, SCL ball V7 gpio1_1)
+#   - I2C: bit-banged bus "i2c-hdmi" (SDA ball V8 gpio1_5, SCL ball V7 gpio1_1)
 #   - address: SA pin tied to GND -> 0x56 8-bit = 0x2B 7-bit; 16-bit register addresses
-#   - reset: HDMI_RST_N, ball V8 gpio1_5, active low, 10 kohm pull-down on the board
+#   - reset: HDMI_RST_N, ball V17 gpio1_27, active low, 10 kohm pull-down on the board
 #   - video: RGB565 on D23..D19 / D15..D10 / D7..D3, low bits grounded; HSYNC/VSYNC/DE
 #
 # Register table: not from MacroSilicon documentation (we have none). It is the

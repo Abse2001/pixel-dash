@@ -1,5 +1,5 @@
 """HDMI-board release gate: the same acceptance evidence as check-order-readiness.py, with the three
-HDMI substitutions (187 nets, measured DDR rule, documented HDMI copper delta). Never places an order."""
+HDMI substitutions (188 nets, measured DDR rule, documented HDMI copper delta). Never places an order."""
 from pathlib import Path
 import argparse,csv,hashlib,io,json,os,subprocess,sys
 from zipfile import ZipFile
@@ -26,7 +26,7 @@ try:
  q=read(R/'dist/native-check.json')
  need(q['passed'] and q['circuitSha256']==circuit and q['inputsSha256']==inputs and q['checkerSha256']==sha(R/'check.ts'),'Current native board checks pass')
  q=read(R/'dist/exact-native-connectivity.json')
- need(q['pass_'] and q['circuitSha256']==circuit and q['inputsSha256']==inputs and q['netCount']==187,'All functional nets connected without shorts on current copper')
+ need(q['pass_'] and q['circuitSha256']==circuit and q['inputsSha256']==inputs and q['netCount']==188,'All functional nets connected without shorts on current copper')
  q=read(R/'dist/usb-device-isolation.json')
  need(q['passed'] and q['circuitSha256']==circuit and q['checkerSha256']==sha(R/'check-usb-device-isolation.py') and q['minimumCopperGapMm']>=.399999,'AM3354 analog USB-ID remains isolated from carrier pin101')
  q=read(R/'dist/hdmi-copper-delta.json')

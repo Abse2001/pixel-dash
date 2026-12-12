@@ -71,8 +71,22 @@ try:
    regulators=[props for path,props in nodes.items() if '/regulators/' in path]
    need(len(regulators)==7 and all('regulator-always-on' in props for props in regulators),'All seven PMIC rails remain enabled')
    lcdc=compat(nodes,'ti,am33xx-tilcdc');need(len(lcdc)==1 and val(lcdc[0][1],'status')=='okay' and val(lcdc[0][1],'blue-and-red-wiring')=='straight','LCD controller enabled for RGB565 to the MS7210')
+   if len(lcdc)==1:
+    pins=next(props for props in nodes.values() if props.get('phandle')==lcdc[0][1]['pinctrl-0'])
+    entries=list(struct.iter_unpack('>3I',pins['pinctrl-single,pins']))
+    need(len(entries)==20 and all(config & 0x40 and mux==0 for _,config,mux in entries),'LCD pins use slow slew for RGB565 and timing signals')
    panel=compat(nodes,'panel-dpi');need(len(panel)==1 and panel[0][1].get('label')==b'ms7210-rgb-input\0' and nodes[panel[0][0]+'/panel-timing']['clock-frequency']==struct.pack('>I',74250000),'MS7210 RGB input described at 1280x720p60')
-   need(len(compat(nodes,'i2c-gpio'))==1,'HDMI control I2C bus (balls V6/V7) present')
+   buses=compat(nodes,'i2c-gpio')
+   need(len(buses)==1,'One HDMI GPIO I2C bus present')
+   if len(buses)==1:
+    bus=buses[0][1]
+    sda=struct.unpack('>3I',bus['sda-gpios']);scl=struct.unpack('>3I',bus['scl-gpios'])
+    need(sda[0]==scl[0] and sda[1:]==(5,6) and scl[1:]==(1,6),'HDMI I2C uses open-drain GPIO1_5 SDA and GPIO1_1 SCL')
+    gpio=next(props for props in nodes.values() if props.get('phandle')==struct.pack('>I',sda[0]))
+    names=gpio['gpio-line-names'].split(b'\0')
+    need([names[i] for i in (1,5,27)]==[b'HDMI_I2C_SCL',b'HDMI_I2C_SDA',b'HDMI_RST_N'],'HDMI GPIO line names match V7, V8 and V17')
+    pins=next(props for props in nodes.values() if props.get('phandle')==bus['pinctrl-0'])
+    need(pins['pinctrl-single,pins']==struct.pack('>9I',0x14,0x28,7,0x04,0x28,7,0x6c,0,7),'V8 and V7 are GPIO inputs and V17 is the reset GPIO output with pulldown')
    ddr=next(props for props in regulators if val(props,'regulator-name')=='vdds-ddr');need(ddr['regulator-min-microvolt']==struct.pack('>I',1350000) and ddr['regulator-max-microvolt']==struct.pack('>I',1350000),'TPS65217D DDR rail remains 1.35 V')
  image=images/'sdcard.img'
  with image.open('rb') as f:
