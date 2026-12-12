@@ -32,6 +32,7 @@ check(parts['U_CPU_WARM']['nets']['pin5']=='GPIO_IO' and parts['R_WARM_RAW']['ne
 check(parts['U_CARRIER_I2C']['nets']['pin1']=='GPIO_IO' and parts['U_CARRIER_I2C']['nets']['pin8']=='CM4_3V3','I2C translator bridges selected CPU and fixed carrier domains')
 check(parts['U_CARRIER_LEVEL']['nets']['pin1']=='GPIO_IO' and parts['U_CARRIER_LEVEL']['nets']['pin14']=='CM4_3V3','control translator bridges selected CPU and fixed carrier domains')
 pullups = {0, 1, 2, 4, 14}
+series_resistances = {'R33_0201': 33, 'R240_0201': 240}
 for bit in range(16):
  net = f'SYSBOOT{bit}'
  strap = parts.get(f'R_{net}', {})
@@ -39,17 +40,21 @@ for bit in range(16):
  pull_net = strap_nets.get('pin1')
  up = bit in pullups
  rail = 'GPIO_IO' if up else 'GND'
- term_count = sum(
-  part.get('part') == 'R33_0201' and not part.get('dnp')
-  and set(part['nets'].values()) == {net, pull_net}
+ term_values = [
+  series_resistances[part['part']]
   for part in p['parts']
- )
+  if part.get('part') in series_resistances and not part.get('dnp')
+  and set(part['nets'].values()) == {net, pull_net}
+ ]
+ direct = pull_net == net
+ through_series = pull_net == f'{net}_HDMI' and len(term_values) == 1
  strap_ok = (strap.get('part') == 'R1K8_0201' and not strap.get('dnp')
              and strap_nets.get('pin2') == rail
-             and (pull_net == net or pull_net == f'{net}_HDMI' and term_count == 1))
+             and (direct or through_series))
  check(strap_ok, f'{net} has the correct populated boot strap to {rail}')
  # TI internal-pull currents plus 1% resistor tolerance at the 1.8 V rail floor.
- resistance = (1800 + (33 if pull_net != net else 0)) * 1.01
+ series = term_values[0] if through_series else 0 if direct else math.inf
+ resistance = (1800 + series) * 1.01
  current = 210e-6 if up else 243e-6
  check(current * resistance < .35 * 1.71, f'{net} has margin to the TI input threshold')
 check(not any(q['layer']=='bottom' and q['name'].startswith(('U_CPU_','U_CARRIER_','U_GPIO_','Q_CARRIER_')) for q in p['parts']),'new active devices stay off carrier-facing underside')
@@ -75,6 +80,8 @@ height={'C100N_0402':.7,'C100N_0201':.4,'C10U_0603':.9,'C1U_0402':.7,'C2U2_0402'
         # C285151's library model uses a 0.25 mm Z offset. Use 1.10 mm as
         # a conservative height envelope for this 1.0 x 0.5 mm C0G package.
         'C15P_0402':1.1,
+        # Yageo CC0402JRNPO9BN270 thickness is 0.50 ± 0.05 mm.
+        'C27P_0402':.6,
         'FB90_0402':.80,'PESD5V0S1UL':.50}  # TDK MPZ1005 package and Nexperia SOD882 height bounds
 unknown=[q['name'] for q in p['parts'] if q['layer']=='bottom' and q['part'] not in ('DF40_100','TESTPOINT') and (q['part'] not in height or height[q['part']]+.1>=1.5)]
 check(not unknown,'underside passive height plus 0.1 mm allowance fits 1.5 mm mating gap: '+str(unknown))
