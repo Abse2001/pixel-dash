@@ -224,7 +224,7 @@ The third full 206-net DC case, GPIO 1.8 V with the carrier 3.3 V load, passes a
 
 The exact 206-net 0.0125 mm critical-rail replay for the carrier CM4_1V8 case passes, with 3.239 mV maximum modeled drop and zero DC failures at 0.60061 A. The other refined scope and the final full-board case are running.
 
-A TX0 mesh footprint screen finds samples on all 22 signal copper polygons. The current mesh gives zero interior node samples to seven ground via barrels, including vias near the launches. A separate mesh with anchors at the three nearest ground vias to each port gives 16–19 interior samples to all six selected return barrels, compared with zero to two on the original mesh. It passes mesh and port setup and reduces the total zero-sample ground count to four. This is a candidate sensitivity mesh. The queued excitation comparison retains the original grid so it can be compared to the wider-band lossy run.
+A TX0 mesh footprint screen finds samples on all 22 signal copper polygons. The current mesh gives zero interior node samples to seven ground via barrels, including vias near the launches. A separate mesh with anchors at the three nearest ground vias to each port gives 16–19 interior samples to all six selected return barrels, compared with zero to six on the original mesh. It passes mesh and port setup and reduces the total zero-sample ground count to four. This is a candidate sensitivity mesh. The queued excitation comparison retains the original grid so it can be compared to the wider-band lossy run.
 
 ## Routing history
 
