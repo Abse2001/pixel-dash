@@ -304,6 +304,8 @@ In the 0.612 ns of common port history available at comparison, the earlier 200-
 
 TX1 reached 1,830 steps in 12m04s, with its second block at 0.3733 seconds per step. At 27.295 fs per step this block advances about 0.073 ps of simulated time per wall second. The current CLK and TX0 runs reached 5,216 and 7,818 steps respectively and are still in excitation. The geometrically equivalent wider-band lossy TX0 run reached roughly 0.65 ns simulated time, about 0.08 ns past excitation, with residual −11.38 dB. The transient is still above the convergence criterion.
 
+The wider-band TX0 loss run reached 36,456 steps, about 0.699 ns of modeled time and 0.126 ns past the excitation endpoint. The energy is −11.19 dB at this checkpoint. In the interval from 0.574 to 0.687 ns, its residual was 0.44–0.73 dB below the earlier lossless run at matching time steps. The return copper differs between those models, so that comparison cannot isolate dielectric loss or establish later convergence. Exact-layout diagnostics continue and the manufacturing hold remains.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
