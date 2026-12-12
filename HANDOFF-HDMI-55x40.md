@@ -182,6 +182,8 @@ The SYSBOOT7 propagation estimate at a 32 ps source tap gives 19.8% peak excursi
 
 The lossless TX0 diagnostic now has an 11.199 ns port history. It still shows uncalibrated apparent gain at some frequencies. Median residual energy over the 300,000–400,000, 400,000–500,000 and latest post-500,000 step windows is −12.47, −12.83 and −12.74 dB respectively. These observations show that simply extending the run has not closed the convergence gap. The 205-net lossy model remains in progress.
 
+The 206-net tscircuit render completed with 1,332 pads, 1,896 trace records, 1,027 vias and 1,013 pours. The rendered DDR-land check passed. All 135 courtyard pairs passed the geometric body review. The three new SYSBOOT7 capacitor pairs clear the DDR support components by 0.294, 0.296 and 0.500 mm. Exact connectivity and native clearance are in progress. The extracted SYSBOOT7 model, four-lane TMDS copper comparison, CAM audits and DC checks are queued to run after native verification.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
