@@ -156,6 +156,12 @@ Exact rendered branch value diagnostics favor 27 pF on SYSBOOT0 (16.8% excursion
 
 The extended TX0 run passed 410,000 steps with approximately −13 dB residual. At the 7.154 ns diagnostic horizon, the uncalibrated transmission samples retain apparent gain at some frequencies. The current output remains outside the release gate.
 
+The top-side SYSBOOT13 catalog build passes native clearance and connectivity at 202/202 nets with zero shorts, carrier checking and all 131 reviewed courtyard pairs. The 3.3 V GPIO Gerber audit and all four coarse DC cases pass. USB isolation passes. The second CAM audit and refined DC checks are running. All four full-path TMDS geometries were extracted from this exact render.
+
+Individual 33 Ω RC routes for SYSBOOT3, SYSBOOT5 and SYSBOOT14 connect all terminals. The combined `lcd-205-catalog-rc-data` routing model has zero split nets and no new spacing diagnostics. Its native run is queued after the 202-net CAM export. The selected catalog trial values are 20 pF for SYSBOOT3, 22 pF for SYSBOOT5/13 and 27 pF for SYSBOOT14. The native 202 SYSBOOT13 route at 22 pF ±5% screens at 18.7% excursion and 0.665 ns provisional setup. The routed RC placements need exact extraction and re-simulation.
+
+SYSBOOT7 exceeds the 20% excursion limit with the stocked 20 pF at its current tap. A direct 27 pF model gives 19.4% and 0.167 ns provisional setup, pending a qualified 0201 part or a 0402 placement. A separate distributed two-capacitor diagnostic uses stocked smaller values. The extended TX0 run is near −12 dB residual beyond 480,000 steps, above the −50 dB convergence target.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
