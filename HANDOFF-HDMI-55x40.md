@@ -6,7 +6,7 @@ The active board inputs are at `199b9e2` on `am3354-cm4-hdmi-55x40`. The native 
 
 SYSBOOT10 now has a 33 Ω receiver series resistor. Its pull-down is on the MS7210 side of that resistor. The boot check includes both resistors at their 1% tolerance and a 1.71 V low supply corner. The sampled copper path and diagnostic wave model give 0.600 V peak overshoot at 90 Ω versus 1.003 V on the prior layout and a 0.660 V limit. SYSBOOT8 and SYSBOOT12 retain their 33 Ω resistors.
 
-Evidence is under `/workspace/hdmi-runs/lcd-sysboot10-receiver-side-strap-native/`. All eight local TMDS launch extraction windows are geometrically identical to the preceding 193-net layout. The quantitative LCD/TMDS release checks remain open. In the 90 Ω LCD diagnostic SYSBOOT6, SYSBOOT9 and SYSBOOT15 still exceed the modeled limit. The supplier-stackup models and local EMI simulations remain diagnostic pending full-path validation.
+Evidence is under `/workspace/hdmi-runs/lcd-sysboot10-receiver-side-strap-native/`. All eight local TMDS launch extraction windows are geometrically identical to the preceding 193-net layout. The quantitative LCD/TMDS release checks remain open. In the 90 Ω LCD diagnostic SYSBOOT6, SYSBOOT9 and SYSBOOT15 still exceed the modeled limit. The supplier-stackup field models and local EM simulations remain diagnostic pending full-path validation. The repository release gate reaches the LCD/TMDS check and maintains the manufacturing hold. The official local tscircuit build preserved all 12,693 circuit records in the staged candidate exactly.
 
 ## Routing history
 
