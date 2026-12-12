@@ -232,6 +232,10 @@ The 206-net 3.3 V independent CAM audit passes copper connectivity, plated-hole 
 
 All four full-board DC cases pass on the exact 206-net circuit at 0.025 mm pitch. A separate report comparison verifies the native circuit and solver hashes and checks HDMI regulator input and enable headroom and the two filtered analog voltage bounds. The refined carrier 1.8 V case passed earlier. The refined 3.3 V scope remains in progress.
 
+The passing BSP static-validation record matches the current software source hashes and all seven verified image-artifact hashes. The 206-net layout retains the BSP’s processor-ball and carrier pin maps, including SDA on V8, SCL on V7 and reset on V17. The SD image and signal path still require hardware bring-up.
+
+Comparing all 107 native copper-pour groups with the 205-net render confirms a single difference, the 0.235534 mm² bottom GPIO_IO restoration. The only new planned traces are SYSBOOT7, its RC link and the local ground return. A projection screen finds no same-layer overlap with any retained LCD trace, and an adjacent-layer overlap at SYSBOOT3. The projection alone does not establish electrical equivalence for that path.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
