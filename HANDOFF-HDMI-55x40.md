@@ -266,6 +266,8 @@ A separate EM mesh sensitivity preserves the port anchors and nominal 0.085 mm m
 
 The exact compact TX0 run has entered the FDTD engine with 2,218,944 cells and a 19.1785 fs timestep. Its excitation lasts 1.146 ns, within the 120,000-step diagnostic budget. The clock run remains in operator setup. A launch geometry screen measures nearest GND via center distances of 1.218–1.750 mm for the transmitter-side signal vias versus 0.439 mm at the connector. A conservative 0.05 mm grid search across the transmitter launches found no through-via site in the tested windows with both outer ground contacts and clearances that could be added without changing surrounding copper. No return-via edit was selected.
 
+A second transmitter return-via screen relaxed the existing bottom ground contact requirement to a top-to-inner-layer ground connection. It still found zero no-carve candidates on the tested 0.05 mm grid for all four pairs. Any closer through return via in these windows would need a copper change, a wider site search or a different launch arrangement. The exact TX0 run has opened its voltage/current probe files and written the first time-domain sample.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
