@@ -166,6 +166,10 @@ The 205-net catalog RC build passes native connectivity (205/205, zero shorts), 
 
 The direct SYSBOOT7 dual-capacitor diagnostic found no acceptable tested excursion/setup combination. The wider resistor-first search found bottom-side pairs. Two verified routing trials closed two of their three links, with further placement and routing trials running. Public catalog checks found no matching stocked 27 pF 0201 part in the tested queries. The exact 205-net TX0 geometry is now in a separate dielectric-loss sensitivity run. Both port neighborhoods and the via geometry were compared against the source fixtures before reusing their coordinates. The older lossless run has passed 539,000 steps and remains near −13 dB residual.
 
+The 205-net catalog build passes both GPIO Gerber audits, all four full DC cases and both refined rail cases. Timestamp-normalized Gerbers differ at the intended top paste selector. The drill file differences are timestamp headers only. The archived CAM packages have the `preliminary-cam-1.8.tar.gz` and `preliminary-cam-3.3.tar.gz` names in the 205-net report directory.
+
+SYSBOOT7 receiver-side and source-side placement searches found candidates that connect the signal and ground legs. The RC interconnect remains open on those router trials. A straight copper candidate selected by geometric clearance is undergoing an independent copper check. The extended lossless TX0 run passed 578,000 of 600,000 steps around −13 dB residual. The 205-net lossy diagnostic completed operator setup and entered time stepping.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
