@@ -18,6 +18,8 @@ The current LCD trial connects three 0201 RC networks at existing SYSBOOT6, SYSB
 
 The 0.36 mm TX0 transmitter antipad improves the 10 GHz diagnostic excursion from 7.32% to 6.49%. Clock and TX1 reruns are required because their extraction windows also change. The 0.40 mm connector experiment improves from 11.71% to 10.50%, leaving it above the 7% diagnostic target. The active layout's full-path run has passed meshing and entered the FDTD solver.
 
+The 197-net LCD damping trial with the DDR clearance correction passes native, carrier, courtyard and both independent Gerber geometry audits. The 33 Ω / 15 pF sampled-branch simulation has at least 0.216 V of overshoot margin and 0.826 ns of conservative setup margin across the modeled corners. These are diagnostic waveform results. The 0201 capacitor remains a footprint placeholder pending supplier verification. C285151 is an existing 15 pF 0402 part in the design library. A separate trial screens larger capacitor placements so the footprint and supplier data can both be checked.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
