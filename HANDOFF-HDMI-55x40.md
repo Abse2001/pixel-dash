@@ -80,6 +80,10 @@ The assembly-clear clock trial passes the native module check at 198/198 nets. I
 
 A value-only receiver-series diagnostic uses the routed delays and TI package models on SYSBOOT8, SYSBOOT10 and SYSBOOT12. At 150 Ω, the worst modeled excursions are 10.9%, 14.7% and 15.8%, with latest stable crossings of 4.320, 4.374 and 4.383 ns. A supplier match for a 150 Ω 0201 part was not found in the catalog searches. The existing catalog-listed 240 Ω 0201 part is being screened with its tolerance and the new clock timing. This approach keeps the installed receiver footprints.
 
+The matched-process LCD timing diagnostic now uses the extracted clock network and all 24 rising/falling driver corners for each damper. Provisional minimum setup/hold margins are 0.337 ns/3.965 ns for SYSBOOT2 and 1.226 ns/3.978 ns for SYSBOOT11. It applies the AM3354 OPP100 launch allowance, minimum 45% clock half-period and MS7210 setup/hold values. The clock and data inputs are from separate native trials. The combined geometry and the full LCD bus still require validation.
+
+The 240 Ω value-only sweep for SYSBOOT8, SYSBOOT10 and SYSBOOT12 keeps the modeled extrema within the rails at all 48 loaded tolerance cases per signal. The latest absolute waveform crossings are approximately 4.96 ns, 5.02 ns and 5.03 ns. These uniform-impedance results need a matched-clock timing check and field-section rerun before choosing the value. The verified active Gerbers remain on hold.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
