@@ -270,6 +270,10 @@ A second transmitter return-via screen relaxed the existing bottom ground contac
 
 The original clock solve is still building its FDTD operator, so a separate clock run now tests the verified compact geometry on the same mesh, ports and materials. Both use separate output paths. The guarded return-via search also tests sites that could remove eligible copper outside the frozen regions. All four scans found zero screened sites. A separate exact-copper screen that allowed moving one nearby ground via also found no closer site at any transmitter launch without copper changes. The routing remains at the verified 206-net checkpoint.
 
+The exact TX0 diagnostic reported 1,303 steps after 18m25s of time stepping, about 0.848 seconds per step over that initial interval. This rate would put 120,000 steps near 28 hours if it persists. A separate 2,606-step throughput trial checks whether flushing subnormal floating-point values speeds the same model. It uses a separate output path. The original clock operator job is temporarily paused during the trial and the compact clock and TX0 baseline jobs continue.
+
+A 742.5 Mb/s pulse reconstruction from the earlier 200-net TX0 port history gives a normalized center sample of 0.986 and adjacent-symbol samples no larger than 0.008 in the tested windows. The raw in-band transfer still exceeds unity and the reference run did not converge. This is a provisional board-path diagnostic for the 720p timing case, not evidence of a passing HDMI eye on the 206-net layout.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
