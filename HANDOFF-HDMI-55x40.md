@@ -12,6 +12,8 @@ A separate TX0 transmitter trial increases the plane clearance radius to 0.36 mm
 
 For SYSBOOT6, SYSBOOT9 and SYSBOOT15, a receiver-side RC shunt screen finds margin with 49.9 Ω and 15 pF across the tested 60–100 Ω range. These estimates use a 2 ns driver edge and the installed parts' tolerances. The first routes on the 0402 placement trial fail to reach the SYSBOOT9 branch. A smaller placement screen is in progress. Candidate files are under `/workspace/hdmi-runs/` and the active artwork remains on hold.
 
+An end-to-end TX0 EM run on the active layout is in `/workspace/hdmi-runs/lcd-sysboot10-receiver-side-strap-native/tmds-full-path/`. It includes both launches and the inner-layer trunk, with 7,459 copper polygons and 86 plated vias in the extraction window. The local port fixtures are reused at the physical ends. This run screens the full path before mesh convergence and fixture calibration.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
