@@ -218,6 +218,8 @@ The clock, TX1 and TX2 diagnostic port locations match the exact 206-net copper 
 
 The 206-net CAM export was restarted through an aperture lookup cache in the isolated builder. On the audited 205-net input, the cached converter reproduced all 17 Gerber and drill files byte for byte after ignoring generation timestamps. Both DDR guards and independent Gerber audits remain in the 206-net export workflow.
 
+Both 206-net assembly previews have 53 catalog BOM lines and 265 placements, with an LCSC code for every line. Each placement matches the exact rendered board position, layer and rotation. Both BOMs match their placement lists. The only population difference is the selected 3.3 V or 1.8 V GPIO link. The preview and comparison log are in the candidate directory. The Gerber and stencil audits still run separately.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
