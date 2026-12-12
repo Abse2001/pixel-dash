@@ -196,6 +196,10 @@ The final grouped full-path TMDS comparison finds identical clock and all three 
 
 A separate DC-input comparison finds that the frame, ball map, connector pins and planned vias are identical. Of 65 modeled rail geometry groups, only the GPIO_IO pour records differ. The 206-net DC replay reports 7.562 mV so far on GPIO_IO at 0.25 A in its first nominal build case. The full DC decision and both Gerber audits remain in progress.
 
+The GPIO_IO pour change is confined to 0.235534 mm² on the bottom layer near the former SYSBOOT7 capacitor site. Every other layer has zero GPIO_IO pour symmetric difference. Targeted 3.3 V and 1.8 V GPIO checks are running alongside the full-board DC cases.
+
+A 4.5–5 GHz tapered low-pass applied to the raw lossless TX0 port voltages reduces the 8–10.5 ns late-window RMS by 9.77 dB at the transmit port and 9.29 dB at the receive port. The filtered voltages still have late signal content. This diagnostic measures port voltages only. It does not establish field-energy convergence or qualify the HDMI link.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
