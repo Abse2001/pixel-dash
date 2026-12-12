@@ -254,6 +254,8 @@ The nominal 7.5 µm cross-section model on the exact 206-net layout gives 105.5�
 
 Re-solving the eight minimum and maximum trunk stations at 5 µm gives 96.3–107.3 Ω, inside the 85–115 Ω window at each checked location. The fine-grid comparison covers the extremes identified by the nominal 7.5 µm screen and does not characterize the launches. The exact-layout clock solve has written its 3D geometry and is building the FDTD operator. The extended lossless TX0 precedent remains above the −50 dB energy criterion.
 
+At the eight tracked impedance extremes, scaling all dielectric thicknesses together by −10% and +10% gives 96.5–109.4 Ω and 96.6–110.3 Ω respectively. Copper thickness and dielectric constants were fixed. This is a stackup sensitivity screen at the selected trunk stations, not a characterization of supplier process tolerances or the 3D transitions.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
