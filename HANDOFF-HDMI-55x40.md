@@ -252,6 +252,8 @@ Both refined 0.0125 mm critical-rail DC scopes now pass on the exact 206-net lay
 
 The nominal 7.5 µm cross-section model on the exact 206-net layout gives 105.5–107.7 Ω for CLK (9 stations), 103.1–109.1 Ω for TX0 (10), 96.9–107.0 Ω for TX1 (9), and 97.3–110.4 Ω for TX2 (11). All sampled trunk sections are inside the 85–115 Ω window. The model does not include the full transitions, connector launch or material tolerance. A band-limited 3D clock-lane diagnostic is queued alongside the TX0 investigations. The workspace `audited-cam-manifest.json` binds both audited archives and completed DC evidence to the exact native circuit and retains the manufacturing hold.
 
+Re-solving the eight minimum and maximum trunk stations at 5 µm gives 96.3–107.3 Ω, inside the 85–115 Ω window at each checked location. The fine-grid comparison covers the extremes identified by the nominal 7.5 µm screen and does not characterize the launches. The exact-layout clock solve has written its 3D geometry and is building the FDTD operator. The extended lossless TX0 precedent remains above the −50 dB energy criterion.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
