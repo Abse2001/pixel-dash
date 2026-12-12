@@ -36,7 +36,7 @@ const INFO: Record<string, [string, string, string]> = { // value, package, LCSC
   R240_0201: ["240R 1%", "0201", ""], R49R9_0402: ["49.9R 1%", "0402", ""], R1K_0402: ["1k 1%", "0402", ""], XTAL_24M: ["24MHz 10pF", "SMD3225-4P", ""], DF40_100: ["DF40C-100DP-0.4V(51)", "DF40C-100DP", "C531031"],
   // HDMI transmitter and its support parts (LCSC numbers from their JLCPCB imports)
   MS7210: ["MS7210 HDMI transmitter", "QFN-64 9x9", "C2914249"], TLV75512PDBVR: ["TLV75512PDBVR 1.2V LDO", "SOT-23-5", "C2877864"], TLV75512PDRVR: ["TLV75512PDRVR 1.2V LDO", "WSON-6 2x2", "C2866903"], PESD5V0S1UL: ["PESD5V0S1UL ESD", "SOD-323", "C85402"],
-  RB751S40T1G: ["RB751S40T1G 40V Schottky", "SOD-523", ""],
+  RB751S40T1G: ["RB751S40T1G 40V Schottky", "SOD-523", "C232576"],
   R27K_0402: ["27k 1%", "0402", "C25771"], R5K6_0402: ["5.6k 1%", "0402", "C25908"] }
 // the power tree's parts carry their own value / package / LCSC number
 for (const [k, [v, pkg, lcsc]] of Object.entries(POWER_INFO)) INFO[k] = [v, pkg, lcsc]
