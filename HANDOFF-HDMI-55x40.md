@@ -176,6 +176,8 @@ The older lossless TX0 simulation has exceeded 581,000 of 600,000 steps and rema
 
 The 206-net build passed its pre-render DDR freeze check and entered native rendering. Native connectivity and the routed SYSBOOT7 waveform check remain pending. A receiver-side straight-trace alternative was rejected for crossing CEC copper and approaching a ground via within 0.037 mm, so the source-side route remains the selected trial. The DDR checker cache is being tested locally. It reuses identical baseline serializations and copper unions without changing the clearance limits or check conditions.
 
+The DDR checker now reuses serialized baseline geometry and pour unions in commit `d6d935c`. The revised checker passes on the active layout. A cached-check trial on the 206-net inputs also passes, with 0.500 mm minimum trace/pour clearance to DDR copper, 0.311 mm via-to-DDR clearance and 0.201 mm to DDR bypass lands. The native renderer is still computing the board. SYSBOOT7 extraction and waveform analysis are queued against the rendered result.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
