@@ -280,6 +280,8 @@ The compact clock model has cleared operator setup and entered the time-domain e
 
 The exact TX0 baseline reached 2,606 of 120,000 steps after 34m12s. The second 1,303-step block averaged 0.727 seconds per step after 0.848 seconds in the first block. The source pulse is still near its start and these checkpoints do not measure ring-down. The bounded throughput trial has entered the time-domain engine, and no comparative timing result is available yet.
 
+The compact clock run reported its first 1,304-step block after 16m10s of time stepping, averaging 0.745 seconds per step. This confirms it advanced beyond the unstepped original clock setup, with the same checked mesh and ports. The clock waveform is still in excitation. The clock-selection job can free the redundant original slot when the TX0 speed trial exits.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
