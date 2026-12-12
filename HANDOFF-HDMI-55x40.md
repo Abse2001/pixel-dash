@@ -206,6 +206,10 @@ The exact rendered circuit, layout inputs, native/connectivity reports, mechanic
 
 An additional TX0 diagnostic is queued on the exact 206-net extraction with the grouped-verified port footprints. It uses a 2.5 GHz center and 2.5 GHz Gaussian bandwidth to test whether excitation above the 5 GHz reporting band contributes to the long tail. It retains the −50 dB convergence threshold and uses a 48,000-step diagnostic budget. It will start after the older lossless solve exits so it does not compete with both full-path runs. It is a sensitivity test and cannot independently qualify HDMI.
 
+Both targeted GPIO_IO DC cases now pass on the 206-net render. The modeled low corner is 1.735430 V against a 1.710 V limit in the 1.8 V configuration and 3.140592 V against a 3.135 V limit in the 3.3 V configuration. The remaining full-board DC replays continue.
+
+The final routed-centerline delay screen estimates intra-pair skew of 7.195 ps on clock and 1.048, 3.030 and 2.175 ps on TX0, TX1 and TX2 respectively. Estimated spread among all eight legs is 29.631 ps. Each leg has two routed via records. This length-based screen does not resolve launch impedance or substitute for full-path HDMI qualification.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
