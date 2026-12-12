@@ -144,6 +144,12 @@ The public catalog lists Murata GRM0335C1H200JA01D (C76923), a stocked 0201 20 p
 
 The extended TX0 run has passed 206,000 steps, near −12 dB residual. It remains outside the −50 dB convergence gate.
 
+A wider LCD_DE search found space for the resistor at (6.42, −7.80) mm. The 20 pF capacitor connects to it on a 2.16 mm bottom-layer trace. A capacitor-first model that includes this line and 33 Ω ±1% gives 16.1% worst excursion, 0.962 ns provisional setup and 3.823 ns hold across the tolerance sweep. This uses the already-supported 33 Ω resistor.
+
+The first combined data and control render `/workspace/hdmi-runs/lcd-202-control-data-dampers-native/` connects 202/202 nets with zero shorts, including dampers for SYSBOOT0/3/4/5/14. Native checking rejects the LCD_DE resistor's pad spacing (0.160 mm minimum) and two nearby ground-pad-to-trace gaps (0.032 mm minimum). The corrected routing trial moves the resistor 0.16 mm away and uses the exact rendered pad polygons as obstacles. Its two resistor connections close in the routing model. A separate native SYSBOOT0 trial passes. Individual SYSBOOT7 and SYSBOOT13 routes also close in the copper model.
+
+The next combined build `/workspace/hdmi-runs/lcd-202-catalog-clearance-native/` combines the LCD_DE clearance correction with the two remaining data routes. It uses EasyEDA catalog pad geometry for C76923 and C1555. The catalog land centers differ from the placeholders by less than 0.00012 mm. The selected SYSBOOT1 value is 22 pF. SYSBOOT0/3/4/5/7/13/14 values are still trial values. Value screens and native verification are in progress. The extended HDMI run remains near −12 dB residual beyond 275,000 steps.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
