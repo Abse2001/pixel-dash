@@ -236,6 +236,8 @@ The passing BSP static-validation record matches the current software source has
 
 Comparing all 107 native copper-pour groups with the 205-net render confirms a single difference, the 0.235534 mm² bottom GPIO_IO restoration. The only new planned traces are SYSBOOT7, its RC link and the local ground return. A projection screen finds no same-layer overlap with any retained LCD trace, and an adjacent-layer overlap at SYSBOOT3. The projection alone does not establish electrical equivalence for that path.
 
+The adjacent-layer SYSBOOT3 projection is caused by the new bottom SYSBOOT7 trace crossing the retained inner4 SYSBOOT3 trace over approximately 0.009170 mm². An independent re-extraction of the exact 206-net SYSBOOT3 processor-to-transmitter path is byte-identical to the 205-net sampled path, at 25.97 mm and 204.8 ps estimated delay. This confirms the retained route geometry. The sampled delay does not resolve coupled transients at the crossing.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
