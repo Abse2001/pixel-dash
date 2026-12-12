@@ -124,6 +124,16 @@ The SYSBOOT15 27 pF revision passes native verification at 201/201 nets and the 
 
 The HSYNC receiver-side shunt closes all copper groups on its own when it occupies the LCD_DE damper site. A separate native build combines that HSYNC route with the clock and strap dampers while exploring a different LCD_DE site. A clearance-connected cap placement scan found a promising SYSBOOT1 site at (-8.104, -10.508) mm. Its trial uses a single cap and is being verified separately. The extended HDMI run and remaining LCD routes are still open.
 
+### Current release candidates
+
+The best fully audited trial remains `/workspace/hdmi-runs/lcd-clock-2-11-r240-de-native/`. It passes native connectivity at 201/201 nets, both assembly Gerber audits and all six DC cases. The active artwork is still the 197-net revision. The 201-net variant with SYSBOOT15 changed to 27 pF has its own native and carrier passes.
+
+The separate 201-net HSYNC trial passes native connectivity, carrier and courtyard checks. It places a 33 Ω/15 pF damper at the original LCD_DE shunt site and preserves the extracted clock path. The modeled HSYNC maximum excursion is 3.7% across 96 cases, with provisional setup and hold margins of 1.400 ns and 3.843 ns. The alternate LCD_DE bottom and VSYNC top direct-capacitor sites each give zero split nets in the routing model. They use placeholder 0201 geometry, pending a stocked matching part and native verification. Preliminary nominal geometry models give 18.4% at 33 pF on LCD_DE and 15.9% at 22 pF on VSYNC. These layouts still need matched extraction and tolerance checks.
+
+The SYSBOOT1 direct-capacitor trial at (-8.104, -10.508) mm passes native connectivity at 201/201, carrier and 124 courtyard reviews. The exact routed path at 15 pF ±5% reaches 20.5% excursion against the 20% screen. The existing 0402 placement is being evaluated at 27 pF. Other undamped LCD lines still require work.
+
+At 180,978 steps the extended 200-net TX0 run had about −11 dB residual, with −50 dB required by the current convergence gate. The audited 201-net artwork changes about 0.255 mm² of bottom ground copper in the TX0 and clock extraction windows, so it needs matching full-path HDMI evidence. The manufacturing hold remains active.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
