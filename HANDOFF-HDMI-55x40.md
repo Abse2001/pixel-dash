@@ -200,6 +200,10 @@ The GPIO_IO pour change is confined to 0.235534 mm² on the bottom layer near th
 
 A 4.5–5 GHz tapered low-pass applied to the raw lossless TX0 port voltages reduces the 8–10.5 ns late-window RMS by 9.77 dB at the transmit port and 9.29 dB at the receive port. The filtered voltages still have late signal content. This diagnostic measures port voltages only. It does not establish field-energy convergence or qualify the HDMI link.
 
+The first full 206-net DC case, GPIO 3.3 V with the carrier 3.3 V load, passes with no modeled DC failures. GPIO_IO is 3.140592 V at its low corner against a 3.135 V limit. The targeted 3.3 V GPIO case also passes. The targeted 1.8 V case, remaining full-board DC cases and both Gerber audits are still in progress.
+
+The exact rendered circuit, layout inputs, native/connectivity reports, mechanical evidence, SYSBOOT7 summary and grouped TMDS copper comparison are preserved in `/workspace/hdmi-runs/lcd-206-verified-layout-snapshot.tar.gz`. All 18 archive files were hash-compared with their local source files. The companion `.sha256` identifies the complete snapshot. This is the verified layout checkpoint. Fabrication release remains on hold.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
