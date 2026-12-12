@@ -276,6 +276,8 @@ A 742.5 Mb/s pulse reconstruction from the earlier 200-net TX0 port history give
 
 The normal and throughput-trial TX0 inputs export byte-identical 3D geometry XML. A separate XML comparison confirms identical clock mesh, dielectric materials, source, ports, probes and all 91 via barrels between the original and compact runs. The copper union and sampled occupancy checks were performed separately. A follow-on comparison is queued to measure first-block solver speed and overlapping port sample differences when the short trial finishes.
 
+The compact clock model has cleared operator setup and entered the time-domain engine with 2,298,240 cells. The original clock setup remains paused until the TX0 throughput trial exits. After that, the scheduler can retire the unstepped duplicate only if the compact clock run reports a positive timestep first. The verified queued TX1 and TX2 diagnostics can use the fourth simulation slot as it becomes free.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
