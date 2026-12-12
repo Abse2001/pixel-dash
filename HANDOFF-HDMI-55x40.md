@@ -250,6 +250,8 @@ Both 206-net Gerber audits pass with zero opens and shorts. The archived audit h
 
 Both refined 0.0125 mm critical-rail DC scopes now pass on the exact 206-net layout, completing all six modeled DC cases. In the refined 3.3 V carrier scope, the modeled worst drops are 94.395 mV on VIN_5V, 17.186 mV on VDD_3V3, 7.550 mV on GPIO_IO and 5.315 mV on CM4_3V3. The GPIO_IO low corner is 3.140514 V against 3.135 V. Both refined JSON reports match the exact saved circuit and solver hashes. Full-path HDMI signal integrity remains unresolved.
 
+The nominal 7.5 µm cross-section model on the exact 206-net layout gives 105.5–107.7 Ω for CLK (9 stations), 103.1–109.1 Ω for TX0 (10), 96.9–107.0 Ω for TX1 (9), and 97.3–110.4 Ω for TX2 (11). All sampled trunk sections are inside the 85–115 Ω window. The model does not include the full transitions, connector launch or material tolerance. A band-limited 3D clock-lane diagnostic is queued alongside the TX0 investigations. The workspace `audited-cam-manifest.json` binds both audited archives and completed DC evidence to the exact native circuit and retains the manufacturing hold.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
