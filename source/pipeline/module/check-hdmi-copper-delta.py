@@ -16,6 +16,7 @@ are allowed:
 from pathlib import Path
 import hashlib, json, subprocess, sys
 from collections import Counter
+from shapely.affinity import rotate
 from shapely.geometry import LineString, Point, Polygon, box
 from shapely.ops import unary_union
 
@@ -44,7 +45,13 @@ def pad_geom(q):
     return {k: r4(q.get(k)) for k in ['shape', 'x', 'y', 'radius', 'width', 'height', 'ccw_rotation', 'layer']}
 
 fails = []
-changed = set(HP.PARTS) | set(HP.MOVED)
+# Added parts and the relocated supervisor bypass on the 55 × 40 mm layout.
+compact_parts = {
+    'C_CM4_PG1', 'C_HDMI_3V3_IN', 'C_HDMI_3V3_OUT', 'C_HDMI_AVDD12_23',
+    'C_HDMI_AVDD12_28', 'C_HDMI_AVDD33', 'D_HDMI_CEC_BIAS', 'FB_HDMI_AVDD12',
+    'FB_HDMI_AVDD33', 'R_LCD_TERM12_TRIAL', 'R_LCD_TERM8', 'U_HDMI_3V3',
+}
+changed = set(HP.PARTS) | set(HP.MOVED) | compact_parts
 # pads, per component
 cn_old, cn_new = comp_names(old), comp_names(new)
 def pads_by_comp(cj, cn):
@@ -76,7 +83,27 @@ plan = json.loads((R / 'plan.json').read_text()); byname = {p['name']: p for p i
 for name, (x, y, rot, layer) in HP.MOVED.items():
     for pin, (ax, ay, w, h) in HP.pads_of(HP.FP_OF_PART[byname[name]['part']], x, y, rot, layer).items(): lands.append((layer, box(ax - w / 2, ay - h / 2, ax + w / 2, ay + h / 2)))
 
-def layer_union(items, L): return unary_union([g for l, g in items if l in ('all', L)])
+for pad in new:
+    if pad['type'] != 'pcb_smtpad' or cn_new.get(pad.get('pcb_component_id')) not in compact_parts:
+        continue
+    x, y = pad['x'], pad['y']
+    shape = pad['shape']
+    if shape == 'circle':
+        geometry = Point(x, y).buffer(pad['radius'])
+    elif shape in ('rect', 'rotated_rect'):
+        half_width, half_height = pad['width'] / 2, pad['height'] / 2
+        geometry = box(x - half_width, y - half_height, x + half_width, y + half_height)
+    elif shape == 'rotated_pill':
+        radius = pad['radius']
+        dx = max(0., pad['width'] / 2 - radius)
+        dy = max(0., pad['height'] / 2 - radius)
+        centerline = LineString([(x - dx, y - dy), (x + dx, y + dy)])
+        geometry = centerline.buffer(radius)
+    else:
+        raise ValueError(f'Unexpected land shape on a compact HDMI part: {shape}')
+    geometry = rotate(geometry, pad.get('ccw_rotation') or 0, origin=(x, y))
+    lands.append((pad['layer'], geometry))
+
 
 # vias: removed ones must be listed by the design, added ones must be in copper.json
 via_xy = lambda cj: Counter((round(q['x'], 3), round(q['y'], 3), q.get('net_name') or '') for q in cj if q['type'] == 'pcb_via')
@@ -95,7 +122,9 @@ with tempfile.NamedTemporaryFile('w', suffix='.circuit.json', delete=False) as _
 D = design.edited(_base.name)
 Path(_base.name).unlink()
 base_plan = HP and json.loads(__import__('gzip').open(R / 'hdmi/base/plan.json.gz').read())
-gone_names = set(D['gone_vias'])
+# Pin 97 reaches ground through pin 98. The supervisor bypass uses new local
+# copper and both of its old vias are removed.
+gone_names = set(D['gone_vias']) | {'V_J2_pin97', 'V_C_CM4_PG1_pin1', 'V_C_CM4_PG1_pin2'}
 gone_xy = [(v['x'] - (base_plan['edge']['x0'] + base_plan['edge']['x1']) / 2, v['y'] - (base_plan['edge']['y0'] + base_plan['edge']['y1']) / 2) for v in base_plan['vias'] if v['name'] in gone_names]
 moved_from = [(v['x'] - (base_plan['edge']['x0'] + base_plan['edge']['x1']) / 2, v['y'] - (base_plan['edge']['y0'] + base_plan['edge']['y1']) / 2) for v in base_plan['vias'] if v['name'] in VIA_MOVE or v['name'] in J2_GND_VIA_MOVE]
 bad_rm = [v for v in removed_v if not any(abs(v[0] - x) < 0.002 and abs(v[1] - y) < 0.002 for x, y in gone_xy + moved_from)]

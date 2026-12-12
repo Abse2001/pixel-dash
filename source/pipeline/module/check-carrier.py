@@ -31,9 +31,27 @@ check(parts['U_CPU_COLD']['nets']['pin5']=='GPIO_IO' and parts['R_CPU_PORZ']['ne
 check(parts['U_CPU_WARM']['nets']['pin5']=='GPIO_IO' and parts['R_WARM_RAW']['nets']['pin2']=='GPIO_IO','warm-reset raw side follows its I/O supply')
 check(parts['U_CARRIER_I2C']['nets']['pin1']=='GPIO_IO' and parts['U_CARRIER_I2C']['nets']['pin8']=='CM4_3V3','I2C translator bridges selected CPU and fixed carrier domains')
 check(parts['U_CARRIER_LEVEL']['nets']['pin1']=='GPIO_IO' and parts['U_CARRIER_LEVEL']['nets']['pin14']=='CM4_3V3','control translator bridges selected CPU and fixed carrier domains')
-boots=[q for q in p['parts'] if q['name'].startswith('R_SYSBOOT')]
-check(len(boots)==16 and all(q['part']=='R1K8_0201' for q in boots),'all 16 SYSBOOT straps override worst-case TI internal pulls at 1.8 V')
-check(243e-6*1800<.35*1.8 and 1.8-210e-6*1800>.65*1.8,'1.8 V SYSBOOT worst-case DC low/high satisfy TI thresholds')
+pullups = {0, 1, 2, 4, 14}
+for bit in range(16):
+ net = f'SYSBOOT{bit}'
+ strap = parts.get(f'R_{net}', {})
+ strap_nets = strap.get('nets', {})
+ pull_net = strap_nets.get('pin1')
+ up = bit in pullups
+ rail = 'GPIO_IO' if up else 'GND'
+ term_count = sum(
+  part.get('part') == 'R33_0201' and not part.get('dnp')
+  and set(part['nets'].values()) == {net, pull_net}
+  for part in p['parts']
+ )
+ strap_ok = (strap.get('part') == 'R1K8_0201' and not strap.get('dnp')
+             and strap_nets.get('pin2') == rail
+             and (pull_net == net or pull_net == f'{net}_HDMI' and term_count == 1))
+ check(strap_ok, f'{net} has the correct populated boot strap to {rail}')
+ # TI internal-pull currents plus 1% resistor tolerance at the 1.8 V rail floor.
+ resistance = (1800 + (33 if pull_net != net else 0)) * 1.01
+ current = 210e-6 if up else 243e-6
+ check(current * resistance < .35 * 1.71, f'{net} has margin to the TI input threshold')
 check(not any(q['layer']=='bottom' and q['name'].startswith(('U_CPU_','U_CARRIER_','U_GPIO_','Q_CARRIER_')) for q in p['parts']),'new active devices stay off carrier-facing underside')
 # Conservative body bounds using rendered package sizes, not copper pad envelopes.
 cj=json.loads((R/'dist/module.circuit.json').read_text())
