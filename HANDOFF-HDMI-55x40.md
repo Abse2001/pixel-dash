@@ -174,6 +174,8 @@ The straight 0.10 mm SYSBOOT7 resistor-to-capacitor trace closes the source-side
 
 The older lossless TX0 simulation has exceeded 581,000 of 600,000 steps and remains near −14 dB residual against the −50 dB convergence target. The matching 205-net dielectric-loss run has started time stepping. A four-lane copper comparison for the 206-net render is queued to determine which extraction inputs, if any, can carry over.
 
+The 206-net build passed its pre-render DDR freeze check and entered native rendering. Native connectivity and the routed SYSBOOT7 waveform check remain pending. A receiver-side straight-trace alternative was rejected for crossing CEC copper and approaching a ground via within 0.037 mm, so the source-side route remains the selected trial. The DDR checker cache is being tested locally. It reuses identical baseline serializations and copper unions without changing the clearance limits or check conditions.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
