@@ -14,6 +14,10 @@ For SYSBOOT6, SYSBOOT9 and SYSBOOT15, a receiver-side RC shunt screen finds marg
 
 An end-to-end TX0 EM run on the active layout is in `/workspace/hdmi-runs/lcd-sysboot10-receiver-side-strap-native/tmds-full-path/`. It includes both launches and the inner-layer trunk, with 7,459 copper polygons and 86 plated vias in the extraction window. The local port fixtures are reused at the physical ends. This run screens the full path before mesh convergence and fixture calibration.
 
+The current LCD trial connects three 0201 RC networks at existing SYSBOOT6, SYSBOOT9 and SYSBOOT15 route taps. The first complete routing model has zero split nets. The SYSBOOT15 RC link's nearest DDR clearance was 0.483 mm. Moving its resistor-side endpoint 0.08 mm south gives a measured 0.562 mm against the unchanged 0.50 mm rule. The corresponding build and path simulations use `lcd-rc-strap-taps-197-ddr-margin`. Capacitor entries in that trial stand in for footprint geometry pending verification of the actual 0201 C0G part.
+
+The 0.36 mm TX0 transmitter antipad improves the 10 GHz diagnostic excursion from 7.32% to 6.49%. Clock and TX1 reruns are required because their extraction windows also change. The 0.40 mm connector experiment improves from 11.71% to 10.50%, leaving it above the 7% diagnostic target. The active layout's full-path run has passed meshing and entered the FDTD solver.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
