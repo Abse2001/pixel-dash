@@ -67,6 +67,7 @@ loads['VIN_5V']={'U_LS.pin1':1.25,'C_CM4_3V3_IN.pin1':sum(loads['CM4_3V3'].value
 loads['PMIC_AC']={'U_PMIC.pin10':.625,'U_PMIC.pin12':.625}
 loads['VSYS']={'U_PMIC.pin39':.175,'U_PMIC.pin42':.38,'U_PMIC.pin21':.275,'U_PMIC.pin22':.275,'U_PMIC.pin32':.12,'U_PMIC.pin2':.056}
 
+analog_beads={}
 if hdmi:
  # MS7210 B/0, table 9.2, maximum domain currents at 1080p60.
  # The table gives domain totals, apportioned here across the pins on each domain.
@@ -92,6 +93,19 @@ if hdmi:
  gpio_total=sum(loads['GPIO_IO'].values())
  loads['VDD_3V3']['V_R_GPIO_3V3_pin1' if mode=='3.3' else 'V_U_GPIO_1V8_pin6']=gpio_total
  if mode=='1.8':loads['GPIO_1V8']['V_R_GPIO_1V8_pin1']=gpio_total
+ parts_by_name={part['name']:part for part in p['parts']}
+ for name,upstream,filtered,pins,limits in (
+  ('FB_HDMI_AVDD33','VDD_3V3','HDMI_AVDD33',(19,),(2.97,3.63)),
+  ('FB_HDMI_AVDD12','HDMI_1V2','HDMI_AVDD12',(23,28),(1.08,1.32)),
+ ):
+  if name not in parts_by_name:continue
+  part=parts_by_name[name]
+  assert part['part']=='FB90_0402' and part['nets']=={'pin1':upstream,'pin2':filtered}, name
+  loads[filtered]={f'U_HDMI.pin{pin}':loads[upstream].pop(f'U_HDMI.pin{pin}') for pin in pins}
+  tap=f'{name}.pin1'
+  loads[upstream][tap]=sum(loads[filtered].values())
+  sources[filtered]=f'{name}.pin2'
+  analog_beads[filtered]=upstream,tap,limits
 feedback={'VDD_CORE':'U_PMIC.pin29','VDD_MPU':'U_PMIC.pin24','VDDS_DDR':'U_PMIC.pin19','CM4_3V3':'R_CM4_3V3_FB1.pin1','CM4_1V8':'R_CM4_1V8_FB1.pin1'}
 comp={q['source_component_id']:q['name'] for q in cj if q['type']=='source_component'}
 ports={q['source_port_id']:q for q in cj if q['type']=='source_port'}
@@ -237,6 +251,20 @@ if 'GPIO_IO' in res and 'rasterDisconnectedLoadCells' not in res['GPIO_IO']:
   high=rail['highNoLoad']+max(0.,res['GPIO_IO']['maxSinkDeltaMv'])/1000
   limits=(3.135,3.465) if mode=='3.3' else (1.71,1.89);res['GPIO_IO'].update(lowDc=low,highDc=high,allowed=limits,selectorMaxResistanceOhm=.011,upstreamTap=tag,upstreamTapLowDc=tap_low)
   if low<limits[0] or high>limits[1]:fails.append('GPIO_IO')
+# Bound AVDD through the catalog bead at a conservative hot DCR.
+# Upstream lowDc already uses the worst loadpoint, including the bead input.
+for filtered,(upstream,tap,limits) in analog_beads.items():
+ if filtered not in res:continue
+ assert upstream in res and 'lowDc' in res[upstream], f'Include {upstream} in the scope for {filtered}'
+ branch=res[filtered]
+ if 'worstDcDropMv' not in branch:continue
+ bead_dcr=.05
+ bead_drop=sum(loads[filtered].values())*bead_dcr
+ low=res[upstream]['lowDc']-bead_drop-branch['worstDcDropMv']/1000
+ high=res[upstream]['highDc']+max(0.,branch['maxSinkDeltaMv'])/1000
+ branch.update(lowDc=low,highDc=high,allowed=limits,beadMaximumHotDcrOhm=bead_dcr,upstreamTap=tap)
+ if low<limits[0] or high>limits[1]:fails.append(filtered)
+
 scope=os.environ.get('RAILS')
 suffix=('-subset-'+hashlib.sha256(scope.encode()).hexdigest()[:10]) if scope else ''
 out=R/'dist'/('rail-drop-'+mode+'v-carrier-'+carrier_load+'v'+suffix+'.json')
