@@ -1,5 +1,15 @@
 # Handoff: HDMI (MS7210) inside the 55 x 40 CM4 outline
 
+**Active layout · 193/193 nets · manufacturing hold**
+
+The active module inputs are in commit `7798eb1` on `am3354-cm4-hdmi-55x40`. Native verification found zero opens and shorts, 0.2000 mm minimum routed-edge copper clearance, the specified 55 × 40 mm outline and all four carrier mounting holes. All 120 reviewed courtyard diagnostics pass the independent body-envelope check, with a 0.13 mm minimum gap. USB0_ID remains isolated from carrier pin 101 by 0.400 mm.
+
+The local TLV75533PDRVR at the west side supplies HDMI digital 3.3 V, the 1.2 V regulator and the analog bead input. It takes power from VIN_5V and enable from GPIO_IO. The HDMI analog rails each have their own bead and bypass network. SYSBOOT8 and SYSBOOT12 use 33 Ω receiver series termination, with the boot straps on the AM3354 side.
+
+All four 0.025 mm DC combinations of GPIO voltage and carrier load rail pass. Verification logs and preliminary exports are under `/workspace/hdmi-runs/lcd-avdd-local-3v3-screened-caps-native/`. Both independent CAM audits and the finer 3.3 V critical-rail solve were started on these inputs. Eight exact-copper TMDS launch models were extracted from this revision. Copper in all eight extraction windows changed since the earlier simulations, so those earlier results cannot qualify this revision. Launch reruns use both horizontal fixtures and aligned vertical connector fixtures where they fit. Full-path LCD/TMDS acceptance and manufacturing release remain open.
+
+## Routing history
+
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
 
 Optimization starts with the 26.28 mm, 0.10 mm wide inner1 VDD_3V3 feed. The wider feed trials use the native-verified routing as the reference. The board remains pending electrical simulations and fabrication release checks.
