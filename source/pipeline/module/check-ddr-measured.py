@@ -14,6 +14,7 @@ The DDR block stays exactly as published; new copper may come near it only at a 
 No baseline-update switch: the published board is read from git (hdmi/model.py BASE_COMMIT).
 """
 import argparse, hashlib, importlib.util, json, math, sys
+from functools import cache
 from pathlib import Path
 from shapely.geometry import LineString, Point, Polygon
 from shapely.ops import unary_union
@@ -46,13 +47,17 @@ def main(candidate=None):
     ddr = lambda n: n.startswith("DDR_")
     key = lambda o: json.dumps(o, sort_keys=True)
     # 2. DDR copper and support parts unchanged
-    cur_v = {key(v) for v in plan["vias"]}; cur_p = {key(p) for p in plan["paths"]}; cur_q = {key(q) for q in pours}
+    cur_v = {key(v) for v in plan["vias"] if ddr(v["net"])}
+    cur_p = {key(p) for p in plan["paths"] if ddr(p["net"])}
+    cur_q = {key(q) for q in pours if ddr(q["net"])}
     miss = [v["name"] for v in bplan["vias"] if ddr(v["net"]) and key(v) not in cur_v]
     miss += [p["net"] for p in bplan["paths"] if ddr(p["net"]) and key(p) not in cur_p]
     miss += [q["net"] + "@" + q["layer"] for q in bpours if ddr(q["net"]) and key(q) not in cur_q]
     if miss: fails.append(f"DDR copper changed: {len(miss)} items, e.g. {miss[:5]}")
-    extra = [v["name"] for v in plan["vias"] if ddr(v["net"]) and key(v) not in {key(x) for x in bplan["vias"]}]
-    extra += [q["layer"] for q in pours if ddr(q["net"]) and key(q) not in {key(x) for x in bpours}]
+    baseline_vias = {key(v) for v in bplan["vias"]}
+    baseline_pours = {key(q) for q in bpours if ddr(q["net"])}
+    extra = [v["name"] for v in plan["vias"] if ddr(v["net"]) and key(v) not in baseline_vias]
+    extra += [q["layer"] for q in pours if ddr(q["net"]) and key(q) not in baseline_pours]
     if extra: fails.append(f"DDR copper added: {extra[:5]}")
     crit = lambda ps: sorted([dict(p) for p in ps if p["name"].startswith(F.PREFIXES)], key=lambda p: p["name"])
     strip = lambda ps: [{k: v for k, v in p.items() if k != "ddrOutsideBounds"} for p in ps]
@@ -101,7 +106,7 @@ def main(candidate=None):
             best = min(best, g.distance(dg[L][int(k)]))
         return best
     # 3. new copper spacing
-    bv = {key(v) for v in bplan["vias"]}; bp = {key(p) for p in bplan["paths"]}
+    bv = baseline_vias; bp = {key(p) for p in bplan["paths"]}
     worst = (9.0, "")
     vworst = (9.0, "")
     for v in plan["vias"]:
@@ -116,10 +121,13 @@ def main(candidate=None):
         d = near(g, p["layer"])
         if d < worst[0]: worst = (d, f"trace {p['net']} {p['layer']}")
     # new pour copper (added area per layer and net)
-    def union(qs, L, n): return unary_union([poly(q) for q in qs if q["layer"] == L and q["net"] == n])
+    @cache
+    def pour_union(layer, net, baseline=False):
+        shapes = bpours if baseline else pours
+        return unary_union([poly(q) for q in shapes if q["layer"] == layer and q["net"] == net])
     nets = {(q["layer"], q["net"]) for q in pours if not ddr(q["net"])}
     for (L, n) in nets:
-        added = union(pours, L, n).difference(union(bpours, L, n).buffer(1e-4))
+        added = pour_union(L, n).difference(pour_union(L, n, baseline=True).buffer(1e-4))
         if added.is_empty or added.area < 1e-6: continue
         d = near(added, L)
         if d < worst[0]: worst = (d, f"pour {n} {L}")
@@ -157,7 +165,8 @@ def main(candidate=None):
     for L in LAY:
         for n in {q["net"] for q in bpours if q["layer"] == L} | {q["net"] for q in pours if q["layer"] == L}:
             if ddr(n): continue
-            a = union(bpours, L, n).intersection(zone); b = union(pours, L, n).intersection(zone)
+            a = pour_union(L, n, baseline=True).intersection(zone)
+            b = pour_union(L, n).intersection(zone)
             diff = a.symmetric_difference(b).area
             if diff > 1e-4: fails.append(f"reference copper near DDR changed: {n} on {L} ({diff:.4f} mm2)")
     # 5. USB / SD / oscillator rules of check-ddr-freeze.py
