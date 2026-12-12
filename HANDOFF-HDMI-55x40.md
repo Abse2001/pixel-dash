@@ -38,6 +38,10 @@ A local field solve sampled the rendered reference copper along SYSBOOT2, SYSBOO
 
 The denser LCD screen uses 7.5 µm cells at 1.50 mm stations. It reproduces the +10% impedance sensitivity on SYSBOOT2 (0.685 V) and SYSBOOT11 (0.716 V), against 0.660 V. The first traces between each damping resistor and capacitor routed on top. The signal pickup and ground connections still need to clear routing and native checks.
 
+The widened HDMI trial's 3.3 V Gerber audit passes with zero opens and shorts. The 1.8 V audit is still running. A 7.5 µm local field diagnostic of the rendered TX0 and clock trunks gives 103.1–108.3 Ω at ten sampled sections. Adding an ideal solid reference on inner2 or inner4 changes those samples by at most 2.3 Ω. This screen covers selected trunk sections. End-to-end launch and convergence checks remain open.
+
+The SYSBOOT2 0402 damping trial has all three copper connections routed with no split nets in its copper model. Its native build and waveform check are running separately from the widened HDMI CAM export. The original SYSBOOT11 trial could only connect the R-to-C segment. Wider-window routing trials and a separate local trace-width trial are underway. None of these trial changes has been promoted to the active artwork.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
