@@ -68,6 +68,8 @@ The segmented clock screen now covers all four TI pull-down model groups at the 
 
 A nonlinear model with the SYSBOOT2 R3 package diagonal and the routed shunt path gives 15.4% worst excursion with 33 Ω/27 pF. The latest stable crossing is 5.297 ns from the IBIS waveform origin. JLCPCB catalog search lists Yageo CC0402JRNPO9BN270, C107002, as a 27 pF ±5% NP0 0402 part. Clock-relative timing and resistor/capacitor tolerances remain to be checked using this value on the selected clock and data routes. The expanded SYSBOOT2 source-series search did not close the second leg, so this shunt remains the nearer-term trial.
 
+The farther top-side clock trial has now routed both resistor connections. Its native check is queued after the SYSBOOT11 build finishes. The bottom-side clock trial could not connect either resistor pad within its window. The package-loaded 33 Ω diagnostic at the screened 22–42 ps placement range has a maximum excursion of 18.0% across the four TI model groups. It retains the widened board's pre-edit field sections. The selected top route still needs fresh extraction and checking.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
