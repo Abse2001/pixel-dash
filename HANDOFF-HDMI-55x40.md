@@ -1,5 +1,7 @@
 # Handoff: HDMI (MS7210) inside the 55 x 40 CM4 outline
 
+**Latest verified routing checkpoint (185/188)** · Experiment branch `hdmi-55x40-rotated-experiment`, commit `1ef8987`, WIP stem `ms7210-180-V8-sda-V17-reset-3-open-western-sysboot5`. The western route keeps LCD_DE, SYSBOOT5, SYSBOOT13 and HDMI0_HOTPLUG connected. Two 0.30 mm inner3 links restore VDDS_DDR (1.05 mm) and GPIO_IO (0.91 mm). Exact native copper finds zero shorts and only SYSBOOT7, SYSBOOT10 and SYSBOOT12 open. Measured and rendered DDR guards pass, as do the remaining native spacing, drill, outline and CM4 pin checks. All 120 courtyard cases pass the body-gap review with 0.130 mm minimum. Native evidence is archived under `/workspace/hdmi-runs/western-three-open-native/`. Complete routing before power and SI optimization or order checks.
+
 Branch `am3354-cm4-hdmi-55x40`. **Manufacturing hold.** The rotated candidate passes the measured freeze. Four open nets block routing completion. Power, signal-integrity and fabrication qualification remain before release.
 
 ## Current native-verified checkpoint
