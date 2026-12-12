@@ -228,6 +228,10 @@ A TX0 mesh footprint screen finds samples on all 22 signal copper polygons. The 
 
 The 206-net 3.3 V CAM archive passes ZIP integrity and its five assembly files match the verified preview byte for byte. A direct Gerber/Excellon check confirms a 55 × 40 mm routed rectangle, the four 2.7 mm nonplated mounting holes centered 3.5 mm from the edges, and 1,027 unique 0.10 mm plated through-drills. The independent copper, mask and paste audit is still running. A comparison is queued to check both audited assembly archives against the same native circuit and confirm that the top paste layer carries the only fabrication difference.
 
+The 206-net 3.3 V independent CAM audit passes copper connectivity, plated-hole capture, solder mask, paste and via tenting with zero opens and shorts. The archived 17 Gerber/drill files and five assembly files match the audited ZIP, exact native circuit hash and verified assembly preview. Evidence is saved as `preliminary-cam-3.3.tar.gz` and `preliminary-cam-3.3-archive-check.log` in the candidate directory. The 1.8 V export has started.
+
+All four full-board DC cases pass on the exact 206-net circuit at 0.025 mm pitch. A separate report comparison verifies the native circuit and solver hashes and checks HDMI regulator input and enable headroom and the two filtered analog voltage bounds. The refined carrier 1.8 V case passed earlier. The refined 3.3 V scope remains in progress.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
