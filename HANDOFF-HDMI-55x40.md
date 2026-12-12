@@ -4,6 +4,8 @@
 
 Replayed the earlier SYSBOOT7 closure on the verified western layout. The full delta conflicts with western LCD_DE/SYSBOOT5 copper. The selective delta imports SYSBOOT7, LCD_HSYNC and SYSBOOT14 edits, then uses the prior local bottom ground and hot-plug changes. It closes SYSBOOT7 and ground, leaving SYSBOOT10, SYSBOOT12, SYSBOOT14 and LCD_HSYNC open. The imported hot-plug inner1 leg crosses SYSBOOT5 near (-3.16, -11.89) and LCD_DE near (-3.02, -12.05). Removing only that leg isolates the hot-plug repair. The separate HSYNC rebuild points to HDMI_I2C_SCL and the SYSBOOT9 pour on inner2. These combinations are experimental, with scratch prefixes under `-3-open-western-sysboot5-sysboot7-merge`.
 
+A shared-crossings trial clips 2.413 mm of HDMI_I2C_SCL on inner2 and 1.398 mm of SYSBOOT15 on inner3. It closes SYSBOOT14 with a 3.52 mm inner3 path and reconnects SCL with a 2.95 mm inner2 detour. A separate bottom/inner2 hot-plug path then joins the full hot-plug net, but touches the new SCL detour. The combined copper report leaves LCD_HSYNC, SYSBOOT15, SYSBOOT10 and SYSBOOT12 open and finds one hot-plug/SCL contact. SYSBOOT15's reverse repair meets the new SYSBOOT14 path near (0.49, -9.20) or (0.82, -9.35). These are scratch files under `-hpd-detour-shared-crossings`. The independent wide SYSBOOT10 search on the verified checkpoint leaves 15.703 mm on inner1 between the processor and transmitter fronts.
+
 Branch `am3354-cm4-hdmi-55x40`. **Manufacturing hold.** The rotated candidate passes the measured freeze. Four open nets block routing completion. Power, signal-integrity and fabrication qualification remain before release.
 
 ## Current native-verified checkpoint
