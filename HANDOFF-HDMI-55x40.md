@@ -238,6 +238,8 @@ Comparing all 107 native copper-pour groups with the 205-net render confirms a s
 
 The adjacent-layer SYSBOOT3 projection is caused by the new bottom SYSBOOT7 trace crossing the retained inner4 SYSBOOT3 trace over approximately 0.009170 mm². An independent re-extraction of the exact 206-net SYSBOOT3 processor-to-transmitter path is byte-identical to the 205-net sampled path, at 25.97 mm and 204.8 ps estimated delay. This confirms the retained route geometry. The sampled delay does not resolve coupled transients at the crossing.
 
+A 7.5 µm quasi-static cross section at the SYSBOOT3/SYSBOOT7 projection estimates 90.9 Ω on SYSBOOT3 without the new trace and 62.6 Ω with the new trace held at AC ground in the model. The latter adds 0.036 pF/mm at that section. This is a local loading sensitivity for a short crossing, not a coupled waveform result. A finer 5 µm cross section is running.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
