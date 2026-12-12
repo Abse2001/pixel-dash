@@ -2,6 +2,8 @@
 
 **Latest verified routing checkpoint (185/188)** · Experiment branch `hdmi-55x40-rotated-experiment`, commit `1ef8987`, WIP stem `ms7210-180-V8-sda-V17-reset-3-open-western-sysboot5`. The western route keeps LCD_DE, SYSBOOT5, SYSBOOT13 and HDMI0_HOTPLUG connected. Two 0.30 mm inner3 links restore VDDS_DDR (1.05 mm) and GPIO_IO (0.91 mm). Exact native copper finds zero shorts and only SYSBOOT7, SYSBOOT10 and SYSBOOT12 open. Measured and rendered DDR guards pass, as do the remaining native spacing, drill, outline and CM4 pin checks. All 120 courtyard cases pass the body-gap review with 0.130 mm minimum. Native evidence is archived under `/workspace/hdmi-runs/western-three-open-native/`. Complete routing before power and SI optimization or order checks.
 
+Replayed the earlier SYSBOOT7 closure on the verified western layout. The full delta conflicts with western LCD_DE/SYSBOOT5 copper. The selective delta imports SYSBOOT7, LCD_HSYNC and SYSBOOT14 edits, then uses the prior local bottom ground and hot-plug changes. It closes SYSBOOT7 and ground, leaving SYSBOOT10, SYSBOOT12, SYSBOOT14 and LCD_HSYNC open. The imported hot-plug inner1 leg crosses SYSBOOT5 near (-3.16, -11.89) and LCD_DE near (-3.02, -12.05). Removing only that leg isolates the hot-plug repair. The separate HSYNC rebuild points to HDMI_I2C_SCL and the SYSBOOT9 pour on inner2. These combinations are experimental, with scratch prefixes under `-3-open-western-sysboot5-sysboot7-merge`.
+
 Branch `am3354-cm4-hdmi-55x40`. **Manufacturing hold.** The rotated candidate passes the measured freeze. Four open nets block routing completion. Power, signal-integrity and fabrication qualification remain before release.
 
 ## Current native-verified checkpoint
