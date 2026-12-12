@@ -282,6 +282,10 @@ The exact TX0 baseline reached 2,606 of 120,000 steps after 34m12s. The second 1
 
 The compact clock run reported its first 1,304-step block after 16m10s of time stepping, averaging 0.745 seconds per step. This confirms it advanced beyond the unstepped original clock setup, with the same checked mesh and ports. The clock waveform is still in excitation. The clock-selection job can free the redundant original slot when the TX0 speed trial exits.
 
+The TX0 throughput trial reached its first 1,303 steps at 0.4071 seconds per step, a 2.083× improvement over the matched baseline block. Over the two common voltage/current sample times, the largest absolute difference was 1.776×10⁻¹⁵ in the printed voltage data, with no receive-port differences. The comparison covers only the first block, before most of the excitation pulse. The baseline remains active.
+
+The queued TX1 and TX2 diagnostics now use the checked 0.017 mm via-anchor separation and a 2.30 ns physical-time limit, with the existing 120,000-step cap as a backstop. Both alternate meshes pass the port and barrel setup checks. Their compact and unmerged copper representations occupy identical sampled nodes in all 246 and 233 layer/net groups respectively. The queued runner checks the axes against the saved preflight data before the solve. This is a performance adjustment for the diagnostics, not a qualification pass.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
