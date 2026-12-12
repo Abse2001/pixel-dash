@@ -28,6 +28,10 @@ On the C285151 trial, the first carrier report flagged two underside capacitors 
 
 At the TX0 connector, the 0.52 mm antipad improved the 10 GHz diagnostic excursion to 9.99%, compared with 10.50% at 0.40 mm and 11.71% before those edits. It remains above the 7% screen and is an EM-only experiment. The C285151 revision's full-path TX1 diagnostic is now running.
 
+The earlier TX0 full-path diagnostic reached its 72,000-step cap with about −11 dB residual energy. It gives forward magnitude 0.99767 at 742.5 MHz and 1.00776 at 1 GHz. The residual and the apparent gain prevent using it as release evidence. A loss-sensitivity run on the active artwork uses 0.02 loss tangent equivalent at 5 GHz as an explicit diagnostic assumption. Confirmed supplier loss data and a converged calibrated result remain open.
+
+The local field solve moves the inner3 clock/TX0 nominal from 104.66 Ω at 0.11 mm to 99.93 Ω at 0.12 mm under ideal adjacent reference planes. Widening the inner1 TX1/TX2 estimate from 0.120 mm to 0.135 mm moves it from 112.05 Ω to 103.46 Ω under the single-reference model. A combined routing trial closes all nets and is in native verification. The simpler cascade model is diagnostic and gives responses that depend on the assumed trunk impedance and fixture correction.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
