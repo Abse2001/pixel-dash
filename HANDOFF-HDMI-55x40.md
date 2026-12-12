@@ -186,6 +186,10 @@ The 206-net tscircuit render completed with 1,332 pads, 1,896 trace records, 1,0
 
 The rendered 206-net trial passes the full native check. Exact rendered copper has 206/206 connected nets, zero shorts, 0.092 mm minimum outer/via clearance and 0.182 mm minimum inter-part pad clearance under the measured rules. The existing CM4 outline, mounting, pin mapping and isolated USB ID checks pass. An intermediate write hit the workspace disk limit after native verification. The full native circuit and exact report were preserved and their archive staging was recovered. The SYSBOOT7 waveform extraction, four-lane TMDS comparison and the paired CAM/DC runs have been restarted against this exact render.
 
+The verified 206-net copper gives SYSBOOT7 path estimates of 35.3 ps CPU-to-damper, 164.4 ps damper-to-HDMI and 199.1 ps directly. The extracted-route resistor/capacitor tolerance sweep is running. The full-path TMDS clock extraction matches the 205-net copper, extraction window, layer order and vias. The data-lane comparisons remain underway. The 206-net carrier check, courtyard review and USB-ID isolation pass.
+
+The late lossless TX0 port spectrum still contains persistent peaks, including roughly 6.1 GHz and 2.75 GHz at the receive port. This is a diagnostic on the raw port history. It does not establish the physical source of the modes or replace converged HDMI S-parameters.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
