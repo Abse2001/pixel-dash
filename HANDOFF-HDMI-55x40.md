@@ -12,7 +12,7 @@ The four-lane diagnostic inputs are packaged for rerunning on another OpenEMS in
 
 ## Active branch artwork and verification history
 
-The active layout is commit `f93aab9` on `am3354-cm4-hdmi-55x40`. It adds 33 Ω/15 pF LCD damping on SYSBOOT6, SYSBOOT9 and SYSBOOT15 with JLCPCB part C285151. Both assembly Gerber audits pass with zero opens and shorts. Native connectivity, the carrier mechanical checks, both BOM/CPL populations, all six DC cases, USB isolation and the physical copper-delta guard also pass. The board remains 55 × 40 mm with 0.20 mm copper-to-edge clearance. The frozen DDR checks pass. Reports and preliminary packages are in `/workspace/hdmi-runs/lcd-rc-0402-escape-native/`. The manufacturing hold stays in force while LCD and TMDS signal integrity are validated for release.
+The earlier 197-net native artwork is preserved in commit `f93aab9` on `am3354-cm4-hdmi-55x40`. It adds 33 Ω/15 pF LCD damping on SYSBOOT6, SYSBOOT9 and SYSBOOT15 with JLCPCB part C285151. Both assembly Gerber audits passed with zero opens and shorts. Native connectivity, the carrier mechanical checks, both BOM/CPL populations, all six DC cases, USB isolation and the physical copper-delta guard also passed. Reports and preliminary packages for that revision are in `/workspace/hdmi-runs/lcd-rc-0402-escape-native/`.
 
 SYSBOOT10 now has a 33 Ω receiver series resistor. Its pull-down is on the MS7210 side of that resistor. The boot check includes both resistors at their 1% tolerance and a 1.71 V low supply corner. The sampled copper path and diagnostic wave model give 0.600 V peak overshoot at 90 Ω versus 1.003 V on the prior layout and a 0.660 V limit. SYSBOOT8 and SYSBOOT12 retain their 33 Ω resistors.
 
@@ -327,6 +327,8 @@ OpenEMS started the 0.100 mm TX0 sensitivity run with 1,939,392 engine cells and
 The wider-band TX0 port record reached 1.3484 ns, just over one period at 742.5 MHz. Across the 1.000, 1.250 and 1.348 ns analysis windows, raw transmission magnitude at 742.5 MHz was 0.9477–0.9561, and raw reflection magnitude at 4 GHz was 0.2292–0.2316. The 70,308-step checkpoint still had −13.33 dB full-field residual energy, so these are interim port measurements. The 0.100 mm comparison reached 11,376 steps and is still in excitation.
 
 The queued wider-boundary model now samples inter-plane voltage between inner1 and inner4 at seven mesh locations. It measures both sides of the three original cut edges and one location near the center. Removing the seven passive probe records leaves identical copper, mesh and port XML. These signals can help locate persistent field activity without dumping a full field volume.
+
+A geometric review of the 206-net launch rules out copying the historical connector antipad as a simple ground-only edit. The 0.52 mm radius overlaps 0.5254 mm² of inner2 VDDS_DDR copper, along with portions of TX1, HDMI SDA and the Pi LED route on other inner layers. The historical simulation removed supply-plane copper as well as ground. At the transmitter, a 0.36 mm unrestricted radius overlaps VDDS_DDR, GPIO_IO, TX1 and both SYSBOOT11 and SYSBOOT15. Selected ground-only cuts are a separate electrical case. The reviewed masks are outside the frozen DDR rectangle, but a supply-plane or signal change still requires a new copper audit, power check and HDMI comparison. No artwork was changed.
 
 ## Routing history
 
