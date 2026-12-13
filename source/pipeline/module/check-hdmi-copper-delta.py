@@ -53,7 +53,30 @@ compact_parts = {
     'R_LCD_RC6', 'R_LCD_RC9', 'R_LCD_RC15',
     'C_LCD_RC6', 'C_LCD_RC9', 'C_LCD_RC15',
 }
-changed = set(HP.PARTS) | set(HP.MOVED) | compact_parts
+added_lcd_damping = {
+    'C_LCD_DE_DAMP',
+    'C_LCD_HSYNC_RC',
+    'C_LCD_RC11',
+    'C_LCD_RC2',
+    'C_LCD_VSYNC_DAMP',
+    'C_SYSBOOT0_DAMP',
+    'C_SYSBOOT13_DAMP',
+    'C_SYSBOOT14_DAMP',
+    'C_SYSBOOT1_DAMP',
+    'C_SYSBOOT3_DAMP',
+    'C_SYSBOOT4_DAMP',
+    'C_SYSBOOT5_DAMP',
+    'C_SYSBOOT7_DAMP',
+    'R_LCD_DE_DAMP',
+    'R_LCD_HSYNC_RC',
+    'R_LCD_PCLK_SRC',
+    'R_LCD_RC11',
+    'R_LCD_RC2',
+    'R_SYSBOOT14_DAMP',
+    'R_SYSBOOT3_DAMP',
+    'R_SYSBOOT5_DAMP',
+    'R_SYSBOOT7_DAMP',
+}
 # pads, per component
 cn_old, cn_new = comp_names(old), comp_names(new)
 def pads_by_comp(cj, cn):
@@ -63,6 +86,17 @@ def pads_by_comp(cj, cn):
             out.setdefault(cn.get(q.get('pcb_component_id')), []).append(stable(pad_geom(q)))
     return {k: Counter(v) for k, v in out.items()}
 po, pn = pads_by_comp(old, cn_old), pads_by_comp(new, cn_new)
+# Activate the 206-net damping cohort only when the candidate contains it.
+# Historical layouts containing none of these parts keep their original scope.
+damping_pads = added_lcd_damping.intersection(pn)
+if damping_pads:
+    if damping_pads != added_lcd_damping:
+        raise ValueError("Incomplete 206-net source termination and damping component cohort")
+    if damping_pads.intersection(po):
+        raise ValueError("Damping cohort may contain only newly added components")
+    if any(sum(pn[name].values()) != 2 for name in damping_pads):
+        raise ValueError("Each added damping or source termination part must have two pads")
+changed = set(HP.PARTS) | set(HP.MOVED) | compact_parts | damping_pads
 pad_diff = [name for name in set(po) | set(pn) if name not in changed and po.get(name) != pn.get(name)]
 if pad_diff: fails.append('pads changed on components outside the HDMI change list: ' + str(sorted(map(str, pad_diff))[:10]))
 missing = [name for name in po if name not in pn and name not in changed]
@@ -86,7 +120,7 @@ for name, (x, y, rot, layer) in HP.MOVED.items():
     for pin, (ax, ay, w, h) in HP.pads_of(HP.FP_OF_PART[byname[name]['part']], x, y, rot, layer).items(): lands.append((layer, box(ax - w / 2, ay - h / 2, ax + w / 2, ay + h / 2)))
 
 for pad in new:
-    if pad['type'] != 'pcb_smtpad' or cn_new.get(pad.get('pcb_component_id')) not in compact_parts:
+    if pad['type'] != 'pcb_smtpad' or cn_new.get(pad.get('pcb_component_id')) not in (compact_parts | damping_pads):
         continue
     x, y = pad['x'], pad['y']
     shape = pad['shape']
