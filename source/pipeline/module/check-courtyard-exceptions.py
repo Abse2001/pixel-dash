@@ -11,8 +11,8 @@ from shapely.geometry import box
 from shapely.affinity import rotate
 R=Path(__file__).resolve().parent
 circuit=R/'dist/module.circuit.json';cj=json.loads(circuit.read_text());plan=json.loads((R/'plan.json').read_text())
-sizes={'C100N_0201':(.66,.36),'R240_0201':(.66,.36),
-       'C100N_0402':(1.1,.6),'C1U_0402':(1.1,.6),'C15P_0402':(1.1,.6),
+sizes={'C100N_0201':(.66,.36),'C20P_0201':(.66,.36),'R240_0201':(.66,.36),
+       'C100N_0402':(1.1,.6),'C1U_0402':(1.1,.6),'C15P_0402':(1.1,.6),'C27P_0402':(1.1,.6),'C22P_0402':(1.1,.6),
        'R1K_0402':(1.05,.55),'R49R9_0402':(1.05,.55),
        'C10U_0603':(1.75,.95),'XTAL_24M':(3.3,2.6),
        # DF40 uses the existing layout envelope. The fitted Nexperia ESD diode is SOD882 (datasheet Fig. 10).
