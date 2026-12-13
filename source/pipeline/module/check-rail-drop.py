@@ -56,8 +56,6 @@ nx=round((e['x1']-e['x0'])/P);ny=round((e['y1']-e['y0'])/P)
 xs=e['x0']-cx+(np.arange(nx)+.5)*P;ys=e['y0']-cy+(np.arange(ny)+.5)*P;X,Y=np.meshgrid(xs,ys)
 loads={'VDD_CORE':{'U1':.4},'VDD_MPU':{'U1':1.0},'VDDS_DDR':{'U1':.25,'U_DDR':.35},'VDD_1V8':{'U1':.175},'PMIC_LDO2':{'U1':.05},'VDD_3V3':{'U1':.13},'GPIO_IO':{'U1':.25},'GPIO_1V8':{},'CM4_3V3':{'V_J1_pin84':.3,'V_J1_pin86':.3},'CM4_1V8':{'V_J1_pin88':.3,'V_J1_pin90':.3}}
 loads['VDDS_RTC']={'U1':.005,'V_PMIC_VIO':.001,'V_U_CM4_PG3_pin6':.00001,'U_CM4_PG1.pin6':.00001}
-loads['VDD_3V3']['V_R_GPIO_3V3_pin1' if mode=='3.3' else 'V_U_GPIO_1V8_pin6']=.25
-if mode=='1.8':loads['GPIO_1V8']={'V_R_GPIO_1V8_pin1':.25}
 sources={'VDDS_RTC':'U_PMIC.pin3','GPIO_IO':('R_GPIO_3V3.pin2' if mode=='3.3' else 'R_GPIO_1V8.pin2'),'GPIO_1V8':'U_GPIO_1V8.pin1','PMIC_LDO2':'U_PMIC.pin1','VDD_3V3':'U_PMIC.pin43','VDD_1V8':'U_PMIC.pin40','VIN_5V':['J1.pin'+str(i) for i in (77,79,81,83,85,87)],'PMIC_AC':'U_LS.pin6','VSYS':['U_PMIC.pin7','U_PMIC.pin8']}
 # Exercise 600 mA on either carrier output, respecting the CM4 combined limit.
 carrier_load=os.environ.get('CARRIER_LOAD','3.3');assert carrier_load in ('3.3','1.8')
@@ -90,9 +88,6 @@ if hdmi:
  io_current,io_high=(.00248,3.465) if mode=='3.3' else (.00062,1.89)
  loads['GPIO_IO'].update({f'U_HDMI.pin{pin}':io_current/2 for pin in (1,34)})
  loads['GPIO_IO'].update({f'R_HDMI_I2C_{signal}_PU.pin2':io_high/(4700*.99) for signal in ('SCL','SDA')})
- gpio_total=sum(loads['GPIO_IO'].values())
- loads['VDD_3V3']['V_R_GPIO_3V3_pin1' if mode=='3.3' else 'V_U_GPIO_1V8_pin6']=gpio_total
- if mode=='1.8':loads['GPIO_1V8']['V_R_GPIO_1V8_pin1']=gpio_total
  parts_by_name={part['name']:part for part in p['parts']}
  hdmi_3v3_parent='VDD_3V3'
  if 'U_HDMI_3V3' in parts_by_name:
@@ -116,6 +111,14 @@ if hdmi:
   loads[upstream][tap]=sum(loads[filtered].values())
   sources[filtered]=f'{name}.pin2'
   analog_beads[filtered]=upstream,tap,limits
+
+# Split the CPU load by bank while retaining every other GPIO_IO load.
+loads['GPIO_IO'].pop('U1')
+loads['GPIO_IO'].update({'U1@'+bank:amps for bank,amps in [('VDDSHV1',.05),('VDDSHV3',.05),('VDDSHV5',.05),('VDDSHV6',.1)]})
+gpio_total=sum(loads['GPIO_IO'].values())
+loads['VDD_3V3']['V_R_GPIO_3V3_pin1' if mode=='3.3' else 'V_U_GPIO_1V8_pin6']=gpio_total
+if mode=='1.8':loads['GPIO_1V8']['V_R_GPIO_1V8_pin1']=gpio_total
+
 feedback={'VDD_CORE':'U_PMIC.pin29','VDD_MPU':'U_PMIC.pin24','VDDS_DDR':'U_PMIC.pin19','CM4_3V3':'R_CM4_3V3_FB1.pin1','CM4_1V8':'R_CM4_1V8_FB1.pin1'}
 comp={q['source_component_id']:q['name'] for q in cj if q['type']=='source_component'}
 ports={q['source_port_id']:q for q in cj if q['type']=='source_port'}
@@ -143,7 +146,6 @@ for q in cj:
 for v in p['vias']:
  for ly in layers:add(ly,v['net'],Point(v['x']-cx,v['y']-cy).buffer(v['d']/2))
 domains=json.loads((R/'cm4/io-domains.json').read_text())['supplies']
-loads['GPIO_IO']={'U1@'+bank:amps for bank,amps in [('VDDSHV1',.05),('VDDSHV3',.05),('VDDSHV5',.05),('VDDSHV6',.1)]}
 # Include every manufactured via, including vias owned by saved signal/power routes.
 # Plan vias alone omit route-owned interlayer connections (notably VIN_5V).
 via_keys={(v['net'],round(v['x'],7),round(v['y'],7)) for v in p['vias']}
