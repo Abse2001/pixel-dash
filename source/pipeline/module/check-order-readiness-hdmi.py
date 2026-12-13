@@ -1,6 +1,6 @@
 """Verify HDMI-board fabrication evidence against the native layout."""
 from pathlib import Path
-import argparse,csv,gzip,hashlib,io,json,os,subprocess,sys
+import argparse,csv,gzip,hashlib,io,json,os,re,subprocess,sys
 from zipfile import ZipFile
 R=Path(__file__).resolve().parent;ROOT=R.parents[2]
 sys.path.insert(0,str(R/'hdmi'))
@@ -100,6 +100,16 @@ try:
   timestamps=(b'%TF.CreationDate,',b'G04 Created by tscircuit (builder) date ',b'; #@! TF.CreationDate,',b'; DRILL file {tscircuit} date ')
   return b'\n'.join(line for line in content.splitlines() if not line.startswith(timestamps))
  need(all(fabrication_payload(archives[0][name])==fabrication_payload(archives[1][name]) for name in archives[0] if 'Paste' not in name),'Assembly variants have identical copper, drills, outline and mask (generation timestamps excluded)')
+ # This release uses JLC06101H-3313, listed at 1.03 mm finished. JLCPCB
+ # limits its 0.10/0.20 mm multilayer via class to boards up to 1.00 mm.
+ # https://jlcpcb.com/capabilities/pcb-capabilities
+ plated_drill = archives[0]['drill-L1-L6.drl']
+ drills = [float(size) for size in re.findall(rb'^T\d+C(\d+(?:\.\d+)?)\r?$', plated_drill, re.MULTILINE)]
+ need(bool(drills) and b'METRIC' in plated_drill, 'Plated through-via drill file declares metric tool diameters')
+ minimum_drill = min(drills)
+ need(minimum_drill >= .15,
+      f'JLCPCB standard multilayer via drill minimum on the 1.03 mm finished 3313 stack: '
+      f'{minimum_drill:.3f} mm observed, 0.150 mm required', stop_on_failure=False)
  review=read(R/'dist/courtyard-exceptions.json')
  need(review['passed'] and review['circuitSha256']==circuit and review['checkerSha256']==sha(R/'check-courtyard-exceptions.py') and review['reviewedPairsSha256']==sha(R/'hdmi/reviewed-courtyard-pairs.txt'),'All reviewed courtyard overlaps pass the separate physical-body review')
  project=args.project;manifest=read(args.project_manifest)
