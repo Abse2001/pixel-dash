@@ -324,6 +324,8 @@ A boundary sensitivity model extends the TX0 extraction by 1.65 mm on each artif
 
 OpenEMS started the 0.100 mm TX0 sensitivity run with 1,939,392 engine cells and a 26.3471 fs timestep. The 0.800 ns comparison budget is 30,363 steps, with excitation ending at 21,747 steps. The first block reached 474 steps. Its purpose is to compare early response across meshes, and the time cap is too short for the full convergence check.
 
+The wider-band TX0 port record reached 1.3484 ns, just over one period at 742.5 MHz. Across the 1.000, 1.250 and 1.348 ns analysis windows, raw transmission magnitude at 742.5 MHz was 0.9477–0.9561, and raw reflection magnitude at 4 GHz was 0.2292–0.2316. The 70,308-step checkpoint still had −13.33 dB full-field residual energy, so these are interim port measurements. The 0.100 mm comparison reached 11,376 steps and is still in excitation.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
