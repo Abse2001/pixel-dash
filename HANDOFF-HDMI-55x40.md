@@ -340,6 +340,8 @@ At 0.9477 ns the 3 mm finite-copper reference shows 0.149 dB more raw insertion 
 
 The exact-layout TX1 diagnostic now has 0.774 ns of common port history. Its largest observed incident and received peaks occur at approximately 0.574 ns and 0.725 ns, with a received/incident peak ratio of 0.908. Port samples are spaced about 25 ps. The 1.146 ns excitation is still active, so the result is an early pulse measurement only. The clock port history remains shorter at 0.575 ns and does not cover its full first received pulse.
 
+The 0.100 mm TX0 run passed the excitation endpoint and reached 0.687 ns. In the window from 0.573 to 0.687 ns, the coarse run's peak received tail is 13.56% of its incident peak, compared with 7.02% in the longer baseline. Peak reflection over the same window is 14.32% versus 11.82%. The coarse model nevertheless reports slightly lower full-field residual energy, about −11.6 dB versus −11.1 dB at matched time. Port-tail and global-field behavior therefore need separate checks. The matched-anchor fine run is needed to isolate the mesh effect.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
