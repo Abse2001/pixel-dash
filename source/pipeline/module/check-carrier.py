@@ -82,6 +82,7 @@ height={'C100N_0402':.7,'C100N_0201':.4,'C10U_0603':.9,'C1U_0402':.7,'C2U2_0402'
         'C15P_0402':1.1,
         # Yageo CC0402JRNPO9BN270 thickness is 0.50 ± 0.05 mm.
         'C27P_0402':.6,
+        'C20P_0201':.5,'C22P_0402':.7,
         'FB90_0402':.80,'PESD5V0S1UL':.50}  # TDK MPZ1005 package and Nexperia SOD882 height bounds
 unknown=[q['name'] for q in p['parts'] if q['layer']=='bottom' and q['part'] not in ('DF40_100','TESTPOINT') and (q['part'] not in height or height[q['part']]+.1>=1.5)]
 check(not unknown,'underside passive height plus 0.1 mm allowance fits 1.5 mm mating gap: '+str(unknown))

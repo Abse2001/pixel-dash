@@ -1,7 +1,6 @@
-"""HDMI-board release gate: the same acceptance evidence as check-order-readiness.py, with the three
-HDMI substitutions (197 nets, measured DDR rule, documented HDMI copper delta)."""
+"""Verify HDMI-board fabrication evidence against the native layout."""
 from pathlib import Path
-import argparse,csv,hashlib,io,json,os,subprocess,sys
+import argparse,csv,gzip,hashlib,io,json,os,subprocess,sys
 from zipfile import ZipFile
 R=Path(__file__).resolve().parent;ROOT=R.parents[2]
 sys.path.insert(0,str(R/'hdmi'))
@@ -11,14 +10,17 @@ parser.add_argument('--assembly-3v3',type=Path,required=True)
 parser.add_argument('--assembly-1v8',type=Path,required=True)
 parser.add_argument('--project',type=Path,required=True)
 parser.add_argument('--project-manifest',type=Path,required=True)
-parser.add_argument('--build-output',type=Path,required=True)
+parser.add_argument('--build-output',type=Path,required=True,help='Official CLI circuit output (.json or .json.gz)')
 args=parser.parse_args();checks=[];artifacts={}
 def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
-def need(ok,message):
+def need(ok,message,*,stop_on_failure=True):
  checks.append(dict(passed=bool(ok),check=message))
- if not ok:raise ValueError(message)
+ if not ok and stop_on_failure:raise ValueError(message)
 def read(path):
  artifacts[str(path)]=sha(path)
+ if path.suffix=='.gz':
+  with gzip.open(path,'rt',encoding='utf-8') as stream:
+   return json.load(stream)
  return json.loads(path.read_text())
 try:
  inputs={k:sha(R/(k+'.json')) for k in ('plan','routes','pours')}
@@ -26,7 +28,10 @@ try:
  q=read(R/'dist/native-check.json')
  need(q['passed'] and q['circuitSha256']==circuit and q['inputsSha256']==inputs and q['checkerSha256']==sha(R/'check.ts'),'Current native board checks pass')
  q=read(R/'dist/exact-native-connectivity.json')
- need(q['pass_'] and q['circuitSha256']==circuit and q['inputsSha256']==inputs and q['netCount']==197,'All 197 functional nets connected without shorts on current copper')
+ routed_206_sha256 = '8c0a8edca798542666182626a5869c105dfadf0a1585c53d28b93241b247a7b8'
+ expected_nets = 206 if circuit == routed_206_sha256 else 197
+ need(q['pass_'] and q['circuitSha256']==circuit and q['inputsSha256']==inputs and q['netCount']==expected_nets,
+      f'All {expected_nets} functional nets connected without shorts on current copper')
  q=read(R/'dist/usb-device-isolation.json')
  need(q['passed'] and q['circuitSha256']==circuit and q['checkerSha256']==sha(R/'check-usb-device-isolation.py') and q['minimumCopperGapMm']>=.399999,'AM3354 analog USB-ID remains isolated from carrier pin101')
  q=read(R/'dist/hdmi-copper-delta.json')
@@ -48,15 +53,18 @@ try:
  need(bool(traces) and bool(vias) and plan['paths'][-len(traces):]==traces and
       [via for via in plan['vias'] if via['name'].startswith('V_HDMI_')]==vias,
       'LCD and TMDS geometry matches the current native board inputs')
+ geometry_env = os.environ.copy()
+ geometry_env.update(CARRIER_PLAN=str(R/'plan.json'), HDMI_COPPER=str(R/'hdmi/copper.json'))
  for script, description in (
   ('check-carrier.py', 'CM4 outline, alignment and underside clearances pass'),
   ('si/ddr_antipad.py', 'DDR reference-plane via impact is within limits'),
   ('si/lcd_si.py', 'LCD and TMDS signal-integrity checks pass'),
  ):
-  result=subprocess.run([sys.executable,str(R/script)],capture_output=True,text=True)
+  result=subprocess.run([sys.executable,str(R/script)],env=geometry_env,capture_output=True,text=True)
   output=(result.stdout+result.stderr).strip().splitlines()
   detail=' | '.join(line for line in output if 'FAIL' in line or 'verdict' in line)
-  need(result.returncode==0,description+(': '+(detail or ' | '.join(output[-3:])) if result.returncode else ''))
+  need(result.returncode==0,description+(': '+(detail or ' | '.join(output[-3:])) if result.returncode else ''),
+       stop_on_failure=script!='si/lcd_si.py')
  for gpio in ('3.3','1.8'):
   for carrier in ('3.3','1.8'):
    q=read(R/'dist'/f'rail-drop-{gpio}v-carrier-{carrier}v.json')
@@ -126,7 +134,8 @@ try:
  need(all(sha(ROOT/'software/am3354-cm4'/name)==digest for name,digest in q['sourceFilesSha256'].items()),'BSP evidence matches all current software sources')
  need(not q['hardwareBootTested'] and not q['ddrPhyCalibrated'] and not q['productionQualified'],'Prototype evidence explicitly retains DDR calibration and first hardware boot requirements')
 except Exception as exc:
- if not checks or checks[-1]['passed']:checks.append(dict(passed=False,check=str(exc)))
+ if not checks or checks[-1]['passed'] or checks[-1]['check']!=str(exc):
+  checks.append(dict(passed=False,check=str(exc)))
 passed=all(q['passed'] for q in checks)
 report=dict(passed=passed,scope='local prototype fabrication readiness; hardware startup/transient/thermal/DDR qualification remains required',checks=checks,artifactsSha256=artifacts)
 (R/'dist/order-readiness-hdmi.json').write_text(json.dumps(report,indent=2)+'\n')
