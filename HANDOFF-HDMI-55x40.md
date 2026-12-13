@@ -10,6 +10,14 @@ Full-path HDMI signal integrity is the release blocker. Nominal and stackup sens
 
 The four-lane diagnostic inputs are packaged for rerunning on another OpenEMS installation. All 23 archived files matched their recorded hashes, and the extracted clock and three data-lane models each passed the mesh and port setup check. The portable runner uses default floating-point handling. [Simulation input archive](/workspace/hdmi-runs/lcd-206-full-path-em-inputs.tar.gz)
 
+## Order-readiness work on the 206-net board
+
+The target remains the 55 × 40 mm CM4 envelope, with all 206 functional nets connected and zero shorts. The active investigations use copies of the verified layout. The published circuit SHA-256 remains `ed5f2f43af5fe26c745ce20b486d08c6a231de53e1bb79003b3b713b5e629844`.
+
+The larger TX0 extraction has started a matched simulation with seven passive plane-voltage probes. It retains the in-window mesh and routed copper, extends three artificial cut edges by 1.65 mm, and retains the physical board edge. The local transmitter clearance cut only slightly reduced reflection, within the scale of the mesh sensitivity. A source-spectrum diagnostic with reduced DC excitation passed setup on a copy of the 0.100 mm baseline. Its geometry XML is byte-identical to the baseline. These model checks retain the existing convergence criterion.
+
+The legacy order-readiness script still hardcodes 197 nets. Its TMDS check only supports 0.1 mm bottom-layer stubs and explicitly rejects multilayer transitions. Release of the 206-net board requires the audited exact-layout inputs and a calibrated multilayer TMDS result bound to the same native circuit. Preserve the carrier, DDR, DC, LCD, and assembly checks when integrating the new evidence.
+
 ## Active branch artwork and verification history
 
 The earlier 197-net native artwork is preserved in commit `f93aab9` on `am3354-cm4-hdmi-55x40`. It adds 33 Ω/15 pF LCD damping on SYSBOOT6, SYSBOOT9 and SYSBOOT15 with JLCPCB part C285151. Both assembly Gerber audits passed with zero opens and shorts. Native connectivity, the carrier mechanical checks, both BOM/CPL populations, all six DC cases, USB isolation and the physical copper-delta guard also passed. Reports and preliminary packages for that revision are in `/workspace/hdmi-runs/lcd-rc-0402-escape-native/`.
