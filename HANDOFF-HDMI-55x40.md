@@ -344,6 +344,8 @@ The 0.100 mm TX0 run passed the excitation endpoint and reached 0.687 ns. In the
 
 The 0.100 mm TX0 run completed its 30,363-step, 0.800 ns sensitivity budget. The last logged residual was −10.85 dB, short of the −50 dB convergence target. The matched-anchor 0.085 mm control has started operator setup. The exact clock diagnostic now records 0.750 ns of common port history, with observed incident and received peaks at approximately 575 ps and 724 ps and a received/incident ratio of 0.924. Its excitation is still active. The wider-band TX0, TX1 and copper reference jobs resumed after the priority window ended.
 
+At a 0.5611 ns common horizon, fitting the early 6.034 mm finite-copper reference waveform to the 3 mm finite-copper waveform gives 17.25 ps additional delay, a 0.9905 amplitude factor and 1.38% relative waveform error. This fit uses the 0.180–0.440 ns receive window and normalizes each waveform to its own incident peak. It is an early check of the added length. The longer ideal-copper control is needed to separate conductor loss from dielectric and fixture effects.
+
 ## Routing history
 
 **Routing complete and native-verified (188/188)** · Experiment commit `7748562`, WIP stem `ms7210-180-V8-sda-V17-reset-complete-routing`. A bottom SYSBOOT3 join after the new transition at (-6.36, -11.27), a 4.26 mm top HDMI hot-plug repair and removal of the isolated SYSBOOT3 fragment close the last nets. The rendered board has zero copper contacts between different nets, and passes the module check, CM4 geometry and pin-map checks and the 119 reviewed courtyard diagnostics. Saved outputs are in `/workspace/hdmi-runs/western-complete-routing-trial-native/`.
