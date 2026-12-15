@@ -3,7 +3,7 @@
 import pathlib,json,hashlib
 p=pathlib.Path(__file__).parent
 sha=lambda q:hashlib.sha256(q.read_bytes()).hexdigest()
-base=p.parent/'adv-load-hypothesis/rail-drop.json';old=json.loads(base.read_text());budgetpath=p.parent/'adv-pg-candidate/revised-source-budget.json';budget=json.loads(budgetpath.read_text());rawpath=p.parent/'adv-quiet-star-candidate/source-budget-delta.json';raw=json.loads(rawpath.read_text())
+base=p.parent/'carrier-ldo-candidate/archived-adv-load-hypothesis.json';assert sha(base)=='1e5a67170a765d57dc19ecc315934f2b76be07b55e906709b5c2e1ec72814b1a';old=json.loads(base.read_text());budgetpath=p.parent/'adv-pg-candidate/revised-source-budget.json';budget=json.loads(budgetpath.read_text());rawpath=p.parent/'adv-quiet-star-candidate/source-budget-delta.json';raw=json.loads(rawpath.read_text())
 fixed=old['rails']['VDD_3V3']['currentA']-old['rails']['GPIO_IO']['currentA'] if 'rails'in old else old['results']['VDD_3V3']['currentA']-old['results']['GPIO_IO']['currentA']
 gpio=budget['pmicVdd3v3BankTotalEnvelopeA']-fixed
 ru,rd=31400.,10000.;du=.001+.0025+.001+.02/ru;dd=.001+.0025+.001+.02/rd
