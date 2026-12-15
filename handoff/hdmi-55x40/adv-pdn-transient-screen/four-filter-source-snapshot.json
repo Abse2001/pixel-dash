@@ -1,0 +1,153 @@
+{
+  "snapshotNativeSha256": "c4c22f2827a112b03dad1b67f8ec9d6d649074cca064594c41b906f4b9d06af6",
+  "fourInductors": [
+    {
+      "type": "source_component",
+      "source_component_id": "source_component_adv_L_ADV_D",
+      "name": "L_ADV_D",
+      "source_group_id": "source_group_0",
+      "ftype": "simple_inductor",
+      "inductance": 1e-05
+    },
+    {
+      "type": "source_component",
+      "source_component_id": "source_component_adv_L_ADV_A",
+      "name": "L_ADV_A",
+      "source_group_id": "source_group_0",
+      "ftype": "simple_inductor",
+      "inductance": 1e-05
+    },
+    {
+      "type": "source_component",
+      "source_component_id": "source_component_adv_L_ADV_P",
+      "name": "L_ADV_P",
+      "source_group_id": "source_group_0",
+      "ftype": "simple_inductor",
+      "inductance": 1e-05
+    },
+    {
+      "type": "source_component",
+      "source_component_id": "source_component_adv_L_ADV_3",
+      "name": "L_ADV_3",
+      "source_group_id": "source_group_0",
+      "ftype": "simple_inductor",
+      "inductance": 1e-05
+    }
+  ],
+  "ports": [
+    {
+      "type": "source_port",
+      "source_port_id": "source_port_adv_L_ADV_D_1",
+      "name": "1",
+      "pin_number": 1,
+      "port_hints": [
+        "1",
+        "pin1"
+      ],
+      "source_component_id": "source_component_adv_L_ADV_D",
+      "subcircuit_id": "subcircuit_source_group_1",
+      "subcircuit_connectivity_map_key": "adv_alternative_ADV_1V8_RAW",
+      "resolvedSourceNet": "ADV_1V8_RAW"
+    },
+    {
+      "type": "source_port",
+      "source_port_id": "source_port_adv_L_ADV_D_2",
+      "name": "2",
+      "pin_number": 2,
+      "port_hints": [
+        "2",
+        "pin2"
+      ],
+      "source_component_id": "source_component_adv_L_ADV_D",
+      "subcircuit_id": "subcircuit_source_group_1",
+      "subcircuit_connectivity_map_key": "adv_alternative_ADV_DVDD_1V8",
+      "resolvedSourceNet": "ADV_DVDD_1V8"
+    },
+    {
+      "type": "source_port",
+      "source_port_id": "source_port_adv_L_ADV_A_1",
+      "name": "1",
+      "pin_number": 1,
+      "port_hints": [
+        "1",
+        "pin1"
+      ],
+      "source_component_id": "source_component_adv_L_ADV_A",
+      "subcircuit_id": "subcircuit_source_group_1",
+      "subcircuit_connectivity_map_key": "adv_alternative_ADV_1V8_RAW",
+      "resolvedSourceNet": "ADV_1V8_RAW"
+    },
+    {
+      "type": "source_port",
+      "source_port_id": "source_port_adv_L_ADV_A_2",
+      "name": "2",
+      "pin_number": 2,
+      "port_hints": [
+        "2",
+        "pin2"
+      ],
+      "source_component_id": "source_component_adv_L_ADV_A",
+      "subcircuit_id": "subcircuit_source_group_1",
+      "subcircuit_connectivity_map_key": "adv_alternative_ADV_AVDD_1V8",
+      "resolvedSourceNet": "ADV_AVDD_1V8"
+    },
+    {
+      "type": "source_port",
+      "source_port_id": "source_port_adv_L_ADV_P_1",
+      "name": "1",
+      "pin_number": 1,
+      "port_hints": [
+        "1",
+        "pin1"
+      ],
+      "source_component_id": "source_component_adv_L_ADV_P",
+      "subcircuit_id": "subcircuit_source_group_1",
+      "subcircuit_connectivity_map_key": "adv_alternative_ADV_1V8_RAW",
+      "resolvedSourceNet": "ADV_1V8_RAW"
+    },
+    {
+      "type": "source_port",
+      "source_port_id": "source_port_adv_L_ADV_P_2",
+      "name": "2",
+      "pin_number": 2,
+      "port_hints": [
+        "2",
+        "pin2"
+      ],
+      "source_component_id": "source_component_adv_L_ADV_P",
+      "subcircuit_id": "subcircuit_source_group_1",
+      "subcircuit_connectivity_map_key": "adv_alternative_ADV_PLL_1V8",
+      "resolvedSourceNet": "ADV_PLL_1V8"
+    },
+    {
+      "type": "source_port",
+      "source_port_id": "source_port_adv_L_ADV_3_1",
+      "name": "1",
+      "pin_number": 1,
+      "port_hints": [
+        "1",
+        "pin1"
+      ],
+      "source_component_id": "source_component_adv_L_ADV_3",
+      "subcircuit_id": "subcircuit_source_group_1",
+      "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net59",
+      "resolvedSourceNet": "VDD_3V3"
+    },
+    {
+      "type": "source_port",
+      "source_port_id": "source_port_adv_L_ADV_3_2",
+      "name": "2",
+      "pin_number": 2,
+      "port_hints": [
+        "2",
+        "pin2"
+      ],
+      "source_component_id": "source_component_adv_L_ADV_3",
+      "subcircuit_id": "subcircuit_source_group_1",
+      "subcircuit_connectivity_map_key": "adv_alternative_ADV_3V3",
+      "resolvedSourceNet": "ADV_3V3"
+    }
+  ],
+  "allFourNoMPN": true,
+  "purpose": "Source snapshot only; no extracted parasitics, no native DC/transient pass; later common revision requires rebinding"
+}
