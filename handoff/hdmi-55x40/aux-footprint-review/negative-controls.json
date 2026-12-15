@@ -1,0 +1,27 @@
+{
+  "results": [
+    {
+      "name": "unmirrored bottom eFuse rejected",
+      "exitCode": 1,
+      "expectedExitCode": 1,
+      "stdout": "{\"checks\": 73, \"errors\": [\"U_AUX_EFUSE top-view land dimensions and bottom mirroring\"], \"passed\": false}",
+      "checkerSha256": "f535c24390d689ff056488bad8c97e99e1adf7d3004d8fe5e22706aaaedb164b"
+    },
+    {
+      "name": "actual unsplit paste export",
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "stdout": "[\"F_Cu.gbr\",\"F_SilkScreen.gbr\",\"F_Mask.gbr\",\"F_Paste.gbr\",\"B_Cu.gbr\",\"B_SilkScreen.gbr\",\"B_Mask.gbr\",\"B_Paste.gbr\",\"Edge_Cuts.gbr\"]",
+      "checkerSha256": "9324f97655203c9edd25c02b2509468b21d8e7d2486d7701a4894f33f5295808"
+    },
+    {
+      "name": "unsplit eFuse artwork rejected",
+      "exitCode": 1,
+      "expectedExitCode": 1,
+      "stdout": "{\"passed\": false, \"errorCount\": 2, \"examples\": [\"B_Paste.gbr reviewed polygon count\", \"B_Paste.gbr missing expected polygon positions\"]}",
+      "checkerSha256": "b2ca88ce18ac2d3c4d7d180beb72ccec80da0303d07892cfbf380eb219f453b0"
+    }
+  ],
+  "passed": true,
+  "manufacturingApproval": false
+}
