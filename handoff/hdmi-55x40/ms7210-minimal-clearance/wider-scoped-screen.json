@@ -1,0 +1,273 @@
+{
+  "scope": "Original MS7210 minimal same-side same-angle passive shifts; no native mutation.\n\nTransport existing actual land shapes and source-pin identity. All original\ntracks/vias/pours remain fixed. New lands obey all438 protected regions on all\nlayers, not only the layer of the protected reference window.\n",
+  "producerSha256": "8af46d1bed18baf829f62c8d9ff687e9ae5de5ddd56ce9ef7d09e10e2d19cc8f",
+  "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "catalogueSha256": "c013f111b474866dafa31371aebc676e7d924693274f8b34271701afc0bc85cc",
+  "helperSha256": "ab0420bd220a04041d5684c25c743d108a51a6606f5f919f66fe449e71c5257c",
+  "protectionSha256": [
+    "4e6483b82ac82cc4fe8e79bbf7c23d141e0e8b2be22051818dc8ae8d647a531a",
+    "c163bd03549d01f3cade256ff759aabb896a4378f2be4d9bf9aee64dd9a50ced"
+  ],
+  "protectedRegions": 438,
+  "gridStepMm": 0.05,
+  "gridRadiusMm": 1.0,
+  "historicalBoxMode": "report",
+  "outerPadBoreMode": "copper-spacing",
+  "identityFactsSha256": "f5a75c78aa4bd8250f0e861ff4c94ce314ef692226b1ff34b0a051ca3559a7d7",
+  "sameSideAndAngleOnly": true,
+  "noNewHoles": true,
+  "unknownBodyContracts": [
+    {
+      "ref": "C_CM4_EN1V8",
+      "layer": "top",
+      "center": {
+        "x": -18.200000000000003,
+        "y": 14.7
+      }
+    },
+    {
+      "ref": "Q_CARRIER_DISCHARGE",
+      "layer": "top",
+      "center": {
+        "x": 25.300000000000004,
+        "y": -6.1
+      }
+    },
+    {
+      "ref": "U_EXTRST",
+      "layer": "top",
+      "center": {
+        "x": 14.200000000000003,
+        "y": 15.799999999999997
+      }
+    },
+    {
+      "ref": "TP_WARM_RESET",
+      "layer": "bottom",
+      "center": {
+        "x": -10.699999999999996,
+        "y": 14.899999999999999
+      }
+    },
+    {
+      "ref": "U_CARRIER_I2C",
+      "layer": "top",
+      "center": {
+        "x": 23.6,
+        "y": -11
+      }
+    },
+    {
+      "ref": "TP_RAW_PI_NLED_ACTIVITY",
+      "layer": "top",
+      "center": {
+        "x": 4.700000000000003,
+        "y": 15.200000000000003
+      }
+    },
+    {
+      "ref": "TP_RAW_PI_LED_NPWR",
+      "layer": "bottom",
+      "center": {
+        "x": 8.600000000000001,
+        "y": 16.200000000000003
+      }
+    },
+    {
+      "ref": "TP_RAW_CAMERA_GPIO",
+      "layer": "bottom",
+      "center": {
+        "x": 5.300000000000004,
+        "y": 18.9
+      }
+    },
+    {
+      "ref": "TP_RAW_SD_PWR_ON",
+      "layer": "top",
+      "center": {
+        "x": 7.100000000000001,
+        "y": 15.200000000000003
+      }
+    },
+    {
+      "ref": "TP_RAW_SCL0",
+      "layer": "bottom",
+      "center": {
+        "x": -6.699999999999996,
+        "y": 14.899999999999999
+      }
+    },
+    {
+      "ref": "TP_RAW_SDA0",
+      "layer": "top",
+      "center": {
+        "x": 2.4000000000000057,
+        "y": 15.299999999999997
+      }
+    },
+    {
+      "ref": "R_GPIO_1V8",
+      "layer": "top",
+      "center": {
+        "x": -1.0999999999999943,
+        "y": -14.8
+      }
+    },
+    {
+      "ref": "TP_CPU_PORZ",
+      "layer": "top",
+      "center": {
+        "x": 8.700000000000003,
+        "y": 4.5
+      }
+    },
+    {
+      "ref": "TP_CARRIER_PORZ",
+      "layer": "top",
+      "center": {
+        "x": 8.5,
+        "y": 3.8999999999999986
+      }
+    }
+  ],
+  "results": [
+    {
+      "ref": "C_PMIC_OUT3",
+      "currentSourceSha256": "01fe15b2340a7b426eb92ed1a4286ea28706493ef15911ead4ccba4ae121349a",
+      "currentPcbComponentSha256": "e62e112a72a4d6269aafc51626e9f46b74fd684cdc6bc43f828435fa8ab3c766",
+      "currentPadSha256": {
+        "pcb_smtpad_701": "28b020eb0f1c36035d8fa4a8248c68ac4e27d228986d02c234e505a1bf28959f",
+        "pcb_smtpad_702": "71daba069fdacfb8236596da1b516555ba332191b79f3d9dd099cde22a13d8d7"
+      },
+      "currentPadProtectedSupports": [],
+      "oldOwnedPadExclusionOnly": true,
+      "counts": {
+        "scanned": 1681,
+        "body": 1317,
+        "drill": 305,
+        "fixedMetal": 59
+      },
+      "nearestClear": [],
+      "nearestPourRework": []
+    },
+    {
+      "ref": "R_PU_RUN_PG",
+      "currentSourceSha256": "ce41ce53e9330d11e516ff72d7405c495298791cddb8d30bc7d4259cc905aa8b",
+      "currentPcbComponentSha256": "a486483184173a99e7f8972ce9c3be2359061e875beb1f3bb5ee60d86f7ef6ac",
+      "currentPadSha256": {
+        "pcb_smtpad_778": "82c48a9164a494ee986a8f3ee5392b7eb3585ad6692b8dfbbe36a249ca8e9456",
+        "pcb_smtpad_779": "0843282850fed65769e0349fab05968adafab178680362eba6a898a6ec7afa2c"
+      },
+      "currentPadProtectedSupports": [],
+      "oldOwnedPadExclusionOnly": true,
+      "counts": {
+        "scanned": 1681,
+        "body": 1291,
+        "drill": 264,
+        "fixedMetal": 126
+      },
+      "nearestClear": [],
+      "nearestPourRework": []
+    },
+    {
+      "ref": "C_CM4_3V3_IN",
+      "currentSourceSha256": "f72b1e267489c3a48f9f133b6c19d86ddde9c492f055e749716b5e0cef840947",
+      "currentPcbComponentSha256": "8b7fa6b1d8011297fa035d4ab4fd398b325246803d3a79ab2a3d2117811e3727",
+      "currentPadSha256": {
+        "pcb_smtpad_753": "a57b41023eadb32992f97c392c18de9f3e0585c031997811343c50d1defb2f2e",
+        "pcb_smtpad_754": "d3f077fbe45fad605179291a918dd8c8ee4f42a2d59097393d2fba6b14583713"
+      },
+      "currentPadProtectedSupports": [
+        {
+          "padId": "pcb_smtpad_753",
+          "region": "historicalDDR",
+          "upperEnvelopeIntersectionAreaMm2": 0.2699999999999996
+        },
+        {
+          "padId": "pcb_smtpad_754",
+          "region": "historicalDDR",
+          "upperEnvelopeIntersectionAreaMm2": 0.2699999999999996
+        }
+      ],
+      "oldOwnedPadExclusionOnly": true,
+      "counts": {
+        "scanned": 1681,
+        "fixedMetal": 84,
+        "body": 1377,
+        "drill": 220
+      },
+      "nearestClear": [],
+      "nearestPourRework": []
+    },
+    {
+      "ref": "C_CM4_1V8_OUT",
+      "currentSourceSha256": "694461522111f273f967712221726d5fa8168d6a286b3ab2cadbde1332b41b29",
+      "currentPcbComponentSha256": "469187bd36d3d438dda9ec5111baea0e72db6ec129f28c1a032d8d25dff151a4",
+      "currentPadSha256": {
+        "pcb_smtpad_772": "056670b219f918e834410f5ae59ad4ceacba3296f8003eadf061bee1b44b796c",
+        "pcb_smtpad_773": "d3d44dac58d103aa55f15ce6ae2b9fa48c8198a1dbe6e436f8d89fdb4cebfe45"
+      },
+      "currentPadProtectedSupports": [],
+      "oldOwnedPadExclusionOnly": true,
+      "counts": {
+        "scanned": 1681,
+        "body": 1017,
+        "edgeOrHead": 533,
+        "drill": 125,
+        "fixedMetal": 6
+      },
+      "nearestClear": [],
+      "nearestPourRework": []
+    },
+    {
+      "ref": "R_CM4_1V8_FB1",
+      "currentSourceSha256": "9961cb7bab5291e25ce2fa9f4b91b181ff3f2c57f060a97e7001770029c453f6",
+      "currentPcbComponentSha256": "559abfa8bf01c15b4a3fe5d485e5897e0c23c9a63071f6b131b3708704808565",
+      "currentPadSha256": {
+        "pcb_smtpad_774": "8edb7c650b968089f6b19e2d872ce91d2d632764e34f55c07ee6a90162f1a532",
+        "pcb_smtpad_775": "bc518187c4a90f820d739c89eb9a80de838d7f148eaa9031e80d504a6c54dfb7"
+      },
+      "currentPadProtectedSupports": [],
+      "oldOwnedPadExclusionOnly": true,
+      "counts": {
+        "scanned": 1681,
+        "body": 1213,
+        "drill": 272,
+        "fixedMetal": 196
+      },
+      "nearestClear": [],
+      "nearestPourRework": []
+    },
+    {
+      "ref": "C_CPU_COLD",
+      "currentSourceSha256": "04da5ee406011eebd3f1a32f85338dd57c347800ac08e5b52acde5413281a0ec",
+      "currentPcbComponentSha256": "ad08aa04b0eb8411990f6f5dabfea9f815075f13384c669c89677043e28ad39c",
+      "currentPadSha256": {
+        "pcb_smtpad_1112": "0c8de6b38fd75489019df98bb48796c6fba11a5cc843d7fb951c3786671ac1eb",
+        "pcb_smtpad_1113": "2e44819c64abb228244a3c00eb9e37e4bbb668ea0f8916b98b11f1f67e2a82be"
+      },
+      "currentPadProtectedSupports": [],
+      "oldOwnedPadExclusionOnly": true,
+      "counts": {
+        "scanned": 1681,
+        "body": 942,
+        "drill": 441,
+        "fixedMetal": 90,
+        "protectedHardRegion": 208
+      },
+      "nearestClear": [],
+      "nearestPourRework": []
+    }
+  ],
+  "limits": [
+    "No source/footprint/track/via/pour/native/guard write",
+    "Only moving owner SMT lands and body excluded, all other current native metal retained",
+    "Strict mode excludes all438 regions; report mode retains436 secondary+currentDDR.5 hardregions and explicitly reports historicalbox support for separate ECO review",
+    "Existing historical-box support is reported and cannot be silently relabeled as a legacy freeze pass; no native output exists",
+    "Same-net assembly land sharing forbidden; via-annulus Cu gap.1 retained even on same net",
+    "copper-spacing mode retainsNPTH.2 and all-via outerpad bore projectfloor.15 plus all-netvia-annulus gap.1; this is not a universalmanufacturer.15bore-rule claim; original conservative.2diagnostics remain separate",
+    "Unresolved legacy pad nets are conservatively treated as distinct foreign nets; no inferred electrical role",
+    "Fixed-source attachment reroutes, return/loop/SI, new bores/antipads, joint packing and complete native/export/CAM gates remain"
+  ],
+  "manufacturingHold": true
+}

@@ -1,0 +1,3008 @@
+{
+  "scope": "Original MS7210 minimal same-side same-angle passive shifts; no native mutation.\n\nTransport existing actual land shapes and source-pin identity. All original\ntracks/vias/pours remain fixed. New lands obey all438 protected regions on all\nlayers, not only the layer of the protected reference window.\n",
+  "producerSha256": "3534da9afb5dca5bd78a03adcb0f2be5e01a145b1c4e84e40d2f8a01c602fc81",
+  "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "catalogueSha256": "c013f111b474866dafa31371aebc676e7d924693274f8b34271701afc0bc85cc",
+  "helperSha256": "ab0420bd220a04041d5684c25c743d108a51a6606f5f919f66fe449e71c5257c",
+  "protectionSha256": [
+    "4e6483b82ac82cc4fe8e79bbf7c23d141e0e8b2be22051818dc8ae8d647a531a",
+    "c163bd03549d01f3cade256ff759aabb896a4378f2be4d9bf9aee64dd9a50ced"
+  ],
+  "protectedRegions": 438,
+  "gridStepMm": 0.05,
+  "gridRadiusMm": 0.5,
+  "historicalBoxMode": "strict",
+  "identityFactsSha256": "f5a75c78aa4bd8250f0e861ff4c94ce314ef692226b1ff34b0a051ca3559a7d7",
+  "sameSideAndAngleOnly": true,
+  "noNewHoles": true,
+  "unknownBodyContracts": [
+    {
+      "ref": "C_CM4_EN1V8",
+      "layer": "top",
+      "center": {
+        "x": -18.200000000000003,
+        "y": 14.7
+      }
+    },
+    {
+      "ref": "Q_CARRIER_DISCHARGE",
+      "layer": "top",
+      "center": {
+        "x": 25.300000000000004,
+        "y": -6.1
+      }
+    },
+    {
+      "ref": "U_EXTRST",
+      "layer": "top",
+      "center": {
+        "x": 14.200000000000003,
+        "y": 15.799999999999997
+      }
+    },
+    {
+      "ref": "TP_WARM_RESET",
+      "layer": "bottom",
+      "center": {
+        "x": -10.699999999999996,
+        "y": 14.899999999999999
+      }
+    },
+    {
+      "ref": "U_CARRIER_I2C",
+      "layer": "top",
+      "center": {
+        "x": 23.6,
+        "y": -11
+      }
+    },
+    {
+      "ref": "TP_RAW_PI_NLED_ACTIVITY",
+      "layer": "top",
+      "center": {
+        "x": 4.700000000000003,
+        "y": 15.200000000000003
+      }
+    },
+    {
+      "ref": "TP_RAW_PI_LED_NPWR",
+      "layer": "bottom",
+      "center": {
+        "x": 8.600000000000001,
+        "y": 16.200000000000003
+      }
+    },
+    {
+      "ref": "TP_RAW_CAMERA_GPIO",
+      "layer": "bottom",
+      "center": {
+        "x": 5.300000000000004,
+        "y": 18.9
+      }
+    },
+    {
+      "ref": "TP_RAW_SD_PWR_ON",
+      "layer": "top",
+      "center": {
+        "x": 7.100000000000001,
+        "y": 15.200000000000003
+      }
+    },
+    {
+      "ref": "TP_RAW_SCL0",
+      "layer": "bottom",
+      "center": {
+        "x": -6.699999999999996,
+        "y": 14.899999999999999
+      }
+    },
+    {
+      "ref": "TP_RAW_SDA0",
+      "layer": "top",
+      "center": {
+        "x": 2.4000000000000057,
+        "y": 15.299999999999997
+      }
+    },
+    {
+      "ref": "R_GPIO_1V8",
+      "layer": "top",
+      "center": {
+        "x": -1.0999999999999943,
+        "y": -14.8
+      }
+    },
+    {
+      "ref": "TP_CPU_PORZ",
+      "layer": "top",
+      "center": {
+        "x": 8.700000000000003,
+        "y": 4.5
+      }
+    },
+    {
+      "ref": "TP_CARRIER_PORZ",
+      "layer": "top",
+      "center": {
+        "x": 8.5,
+        "y": 3.8999999999999986
+      }
+    }
+  ],
+  "results": [
+    {
+      "ref": "R_HDMI_SCL_PU",
+      "currentSourceSha256": "10a69457fa3e09b1d45533f5dae3c3fa297b1f86cb527c4f0fdab98a646ca85e",
+      "currentPcbComponentSha256": "0a68737c8a8754d25800e3b0d7361379c909b0e458a9564fbe043162bbbb7fab",
+      "currentPadSha256": {
+        "pcb_smtpad_1242": "610ae6fc72ecb965b0aefd54548d8c2e929f4748fedfb412b0c9aeb910add3a9",
+        "pcb_smtpad_1243": "6de23832e146d7c6445440377e2f77b192efb45d27ad6cf189d4fe5cd36096fd"
+      },
+      "currentPadProtectedSupports": [],
+      "oldOwnedPadExclusionOnly": true,
+      "counts": {
+        "scanned": 441,
+        "body": 360,
+        "drill": 31,
+        "fixedMetal": 30,
+        "scopedClear": 20
+      },
+      "nearestClear": [
+        {
+          "centerMm": [
+            -13.45,
+            -18.65
+          ],
+          "side": "bottom",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1242",
+              "pcbPortId": "pcb_port_1234",
+              "net": "HDMI0_SCL",
+              "centerMm": [
+                -13.450000000000001,
+                -18.217184000000003
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1243",
+              "pcbPortId": "pcb_port_1235",
+              "net": "VIN_5V",
+              "centerMm": [
+                -13.450000000000001,
+                -19.082815999999998
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.1118033988749879,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -13.4,
+            -18.65
+          ],
+          "side": "bottom",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1242",
+              "pcbPortId": "pcb_port_1234",
+              "net": "HDMI0_SCL",
+              "centerMm": [
+                -13.399999999999999,
+                -18.217184000000003
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1243",
+              "pcbPortId": "pcb_port_1235",
+              "net": "VIN_5V",
+              "centerMm": [
+                -13.399999999999999,
+                -19.082815999999998
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.14142135623730775,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -13.45,
+            -18.7
+          ],
+          "side": "bottom",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1242",
+              "pcbPortId": "pcb_port_1234",
+              "net": "HDMI0_SCL",
+              "centerMm": [
+                -13.450000000000001,
+                -18.267184
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1243",
+              "pcbPortId": "pcb_port_1235",
+              "net": "VIN_5V",
+              "centerMm": [
+                -13.450000000000001,
+                -19.132816
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.15811388300841783,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -13.4,
+            -18.7
+          ],
+          "side": "bottom",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1242",
+              "pcbPortId": "pcb_port_1234",
+              "net": "HDMI0_SCL",
+              "centerMm": [
+                -13.399999999999999,
+                -18.267184
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1243",
+              "pcbPortId": "pcb_port_1235",
+              "net": "VIN_5V",
+              "centerMm": [
+                -13.399999999999999,
+                -19.132816
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.1802775637731981,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -13.45,
+            -18.75
+          ],
+          "side": "bottom",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1242",
+              "pcbPortId": "pcb_port_1234",
+              "net": "HDMI0_SCL",
+              "centerMm": [
+                -13.450000000000001,
+                -18.317183999999997
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1243",
+              "pcbPortId": "pcb_port_1235",
+              "net": "VIN_5V",
+              "centerMm": [
+                -13.450000000000001,
+                -19.182816
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.2061552812808825,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -13.4,
+            -18.75
+          ],
+          "side": "bottom",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1242",
+              "pcbPortId": "pcb_port_1234",
+              "net": "HDMI0_SCL",
+              "centerMm": [
+                -13.399999999999999,
+                -18.317183999999997
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1243",
+              "pcbPortId": "pcb_port_1235",
+              "net": "VIN_5V",
+              "centerMm": [
+                -13.399999999999999,
+                -19.182816
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.2236067977499782,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -13.45,
+            -18.8
+          ],
+          "side": "bottom",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1242",
+              "pcbPortId": "pcb_port_1234",
+              "net": "HDMI0_SCL",
+              "centerMm": [
+                -13.450000000000001,
+                -18.367184000000005
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1243",
+              "pcbPortId": "pcb_port_1235",
+              "net": "VIN_5V",
+              "centerMm": [
+                -13.450000000000001,
+                -19.232816
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.25495097567963937,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -13.4,
+            -18.8
+          ],
+          "side": "bottom",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1242",
+              "pcbPortId": "pcb_port_1234",
+              "net": "HDMI0_SCL",
+              "centerMm": [
+                -13.399999999999999,
+                -18.367184000000005
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1243",
+              "pcbPortId": "pcb_port_1235",
+              "net": "VIN_5V",
+              "centerMm": [
+                -13.399999999999999,
+                -19.232816
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.2692582403567251,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -13.5,
+            -18.85
+          ],
+          "side": "bottom",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1242",
+              "pcbPortId": "pcb_port_1234",
+              "net": "HDMI0_SCL",
+              "centerMm": [
+                -13.5,
+                -18.417184000000002
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1243",
+              "pcbPortId": "pcb_port_1235",
+              "net": "VIN_5V",
+              "centerMm": [
+                -13.5,
+                -19.282816
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.3000000000000007,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -13.45,
+            -18.85
+          ],
+          "side": "bottom",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1242",
+              "pcbPortId": "pcb_port_1234",
+              "net": "HDMI0_SCL",
+              "centerMm": [
+                -13.450000000000001,
+                -18.417184000000002
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1243",
+              "pcbPortId": "pcb_port_1235",
+              "net": "VIN_5V",
+              "centerMm": [
+                -13.450000000000001,
+                -19.282816
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.3041381265149118,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -13.4,
+            -18.85
+          ],
+          "side": "bottom",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1242",
+              "pcbPortId": "pcb_port_1234",
+              "net": "HDMI0_SCL",
+              "centerMm": [
+                -13.399999999999999,
+                -18.417184000000002
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1243",
+              "pcbPortId": "pcb_port_1235",
+              "net": "VIN_5V",
+              "centerMm": [
+                -13.399999999999999,
+                -19.282816
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.3162277660168385,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -13.5,
+            -18.9
+          ],
+          "side": "bottom",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1242",
+              "pcbPortId": "pcb_port_1234",
+              "net": "HDMI0_SCL",
+              "centerMm": [
+                -13.5,
+                -18.467184
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1243",
+              "pcbPortId": "pcb_port_1235",
+              "net": "VIN_5V",
+              "centerMm": [
+                -13.5,
+                -19.332815999999998
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.34999999999999787,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -13.45,
+            -18.9
+          ],
+          "side": "bottom",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1242",
+              "pcbPortId": "pcb_port_1234",
+              "net": "HDMI0_SCL",
+              "centerMm": [
+                -13.450000000000001,
+                -18.467184
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1243",
+              "pcbPortId": "pcb_port_1235",
+              "net": "VIN_5V",
+              "centerMm": [
+                -13.450000000000001,
+                -19.332815999999998
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.35355339059327173,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -13.4,
+            -18.9
+          ],
+          "side": "bottom",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1242",
+              "pcbPortId": "pcb_port_1234",
+              "net": "HDMI0_SCL",
+              "centerMm": [
+                -13.399999999999999,
+                -18.467184
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1243",
+              "pcbPortId": "pcb_port_1235",
+              "net": "VIN_5V",
+              "centerMm": [
+                -13.399999999999999,
+                -19.332815999999998
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.36400549446402375,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -13.45,
+            -18.95
+          ],
+          "side": "bottom",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1242",
+              "pcbPortId": "pcb_port_1234",
+              "net": "HDMI0_SCL",
+              "centerMm": [
+                -13.450000000000001,
+                -18.517184
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1243",
+              "pcbPortId": "pcb_port_1235",
+              "net": "VIN_5V",
+              "centerMm": [
+                -13.450000000000001,
+                -19.382816
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.4031128874149262,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -13.4,
+            -18.95
+          ],
+          "side": "bottom",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1242",
+              "pcbPortId": "pcb_port_1234",
+              "net": "HDMI0_SCL",
+              "centerMm": [
+                -13.399999999999999,
+                -18.517184
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1243",
+              "pcbPortId": "pcb_port_1235",
+              "net": "VIN_5V",
+              "centerMm": [
+                -13.399999999999999,
+                -19.382816
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.41231056256176457,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -13.45,
+            -19.0
+          ],
+          "side": "bottom",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1242",
+              "pcbPortId": "pcb_port_1234",
+              "net": "HDMI0_SCL",
+              "centerMm": [
+                -13.450000000000001,
+                -18.567184
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1243",
+              "pcbPortId": "pcb_port_1235",
+              "net": "VIN_5V",
+              "centerMm": [
+                -13.450000000000001,
+                -19.432816000000003
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.4527692569068702,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -13.4,
+            -19.0
+          ],
+          "side": "bottom",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1242",
+              "pcbPortId": "pcb_port_1234",
+              "net": "HDMI0_SCL",
+              "centerMm": [
+                -13.399999999999999,
+                -18.567184
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1243",
+              "pcbPortId": "pcb_port_1235",
+              "net": "VIN_5V",
+              "centerMm": [
+                -13.399999999999999,
+                -19.432816000000003
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.4609772228646436,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -13.45,
+            -19.05
+          ],
+          "side": "bottom",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1242",
+              "pcbPortId": "pcb_port_1234",
+              "net": "HDMI0_SCL",
+              "centerMm": [
+                -13.450000000000001,
+                -18.617184
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1243",
+              "pcbPortId": "pcb_port_1235",
+              "net": "VIN_5V",
+              "centerMm": [
+                -13.450000000000001,
+                -19.482815999999996
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.5024937810560446,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -13.4,
+            -19.05
+          ],
+          "side": "bottom",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1242",
+              "pcbPortId": "pcb_port_1234",
+              "net": "HDMI0_SCL",
+              "centerMm": [
+                -13.399999999999999,
+                -18.617184
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1243",
+              "pcbPortId": "pcb_port_1235",
+              "net": "VIN_5V",
+              "centerMm": [
+                -13.399999999999999,
+                -19.482815999999996
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.5099019513592784,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        }
+      ],
+      "nearestPourRework": []
+    },
+    {
+      "ref": "C_PMIC_OUT3",
+      "currentSourceSha256": "01fe15b2340a7b426eb92ed1a4286ea28706493ef15911ead4ccba4ae121349a",
+      "currentPcbComponentSha256": "e62e112a72a4d6269aafc51626e9f46b74fd684cdc6bc43f828435fa8ab3c766",
+      "currentPadSha256": {
+        "pcb_smtpad_701": "28b020eb0f1c36035d8fa4a8248c68ac4e27d228986d02c234e505a1bf28959f",
+        "pcb_smtpad_702": "71daba069fdacfb8236596da1b516555ba332191b79f3d9dd099cde22a13d8d7"
+      },
+      "currentPadProtectedSupports": [],
+      "oldOwnedPadExclusionOnly": true,
+      "counts": {
+        "scanned": 441,
+        "body": 357,
+        "drill": 84
+      },
+      "nearestClear": [],
+      "nearestPourRework": []
+    },
+    {
+      "ref": "R_GLOBAL_EN",
+      "currentSourceSha256": "6d71c3927e61e76a0f87aa48c3c7397bc903044a35263f7afec21107c65514d1",
+      "currentPcbComponentSha256": "f85618b9c15c8ebaffbcf30b494c3a51946bc01b4b37641d72ead535329e5c8f",
+      "currentPadSha256": {
+        "pcb_smtpad_725": "c44a105624bdf6635dbaaf51bbb02f17d068e75e61cab2e3b73b3ec7ac5fa53f",
+        "pcb_smtpad_726": "c70dbb24a3e411dd4932a5c2832a2e96d5f98871baed32162226892e7775619d"
+      },
+      "currentPadProtectedSupports": [],
+      "oldOwnedPadExclusionOnly": true,
+      "counts": {
+        "scanned": 441,
+        "body": 273,
+        "drill": 94,
+        "fixedMetal": 74
+      },
+      "nearestClear": [],
+      "nearestPourRework": []
+    },
+    {
+      "ref": "R_PU_RUN_PG",
+      "currentSourceSha256": "ce41ce53e9330d11e516ff72d7405c495298791cddb8d30bc7d4259cc905aa8b",
+      "currentPcbComponentSha256": "a486483184173a99e7f8972ce9c3be2359061e875beb1f3bb5ee60d86f7ef6ac",
+      "currentPadSha256": {
+        "pcb_smtpad_778": "82c48a9164a494ee986a8f3ee5392b7eb3585ad6692b8dfbbe36a249ca8e9456",
+        "pcb_smtpad_779": "0843282850fed65769e0349fab05968adafab178680362eba6a898a6ec7afa2c"
+      },
+      "currentPadProtectedSupports": [],
+      "oldOwnedPadExclusionOnly": true,
+      "counts": {
+        "scanned": 441,
+        "body": 313,
+        "drill": 79,
+        "fixedMetal": 49
+      },
+      "nearestClear": [],
+      "nearestPourRework": []
+    },
+    {
+      "ref": "C_CM4_3V3_IN",
+      "currentSourceSha256": "f72b1e267489c3a48f9f133b6c19d86ddde9c492f055e749716b5e0cef840947",
+      "currentPcbComponentSha256": "8b7fa6b1d8011297fa035d4ab4fd398b325246803d3a79ab2a3d2117811e3727",
+      "currentPadSha256": {
+        "pcb_smtpad_753": "a57b41023eadb32992f97c392c18de9f3e0585c031997811343c50d1defb2f2e",
+        "pcb_smtpad_754": "d3f077fbe45fad605179291a918dd8c8ee4f42a2d59097393d2fba6b14583713"
+      },
+      "currentPadProtectedSupports": [
+        {
+          "padId": "pcb_smtpad_753",
+          "region": "historicalDDR",
+          "upperEnvelopeIntersectionAreaMm2": 0.2699999999999996
+        },
+        {
+          "padId": "pcb_smtpad_754",
+          "region": "historicalDDR",
+          "upperEnvelopeIntersectionAreaMm2": 0.2699999999999996
+        }
+      ],
+      "oldOwnedPadExclusionOnly": true,
+      "counts": {
+        "scanned": 441,
+        "body": 329,
+        "protectedHardRegion": 112
+      },
+      "nearestClear": [],
+      "nearestPourRework": []
+    },
+    {
+      "ref": "C_CM4_1V8_IN",
+      "currentSourceSha256": "af554f0dd4ca76e4eb48a43b70b8b7d3582ad81135d912251dc9126fde743f39",
+      "currentPcbComponentSha256": "7a464fce4ffd97d8b15e17b297861fa65e6c0648883b918e421dbc565c1427b7",
+      "currentPadSha256": {
+        "pcb_smtpad_770": "ca68614c812dcf415b2d82e4746f1c06a9518d75242994c2f1560adcfd0c731e",
+        "pcb_smtpad_771": "98202fd7a01b7cfb9eadf1740ffc77b307a75a0130a07730fdb0c8a02815fc5d"
+      },
+      "currentPadProtectedSupports": [],
+      "oldOwnedPadExclusionOnly": true,
+      "counts": {
+        "scanned": 441,
+        "body": 294,
+        "drill": 147
+      },
+      "nearestClear": [],
+      "nearestPourRework": []
+    },
+    {
+      "ref": "C_CM4_1V8_OUT",
+      "currentSourceSha256": "694461522111f273f967712221726d5fa8168d6a286b3ab2cadbde1332b41b29",
+      "currentPcbComponentSha256": "469187bd36d3d438dda9ec5111baea0e72db6ec129f28c1a032d8d25dff151a4",
+      "currentPadSha256": {
+        "pcb_smtpad_772": "056670b219f918e834410f5ae59ad4ceacba3296f8003eadf061bee1b44b796c",
+        "pcb_smtpad_773": "d3d44dac58d103aa55f15ce6ae2b9fa48c8198a1dbe6e436f8d89fdb4cebfe45"
+      },
+      "currentPadProtectedSupports": [],
+      "oldOwnedPadExclusionOnly": true,
+      "counts": {
+        "scanned": 441,
+        "body": 282,
+        "drill": 96,
+        "edgeOrHead": 63
+      },
+      "nearestClear": [],
+      "nearestPourRework": []
+    },
+    {
+      "ref": "R_CM4_1V8_FB1",
+      "currentSourceSha256": "9961cb7bab5291e25ce2fa9f4b91b181ff3f2c57f060a97e7001770029c453f6",
+      "currentPcbComponentSha256": "559abfa8bf01c15b4a3fe5d485e5897e0c23c9a63071f6b131b3708704808565",
+      "currentPadSha256": {
+        "pcb_smtpad_774": "8edb7c650b968089f6b19e2d872ce91d2d632764e34f55c07ee6a90162f1a532",
+        "pcb_smtpad_775": "bc518187c4a90f820d739c89eb9a80de838d7f148eaa9031e80d504a6c54dfb7"
+      },
+      "currentPadProtectedSupports": [],
+      "oldOwnedPadExclusionOnly": true,
+      "counts": {
+        "scanned": 441,
+        "body": 313,
+        "protectedHardRegion": 63,
+        "drill": 65
+      },
+      "nearestClear": [],
+      "nearestPourRework": []
+    },
+    {
+      "ref": "C_CPU_COLD",
+      "currentSourceSha256": "04da5ee406011eebd3f1a32f85338dd57c347800ac08e5b52acde5413281a0ec",
+      "currentPcbComponentSha256": "ad08aa04b0eb8411990f6f5dabfea9f815075f13384c669c89677043e28ad39c",
+      "currentPadSha256": {
+        "pcb_smtpad_1112": "0c8de6b38fd75489019df98bb48796c6fba11a5cc843d7fb951c3786671ac1eb",
+        "pcb_smtpad_1113": "2e44819c64abb228244a3c00eb9e37e4bbb668ea0f8916b98b11f1f67e2a82be"
+      },
+      "currentPadProtectedSupports": [],
+      "oldOwnedPadExclusionOnly": true,
+      "counts": {
+        "scanned": 441,
+        "drill": 203,
+        "body": 225,
+        "fixedMetal": 8,
+        "protectedHardRegion": 5
+      },
+      "nearestClear": [],
+      "nearestPourRework": []
+    },
+    {
+      "ref": "C_HDMI_1V2_IN",
+      "currentSourceSha256": "e0b1ca26fa6df05d3e50d604f871b6f1ec53419ca53c87eb58db807f37243492",
+      "currentPcbComponentSha256": "81115b13b2ea3c5d3a4958db4200e11b0268d4ee159b720c1358065567c52c9e",
+      "currentPadSha256": {
+        "pcb_smtpad_1210": "9ff1aa2d3b4035959d9df8784e5026fc4a4b19d493b3ab2910d5c01aaa14a6a8",
+        "pcb_smtpad_1211": "5fbe01b70618ef01801ba407d6f16a6dfb0296b423a173ac2b2e66afac63a177"
+      },
+      "currentPadProtectedSupports": [
+        {
+          "padId": "pcb_smtpad_1210",
+          "region": "historicalDDR",
+          "upperEnvelopeIntersectionAreaMm2": 0.27000145999600156
+        },
+        {
+          "padId": "pcb_smtpad_1211",
+          "region": "historicalDDR",
+          "upperEnvelopeIntersectionAreaMm2": 0.27000145999600106
+        }
+      ],
+      "oldOwnedPadExclusionOnly": true,
+      "counts": {
+        "scanned": 441,
+        "body": 315,
+        "protectedHardRegion": 126
+      },
+      "nearestClear": [],
+      "nearestPourRework": []
+    },
+    {
+      "ref": "C_HDMI_3V3_OUT",
+      "currentSourceSha256": "e14a2fcaf841833f86d08d7d7440386c1b41ee510dd44a9d7dd23d5fc3ae31c9",
+      "currentPcbComponentSha256": "e858148ec4f6cd207ea8a4ecdb0b12a79fed38d2f3a418d9552e5e71b95de56e",
+      "currentPadSha256": {
+        "pcb_smtpad_1279": "d1f9a328352a5c48fa363a729fdf0769ec6c9d40adb7d43b166335c82fdef440",
+        "pcb_smtpad_1280": "56fce5e70ca4cae5abf5c53d9c85cbdaaf832d9d9aa78b78ca1d04a2a1a1fd05"
+      },
+      "currentPadProtectedSupports": [
+        {
+          "padId": "pcb_smtpad_1279",
+          "region": "historicalDDR",
+          "upperEnvelopeIntersectionAreaMm2": 0.2699999999999996
+        },
+        {
+          "padId": "pcb_smtpad_1280",
+          "region": "historicalDDR",
+          "upperEnvelopeIntersectionAreaMm2": 0.2699999999999996
+        }
+      ],
+      "oldOwnedPadExclusionOnly": true,
+      "counts": {
+        "scanned": 441,
+        "protectedHardRegion": 72,
+        "body": 369
+      },
+      "nearestClear": [],
+      "nearestPourRework": []
+    },
+    {
+      "ref": "C_HDMI_3V3_IN",
+      "currentSourceSha256": "20f2bac14dd32369831d01599725a17b0d8c0cb2f63944a55e1ea2f210f6e6e3",
+      "currentPcbComponentSha256": "fd12266ce06aae29295f9d4e2d71e3106d763d1677c0b015c88fc5b8fda24d87",
+      "currentPadSha256": {
+        "pcb_smtpad_1281": "95315978927a3df6d61a8e5592282bcfd35b8e3e6bc79773dcd2efbfab89ece2",
+        "pcb_smtpad_1282": "12e389580979924fac19ea77788550ac9726e7d9519adda228a0193a95bb5dc7"
+      },
+      "currentPadProtectedSupports": [],
+      "oldOwnedPadExclusionOnly": true,
+      "counts": {
+        "scanned": 441,
+        "scopedClear": 95,
+        "drill": 52,
+        "body": 294
+      },
+      "nearestClear": [
+        {
+          "centerMm": [
+            -26.7,
+            -12.75
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.700000000000003,
+                -13.170116
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.700000000000003,
+                -12.329883999999998
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.3504126139282139,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.7,
+            -12.7
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.700000000000003,
+                -13.120116000000003
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.700000000000003,
+                -12.279884000000001
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.3515522720734479,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.7,
+            -12.8
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.700000000000003,
+                -13.220115999999997
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.700000000000003,
+                -12.379883999999999
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.35635515991774763,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.7,
+            -12.65
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.700000000000003,
+                -13.070116
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.700000000000003,
+                -12.229884000000004
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.35970682506730883,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.7,
+            -12.85
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.700000000000003,
+                -13.270116
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.700000000000003,
+                -12.429883999999998
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.36903793842910415,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.7,
+            -12.6
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.700000000000003,
+                -13.020115999999998
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.700000000000003,
+                -12.179884000000001
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.3744182153688623,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.7,
+            -12.9
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.700000000000003,
+                -13.320116000000002
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.700000000000003,
+                -12.479884
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.3878002062918526,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.7,
+            -12.55
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.700000000000003,
+                -12.970116
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.700000000000003,
+                -12.129883999999999
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.39495442775085254,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.75,
+            -12.75
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.750000000000004,
+                -13.170116
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.750000000000004,
+                -12.329883999999998
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.40036108702021045,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.75,
+            -12.7
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.750000000000004,
+                -13.120116000000003
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.750000000000004,
+                -12.279884000000001
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.4013589415971751,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.75,
+            -12.8
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.750000000000004,
+                -13.220115999999997
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.750000000000004,
+                -12.379883999999999
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.4055724349607658,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.75,
+            -12.65
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.750000000000004,
+                -13.070116
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.750000000000004,
+                -12.229884000000004
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.4085205013215427,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.7,
+            -12.95
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.700000000000003,
+                -13.370116
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.700000000000003,
+                -12.529884000000003
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.4118118502423199,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.65,
+            -12.45
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.65,
+                -12.870116000000001
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.65,
+                -12.029884
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.41241847679269084,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.75,
+            -12.85
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.750000000000004,
+                -13.270116
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.750000000000004,
+                -12.429883999999998
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.41676012285246816,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.7,
+            -12.5
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.700000000000003,
+                -12.920116
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.700000000000003,
+                -12.079884
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.42046284021302494,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.75,
+            -12.6
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.750000000000004,
+                -13.020115999999998
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.750000000000004,
+                -12.179884000000001
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.4215317307155,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.55,
+            -12.35
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.549999999999997,
+                -12.770115999999996
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.549999999999997,
+                -11.929884
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.4320752249319593,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.75,
+            -12.9
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.750000000000004,
+                -13.320116000000002
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.750000000000004,
+                -12.479884
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.4334616476690925,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.75,
+            -12.55
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.750000000000004,
+                -12.970116
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.750000000000004,
+                -12.129883999999999
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.439873845551204,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.7,
+            -13.0
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.700000000000003,
+                -13.420116000000002
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.700000000000003,
+                -12.579883999999998
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.4402147203354327,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.65,
+            -12.4
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.65,
+                -12.820115999999999
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.65,
+                -11.979884000000002
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.4482064256567532,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.7,
+            -12.45
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.700000000000003,
+                -12.870116000000001
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.700000000000003,
+                -12.029884
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.45009887802571136,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.8,
+            -12.75
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.8,
+                -13.170116
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.8,
+                -12.329883999999998
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.45032099662352604,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.8,
+            -12.7
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.8,
+                -13.120116000000003
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.8,
+                -12.279884000000001
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.45120837758180626,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.8,
+            -12.8
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.8,
+                -13.220115999999997
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.8,
+                -12.379883999999999
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.45496043784048495,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.75,
+            -12.95
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.750000000000004,
+                -13.370116
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.750000000000004,
+                -12.529884000000003
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.45507032423572075,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.6,
+            -12.35
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.6,
+                -12.770115999999996
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.6,
+                -11.929884
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.4573718399726903,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.8,
+            -12.65
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.8,
+                -13.070116
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.8,
+                -12.229884000000004
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.45759042822157653,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.75,
+            -12.5
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.750000000000004,
+                -12.920116
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.750000000000004,
+                -12.079884
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.4629135988497257,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.8,
+            -12.85
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.8,
+                -13.270116
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.8,
+                -12.429883999999998
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.4649612887112276,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.8,
+            -12.6
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.8,
+                -13.020115999999998
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.8,
+                -12.179884000000001
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.46924300740661656,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.7,
+            -13.05
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.700000000000003,
+                -13.470115999999997
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.700000000000003,
+                -12.629884
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.4722171110834545,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.55,
+            -12.3
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.549999999999997,
+                -12.720115999999999
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.549999999999997,
+                -11.879883999999997
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.4769580694358807,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.8,
+            -12.9
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.8,
+                -13.320116000000002
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.8,
+                -12.479884
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.4799885415299054,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.75,
+            -13.0
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.750000000000004,
+                -13.420116000000002
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.750000000000004,
+                -12.579883999999998
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.4809251501013482,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.7,
+            -12.4
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.700000000000003,
+                -12.820115999999999
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.700000000000003,
+                -11.979884000000002
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.4831035085776169,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.8,
+            -12.55
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.8,
+                -12.970116
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.8,
+                -12.129883999999999
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.48578699035689055,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.65,
+            -12.35
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.65,
+                -12.770115999999996
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.65,
+                -11.929884
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.48650693725783933,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.75,
+            -12.45
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.750000000000004,
+                -12.870116000000001
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.750000000000004,
+                -12.029884
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.48998877538164615,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.8,
+            -12.95
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.8,
+                -13.370116
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.8,
+                -12.529884000000003
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.49958883094000933,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.6,
+            -12.3
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.6,
+                -12.720115999999999
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.6,
+                -11.879883999999997
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.49998899987900075,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.85,
+            -12.75
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.850000000000005,
+                -13.170116
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.850000000000005,
+                -12.329883999999998
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.5002889165272474,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.85,
+            -12.7
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.850000000000005,
+                -13.120116000000003
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.850000000000005,
+                -12.279884000000001
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.5010878166549324,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.85,
+            -12.8
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.850000000000005,
+                -13.220115999999997
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.850000000000005,
+                -12.379883999999999
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.5044690277906139,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.8,
+            -12.5
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.8,
+                -12.920116
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.8,
+                -12.079884
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.5067435248723027,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.85,
+            -12.65
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.850000000000005,
+                -13.070116
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.850000000000005,
+                -12.229884000000004
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.5068421845111228,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.7,
+            -13.1
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.700000000000003,
+                -13.520116
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.700000000000003,
+                -12.679883999999998
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.5071380482669416,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.75,
+            -13.05
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.750000000000004,
+                -13.470115999999997
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.750000000000004,
+                -12.629884
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.5103812300623962,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.85,
+            -12.85
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.850000000000005,
+                -13.270116
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.850000000000005,
+                -12.429883999999998
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.5135065724993273,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.85,
+            -12.6
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.850000000000005,
+                -13.020115999999998
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.850000000000005,
+                -12.179884000000001
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.5173867025736237,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.7,
+            -12.35
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.700000000000003,
+                -12.770115999999996
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.700000000000003,
+                -11.929884
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.5188342702636404,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.75,
+            -12.4
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.750000000000004,
+                -12.820115999999999
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.750000000000004,
+                -11.979884000000002
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.5204699799219977,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.55,
+            -12.25
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.549999999999997,
+                -12.670116000000002
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.549999999999997,
+                -11.829884
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.5227705041411604,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.8,
+            -13.0
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.8,
+                -13.420116000000002
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.8,
+                -12.579883999999998
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.5232485069257298,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.65,
+            -12.3
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.65,
+                -12.720115999999999
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.65,
+                -11.879883999999997
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.5267722468012171,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.85,
+            -12.9
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.850000000000005,
+                -13.320116000000002
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.850000000000005,
+                -12.479884
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.5271517807994269,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.8,
+            -12.45
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.8,
+                -12.870116000000001
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.8,
+                -12.029884
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.5315910082008597,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.85,
+            -12.55
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.850000000000005,
+                -12.970116
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.850000000000005,
+                -12.129883999999999
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.5324368507156572,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.75,
+            -13.1
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.750000000000004,
+                -13.520116
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.750000000000004,
+                -12.679883999999998
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.5428526503573542,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.6,
+            -12.25
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.6,
+                -12.670116000000002
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.6,
+                -11.829884
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.5438648729234166,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.7,
+            -13.15
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.700000000000003,
+                -13.570116000000002
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.700000000000003,
+                -12.729884
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.5444162010814918,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.85,
+            -12.95
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.850000000000005,
+                -13.370116
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.850000000000005,
+                -12.529884000000003
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.5450587124338134,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        },
+        {
+          "centerMm": [
+            -26.8,
+            -13.05
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "padId": "pcb_smtpad_1281",
+              "pcbPortId": "pcb_port_1273",
+              "net": "VIN_5V",
+              "centerMm": [
+                -26.8,
+                -13.470115999999997
+              ]
+            },
+            {
+              "padId": "pcb_smtpad_1282",
+              "pcbPortId": "pcb_port_1274",
+              "net": "GND",
+              "centerMm": [
+                -26.8,
+                -12.629884
+              ]
+            }
+          ],
+          "distanceFromCurrentCenterMm": 0.5504443659444666,
+          "foreignPourWitnesses": [],
+          "historicalBoxLandAreaMm2": 0.0
+        }
+      ],
+      "nearestPourRework": []
+    }
+  ],
+  "limits": [
+    "No source/footprint/track/via/pour/native/guard write",
+    "Only moving owner SMT lands and body excluded, all other current native metal retained",
+    "Strict mode excludes all438 regions; report mode retains436 secondary+currentDDR.5 hardregions and explicitly reports historicalbox support for separate ECO review",
+    "Existing historical-box support is reported and cannot be silently relabeled as a legacy freeze pass; no native output exists",
+    "Same-net assembly land sharing forbidden",
+    "Unresolved legacy pad nets are conservatively treated as distinct foreign nets; no inferred electrical role",
+    "Fixed-source attachment reroutes, return/loop/SI, new bores/antipads, joint packing and complete native/export/CAM gates remain"
+  ],
+  "manufacturingHold": true
+}

@@ -1,0 +1,82 @@
+{
+  "scope": "Original MS7210 minimal same-side same-angle passive shifts; no native mutation.\n\nTransport existing actual land shapes and source-pin identity. All original\ntracks/vias/pours remain fixed. New lands obey all438 protected regions on all\nlayers, not only the layer of the protected reference window.\n",
+  "producerSha256": "0641a446625a8ef807e218fc298a15ff71395985ec7b650d567d2b36abc4da1f",
+  "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "catalogueSha256": "c013f111b474866dafa31371aebc676e7d924693274f8b34271701afc0bc85cc",
+  "helperSha256": "ab0420bd220a04041d5684c25c743d108a51a6606f5f919f66fe449e71c5257c",
+  "protectionSha256": [
+    "4e6483b82ac82cc4fe8e79bbf7c23d141e0e8b2be22051818dc8ae8d647a531a",
+    "c163bd03549d01f3cade256ff759aabb896a4378f2be4d9bf9aee64dd9a50ced"
+  ],
+  "protectedRegions": 438,
+  "gridStepMm": 0.05,
+  "gridRadiusMm": 1.0,
+  "historicalBoxMode": "report",
+  "outerPadBoreMode": "copper-spacing",
+  "identityFactsSha256": "f5a75c78aa4bd8250f0e861ff4c94ce314ef692226b1ff34b0a051ca3559a7d7",
+  "sameSideAndAngleOnly": true,
+  "noNewHoles": true,
+  "connectionMode": "repair",
+  "existingViaInPadMinimumOverlapFraction": 0.55,
+  "requiresOriginalFilledCappedViaProcess": true,
+  "unknownBodyContracts": [
+    {
+      "ref": "Q_CARRIER_DISCHARGE",
+      "layer": "top",
+      "center": {
+        "x": 25.300000000000004,
+        "y": -6.1
+      }
+    },
+    {
+      "ref": "U_EXTRST",
+      "layer": "top",
+      "center": {
+        "x": 14.200000000000003,
+        "y": 15.799999999999997
+      }
+    },
+    {
+      "ref": "U_CARRIER_I2C",
+      "layer": "top",
+      "center": {
+        "x": 23.6,
+        "y": -11
+      }
+    }
+  ],
+  "results": [
+    {
+      "ref": "R_PU_RUN_PG",
+      "currentSourceSha256": "ce41ce53e9330d11e516ff72d7405c495298791cddb8d30bc7d4259cc905aa8b",
+      "currentPcbComponentSha256": "a486483184173a99e7f8972ce9c3be2359061e875beb1f3bb5ee60d86f7ef6ac",
+      "currentPadSha256": {
+        "pcb_smtpad_778": "82c48a9164a494ee986a8f3ee5392b7eb3585ad6692b8dfbbe36a249ca8e9456",
+        "pcb_smtpad_779": "0843282850fed65769e0349fab05968adafab178680362eba6a898a6ec7afa2c"
+      },
+      "currentPadProtectedSupports": [],
+      "oldOwnedPadExclusionOnly": true,
+      "counts": {
+        "scanned": 1681,
+        "body": 1291,
+        "drill": 252,
+        "fixedMetal": 138
+      },
+      "nearestClear": [],
+      "nearestPourRework": []
+    }
+  ],
+  "limits": [
+    "No source/footprint/track/via/pour/native/guard write",
+    "Repair mode only lists placement opportunities; anylostoriginalVIPconnectionmustbeexplicitlyrepairedandall206netsverifiedbeforeadoption",
+    "ReviewedDNP/metadata bodyexclusionsusefullsource+PCBrowhashes; theirphysicalCu remainsfixed",
+    "Only moving owner SMT lands and body excluded, all other current native metal retained",
+    "Strict mode excludes all438 regions; report mode retains436 secondary+currentDDR.5 hardregions and explicitly reports historicalbox support for separate ECO review",
+    "Existing historical-box support is reported and cannot be silently relabeled as a legacy freeze pass; no native output exists",
+    "Same-net component assembly land sharing forbidden; existing via-in-pad allowed ONLYsameoriginalpad+via+net and>=55percentoriginalCuoverlap; no new via/hole; allotherannulusCu gap.1 retained",
+    "copper-spacing mode retainsNPTH.2 and all-via outerpad bore projectfloor.15 plus all-netvia-annulus gap.1; this is not a universalmanufacturer.15bore-rule claim; original conservative.2diagnostics remain separate",
+    "Unresolved legacy pad nets are conservatively treated as distinct foreign nets; no inferred electrical role",
+    "Fixed-source attachment reroutes, return/loop/SI, new bores/antipads, joint packing and complete native/export/CAM gates remain"
+  ],
+  "manufacturingHold": true
+}

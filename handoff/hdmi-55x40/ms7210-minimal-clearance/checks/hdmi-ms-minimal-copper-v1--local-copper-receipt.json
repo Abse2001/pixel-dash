@@ -1,0 +1,290 @@
+{
+  "scope": "Guarded minimal original-MS passive ECO: local ties, one reroute, bounded pour clearance cuts.\n\nProduces a HELD candidate for complete connectivity/DRC/export/CAM gates.\nNo via, hole, chip, connector, DDR signal or HDMI differential trace is edited.\n",
+  "producerSha256": "1dd0dd310586743351ae3d54a1d9747d4d98946c3dd20bcad016dc236d3aaa59",
+  "inputNativeSha256": "dc8594a478bf2b09ad74ce9a255cbf1d716475cb56a81498977520e004c83a2e",
+  "outputNativeSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+  "routeProposalSha256": "b6997c9ae199d5711eb9fa55072ae01c9996334b5b725b2c048a7cf49540e228",
+  "reroute": {
+    "nativeSha256": "dc8594a478bf2b09ad74ce9a255cbf1d716475cb56a81498977520e004c83a2e",
+    "removedTraceIds": [
+      "source_net_57_17",
+      "source_net_57_18",
+      "source_net_57_19",
+      "source_net_57_20",
+      "source_net_57_21"
+    ],
+    "retainedBoundaryTraceId": "source_net_57_16",
+    "terminalPadId": "pcb_smtpad_1067",
+    "net": "CM4_3V3",
+    "widthMm": 0.1,
+    "minimumForeignCuGapMm": 0.10001,
+    "start": [
+      16.541205802077066,
+      -10.198113707640715
+    ],
+    "end": [
+      15.200000000000003,
+      -8.667183999999999
+    ],
+    "path": [
+      [
+        16.541205802077066,
+        -10.198113707640715
+      ],
+      [
+        15.775,
+        -10.174999999999999
+      ],
+      [
+        15.675,
+        -10.075
+      ],
+      [
+        15.625,
+        -9.2
+      ],
+      [
+        15.200000000000003,
+        -8.667183999999999
+      ]
+    ],
+    "found": true,
+    "foreignPourCuts": [
+      {
+        "pourId": "m_pour_3243",
+        "net": "SD_PWR_ON_OUT",
+        "cutAreaMm2": 0.029977863018694356
+      }
+    ],
+    "searchCounts": {
+      "starts": 72,
+      "goals": 74,
+      "valid": 16650,
+      "visited": 1167
+    },
+    "manufacturingHold": true
+  },
+  "ties": [
+    {
+      "padId": "pcb_smtpad_1210",
+      "targetId": "source_net_0_59",
+      "net": "GND",
+      "layer": "top",
+      "widthMm": 0.15,
+      "path": [
+        [
+          -25.35,
+          -8.079884
+        ],
+        [
+          -24.9375,
+          -7.85
+        ]
+      ]
+    },
+    {
+      "padId": "pcb_smtpad_1211",
+      "targetId": "source_net_74_4",
+      "net": "HDMI_3V3",
+      "layer": "top",
+      "widthMm": 0.15,
+      "path": [
+        [
+          -25.35,
+          -8.920116
+        ],
+        [
+          -24.9375,
+          -8.6875
+        ]
+      ]
+    },
+    {
+      "padId": "pcb_smtpad_1281",
+      "targetId": "m_via_940",
+      "net": "VIN_5V",
+      "layer": "top",
+      "widthMm": 0.15,
+      "path": [
+        [
+          -26.55,
+          -13.170116
+        ],
+        [
+          -26.14999999999999,
+          -13.275
+        ]
+      ]
+    },
+    {
+      "padId": "pcb_smtpad_1282",
+      "targetId": "source_net_0_74",
+      "net": "GND",
+      "layer": "top",
+      "widthMm": 0.15,
+      "path": [
+        [
+          -26.55,
+          -12.329884
+        ],
+        [
+          -26.075000000000003,
+          -12.575
+        ]
+      ]
+    },
+    {
+      "padId": "pcb_smtpad_1280",
+      "targetId": "m_via_938",
+      "net": "GND",
+      "layer": "top",
+      "widthMm": 0.15,
+      "path": [
+        [
+          -26.020116,
+          -9.8
+        ],
+        [
+          -25.77499999999999,
+          -10.075
+        ]
+      ]
+    },
+    {
+      "padId": "pcb_smtpad_1242",
+      "targetId": "source_net_80_3",
+      "net": "HDMI0_SCL",
+      "layer": "bottom",
+      "widthMm": 0.1,
+      "path": [
+        [
+          -13.5,
+          -18.217184
+        ],
+        [
+          -13.262499999999996,
+          -17.875
+        ]
+      ]
+    },
+    {
+      "padId": "pcb_smtpad_779",
+      "targetId": "m_via_439",
+      "net": "VDD_3V3",
+      "layer": "top",
+      "widthMm": 0.15,
+      "path": [
+        [
+          16.1,
+          -9.732816000000001
+        ],
+        [
+          16.1,
+          -9.4328
+        ]
+      ]
+    }
+  ],
+  "pourCuts": [
+    {
+      "id": "m_pour_2979",
+      "net": "VDD_CORE",
+      "layer": "top",
+      "beforeSha256": "545cbe29ca5bd5095899a18fbb92723485493f3808da39a694788de471ffc926",
+      "afterSha256": "5cd10b944520e56f754316b42841d1ded711ceb8d47d7a29b65c89f1645da583",
+      "removedAreaMm2": 0.04484837695659329,
+      "addedAreaMm2": 0.0,
+      "protectedIntersectionAreaMm2": 0.0
+    },
+    {
+      "id": "m_pour_3034",
+      "net": "GPIO_IO",
+      "layer": "top",
+      "beforeSha256": "868622f1e95379bff580d9824a707972a900db4d5e9ceda988775f431a450f3e",
+      "afterSha256": "f838c41102c5ebebc09e0aee7335c2e79e76610af478351e629a4678b24e92d7",
+      "removedAreaMm2": 0.062350748657344336,
+      "addedAreaMm2": 0.0,
+      "protectedIntersectionAreaMm2": 0.0
+    },
+    {
+      "id": "m_pour_3228",
+      "net": "VDD_3V3",
+      "layer": "top",
+      "beforeSha256": "251eb547b49698d7ca44259efccc80bced429c530d4b0d6a0ae618aad5cee8db",
+      "afterSha256": "329ad8fe013f1eefdc62167cfd3168980bcefb25c07708966590c59d84cf569b",
+      "removedAreaMm2": 0.18224067240597358,
+      "addedAreaMm2": 0.0,
+      "protectedIntersectionAreaMm2": 0.0
+    },
+    {
+      "id": "m_pour_2950",
+      "net": "GPIO_IO",
+      "layer": "top",
+      "beforeSha256": "49fbb554d8ae7ec0c10cf6d16a6000cbfa59712e7b67ef38f8b3d21b8c0dbe79",
+      "afterSha256": "7998a567c0cc5ba1679c616bf098d9eb5a4922ddf205f7a986c33862e0bf91de",
+      "removedAreaMm2": 0.02658023122459317,
+      "addedAreaMm2": 0.0,
+      "protectedIntersectionAreaMm2": 0.0
+    },
+    {
+      "id": "m_pour_3243",
+      "net": "SD_PWR_ON_OUT",
+      "layer": "top",
+      "beforeSha256": "1cc40f2fd851a4d146a0e36e49a32de7999272fd3f4404ea9df671581a834037",
+      "afterSha256": "d8a7fba1cb47cda005cbce609a02ad5934c75f6842333d0725b38997c70e3cb4",
+      "removedAreaMm2": 0.029978282720967923,
+      "addedAreaMm2": 0.0,
+      "protectedIntersectionAreaMm2": 0.0
+    }
+  ],
+  "historicalBoxTieReview": [
+    {
+      "id": "ms_release_runpg_cm4_3v3_local",
+      "net": "CM4_3V3",
+      "historicalBoxCopperAreaMm2": 0.0
+    },
+    {
+      "id": "ms_release_tie_pcb_smtpad_1210",
+      "net": "GND",
+      "historicalBoxCopperAreaMm2": 0.08847786010727304
+    },
+    {
+      "id": "ms_release_tie_pcb_smtpad_1211",
+      "net": "HDMI_3V3",
+      "historicalBoxCopperAreaMm2": 0.08867825403338704
+    },
+    {
+      "id": "ms_release_tie_pcb_smtpad_1281",
+      "net": "VIN_5V",
+      "historicalBoxCopperAreaMm2": 0.0
+    },
+    {
+      "id": "ms_release_tie_pcb_smtpad_1282",
+      "net": "GND",
+      "historicalBoxCopperAreaMm2": 0.0
+    },
+    {
+      "id": "ms_release_tie_pcb_smtpad_1280",
+      "net": "GND",
+      "historicalBoxCopperAreaMm2": 0.07290070195385519
+    },
+    {
+      "id": "ms_release_tie_pcb_smtpad_1242",
+      "net": "HDMI0_SCL",
+      "historicalBoxCopperAreaMm2": 0.0
+    },
+    {
+      "id": "ms_release_tie_pcb_smtpad_779",
+      "net": "VDD_3V3",
+      "historicalBoxCopperAreaMm2": 0.0
+    }
+  ],
+  "historicalBoxFreezePassed": false,
+  "historicalBoxScope": "Explicit local foreign-net passive ECO inside legacy broad box; actualDDR+.5 and all436secondary windows remain hard exclusions. Requires independent ECO/source/export review, never a legacy freeze pass.",
+  "noNewHolesOrVias": true,
+  "allOriginalHolesViasBoardUnchanged": true,
+  "sourceLogicalConnectivityUnchanged": true,
+  "fullConnectivityPassed": false,
+  "fullFabCamPassed": false,
+  "manufacturingHold": true
+}
