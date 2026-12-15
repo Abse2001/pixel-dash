@@ -1,0 +1,73 @@
+{
+  "packetArtifactCountVerified": 59,
+  "packetManifestSha256": "edf54b7f9d9b62c1a8893978ad5fb525c29b18d0764c4608293fb986c6a43d99",
+  "independentIcAudit": {
+    "nativeSha256": "a88455da85cf89ce6e508559c1e20568b0846301faea03e5669ee7d0079a3f17",
+    "checkerSha256": "4c0144af902fb018bc34fd90a2610330001936f50834ce9fd759016d76e5f945",
+    "checked": [
+      {
+        "ref": "U_HDMI_ADV",
+        "pins": 65,
+        "center": {
+          "x": 20.0,
+          "y": -8.0
+        },
+        "side": "top",
+        "bodyMaxMm": {
+          "width": 10.2,
+          "height": 10.2
+        },
+        "nativeDeclaredBody": {
+          "width": 10.2,
+          "height": 10.2
+        }
+      },
+      {
+        "ref": "U_VIDEO_ISO",
+        "pins": 83,
+        "center": {
+          "x": -17.6,
+          "y": -13.5
+        },
+        "side": "bottom",
+        "bodyMaxMm": {
+          "width": 4.6,
+          "height": 10.1
+        },
+        "nativeDeclaredBody": {
+          "width": 4.6,
+          "height": 10.1
+        }
+      }
+    ],
+    "failures": [],
+    "padMapAndSourceIntentPassed": true,
+    "gullwingLandGeometry": "Engineering0.3x1.5mm at5.75offset; package-derived nominal minimum toe0.4mm, heel0.15mm and side0.015mm before fabrication/placement tolerances, not a manufacturer-approved land pattern.",
+    "manufacturingApproval": false,
+    "fullBoardDrcPassed": false,
+    "scope": "Independent drawing-derived ADV/AVC pad-map screen; no routing, solderability or electrical approval.",
+    "limitations": [
+      "Independent geometry and desired pin-net contract only; current native remains incomplete and has known opens/shorts.",
+      "Paste/mask/thermal-via pattern, lead/placement tolerance stack and factory CPL library zero-angle remain separate.",
+      "Source-intent matching does not establish that the metal is connected or that a power/logic choice is qualified."
+    ]
+  },
+  "positiveActualCouponCam": {
+    "passed": true,
+    "checkerSha256": "dfd57ee3d96bc685846d96e5b00d952e8d173079ecb68482d544b00bd55213d5",
+    "reportSha256": "98f881f02bd87b668686caead7a09fe8f6bb8219935c94c613433bc750eb43e6"
+  },
+  "omittedPasteNegative": {
+    "coreExitCode": 1,
+    "errorCount": 7,
+    "reportSha256": "aeb41f48df9b22a2f36b07ba32bac4512298b25e9f49653dbdcea2599fd83cd9"
+  },
+  "circularPasteNegative": {
+    "coreExitCode": 1,
+    "errorCount": 84,
+    "reportSha256": "dee31ff3149167e6d9ba8c84d40e27c0fb050029df3e1e30a4254bfac3c319cb"
+  },
+  "fullBoardCamPassed": false,
+  "manufacturingApproval": false,
+  "scope": "Integration reread all59packet hashes and reran actual IC audit, coupon parser and two actual rejected manufacturing variants. No original source PDF/text/renders republished."
+}
