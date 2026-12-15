@@ -1,0 +1,196 @@
+{
+  "inputSha256": "14583095480c2639de6f678cf3bc1aab8a3b67183b62e164e8431db153205516",
+  "candidateSha256": "144b58943a3047fe42e3b300f960a94aa369395246337db76d1104f7a9b09e12",
+  "movedComponent": "U_CARRIER_I2C",
+  "newCenterMm": [
+    17.5,
+    -15.5
+  ],
+  "side": "bottom",
+  "manufacturerBodyMaxMm": [
+    3.98,
+    5.0
+  ],
+  "changedPhysicalRecords": [
+    [
+      "pcb_component",
+      "pcb_component_174"
+    ],
+    [
+      "pcb_smtpad",
+      "pcb_smtpad_1046"
+    ],
+    [
+      "pcb_solder_paste",
+      "pcb_solder_paste_1046"
+    ],
+    [
+      "pcb_smtpad",
+      "pcb_smtpad_1047"
+    ],
+    [
+      "pcb_solder_paste",
+      "pcb_solder_paste_1047"
+    ],
+    [
+      "pcb_smtpad",
+      "pcb_smtpad_1048"
+    ],
+    [
+      "pcb_solder_paste",
+      "pcb_solder_paste_1048"
+    ],
+    [
+      "pcb_smtpad",
+      "pcb_smtpad_1049"
+    ],
+    [
+      "pcb_solder_paste",
+      "pcb_solder_paste_1049"
+    ],
+    [
+      "pcb_smtpad",
+      "pcb_smtpad_1050"
+    ],
+    [
+      "pcb_solder_paste",
+      "pcb_solder_paste_1050"
+    ],
+    [
+      "pcb_smtpad",
+      "pcb_smtpad_1051"
+    ],
+    [
+      "pcb_solder_paste",
+      "pcb_solder_paste_1051"
+    ],
+    [
+      "pcb_smtpad",
+      "pcb_smtpad_1052"
+    ],
+    [
+      "pcb_solder_paste",
+      "pcb_solder_paste_1052"
+    ],
+    [
+      "pcb_smtpad",
+      "pcb_smtpad_1053"
+    ],
+    [
+      "pcb_solder_paste",
+      "pcb_solder_paste_1053"
+    ],
+    [
+      "pcb_port",
+      "pcb_port_1038"
+    ],
+    [
+      "pcb_port",
+      "pcb_port_1039"
+    ],
+    [
+      "pcb_port",
+      "pcb_port_1040"
+    ],
+    [
+      "pcb_port",
+      "pcb_port_1041"
+    ],
+    [
+      "pcb_port",
+      "pcb_port_1042"
+    ],
+    [
+      "pcb_port",
+      "pcb_port_1043"
+    ],
+    [
+      "pcb_port",
+      "pcb_port_1044"
+    ],
+    [
+      "pcb_port",
+      "pcb_port_1045"
+    ],
+    [
+      "cad_component",
+      "cad_component_174"
+    ]
+  ],
+  "routes": [
+    {
+      "pin": "1",
+      "net": "GPIO_IO",
+      "lengthMm": 2.1529097187806574,
+      "vertices": 5,
+      "expandedNodes": 749,
+      "foreignGuardPassed": true
+    },
+    {
+      "pin": "2",
+      "net": "SCL0",
+      "lengthMm": 5.03943764116381,
+      "vertices": 7,
+      "expandedNodes": 5173,
+      "foreignGuardPassed": true
+    },
+    {
+      "pin": "5",
+      "net": "RUN_PG",
+      "lengthMm": 5.794581366874165,
+      "vertices": 8,
+      "expandedNodes": 5294,
+      "foreignGuardPassed": true
+    },
+    {
+      "pin": "6",
+      "net": "SDA0_OUT",
+      "lengthMm": 6.278723151298406,
+      "vertices": 11,
+      "expandedNodes": 5160,
+      "foreignGuardPassed": true
+    },
+    {
+      "pin": "7",
+      "net": "SCL0_OUT",
+      "lengthMm": 4.45365120353683,
+      "vertices": 9,
+      "expandedNodes": 4321,
+      "foreignGuardPassed": true
+    }
+  ],
+  "unrouted": [
+    {
+      "pin": "3",
+      "net": "SDA0",
+      "reason": "No clear exact pad escape or clear existing-net target",
+      "escapeCount": 0,
+      "targetCount": 40
+    },
+    {
+      "pin": "4",
+      "net": "GND",
+      "reason": "No clear exact pad escape or clear existing-net target",
+      "escapeCount": 0,
+      "targetCount": 5007
+    },
+    {
+      "pin": "8",
+      "net": "CARRIER_3V3_LIMITED",
+      "reason": "No surface-layer path within bounded grid",
+      "expandedNodes": 52971
+    }
+  ],
+  "carvedGroundPours": [
+    "m_pour_3009"
+  ],
+  "approvedDdrLedgerPassed": true,
+  "addedDrills": 0,
+  "singleSurfaceLayerOnly": true,
+  "refillAllSurfacePours": true,
+  "gridMm": 0.1,
+  "maxExpandedNodesPerPin": 250000,
+  "elapsedSeconds": 109.38963172199874,
+  "promoted": false,
+  "manufacturingHold": true
+}

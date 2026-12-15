@@ -1,0 +1,5 @@
+#!/usr/bin/env python3
+"""Export complete source component/pin intent directly from digest-bound native bytes."""
+import argparse,gzip,hashlib,json
+from pathlib import Path
+p=argparse.ArgumentParser();p.add_argument('native',type=Path);p.add_argument('output',type=Path);a=p.parse_args();raw=gzip.decompress(a.native.read_bytes());r=json.loads(raw);keys={q['subcircuit_connectivity_map_key']:q['name'] for q in r if q['type']=='source_net' and q.get('subcircuit_connectivity_map_key')};intent=dict(profile='VGA_AUX300_3V3_INCOMPLETE',nativeSha256=hashlib.sha256(raw).hexdigest(),components=[dict(ref=q['name'],sourceComponent=q,pins={str(v['pin_number']):dict(name=v['name'],net=keys.get(v.get('subcircuit_connectivity_map_key')),sourcePortId=v['source_port_id']) for v in r if v['type']=='source_port' and v['source_component_id']==q['source_component_id']}) for q in r if q['type']=='source_component'],manufacturingHold=True);a.output.write_text(json.dumps(intent,indent=2)+'\n');print(intent['nativeSha256'])

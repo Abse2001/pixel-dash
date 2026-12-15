@@ -1,0 +1,69 @@
+{
+  "nativeSha256": "21258aa6d688e3ff7ffdee5d74e145453024cdd402a1f0b30ca62bd95356adca",
+  "actualNewRoutes": [
+    {
+      "id": "pcb_trace_adv_carrier_i2c_1",
+      "net": "GPIO_IO",
+      "copperGapMm": 0.0,
+      "foreignDrillGapMm": 0.27999999999932257,
+      "passed": false
+    },
+    {
+      "id": "pcb_trace_adv_carrier_i2c_2",
+      "net": "SCL0",
+      "copperGapMm": 0.0,
+      "foreignDrillGapMm": 0.37999999999932393,
+      "passed": false
+    },
+    {
+      "id": "pcb_trace_adv_carrier_i2c_3",
+      "net": "SDA0",
+      "copperGapMm": 0.18000000000070315,
+      "foreignDrillGapMm": 0.8027743494490102,
+      "passed": true
+    },
+    {
+      "id": "pcb_trace_adv_carrier_i2c_4",
+      "net": "GND",
+      "copperGapMm": 0.2189087296521126,
+      "foreignDrillGapMm": 0.26890872965211504,
+      "passed": true
+    },
+    {
+      "id": "pcb_trace_adv_carrier_i2c_5",
+      "net": "RUN_PG",
+      "copperGapMm": 0.42263520161353924,
+      "foreignDrillGapMm": 1.1340159481375418,
+      "passed": true
+    },
+    {
+      "id": "pcb_trace_adv_carrier_i2c_6",
+      "net": "SDA0_OUT",
+      "copperGapMm": 0.1628159999993528,
+      "foreignDrillGapMm": 0.21281599999935352,
+      "passed": true
+    },
+    {
+      "id": "pcb_trace_adv_carrier_i2c_7",
+      "net": "SCL0_OUT",
+      "copperGapMm": 0.18006943105431386,
+      "foreignDrillGapMm": 0.35177033069878866,
+      "passed": true
+    },
+    {
+      "id": "pcb_trace_adv_carrier_i2c_8",
+      "net": "CARRIER_3V3_LIMITED",
+      "copperGapMm": 0.10087834107672168,
+      "foreignDrillGapMm": 0.2001159999993991,
+      "passed": true
+    }
+  ],
+  "failures": [
+    "pcb_trace_adv_carrier_i2c_1",
+    "pcb_trace_adv_carrier_i2c_2"
+  ],
+  "deliberateForeignContactRejected": true,
+  "passed": false,
+  "fullBoardDrcPassed": false,
+  "manufacturingHold": true
+}
