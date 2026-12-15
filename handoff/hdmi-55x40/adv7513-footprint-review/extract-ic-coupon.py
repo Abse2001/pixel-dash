@@ -1,0 +1,4 @@
+#!/usr/bin/env python3
+import argparse,json,gzip,hashlib
+from pathlib import Path
+p=argparse.ArgumentParser();p.add_argument('native',type=Path);p.add_argument('output',type=Path);a=p.parse_args();b=a.native.read_bytes();b=gzip.decompress(b) if a.native.suffix=='.gz' else b;assert hashlib.sha256(b).hexdigest()=='a88455da85cf89ce6e508559c1e20568b0846301faea03e5669ee7d0079a3f17';c=json.loads(b);sids={q['source_component_id'] for q in c if q['type']=='source_component' and q.get('name') in ['U_HDMI_ADV','U_VIDEO_ISO']};pcs={q['pcb_component_id'] for q in c if q['type']=='pcb_component' and q['source_component_id'] in sids};out=[q for q in c if q['type'] in ['pcb_board','source_group','pcb_group','source_net'] or q.get('source_component_id') in sids or q.get('pcb_component_id') in pcs];a.output.write_text(json.dumps(out,separators=(',',':')))
