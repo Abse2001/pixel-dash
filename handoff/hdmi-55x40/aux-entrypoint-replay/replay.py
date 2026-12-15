@@ -1,0 +1,15 @@
+#!/usr/bin/env python3
+"""Replay the actual export entrypoint's expected DFM rejection, never a release pass."""
+import argparse,pathlib,hashlib,json,gzip,shutil,subprocess,os,time,sys
+p=argparse.ArgumentParser();p.add_argument('repository',type=pathlib.Path);p.add_argument('native_gzip',type=pathlib.Path);p.add_argument('node_modules',type=pathlib.Path);p.add_argument('output',type=pathlib.Path);a=p.parse_args();here=pathlib.Path(__file__).parent;receipt=json.loads((here/'receipt.json').read_bytes());h=lambda b:hashlib.sha256(b).hexdigest();raw=gzip.decompress(a.native_gzip.read_bytes());assert h(raw)==receipt['nativeSha256'],'Wrong candidate';assert not a.output.exists(),'Use fresh output directory';stage=a.output/'source/pipeline/module';stage.mkdir(parents=True);module=a.repository/'source/pipeline/module'
+for n,k in [('export.ts','entrypointSha256'),('export-native.ts','nativeExporterSha256'),('audit-native-dfm.py','dfmCheckerSha256')]:assert h((module/n).read_bytes())==receipt[k],'Changed production implementation: '+n
+for f in module.rglob('*'):
+ rel=f.relative_to(module)
+ if any(x in ['dist','fab','node_modules'] for x in rel.parts):continue
+ if f.is_file():dest=stage/rel;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(f,dest)
+(stage/'node_modules').symlink_to(a.node_modules.resolve(),target_is_directory=True)
+for n,key in [('plan.json','inputPlanSha256'),('routes.json','inputRoutesSha256')]:
+ b=gzip.decompress((here/(n+'.gz')).read_bytes());assert h(b)==receipt[key];(stage/n).write_bytes(b)
+native=a.output/'candidate.circuit.json';native.write_bytes(raw);manifest=a.output/'manifest.json';manifest.write_text(json.dumps(dict(native=str(native.resolve()),nativeSha256=h(raw),plan=str((stage/'plan.json').resolve()),planSha256=receipt['inputPlanSha256'],voltage='3.3',output=str((a.output/'export').resolve())),indent=2)+'\n')
+env=dict(os.environ,NATIVE_EXPORT_MANIFEST=str(manifest.resolve()),PCB_PYTHON=sys.executable,OPENBLAS_NUM_THREADS='1',OMP_NUM_THREADS='1');start=time.monotonic()
+r=subprocess.run([str((a.node_modules/'.bin/bun').resolve()),str((stage/'export.ts').resolve())],cwd=stage,env=env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT);log=r.stdout.decode();(a.output/'actual-entrypoint.log').write_bytes(r.stdout);assert r.returncode==1 and 'Native export: actual DFM' in log,'Unexpected entrypoint result';report,_=json.JSONDecoder().raw_decode(log[log.index('error: {')+7:]);assert report['nativeSha256']==receipt['nativeSha256'] and report['checkerSha256']==receipt['dfmCheckerSha256'] and not report['passed'] and report['findingCount']==655,'Unexpected DFM rejection';assert not list((a.output/'export').glob('*.zip')),'Unexpected fabricated archive';(a.output/'replay-result.json').write_text(json.dumps(dict(expectedRejectionVerified=True,exitCode=r.returncode,elapsedSeconds=time.monotonic()-start,nativeSha256=receipt['nativeSha256'],findingCount=report['findingCount'],artworkGenerated=False,fullBoardCamPassed=False,manufacturingApproval=False),indent=2)+'\n');print('Expected actual-export DFM rejection verified:655 findings; no artwork generated')
