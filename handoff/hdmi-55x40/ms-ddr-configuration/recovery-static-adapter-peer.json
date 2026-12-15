@@ -1,0 +1,57 @@
+{
+  "passedStaticAdapterPeer": true,
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "stockSha256": "da98d729e865eba63b7d137c24b7fdaf2f91dcef81e764c2799ecbf61c4e7772",
+  "adapterSha256": "c47a5af8f8f39e5f529f2acac5cd632ee55a7b18106e0d212f94d29293545a4e",
+  "caseContractSha256": "bf0bd2cef369c0645b14179ee1d92e307804c43ac3f5d7041909d5e90d3be3f9",
+  "compiledConfigurationSha256": "e59fe6658cd4e8df194524920ffb14442ba0584b0938b29f87a9e786f25ace0c",
+  "primaryFactsSha256": "31491bda3ea82965fb6719d4ad7c61d7dd866262c9c113129d14177840c42a6a",
+  "reviewerProducerSha256": "bed371b3b54f1e9538ecb1f4d1d431c049ea19d2e25b2c9a10f977cccb16e5c5",
+  "unchangedFunctionAstCount": 15,
+  "allFunctionAstsIdentical": true,
+  "wholeNumericalPrefixByteIdentical": true,
+  "allThreeGoodPredicateAstsIdentical": true,
+  "clockThresholdPredicateAstIdentical": true,
+  "simulateAndJudgeCallAstsIdentical": true,
+  "independentlyCalculatedAddrRonOhm": [
+    49.104594,
+    49.9,
+    50.701394
+  ],
+  "independentlyCalculatedClockRonOhm": [
+    43.21204272,
+    43.912,
+    44.61722672
+  ],
+  "wholeBallMinusAssumedHalfPfMatchesCdie": {
+    "ACTUAL_ADDR_CD": [
+      1.9,
+      4.1
+    ],
+    "ACTUAL_CLOCK_CD": [
+      1.9,
+      3.5
+    ],
+    "ACTUAL_WRITE_CD": [
+      2.3,
+      3.7
+    ]
+  },
+  "allRequestedSettingConjunctionRequired": true,
+  "DQSanalogWaveformCoverage": false,
+  "numericSlowSlewGuaranteeEstablished": false,
+  "readCpuInputCapPrimaryBoundEstablished": false,
+  "dynamicOdtTransitionsModeled": false,
+  "solverExecutedByReviewer": false,
+  "hardwareQualificationPassed": false,
+  "manufacturingApproval": false,
+  "remainingScope": [
+    "Selected stock transient victims only; RESET excluded; fifty wire matches do not mean fifty transient victims",
+    "DQS is a flight-time reference; no strobe waveform cases here",
+    "Package .5pF/1.5nH partition and CPU input capacitance assumed",
+    "TC25 low-frequency capacitance limits not hot fast-edge PVT; delta-C correlations not modeled jointly",
+    "Numeric source ramps inherited, not Slow-selector guarantees",
+    "Static60/120ohm cases do not model ODT transitions/turnaround",
+    "Process completion is separate from nonempty complete per-case/RESULT agreement and analytical pass"
+  ]
+}

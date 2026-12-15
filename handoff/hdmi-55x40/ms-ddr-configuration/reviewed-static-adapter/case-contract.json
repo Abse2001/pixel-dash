@@ -1,0 +1,54 @@
+{
+  "scope": "Actual compiled MS boot nominal settings plus explicitly conditional resistor/capacitance static sensitivities. No firmware/native change or hardware qualification.",
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "addrWriteRonOhm": [
+    49.104594,
+    49.9,
+    50.701394
+  ],
+  "clockRonOhm": [
+    43.21204272,
+    43.912,
+    44.61722672
+  ],
+  "readDramRonOhm": [
+    40.0
+  ],
+  "staticWriteRttOhm": [
+    120.0,
+    60.0
+  ],
+  "addrCdiePf": [
+    1.9,
+    4.1
+  ],
+  "clockCdiePf": [
+    1.9,
+    3.5
+  ],
+  "writeCdiePf": [
+    2.3,
+    3.7
+  ],
+  "readCpuCdiePf": [
+    2.5
+  ],
+  "stockSourceRampsPs": {
+    "addr": 250,
+    "clock": 200,
+    "data": 150
+  },
+  "bitCounts": {
+    "addr": 100,
+    "clock": 80,
+    "data": 120
+  },
+  "patterns": "Unmodified stockselection and PRBS/aggressorpatterns; allstockvictims",
+  "packagePartition": "Existing0.5pF receiverPCBnode plus1.5nH beforeCdie; primarywholeballcap minus0.5 is a declaredapproximation, not deembedding",
+  "DQSanalogWaveformCoverage": false,
+  "DQSscope": "Stock onlyusesDQSrouteflight as DQtimingreference. CK43.912Ohm waveform cases do not implyDQSanalogcoverage.",
+  "dynamicODTtransitionModeled": false,
+  "temperatureScope": "Ronendpoints deriveinitial1%+100ppm/60K resistorfactor only; notIOcalibration/PVT-guaranteedRon",
+  "readCpuCapPrimaryBoundEstablished": false,
+  "numericSlowSlewGuaranteeEstablished": false
+}

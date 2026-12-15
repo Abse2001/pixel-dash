@@ -4,6 +4,8 @@
 
 The [five-part,274-pin placement atlas and reference-angle proposal](ms-final-assembly-review/README.md) makes MS/TPS native-versus-primary offsets explicit without changing any CPL angle. Header manufacturer/library zero angles remain unverified. [Assembly/process and bench actions](ms-final-assembly-review/README.md#actionable-assembly-and-bench-handoff) preserve stencil/VIP, incoming inspection and actual timing holds.
 
+The [final DDR stock replay](ms7210-minimal-clearance/DDR-REPLAY-SCOPE.md) passes on the exact modeled wires. The [actual boot-configuration decode and adapter peer](ms-ddr-configuration/RECOVERY-PEER-REVIEW.md) bind separate49.9Ω/43.912Ω, TwinDie-capacitance andODT cases without changing numerical math or thresholds. Actual-case results remain separately validated; no hardware calibration is claimed.
+
 **ADV redesign parked.** ADV69 and rejected70–72 are retained as separate incomplete archives and are not the active board or replacements for the routed original. Their unplaced-source/open-net counts must not be attributed to957. No new receiver/regulator architecture is adopted.
 
 ## Parked alternative reviews and candidate repair
