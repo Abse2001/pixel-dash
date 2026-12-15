@@ -1,7 +1,7 @@
 {
   "name": "ADV1V8_QUIET_STAR_1V820",
   "fragmentSha256": "6c708b3866fe7da4524582c32de3c8d48010d49449ed1e80eb0de2a1fe8e5d87",
-  "scriptSha256": "2267b227cd5598113ffb40e0fc637f0288a2cde6402224fdd3b9dfc98fca213e",
+  "scriptSha256": "8c0c875f22c7dec7beb60a79400831d377ae75d82efd4de82216e09ab79be0a4",
   "ldo": "LT3045IDD#TRPBF",
   "inputBead": "MPZ1608S221ATA00",
   "rset": "TNPU060318K2HWEA00",
@@ -31,7 +31,9 @@
   "inputRangeIsInterfaceRequirementNotTLV62569FullTempGuarantee": true,
   "inputBeadHotDcrRequiredMaximumOhm": 1.0,
   "inputCurrentEngineeringMaximumA": 0.375,
-  "ldoMinimumHeadroomAtWorstInterfaceAndOneOhmV": 0.5480877249999999,
+  "dropoutEnvelopeCurrentA": 0.5,
+  "fullTemperatureDropoutEnvelopeV": 0.45,
+  "ldoMinimumHeadroomAtWorstInterfaceAndOneOhmV": 0.4480877249999999,
   "beadCurrentTemperatureEnvelopeRequiresProductTemperatureAtMost110C": true,
   "thermal": {
     "outputCurrentEngineeringA": 0.2715333338785709,
@@ -3160,7 +3162,7 @@
     "maximumCurrentStepA": 0.375,
     "losslessSagPlusDCLossV": 0.6219937181171047,
     "minimumLdoInputV": 2.5130062818828947,
-    "headroomAboveHighOutputAndDropoutV": 0.3010940068828948,
+    "headroomAboveHighOutputAndDropoutV": 0.20109400688289475,
     "actualBeadBiasComplexImpedanceQualified": false
   },
   "negativeControls": {
