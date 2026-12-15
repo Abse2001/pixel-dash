@@ -1,0 +1,199 @@
+{
+  "scope": "Exact-layout static projected pour survey; no vias/pads/trace copper modeled as reference; no continuous collar proof or RF return qualification",
+  "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "maxArcSampleStepMm": 0.1,
+  "collarOffsetsMm": [
+    -0.25,
+    0,
+    0.25
+  ],
+  "method": "Ray casting outer rings excluding inner rings; segment midpoint samples weighted by segment length/count; adjacent stack layers only; boundary points have no clearance guarantee",
+  "samples": 1526,
+  "summary": {
+    "HDMI0_CLK_P/top/inner1": {
+      "samples": 3,
+      "lengthMm": 0.20000000000000284,
+      "noCenterPourSamples": 3,
+      "centerNetLengthMm": {},
+      "collarCommonNetLengthMm": {}
+    },
+    "HDMI0_TX0_N/top/inner1": {
+      "samples": 3,
+      "lengthMm": 0.20000000000000284,
+      "noCenterPourSamples": 3,
+      "centerNetLengthMm": {},
+      "collarCommonNetLengthMm": {}
+    },
+    "HDMI0_TX0_P/top/inner1": {
+      "samples": 1,
+      "lengthMm": 0.07499999999999929,
+      "noCenterPourSamples": 1,
+      "centerNetLengthMm": {},
+      "collarCommonNetLengthMm": {}
+    },
+    "HDMI0_CLK_P/inner3/inner2": {
+      "samples": 161,
+      "lengthMm": 14.971703852725696,
+      "noCenterPourSamples": 9,
+      "centerNetLengthMm": {
+        "VDDS_DDR": 14.242807455185375
+      },
+      "collarCommonNetLengthMm": {
+        "VDDS_DDR": 12.379528728719889
+      }
+    },
+    "HDMI0_CLK_P/inner3/inner4": {
+      "samples": 161,
+      "lengthMm": 14.971703852725696,
+      "noCenterPourSamples": 36,
+      "centerNetLengthMm": {
+        "GND": 11.732545432725274,
+        "PI_LED_NPWR": 0.09043962218104401
+      },
+      "collarCommonNetLengthMm": {
+        "GND": 8.745689879474057
+      }
+    },
+    "HDMI0_CLK_N/inner3/inner2": {
+      "samples": 153,
+      "lengthMm": 14.112248087653478,
+      "noCenterPourSamples": 13,
+      "centerNetLengthMm": {
+        "VDDS_DDR": 13.127647251195755
+      },
+      "collarCommonNetLengthMm": {
+        "VDDS_DDR": 11.04490365329288
+      }
+    },
+    "HDMI0_CLK_N/inner3/inner4": {
+      "samples": 153,
+      "lengthMm": 14.112248087653478,
+      "noCenterPourSamples": 56,
+      "centerNetLengthMm": {
+        "GND": 9.24192957193032
+      },
+      "collarCommonNetLengthMm": {
+        "GND": 8.605600916773328
+      }
+    },
+    "HDMI0_TX0_P/inner3/inner2": {
+      "samples": 178,
+      "lengthMm": 16.189811350664915,
+      "noCenterPourSamples": 8,
+      "centerNetLengthMm": {
+        "VDDS_DDR": 15.520877998490569
+      },
+      "collarCommonNetLengthMm": {
+        "VDDS_DDR": 13.884692257892285
+      }
+    },
+    "HDMI0_TX0_P/inner3/inner4": {
+      "samples": 178,
+      "lengthMm": 16.189811350664915,
+      "noCenterPourSamples": 79,
+      "centerNetLengthMm": {
+        "GND": 9.310689360009416,
+        "PI_LED_NPWR": 0.07274714564847128
+      },
+      "collarCommonNetLengthMm": {
+        "GND": 6.5171951416237865
+      }
+    },
+    "HDMI0_TX0_N/inner3/inner2": {
+      "samples": 175,
+      "lengthMm": 15.936831245764285,
+      "noCenterPourSamples": 9,
+      "centerNetLengthMm": {
+        "VDDS_DDR": 15.222292311630099
+      },
+      "collarCommonNetLengthMm": {
+        "VDDS_DDR": 11.746385521859033
+      }
+    },
+    "HDMI0_TX0_N/inner3/inner4": {
+      "samples": 175,
+      "lengthMm": 15.936831245764285,
+      "noCenterPourSamples": 51,
+      "centerNetLengthMm": {
+        "GND": 11.418279146890345,
+        "PI_LED_NPWR": 0.22071067811865266
+      },
+      "collarCommonNetLengthMm": {
+        "GND": 7.394895901444314
+      }
+    },
+    "HDMI0_TX1_P/inner1/top": {
+      "samples": 169,
+      "lengthMm": 15.903888515867086,
+      "noCenterPourSamples": 169,
+      "centerNetLengthMm": {},
+      "collarCommonNetLengthMm": {}
+    },
+    "HDMI0_TX1_P/inner1/inner2": {
+      "samples": 169,
+      "lengthMm": 15.903888515867086,
+      "noCenterPourSamples": 9,
+      "centerNetLengthMm": {
+        "VDDS_DDR": 15.198491087761463
+      },
+      "collarCommonNetLengthMm": {
+        "VDDS_DDR": 13.98958002315905
+      }
+    },
+    "HDMI0_TX1_N/inner1/top": {
+      "samples": 165,
+      "lengthMm": 15.469052139341649,
+      "noCenterPourSamples": 165,
+      "centerNetLengthMm": {},
+      "collarCommonNetLengthMm": {}
+    },
+    "HDMI0_TX1_N/inner1/inner2": {
+      "samples": 165,
+      "lengthMm": 15.469052139341649,
+      "noCenterPourSamples": 9,
+      "centerNetLengthMm": {
+        "VDDS_DDR": 14.741899039744869
+      },
+      "collarCommonNetLengthMm": {
+        "VDDS_DDR": 12.091438414446365
+      }
+    },
+    "HDMI0_TX2_P/inner1/top": {
+      "samples": 196,
+      "lengthMm": 18.323562399819146,
+      "noCenterPourSamples": 196,
+      "centerNetLengthMm": {},
+      "collarCommonNetLengthMm": {}
+    },
+    "HDMI0_TX2_P/inner1/inner2": {
+      "samples": 196,
+      "lengthMm": 18.323562399819146,
+      "noCenterPourSamples": 12,
+      "centerNetLengthMm": {
+        "VDDS_DDR": 17.37181926793916
+      },
+      "collarCommonNetLengthMm": {
+        "VDDS_DDR": 10.01125496175824
+      }
+    },
+    "HDMI0_TX2_N/inner1/top": {
+      "samples": 322,
+      "lengthMm": 18.0327625586794,
+      "noCenterPourSamples": 322,
+      "centerNetLengthMm": {},
+      "collarCommonNetLengthMm": {}
+    },
+    "HDMI0_TX2_N/inner1/inner2": {
+      "samples": 322,
+      "lengthMm": 18.0327625586794,
+      "noCenterPourSamples": 9,
+      "centerNetLengthMm": {
+        "VDDS_DDR": 17.301245044152193
+      },
+      "collarCommonNetLengthMm": {
+        "VDDS_DDR": 12.30752993045658
+      }
+    }
+  },
+  "complianceEstablished": false
+}
