@@ -1,6 +1,7 @@
 """DC estimate from rendered copper, including both outer layers and through vias.
 Run only after native connectivity passes. This is a DC distribution estimate, not transient or thermal qualification.
 """
+import gzip
 import json,os,math,hashlib
 from pathlib import Path
 import numpy as np
@@ -11,16 +12,30 @@ from shapely.geometry import Point,Polygon,LineString,box
 from shapely.ops import unary_union
 from shapely.affinity import rotate
 R=Path(__file__).resolve().parent
-p=json.loads((R/'plan.json').read_text());cj=json.loads((R/'dist/module.circuit.json').read_text())
+circuit_path = R / 'dist/module.circuit.json'
+if not circuit_path.exists():
+    circuit_path = circuit_path.with_suffix('.json.gz')
+
+def circuit_bytes():
+    if circuit_path.suffix == '.gz':
+        with gzip.open(circuit_path, 'rb') as stream:
+            return stream.read()
+    return circuit_path.read_bytes()
+
+p=json.loads((R/'plan.json').read_text())
+raw_circuit = circuit_bytes()
+cj = json.loads(raw_circuit)
 _native=json.loads((R/'dist/exact-native-connectivity.json').read_text())
 _solver_sha=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
-_circuit_sha=hashlib.sha256((R/'dist/module.circuit.json').read_bytes()).hexdigest()
+_circuit_sha=hashlib.sha256(raw_circuit).hexdigest()
+del raw_circuit
 assert _native.get('pass_') and _native['circuitSha256']==_circuit_sha, 'DC analysis requires a passing exact connectivity check on this circuit'
 for _kind,_sha in _native['inputsSha256'].items():
  assert hashlib.sha256((R/(_kind+'.json')).read_bytes()).hexdigest()==_sha, 'Native check inputs are stale: '+_kind
 
 mode=os.environ.get('GPIO_OPTION','3.3');assert mode in ('3.3','1.8')
-_selector=next(q for q in cj if q['type']=='source_component' and q['name']=='R_GPIO_3V3')
+_selector_name = 'R_GPIO_3V3' if mode == '3.3' else 'R_GPIO_1V8'
+_selector=next(q for q in cj if q['type']=='source_component' and q['name']==_selector_name)
 assert _selector.get('manufacturer_part_number')=='PT0402-R-070RL', 'Rebuild with the specified low-resistance selector before DC acceptance'
 layers=['top','inner1','inner2','inner3','inner4','bottom']
 hdmi = any(q['type']=='source_component' and q['name']=='U_HDMI' for q in cj)
@@ -115,6 +130,13 @@ if hdmi:
 # Split the CPU load by bank while retaining every other GPIO_IO load.
 loads['GPIO_IO'].pop('U1')
 loads['GPIO_IO'].update({'U1@'+bank:amps for bank,amps in [('VDDSHV1',.05),('VDDSHV3',.05),('VDDSHV5',.05),('VDDSHV6',.1)]})
+upper = next((row for row in cj if row['type'] == 'source_component'
+              and row['name'] == 'R_PCLK_TERM_UP'), None)
+if upper is not None:
+    # Bound the pull-up at a grounded receiver and budget a separate 6 mA driver load.
+    io_high = 3.465 if mode == '3.3' else 1.89
+    loads['GPIO_IO']['R_PCLK_TERM_UP.pin2'] = io_high / (upper['resistance'] * .995)
+    loads['GPIO_IO']['U1@VDDSHV6'] += .006
 gpio_total=sum(loads['GPIO_IO'].values())
 loads['VDD_3V3']['V_R_GPIO_3V3_pin1' if mode=='3.3' else 'V_U_GPIO_1V8_pin6']=gpio_total
 if mode=='1.8':loads['GPIO_1V8']['V_R_GPIO_1V8_pin1']=gpio_total
@@ -124,6 +146,9 @@ comp={q['source_component_id']:q['name'] for q in cj if q['type']=='source_compo
 ports={q['source_port_id']:q for q in cj if q['type']=='source_port'}
 pcbports={q['pcb_port_id']:q for q in cj if q['type']=='pcb_port'}
 padnet=dict(p['ballNet'])
+if upper is not None:
+    padnet['R_PCLK_TERM_UP.pin2'] = 'GPIO_IO'
+    padnet['C_PCLK_TERM_BYP.pin1'] = 'GPIO_IO'
 for q in p['parts']:
  for pin,net in q['nets'].items():padnet[q['name']+'.'+pin]=net
 for q in p['pins']:
@@ -131,6 +156,17 @@ for q in p['pins']:
 shapes={};padpoints={}
 def add(ly,net,g):
  if net in loads:shapes.setdefault((ly,net),[]).append(g)
+retained_path = R / 'dist/retained-land-flashes.json'
+retained_digest = None
+if retained_path.exists():
+    retained_bytes = retained_path.read_bytes()
+    retained_digest = hashlib.sha256(retained_bytes).hexdigest()
+    retained = json.loads(retained_bytes)
+    if retained['nativeReplaySha256'] != _circuit_sha:
+        raise ValueError('Retained copper flashes do not match the rendered circuit')
+    for flash in retained['originalFlashCentersAndExactAperture']:
+        for layer in flash['layers']:
+            add(layer, flash['net'], Point(*flash['formerCenterMm']).buffer(flash['diameterMm'] / 2, quad_segs=128))
 for q in cj:
  if q['type']=='pcb_copper_pour':
   b=q['brep_shape'];add(q['layer'],q.get('net_name'),Polygon([(v['x'],v['y']) for v in b['outer_ring']['vertices']], [[(v['x'],v['y']) for v in h['vertices']] for h in b.get('inner_rings',[])]))
@@ -143,19 +179,50 @@ for q in cj:
   if key:padpoints.setdefault(key,[]).append(dict(x=q['x']+cx,y=q['y']+cy,layer=q['layer'],net=net))
   x,y=q['x'],q['y'];g=Point(x,y).buffer(q['radius']) if q['shape']=='circle' else rotate(box(x-q['width']/2,y-q['height']/2,x+q['width']/2,y+q['height']/2),q.get('ccw_rotation',0),origin=(x,y))
   add(q['layer'],net,g)
-for v in p['vias']:
- for ly in layers:add(ly,v['net'],Point(v['x']-cx,v['y']-cy).buffer(v['d']/2))
 domains=json.loads((R/'cm4/io-domains.json').read_text())['supplies']
-# Include every manufactured via, including vias owned by saved signal/power routes.
-# Plan vias alone omit route-owned interlayer connections (notably VIN_5V).
-via_keys={(v['net'],round(v['x'],7),round(v['y'],7)) for v in p['vias']}
-for q in cj:
- if q['type']!='pcb_via':continue
- key=(q['net_name'],round(q['x']+cx,7),round(q['y']+cy,7))
- if key in via_keys:continue
- v=dict(net=key[0],x=q['x']+cx,y=q['y']+cy,d=q['outer_diameter'],hole=q['hole_diameter'],name=q['pcb_via_id'])
- p['vias'].append(v);via_keys.add(key)
- for ly in q['layers']:add(ly,v['net'],Point(q['x'],q['y']).buffer(v['d']/2))
+rendered_by_net = {}
+rendered_vias = []
+pending_keys = {(v['net'], round(v['x'], 7), round(v['y'], 7)) for v in p['vias']} if _diagnostic else set()
+for record in cj:
+    if record['type'] != 'pcb_via':
+        continue
+    via = dict(net=record['net_name'], name=record['pcb_via_id'],
+               x=record['x'] + cx, y=record['y'] + cy,
+               d=record['outer_diameter'], hole=record['hole_diameter'])
+    rendered_by_net.setdefault(via['net'], []).append(via)
+    rendered_vias.append(via)
+    key = via['net'], round(via['x'], 7), round(via['y'], 7)
+    if key not in pending_keys:
+        for layer in record['layers']:
+            add(layer, via['net'], Point(record['x'], record['y']).buffer(via['d'] / 2))
+
+if _diagnostic:
+    # Pending vias intentionally have no rendered counterparts yet.
+    for via in p['vias']:
+        for layer in layers:
+            add(layer, via['net'], Point(via['x'] - cx, via['y'] - cy).buffer(via['d'] / 2))
+    p['vias'].extend(via for via in rendered_vias
+                     if (via['net'], round(via['x'], 7), round(via['y'], 7)) not in pending_keys)
+else:
+    # Use plan vias only to label rendered load and source points.
+    labeled = set()
+    for plan_via in p['vias']:
+        nearby = sorted(
+            (math.hypot(via['x'] - plan_via['x'], via['y'] - plan_via['y']), i, via)
+            for i, via in enumerate(rendered_by_net.get(plan_via['net'], [])))
+        if not nearby:
+            raise ValueError(f"No rendered via on the net of {plan_via['name']}")
+        distance, index, via = nearby[0]
+        identity = plan_via['net'], index
+        if (distance > .06 or identity in labeled
+                or (len(nearby) > 1 and nearby[1][0] - distance <= .05)):
+            raise ValueError(f"Cannot uniquely bind planned via {plan_via['name']} to rendered copper")
+        labeled.add(identity)
+        via['name'] = plan_via['name']
+        if 'ball' in plan_via:
+            via['ball'] = plan_via['ball']
+    p['vias'] = rendered_vias
+    print(f"Mapped {len(labeled)} plan labels to {len(rendered_vias)} unique rendered vias", flush=True)
 res={};fails=[]
 def points_for(tag,net):
  if tag.startswith('U1@'):
@@ -292,13 +359,18 @@ out=R/'dist'/('rail-drop-'+mode+'v-carrier-'+carrier_load+'v'+suffix+'.json')
 if _diagnostic:
  out=R/'dist/diagnostics'/(_progress_sha[:12]+'-pitch-'+str(P)+'-'+out.name);out.parent.mkdir(exist_ok=True)
  assert hashlib.sha256(_progress_path.read_bytes()).hexdigest()==_progress_sha, 'Pending geometry changed during diagnostic'
-assert hashlib.sha256((R/'dist/module.circuit.json').read_bytes()).hexdigest()==_circuit_sha, 'Circuit changed during DC analysis'
+assert hashlib.sha256(circuit_bytes()).hexdigest()==_circuit_sha, 'Circuit changed during DC analysis'
 for _kind,_sha in _native['inputsSha256'].items():
  assert hashlib.sha256((R/(_kind+'.json')).read_bytes()).hexdigest()==_sha, 'Inputs changed during DC analysis'
 assumptions=f'{TEMP} C copper, nominal {inner_copper_um:g} um inner/35 um outer, 18 um via plating; DC only; 1.25 A PMIC input stress; 600 mA on one carrier output; approximate layer depths. Regulator feedback references included. Main LDO corners conservatively combine 2% accuracy, 1% line, 1% load; GPIO LDO uses 2%. Excludes connector contact resistance and transient ripple.'
 if 'HDMI_1V2' in loads:
  assumptions+=' HDMI uses the JLC06101H-3313 copper stackup and includes MS7210 table 9.2 1080p60 maximum domain currents apportioned across the corresponding pins, both DDC and host I2C pull-ups low, and a 1 mA TLV755P ground-current allowance. HDMI 1.2 V regulator accuracy and load regulation use a combined 2% DC estimate.'
-out.write_text(json.dumps({'mode':mode,'carrierLoadRail':carrier_load,'scope':scope or 'all','pitchMm':P,'copperTemperatureC':TEMP,'selectorMpn':'PT0402-R-070RL','selectorMaxResistanceOhm':.011,'solverSha256':_solver_sha,'circuitSha256':_circuit_sha,'planSha256':_native['inputsSha256']['plan'],'assumptions':assumptions,'rails':res,'dcFailures':fails},indent=2)+'\n')
+report = {'mode':mode,'carrierLoadRail':carrier_load,'scope':scope or 'all','pitchMm':P,'copperTemperatureC':TEMP,'selectorMpn':'PT0402-R-070RL','selectorMaxResistanceOhm':.011,'solverSha256':_solver_sha,'circuitSha256':_circuit_sha,'planSha256':_native['inputsSha256']['plan'],'assumptions':assumptions,'rails':res,'dcFailures':fails}
+if retained_digest is not None:
+    if hashlib.sha256(retained_path.read_bytes()).hexdigest() != retained_digest:
+        raise ValueError('Retained copper changed during DC analysis')
+    report['retainedLandFlashesSha256'] = retained_digest
+out.write_text(json.dumps(report,indent=2)+'\n')
 print('DC failures:',fails,flush=True)
 if _diagnostic:
  _report=json.loads(out.read_text());_report.update(diagnosticOnly=True,pendingProgressSha256=_progress_sha)

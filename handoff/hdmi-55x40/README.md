@@ -2,7 +2,20 @@
 
 Start with the [main handoff](../../HANDOFF-HDMI-55x40.md). This folder captures experimental geometry and verification evidence. Fabrication and assembly release remain on hold.
 
-| Area | Current result and remaining work |
+## Latest local engineering layout
+
+The combined 55 × 40 mm artwork passes the native and writer-rounded clearance checks, retains all 206 functional connections and passes the independent Gerber audit at both fitted voltages. Physical pixel-clock and full-path TMDS qualification remain open. The [engineering delta](layout-zero-clearance.engineering-delta.json.gz) recreates the exact candidate from the archived 118-site layout without running the router.
+
+```sh
+python3 compact-circuit-delta.py apply layout-118.circuit.json.gz \
+  layout-zero-clearance.engineering-delta.json.gz layout-zero-clearance.circuit.json.gz
+```
+
+The replay verifies the SHA-256 of the uncompressed input and result. The candidate native SHA-256 is `957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8`. The compressed delta SHA-256 is `905ce8281af90c8b2f510eda5e6ef28961120197d4a6c3c56dcbfb783fbb0825`. The [engineering verification record](zero-clearance-engineering-checks.json) binds the corrected artwork, both fabrication checks, the fitted DC cases and the local tscircuit CLI build to this layout.
+
+## Archived 118-site checkpoint
+
+| Area | Archived result and remaining work |
 | --- | --- |
 | Connectivity | All 206 nets connected, zero shorts. The connectivity report uses a geometry view with retained lands represented for electrical connectivity. The native snapshot and retained-land ledger control the exact artwork. |
 | JLCPCB | 118 offending drill sites remain. The six-layer JLC06101H-3313 stock baseline uses 0.150 mm drills, 0.250 mm via lands and 0.200 mm drill-to-foreign-copper clearance. Nominal track spacing is 0.090 mm, with 0.100 mm pad-to-track, 0.150 mm unlike-pad, and 0.200 mm edge rules as documented in the handoff. Exact Gerber/Excellon audit, connector paste aperture and assembly review remain open. The published filled-and-capped via-in-pad process starts at 0.150 mm. |

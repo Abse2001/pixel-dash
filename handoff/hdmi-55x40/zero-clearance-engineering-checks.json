@@ -1,0 +1,469 @@
+{
+  "boardNativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "engineeringDeltaSha256": "905ce8281af90c8b2f510eda5e6ef28961120197d4a6c3c56dcbfb783fbb0825",
+  "outlineMm": [
+    55,
+    40
+  ],
+  "originalMechanicalRecordsUnchanged": 631,
+  "routedNets": 206,
+  "disconnectedNets": {},
+  "shorts": [],
+  "drillSitesNative": 0,
+  "drillSitesWriter": 0,
+  "nativeSpacingViolations": 0,
+  "dcModelCellsChangedByCamPrecisionFix": 0,
+  "fittedVariants": {
+    "1.8": {
+      "nativeAssemblySha256": "850e9f8cc33b0cdf3b561b5e075b5fe397d9cb824be2870e47b9d67b235aee33",
+      "recipeOhm": {
+        "R_LCD_PCLK_SRC": 51,
+        "R_PCLK_TERM_UP": 412,
+        "R_PCLK_TERM_DN": 487
+      },
+      "connectorPaste": {
+        "pads": {
+          "J1": 100,
+          "J2": 100
+        },
+        "apertureMm": [
+          0.224,
+          0.59
+        ],
+        "landMm": [
+          0.25,
+          0.66
+        ],
+        "areaRatio": 0.8009696969696969
+      },
+      "modeledCarrierLoadVoltages": [
+        "3.3",
+        "1.8"
+      ],
+      "priorExactDcReportSha256": "6bbf82d2a7daba92032b65d79106071319dc53912366f788936af9acce5ff2da",
+      "artworkAuditSha256": "3e4742e159712e4148aa8242cc3099b96df1a5109275e2114353004e33de971d",
+      "minimumPlatedDrillMm": 0.15,
+      "allIndependentArtworkChecksPassed": true
+    },
+    "3.3": {
+      "nativeAssemblySha256": "5f0dbdccd268ae7019fff969cc395c500adc8f9d9bc7bdc8e57471a0b83cc53e",
+      "recipeOhm": {
+        "R_LCD_PCLK_SRC": 52.3,
+        "R_PCLK_TERM_UP": 750,
+        "R_PCLK_TERM_DN": 511
+      },
+      "connectorPaste": {
+        "pads": {
+          "J1": 100,
+          "J2": 100
+        },
+        "apertureMm": [
+          0.224,
+          0.59
+        ],
+        "landMm": [
+          0.25,
+          0.66
+        ],
+        "areaRatio": 0.8009696969696969
+      },
+      "modeledCarrierLoadVoltages": [
+        "3.3",
+        "1.8"
+      ],
+      "priorExactDcReportSha256": "fc4c56a38871b1e94f536ab230a79cc9fc3e9dcc9a7e2fc4eb9036a06086c236",
+      "artworkAuditSha256": "034b7ddd55db2b0faa13d2607c28a6052c4b90c26e563119eed71fdeeacd94e7",
+      "minimumPlatedDrillMm": 0.15,
+      "allIndependentArtworkChecksPassed": true
+    }
+  },
+  "ddr": {
+    "stockSolverPassed": true,
+    "addedReferenceApertureBoundsMv": {
+      "DDR_A10": {
+        "reflectionMv": 0.12314328848087208,
+        "couplingMv": 0.1255219319713602
+      }
+    }
+  },
+  "releaseQualification": {
+    "fittedPclkElectricalPassed": false,
+    "fullPathTmdsPassed": false,
+    "receiverDataAvailable": false,
+    "localPrebuiltBuild": {
+      "passed": true,
+      "cliVersion": "0.1.2502",
+      "retainedRecords": 13252,
+      "reviewedCourtyardWarnings": 135,
+      "artifactSha256": "a7eb0a923775839e406ad227a883e5b19a9b496a5c11f0b9ff43a7e03dc7abc1",
+      "receiptSha256": "17f31fa57a04963454424895d05a792da159e06620a5e0672aaac5bd9543cdbc"
+    },
+    "tmdsIdealizedSectionScreen": {
+      "continuousReferenceOhm": {
+        "CLK": 99.9262,
+        "TX0": 99.9262,
+        "TX1": 80.8151,
+        "TX2": 80.8151
+      },
+      "reportSha256": "1ae5aceeee43e58b350bd7de724599953f3142d4fc09e8a7289570514ed1f787",
+      "projectedReferencePourSampling": {
+        "reportSha256": "24337cd2f41418ae3817140329d72fc77bab4c582c6aae5d30f77338251a24fe",
+        "TX1": {
+          "samples": 268,
+          "topMidpoint": 0,
+          "fullInner2VddsDdr": 234
+        },
+        "TX2": {
+          "samples": 287,
+          "topMidpoint": 0,
+          "fullInner2VddsDdr": 251
+        }
+      },
+      "openTopContinuousInner2Model": {
+        "reportSha256": "d80a56f9024efdd59a3d008cb941e536c6ee9fb9b57a08d045729e9336ad6870",
+        "existingWidthMm": 0.135,
+        "existingZdiffOhm": [
+          100.84855624434796,
+          100.58328591624559
+        ],
+        "trialWidthMm": 0.1,
+        "trialZdiffOhm": [
+          119.08247095544017,
+          118.7874703733131
+        ],
+        "trialSelected": false,
+        "trialNativeStaticPassed": true,
+        "trialNativeStaticReportSha256": "b174b1270233d035cdc1d7090e84c6121281a4a86ec8cc244e928c1b1644d2f2"
+      },
+      "exactDiagnosticCaptures": {
+        "TX1": {
+          "reportSha256": "c30c6b440f7a5e24a1bb0aa3ecbd8ad302ad8d505fd0492696ec15417fbb5f31",
+          "payloadSha256": "e96c82d95d7308ae212c7d3efdd0e25bb7877c240356362d0db9f38ba286f524",
+          "matchedPortElectrodes": 4,
+          "viaLandsCrossingCrop": 8,
+          "meshAndPortCalibrationVerified": false
+        },
+        "TX2": {
+          "reportSha256": "ba9250366a1eed709597527406ee1fbe679263ad930321b80d18ec23f5644da0",
+          "payloadSha256": "ca8fe67b46b4a765abe487d41642ff79b5613acda2267abcebd2540e4f071a6b",
+          "matchedPortElectrodes": 4,
+          "viaLandsCrossingCrop": 2,
+          "meshAndPortCalibrationVerified": false
+        },
+        "CLK": {
+          "reportSha256": "a706c8695ab50017add6b2848d76ca1324ca45e5002b87304ccbadcc82adaa22",
+          "payloadSha256": "70dc631c7501433438233eeb9f7fae0b526a9a57ab1404517e91d0c4d64a4dcd",
+          "matchedPortElectrodes": 4,
+          "viaLandsCrossingCrop": 10,
+          "meshAndPortCalibrationVerified": false
+        }
+      },
+      "outwardCropPlan": {
+        "reportSha256": "e04f3aa6f66bd76f57ed70f7ce26cb5d27b5a816e332a5a32eb68b27a6ec525c",
+        "laneBoundsMm": {
+          "TX1": [
+            -23.57,
+            -20.0,
+            -5.18,
+            -11.104
+          ],
+          "TX2": [
+            -22.674999999999997,
+            -20.0,
+            -4.554,
+            -14.3999
+          ],
+          "CLK": [
+            -23.57,
+            -20.0,
+            -7.679,
+            -8.955
+          ]
+        },
+        "meshVerified": false,
+        "exactReextractions": {
+          "TX1": {
+            "reportSha256": "d5a51be5fefbd5566ba3594b76acb5b4aa55bdbc2fd392149668a917d8f3c1ef",
+            "payloadSha256": "55a5a940ddbb7ac5df0524c87600c0d9ccd4673e29f43747a62aaccaf8b96fb8",
+            "wholeBarrels": 113,
+            "minimumLandEdgeMarginMm": 0.020000000000003126
+          },
+          "TX2": {
+            "reportSha256": "1749355f405ec2d1d4db313ad2b7ff04bd9dc32f3a47622453272fb663382daa",
+            "payloadSha256": "dc9bb82798e46ec38350cd0cfcc7eb609b1d6ea834dbd6d62787ef391b32646c",
+            "wholeBarrels": 75,
+            "minimumLandEdgeMarginMm": 0.020999999999995467
+          },
+          "CLK": {
+            "reportSha256": "3019c15cbb9668d19417d70b1c6470c0d904ae477a656a72c69651782a045680",
+            "payloadSha256": "a5d958437c7b8a5dee19e4121272f77f58a11c88dc0d6b39fa667dc6cd53ec03",
+            "wholeBarrels": 112,
+            "minimumLandEdgeMarginMm": 0.019999999999999574
+          }
+        },
+        "prospectiveCompactMesh": {
+          "TX1": {
+            "reportSha256": "2cd241dadc407185ca80f86bdc273ca8ebc6dab5abd52ef4acd237ec9cf3d328",
+            "inclusiveCells": 3976448,
+            "barrelsWithFourOrMoreProjectedSamples": 113,
+            "geometricContactPreflightSha256": "7d7b068b4ed5ee2ab851abaff756c4fad92f291c6b159bd3efee2749b0296958",
+            "signalElectrodesCovered": 4,
+            "unsampledModeledLandOverlaps": 0,
+            "currentPlaneGeometricPreflightSha256": "a17a2dd736ec4a01999f53a3bc6a25bc8a7100e5f705c9bae50a89f17717a58d",
+            "minimumCurrentPlaneSurfaceCopperClearanceMm": 0.041999999999999815
+          },
+          "TX2": {
+            "reportSha256": "1c11f11c269df1896f9861a8f3bf874a6cff24f4c26ee266ecb78a48f3e7ee2a",
+            "inclusiveCells": 2403744,
+            "barrelsWithFourOrMoreProjectedSamples": 75,
+            "geometricContactPreflightSha256": "3912ec2ea0c0e8a8687ad8ad1bbb69d2cf61551e17d36e871c585f2295890309",
+            "signalElectrodesCovered": 4,
+            "unsampledModeledLandOverlaps": 0,
+            "currentPlaneGeometricPreflightSha256": "7e1ccf1209a4b286f2b68eebedf03705feab32e87d2bb8631de463bd9c4667ce",
+            "minimumCurrentPlaneSurfaceCopperClearanceMm": 0.04200000000000249
+          },
+          "CLK": {
+            "reportSha256": "fafaacf8d820d9a9c29044c9196e8e8351feaa7ea0ca18d36cedbac0d1882930",
+            "inclusiveCells": 4331712,
+            "barrelsWithFourOrMoreProjectedSamples": 112,
+            "geometricContactPreflightSha256": "9ab13933daec71022ce880a3c6c43a2bd670096a16a3394fc89543913d0ce13f",
+            "signalElectrodesCovered": 4,
+            "unsampledModeledLandOverlaps": 0
+          }
+        }
+      },
+      "nativePreprocessing": {
+        "TX2": {
+          "reportSha256": "42045058b443e8699e37e98dcf2996c32795ad136614aafbc2eade2bf88964db",
+          "dimensionsInclusive": [
+            292,
+            147,
+            56
+          ],
+          "dtSeconds": 2.36509e-14,
+          "marchingSteps": 0,
+          "portCoefficientsVerified": false,
+          "nominalDistributedOperatorReadback": {
+            "MS7210": {
+              "reportSha256": "7b3439f0a8a8c7f438afb968dfb9b92427c408070806a9e6c93b39ad1763061a",
+              "sampledEdgesOverOneMillisiemens": 45,
+              "minimumEdgeOhm": 21.48107951639237
+            },
+            "J2": {
+              "reportSha256": "79bd87ecf8f7522715350730a38b3afe966761a3e078e943ffdfbbd990af3942",
+              "sampledEdgesOverOneMillisiemens": 45,
+              "minimumEdgeOhm": 78.87118315999273
+            }
+          },
+          "discreteLocalPortReadback": {
+            "MS7210": {
+              "reportSha256": "8ae13845d23038000756fe4130a37b12a1bdbbd67c7f96fa8dd74e295b7be3e9",
+              "localNativeResistanceOhm": 99.9999965310654
+            },
+            "J2": {
+              "reportSha256": "cc82165e8aafc59b7be92e70cb8d10567f523201b4827fe29e2222f392753fd9",
+              "localNativeResistanceOhm": 100.00000352615115
+            }
+          },
+          "correctedLocalFixtureContacts": {
+            "MS7210": {
+              "reportSha256": "0b4b16ac962444fc0c8adc52ed4f395ecf0fa8b61bd736001ad0ddd93c903a52",
+              "localNativeResistanceOhm": 99.9999965310654,
+              "adjacentPecEdgesVerified": true,
+              "fullTabContactReportSha256": "21a4306370cda28368cc756b0b9d392ae432473e7e49991d4caa0e8c212084cc",
+              "verifiedTabEdges": 11
+            },
+            "J2": {
+              "reportSha256": "ef742feab424f563955fd78f4131a5b75f4bc4166f17330a2fad06322aa84377",
+              "localNativeResistanceOhm": 100.00000352615115,
+              "adjacentPecEdgesVerified": true,
+              "fullTabContactReportSha256": "8e2012448f60b86eed23f898e93bf6b1163ef1f64d245f1a18164c86758288bc",
+              "verifiedTabEdges": 6
+            }
+          }
+        },
+        "TX0": {
+          "reportSha256": "35776951849cdf11728445aae325da9fc470c84086aaff14e729265c33ec5fa6",
+          "dimensionsInclusive": [
+            272,
+            235,
+            56
+          ],
+          "dtSeconds": 1.34536e-14,
+          "marchingSteps": 0,
+          "portCoefficientsVerified": false,
+          "discreteLocalPortReadback": {
+            "MS7210": {
+              "localNativeResistanceOhm": 99.99999793843097,
+              "reportSha256": "bd63ebeedf3880a8ceb93d87f7e0c38fa9f10a956aae50ea9334cc7d6e913631"
+            },
+            "J2": {
+              "localNativeResistanceOhm": 100.00000040365352,
+              "reportSha256": "860a2aa96ebe9748cef6c9c3a340324ea8b3b9f981c78145bbb1550a34bc409c"
+            }
+          }
+        },
+        "TX1": {
+          "reportSha256": "a4e5b3dee40bfe93a6e989e33ca73d3ef0290197cef200638e5877f23df5dd12",
+          "dimensionsInclusive": [
+            317,
+            224,
+            56
+          ],
+          "dtSeconds": 2.29849e-14,
+          "marchingSteps": 0,
+          "portCoefficientsVerified": false
+        },
+        "CLK": {
+          "reportSha256": "12098d0d2b8e5594202d7bdd80db4ad7f9e8932c0000687a8c314e39ded4a313",
+          "dimensionsInclusive": [
+            293,
+            264,
+            56
+          ],
+          "dtSeconds": 2.24116e-14,
+          "marchingSteps": 0,
+          "portCoefficientsVerified": false
+        }
+      },
+      "localDiscretePortCalibration": {
+        "TX1": {
+          "MS7210": {
+            "localNativeResistanceOhm": 100.0000004809773,
+            "reportSha256": "9d3f656405cf367dcb0171180b5d0af5806f4e4c7dc46cdea091b689ba92835c"
+          },
+          "J2": {
+            "localNativeResistanceOhm": 100.00000482778864,
+            "reportSha256": "f16f9008b8f6d8d6d5e1944142047facef51bc40da5eb7f122c5725014061982"
+          }
+        },
+        "CLK": {
+          "MS7210": {
+            "localNativeResistanceOhm": 99.99999784635425,
+            "reportSha256": "d5979b1c6bb950a6ce5eb076f1371d861d7d503dae037b3f2c30c73a44764bd0"
+          },
+          "J2": {
+            "localNativeResistanceOhm": 100.00000259380491,
+            "reportSha256": "a381113f6fd69eb4b0a07a979ea627991f77d3d74378a3e1ee542980e0b613be"
+          }
+        }
+      },
+      "contactVerifiedFixtureReadback": {
+        "TX0": {
+          "J2": {
+            "reportSha256": "924c86b1504db403e3bc5780f36815dc26d5ba08aba0b2ed0c40c85734168549",
+            "localNativeResistanceOhm": 100.00000040365352,
+            "adjacentPecEdgesVerified": true
+          }
+        },
+        "TX1": {
+          "MS7210": {
+            "reportSha256": "3064b9d05f998bb467717b7fde534c25021cf8390b460b4df87a76d4ba06a41d",
+            "localNativeResistanceOhm": 100.0000004809773,
+            "adjacentPecEdgesVerified": true
+          },
+          "J2": {
+            "reportSha256": "15ae8e249404c56845daa43c8957c8618f37164eb82ecf7f6b5306019d4bef94",
+            "localNativeResistanceOhm": 100.00000482778864,
+            "adjacentPecEdgesVerified": true
+          }
+        },
+        "CLK": {
+          "MS7210": {
+            "reportSha256": "5d8ee299a490e4ade4e34fe2b56ac3323086440b03ba5a248614bfb8ca7e5be5",
+            "localNativeResistanceOhm": 99.99999784635425,
+            "adjacentPecEdgesVerified": true
+          }
+        }
+      },
+      "allFixtureTabEdgesReadback": {
+        "CLK": {
+          "MS7210": {
+            "reportSha256": "8fd5634206d2ef36cc1e7a27f7feb36004cac14e253631bd3f073d4637c9c5f4",
+            "localNativeResistanceOhm": 99.99999784635425,
+            "allFixtureTabEdgesVerified": 15
+          },
+          "J2": {
+            "reportSha256": "312c495ce6e5a536fde623c53be0a0358bc0003da323740cd1959acb3f1c8ea8",
+            "localNativeResistanceOhm": 100.00000259380491,
+            "allFixtureTabEdgesVerified": 6
+          }
+        },
+        "TX0": {
+          "MS7210": {
+            "reportSha256": "ecd7d8a6a844dce731f413b386e02aa8ab0236253954a6a5a78c0bb3dc2191da",
+            "localNativeResistanceOhm": 99.99999793843097,
+            "allFixtureTabEdgesVerified": 10
+          },
+          "J2": {
+            "reportSha256": "8c313d601d3c76846e9930c490e7ade438034b1bc586afdfcf0784d2b889b921",
+            "localNativeResistanceOhm": 100.00000040365352,
+            "allFixtureTabEdgesVerified": 8
+          }
+        },
+        "TX1": {
+          "MS7210": {
+            "reportSha256": "42db993933567f4138d36b9eda4e93f8aa69548486f8c4fd63eb1f7c2190cd0d",
+            "localNativeResistanceOhm": 100.0000004809773,
+            "allFixtureTabEdgesVerified": 10
+          },
+          "J2": {
+            "reportSha256": "d94c214348a76e240beed2b85eaba1bab9b2f5ee2387419ca4ce5023d9621279",
+            "localNativeResistanceOhm": 100.00000482778864,
+            "allFixtureTabEdgesVerified": 6
+          }
+        },
+        "TX2": {
+          "MS7210": {
+            "reportSha256": "21a4306370cda28368cc756b0b9d392ae432473e7e49991d4caa0e8c212084cc",
+            "localNativeResistanceOhm": 99.9999965310654,
+            "allFixtureTabEdgesVerified": 11
+          },
+          "J2": {
+            "reportSha256": "8e2012448f60b86eed23f898e93bf6b1163ef1f64d245f1a18164c86758288bc",
+            "localNativeResistanceOhm": 100.00000352615115,
+            "allFixtureTabEdgesVerified": 6
+          }
+        }
+      },
+      "tx2BoundaryControl": {
+        "reportSha256": "27e5d98cad8c78e49c3c1257b3e8b6f35edbed07b65efd8da1512027f0979ac0",
+        "inPlaneAirMarginBeforePmlMm": 0.4230769230769269,
+        "expandedMarginBeforePmlMm": 1.2692307692307736,
+        "baseInclusiveCells": 2403744,
+        "expandedInclusiveCells": 3751488,
+        "deckValidationReportSha256": "4c36c60b92123ca95ef6fbd7a1121496f499a963990023c871fc55c881dcc76c",
+        "baseDeckSha256": "169a0c828228ca37d22293fa47ad0a296750df4e5747cc71ac3ab080bd9c74dd",
+        "controlDeckSha256": "ab9f5e80dd5470b26734be54225635c9d323b1115f132692a0068438b40b0608",
+        "runStatus": "active, terminal and convergence evidence pending"
+      }
+    },
+    "regulatorThermalScreen1V8": {
+      "estimatedJunctionC": 129.14021170713863,
+      "ambientC": 85,
+      "limitC": 125,
+      "mountedBoardVerified": false,
+      "reportSha256": "96cbb6d9e11be20d2cba0dc577b2d85d1cc6529106e954764474c0f7a5cf4a56",
+      "unadoptedTrial": {
+        "part": "TPS7A2618DRVR",
+        "checksPassed": [
+          "native drill and spacing",
+          "206-net connectivity",
+          "VDD_3V3, GPIO_1V8 and GPIO_IO DC under both carrier loads"
+        ],
+        "mountedThermalAndTransientVerified": false,
+        "reportSha256": "14a76c23a3e2496502ab3992038e4bdb590f126efe6fe5577e03720e0a76b0e5"
+      }
+    },
+    "currentLinuxDtsCompile": {
+      "passed": true,
+      "fastSlewLcdDataPins": [
+        9,
+        10,
+        13
+      ],
+      "bspReceiptMatchesCurrentSources": false,
+      "reportSha256": "4d0763e6b1037d68aff6461415a39208bdf21fd1065cadf8ead389798af3bf57"
+    }
+  }
+}
