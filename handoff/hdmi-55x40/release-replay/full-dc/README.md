@@ -1,0 +1,15 @@
+# Restored fitted board: full static power replay
+
+This extends the earlier scoped GPIO checks. The actual repository `check-rail-drop.py` entry point runs with `RAILS` unset, at 85 C copper temperature and 0.025 mm pitch, against each exact fitted assembly and each carrier load setting. These are static distribution and configured voltage-bound checks. They do not qualify regulator temperature, transients, inrush, receiver operation, physical boot or manufacturing release.
+
+The staged plans restore all 263 planned via labels on every modeled load/source/feedback power rail. Only 540 signal/ground labels unused by the DC suite are excluded. All 1,027 native via geometries/barrels and all native copper remain present. Every retained label passes the unchanged unique native-coordinate binding guards; `full-via-binding.json.gz` records every mapping and excluded label. No ambiguous label or load was suppressed. Plan-only labels carry no substitute copper.
+
+Native rendered connectivity was rerun after restoring the plan input hashes, and both fitted assemblies remain at 206 nets, zero disconnected nets and zero short contacts. The compressed `full-*-sourcebound-plan.json.gz` files are the actual solver input plans. They are staged electrical label maps, not an independent authoritative CAD or assembly drawing.
+
+Use the parent directory's `run-scoped-dc.py /absolute/stage --voltage 1.8 --carrier 3.3 --all-rails` (or the other voltage/carrier combinations). Stage the exact fitted circuit at `dist/module.circuit.json`, the archived plan as `plan.json`, and the unchanged repository scripts/static inputs identified by dependency hashes. Run `check-rendered-connectivity.py` first to produce the matching native receipt. The supervisor keeps one solver thread, limits address space to 8 GiB, and stops if free disk falls below 3 GiB. Successful runs use about 2.8 GiB peak RSS.
+
+The 1.8 V assembly solves 18 loaded rails. The 3.3 V assembly solves 17 because GPIO_1V8 is unloaded in that population. The full output's `scope` is `all`; each report records per-rail total currents and load-point voltage deltas, assumptions, solver/circuit/plan hashes and `dcFailures`. Individual current allocations are defined by the hashed solver source. Carrier output loading is included here, unlike the earlier three-rail subset.
+
+The fixed model assumptions still need engineering review: CPU/domain load allocation, MS7210 maximum current table, regulator accuracy and dropout bounds, selector resistance, carrier converter efficiency, feedback tolerances and hot copper resistance. A successful DC solve validates that model on the restored rendered geometry; it does not turn these assumptions into measured hardware data. In particular the known 1.8 V thermal screen and narrow 3.3 V static headroom remain material release concerns.
+
+The completed BSP's 102 static checks and exact tested image remain preserved separately. No redundant BSP rebuild or physical media write was performed for this power replay. Manufacturing HOLD remains.

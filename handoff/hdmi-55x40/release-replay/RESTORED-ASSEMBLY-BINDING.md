@@ -34,4 +34,8 @@ The original DC staging attempt stopped before solving on stale signal via label
 
 Both carrier settings were actually run; the selected rail results agree because carrier-feed effects lie outside this scope. The native sourcebound plans archived here are the exact electrical-check inputs. Separate `*-cam-sourcebound-plan.json.gz` files add population metadata only when native `manufacturer_part_number == DNP` and `pcb_component.do_not_place == true` both agree. This covers the inactive GPIO selector and the 1.8 V variant's clamp. `fitted-dnp-binding.json` also flags inherited C_CM4_EN1V8 (`MPN=DNP` but `do_not_place=false`) for population review; that disagreement was left unchanged. The electrical plan and receipt hashes were not rewritten after the DC runs.
 
+## Subsequent full static suite
+
+The earlier limited rail scope has now been extended: all four full static power cases pass the repository solver with `RAILS` unset. See `full-dc/README.md`, `full-dc/full-static-summary.json` and the per-case reports for the actual 18-rail (1.8 V assembly) and 17-rail (3.3 V assembly) results, inputs and resource receipts. All former scoped rail result dictionaries match exactly. Full-suite stages restore 263 power/source/load/feedback via labels and exclude only 540 unused signal/ground labels; all native geometry remains intact. This closes the fresh modeled static suite replay gap, while mounted thermal/transient, receiver and boot gates remain open.
+
 Guaranteed MS7210 receiver limits, actual mounted pin-51 waveform/timing, instrument loading, correlated DVDD, powered/unpowered clamps, thermal measurements, hardware boot and DDR PHY calibration remain unavailable. Manufacturing HOLD remains.
