@@ -1,0 +1,27 @@
+{
+  "scope": "Reviewable software-only candidate before real kernel/image rebuild",
+  "hardwareNativeContextSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+  "sourceFiles": {
+    "software/am3354-cm4/patches/linux/0001-tilcdc-honor-panel-bus-edges.patch": "07f247272341e41fdc4d26de6418d837390c39a91b6577d9b91dca61a3582e34",
+    "software/am3354-cm4/verify-clock-polarity.py": "7f2455286c928206ceb084575787e3e63d53ff15060462d03cb7aa0dbbfa1c91",
+    "software/am3354-cm4/verify.py": "8c2007eea5f99c7e9692c688dafd8c495defa138d6b4b556a3b7bd20e8309dc5"
+  },
+  "dtsUnchangedSha256": "4df728eea3974d10d9b40f024903f0952569b516cc9d137aa814ca531e391fe5",
+  "tiTrm": {
+    "url": "https://www.ti.com/lit/ug/spruh73q/spruh73q.pdf",
+    "sha256": "4c069cba3fe69df2f4873dad424536d27cc49450429d23120dad383f1d832c07",
+    "page": 1979
+  },
+  "msPrimary": {
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/e4439f1d9c6dbcdd582eb2467d0e45cf.pdf?productCode=C2914249",
+    "sha256": "be817ef43ceafac1178a734c21081295fef005a783e99a6f52ef666c146931d2",
+    "timingDiagramPage": 14,
+    "simulatedTimingNumbersNotMeasured": true
+  },
+  "expectedRegisterMaskHex": "0x03400000",
+  "previousIgnoredFlagsMaskHex": "0x02000000",
+  "oldMS103ImagePreserved": true,
+  "hardwareBooted": false,
+  "realKernelBuildCompleted": false,
+  "physicalReceiverQualification": false
+}

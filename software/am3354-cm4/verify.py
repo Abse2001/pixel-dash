@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check compiled boot artifacts and on-image files; never claim a hardware boot."""
 from pathlib import Path
-import argparse,hashlib,json,struct,subprocess,tempfile,zlib
+import argparse,hashlib,json,struct,subprocess,sys,tempfile,zlib
 p=argparse.ArgumentParser(description=__doc__);p.add_argument('--output',type=Path,required=True);a=p.parse_args()
 o=a.output.resolve();images=o/'images';board=Path(__file__).resolve().parent
 checks=[]
@@ -29,6 +29,14 @@ def val(props,key):return props.get(key,b'').rstrip(b'\0').decode()
 try:
  kdir=next((o/'build').glob('linux-6.12.117'));udir=next((o/'build').glob('uboot-2025.01'))
  k=config(kdir/'.config');u=config(udir/'.config')
+ linux_patches=sorted((board/'patches/linux').glob('*.patch'))
+ need(len(linux_patches)==1,'One explicit tilcdc panel-edge propagation patch configured')
+ for patch in linux_patches:
+  result=subprocess.run(['patch','-R','--dry-run','--batch','-p1','-i',str(patch)],cwd=kdir,capture_output=True)
+  need(result.returncode==0,'Compiled Linux source contains exact '+patch.name)
+ clock_run=subprocess.run([sys.executable,str(board/'verify-clock-polarity.py'),'--kernel-source',str(kdir),'--require-object'],capture_output=True,text=True)
+ clock=json.loads(clock_run.stdout) if clock_run.returncode==0 else {}
+ need(clock_run.returncode==0 and clock.get('passed') and clock.get('primaryRegisterVectorsPassed')==8 and clock.get('oldIgnoredFlagsNegativeRejected') and clock.get('compiledDriverObjectSha256'),'Actual compiled tilcdc source resolves pixel/sync bus flags; eight primary vectors and previous-behavior negative')
  for patch in sorted((board/'patches/uboot').glob('*.patch')):
   result=subprocess.run(['patch','-R','--dry-run','--batch','-p1','-i',str(patch)],cwd=udir,capture_output=True)
   need(result.returncode==0,'Compiled U-Boot source contains exact '+patch.name)
@@ -82,6 +90,7 @@ try:
                  for offset,config,mux in entries),
          'LCD pinmux uses fast slew on DATA9/10/13 and slow slew on the remaining RGB565 and timing pins')
    panel=compat(nodes,'panel-dpi');need(len(panel)==1 and panel[0][1].get('label')==b'ms7210-rgb-input\0' and nodes[panel[0][0]+'/panel-timing']['clock-frequency']==struct.pack('>I',74250000),'MS7210 RGB input described at 1280x720p60')
+   need(len(panel)==1 and nodes[panel[0][0]+'/panel-timing'].get('pixelclk-active')==struct.pack('>I',0),'MS7210 panel requests falling data drive/rising sample; sync edge inherits pixel edge')
    buses=compat(nodes,'i2c-gpio')
    need(len(buses)==1,'One HDMI GPIO I2C bus present')
    if len(buses)==1:
