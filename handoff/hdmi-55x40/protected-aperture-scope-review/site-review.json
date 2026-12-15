@@ -1,0 +1,253 @@
+{
+  "scope": "Read-only protected-region/antipad scope audit; never writes a candidate or weakens guards.",
+  "nativeSha256": "fac367c5948ec0fc3dfefa2310c153261a3b96e4be2f9d9b7338611596c704df",
+  "boundPlanSha256": "1d9a19d0be18fc578ef3361c32e00660f42447bf3f5e892178c6da676ade1eef",
+  "checkerSha256": "f85e041d11f51bb73ef522e29304e21240feb19da700f5601c0687a4c3d16e00",
+  "inputsSha256": {
+    "HANDOFF-HDMI-55x40.md": "4aeb3c8cf6ac1cad4cfad44c0272e819b954510e78569734d0619585139591b5",
+    "source/pipeline/module/ddr/frozen-layout.json": "4e6483b82ac82cc4fe8e79bbf7c23d141e0e8b2be22051818dc8ae8d647a531a",
+    "source/pipeline/module/frozen-inputs/protected-secondary.json": "c163bd03549d01f3cade256ff759aabb896a4378f2be4d9bf9aee64dd9a50ced",
+    "source/pipeline/module/ddr/reference-revision.json": "8f42ff896f4aada03fb0ecb74118dca1444a1a4f314eb11b6d5a89c061d24e29",
+    "source/pipeline/module/ddr/check-reference-revision.py": "1f01d95ba64dc44df050084177585074ecdef9c50688ca44c9ba2f6257f02922",
+    "source/pipeline/module/check-ddr-freeze.py": "a2473212af02326f4cb9be2d81835b6e3464156c52bc8459b30aea70f8ae9eb1",
+    "source/pipeline/module/check-package-copper-freeze.py": "31e324e3898a0c29c31030d23c0675f2c6f1d7b208a17a1a36b214d3bdd4d94d",
+    "handoff/hdmi-55x40/adv7513-candidate/clear-surface-pours.py": "02ac395d4e1aa49480817696c6183700e02773afac3fcd91a60678f9d17c359b"
+  },
+  "historicalDdrBoxLegacyMm": [
+    -79.0501,
+    5.85,
+    -45.9501,
+    31.4
+  ],
+  "historicalDdrBoxNativeMm": [
+    -28.850099999999998,
+    -11.15,
+    4.249900000000004,
+    14.399999999999999
+  ],
+  "secondaryRule": "Retain USB, SD and oscillator copper and their reference copper in a corridor at least 1 mm beyond each trace edge (circumscribed capsules). Reuse original vias; no new drills in these windows.",
+  "currentSiProjectedDdrBufferMm": 0.5,
+  "currentSiDdrTraceCount": 52,
+  "currentSiDdrViaCount": 97,
+  "approvedLedgerRecordCount": 18,
+  "approvedLedgerWholePourIds": [
+    "m_pour_2923",
+    "m_pour_2924",
+    "m_pour_2925"
+  ],
+  "unchangedNativePassesExistingApprovedLedger": true,
+  "antipadCircleAreaUses512SegmentsPerQuadrant": true,
+  "sites": [
+    {
+      "via": "m_via_818",
+      "currentCenterMm": [
+        -18.400099999999995,
+        -10.8451
+      ],
+      "proposedCenterMm": [
+        -18.4,
+        -10.8
+      ],
+      "shiftMm": 0.04510011086460843,
+      "actualViaHoleMm": 0.15,
+      "actualViaLandMm": 0.25,
+      "antipadRadiusMm": 0.275,
+      "antipadRadiusBasis": "actual .075mm hole radius plus existing .200mm inner foreign-copper screen",
+      "nativeToLegacyTranslation": [
+        -50.2,
+        17.0
+      ],
+      "verifiedLegacyPositionMatches": [
+        {
+          "name": "V_HDMI_54",
+          "x": -68.6001,
+          "y": 6.1549
+        }
+      ],
+      "planLegacyHoleAndLandDimensionsNotUsed": true,
+      "centerInsideHistoricalDdrBox": true,
+      "centerDistanceToHistoricalBoxBoundaryMm": 0.34999999999999964,
+      "discFullyInsideHistoricalDdrBox": true,
+      "discOutsideAllExistingWindows": false,
+      "secondaryWindowsTested": 436,
+      "secondaryProjectedIntersections": 0,
+      "secondaryActualDrillPredicateFailures": 0,
+      "nearestSecondaryWindows": [
+        {
+          "index": 428,
+          "net": "OSC0_IN",
+          "layer": "inner1",
+          "discDistanceToExactWindowMm": 21.645231803748757,
+          "discIntersectionAreaMm2": 0.0,
+          "actualNewDrillPredicateClearanceMm": 21.624536660974673,
+          "newDrillForbiddenByExistingPredicate": false
+        },
+        {
+          "index": 427,
+          "net": "OSC0_IN",
+          "layer": "inner1",
+          "discDistanceToExactWindowMm": 22.850050000000003,
+          "discIntersectionAreaMm2": 0.0,
+          "actualNewDrillPredicateClearanceMm": 22.82919611518745,
+          "newDrillForbiddenByExistingPredicate": false
+        },
+        {
+          "index": 294,
+          "net": "SD_DAT1",
+          "layer": "inner4",
+          "discDistanceToExactWindowMm": 23.389685875840332,
+          "discIntersectionAreaMm2": 0.0,
+          "actualNewDrillPredicateClearanceMm": 23.387403225564867,
+          "newDrillForbiddenByExistingPredicate": false
+        },
+        {
+          "index": 295,
+          "net": "SD_DAT1",
+          "layer": "inner4",
+          "discDistanceToExactWindowMm": 23.389685875840332,
+          "discIntersectionAreaMm2": 0.0,
+          "actualNewDrillPredicateClearanceMm": 23.387403225564867,
+          "newDrillForbiddenByExistingPredicate": false
+        },
+        {
+          "index": 293,
+          "net": "SD_DAT1",
+          "layer": "inner4",
+          "discDistanceToExactWindowMm": 23.464823523103064,
+          "discIntersectionAreaMm2": 0.0,
+          "actualNewDrillPredicateClearanceMm": 23.461686286621415,
+          "newDrillForbiddenByExistingPredicate": false
+        }
+      ],
+      "discDistanceToDdrMetalMm": 2.224,
+      "discDistanceToBufferedDdrMm": 1.7240000000000002,
+      "bufferedDdrIntersectionAreaMm2": 0.0,
+      "affectedVddsDdrPours": [
+        {
+          "pourId": "m_pour_2958",
+          "layer": "inner2",
+          "hypotheticalRemovedAreaMm2": 0.020907260144357304,
+          "removedAreaInsideHistoricalDdrBoxMm2": 0.02090726014435739,
+          "removedAreaInsideBufferedDdrMm2": 0.0,
+          "removedDistanceToBufferedDdrMm": 1.7240000000000002,
+          "nearestDdrCopper": {
+            "distanceMm": 2.224,
+            "record": "source_trace_47_0",
+            "segment": 36,
+            "layer": "top"
+          },
+          "secondaryProjectedIntersections": [],
+          "wholeRecordHashProtectedByApprovedLedger": false
+        }
+      ]
+    },
+    {
+      "via": "m_via_923",
+      "currentCenterMm": [
+        -17.037499999999994,
+        -10.65
+      ],
+      "proposedCenterMm": [
+        -17.0,
+        -10.6
+      ],
+      "shiftMm": 0.062499999999997155,
+      "actualViaHoleMm": 0.15,
+      "actualViaLandMm": 0.25,
+      "antipadRadiusMm": 0.275,
+      "antipadRadiusBasis": "actual .075mm hole radius plus existing .200mm inner foreign-copper screen",
+      "nativeToLegacyTranslation": [
+        -50.2,
+        17.0
+      ],
+      "verifiedLegacyPositionMatches": [
+        {
+          "name": "V_HDMI_159",
+          "x": -67.2375,
+          "y": 6.35
+        }
+      ],
+      "planLegacyHoleAndLandDimensionsNotUsed": true,
+      "centerInsideHistoricalDdrBox": true,
+      "centerDistanceToHistoricalBoxBoundaryMm": 0.5500000000000006,
+      "discFullyInsideHistoricalDdrBox": true,
+      "discOutsideAllExistingWindows": false,
+      "secondaryWindowsTested": 436,
+      "secondaryProjectedIntersections": 0,
+      "secondaryActualDrillPredicateFailures": 0,
+      "nearestSecondaryWindows": [
+        {
+          "index": 428,
+          "net": "OSC0_IN",
+          "layer": "inner1",
+          "discDistanceToExactWindowMm": 20.246908847827598,
+          "discIntersectionAreaMm2": 0.0,
+          "actualNewDrillPredicateClearanceMm": 20.228353712992483,
+          "newDrillForbiddenByExistingPredicate": false
+        },
+        {
+          "index": 427,
+          "net": "OSC0_IN",
+          "layer": "inner1",
+          "discDistanceToExactWindowMm": 21.450050000000005,
+          "discIntersectionAreaMm2": 0.0,
+          "actualNewDrillPredicateClearanceMm": 21.428989504926065,
+          "newDrillForbiddenByExistingPredicate": false
+        },
+        {
+          "index": 294,
+          "net": "SD_DAT1",
+          "layer": "inner4",
+          "discDistanceToExactWindowMm": 22.082720755972627,
+          "discIntersectionAreaMm2": 0.0,
+          "actualNewDrillPredicateClearanceMm": 22.08176374600051,
+          "newDrillForbiddenByExistingPredicate": false
+        },
+        {
+          "index": 295,
+          "net": "SD_DAT1",
+          "layer": "inner4",
+          "discDistanceToExactWindowMm": 22.082720755972627,
+          "discIntersectionAreaMm2": 0.0,
+          "actualNewDrillPredicateClearanceMm": 22.08176374600051,
+          "newDrillForbiddenByExistingPredicate": false
+        },
+        {
+          "index": 293,
+          "net": "SD_DAT1",
+          "layer": "inner4",
+          "discDistanceToExactWindowMm": 22.15153627747288,
+          "discIntersectionAreaMm2": 0.0,
+          "actualNewDrillPredicateClearanceMm": 22.149960773932733,
+          "newDrillForbiddenByExistingPredicate": false
+        }
+      ],
+      "discDistanceToDdrMetalMm": 2.023999999999999,
+      "discDistanceToBufferedDdrMm": 1.5239999999999994,
+      "bufferedDdrIntersectionAreaMm2": 0.0,
+      "affectedVddsDdrPours": [
+        {
+          "pourId": "m_pour_2958",
+          "layer": "inner2",
+          "hypotheticalRemovedAreaMm2": 0.03047559508114691,
+          "removedAreaInsideHistoricalDdrBoxMm2": 0.030475595081146903,
+          "removedAreaInsideBufferedDdrMm2": 0.0,
+          "removedDistanceToBufferedDdrMm": 1.5239999999999994,
+          "nearestDdrCopper": {
+            "distanceMm": 2.023999999999999,
+            "record": "source_trace_47_0",
+            "segment": 36,
+            "layer": "top"
+          },
+          "secondaryProjectedIntersections": [],
+          "wholeRecordHashProtectedByApprovedLedger": false
+        }
+      ]
+    }
+  ],
+  "authority": "Handoff171/303 describe scoped historical changes outside protected corridors; not a blanket plane waiver. Current explicit parent authorization is diagnostic only, outside ALL existing windows, with guards unchanged.",
+  "conclusion": "Both proposed discs lie wholly inside existing historical DDR protectedBox; any finite removed copper there cannot meet outside-all-windows condition. Whole-record protected plane hashes remain independently binding.",
+  "nativeOrGuardOrBaselineWritten": false,
+  "diagnosticCandidateCreated": false,
+  "referenceOrManufacturingApproval": false
+}

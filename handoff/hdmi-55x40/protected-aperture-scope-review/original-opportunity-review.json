@@ -1,0 +1,1203 @@
+{
+  "scope": "Read-only protected-region/antipad scope audit; never writes a candidate or weakens guards.",
+  "nativeSha256": "fac367c5948ec0fc3dfefa2310c153261a3b96e4be2f9d9b7338611596c704df",
+  "boundPlanSha256": "1d9a19d0be18fc578ef3361c32e00660f42447bf3f5e892178c6da676ade1eef",
+  "checkerSha256": "66355ded06960343bc63db48d5e074085a15b35219f9d967b360d204b52a11c3",
+  "readOnlyGeometryHelperSha256": "f85e041d11f51bb73ef522e29304e21240feb19da700f5601c0687a4c3d16e00",
+  "rootOpportunityInputSha256": "a53713bb5d2201a83a7b52ce647fb5d800d381d3d369e3448635a32d6c583787",
+  "rootOpportunityIsReadOnlyNotNativeAdopted": true,
+  "originalTop90CenterMm": [
+    -16,
+    -15.5
+  ],
+  "newFineTop90CenterAndNewSitesNotCovered": true,
+  "coordinateLegacyCenterNativeOffsetMm": [
+    -50.2,
+    17.0
+  ],
+  "historicalDdrBoxNativeMm": [
+    -28.850099999999998,
+    -11.15,
+    4.249900000000004,
+    14.399999999999999
+  ],
+  "secondaryWindows": 436,
+  "projectedDdrSignalBufferMm": 0.5,
+  "wholeRecordProtectedPours": [
+    "m_pour_2923",
+    "m_pour_2924",
+    "m_pour_2925"
+  ],
+  "wholeRecordLedgerDoesNotListM2930": true,
+  "currentNativePassesApproved18RecordLedger": true,
+  "regionalChecker": "source/pipeline/module/check-package-copper-freeze.py compares copper only within protectedBox and per-layer secondary polygons; check-ddr-freeze.py uses regional signatures plus immutable source files. Neither file manifest pins whole plan/routes/pours.",
+  "originalFiveAnchorScopes": [
+    {
+      "via": "m_via_813",
+      "net": "GND",
+      "centerMm": [
+        -12.024999999999999,
+        -17.0499
+      ],
+      "radiusMm": 0.3,
+      "wholeRecordLedgerBound": false,
+      "footprint": {
+        "historicalDdrBoxDistanceMm": 5.5999,
+        "historicalDdrBoxIntersectionAreaMm2": 0.0,
+        "projectedDdrBufferDistanceMm": 5.727571261312882,
+        "projectedDdrBufferIntersectionAreaMm2": 0.0,
+        "secondaryWindowsTested": 436,
+        "secondaryProjectedIntersectionCount": 0,
+        "nearestSecondary": [
+          {
+            "index": 428,
+            "net": "OSC0_IN",
+            "layer": "inner1",
+            "distanceMm": 16.26448604123159,
+            "intersectionAreaMm2": 0.0
+          },
+          {
+            "index": 25,
+            "net": "USB0_DP",
+            "layer": "inner4",
+            "distanceMm": 17.21865933440869,
+            "intersectionAreaMm2": 0.0
+          },
+          {
+            "index": 24,
+            "net": "USB0_DP",
+            "layer": "inner4",
+            "distanceMm": 17.271712011047416,
+            "intersectionAreaMm2": 0.0
+          }
+        ],
+        "allRegionsDisjoint": true
+      },
+      "actualNewDrillRule": {
+        "failures": 0,
+        "nearest": [
+          {
+            "index": 428,
+            "net": "OSC0_IN",
+            "layer": "inner1",
+            "actualReferenceNearPredicateClearanceMm": 16.276132550972605
+          },
+          {
+            "index": 25,
+            "net": "USB0_DP",
+            "layer": "inner4",
+            "actualReferenceNearPredicateClearanceMm": 17.235692992520676
+          },
+          {
+            "index": 24,
+            "net": "USB0_DP",
+            "layer": "inner4",
+            "actualReferenceNearPredicateClearanceMm": 17.292500938695774
+          }
+        ]
+      },
+      "scope": "Current anchor vicinity only; no new site implied for unresolved targets"
+    },
+    {
+      "via": "m_via_817",
+      "net": "GND",
+      "centerMm": [
+        -19.39999999999999,
+        -13.6
+      ],
+      "radiusMm": 0.3,
+      "wholeRecordLedgerBound": false,
+      "footprint": {
+        "historicalDdrBoxDistanceMm": 2.149999999999998,
+        "historicalDdrBoxIntersectionAreaMm2": 0.0,
+        "projectedDdrBufferDistanceMm": 4.566091998955546,
+        "projectedDdrBufferIntersectionAreaMm2": 0.0,
+        "secondaryWindowsTested": 436,
+        "secondaryProjectedIntersectionCount": 0,
+        "nearestSecondary": [
+          {
+            "index": 428,
+            "net": "OSC0_IN",
+            "layer": "inner1",
+            "distanceMm": 22.732375041294034,
+            "intersectionAreaMm2": 0.0
+          },
+          {
+            "index": 427,
+            "net": "OSC0_IN",
+            "layer": "inner1",
+            "distanceMm": 23.974133227155214,
+            "intersectionAreaMm2": 0.0
+          },
+          {
+            "index": 24,
+            "net": "USB0_DP",
+            "layer": "inner4",
+            "distanceMm": 24.57853150831098,
+            "intersectionAreaMm2": 0.0
+          }
+        ],
+        "allRegionsDisjoint": true
+      },
+      "actualNewDrillRule": {
+        "failures": 0,
+        "nearest": [
+          {
+            "index": 428,
+            "net": "OSC0_IN",
+            "layer": "inner1",
+            "actualReferenceNearPredicateClearanceMm": 22.75206694679738
+          },
+          {
+            "index": 427,
+            "net": "OSC0_IN",
+            "layer": "inner1",
+            "actualReferenceNearPredicateClearanceMm": 23.995305425224927
+          },
+          {
+            "index": 24,
+            "net": "USB0_DP",
+            "layer": "inner4",
+            "actualReferenceNearPredicateClearanceMm": 24.592239522989725
+          }
+        ]
+      },
+      "scope": "Current anchor vicinity only; no new site implied for unresolved targets"
+    },
+    {
+      "via": "m_via_826",
+      "net": "GND",
+      "centerMm": [
+        -11.974999999999994,
+        -16.0999
+      ],
+      "radiusMm": 0.3,
+      "wholeRecordLedgerBound": false,
+      "footprint": {
+        "historicalDdrBoxDistanceMm": 4.649900000000001,
+        "historicalDdrBoxIntersectionAreaMm2": 0.0,
+        "projectedDdrBufferDistanceMm": 5.004853898254195,
+        "projectedDdrBufferIntersectionAreaMm2": 0.0,
+        "secondaryWindowsTested": 436,
+        "secondaryProjectedIntersectionCount": 0,
+        "nearestSecondary": [
+          {
+            "index": 428,
+            "net": "OSC0_IN",
+            "layer": "inner1",
+            "distanceMm": 15.913035054666027,
+            "intersectionAreaMm2": 0.0
+          },
+          {
+            "index": 25,
+            "net": "USB0_DP",
+            "layer": "inner4",
+            "distanceMm": 17.12734779517265,
+            "intersectionAreaMm2": 0.0
+          },
+          {
+            "index": 24,
+            "net": "USB0_DP",
+            "layer": "inner4",
+            "distanceMm": 17.147767390147315,
+            "intersectionAreaMm2": 0.0
+          }
+        ],
+        "allRegionsDisjoint": true
+      },
+      "actualNewDrillRule": {
+        "failures": 0,
+        "nearest": [
+          {
+            "index": 428,
+            "net": "OSC0_IN",
+            "layer": "inner1",
+            "actualReferenceNearPredicateClearanceMm": 15.93231155581354
+          },
+          {
+            "index": 25,
+            "net": "USB0_DP",
+            "layer": "inner4",
+            "actualReferenceNearPredicateClearanceMm": 17.136056674617176
+          },
+          {
+            "index": 24,
+            "net": "USB0_DP",
+            "layer": "inner4",
+            "actualReferenceNearPredicateClearanceMm": 17.162141325351975
+          }
+        ]
+      },
+      "scope": "Current anchor vicinity only; no new site implied for unresolved targets"
+    },
+    {
+      "via": "m_via_870",
+      "net": "SYSBOOT5",
+      "centerMm": [
+        -12.299999999999997,
+        -17.45
+      ],
+      "radiusMm": 0.3,
+      "wholeRecordLedgerBound": false,
+      "footprint": {
+        "historicalDdrBoxDistanceMm": 5.999999999999998,
+        "historicalDdrBoxIntersectionAreaMm2": 0.0,
+        "projectedDdrBufferDistanceMm": 6.206273415158653,
+        "projectedDdrBufferIntersectionAreaMm2": 0.0,
+        "secondaryWindowsTested": 436,
+        "secondaryProjectedIntersectionCount": 0,
+        "nearestSecondary": [
+          {
+            "index": 428,
+            "net": "OSC0_IN",
+            "layer": "inner1",
+            "distanceMm": 16.663071268181575,
+            "intersectionAreaMm2": 0.0
+          },
+          {
+            "index": 25,
+            "net": "USB0_DP",
+            "layer": "inner4",
+            "distanceMm": 17.525247845996113,
+            "intersectionAreaMm2": 0.0
+          },
+          {
+            "index": 24,
+            "net": "USB0_DP",
+            "layer": "inner4",
+            "distanceMm": 17.590925569240117,
+            "intersectionAreaMm2": 0.0
+          }
+        ],
+        "allRegionsDisjoint": true
+      },
+      "actualNewDrillRule": {
+        "failures": 0,
+        "nearest": [
+          {
+            "index": 428,
+            "net": "OSC0_IN",
+            "layer": "inner1",
+            "actualReferenceNearPredicateClearanceMm": 16.671723382623554
+          },
+          {
+            "index": 25,
+            "net": "USB0_DP",
+            "layer": "inner4",
+            "actualReferenceNearPredicateClearanceMm": 17.54474492444164
+          },
+          {
+            "index": 24,
+            "net": "USB0_DP",
+            "layer": "inner4",
+            "actualReferenceNearPredicateClearanceMm": 17.613398137698184
+          }
+        ]
+      },
+      "scope": "Current anchor vicinity only; no new site implied for unresolved targets"
+    },
+    {
+      "via": "m_via_935",
+      "net": "GND",
+      "centerMm": [
+        -19.799999999999997,
+        -15.8
+      ],
+      "radiusMm": 0.3,
+      "wholeRecordLedgerBound": false,
+      "footprint": {
+        "historicalDdrBoxDistanceMm": 4.349999999999999,
+        "historicalDdrBoxIntersectionAreaMm2": 0.0,
+        "projectedDdrBufferDistanceMm": 6.8017624306616735,
+        "projectedDdrBufferIntersectionAreaMm2": 0.0,
+        "secondaryWindowsTested": 436,
+        "secondaryProjectedIntersectionCount": 0,
+        "nearestSecondary": [
+          {
+            "index": 428,
+            "net": "OSC0_IN",
+            "layer": "inner1",
+            "distanceMm": 23.444892043271473,
+            "intersectionAreaMm2": 0.0
+          },
+          {
+            "index": 427,
+            "net": "OSC0_IN",
+            "layer": "inner1",
+            "distanceMm": 24.707053559341443,
+            "intersectionAreaMm2": 0.0
+          },
+          {
+            "index": 25,
+            "net": "USB0_DP",
+            "layer": "inner4",
+            "distanceMm": 24.950000000000003,
+            "intersectionAreaMm2": 0.0
+          }
+        ],
+        "allRegionsDisjoint": true
+      },
+      "actualNewDrillRule": {
+        "failures": 0,
+        "nearest": [
+          {
+            "index": 428,
+            "net": "OSC0_IN",
+            "layer": "inner1",
+            "actualReferenceNearPredicateClearanceMm": 23.469865237638952
+          },
+          {
+            "index": 427,
+            "net": "OSC0_IN",
+            "layer": "inner1",
+            "actualReferenceNearPredicateClearanceMm": 24.73205349545409
+          },
+          {
+            "index": 25,
+            "net": "USB0_DP",
+            "layer": "inner4",
+            "actualReferenceNearPredicateClearanceMm": 24.955152182691478
+          }
+        ]
+      },
+      "scope": "Current anchor vicinity only; no new site implied for unresolved targets"
+    }
+  ],
+  "threeConcreteReadOnlyOpportunities": [
+    {
+      "via": "m_via_813",
+      "oldCenterMm": [
+        -12.024999999999999,
+        -17.0499
+      ],
+      "opportunityCenterMm": [
+        -12.075,
+        -16.8499
+      ],
+      "shiftMm": 0.2061552812808825,
+      "oldViaFullRecordMatchesRootOpportunity": true,
+      "viaWholeRecordLedgerBound": false,
+      "actualHoleMm": 0.15,
+      "actualLandMm": 0.25,
+      "subtractionRadiusMm": 0.3,
+      "subtractionRadiusMeaning": ".075bore+.200foreigninnercopper+.025engineeringmargin",
+      "possibleStraightStubWidthMm": 0.15,
+      "possibleStubClearanceEnvelopeRadiusMm": 0.175,
+      "possibleStubNotAnActualRoute": true,
+      "protectionMetricsByFootprint": {
+        "oldDisc030": {
+          "historicalDdrBoxDistanceMm": 5.5999,
+          "historicalDdrBoxIntersectionAreaMm2": 0.0,
+          "projectedDdrBufferDistanceMm": 5.727571261312882,
+          "projectedDdrBufferIntersectionAreaMm2": 0.0,
+          "secondaryWindowsTested": 436,
+          "secondaryProjectedIntersectionCount": 0,
+          "nearestSecondary": [
+            {
+              "index": 428,
+              "net": "OSC0_IN",
+              "layer": "inner1",
+              "distanceMm": 16.26448604123159,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 25,
+              "net": "USB0_DP",
+              "layer": "inner4",
+              "distanceMm": 17.21865933440869,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 24,
+              "net": "USB0_DP",
+              "layer": "inner4",
+              "distanceMm": 17.271712011047416,
+              "intersectionAreaMm2": 0.0
+            }
+          ],
+          "allRegionsDisjoint": true
+        },
+        "newDisc030": {
+          "historicalDdrBoxDistanceMm": 5.399900000000001,
+          "historicalDdrBoxIntersectionAreaMm2": 0.0,
+          "projectedDdrBufferDistanceMm": 5.62213673570204,
+          "projectedDdrBufferIntersectionAreaMm2": 0.0,
+          "secondaryWindowsTested": 436,
+          "secondaryProjectedIntersectionCount": 0,
+          "nearestSecondary": [
+            {
+              "index": 428,
+              "net": "OSC0_IN",
+              "layer": "inner1",
+              "distanceMm": 16.243601462954345,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 25,
+              "net": "USB0_DP",
+              "layer": "inner4",
+              "distanceMm": 17.25559771507479,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 24,
+              "net": "USB0_DP",
+              "layer": "inner4",
+              "distanceMm": 17.30166621033801,
+              "intersectionAreaMm2": 0.0
+            }
+          ],
+          "allRegionsDisjoint": true
+        },
+        "possibleStraightStubCu015": {
+          "historicalDdrBoxDistanceMm": 5.624900007875184,
+          "historicalDdrBoxIntersectionAreaMm2": 0.0,
+          "projectedDdrBufferDistanceMm": 5.8471364992713095,
+          "projectedDdrBufferIntersectionAreaMm2": 0.0,
+          "secondaryWindowsTested": 436,
+          "secondaryProjectedIntersectionCount": 0,
+          "nearestSecondary": [
+            {
+              "index": 428,
+              "net": "OSC0_IN",
+              "layer": "inner1",
+              "distanceMm": 16.468601451920062,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 25,
+              "net": "USB0_DP",
+              "layer": "inner4",
+              "distanceMm": 17.443659343785892,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 24,
+              "net": "USB0_DP",
+              "layer": "inner4",
+              "distanceMm": 17.496711992249967,
+              "intersectionAreaMm2": 0.0
+            }
+          ],
+          "allRegionsDisjoint": true
+        },
+        "possibleStubForeignClearance0175": {
+          "historicalDdrBoxDistanceMm": 5.5249000183754315,
+          "historicalDdrBoxIntersectionAreaMm2": 0.0,
+          "projectedDdrBufferDistanceMm": 5.747136579901349,
+          "projectedDdrBufferIntersectionAreaMm2": 0.0,
+          "secondaryWindowsTested": 436,
+          "secondaryProjectedIntersectionCount": 0,
+          "nearestSecondary": [
+            {
+              "index": 428,
+              "net": "OSC0_IN",
+              "layer": "inner1",
+              "distanceMm": 16.36860145348724,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 25,
+              "net": "USB0_DP",
+              "layer": "inner4",
+              "distanceMm": 17.343659356955822,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 24,
+              "net": "USB0_DP",
+              "layer": "inner4",
+              "distanceMm": 17.396712055110225,
+              "intersectionAreaMm2": 0.0
+            }
+          ],
+          "allRegionsDisjoint": true
+        },
+        "conservativeSwept030Envelope": {
+          "historicalDdrBoxDistanceMm": 5.399900031500737,
+          "historicalDdrBoxIntersectionAreaMm2": 0.0,
+          "projectedDdrBufferDistanceMm": 5.622136684722452,
+          "projectedDdrBufferIntersectionAreaMm2": 0.0,
+          "secondaryWindowsTested": 436,
+          "secondaryProjectedIntersectionCount": 0,
+          "nearestSecondary": [
+            {
+              "index": 428,
+              "net": "OSC0_IN",
+              "layer": "inner1",
+              "distanceMm": 16.243601455473346,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 25,
+              "net": "USB0_DP",
+              "layer": "inner4",
+              "distanceMm": 17.21865937363335,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 24,
+              "net": "USB0_DP",
+              "layer": "inner4",
+              "distanceMm": 17.271712134709144,
+              "intersectionAreaMm2": 0.0
+            }
+          ],
+          "allRegionsDisjoint": true
+        }
+      },
+      "actualNewDrillRule": {
+        "failures": 0,
+        "nearest": [
+          {
+            "index": 428,
+            "net": "OSC0_IN",
+            "layer": "inner1",
+            "actualReferenceNearPredicateClearanceMm": 16.257279115446902
+          },
+          {
+            "index": 25,
+            "net": "USB0_DP",
+            "layer": "inner4",
+            "actualReferenceNearPredicateClearanceMm": 17.271099260276078
+          },
+          {
+            "index": 24,
+            "net": "USB0_DP",
+            "layer": "inner4",
+            "actualReferenceNearPredicateClearanceMm": 17.321318553655168
+          }
+        ]
+      },
+      "hypotheticalForeignPourCuts": [
+        {
+          "id": "m_pour_2930",
+          "net": "VDDS_DDR",
+          "layer": "inner2",
+          "originalRecordSha256": "1e511a289727b9fd5729c2a0d7e69d4e8a7a4749f72f477b6f1f91cec27fb05c",
+          "hypotheticalDiskRemovedAreaMm2": 0.019025745780416107,
+          "wholeRecordLedgerBound": false,
+          "removedCopperProtectionMetrics": {
+            "historicalDdrBoxDistanceMm": 5.650049000000001,
+            "historicalDdrBoxIntersectionAreaMm2": 0.0,
+            "projectedDdrBufferDistanceMm": 5.959518470724499,
+            "projectedDdrBufferIntersectionAreaMm2": 0.0,
+            "secondaryWindowsTested": 436,
+            "secondaryProjectedIntersectionCount": 0,
+            "nearestSecondary": [
+              {
+                "index": 428,
+                "net": "OSC0_IN",
+                "layer": "inner1",
+                "distanceMm": 16.620489787339093,
+                "intersectionAreaMm2": 0.0
+              },
+              {
+                "index": 25,
+                "net": "USB0_DP",
+                "layer": "inner4",
+                "distanceMm": 17.65112694774425,
+                "intersectionAreaMm2": 0.0
+              },
+              {
+                "index": 24,
+                "net": "USB0_DP",
+                "layer": "inner4",
+                "distanceMm": 17.69566094591065,
+                "intersectionAreaMm2": 0.0
+              }
+            ],
+            "allRegionsDisjoint": true
+          }
+        },
+        {
+          "id": "m_pour_3745",
+          "net": "CPU_PORZ",
+          "layer": "inner1",
+          "originalRecordSha256": "5a39d7ed5f6431dc14eaf7ba15cf5079526b92abef114c9f880e2586e9da8fb8",
+          "hypotheticalDiskRemovedAreaMm2": 0.011591548659254063,
+          "wholeRecordLedgerBound": false,
+          "removedCopperProtectionMetrics": {
+            "historicalDdrBoxDistanceMm": 5.670148134190663,
+            "historicalDdrBoxIntersectionAreaMm2": 0.0,
+            "projectedDdrBufferDistanceMm": 6.069068692689775,
+            "projectedDdrBufferIntersectionAreaMm2": 0.0,
+            "secondaryWindowsTested": 436,
+            "secondaryProjectedIntersectionCount": 0,
+            "nearestSecondary": [
+              {
+                "index": 428,
+                "net": "OSC0_IN",
+                "layer": "inner1",
+                "distanceMm": 16.717297069133878,
+                "intersectionAreaMm2": 0.0
+              },
+              {
+                "index": 25,
+                "net": "USB0_DP",
+                "layer": "inner4",
+                "distanceMm": 17.730337451239116,
+                "intersectionAreaMm2": 0.0
+              },
+              {
+                "index": 24,
+                "net": "USB0_DP",
+                "layer": "inner4",
+                "distanceMm": 17.777014799511658,
+                "intersectionAreaMm2": 0.0
+              }
+            ],
+            "allRegionsDisjoint": true
+          }
+        },
+        {
+          "id": "m_pour_3784",
+          "net": "PI_LED_NPWR",
+          "layer": "inner4",
+          "originalRecordSha256": "e59f0c71e51dc6898064788d0a2a04ead2b4bfd297d596daed86b1f8714dae5b",
+          "hypotheticalDiskRemovedAreaMm2": 0.004075967430500047,
+          "wholeRecordLedgerBound": false,
+          "removedCopperProtectionMetrics": {
+            "historicalDdrBoxDistanceMm": 5.650518,
+            "historicalDdrBoxIntersectionAreaMm2": 0.0,
+            "projectedDdrBufferDistanceMm": 5.960562491773283,
+            "projectedDdrBufferIntersectionAreaMm2": 0.0,
+            "secondaryWindowsTested": 436,
+            "secondaryProjectedIntersectionCount": 0,
+            "nearestSecondary": [
+              {
+                "index": 428,
+                "net": "OSC0_IN",
+                "layer": "inner1",
+                "distanceMm": 16.621579943195123,
+                "intersectionAreaMm2": 0.0
+              },
+              {
+                "index": 25,
+                "net": "USB0_DP",
+                "layer": "inner4",
+                "distanceMm": 17.65259536112813,
+                "intersectionAreaMm2": 0.0
+              },
+              {
+                "index": 24,
+                "net": "USB0_DP",
+                "layer": "inner4",
+                "distanceMm": 17.69672304696456,
+                "intersectionAreaMm2": 0.0
+              }
+            ],
+            "allRegionsDisjoint": true
+          }
+        }
+      ],
+      "allSweptFootprintsOutsideAllRegions": true,
+      "noCurrentGlobalPlacementOrRoutingPassInferred": true
+    },
+    {
+      "via": "m_via_817",
+      "oldCenterMm": [
+        -19.39999999999999,
+        -13.6
+      ],
+      "opportunityCenterMm": [
+        -19.25,
+        -13.6
+      ],
+      "shiftMm": 0.14999999999999147,
+      "oldViaFullRecordMatchesRootOpportunity": true,
+      "viaWholeRecordLedgerBound": false,
+      "actualHoleMm": 0.15,
+      "actualLandMm": 0.25,
+      "subtractionRadiusMm": 0.3,
+      "subtractionRadiusMeaning": ".075bore+.200foreigninnercopper+.025engineeringmargin",
+      "possibleStraightStubWidthMm": 0.15,
+      "possibleStubClearanceEnvelopeRadiusMm": 0.175,
+      "possibleStubNotAnActualRoute": true,
+      "protectionMetricsByFootprint": {
+        "oldDisc030": {
+          "historicalDdrBoxDistanceMm": 2.149999999999998,
+          "historicalDdrBoxIntersectionAreaMm2": 0.0,
+          "projectedDdrBufferDistanceMm": 4.566091998955546,
+          "projectedDdrBufferIntersectionAreaMm2": 0.0,
+          "secondaryWindowsTested": 436,
+          "secondaryProjectedIntersectionCount": 0,
+          "nearestSecondary": [
+            {
+              "index": 428,
+              "net": "OSC0_IN",
+              "layer": "inner1",
+              "distanceMm": 22.732375041294034,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 427,
+              "net": "OSC0_IN",
+              "layer": "inner1",
+              "distanceMm": 23.974133227155214,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 24,
+              "net": "USB0_DP",
+              "layer": "inner4",
+              "distanceMm": 24.57853150831098,
+              "intersectionAreaMm2": 0.0
+            }
+          ],
+          "allRegionsDisjoint": true
+        },
+        "newDisc030": {
+          "historicalDdrBoxDistanceMm": 2.149999999999998,
+          "historicalDdrBoxIntersectionAreaMm2": 0.0,
+          "projectedDdrBufferDistanceMm": 4.544588364207162,
+          "projectedDdrBufferIntersectionAreaMm2": 0.0,
+          "secondaryWindowsTested": 436,
+          "secondaryProjectedIntersectionCount": 0,
+          "nearestSecondary": [
+            {
+              "index": 428,
+              "net": "OSC0_IN",
+              "layer": "inner1",
+              "distanceMm": 22.583111097531464,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 427,
+              "net": "OSC0_IN",
+              "layer": "inner1",
+              "distanceMm": 23.825060348731295,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 24,
+              "net": "USB0_DP",
+              "layer": "inner4",
+              "distanceMm": 24.428704482556878,
+              "intersectionAreaMm2": 0.0
+            }
+          ],
+          "allRegionsDisjoint": true
+        },
+        "possibleStraightStubCu015": {
+          "historicalDdrBoxDistanceMm": 2.3749999999999996,
+          "historicalDdrBoxIntersectionAreaMm2": 0.0,
+          "projectedDdrBufferDistanceMm": 4.769588156912273,
+          "projectedDdrBufferIntersectionAreaMm2": 0.0,
+          "secondaryWindowsTested": 436,
+          "secondaryProjectedIntersectionCount": 0,
+          "nearestSecondary": [
+            {
+              "index": 428,
+              "net": "OSC0_IN",
+              "layer": "inner1",
+              "distanceMm": 22.808110920716793,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 427,
+              "net": "OSC0_IN",
+              "layer": "inner1",
+              "distanceMm": 24.05006020326632,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 24,
+              "net": "USB0_DP",
+              "layer": "inner4",
+              "distanceMm": 24.65370438996156,
+              "intersectionAreaMm2": 0.0
+            }
+          ],
+          "allRegionsDisjoint": true
+        },
+        "possibleStubForeignClearance0175": {
+          "historicalDdrBoxDistanceMm": 2.2749999999999986,
+          "historicalDdrBoxIntersectionAreaMm2": 0.0,
+          "projectedDdrBufferDistanceMm": 4.669588246577084,
+          "projectedDdrBufferIntersectionAreaMm2": 0.0,
+          "secondaryWindowsTested": 436,
+          "secondaryProjectedIntersectionCount": 0,
+          "nearestSecondary": [
+            {
+              "index": 428,
+              "net": "OSC0_IN",
+              "layer": "inner1",
+              "distanceMm": 22.708110998868513,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 427,
+              "net": "OSC0_IN",
+              "layer": "inner1",
+              "distanceMm": 23.950060267579996,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 24,
+              "net": "USB0_DP",
+              "layer": "inner4",
+              "distanceMm": 24.55370443090553,
+              "intersectionAreaMm2": 0.0
+            }
+          ],
+          "allRegionsDisjoint": true
+        },
+        "conservativeSwept030Envelope": {
+          "historicalDdrBoxDistanceMm": 2.149999999999998,
+          "historicalDdrBoxIntersectionAreaMm2": 0.0,
+          "projectedDdrBufferDistanceMm": 4.544588364207162,
+          "projectedDdrBufferIntersectionAreaMm2": 0.0,
+          "secondaryWindowsTested": 436,
+          "secondaryProjectedIntersectionCount": 0,
+          "nearestSecondary": [
+            {
+              "index": 428,
+              "net": "OSC0_IN",
+              "layer": "inner1",
+              "distanceMm": 22.583111097531464,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 427,
+              "net": "OSC0_IN",
+              "layer": "inner1",
+              "distanceMm": 23.825060348731295,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 24,
+              "net": "USB0_DP",
+              "layer": "inner4",
+              "distanceMm": 24.428704482556878,
+              "intersectionAreaMm2": 0.0
+            }
+          ],
+          "allRegionsDisjoint": true
+        }
+      },
+      "actualNewDrillRule": {
+        "failures": 0,
+        "nearest": [
+          {
+            "index": 428,
+            "net": "OSC0_IN",
+            "layer": "inner1",
+            "actualReferenceNearPredicateClearanceMm": 22.602874519202974
+          },
+          {
+            "index": 427,
+            "net": "OSC0_IN",
+            "layer": "inner1",
+            "actualReferenceNearPredicateClearanceMm": 23.8462947390203
+          },
+          {
+            "index": 24,
+            "net": "USB0_DP",
+            "layer": "inner4",
+            "actualReferenceNearPredicateClearanceMm": 24.442459452934507
+          }
+        ]
+      },
+      "hypotheticalForeignPourCuts": [
+        {
+          "id": "m_pour_2930",
+          "net": "VDDS_DDR",
+          "layer": "inner2",
+          "originalRecordSha256": "1e511a289727b9fd5729c2a0d7e69d4e8a7a4749f72f477b6f1f91cec27fb05c",
+          "hypotheticalDiskRemovedAreaMm2": 0.10515541713486105,
+          "wholeRecordLedgerBound": false,
+          "removedCopperProtectionMetrics": {
+            "historicalDdrBoxDistanceMm": 2.149999999999998,
+            "historicalDdrBoxIntersectionAreaMm2": 0.0,
+            "projectedDdrBufferDistanceMm": 4.544588364207162,
+            "projectedDdrBufferIntersectionAreaMm2": 0.0,
+            "secondaryWindowsTested": 436,
+            "secondaryProjectedIntersectionCount": 0,
+            "nearestSecondary": [
+              {
+                "index": 428,
+                "net": "OSC0_IN",
+                "layer": "inner1",
+                "distanceMm": 22.583111097531464,
+                "intersectionAreaMm2": 0.0
+              },
+              {
+                "index": 427,
+                "net": "OSC0_IN",
+                "layer": "inner1",
+                "distanceMm": 23.825060348731295,
+                "intersectionAreaMm2": 0.0
+              },
+              {
+                "index": 24,
+                "net": "USB0_DP",
+                "layer": "inner4",
+                "distanceMm": 24.428704482556878,
+                "intersectionAreaMm2": 0.0
+              }
+            ],
+            "allRegionsDisjoint": true
+          }
+        }
+      ],
+      "allSweptFootprintsOutsideAllRegions": true,
+      "noCurrentGlobalPlacementOrRoutingPassInferred": true
+    },
+    {
+      "via": "m_via_935",
+      "oldCenterMm": [
+        -19.799999999999997,
+        -15.8
+      ],
+      "opportunityCenterMm": [
+        -19.9,
+        -15.55
+      ],
+      "shiftMm": 0.26925824035672574,
+      "oldViaFullRecordMatchesRootOpportunity": true,
+      "viaWholeRecordLedgerBound": false,
+      "actualHoleMm": 0.15,
+      "actualLandMm": 0.25,
+      "subtractionRadiusMm": 0.3,
+      "subtractionRadiusMeaning": ".075bore+.200foreigninnercopper+.025engineeringmargin",
+      "possibleStraightStubWidthMm": 0.15,
+      "possibleStubClearanceEnvelopeRadiusMm": 0.175,
+      "possibleStubNotAnActualRoute": true,
+      "protectionMetricsByFootprint": {
+        "oldDisc030": {
+          "historicalDdrBoxDistanceMm": 4.349999999999999,
+          "historicalDdrBoxIntersectionAreaMm2": 0.0,
+          "projectedDdrBufferDistanceMm": 6.8017624306616735,
+          "projectedDdrBufferIntersectionAreaMm2": 0.0,
+          "secondaryWindowsTested": 436,
+          "secondaryProjectedIntersectionCount": 0,
+          "nearestSecondary": [
+            {
+              "index": 428,
+              "net": "OSC0_IN",
+              "layer": "inner1",
+              "distanceMm": 23.444892043271473,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 427,
+              "net": "OSC0_IN",
+              "layer": "inner1",
+              "distanceMm": 24.707053559341443,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 25,
+              "net": "USB0_DP",
+              "layer": "inner4",
+              "distanceMm": 24.950000000000003,
+              "intersectionAreaMm2": 0.0
+            }
+          ],
+          "allRegionsDisjoint": true
+        },
+        "newDisc030": {
+          "historicalDdrBoxDistanceMm": 4.1,
+          "historicalDdrBoxIntersectionAreaMm2": 0.0,
+          "projectedDdrBufferDistanceMm": 6.572767780597476,
+          "projectedDdrBufferIntersectionAreaMm2": 0.0,
+          "secondaryWindowsTested": 436,
+          "secondaryProjectedIntersectionCount": 0,
+          "nearestSecondary": [
+            {
+              "index": 428,
+              "net": "OSC0_IN",
+              "layer": "inner1",
+              "distanceMm": 23.497495512055046,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 427,
+              "net": "OSC0_IN",
+              "layer": "inner1",
+              "distanceMm": 24.757676684904883,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 25,
+              "net": "USB0_DP",
+              "layer": "inner4",
+              "distanceMm": 25.05,
+              "intersectionAreaMm2": 0.0
+            }
+          ],
+          "allRegionsDisjoint": true
+        },
+        "possibleStraightStubCu015": {
+          "historicalDdrBoxDistanceMm": 4.325000000234878,
+          "historicalDdrBoxIntersectionAreaMm2": 0.0,
+          "projectedDdrBufferDistanceMm": 6.797767684043494,
+          "projectedDdrBufferIntersectionAreaMm2": 0.0,
+          "secondaryWindowsTested": 436,
+          "secondaryProjectedIntersectionCount": 0,
+          "nearestSecondary": [
+            {
+              "index": 428,
+              "net": "OSC0_IN",
+              "layer": "inner1",
+              "distanceMm": 23.669891978789142,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 427,
+              "net": "OSC0_IN",
+              "layer": "inner1",
+              "distanceMm": 24.932053546967722,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 25,
+              "net": "USB0_DP",
+              "layer": "inner4",
+              "distanceMm": 25.17500000023488,
+              "intersectionAreaMm2": 0.0
+            }
+          ],
+          "allRegionsDisjoint": true
+        },
+        "possibleStubForeignClearance0175": {
+          "historicalDdrBoxDistanceMm": 4.2250000005480475,
+          "historicalDdrBoxIntersectionAreaMm2": 0.0,
+          "projectedDdrBufferDistanceMm": 6.697767717085145,
+          "projectedDdrBufferIntersectionAreaMm2": 0.0,
+          "secondaryWindowsTested": 436,
+          "secondaryProjectedIntersectionCount": 0,
+          "nearestSecondary": [
+            {
+              "index": 428,
+              "net": "OSC0_IN",
+              "layer": "inner1",
+              "distanceMm": 23.569892015997485,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 427,
+              "net": "OSC0_IN",
+              "layer": "inner1",
+              "distanceMm": 24.83205354959516,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 25,
+              "net": "USB0_DP",
+              "layer": "inner4",
+              "distanceMm": 25.07500000054805,
+              "intersectionAreaMm2": 0.0
+            }
+          ],
+          "allRegionsDisjoint": true
+        },
+        "conservativeSwept030Envelope": {
+          "historicalDdrBoxDistanceMm": 4.100000000939511,
+          "historicalDdrBoxIntersectionAreaMm2": 0.0,
+          "projectedDdrBufferDistanceMm": 6.572767759801068,
+          "projectedDdrBufferIntersectionAreaMm2": 0.0,
+          "secondaryWindowsTested": 436,
+          "secondaryProjectedIntersectionCount": 0,
+          "nearestSecondary": [
+            {
+              "index": 428,
+              "net": "OSC0_IN",
+              "layer": "inner1",
+              "distanceMm": 23.444892062954274,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 427,
+              "net": "OSC0_IN",
+              "layer": "inner1",
+              "distanceMm": 24.707053552909368,
+              "intersectionAreaMm2": 0.0
+            },
+            {
+              "index": 25,
+              "net": "USB0_DP",
+              "layer": "inner4",
+              "distanceMm": 24.950000000939514,
+              "intersectionAreaMm2": 0.0
+            }
+          ],
+          "allRegionsDisjoint": true
+        }
+      },
+      "actualNewDrillRule": {
+        "failures": 0,
+        "nearest": [
+          {
+            "index": 428,
+            "net": "OSC0_IN",
+            "layer": "inner1",
+            "actualReferenceNearPredicateClearanceMm": 23.522313985222286
+          },
+          {
+            "index": 427,
+            "net": "OSC0_IN",
+            "layer": "inner1",
+            "actualReferenceNearPredicateClearanceMm": 24.782621272556792
+          },
+          {
+            "index": 25,
+            "net": "USB0_DP",
+            "layer": "inner4",
+            "actualReferenceNearPredicateClearanceMm": 25.054429283881266
+          }
+        ]
+      },
+      "hypotheticalForeignPourCuts": [
+        {
+          "id": "m_pour_2930",
+          "net": "VDDS_DDR",
+          "layer": "inner2",
+          "originalRecordSha256": "1e511a289727b9fd5729c2a0d7e69d4e8a7a4749f72f477b6f1f91cec27fb05c",
+          "hypotheticalDiskRemovedAreaMm2": 0.16915364885389425,
+          "wholeRecordLedgerBound": false,
+          "removedCopperProtectionMetrics": {
+            "historicalDdrBoxDistanceMm": 4.1,
+            "historicalDdrBoxIntersectionAreaMm2": 0.0,
+            "projectedDdrBufferDistanceMm": 6.572767780597476,
+            "projectedDdrBufferIntersectionAreaMm2": 0.0,
+            "secondaryWindowsTested": 436,
+            "secondaryProjectedIntersectionCount": 0,
+            "nearestSecondary": [
+              {
+                "index": 428,
+                "net": "OSC0_IN",
+                "layer": "inner1",
+                "distanceMm": 23.497495512055046,
+                "intersectionAreaMm2": 0.0
+              },
+              {
+                "index": 427,
+                "net": "OSC0_IN",
+                "layer": "inner1",
+                "distanceMm": 24.757676684904883,
+                "intersectionAreaMm2": 0.0
+              },
+              {
+                "index": 25,
+                "net": "USB0_DP",
+                "layer": "inner4",
+                "distanceMm": 25.05,
+                "intersectionAreaMm2": 0.0
+              }
+            ],
+            "allRegionsDisjoint": true
+          }
+        }
+      ],
+      "allSweptFootprintsOutsideAllRegions": true,
+      "noCurrentGlobalPlacementOrRoutingPassInferred": true
+    }
+  ],
+  "authority": "Historical handoff171/173/303 reports only bounded edits outside protected corridors; current parent authorizes an isolated held diagnostic outside ALL windows with every existing guard unchanged. No blanket reference-plane waiver.",
+  "conclusion": "Three supplied lower-TOP90 opportunity footprints and actual removed-copper supports are outside the measured ROIs if all predicates below are true. Actual new candidate must prove no unintended changes, unchanged18-record ledger and protected CPU/DDR data, source/DC/connectivity/native/CAM and return qualification; no baseline refresh.",
+  "guardsOrNativeOrBaselineWritten": false,
+  "diagnosticCandidateCreated": false,
+  "referenceOrManufacturingApproval": false
+}
