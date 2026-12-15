@@ -1,0 +1,103 @@
+{
+  "scope": "Independently parse footprint coupon before/after, including actual paste geometry.",
+  "passedCouponChecks": true,
+  "errors": [],
+  "layers": [
+    {
+      "layer": "F_Cu.gbr",
+      "beforeObjects": 65,
+      "afterObjects": 65,
+      "copperGeometryEqual": true,
+      "afterObjectKinds": [
+        "Flash"
+      ],
+      "afterApertures": [
+        "<rect aperture 0.3x1.5 [mm]>",
+        "<rect aperture 1.5x0.3 [mm]>",
+        "<rect aperture 5.2x5.2 [mm]>"
+      ],
+      "beforeFileSha256": "a689ed42dde4874755fa23355606ee324af28d082c94f08b99a5b562bb85798c",
+      "afterFileSha256": "592686f9ee9c39925d72c0d6afb7a678dc8aea70243b840460c6378c30b18037"
+    },
+    {
+      "layer": "B_Cu.gbr",
+      "beforeObjects": 83,
+      "afterObjects": 83,
+      "copperGeometryEqual": true,
+      "afterObjectKinds": [
+        "Flash"
+      ],
+      "afterApertures": [
+        "<circle aperture d=0.25 [mm]>"
+      ],
+      "beforeFileSha256": "0dcfea2cd8530a8cf20f06b5052dbaeafbbc187334123646449c535c0616f7bf",
+      "afterFileSha256": "0158ff2d2c4266defecfec18523a9cb98cb8e539d11d2cf5c2368d0010c539f7"
+    },
+    {
+      "layer": "F_Mask.gbr",
+      "beforeObjects": 65,
+      "afterObjects": 65,
+      "copperGeometryEqual": null,
+      "afterObjectKinds": [
+        "Flash"
+      ],
+      "afterApertures": [
+        "<rect aperture 0.35x1.55 [mm]>",
+        "<rect aperture 1.55x0.35 [mm]>",
+        "<rect aperture 5.3x5.3 [mm]>"
+      ],
+      "beforeFileSha256": "e3da07ad626b663c3ac92202f6a626629f3a561ed106a0c0ef4797678ebbb383",
+      "afterFileSha256": "ffb0c8dc7685b963a3e03a8b212f8986cfb5f934730b4a7c1cc5ffcc1036d324"
+    },
+    {
+      "layer": "B_Mask.gbr",
+      "beforeObjects": 83,
+      "afterObjects": 83,
+      "copperGeometryEqual": null,
+      "afterObjectKinds": [
+        "Flash"
+      ],
+      "afterApertures": [
+        "<circle aperture d=0.35 [mm]>"
+      ],
+      "beforeFileSha256": "86d895200963a2b6155bcd10403d12cc97301b0db374407aafc00e1d396e154b",
+      "afterFileSha256": "f20cb22af24eca2b24232f3b4d8eb2e0e8387768b7b4385f00aed4f40c56566a"
+    },
+    {
+      "layer": "F_Paste.gbr",
+      "beforeObjects": 0,
+      "afterObjects": 68,
+      "copperGeometryEqual": null,
+      "afterObjectKinds": [
+        "Flash"
+      ],
+      "afterApertures": [
+        "<rect aperture 0.3x1.5 [mm]>",
+        "<rect aperture 1.5x0.3 [mm]>",
+        "<rect aperture 2.0x2.0 [mm]>"
+      ],
+      "beforeFileSha256": "8599c0115a0ea43e150c57920389f3878454a5f0f04d9cc3784fa45baf6265b7",
+      "afterFileSha256": "dd0c23a7511a6ae8c655d5cb89e3bbb55ba749941cbf1e50ac1ec934684c43a5"
+    },
+    {
+      "layer": "B_Paste.gbr",
+      "beforeObjects": 0,
+      "afterObjects": 83,
+      "copperGeometryEqual": null,
+      "afterObjectKinds": [
+        "Region"
+      ],
+      "afterApertures": [
+        "None"
+      ],
+      "beforeFileSha256": "46eb4261a0a8f4a853898f60db341cfd2d646eafe8637e391b87041ae90e6027",
+      "afterFileSha256": "6bc243a3f8f0f68ace1f548a77fe4bae6872a566bbf2f667d4b5e02a83cd8963"
+    }
+  ],
+  "avcRoundedSquareNominalAreaMm2": 0.060353981633974485,
+  "minimumPlottedRoundedSquareAreaMm2": 0.06034136029999995,
+  "maximumArcApproximationInwardErrorMm": 6.022718974137975e-05,
+  "epPasteCoverageFraction": 0.5917159763313609,
+  "manufacturingApproval": false,
+  "fullBoardCamPassed": false
+}
