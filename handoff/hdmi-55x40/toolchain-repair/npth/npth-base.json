@@ -1,0 +1,56 @@
+{
+  "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "checkerSha256": "ce6034c2f3cbe5f42e0d2de25f452d95537ede76431523c0d10810b1b12ad0dd",
+  "primitiveProducerSha256": "9e2e820062bd0fcef1653fb3284729d3e19e57f6e2334e081e4d1db9f300eb3e",
+  "inputSha256": {
+    "plan.json": "ff47bd4b24f109919329f8a59fa1887af64621531c1e0125aa17b56f9ec7b4e9",
+    "routes.json": "dbe09e31362e6e331e35af72d26c3cc95c31c0d8b437273761848e27da3da248"
+  },
+  "requiredProjectGapMm": 0.2,
+  "toleranceMm": 1e-06,
+  "minimumByCopperKind": {
+    "pad": {
+      "gapMm": 1.1714595507413983,
+      "hole": "pcb_hole_0",
+      "layer": "top",
+      "kind": "pad",
+      "object": "pcb_smtpad_1254"
+    },
+    "track": {
+      "gapMm": 0.24397403796462447,
+      "hole": "pcb_hole_0",
+      "layer": "inner1",
+      "kind": "track",
+      "object": "source_net_74_35:0"
+    },
+    "via": {
+      "gapMm": 0.5262496096189526,
+      "hole": "pcb_hole_0",
+      "layer": "top",
+      "kind": "via",
+      "object": "m_via_865"
+    },
+    "pour": {
+      "gapMm": 0.3704650534085183,
+      "hole": "pcb_hole_0",
+      "layer": "inner1",
+      "kind": "pour",
+      "object": "m_pour_2923"
+    }
+  },
+  "comparisonsByKind": {
+    "pad": 5328,
+    "track": 84700,
+    "via": 24648,
+    "pour": 4092
+  },
+  "findings": [],
+  "passed": true,
+  "manufacturingApproval": false,
+  "scope": "Supplemental0.2mm NPTH-to-all-copper project screen, not an inferred universal supplier rule.",
+  "limitations": [
+    "Uses actual native polygons/analytic primitive distances; tolerance and physical process variation remain separate.",
+    "Test-point pads omitted by the existing manufacturing convention; unsupported primitive types fail in the producer.",
+    "This supplemental project threshold is not supplier acceptance or manufacturing approval."
+  ]
+}

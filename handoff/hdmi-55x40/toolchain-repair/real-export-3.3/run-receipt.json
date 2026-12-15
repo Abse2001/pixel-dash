@@ -6,9 +6,12 @@
   "artifactsSha256": {
     "module-gerbers.zip": "e1a9597728d5e03d1d66df56b22055128d478251035b2637a49fabc6e0253e4f",
     "audit.json": "218f1bbf2c1bd2995ed7a01e279ff57e578e9a56ba23aebb65e909ba576cede5",
-    "native-fabrication-check.json": "a69eee64b335e0cd215fe053edfb338cf1d8248bda3d11763e97b7fe20e687d0",
+    "native-fabrication-check.json": "2f2b3e76f86e7f894792cfc7b756c91940fab6f0b89f304e0fe90099e3ece753",
     "bom.csv": "574dda602011fad1fc134bb7ed3c3230747fa2fae844198e9c66fea5ff83232d",
-    "cpl-native-orientation-review.csv": "ee7b2b97dbbb3afac286acf846f16c0e6518248b2b632e18e4f294089f47b2ef"
+    "cpl-native-orientation-review.csv": "ee7b2b97dbbb3afac286acf846f16c0e6518248b2b632e18e4f294089f47b2ef",
+    "native-drills.json": "eab7e8a01dda41a175b1d96706caf4a41717cf3f6feb3dee3d601c0e3b328e85",
+    "native-npth.json": "5669f65ed70e66580bbb8ed70b1bdae95d419bdca98fbe537d2cc63c87627a31",
+    "composite-gate.log": "2f2b3e76f86e7f894792cfc7b756c91940fab6f0b89f304e0fe90099e3ece753"
   },
   "executedExportSourcesSha256": {
     "export.ts": "cea4f24b7766c7f73659e2d954c23e71e343f483a26bb53110e81722cb284e11",
@@ -21,5 +24,6 @@
   "factoryAssemblyFileReadiness": false,
   "manufacturingApproval": false,
   "scope": "Real export entrypoint plus actual independent composite artwork gate; no substituted plan-items or physical/order approval",
-  "actualCompositeCheckerSha256": "4e99b36efddcc86fc28c2d9b6a40a779b7257efb1598452d9b43059de4364cd2"
+  "actualCompositeCheckerSha256": "3d89e171b63ba7696b97038e9785b726ded292cdc4c2f98d6eae262d4c4020d6",
+  "supplementalGateScope": "Actual post-export via-specific drill and project NPTH all-copper checks; artwork bytes unchanged. Composite checker re-executed exit0."
 }

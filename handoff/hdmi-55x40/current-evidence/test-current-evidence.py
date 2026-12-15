@@ -6,6 +6,9 @@ with tempfile.TemporaryDirectory(prefix='hdmi-evidence-controls-') as td:
  copyroot=pathlib.Path(td);dest=copyroot/here.relative_to(root);dest.mkdir(parents=True)
  for n in ['check-current-evidence.py','reviewed-contract.json']:shutil.copyfile(here/n,dest/n)
  for row in contract['artifacts'].values():p=copyroot/row['path'];p.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(root/row['path'],p)
+ bsp=json.loads((root/contract['artifacts']['bsp']['path']).read_text())
+ for name in bsp['sourceFilesSha256']:
+  source=root/'software/am3354-cm4'/name;target=copyroot/'software/am3354-cm4'/name;target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(source,target)
  def run(name,data,expected_error):
   p=dest/'control-manifest.json';p.write_text(json.dumps(data));r=subprocess.run([sys.executable,str(dest/'check-current-evidence.py'),str(p)],capture_output=True,text=True);d=json.loads(r.stdout);assert r.returncode==1 and d['manufacturingApproval'] is False
   assert bool(d['artifactErrors'])==expected_error

@@ -18,6 +18,10 @@ export async function exportNative(manifestPath:string){
  console.log('Native export: actual DFM')
  // Actual geometry and connectivity entry points; no success receipt supplied by the caller.
  writeFileSync(join(out,'native-dfm.json'),run([python,join(dir,'audit-native-dfm.py'),m.native,dir,'--expected-native-sha256',sha]))
+ console.log('Native export: actual drill policy')
+ writeFileSync(join(out,'native-drills.json'),run([python,join(dir,'audit-native-drills.py'),m.native,'--expected-native-sha256',sha]))
+ console.log('Native export: supplemental NPTH project screen')
+ writeFileSync(join(out,'native-npth.json'),run([python,join(dir,'audit-npth-all-copper.py'),m.native,dir,'--expected-native-sha256',sha]))
  console.log('Native export: actual rendered connectivity')
  const connectivity=join(out,'native-connectivity.json')
  run([python,join(dir,'check-rendered-connectivity.py')],{FEASIBILITY_CIRCUIT:m.native,EXACT_REPORT:connectivity})

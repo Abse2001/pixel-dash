@@ -1,6 +1,6 @@
 # Current HDMI evidence integrity inventory
 
-Manufacturing HOLD. This separately named checker leaves every legacy gate unchanged. Its fixed, digest-pinned contract identifies 32 reviewed artifacts and the exact base/fitted native IDs. It checks actual bytes, not a manifest's claimed pass labels. The supplied manifest cannot remove required artifact IDs or mandatory external evidence classes.
+Manufacturing HOLD. This separately named checker leaves every legacy gate unchanged. Its fixed, digest-pinned contract identifies 32 reviewed artifacts and the exact base/fitted native IDs. Its BSP/image entries now bind the matching canonical 74.25 MHz MS7210 image and 103-check receipt; canonical source-file hashes are also checked against the live repository. The earlier 102-check and isolated ADV 112-check lineages remain separately preserved. It checks actual bytes, not a manifest's claimed pass labels. The supplied manifest cannot remove required artifact IDs or mandatory external evidence classes.
 
 Run from the repository:
 

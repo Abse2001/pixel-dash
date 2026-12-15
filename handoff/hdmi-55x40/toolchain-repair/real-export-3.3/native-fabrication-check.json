@@ -1,5 +1,5 @@
 {
-  "checkerSha256": "4e99b36efddcc86fc28c2d9b6a40a779b7257efb1598452d9b43059de4364cd2",
+  "checkerSha256": "3d89e171b63ba7696b97038e9785b726ded292cdc4c2f98d6eae262d4c4020d6",
   "nativeSha256": "5f0dbdccd268ae7019fff969cc395c500adc8f9d9bc7bdc8e57471a0b83cc53e",
   "fabricationArtworkChecksPassed": true,
   "factoryAssemblyFileReadiness": false,
@@ -17,6 +17,14 @@
     {
       "passed": true,
       "check": "Actual analytic native DFM has matching producer and revision"
+    },
+    {
+      "passed": true,
+      "check": "Actual via diameters, hole spacing and scoped foreign-copper drill checks match producer/revision"
+    },
+    {
+      "passed": true,
+      "check": "Supplemental project NPTH all-copper screen matches actual producer/inputs; not a universal supplier rule"
     },
     {
       "passed": true,
@@ -61,6 +69,8 @@
   ],
   "artifactsSha256": {
     "native-dfm.json": "fc0f59b028776c185d0e79ecf2f56a7830d700e827cde5debcce5a80054e76c1",
+    "native-drills.json": "eab7e8a01dda41a175b1d96706caf4a41717cf3f6feb3dee3d601c0e3b328e85",
+    "native-npth.json": "5669f65ed70e66580bbb8ed70b1bdae95d419bdca98fbe537d2cc63c87627a31",
     "native-connectivity.json": "0c5d9290d011e5531e090d4112f3a36b1583e5032310fce8f85387f559d7f280",
     "protected-lands.json": "29ff7e9983e3eb0af39ea941dd0c4408d1809e05bb265c6f4bdcf9d7de72e8b1",
     "native-body.json": "f877b6260141a739fa7e8769325919e842936574d6e383707cef9db047fffc91",

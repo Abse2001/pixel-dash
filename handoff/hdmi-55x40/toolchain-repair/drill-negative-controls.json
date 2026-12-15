@@ -1,0 +1,27 @@
+{
+  "allPassed": true,
+  "tests": [
+    {
+      "syntheticControl": "nominal-boundary",
+      "expectedPassed": true,
+      "actualPassed": true,
+      "exitCode": 0,
+      "checkerSha256": "7d05f0245c821ceb942c17cbcb8d465ab087dc385c87b4a8bfbce8639e95f55d"
+    },
+    {
+      "syntheticControl": "undersize-via",
+      "expectedPassed": false,
+      "actualPassed": false,
+      "exitCode": 1,
+      "checkerSha256": "7d05f0245c821ceb942c17cbcb8d465ab087dc385c87b4a8bfbce8639e95f55d"
+    },
+    {
+      "syntheticControl": "sub-0.2-trace-clearance",
+      "expectedPassed": false,
+      "actualPassed": false,
+      "exitCode": 1,
+      "checkerSha256": "7d05f0245c821ceb942c17cbcb8d465ab087dc385c87b4a8bfbce8639e95f55d"
+    }
+  ],
+  "actualNativeModified": false
+}

@@ -6,7 +6,7 @@ from pathlib import Path
 # Changing the contract is a reviewed revision, never inferred from a supplied manifest.
 ROOT=Path(__file__).resolve().parents[3]
 CONTRACT=Path(__file__).with_name('reviewed-contract.json')
-CONTRACT_SHA256='c0750377f86ab01b9fa94b7ae790da86ce43b41e0333ede664163ce6e2aafd05'
+CONTRACT_SHA256='54bd1e049bf7e8d95f69ceaddd04b1330d03997cdfda9eea49be944278e0b3ac'
 NATIVE='957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8'
 FITTED={'1.8':'850e9f8cc33b0cdf3b561b5e075b5fe397d9cb824be2870e47b9d67b235aee33','3.3':'5f0dbdccd268ae7019fff969cc395c500adc8f9d9bc7bdc8e57471a0b83cc53e'}
 # Schema requirements cannot be removed by editing a manifest's field lists.
@@ -45,6 +45,11 @@ def main():
    if got!=want:raise ValueError('Artifact contract changed')
    if digest(local_file(got['path']).read_bytes())!=want['sha256']:raise ValueError('Artifact bytes changed')
   except (ValueError,OSError,KeyError) as exc:errors.append(ident+': '+str(exc))
+ try:
+  bsp=read_json(local_file(expected['bsp']['path']))
+  for name,want in bsp['sourceFilesSha256'].items():
+   if digest(local_file('software/am3354-cm4/'+name).read_bytes())!=want:errors.append('Canonical BSP source mismatch: '+name)
+ except (ValueError,KeyError,OSError) as exc:errors.append('Canonical BSP source binding: '+str(exc))
  records=manifest.get('externalRecords',{})
  if not isinstance(records,dict) or set(records)-set(EXTERNAL):errors.append('Invalid external record IDs');records={}
  for ident,(kind,fields) in EXTERNAL.items():
@@ -58,6 +63,7 @@ def main():
    result=record.get('results',{})
    if not isinstance(result,dict) or any(not typed(result.get(k),typ) for k,typ in fields.items()):raise ValueError('Required typed results missing')
    if ident=='calibrated-four-channel-hdmi' and set(result['channelResults'])!={'TX0','TX1','TX2','CLK'}:raise ValueError('Four channel results required')
+   if ident=='hardware-boot-ddr-stress' and result['imageSha256']!=expected['image']['sha256']:raise ValueError('Hardware record uses a different canonical image')
    if ident=='full-native-ddr-electrical' and result['allSignalViasBound'] is not True:raise ValueError('Full native signal-via binding missing')
    if ident=='assembly-bom-cpl-review' and result['exactSupplierCodesComplete'] is not True:raise ValueError('Supplier codes incomplete')
    raw=record.get('rawEvidenceFiles')

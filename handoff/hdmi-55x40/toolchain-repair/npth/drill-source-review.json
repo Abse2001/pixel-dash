@@ -1,0 +1,24 @@
+{
+  "observedUtc": "2026-12-15T12:15:56Z",
+  "primarySourceUrl": "https://jlcpcb.com/capabilities/Capabilities",
+  "canonicalUrl": "https://jlcpcb.com/capabilities/pcb-capabilities",
+  "sourceKind": "Official public JLCPCB rigid PCB capabilities, Drilling table; live web text extraction, not archived PDF",
+  "rules": {
+    "viaHoleToHoleSpacingMm": 0.2,
+    "padHoleToHoleSpacingMm": 0.45,
+    "minimumViaHoleMm": 0.15,
+    "minimumViaLandDiameterMm": 0.25,
+    "holePositionToleranceMm": 0.075,
+    "averagePlatingThicknessUm": 18,
+    "npthToTrackMm": 0.2,
+    "pthToTrackMinimumMm": 0.28,
+    "pthToTrackRecommendedMm": 0.35,
+    "innerViaHoleToCopperMm": 0.2,
+    "innerPthPadHoleToCopperMm": 0.3,
+    "npthPadAnnularRingRecommendedMm": 0.45
+  },
+  "interpretation": "Keep via-hole spacing distinct from pad-hole spacing. Compare edge spacing using the actual object class and actual hole diameter. A via0.25mm minimum wall gap exceeds the stated0.2mm via spacing; this is not a universal0.2mm all-copper rule or manufacturing approval. Physical process tolerances remain applicable.",
+  "noContact": true,
+  "manufacturingApproval": false,
+  "missingRule": "The table does not explicitly provide universal NPTH-to-all-pad/pour copper clearance; do not infer one from NPTH annular-ring recommendation."
+}
