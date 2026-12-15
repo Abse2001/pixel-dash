@@ -34,3 +34,23 @@ Every old/new disc, possible stub/envelope and swept envelope has zero intersect
 Read-only.300mm new-disc intersections with actual foreign copper are:813 removes hypothetical.019026mm² from VDDS_DDR2930,.011592from CPU_PORZ3745 and.004076from PI_LED_NPWR3784;817/.105155 and935/.169154 from2930. None is whole-record ledger-bound, and every removed-copper support is outside all measured ROIs. Circle/capsule numerical areas use512segments/quadrant; margins are millimetres, far larger than sub-micrometre chord error. These are analytical prospective differences only; no copper subtraction was written.
 
 A future actual candidate must demonstrate only its named allowed differences, unchanged18-record/149DDRsignal-via protections and protected components, exterior changed-copper supports on every affected layer, correct reconnection, no new/worsened native electrical/clearance findings, updated DC/CAM and relevant return-path qualification. An exterior antipad is not a global power-plane, SI or manufacturing pass. The current board remains HOLD. No order, contact, merge or reference rebaseline.
+
+
+## Final four-site fine-TOP90 opportunity
+
+`joint-four-review.json` separately covers the final supplied TOP90 centre(−15.95,−15.45), keeps826 fixed and binds the exact root17-artifact search packet/joint selector. The selector is independently replayed byte-for-byte; this does not rerun or endorse all finite metal-search predicates as a full routing pass. Candidate sites813→(−13.325,−18.4999),870→(−13.75,−18.45),817→(−18.55,−12.75),935→(−19.85,−16.05) remain opportunities, not native moves.
+
+| Via | .300mm swept-envelope gap to DDR rectangle | DDR.5buffer gap | Nearest secondary gap |
+| --- | --- | --- | --- |
+|813|5.599900|5.727571|16.264486|
+|870|6.000000|6.206274|16.663071|
+|817|1.300000|3.649000|21.815831|
+|935|4.350000|6.801762|23.444892|
+
+All old/new discs, straight.150mm possible stub copper, its.175mm clearance envelope and conservative.300mm sweep are exterior to every existing ROI. New-disc cuts touch2930 only for813/817/935;870 touches2930 plus GND2968/2986. None is among the whole-record DDR-ledger pours. The nominal closest pair813/870 has.177919397mm land gap,.277919397mm bore gap and.227919397mm foreign-bore-to-land gap; process tolerances are not qualified.
+
+**Projected straight GND813 and SYSBOOT5-870 centreline stubs cross at(−12.5193159,−17.6012523).** Such stubs would short if routed on the same layer. No actual stub/short is asserted: joint or different-layer routing and full actual connectivity/spacing checks are required. ROI exteriority cannot be presented as a route pass.
+
+The sibling protected-lineage-review packet is independently executed on recovered957→held50:39changed pour records,437ROIs,zero new protected-region intrusions. Per-record comparison prevents overlapping same-net pours hiding a changed record. This is incremental evidence only. Both original historical guard failures remain explicitly unsuppressed; the older immutable model versus approved13876615-native reference mismatch is being investigated separately. No current-native gate or baseline is refreshed here. Actual50 is not promoted to a common release by this pour-only paper.
+
+The cleanup receipt removes only this worker's hash-identical, completed old-v35 temporary raw copy after comparison with its retained gzip; source/base/delta/log/report/final artifacts remain. No fresh export batch was run under the low disk condition.
