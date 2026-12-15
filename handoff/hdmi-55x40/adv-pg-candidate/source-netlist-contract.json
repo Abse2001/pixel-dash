@@ -1,0 +1,331 @@
+{
+  "kind": "ELECTRICAL_NETLIST_SOURCE_CONTRACT_NOT_NATIVE_ADOPTED",
+  "basisNativeSha256": "8e7deae0f92fe9152d22b1a14088e6738e155ceba486d223dd8f4ff8834b87d3",
+  "parts": {
+    "U_VIDEO_SW": {
+      "mpn": "SN74LVC1G07DCKR",
+      "pins": {
+        "1": null,
+        "2": "SW_ADV_VIDEO_OE_N",
+        "3": "GND",
+        "4": "VIDEO_OD_N",
+        "5": "GPIO_IO"
+      }
+    },
+    "U_VIDEO_PG_SWITCH": {
+      "mpn": "TMUX1511RSVR",
+      "pins": {
+        "1": "VIDEO_RAILS_OK",
+        "2": "VIDEO_OD_N",
+        "3": "HW_ADV_VIDEO_OE_N",
+        "4": "GND",
+        "5": "GND",
+        "6": "GND",
+        "7": null,
+        "8": "GND",
+        "9": "GND",
+        "10": "GND",
+        "11": "GND",
+        "12": null,
+        "13": "GND",
+        "14": "GND",
+        "15": "GND",
+        "16": "VIN_5V"
+      }
+    },
+    "R_VIDEO_SW_DISABLE": {
+      "mpn": "TNPW040210K0BEED",
+      "ohm": 10000,
+      "pins": {
+        "1": "GPIO_IO",
+        "2": "SW_ADV_VIDEO_OE_N"
+      }
+    },
+    "R_VIDEO_PG_UP": {
+      "mpn": "TNPW040210K0BEED",
+      "ohm": 10000,
+      "pins": {
+        "1": "CM4_3V3",
+        "2": "VIDEO_RAILS_OK"
+      }
+    },
+    "R_VIDEO_PG_PD": {
+      "mpn": "TNPW0402100KBEED",
+      "ohm": 100000,
+      "pins": {
+        "1": "VIDEO_RAILS_OK",
+        "2": "GND"
+      }
+    },
+    "U_VIDEO_PG_A": {
+      "mpn": "LTC2962HUD#TRPBF",
+      "pins": {
+        "1": "VIN_5V",
+        "2": "VIN_5V",
+        "3": "GND",
+        "4": "VIN_5V",
+        "5": "VIDEO_RAILS_OK",
+        "6": "GND",
+        "7": "VIN_5V",
+        "12": "VIDEO_PG_REF_A",
+        "17": "GND",
+        "8": "VIDEO_PG_REF_A",
+        "9": "VIDEO_PG_REF_A",
+        "10": "VIDEO_PG_CFG_RAW",
+        "11": "VIDEO_PG_CFG_GPIO",
+        "16": "GPIO_IO",
+        "15": "CM4_3V3",
+        "14": "VIDEO_SENSE_D",
+        "13": "VIDEO_SENSE_A"
+      }
+    },
+    "U_VIDEO_PG_B": {
+      "mpn": "LTC2962HUD#TRPBF",
+      "pins": {
+        "1": "VIN_5V",
+        "2": "VIN_5V",
+        "3": "GND",
+        "4": "VIN_5V",
+        "5": "VIDEO_RAILS_OK",
+        "6": "GND",
+        "7": "VIN_5V",
+        "12": "VIDEO_PG_REF_B",
+        "17": "GND",
+        "8": "VIDEO_PG_REF_B",
+        "9": "VIDEO_PG_REF_B",
+        "10": "VIDEO_PG_CFG_VIN",
+        "11": "VIDEO_PG_REF_B",
+        "16": "VIDEO_SENSE_P",
+        "15": "VIN_5V",
+        "14": "VIDEO_SENSE_ADV3",
+        "13": "VIN_5V"
+      }
+    },
+    "R_VIDEO_CFG_GPIO_UP": {
+      "mpn": "TNPW040240K2BEED",
+      "ohm": 40200,
+      "pins": {
+        "1": "VIDEO_PG_REF_A",
+        "2": "VIDEO_PG_CFG_GPIO"
+      }
+    },
+    "R_VIDEO_CFG_GPIO_DN": {
+      "mpn": "TNPW0603110KBEED",
+      "ohm": 110000,
+      "pins": {
+        "1": "VIDEO_PG_CFG_GPIO",
+        "2": "GND"
+      }
+    },
+    "R_VIDEO_CFG_RAW_UP": {
+      "mpn": "TNPW040240K2BEED",
+      "ohm": 40200,
+      "pins": {
+        "1": "VIDEO_PG_REF_A",
+        "2": "VIDEO_PG_CFG_RAW"
+      }
+    },
+    "R_VIDEO_CFG_RAW_DN": {
+      "mpn": "TNPW0603110KBEED",
+      "ohm": 110000,
+      "pins": {
+        "1": "VIDEO_PG_CFG_RAW",
+        "2": "GND"
+      }
+    },
+    "R_VIDEO_CFG_VIN_UP": {
+      "mpn": "TNPW040220K0BEED",
+      "ohm": 20000,
+      "pins": {
+        "1": "VIDEO_PG_REF_B",
+        "2": "VIDEO_PG_CFG_VIN"
+      }
+    },
+    "R_VIDEO_CFG_VIN_DN": {
+      "mpn": "TNPW0603130KBEED",
+      "ohm": 130000,
+      "pins": {
+        "1": "VIDEO_PG_CFG_VIN",
+        "2": "GND"
+      }
+    },
+    "R_VIDEO_SENSE_D_UP": {
+      "manufacturerOrderDescription": "TNPU0603 18K7 0.02% T-20 ET1 e3",
+      "ohm": 18700,
+      "pins": {
+        "1": "ADV_DVDD_1V8",
+        "2": "VIDEO_SENSE_D"
+      }
+    },
+    "R_VIDEO_SENSE_D_DN": {
+      "manufacturerOrderDescription": "TNPU0603 7K50 0.02% T-20 ET1 e3",
+      "ohm": 7500,
+      "pins": {
+        "1": "VIDEO_SENSE_D",
+        "2": "GND"
+      }
+    },
+    "R_VIDEO_SENSE_A_UP": {
+      "manufacturerOrderDescription": "TNPU0603 18K7 0.02% T-20 ET1 e3",
+      "ohm": 18700,
+      "pins": {
+        "1": "ADV_AVDD_1V8",
+        "2": "VIDEO_SENSE_A"
+      }
+    },
+    "R_VIDEO_SENSE_A_DN": {
+      "manufacturerOrderDescription": "TNPU0603 7K50 0.02% T-20 ET1 e3",
+      "ohm": 7500,
+      "pins": {
+        "1": "VIDEO_SENSE_A",
+        "2": "GND"
+      }
+    },
+    "R_VIDEO_SENSE_P_UP": {
+      "manufacturerOrderDescription": "TNPU0603 18K7 0.02% T-20 ET1 e3",
+      "ohm": 18700,
+      "pins": {
+        "1": "ADV_PLL_1V8",
+        "2": "VIDEO_SENSE_P"
+      }
+    },
+    "R_VIDEO_SENSE_P_DN": {
+      "manufacturerOrderDescription": "TNPU0603 7K50 0.02% T-20 ET1 e3",
+      "ohm": 7500,
+      "pins": {
+        "1": "VIDEO_SENSE_P",
+        "2": "GND"
+      }
+    },
+    "C_VIDEO_PG_A": {
+      "mpn": "CL05B104KO5NNNC",
+      "capacitanceFarad": 1e-07,
+      "pins": {
+        "1": "VIN_5V",
+        "2": "GND"
+      }
+    },
+    "C_VIDEO_PG_B": {
+      "mpn": "CL05B104KO5NNNC",
+      "capacitanceFarad": 1e-07,
+      "pins": {
+        "1": "VIN_5V",
+        "2": "GND"
+      }
+    },
+    "C_VIDEO_PG_SWITCH": {
+      "mpn": "CL05B104KO5NNNC",
+      "capacitanceFarad": 1e-07,
+      "pins": {
+        "1": "VIN_5V",
+        "2": "GND"
+      }
+    },
+    "C_VIDEO_SW": {
+      "mpn": "CL05B104KO5NNNC",
+      "capacitanceFarad": 1e-07,
+      "pins": {
+        "1": "GPIO_IO",
+        "2": "GND"
+      }
+    },
+    "R_VIDEO_SENSE_ADV3_UP": {
+      "manufacturerOrderDescription": "TNPU0603 40K7 0.02% T-50 ET1 e3",
+      "ohm": 40700,
+      "pins": {
+        "1": "ADV_3V3",
+        "2": "VIDEO_SENSE_ADV3"
+      }
+    },
+    "R_VIDEO_SENSE_ADV3_DN": {
+      "manufacturerOrderDescription": "TNPU0603 7K50 0.02% T-20 ET1 e3",
+      "ohm": 7500,
+      "pins": {
+        "1": "VIDEO_SENSE_ADV3",
+        "2": "GND"
+      }
+    }
+  },
+  "moveExistingPinsToRawCm4_3v3": {
+    "U_VIDEO_ISO": [
+      "B4",
+      "D4",
+      "H4",
+      "L4",
+      "N4",
+      "A1",
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "C_ISO_A0": [
+      "1"
+    ],
+    "C_ISO_A1": [
+      "1"
+    ],
+    "C_ISO_A2": [
+      "1"
+    ],
+    "C_ISO_A3": [
+      "1"
+    ],
+    "C_ISO_A4": [
+      "1"
+    ],
+    "R_VIDEO_OE": [
+      "1"
+    ]
+  },
+  "splitOldAdvVideoOeNet": {
+    "SW_ADV_VIDEO_OE_N": [
+      "U1.V17",
+      "U_VIDEO_SW.2",
+      "R_VIDEO_SW_DISABLE.2"
+    ],
+    "HW_ADV_VIDEO_OE_N": [
+      "U_VIDEO_PG_SWITCH.3",
+      "R_VIDEO_OE.2",
+      "U_VIDEO_ISO.A2",
+      "U_VIDEO_ISO.A3",
+      "U_VIDEO_ISO.A4",
+      "U_VIDEO_ISO.A5",
+      "U_VIDEO_ISO.A6"
+    ]
+  },
+  "hostPinDirectConnectionToHwOeForbidden": true,
+  "retainAllDataSignalsAndBsideRails": true,
+  "retirePriorDiscreteCsdSwitchProposal": true,
+  "retirePriorTlv3201UnqualifiedPgProposal": true,
+  "landPatternsForPgComponentsNotYetStaged": true,
+  "componentProcurementAvailable": false,
+  "physicalPass": false,
+  "manufacturingReady": false,
+  "additionalExistingPinChanges": {
+    "L_ADV_3.1": {
+      "from": "VDD_3V3",
+      "to": "CARRIER_LDO_3V3",
+      "requiredUpstreamBeforeCarrierLimiter": true,
+      "receiverPort": "U_HDMI_ADV.29",
+      "receiverNet": "ADV_3V3",
+      "adiAllowedV": [
+        3.15,
+        3.45
+      ],
+      "rawBuckHigh3p465VWouldExceedReceiverLimit": true
+    }
+  },
+  "existingR_VIDEO_OE": {
+    "resistanceOhm": 10000,
+    "pin1": "CM4_3V3",
+    "pin2": "HW_ADV_VIDEO_OE_N",
+    "primaryQualifiedMpnAndLandReviewRequired": true
+  },
+  "gpioBankTotalStressA": 0.25,
+  "additionalDriverCurrentWithinBankEnvelopeNotAddedAgain": true,
+  "postLimiterCarrierBudgetA": 0.216,
+  "adv3v3LoadBeforeLimiterEngineeringA": 0.005
+}

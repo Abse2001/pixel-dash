@@ -1,0 +1,161 @@
+{
+  "candidate": "RAW_VCCA_LT3045_QUADMONITOR_TMUX_SOURCE_CONTRACT_NOT_ADOPTED",
+  "mpns": {
+    "advLdo": "LT3045IDD#TRPBF",
+    "monitors": [
+      "LTC2962HUD#TRPBF",
+      "LTC2962HUD#TRPBF"
+    ],
+    "hostOpenDrain": "SN74LVC1G07DCKR",
+    "seriesSwitch": "TMUX1511RSVR"
+  },
+  "nominalAdvRawV": 1.835,
+  "advSetResistors": [
+    {
+      "description": "TNPU0603 18K2 0.02% T-20 ET1 e3",
+      "ohm": 18200
+    },
+    {
+      "mpn": "TNPW0402150RBEED",
+      "ohm": 150
+    }
+  ],
+  "bleeder": {
+    "mpn": "TNPW04021K50BEED",
+    "ohm": 1500,
+    "locatedBeforeDomainFilters": true
+  },
+  "fullLineLoadTemperatureSetCurrentA": [
+    9.8e-05,
+    0.000102
+  ],
+  "fullRangeOffsetV": [
+    -0.002,
+    0.002
+  ],
+  "minimumLoadA": 0.001,
+  "outputRatingA": 0.5,
+  "dropoutMaxAt300mAFullTemperatureV": 0.35,
+  "inputEffectiveCapacitanceMinimumMicroF": 4.7,
+  "outputStabilityEffectiveCapacitanceMinimumMicroF": 10,
+  "outputEngineeringHoldCapacitanceTargetMicroF": 20,
+  "esrMaxOhm": 0.02,
+  "eslMaxHenry": 2e-09,
+  "setExternalLeakageBudgetA": 1e-08,
+  "setLeakageQualified": false,
+  "screens": [
+    {
+      "hours": 1000,
+      "rawLowV": 1.7944503299999999,
+      "rawHighV": 1.87561767,
+      "allocatedDistributionAndFilterLossV": 0.019,
+      "filteredLowV": 1.77545033,
+      "filteredPgLowV": 1.7354194962423766,
+      "filteredPgHighV": 1.7579403497835946,
+      "startMarginV": 0.017509980216405374,
+      "pgThresholdAboveAdiMinV": 0.025419496242376605,
+      "rawHighBelowAdiMaxV": 0.014382329999999888,
+      "bleederMinA": 0.001191526171804968,
+      "adv3PgLowV": 3.1909867702499626,
+      "adv3PgHighV": 3.2357471986339164,
+      "adv3FilteredLowV": 3.2793241384115,
+      "inputCornerIncludesFullLineLoadTemperature": true,
+      "rippleAndTransientQualified": false
+    },
+    {
+      "hours": 8000,
+      "rawLowV": 1.79354912805,
+      "rawHighV": 1.87655565195,
+      "allocatedDistributionAndFilterLossV": 0.019,
+      "filteredLowV": 1.77454912805,
+      "filteredPgLowV": 1.734179463939333,
+      "filteredPgHighV": 1.7591986282766812,
+      "startMarginV": 0.015350499773318926,
+      "pgThresholdAboveAdiMinV": 0.024179463939333123,
+      "rawHighBelowAdiMaxV": 0.013444348049999943,
+      "bleederMinA": 0.0011903270758310824,
+      "adv3PgLowV": 3.1882890606101397,
+      "adv3PgHighV": 3.238485425923249,
+      "adv3FilteredLowV": 3.2793241384115,
+      "inputCornerIncludesFullLineLoadTemperature": true,
+      "rippleAndTransientQualified": false
+    }
+  ],
+  "thermal": {
+    "rawInputHighV": 3.465,
+    "outputCurrentEngineeringA": 0.2714731212618777,
+    "groundCurrentEngineeringAllowanceA": 0.025,
+    "groundCurrentRowIsAt500mA_NotGuaranteedAt271mA": true,
+    "powerW": 0.5403789852441536,
+    "vendorReferenceThetaCPerW": 34,
+    "junctionAtHypothetical85CUsingReferenceThetaC": 103.37288549830123,
+    "requiredMountedThetaFor125CAt85CBeforeUncertaintyCPerW": 74.02212353229693,
+    "mountedPathQualified": false
+  },
+  "gate": {
+    "outputLowWorstFromStatedRowsAnd2mVPcbV": 0.40358879834254147,
+    "outputHighWithSwitchOffOrUnpoweredV": 3.064685,
+    "outputHighIfHostBufferUnpoweredButSwitchOnV": 2.9843249999999997,
+    "avcControlVihV": 2,
+    "avcControlVilV": 0.8,
+    "pgNodeAtRaw0WithTwoMaxInternalPullupsV": 0.18263636363636365,
+    "tmuxControlVihV": 1.2,
+    "tmuxControlVilV": 0.45,
+    "tmuxRonMaxOhm": 4.5,
+    "tmuxPoweredOffLeakageMaxA": 2e-06,
+    "tmuxPoweredOffSignalLimitV": 3.6,
+    "tmuxControlTransitionMaxNsAtDataSheetFixture": 80,
+    "tmuxTestLoadPf": 15,
+    "tmuxPowerOnMaxUsAt1usSupplyRamp": 60,
+    "tmuxPowerOffMaxUsAt1usSupplyRamp": 4,
+    "hostBufferIoffMaxA": 1e-05,
+    "hostBufferSupplyMaxStaticPlusDeltaAllowanceA": 0.00051,
+    "oeRiseEngineeringCapBudgetPf": 50,
+    "oeRiseToVihEngineeringSeconds": 5.31011753121098e-07,
+    "oeCapacitanceAndNonFixtureTimingQualified": false
+  },
+  "monitors": {
+    "vccNet": "VIN_5V",
+    "dvccNet": "GND",
+    "rdisNet": "VIN_5V",
+    "resetOutputs": "WIRED_VIDEO_RAILS_OK",
+    "resetPullup": "10k to RAW_CM4_3V3",
+    "resetPulldown": "100k to GND",
+    "timeout": "RT tiedVIN_5V:160..240ms fulltemp afterallchannelsvalid",
+    "fullTemperatureSupplyCurrentMaxEachA": 0.00021,
+    "fullTemperatureResetLowMaxAt3mAV": 0.15,
+    "inputAdjAccuracyV": [
+      0.4975,
+      0.5025
+    ],
+    "inputAdjLeakageMaxA": 1.5e-08,
+    "senseToResetMaxSecondsAtTenPercentOverdrive": 4e-05,
+    "nearThresholdSenseToResetMaximumEstablished": false,
+    "mrPulseMinimumSeconds": 1.5e-07,
+    "mrToResetMaxSeconds": 1e-06,
+    "channelMap": {
+      "A.V1": "GPIO_IO fixed3.3V\u22126%:3.087..3.119V",
+      "A.V2": "RAW_CM4_3V3 fixed3.3V\u22126%:3.087..3.119V",
+      "A.V3": "ADV_DVDD_1V8 +ADJ18.7k/7.5k",
+      "A.V4": "ADV_AVDD_1V8 +ADJ18.7k/7.5k",
+      "B.V1": "ADV_PLL_1V8 +ADJ18.7k/7.5k",
+      "B.V2": "VIN_5V fixed5V\u22126%:4.675..4.725V",
+      "B.V3": "ADV_3V3 +ADJ40.7k/7.5k",
+      "B.V4": "unused +ADJ tiedVCC"
+    },
+    "gpioThresholdProtectsActual3VFunctionalEnvelopeNotProject3p135StaticScreen": true
+  },
+  "shutdown": {
+    "normal": "AssertSW_nOEhigh, verifyHWOE>=2V, keepallrailsvalid>=10us beforewithdrawsupplies",
+    "normalPowerDownRequiresSourceOrSoftwareCooperation": true,
+    "abruptInputRemoval": "TMUX4usoffboundonlyat1usVDDfall/3.6Vsignal/15pFfixture; otherfallratesnotguaranteed",
+    "localRailShort": "LTC40usboundstartsONLYafter10percentoverdrive; validpixelsnotguaranteedduringfault",
+    "twentyMicroFCapGuaranteesFortyMicrosecondValidPixels": false,
+    "effectiveCapRequiredForNaive40usValidPixelBoundMicroF": 170.79701076182957,
+    "absoluteMaximumAndBackfeedSafetyRequiresNativeTransientAudit": true
+  },
+  "procurementAvailable": false,
+  "nativeAdopted": false,
+  "physicalPass": false,
+  "manufacturingReady": false
+}
