@@ -1,0 +1,36 @@
+{
+  "scope": "Derived embedded kallsyms, not recovered original System.map bytes or a rebuild",
+  "inputSha256": {
+    "extractor": "e39db53723ae97f8fa45cae3626224212b382fef1318564b20ac3a7355530097",
+    "peewee": "4c5db9d2a3c4ae9a5725b229c29af51dbd063193f3a6c03b837974a90e44548c",
+    "holdout_image": "a21a6681cddfde74902bb38a86f0dd807b318c381e9592419ae839f1313e1b62",
+    "holdout_map": "f9769b33e1a7e2a6d2761dc6571331db6716ae939ade0d8dfe33a7dac0d37567",
+    "ms_image": "67285ecd451bff93ba10a36a441ba3733ec44208883115b8dce0ccceac4695df"
+  },
+  "holdoutRecoveredSymbols": 25983,
+  "holdoutActualLinkerSymbols": 44963,
+  "holdoutMismatchedTriples": 0,
+  "holdoutRecoveredSha256": "2b774b88e2091975e2668f2f82c35907ef99b8cecf5a31f6afc332e3322bd315",
+  "msRecoveredSymbols": 25864,
+  "msRecoveredSha256": "5f4d2eb14cfc1a8506a1f2679bdcef750d1bc9154d1a4d4c0adbb0e5c2bb39e7",
+  "msLinkedProbe": [
+    [
+      "c054b4c8",
+      "t",
+      "sdhci_omap_probe"
+    ]
+  ],
+  "negativeControls": [
+    {
+      "control": "ADV image substituted for MS",
+      "rejected": true
+    },
+    {
+      "control": "Required symbol removed from actual holdout map",
+      "rejected": true
+    }
+  ],
+  "sourceOrImageChanged": false,
+  "hardwareBootTested": false,
+  "manufacturingApproval": false
+}
