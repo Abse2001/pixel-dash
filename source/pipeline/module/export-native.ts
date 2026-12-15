@@ -15,6 +15,10 @@ export async function exportNative(manifestPath:string){
  const python=process.env.PCB_PYTHON??'python3'
  const hash=(b:any)=>createHash('sha256').update(b).digest('hex')
  if(m.planSha256!==hash(readFileSync(m.plan)))throw Error('Explicit plan digest mismatch')
+ console.log('Native export: source/physical completeness and registered land reviews')
+ writeFileSync(join(out,'native-source-completeness.json'),run([python,join(dir,'check-native-source-completeness.py'),manifestPath,join(out,'native-source-completeness.json')]))
+ console.log('Native export: all same-side reviewed body envelopes')
+ writeFileSync(join(out,'native-all-bodies.json'),run([python,join(dir,'audit-native-all-bodies.py'),m.native,join(out,'native-all-bodies.json'),'--expected-native-sha256',sha]))
  console.log('Native export: actual DFM')
  // Actual geometry and connectivity entry points; no success receipt supplied by the caller.
  writeFileSync(join(out,'native-dfm.json'),run([python,join(dir,'audit-native-dfm.py'),m.native,dir,'--expected-native-sha256',sha]))
@@ -37,7 +41,8 @@ export async function exportNative(manifestPath:string){
  const baselinePads=baseline.filter((x:any)=>x.type==='pcb_smtpad'&&!changed.has(baselineNames.get(baseline.find((c:any)=>c.type==='pcb_component'&&c.pcb_component_id===x.pcb_component_id)?.source_component_id) as string))
  const byId=new Map(cj.map((x:any)=>[x[x.type+'_id'],x]))
  for(const pad of baselinePads)if(JSON.stringify(byId.get(pad.pcb_smtpad_id))!==JSON.stringify(pad))throw Error('Independent retained land changed: '+pad.pcb_smtpad_id)
- writeFileSync(join(out,'protected-lands.json'),JSON.stringify({nativeSha256:sha,baselineSha256:hash(baselineRaw),retainedPads:baselinePads.length,reviewedLandChanges:[...changed],passed:true}))
+ const sourceReview=JSON.parse(readFileSync(join(out,'native-source-completeness.json'),'utf8')).reviewContract
+ writeFileSync(join(out,'protected-lands.json'),JSON.stringify({nativeSha256:sha,baselineSha256:hash(baselineRaw),retainedPads:baselinePads.length,reviewedLandChanges:[...changed],reviewRecordSha256:sourceReview.recordSha256,reviewRegistrySha256:sourceReview.registrySha256,passed:true}))
  console.log('Native export: reported courtyard/body review')
  run([python,join(dir,'audit-native-body.py'),m.native,m.plan,join(dir,'check-courtyard-exceptions.py'),join(out,'native-body.json')])
  console.log('Native export: Gerber conversion')

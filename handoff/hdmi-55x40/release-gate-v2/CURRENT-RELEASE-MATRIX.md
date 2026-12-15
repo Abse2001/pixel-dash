@@ -1,0 +1,20 @@
+# Current release matrix
+
+**No common revision is released. Manufacturing HOLD.** Stable archived ADV failure reference remains v11; newer trials and source proposals are preserved separately. Scoped passes cannot be combined across hashes.
+
+| Revision or evidence | Actual result | Remaining hold |
+| --- | --- | --- |
+| Exact MS7210 `957df71c`, fitted `850e9f8c`/`5f0dbdcc` | Archived v1 copper/connectivity/CAM evidence passes its stated scope. Current v2 fitted-body screen has22/23 unsupported envelopes and12 conservative clearance findings each. | Full body evidence, factory sourcing/orientation and physical/electrical qualification. |
+| ADV v11 `8e7deae0` | V1:72 opens,102 short contacts,591 DFM findings; no artwork. V2 controls reject56 unplaced sources. | Complete physical implementation and all subsequent gates. |
+| I2C/decoupler v16 `3c7a1e27`; DGKR v29 `734c4aa3` | V1:72 opens,99 contacts,581 DFM findings;12 scoped routes pass. V29 package/source reference is independently rebound. Current actual v2 v29 stops at56 unplaced sources before DFM/artwork. | Unrounded copper/paste process, global faults, source/power changes, full common-revision checks. |
+| PMIC/control v17/v18/v19/v23/v26 | Archived v1 DFM755/759/704/866/857 respectively; opens86/86/92/92/92. Retained local opportunities do not qualify full native placement or routing. | Rejected/regressing trials, unknown bodies and global reconnection. No promotion. |
+| Exact-order v30 `68d425b4` | One U_EXTRST source record changes; all physical and port rows stay equal to v29. | Row-span/CPL reference remain unqualified; no new copper or board pass inherited. |
+| PG/LT3045/LT3041 proposals | Scalar contracts, source ECO bindings and unit references are retained. Latest2.2k SW pull-up gives2.61187V in the stated reset corner. Old10k hypothesis is invalid;4.7k was superseded. | Not adopted into the native. PG placement, complete routes, dynamic/current/thermal/Ceff and measured fault behavior. Old control poses reserve specific older fragments. |
+| Firmware | Canonical MS103-check image and separate ADV124-check diagnostic image are preserved. ADV has no video-enable opt-in. | No hardware boot; no proof of physical OE state, interlock, clock, DDR or HDMI performance. |
+| Frozen MS evidence inventory |32 pinned artifacts match; nine required external evidence classes remain missing. | This inventory covers the MS identities, not an ADV release or a v2 fabrication pass. |
+
+The exact processor is AM3354BZCZD80:90°C maximum junction. The85°C copper-resistivity or hypothetical LDO-ambient screens do not establish a system ambient rating. Height checks must use actual native side/placement: C_CARRIER_HOLD is TOP in v29; no underside conflict is inferred from its generic height. The old bottom TCA DR1.75mm versus nominal1.5mm issue motivated DGKR1.1mm, whose actual mating clearance is still unqualified.
+
+Receiver limits, calibrated full-path HDMI/TMDS, mounted PCLK, source/return load distribution, hot/aged effective capacitance, thermal margins, startup/brownout and full DDR/hardware tests remain open on one common final revision. The intended SW/HW OE split is not implemented merely by compiling an optional kernel hook. The unchanged native shared10k OE cannot borrow the corrected proposal's reset margin.
+
+The top-level `index.tsx`/published prototype is older than the recovered native. Reproduce the original using its pinned118-base+delta; use explicit staged, source-bound native manifests for current export work. No new design is published, ordered, merged or marked ready by this checkpoint. Machine identities, receipts and tool versions are in `release-matrix.json`.

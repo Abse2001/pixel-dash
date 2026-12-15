@@ -1,0 +1,197 @@
+{
+  "commonRevisionReleased": false,
+  "manufacturingApproval": false,
+  "stableArchivedAdvFailureReference": "8e7deae0f92fe9152d22b1a14088e6738e155ceba486d223dd8f4ff8834b87d3",
+  "nativeRevisionsWithArchivedV1ActualFailures": [
+    {
+      "revision": "v11",
+      "nativeSha256": "8e7deae0f92fe9152d22b1a14088e6738e155ceba486d223dd8f4ff8834b87d3",
+      "exportGateVersion": 1,
+      "copperNets": 230,
+      "disconnectedNets": 72,
+      "shortContacts": 102,
+      "analyticDfmFindings": 591,
+      "artworkArchives": 0,
+      "promotedToCommonRelease": false,
+      "evidenceDirectory": "handoff/hdmi-55x40/adv7513-candidate/limiter-repair-increment"
+    },
+    {
+      "revision": "v16",
+      "nativeSha256": "3c7a1e27915f8de8891da74e3b1491ff0861decf653d9a263b6d44ecff2fd00b",
+      "exportGateVersion": 1,
+      "copperNets": 230,
+      "disconnectedNets": 72,
+      "shortContacts": 99,
+      "analyticDfmFindings": 581,
+      "artworkArchives": 0,
+      "promotedToCommonRelease": false,
+      "evidenceDirectory": "handoff/hdmi-55x40/adv7513-candidate/decoupler-pmic-increment/v16"
+    },
+    {
+      "revision": "v17",
+      "nativeSha256": "3affd4be60dfaaf688ce864dfecb53839efc0b195a40b239ec826f3ed772ee73",
+      "exportGateVersion": 1,
+      "copperNets": 230,
+      "disconnectedNets": 86,
+      "shortContacts": 143,
+      "analyticDfmFindings": 755,
+      "artworkArchives": 0,
+      "promotedToCommonRelease": false,
+      "evidenceDirectory": "handoff/hdmi-55x40/adv7513-candidate/decoupler-pmic-increment/v17"
+    },
+    {
+      "revision": "v18",
+      "nativeSha256": "c4c22f2827a112b03dad1b67f8ec9d6d649074cca064594c41b906f4b9d06af6",
+      "exportGateVersion": 1,
+      "copperNets": 230,
+      "disconnectedNets": 86,
+      "shortContacts": 144,
+      "analyticDfmFindings": 759,
+      "artworkArchives": 0,
+      "promotedToCommonRelease": false,
+      "evidenceDirectory": "handoff/hdmi-55x40/adv7513-candidate/decoupler-pmic-increment/v18"
+    },
+    {
+      "revision": "v19",
+      "nativeSha256": "7ce7c2fdd7ebbe2bd90e758dc5bd76dee970244779db6abf8925410b51436513",
+      "exportGateVersion": 1,
+      "copperNets": 230,
+      "disconnectedNets": 92,
+      "shortContacts": 148,
+      "analyticDfmFindings": 704,
+      "artworkArchives": 0,
+      "promotedToCommonRelease": false,
+      "evidenceDirectory": "handoff/hdmi-55x40/adv7513-candidate/control-placement-increment/v19"
+    },
+    {
+      "revision": "v23",
+      "nativeSha256": "b177c5dfb5f32e66341afb90dfdd0d0bf9f72204119ed968ca211f95efcf193a",
+      "exportGateVersion": 1,
+      "copperNets": 230,
+      "disconnectedNets": 92,
+      "shortContacts": 167,
+      "analyticDfmFindings": 866,
+      "artworkArchives": 0,
+      "promotedToCommonRelease": false,
+      "evidenceDirectory": "handoff/hdmi-55x40/adv7513-candidate/control-placement-increment/v23"
+    },
+    {
+      "revision": "v26",
+      "nativeSha256": "8b769a29676e04ada4c50647b910f2a9e4d5044e3b29b114fc1e6b81a71138ac",
+      "exportGateVersion": 1,
+      "copperNets": 230,
+      "disconnectedNets": 92,
+      "shortContacts": 162,
+      "analyticDfmFindings": 857,
+      "artworkArchives": 0,
+      "promotedToCommonRelease": false,
+      "evidenceDirectory": "handoff/hdmi-55x40/adv7513-candidate/control-placement-increment/v26"
+    },
+    {
+      "revision": "v29",
+      "nativeSha256": "734c4aa3f21031611d355817072e93c581fa23136a2d31c2a01cc57daba302d0",
+      "exportGateVersion": 1,
+      "copperNets": 230,
+      "disconnectedNets": 72,
+      "shortContacts": 99,
+      "analyticDfmFindings": 581,
+      "artworkArchives": 0,
+      "promotedToCommonRelease": false,
+      "evidenceDirectory": "handoff/hdmi-55x40/adv7513-candidate/tca-dgk-increment/v29"
+    }
+  ],
+  "actualV2V29Export": {
+    "toolchainGateVersion": 2,
+    "failedGate": "source-physical-completeness",
+    "analyticDfmInvoked": false,
+    "sourceUnplacedCount": 56,
+    "bodyUnknownCount": null,
+    "nativeSha256": "734c4aa3f21031611d355817072e93c581fa23136a2d31c2a01cc57daba302d0",
+    "planSha256": "4effa2c8fd7a1b576aa151f1134958aeb84dc8131bf9887d03076765171beb92",
+    "routesSha256": "fba9f80a5a4d3e29df5825fc5a3b8c7319dab700523260bfff5a2e7d125af972",
+    "entrypointHashes": {
+      "export.ts": "cea4f24b7766c7f73659e2d954c23e71e343f483a26bb53110e81722cb284e11",
+      "export-native.ts": "1e71a7b99f563531147b14c765c4dd012abb5f1f17ec69a9c27cbf1a4c7c72ac",
+      "audit-native-dfm.py": "9e2e820062bd0fcef1653fb3284729d3e19e57f6e2334e081e4d1db9f300eb3e",
+      "check-native-source-completeness.py": "fee729cf8ccddcb0654297eb57875368a341aaf292c645cc627156ac7a1b8ed5",
+      "audit-native-all-bodies.py": "0492a5118930d1abbc46ebd7531a2a211a8867962898061eac676f8590d20cbb",
+      "native_gate_common.py": "c54ca415ce60c3e0aed4f87dfc973fc65fdb4aa9ddfb310dc5b0decc6b46bb17",
+      "native-body-catalog.json": "b87e7215a9ba8487231976458a021a2a68151a45e730fdc4a615a4b83e44ad9b",
+      "native-review-registry.json": "ae69e0074aa73867a5e88a86bcf6117eb89c2c6eb1bebdcc0806987c6f844755",
+      "check-native-fabrication-files.py": "d63df92bcbf08c07a1c8134b83fbcc9e11f3841622b5a0bf30e024443e37aefd"
+    },
+    "exitCode": 1,
+    "elapsedSeconds": 3.0138890870002797,
+    "findingCount": null,
+    "actualDfmPassed": null,
+    "artworkArchivesGenerated": 0,
+    "fullBoardCamPassed": false,
+    "manufacturingHold": true
+  },
+  "sourceToolsetSha256": {
+    "export.ts": "cea4f24b7766c7f73659e2d954c23e71e343f483a26bb53110e81722cb284e11",
+    "export-native.ts": "1e71a7b99f563531147b14c765c4dd012abb5f1f17ec69a9c27cbf1a4c7c72ac",
+    "check-native-source-completeness.py": "fee729cf8ccddcb0654297eb57875368a341aaf292c645cc627156ac7a1b8ed5",
+    "audit-native-all-bodies.py": "0492a5118930d1abbc46ebd7531a2a211a8867962898061eac676f8590d20cbb",
+    "native_gate_common.py": "c54ca415ce60c3e0aed4f87dfc973fc65fdb4aa9ddfb310dc5b0decc6b46bb17",
+    "native-review-registry.json": "ae69e0074aa73867a5e88a86bcf6117eb89c2c6eb1bebdcc0806987c6f844755",
+    "native-body-catalog.json": "b87e7215a9ba8487231976458a021a2a68151a45e730fdc4a615a4b83e44ad9b",
+    "check-native-fabrication-files.py": "d63df92bcbf08c07a1c8134b83fbcc9e11f3841622b5a0bf30e024443e37aefd",
+    "export-native-assembly.py": "5c7f735bbc0d62d1ea2e0676e6386d398e30080b2fb6cb2d9a87366eca0865b9"
+  },
+  "currentBodyCatalogSha256": "b87e7215a9ba8487231976458a021a2a68151a45e730fdc4a615a4b83e44ad9b",
+  "originalMsBodyScreen": {
+    "1.8": {
+      "nativeSha256": "850e9f8cc33b0cdf3b561b5e075b5fe397d9cb824be2870e47b9d67b235aee33",
+      "unknownBodyCount": 22,
+      "conservativeBodyFindings": 12,
+      "axisFailures": 0,
+      "passed": false
+    },
+    "3.3": {
+      "nativeSha256": "5f0dbdccd268ae7019fff969cc395c500adc8f9d9bc7bdc8e57471a0b83cc53e",
+      "unknownBodyCount": 23,
+      "conservativeBodyFindings": 12,
+      "axisFailures": 0,
+      "passed": false
+    }
+  },
+  "originalMsEvidenceInventory": {
+    "artifactErrors": [],
+    "mandatoryExternalClassesMissing": 9,
+    "scope": "MS957/fitted identities only, not ADV or current full-gate approval"
+  },
+  "criticalResetProposal": {
+    "reviewedCriticalSourceCommit": "1b2dc5596d5517357d0be8e68ab4b714de1ceeee",
+    "modelScope": "Independent reset pull-down arithmetic plus exact producer replay; not a hardware/default-state guarantee",
+    "rSoftwarePullupOhm": 2200,
+    "resetPulldownMaxA": 0.00021,
+    "bufferInputMaxA": 5e-06,
+    "highNodeAtPgMinV": 2.6118672000000003,
+    "worstHighInputDropV": 0.4751328000000001,
+    "old10kResetHypothesisInvalid": true,
+    "fourPointSevenKDeltaIccFixtureNotCovered": true,
+    "logicQuiescentAllowanceIsEngineeringNotUniversalBound": true,
+    "actualNativeSharedOeChanged": false,
+    "byteIdenticalReplayedFiles": {
+      "electrical-contract.json": "b2fd6fafd4fee511fec4b9f1af21bec98130d7b790ca4dfd88da16b58d733ac7",
+      "revised-source-budget.json": "388af66fd211fcb2c5fb23f30f59b64b45a74890a79ff5b9f87aaa01982e27d4",
+      "negative-controls.json": "1283be1c4a64ae524e60b67b8f3d285f3048e35b98be2cd10201fe2fc7f551da"
+    },
+    "manufacturingApproval": false,
+    "pullupCurrentMaxA": 0.0015821339859731151,
+    "hostEnabledSinkIncludingBufferInputMaxA": 0.0015871339859731151
+  },
+  "software": {
+    "canonicalMsStaticChecks": 103,
+    "advDiagnosticStaticChecks": 124,
+    "advEnablePropertyPresent": false,
+    "hardwareBooted": false
+  },
+  "systemTemperatureLimit": {
+    "actualProcessorMpn": "AM3354BZCZD80",
+    "junctionMaxC": 90,
+    "notAnAmbientRating": true
+  },
+  "scope": "Evidence matrix only. No mixing scoped passes across geometry, source, tooling or software revisions."
+}

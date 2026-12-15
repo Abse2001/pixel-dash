@@ -1,5 +1,7 @@
 # HDMI 55 × 40 mm engineering checkpoint
 
+**Current status:** no common revision is released. See the [current release matrix](release-gate-v2/CURRENT-RELEASE-MATRIX.md) and [repaired v2 export gates](release-gate-v2/README.md). Current v2 export rejects56 unplaced ADV sources before artwork. Archived v1 copper/CAM results below do not establish v2 completion. The corrected2.2k software-OE pull-up is an unadopted source proposal; the unchanged native shared-OE default remains unqualified.
+
 ## Current independent reviews and candidate repair
 
 The [bounded PMIC relocation search](pmic-floorplan-search/README.md) is a read-only21-part/89-land proposal on v11. Its explicit core-capacitor sideflip preserves global pin coordinates/nets and passes the scoped neighbor screen, but the selected PMIC transform still has39 pad and13 native-body conflicts. Three negative controls replay successfully. It is not a pass for a subsequent SI native trial, screw-head clearance or full placement.
@@ -15,7 +17,7 @@ The [ADV limiter repair](adv7513-candidate/limiter-repair-increment/README.md) p
 
 Start with the [main handoff](../../HANDOFF-HDMI-55x40.md). This folder captures experimental geometry and verification evidence. Fabrication and assembly release remain on hold.
 
-## Latest local engineering layout
+## Recovered MS7210 artwork and archived v1 results
 
 **Recovery status:** exact delta and native layout recovered and hash-verified from final-transfer commit `9a0770dafd6e6566cef6ca981601199b2ca7990f`. The replay below now works. See [exact restoration and fresh checks](exact-recovery/README.md). Manufacturing hold remains; current checks and physical qualification must retain their stated scope.
 

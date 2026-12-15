@@ -1,0 +1,429 @@
+{
+  "testScriptSha256": "c17cced355a0d233959d2a1760181ccca10e15351a403ad68578f7c840579663",
+  "actualSourceToolsSha256": {
+    "export.ts": "cea4f24b7766c7f73659e2d954c23e71e343f483a26bb53110e81722cb284e11",
+    "export-native.ts": "1e71a7b99f563531147b14c765c4dd012abb5f1f17ec69a9c27cbf1a4c7c72ac",
+    "check-native-source-completeness.py": "fee729cf8ccddcb0654297eb57875368a341aaf292c645cc627156ac7a1b8ed5",
+    "audit-native-all-bodies.py": "0492a5118930d1abbc46ebd7531a2a211a8867962898061eac676f8590d20cbb",
+    "native_gate_common.py": "c54ca415ce60c3e0aed4f87dfc973fc65fdb4aa9ddfb310dc5b0decc6b46bb17",
+    "native-review-registry.json": "ae69e0074aa73867a5e88a86bcf6117eb89c2c6eb1bebdcc0806987c6f844755",
+    "native-body-catalog.json": "b87e7215a9ba8487231976458a021a2a68151a45e730fdc4a615a4b83e44ad9b",
+    "check-native-fabrication-files.py": "d63df92bcbf08c07a1c8134b83fbcc9e11f3841622b5a0bf30e024443e37aefd",
+    "export-native-assembly.py": "5c7f735bbc0d62d1ea2e0676e6386d398e30080b2fb6cb2d9a87366eca0865b9"
+  },
+  "controls": [
+    {
+      "case": "unplaced-physical-source",
+      "actualEntrypointExitCode": 1,
+      "candidateSha256": "a715b21bc56d89f54853f8c88e6f468bf069f248536249c9a1feb3fab7a85767",
+      "firstFailedGate": "native-source-completeness.json",
+      "noArtwork": true,
+      "noDfmSolverInvoked": true,
+      "rejectionVerified": true,
+      "logSha256": "59217deb9097d802160c4f5f4f8eb09e98b9f873447c6c7f92a7a72e188c27b6"
+    },
+    {
+      "case": "missing-electrical-land",
+      "actualEntrypointExitCode": 1,
+      "candidateSha256": "fa9e18e500ee13fc3252d1fdbf12a453d0330e05614764240798b956e5169edf",
+      "firstFailedGate": "native-source-completeness.json",
+      "noArtwork": true,
+      "noDfmSolverInvoked": true,
+      "rejectionVerified": true,
+      "logSha256": "e8486c10cb5320bba446b4919e04e84148be9da18beae3ac59d56c07abf27929"
+    },
+    {
+      "case": "altered-mechanical-hold-down",
+      "actualEntrypointExitCode": 1,
+      "candidateSha256": "0bef886b48acc93c2ef668cbbc23df6fff0f707328dcc6a74f3d86de3f03bde9",
+      "firstFailedGate": "native-source-completeness.json",
+      "noArtwork": true,
+      "noDfmSolverInvoked": true,
+      "rejectionVerified": true,
+      "logSha256": "70d2ed9bd8836d3c7e62315d474d9b2e7db924d0b3016c07caf89910457de3ab"
+    },
+    {
+      "case": "manifest-virtual-exemption-forbidden",
+      "actualEntrypointExitCode": 1,
+      "candidateSha256": "5f0dbdccd268ae7019fff969cc395c500adc8f9d9bc7bdc8e57471a0b83cc53e",
+      "firstFailedGate": "native-source-completeness.json",
+      "noArtwork": true,
+      "noDfmSolverInvoked": true,
+      "rejectionVerified": true,
+      "logSha256": "9c627d88a360bc259ae864f2ba444aee4cb253e9b4948badb275bc7c31b2fa71"
+    },
+    {
+      "case": "unregistered-land-exemption",
+      "actualEntrypointExitCode": 1,
+      "candidateSha256": "5f0dbdccd268ae7019fff969cc395c500adc8f9d9bc7bdc8e57471a0b83cc53e",
+      "firstFailedGate": "native-source-completeness.json",
+      "noArtwork": true,
+      "noDfmSolverInvoked": true,
+      "rejectionVerified": true,
+      "logSha256": "dcf50f887fc666334e12615a1ae85d69cb9a04e1961d17842d709a50daf76781"
+    },
+    {
+      "case": "digest-valid-but-unregistered-review",
+      "actualEntrypointExitCode": 1,
+      "candidateSha256": "5f0dbdccd268ae7019fff969cc395c500adc8f9d9bc7bdc8e57471a0b83cc53e",
+      "firstFailedGate": "native-source-completeness.json",
+      "noArtwork": true,
+      "noDfmSolverInvoked": true,
+      "rejectionVerified": true,
+      "logSha256": "a81790fe4304d4db6a1dd73c0461f8012012b0294459d466438df3e1fd9ded5f"
+    },
+    {
+      "case": "body-collision-without-diagnostic-markers",
+      "actualEntrypointExitCode": 1,
+      "candidateSha256": "aa351def43a639709889177190508030b1a4bcea2d3ad93ec8d6dded94954a04",
+      "firstFailedGate": "native-all-bodies.json",
+      "noArtwork": true,
+      "noDfmSolverInvoked": true,
+      "rejectionVerified": true,
+      "logSha256": "d94915d2719dffbdd9445162a8fb2574e667dffde1c7faaefd68cac0a19d3393"
+    },
+    {
+      "case": "unknown-body-no-native-box-fallback",
+      "actualEntrypointExitCode": 1,
+      "candidateSha256": "aec92ee4510f6470699a99e64be3665f7808f6222a5d9151be4b179bfb207e0a",
+      "firstFailedGate": "native-all-bodies.json",
+      "noArtwork": true,
+      "noDfmSolverInvoked": true,
+      "rejectionVerified": true,
+      "logSha256": "f7676414b195ad1ffba0d8b62b0f59c60244c108064a9d3eea1139e531201a2d"
+    },
+    {
+      "case": "body-axis-metadata-contradicts-actual-lands",
+      "actualEntrypointExitCode": 1,
+      "candidateSha256": "1b83887d68428297e17416d02aa642b4e4706b90fa072422459e52c9b77d01f7",
+      "firstFailedGate": "native-all-bodies.json",
+      "noArtwork": true,
+      "noDfmSolverInvoked": true,
+      "rejectionVerified": true,
+      "logSha256": "648b0363e19c47052270e9a65058eebfcc882d73e17679d7c6ffb39efc0a7aac"
+    },
+    {
+      "case": "current-v11-incomplete",
+      "actualEntrypointExitCode": 1,
+      "candidateSha256": "8e7deae0f92fe9152d22b1a14088e6738e155ceba486d223dd8f4ff8834b87d3",
+      "firstFailedGate": "native-source-completeness.json",
+      "noArtwork": true,
+      "noDfmSolverInvoked": true,
+      "rejectionVerified": true,
+      "logSha256": "3f462ce48adde8d41bbdf9a62ef39672f29777b5e1d9e8b07ed832142c66dc56"
+    }
+  ],
+  "allRejectionsVerified": true,
+  "additionalActualToolControls": [
+    {
+      "case": "composite-rejects-actual-body-failure",
+      "exitCode": 1,
+      "rejectionVerified": true
+    },
+    {
+      "case": "standalone-assembly-rejects-unplaced-source",
+      "exitCode": 1,
+      "noBomOrCpl": true,
+      "rejectionVerified": true
+    },
+    {
+      "case": "unmodified-actual-two-resistor-body-unit",
+      "exitCode": 0,
+      "bodyPairPassed": true,
+      "scope": "Unit body geometry only, not full-native/export/manufacturing approval"
+    }
+  ],
+  "allBodyGateReachedForV11": false,
+  "currentV11Outcome": {
+    "native-source-completeness.json": {
+      "passed": false,
+      "sourceComponentCount": 291,
+      "pcbComponentCount": 235,
+      "unplacedOrMultiplyPlaced": [
+        {
+          "sourceComponentId": "source_component_adv_R_ADV_REXT",
+          "reference": "R_ADV_REXT",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_R_ADV_PCLK",
+          "reference": "R_ADV_PCLK",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_L_ADV_D",
+          "reference": "L_ADV_D",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_L_ADV_A",
+          "reference": "L_ADV_A",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_L_ADV_P",
+          "reference": "L_ADV_P",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_L_ADV_3",
+          "reference": "L_ADV_3",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_C_ADV_D",
+          "reference": "C_ADV_D",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_C_ADV_A",
+          "reference": "C_ADV_A",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_C_ADV_P",
+          "reference": "C_ADV_P",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_C_ADV_3",
+          "reference": "C_ADV_3",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_C_ADV_PIN1",
+          "reference": "C_ADV_PIN1",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_C_ADV_PIN11",
+          "reference": "C_ADV_PIN11",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_C_ADV_PIN31",
+          "reference": "C_ADV_PIN31",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_C_ADV_PIN51",
+          "reference": "C_ADV_PIN51",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_C_ADV_PIN12",
+          "reference": "C_ADV_PIN12",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_C_ADV_PIN13",
+          "reference": "C_ADV_PIN13",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_C_ADV_PIN15",
+          "reference": "C_ADV_PIN15",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_C_ADV_PIN19",
+          "reference": "C_ADV_PIN19",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_C_ADV_PIN25",
+          "reference": "C_ADV_PIN25",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_C_ADV_PIN29",
+          "reference": "C_ADV_PIN29",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_R_ADV_SDA",
+          "reference": "R_ADV_SDA",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_R_ADV_SCL",
+          "reference": "R_ADV_SCL",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_R_ADV_DDCSDA",
+          "reference": "R_ADV_DDCSDA",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_R_ADV_DDCSCL",
+          "reference": "R_ADV_DDCSCL",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_R_ADV_HPD",
+          "reference": "R_ADV_HPD",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_R_VIDEO_OE",
+          "reference": "R_VIDEO_OE",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_R_ISO_OFF_0",
+          "reference": "R_ISO_OFF_0",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_R_ISO_OFF_1",
+          "reference": "R_ISO_OFF_1",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_R_ISO_OFF_2",
+          "reference": "R_ISO_OFF_2",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_R_ISO_OFF_3",
+          "reference": "R_ISO_OFF_3",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_R_ISO_OFF_4",
+          "reference": "R_ISO_OFF_4",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_R_ISO_OFF_5",
+          "reference": "R_ISO_OFF_5",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_R_ISO_OFF_6",
+          "reference": "R_ISO_OFF_6",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_R_ISO_OFF_7",
+          "reference": "R_ISO_OFF_7",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_R_ISO_OFF_8",
+          "reference": "R_ISO_OFF_8",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_R_ISO_OFF_9",
+          "reference": "R_ISO_OFF_9",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_R_ISO_OFF_10",
+          "reference": "R_ISO_OFF_10",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_R_ISO_OFF_11",
+          "reference": "R_ISO_OFF_11",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_R_ISO_OFF_12",
+          "reference": "R_ISO_OFF_12",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_R_ISO_OFF_13",
+          "reference": "R_ISO_OFF_13",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_R_ISO_OFF_14",
+          "reference": "R_ISO_OFF_14",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_R_ISO_OFF_15",
+          "reference": "R_ISO_OFF_15",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_R_ISO_OFF_16",
+          "reference": "R_ISO_OFF_16",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_R_ISO_OFF_17",
+          "reference": "R_ISO_OFF_17",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_R_ISO_OFF_18",
+          "reference": "R_ISO_OFF_18",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_R_ISO_OFF_19",
+          "reference": "R_ISO_OFF_19",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_C_ISO_A0",
+          "reference": "C_ISO_A0",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_C_ISO_B0",
+          "reference": "C_ISO_B0",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_C_ISO_A1",
+          "reference": "C_ISO_A1",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_C_ISO_B1",
+          "reference": "C_ISO_B1",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_C_ISO_A2",
+          "reference": "C_ISO_A2",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_C_ISO_B2",
+          "reference": "C_ISO_B2",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_C_ISO_A3",
+          "reference": "C_ISO_A3",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_C_ISO_B3",
+          "reference": "C_ISO_B3",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_C_ISO_A4",
+          "reference": "C_ISO_A4",
+          "physicalComponentCount": 0
+        },
+        {
+          "sourceComponentId": "source_component_adv_C_ISO_B4",
+          "reference": "C_ISO_B4",
+          "physicalComponentCount": 0
+        }
+      ],
+      "unknownBodyCount": null
+    }
+  },
+  "noRawTrialInputsPublished": true,
+  "manufacturingApproval": false
+}

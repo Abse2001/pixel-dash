@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Emit engineering BOM/CPL and exact-MPN sourcing proposals; never factory approval."""
-import argparse,csv,hashlib,json,re
+import argparse,csv,hashlib,json,re,subprocess,sys
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -13,6 +13,10 @@ def main():
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('manifest',type=Path);a=p.parse_args();m=json.loads(a.manifest.read_bytes());native=Path(m['native']);plan=Path(m['plan']);out=Path(m['output'])
  if digest(native)!=m['nativeSha256'] or digest(plan)!=m['planSha256']:raise ValueError('Native/plan digest mismatch')
  if m['voltage'] not in ('1.8','3.3'):raise ValueError('Explicit fitted voltage required')
+ # Standalone BOM use must not silently omit authored but unplaced components.
+ out.mkdir(parents=True,exist_ok=True)
+ source_check=subprocess.run([sys.executable,str(Path(__file__).with_name('check-native-source-completeness.py')),str(a.manifest),str(out/'native-source-completeness.json')],capture_output=True,text=True)
+ if source_check.returncode:raise ValueError('Source/physical completeness failed before assembly export: '+source_check.stdout+source_check.stderr)
  c=json.loads(native.read_bytes());recipe={x['name']:x for x in json.loads(plan.read_bytes())['parts']};sources={x['source_component_id']:x for x in c if x['type']=='source_component'};rows=[];cpl=[];details=[];missing=[];used=set()
  for pc in (x for x in c if x['type']=='pcb_component'):
   s=sources[pc['source_component_id']];name=s['name'];r=recipe.get(name,{});mpn=s.get('manufacturer_part_number','')
