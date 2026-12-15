@@ -26,3 +26,5 @@ vendor contact, factory sourcing acceptance or CPL orientation approval occurred
 Apply the overlay only through a separately recorded actual assembly export
 manifest, preserving the earlier fabrication-run manifest and receipts. All
 physical, stencil and electrical qualification holds remain explicit.
+
+The independent [actual same-native assembly replay](assembly-overlay-replay/replay-receipt.json) reruns the real assembly exporter and source-completeness guard on4f2e with the exact overlay. It exits0, closes missing exact-source references to zero, and leaves CPL bytes identical to the actual native/CAM export. Both observed catalogue stock levels are zero; no availability, factory sourcing, orientation or assembly acceptance is granted. The original full export receipts remain unchanged.

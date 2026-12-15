@@ -1,12 +1,20 @@
-# Current release matrix
+# Current original MS7210 release matrix
 
-**Active engineering baseline: original routed MS7210 `957df71c`. Manufacturing HOLD.** Original connectivity is206nets/zero disconnected/zero shorts, and fresh source-completeness passes276/276 placed. Archived original analytic DFM has zero findings, and the historical scoped drill screen has zero findings. Broader297all-primitive0.2mm drill witnesses are a separately scoped diagnostic, not297 proven factory violations. Both fitted variants have real scoped CAM evidence, while factory sourcing/orientation acceptance remains false.
+**Active held assembly revision: `4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6`. Manufacturing HOLD.** This is the original routed MS7210 architecture with reviewed minimal passive-clearance repairs and the previously approved connector paste restoration. Exact recovered `957df71c` remains preserved; the parked ADV redesign is not adopted. The [complete actual production export](../ms-connector-paste/actual-export-4f2e/README.md) passed on this revision. The earlier [035 engineering milestone](../ms7210-minimal-clearance/actual-export-0358/README.md) is retained separately.
 
-Fresh r5 all-body checking of exact957 finds259known bodies, six unsupported identities,12maximum-envelope clearance findings and zero axis failures. These are explicit assembly design/evidence gaps; the old135diagnostic-pair bodypass did not cover them. The [original release audit](../original-ms-release-audit/README.md) pins exact evidence, and its [minimal ECO preparation](../original-ms-release-audit/minimal-ms-eco-preparation.json) lists actual MPNs/poses/envelopes without native changes.
+| Same-revision evidence | Actual result | Remaining limit |
+|---|---|---|
+| Source and electrical copper | 276/276 sources placed; 206 nets / zero opens / zero shorts | Connectivity alone is not receiver or timing qualification. |
+| Body and identities | R6:265 known / zero unknown / zero clearance or axis findings | TCA9517DR occupied-envelope admission is conditional on incoming inspection, not a universal resin/flash guarantee. |
+| Native fabrication geometry | Analytic DFM,1027-via scoped drills, supplemental NPTH project screen pass | Process acceptance, VIP construction and mechanical mating/height validation remain separate. |
+| Independent land/protection review | Exactly12 registered translated passive land groups;135 inherited diagnostic pairs pass. Actual DDR+buffer/secondary and retained conductor checks preserved | Historical broad-box freeze failure is retained, not waived or relabeled as passing. |
+| Actual CAM and stencil | All9 CAM checks pass; all200 connector apertures measure80.09697% area; composite gateVersion3 passes19 checks | Hirose120µm recommendation does not establish a uniform board stencil.0201 area ratio requires step/thin-process review and print/assembly qualification. |
+| Exact sourcing | Both corrected selected MPN catalogue identities independently verified; separate same-native BOM overlay replay closes missing source references | Both observed catalogue stock levels are zero. Availability, incoming acceptance and factory sourcing/CPL orientation are not approved. |
+| Modeled default3.3V DC | Both17-rail actual035 cases pass under the stated mesh/85°C copper/selected loads;4f2e has identical source and copper | Whole-power acceptance remains open:1.835354A VIN stress exceeds six0.3A contacts' aggregate1.8A before sharing. Contact/transient/thermal assumptions need the stated acceptance evidence. |
+| Software | Retained canonical MS image passes103 static checks and source/image hash replay | Newly reviewed clock-polarity correction has a separate real rebuild in progress; old103 image is not labeled as containing it. No hardware boot/DDR stress is established. |
+| HDMI and PCLK | Accepted historical TX2−44.76dB global-energy pilot retained separately. Corrected AIR standards and actual035 DUT operator/copper checks preserved | Current full settled TX0/TX1/TX2/CLK, source/receiver/material and mounted pin51/EP65 timing evidence remain open. AIR calibration is not full-board de-embedding. |
 
-The canonical MS7210 cap-matched image has103static checks passed; a software rebuild is complete, while hardware boot/DDR, receiver/PCLK, full HDMI and thermal/physical qualification remain open. Historical TX2−44.76dB pilot acceptance is preserved separately. No manufacturing release follows from routing alone.
-
-**ADV69 and failed70–72 are PARKED archives, not the active original board.** Their110disconnected/49unplaced counts describe the unfinished redesign only. No proposed architecture, supplier identity or copper change is adopted into957.
+The exact4f2e paste-only record comparison proves all copper, source, port, land and body records equal035. Geometry/model evidence associated through that proof keeps its original native identity; no archived receipt is silently rewritten. Final source, CAM, software and simulation receipts must be indexed with their actual revisions and scope. Factory file readiness, physical electrical qualification and manufacturing approval remain false.
 
 ## Archived revision history
 

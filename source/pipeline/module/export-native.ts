@@ -53,6 +53,9 @@ export async function exportNative(manifestPath:string){
  console.log('Native export: actual independent CAM audit')
  const adapter=resolve(dir,'../../../handoff/hdmi-55x40/exact-recovery/tools/audit-cam-lr.py')
  run([python,adapter,dir],{FAB_OUT:out,CAM_CIRCUIT:m.native,CAM_PLAN:m.plan,CAM_EXPECTED_PLAN_SHA256:m.planSha256,CAM_EXPECTED_CIRCUIT_SHA256:sha,CAM_ADAPTER_SHA256:hash(readFileSync(adapter))})
+ console.log('Native export: approved connector stencil source and actual CAM area')
+ const pasteHelper=resolve(dir,'../checks/ddr_cam.py')
+ run([python,join(dir,'audit-connector-paste.py'),'--native',m.native,'--expected-native-sha256',sha,'--archive',join(out,'module-gerbers.zip'),'--cam-helper',pasteHelper,'--expected-helper-sha256',hash(readFileSync(pasteHelper)),'--output',join(out,'native-connector-paste.json')])
  console.log('Native export: engineering assembly and exact-MPN source proposals')
  run([python,join(dir,'export-native-assembly.py'),manifestPath])
  const sourcing=JSON.parse(readFileSync(join(out,'assembly-sourcing-review.json'),'utf8'));const missing=sourcing.missingExactSourceRefs

@@ -1,0 +1,24 @@
+[
+  {
+    "case": "missing-land-review",
+    "entrypointExitCode": 1,
+    "sourceFailures": [
+      {
+        "reason": "Land request does not match independently registered review"
+      }
+    ],
+    "artworkArchives": 0,
+    "logSha256": "ea92c766acb9798a36fa4aabfbf99eb16cbcf5bcd55822e918391bf96bf1ceb8"
+  },
+  {
+    "case": "wrong-registered-record",
+    "entrypointExitCode": 1,
+    "sourceFailures": [
+      {
+        "reason": "Unregistered native review record"
+      }
+    ],
+    "artworkArchives": 0,
+    "logSha256": "c450c0a3ab62732494b9c6479df6f96a8de726f7d191d67fc0d362455ff0a3ef"
+  }
+]
