@@ -1,0 +1,52 @@
+{
+  "candidateKind": "INCOMPLETE_NATIVE_FRAGMENT",
+  "candidateFragmentSha256": "4b2b3d50fef10226c8ddb1788f05fc6bb258d852c31206faafa8942a79641751",
+  "finalNativeSha256": null,
+  "assemblySha256": null,
+  "bomSha256": null,
+  "cplSha256": null,
+  "camSha256": null,
+  "bspImageSha256": null,
+  "compiledDtbSha256": null,
+  "initializerSourceSha256": null,
+  "boardSerial": null,
+  "mode": {
+    "name": "640x480p60 VGA-only",
+    "nominalPixelClockHz": 25175000,
+    "qualifiedPixelClockMinimumHz": null,
+    "qualifiedPixelClockMaximumHz": null
+  },
+  "cornerDefinition": {
+    "maximumAmbientC": 85,
+    "minimumAmbientC": null,
+    "vinMinimumV": null,
+    "vinMaximumV": null,
+    "carrierLoadCasesA": [
+      0.6
+    ],
+    "enclosureAndAirflow": null,
+    "localCapacitorTemperatureCeilingC": 125
+  },
+  "fixedRegulatorJunctionCeilingC": 125,
+  "rawRailSource": "CM4_3V3",
+  "rawRailNet": "ADV_1V8_RAW",
+  "rawRailLoadBudgetA": 0.27,
+  "limitsAndSources": [],
+  "calibrationRecords": [],
+  "physicalCaptureRecords": [],
+  "mandatoryCaptures": [
+    "power_off_resistance_population",
+    "oe_disabled_first_power",
+    "startup_shutdown_all_rails_pg_noe_reset",
+    "brownout_supply_order_reverse_current",
+    "local_raw_filtered_load_transient",
+    "capacitor_ceff_esr_local_temperature",
+    "compiled_boot_ddr_phy_stress_uart",
+    "receiver_clock_data_setup_hold",
+    "vga_rgb_patterns_edid_hpd",
+    "calibrated_hdmi_channel_eye",
+    "mounted_thermal_uncertainty"
+  ],
+  "physicalQualificationPassed": false,
+  "manufacturingReady": false
+}
