@@ -1,6 +1,8 @@
 # Fresh-cloud HDMI recovery checkpoint
 
 **New original-task route:** the bundle is visible in the original task file viewer, with a pending final-transfer approval and no verified download. See [transfer status](ORIGINAL-TASK-TRANSFER-STATUS.md). Prior missing/unavailable statements apply to this fresh environment.
+See the [exact evidence and resume plan](NEXT-REQUIRED-EVIDENCE.md) for the remaining external blockers and acceptance gates.
+
 Manufacturing hold remains in force. This checkpoint preserves the accessible HDMI engineering inputs and independent replay evidence. It does not reconstruct or release the missing latest board.
 
 The source is `8f68e73f381c631ee3cd705da96f59867f87c9e4` on `am3354-cm4-hdmi-recovered`. The destination is the existing public `Abse2001/pixel-dash` repository, on a dedicated non-default branch. The older hosted tscircuit prototype is not the latest geometry.
