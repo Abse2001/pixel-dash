@@ -1,0 +1,93 @@
+{
+  "javascriptImplementationSha256": {
+    "circuit-json-to-gerber/dist/index.js": "dabd0fa247ad9ec90313c8d27994b4c7074022c237d3812c86aef1d4d092b3c2",
+    "circuit-json-to-gerber/dist/chunk-GC3SJLDJ.js": "87ece7907a3ae96b0383b98e8e1296662c37a3c1e576274f93ddfd112496f46b",
+    "circuit-json/dist/index.mjs": "546bb1db00b059ad9245990414e6403c47a0f9d9f9aa88ec30e5dc0094a48716",
+    "tscircuit/node_modules/circuit-json/dist/index.mjs": "4319678c899a0165ebdf9b374310426c7c13b590f3977c68a5b76e125522b1b1"
+  },
+  "reviewToolsSha256": {
+    "extract-bind.py": "cd880474b4b0f7e5e9971529068d2889f2bef2fb237f8f510db9bc5e9ce826c5",
+    "audit-subset.py": "bc7193f480694fed6bbb62a51afc04633425d63418070702a666561f0053cbe3",
+    "export-coupon.mjs": "9324f97655203c9edd25c02b2509468b21d8e7d2486d7701a4894f33f5295808",
+    "validate-coupon.mjs": "21659740596a15410565efbed4a3677e86e318e3d91423f42708711c071e69a1",
+    "check-cam.py": "806b2e4126e2fe06f0d726df20e60c2a2621244144a56a3441e851b92d6f3ac7",
+    "gerber_geometry.py": "42c63e9458630c5c3d72f9188d31cd9d3bdadcef93bd9afc220ec48e5caf354c",
+    "test-controls.py": "65491c5cccd4e17089e81f354fb8a265dde9dfbb528de0048c32ac0be96036bc",
+    "run-review.py": "986b6cfe3c0e0fa3c314a84f2000f3e6ea7d510e74d9db217e4627840fa02dc6"
+  },
+  "packageVersions": {
+    "gerbonara": "1.6.3",
+    "shapely": "2.1.2"
+  },
+  "steps": [
+    {
+      "step": "native-hash-and-prior334-record-binding",
+      "exitCode": 0,
+      "stdoutSha256": "3cbfca67f446afdc46f8690c02b1fba64c14080bfbe732b2d3e5fc04c046c8b8",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "v49-independent-primary-grid",
+      "exitCode": 0,
+      "stdoutSha256": "fbcc77c3fecf4fd5f225412b74669b6da35226e9fd13698b00b6bc7eaa441c64",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "v49-both-real-schemas",
+      "exitCode": 0,
+      "stdoutSha256": "2ecd52110972ef87d6abac718632f7a497a20e97c643a7f4d467929bf16b0b4d",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "v49-actual-converter",
+      "exitCode": 0,
+      "stdoutSha256": "1e81146c6809704dd189d7965b1ae86bd547e06360dc06a978ca23f47c59a99e",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "v49-independent-plotted-CAM",
+      "exitCode": 0,
+      "stdoutSha256": "bfcd0e9a75e2de50ce21435d4085ecf5bebef17b222b62abda000c3d145e7ead",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "v46-independent-primary-grid",
+      "exitCode": 0,
+      "stdoutSha256": "0cc3eeada5523ad83054a94de77d4bf2b434626104bddf7db0bfb04f91c4bc29",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "v46-both-real-schemas",
+      "exitCode": 0,
+      "stdoutSha256": "9b81fce9dcf31adb46c6a9d5f1c7e80896cf8137c7eb6733e7b54a8a9761bf3f",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "v46-actual-converter",
+      "exitCode": 0,
+      "stdoutSha256": "1e81146c6809704dd189d7965b1ae86bd547e06360dc06a978ca23f47c59a99e",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "v46-independent-plotted-CAM",
+      "exitCode": 0,
+      "stdoutSha256": "4cbac997b598e78f59af3b06f04f501c54be6944d9c19ed2c5bed53ee488d964",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "six-actual-CAM-and-two-semantic-negative-controls",
+      "exitCode": 0,
+      "stdoutSha256": "1220ab8b92a5b9de8a17db4815aa31a475d632727962f53f61c7cf3dbefa03cf",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "current334RecordsEqualPriorCorrectedCoupon": true,
+  "sourcePortRows83EqualBetweenOrientations": true,
+  "bothSourceSchemasPreserveAll334Records": true,
+  "actualMaskOverride05Verified": true,
+  "omittedMarginDoesNotDefaultTo025": true,
+  "currentPasteAlreadyCorrect": true,
+  "noNativeOrProductionToolWrites": true,
+  "fullBoardCamPassed": false,
+  "manufacturingApproval": false
+}

@@ -1,0 +1,132 @@
+{
+  "sourceSubsetSha256": "ad89f6735d86e1c4d4f923e4ace66563125fbb17f12953e46bd406b3b9ed0ebb",
+  "checkerSha256": "65491c5cccd4e17089e81f354fb8a265dde9dfbb528de0048c32ac0be96036bc",
+  "actualCamControls": [
+    {
+      "case": "mask-explicit-025",
+      "actualConverterExitCode": 0,
+      "actualCamCheckerExitCode": 1,
+      "rejectionVerified": true,
+      "inputSha256": "95bbd2d50813aa5a71ed775b05da69fc6f00aeb309883c70d593657e9d9da2c0",
+      "reportSha256": "71f340d45ea0378631ed95102b046926b3056ca012cb6f4661360f9ecc8862fc",
+      "observedDiametersMm": {
+        "Cu": [
+          0.25
+        ],
+        "Mask": [
+          0.3
+        ]
+      },
+      "meaning": "Explicit reference mismatch, not assertion smaller mask necessarily violates TI MAX"
+    },
+    {
+      "case": "mask-field-omitted",
+      "actualConverterExitCode": 0,
+      "actualCamCheckerExitCode": 1,
+      "rejectionVerified": true,
+      "inputSha256": "f507e83f225a6a974777c2bfc26e44e98ecbf36a8dbec77fde08c59b2fd5a7cc",
+      "reportSha256": "834991b6b152f943f2126cb9c914b385f764e152b062b881d6bd86576dd333b2",
+      "observedDiametersMm": {
+        "Cu": [
+          0.25
+        ],
+        "Mask": [
+          0.25
+        ]
+      },
+      "meaning": "Explicit reference mismatch, not assertion smaller mask necessarily violates TI MAX"
+    },
+    {
+      "case": "circular-paste-legacy-counterexample",
+      "actualConverterExitCode": 0,
+      "actualCamCheckerExitCode": 1,
+      "rejectionVerified": true,
+      "inputSha256": "32fc7d291dd5406db1fb1004605661c3e022c996207a7e4c857e661c907401c6",
+      "reportSha256": "7976e7265c68d15b5524b0d444d17c3e49effeca5e245ae3fce47b213df50191",
+      "observedDiametersMm": {
+        "Cu": [
+          0.25
+        ],
+        "Mask": [
+          0.35
+        ]
+      },
+      "meaning": "Actual manufacturer-reference counterexample rejected"
+    },
+    {
+      "case": "square-corner-paste-counterexample",
+      "actualConverterExitCode": 0,
+      "actualCamCheckerExitCode": 1,
+      "rejectionVerified": true,
+      "inputSha256": "4a7282bd4d6741f3c19439551086fa8df3dc973eb9b1812cf823a91cd1460f65",
+      "reportSha256": "3b44aabf913bcb54a7ffeb9e3a43be5d535551cbf26c8150cb63215c03df3475",
+      "observedDiametersMm": {
+        "Cu": [
+          0.25
+        ],
+        "Mask": [
+          0.35
+        ]
+      },
+      "meaning": "Actual manufacturer-reference counterexample rejected"
+    },
+    {
+      "case": "wrong-bottom-handedness",
+      "actualConverterExitCode": 0,
+      "actualCamCheckerExitCode": 1,
+      "rejectionVerified": true,
+      "inputSha256": "c38b70787f5f590d5dd37312dc0dbbd8d78971c04f2d88e9d90be5aff1138337",
+      "reportSha256": "f525fe84fe7cc15b1d010a80f43f564ae9540f34e3d58d6ccda80143cbb69b19",
+      "observedDiametersMm": {
+        "Cu": [
+          0.25
+        ],
+        "Mask": [
+          0.35
+        ]
+      },
+      "meaning": "Actual manufacturer-reference counterexample rejected"
+    },
+    {
+      "case": "invented-84th-G3-copper",
+      "actualConverterExitCode": 0,
+      "actualCamCheckerExitCode": 1,
+      "rejectionVerified": true,
+      "inputSha256": "7c26118456d2c0260a3dd4fd29014365764876c8c6b84bf92e9c24838daa8123",
+      "reportSha256": "b58d7aa7d344e6811c67151a1541d2ba2ae9c9d1668bc390bb7a453a8d6a7a71",
+      "observedDiametersMm": {
+        "Cu": [
+          0.25
+        ],
+        "Mask": [
+          0.35
+        ]
+      },
+      "meaning": "Actual manufacturer-reference counterexample rejected"
+    }
+  ],
+  "sourceSemanticControls": [
+    {
+      "case": "swapped-A1-A6-labels",
+      "actualNativeCheckerExitCode": 1,
+      "rejectionVerified": true,
+      "inputSha256": "bbf4ac94f2021d459e265070a664d125cec6d36a4162b0d8980d986bfe74433a",
+      "reportSha256": "57ddf0f5997937a00e906d8d9749fa4d4e4c579dee703f8f84840f69245203b2"
+    },
+    {
+      "case": "duplicate-software-pin-index",
+      "actualNativeCheckerExitCode": 1,
+      "rejectionVerified": true,
+      "inputSha256": "9579dcdb0dea1a5959e6795589ad087dc6bc6f94cb6e8b97322f54f43d1b8367",
+      "reportSha256": "013a36c31f917d62983d477ec3800ff9b228573242223f8751d3dc9ea944673d"
+    }
+  ],
+  "allExpectedRejectionsVerified": true,
+  "explicit05MaskObservedDiameterMm": 0.35,
+  "explicit025ObservedDiameterMm": 0.3,
+  "omittedFieldObservedDiameterMm": 0.25,
+  "omittedFieldDoesNotDefaultTo025": true,
+  "noCurrentNativeECORequired": true,
+  "noNativeWritten": true,
+  "manufacturingApproval": false
+}
