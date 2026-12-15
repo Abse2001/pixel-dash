@@ -1,0 +1,46 @@
+{
+  "scope": "Real radius-aware connectivity checker: rounded-only gap cannot borrow square corners.",
+  "cases": [
+    {
+      "case": "square-corner-contact",
+      "expectedConnected": true,
+      "passed": true,
+      "returncode": 0,
+      "disconnectedNets": {},
+      "inputSha256": "81d0670a7024c6ef0d3cc6275efbecb101f3f6cfb2b1fb64876f897dda9436ce",
+      "padGeometrySha256": "ab0420bd220a04041d5684c25c743d108a51a6606f5f919f66fe449e71c5257c"
+    },
+    {
+      "case": "same-path-rounded-pad-disconnected",
+      "expectedConnected": false,
+      "passed": true,
+      "returncode": 1,
+      "disconnectedNets": {
+        "N": 2
+      },
+      "inputSha256": "7c012b5c318da38945a7be5d77c7af5c688d6f82144b64923894904629d01aa4",
+      "padGeometrySha256": "ab0420bd220a04041d5684c25c743d108a51a6606f5f919f66fe449e71c5257c"
+    },
+    {
+      "case": "rounded-pad-real-edge-contact",
+      "expectedConnected": true,
+      "passed": true,
+      "returncode": 0,
+      "disconnectedNets": {},
+      "inputSha256": "27b218951dd4c268c528654b8d472aa83c01e9e266fd9c9988fa6cea4575480b",
+      "padGeometrySha256": "ab0420bd220a04041d5684c25c743d108a51a6606f5f919f66fe449e71c5257c"
+    },
+    {
+      "case": "invalid-radius-fails-closed",
+      "expectedConnected": null,
+      "passed": true,
+      "returncode": 1,
+      "disconnectedNets": null,
+      "inputSha256": "52e661a2c2f7e734893cd124dde665c96da864a44d4aacaa4e010acbbdf9ed1b",
+      "padGeometrySha256": null
+    }
+  ],
+  "allPassed": true,
+  "physicalQualification": false,
+  "manufacturingApproval": false
+}

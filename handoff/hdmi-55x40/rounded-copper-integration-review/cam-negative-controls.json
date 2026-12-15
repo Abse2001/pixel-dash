@@ -1,0 +1,47 @@
+{
+  "scope": "Real converter negatives for ignored/missing radius and duplicated package copper.",
+  "cases": [
+    {
+      "case": "missing-radius",
+      "actualConverterExit": 0,
+      "camCheckerExit": 1,
+      "rejected": true,
+      "errors": [
+        "B_Cu.gbr rounded shape mismatch",
+        "B_Cu.gbr rounded bounds/area/registration",
+        "Cu must carry actual .05 rounded macro",
+        "B_Mask.gbr rounded shape mismatch",
+        "B_Mask.gbr rounded bounds/area/registration",
+        "Mask must carry actual .075 rounded macro"
+      ]
+    },
+    {
+      "case": "wrong-radius",
+      "actualConverterExit": 0,
+      "camCheckerExit": 1,
+      "rejected": true,
+      "errors": [
+        "B_Cu.gbr rounded shape mismatch",
+        "B_Cu.gbr rounded bounds/area/registration",
+        "Cu must carry actual .05 rounded macro",
+        "B_Mask.gbr rounded shape mismatch",
+        "B_Mask.gbr rounded bounds/area/registration",
+        "Mask must carry actual .075 rounded macro"
+      ]
+    },
+    {
+      "case": "duplicate-Cu-position",
+      "actualConverterExit": 0,
+      "camCheckerExit": 1,
+      "rejected": true,
+      "errors": [
+        "B_Cu.gbr duplicate pad registration",
+        "B_Cu.gbr incomplete pad registration",
+        "B_Mask.gbr duplicate pad registration",
+        "B_Mask.gbr incomplete pad registration"
+      ]
+    }
+  ],
+  "allRejected": true,
+  "manufacturingApproval": false
+}

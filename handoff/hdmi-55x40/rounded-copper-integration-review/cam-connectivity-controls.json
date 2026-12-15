@@ -1,0 +1,36 @@
+{
+  "scope": "Actual Gerber confirms the same legal-width square-corner false-connection witness.",
+  "camGeometryHelperSha256": "42c63e9458630c5c3d72f9188d31cd9d3bdadcef93bd9afc220ec48e5caf354c",
+  "cases": [
+    {
+      "case": "square-corner-contact",
+      "actualConverterExit": 0,
+      "expectedPhysicalCopperGroups": 1,
+      "actualPhysicalCopperGroups": 1,
+      "sourceSha256": "81d0670a7024c6ef0d3cc6275efbecb101f3f6cfb2b1fb64876f897dda9436ce",
+      "cuSha256": "d1953989d2765fe0ff2ac18555f5ac3ce2d8e413aca9169bd64a3f7a8318fd3e",
+      "matchesNativeChecker": true
+    },
+    {
+      "case": "same-path-rounded-pad-disconnected",
+      "actualConverterExit": 0,
+      "expectedPhysicalCopperGroups": 2,
+      "actualPhysicalCopperGroups": 2,
+      "sourceSha256": "7c012b5c318da38945a7be5d77c7af5c688d6f82144b64923894904629d01aa4",
+      "cuSha256": "09075d19377866f5832e4007cc073138cac04ac333bee0bfeddbad43d40a45b0",
+      "matchesNativeChecker": true
+    },
+    {
+      "case": "rounded-pad-real-edge-contact",
+      "actualConverterExit": 0,
+      "expectedPhysicalCopperGroups": 1,
+      "actualPhysicalCopperGroups": 1,
+      "sourceSha256": "27b218951dd4c268c528654b8d472aa83c01e9e266fd9c9988fa6cea4575480b",
+      "cuSha256": "713a8cfeb354b6e067d89c12c71834e0b5128b8b0c78fce5689c7a8cd9520558",
+      "matchesNativeChecker": true
+    }
+  ],
+  "allPassed": true,
+  "fullBoardCamPassed": false,
+  "manufacturingApproval": false
+}

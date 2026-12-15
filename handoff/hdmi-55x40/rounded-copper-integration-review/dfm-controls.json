@@ -1,0 +1,30 @@
+{
+  "scope": "Actual analytic DFM distinguishes rounded clearance from an outer rectangular bound.",
+  "cases": [
+    {
+      "cornerRadiusMm": 0.0,
+      "expectedDfmPass": false,
+      "actualPass": false,
+      "analyticPadGapMm": 0.1380904037956216,
+      "requiredMm": 0.15,
+      "padGeometrySha256": "ab0420bd220a04041d5684c25c743d108a51a6606f5f919f66fe449e71c5257c",
+      "npthActualPass": false,
+      "npthGapMm": 0.19013621843807038,
+      "npthRequiredMm": 0.2
+    },
+    {
+      "cornerRadiusMm": 0.05,
+      "expectedDfmPass": true,
+      "actualPass": true,
+      "analyticPadGapMm": 0.15880108191427644,
+      "requiredMm": 0.15,
+      "padGeometrySha256": "ab0420bd220a04041d5684c25c743d108a51a6606f5f919f66fe449e71c5257c",
+      "npthActualPass": true,
+      "npthGapMm": 0.21084689655672517,
+      "npthRequiredMm": 0.2
+    }
+  ],
+  "allPassed": true,
+  "fullBoardCamPassed": false,
+  "manufacturingApproval": false
+}
