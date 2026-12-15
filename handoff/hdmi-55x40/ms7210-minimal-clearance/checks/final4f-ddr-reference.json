@@ -1,0 +1,24 @@
+{
+  "scope": "Run the actual scoped DDR source/native-reference check on final MS4f.\n\nThis checks the approved DDR source and eighteen ledger records. It is not a\nfresh electrical simulation, a pass for the inherited broad-box freeze, or a\nphysical boot/memory stress result.\n",
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "actualCommand": [
+    "/workspace/hdmi-exact/venv/bin/python",
+    "/workspace/hdmi-baseline/source/pipeline/module/ddr/check-reference-revision.py",
+    "--candidate",
+    "/workspace/hdmi-ms-connector-paste-v1/candidate.circuit.json.gz"
+  ],
+  "exitCode": 0,
+  "stdout": "PASS DDR revision source and native delta hashes",
+  "inputSha256": {
+    "check-reference-revision.py": "1f01d95ba64dc44df050084177585074ecdef9c50688ca44c9ba2f6257f02922",
+    "reference-revision.json": "8f42ff896f4aada03fb0ecb74118dca1444a1a4f314eb11b6d5a89c061d24e29",
+    "frozen-layout.json": "4e6483b82ac82cc4fe8e79bbf7c23d141e0e8b2be22051818dc8ae8d647a531a",
+    "ddr-cpu-ram.routed.json": "09fd4ae8e3576e8f91df137a2935ea65a7adbab35bd43a0753491e4327753866"
+  },
+  "approvedNativeRecordsChecked": 18,
+  "referenceCheckPassed": true,
+  "freshElectricalSimulationRun": false,
+  "legacyRenderedFreezePassed": false,
+  "hardwareBootOrDdrStressPassed": false,
+  "manufacturingApproval": false
+}

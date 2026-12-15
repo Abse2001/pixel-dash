@@ -1,0 +1,104 @@
+{
+  "scope": "Separate analytical input with final native wire-centerline projection; original frozen source and ledger untouched; native physical via/reference limitations retained",
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "approvedSourceSha256": "09fd4ae8e3576e8f91df137a2935ea65a7adbab35bd43a0753491e4327753866",
+  "analysisRouteSha256": "1feea06015cd320fe32955e70a5880e8a7c3ee425aae9f98678f7fb4932821b9",
+  "nativeWireSegmentNetMatches": [
+    "DDR_CK",
+    "DDR_CKn",
+    "DDR_DQS0",
+    "DDR_DQSn0",
+    "DDR_DQS1",
+    "DDR_DQSn1",
+    "DDR_A5",
+    "DDR_A9",
+    "DDR_BA1",
+    "DDR_CASn",
+    "DDR_ODT",
+    "DDR_A1",
+    "DDR_D8",
+    "DDR_D9",
+    "DDR_D15",
+    "DDR_D2",
+    "DDR_WEn",
+    "DDR_A4",
+    "DDR_A7",
+    "DDR_A11",
+    "DDR_RESETn",
+    "DDR_CSn0",
+    "DDR_DQM1",
+    "DDR_D10",
+    "DDR_DQM0",
+    "DDR_D3",
+    "DDR_BA2",
+    "DDR_A3",
+    "DDR_A15",
+    "DDR_A12",
+    "DDR_A0",
+    "DDR_CKE",
+    "DDR_A13",
+    "DDR_D11",
+    "DDR_D13",
+    "DDR_D0",
+    "DDR_D4",
+    "DDR_D6",
+    "DDR_BA0",
+    "DDR_A8",
+    "DDR_A2",
+    "DDR_A10",
+    "DDR_RASn",
+    "DDR_A14",
+    "DDR_D12",
+    "DDR_D14",
+    "DDR_D1",
+    "DDR_D5",
+    "DDR_D7",
+    "DDR_A6"
+  ],
+  "coordinateQuantizationMm": 1e-08,
+  "changes": [
+    {
+      "traceIndex": 160,
+      "traceId": "ddr_lane_channel_source_trace_7",
+      "segmentIndex": 29,
+      "nativeNodesMm": [
+        [
+          -2.6417,
+          -2.909
+        ],
+        [
+          -2.4801,
+          -2.909
+        ],
+        [
+          -2.3801,
+          -2.927
+        ],
+        [
+          -2.2201,
+          -2.927
+        ],
+        [
+          -2.1201,
+          -2.909
+        ],
+        [
+          -2.1001,
+          -2.909
+        ]
+      ]
+    }
+  ],
+  "rollbackEqualsApprovedSource": true,
+  "copiedUnmodifiedSolverHashes": {
+    "source/pipeline/module/si/ddr_si3.py": "da98d729e865eba63b7d137c24b7fdaf2f91dcef81e764c2799ecbf61c4e7772",
+    "source/pipeline/module/si/zo_fd.py": "b19a3e74530680832eb97a388ea14b5616fbe38f49c99d4e6ec592ad1e3a9221",
+    "source/pipeline/module/si/ddr_antipad.py": "6404fdb93f6533b66c863c564de605e99e664d4a1d97382a452485c9f0950ff6",
+    "source/pipeline/module/si/lcd_si.py": "3eb1cd450ea63da1325939601fbd6fbed2e922747c9df786b8741d024f64767a",
+    "source/pipeline/module/si/addr_si2.py": "15876a94682be6f0792e4d1608505c38b8c84b0b92fee742a2de3aec64b9bba5",
+    "source/pipeline/module/si/addr_si.py": "f48ebd0f586e0a48cb25e6181adfa9f4bef81d22f047eb50d7de85d2a7166f13"
+  },
+  "runCommand": "DDR_STACKUP=JLC06101H-3313 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python3 si/ddr_si3.py",
+  "frozenManifestUpdated": false,
+  "fullNativeModelPassed": false
+}
