@@ -1,5 +1,12 @@
 # HDMI 55 × 40 mm engineering checkpoint
 
+## Current independent reviews and candidate repair
+
+The [GPIO lifecycle source review](video-oe-review/README.md) checks the optional Linux request only; the coordinator's new compiled-image replay is still separate. The [TFP410-EP review](tfp410-ep-review/README.md) is a conditional DVI-video-only alternative, with no native/BSP pivot. Its published thresholds support further common-rail analysis, not a power-off or timing qualification.
+
+The [ADV limiter repair](adv7513-candidate/limiter-repair-increment/README.md) preserves native8e7deae0 and removes all five new short-pair regressions from the rejected prior trial. Independent eight-route/retained-placement replay matches its archived receipts. The whole candidate still has72 disconnected nets,102 short contacts and591 actual production DFM findings; no artwork or release is approved. The exact recovered MS7210 native957df71c remains unchanged.
+
+
 Start with the [main handoff](../../HANDOFF-HDMI-55x40.md). This folder captures experimental geometry and verification evidence. Fabrication and assembly release remain on hold.
 
 ## Latest local engineering layout
