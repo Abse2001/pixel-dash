@@ -1,0 +1,36 @@
+{
+  "candidateSha256": "a88455da85cf89ce6e508559c1e20568b0846301faea03e5669ee7d0079a3f17",
+  "baseSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "deltaSha256": "d2b1583e53dced3060ac75e8d8fff3c9f21bfc5ada1402f3929af883414ee39e",
+  "reconstructedBytes": 49661261,
+  "protectedDdrMechanicalRecordsUnchanged": 154,
+  "schemaCheck": {
+    "scope": "Current circuit-json schema on newly generated records only; original preserved records retain their original schema revision",
+    "nativeSha256": "a88455da85cf89ce6e508559c1e20568b0846301faea03e5669ee7d0079a3f17",
+    "schemaModuleSha256": "546bb1db00b059ad9245990414e6403c47a0f9d9f9aa88ec30e5dc0094a48716",
+    "checked": 820,
+    "failed": 0,
+    "failures": [],
+    "fullNativeConnectivityPassed": false
+  },
+  "scopedGroundCheck": {
+    "candidateSha256": "a88455da85cf89ce6e508559c1e20568b0846301faea03e5669ee7d0079a3f17",
+    "checkedNewGroundTraces": [
+      "pcb_trace_adv_return_U_VIDEO_ISO_C3",
+      "pcb_trace_adv_return_U_VIDEO_ISO_C4",
+      "pcb_trace_adv_return_U_VIDEO_ISO_M6",
+      "pcb_trace_adv_return_U_VIDEO_ISO_N5",
+      "pcb_trace_adv_return_U_VIDEO_ISO_N6"
+    ],
+    "newGroundCopperAndDrillClearancePassed": true,
+    "deliberateActualSignalPadShortRejected": true,
+    "remainingNewPadForeignCopperFindings": 352,
+    "noNewPackageInternalPadConflicts": true,
+    "fullConnectivityPassed": false,
+    "fullDrcPassed": false,
+    "manufacturingHold": true
+  },
+  "fullCandidatePassed": false,
+  "manufacturingApproval": false,
+  "scope": "Independent integration reconstruction and rerun of schema/scoped5ground-route checks; not global connectivity/DRC."
+}
