@@ -1,0 +1,87 @@
+{
+  "kind": "OLD_GEOMETRY_DIAGNOSTIC_NOT_RELEASE",
+  "manufacturingApproval": false,
+  "reportSha256": "1e5a67170a765d57dc19ecc315934f2b76be07b55e906709b5c2e1ec72814b1a",
+  "totalVinA": 2.0301861531264573,
+  "sixContactConservativeRatingA": 1.8,
+  "perContactRatingA": 0.3,
+  "sourcePadCurrentsA": {
+    "J1.pin77": 0.39229017194220583,
+    "J1.pin79": 0.3221308279159859,
+    "J1.pin81": 0.25991183211506297,
+    "J1.pin83": 0.2226072390239794,
+    "J1.pin85": 0.2765023341360393,
+    "J1.pin87": 0.5567437480826779
+  },
+  "sourceBoundary": "Equal ideal source voltages at native pads; excludes contact resistance, cable impedance and contact tolerance. These currents are copper-model sharing only.",
+  "contactResistanceMaxOhm": 0.09,
+  "contactResistanceIncluded": false,
+  "publishedSharingExceptionAssumed": false,
+  "idealEqualShareA": 0.3383643588544096,
+  "dedicatedBuckAnalyticCases": [
+    {
+      "efficiencyAssumption": 1.0,
+      "buckInputA": 0.10270099853008265,
+      "totalVinA": 1.911345354653097,
+      "overConservative1p8A": true
+    },
+    {
+      "efficiencyAssumption": 0.95,
+      "buckInputA": 0.10810631424219225,
+      "totalVinA": 1.9167506703652066,
+      "overConservative1p8A": true
+    },
+    {
+      "efficiencyAssumption": 0.9,
+      "buckInputA": 0.11411222058898071,
+      "totalVinA": 1.922756576711995,
+      "overConservative1p8A": true
+    },
+    {
+      "efficiencyAssumption": 0.85,
+      "buckInputA": 0.12082470415303842,
+      "totalVinA": 1.9294690602760527,
+      "overConservative1p8A": true
+    }
+  ],
+  "branchCopperBudgets": [
+    {
+      "currentA": 0.27,
+      "lengthMm": 10.0,
+      "allocatedDropMv": 10.0,
+      "innerNominalUm": 15.2,
+      "minTraceWidthMm": 0.3835730131578947,
+      "exclusions": "vias, filter DCR, spreading, contact and transient losses"
+    },
+    {
+      "currentA": 0.27,
+      "lengthMm": 10.0,
+      "allocatedDropMv": 20.0,
+      "innerNominalUm": 15.2,
+      "minTraceWidthMm": 0.19178650657894736,
+      "exclusions": "vias, filter DCR, spreading, contact and transient losses"
+    },
+    {
+      "currentA": 0.04,
+      "lengthMm": 44.0,
+      "allocatedDropMv": 10.0,
+      "innerNominalUm": 15.2,
+      "minTraceWidthMm": 0.25003277894736836,
+      "exclusions": "vias, filter DCR, spreading, contact and transient losses"
+    },
+    {
+      "currentA": 0.270053,
+      "lengthMm": 44.0,
+      "allocatedDropMv": 100.0,
+      "innerNominalUm": 15.2,
+      "minTraceWidthMm": 0.16880525513268416,
+      "exclusions": "vias, filter DCR, spreading, contact and transient losses"
+    }
+  ],
+  "feedbackConstraint": "Maintain actual buck feedback source/reference graph and both low/high carrier margins; no feedback retuning modeled",
+  "requiredAlternatives": [
+    "Explicit lower load envelope with 600mA carrier target retained where feasible",
+    "Separately named auxiliary-input variant with backfeed, sequence, connector, ground-return and protection redesign",
+    "Manufacturer-published applicable pin-current guidance; no unsupported exception"
+  ]
+}

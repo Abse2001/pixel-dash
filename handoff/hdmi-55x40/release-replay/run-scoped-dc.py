@@ -26,6 +26,6 @@ with (stage/'dc-scope.log').open('w') as log:
 receipt=dict(exitCode=child.returncode,elapsedSeconds=time.monotonic()-started,
              maxRssKiB=resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss,
              addressSpaceLimitBytes=8*1024**3,
-             environment={k:env.get(k) for k in ['OPENBLAS_NUM_THREADS','OMP_NUM_THREADS','GPIO_OPTION','CARRIER_LOAD','COPPER_TEMP','IR_PITCH','RAILS','VIA_BARREL_MODEL','VIA_PLATING_UM']})
+             environment={k:env.get(k) for k in ['OPENBLAS_NUM_THREADS','OMP_NUM_THREADS','GPIO_OPTION','CARRIER_LOAD','COPPER_TEMP','IR_PITCH','RAILS','VIA_BARREL_MODEL','VIA_PLATING_UM','ADV_LOAD_HYPOTHESIS']})
 (stage/'dc-resource-receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
 print(json.dumps(receipt));raise SystemExit(child.returncode)

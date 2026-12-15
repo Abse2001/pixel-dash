@@ -17,3 +17,5 @@ Power graph must be settled before adoption. The originalPMIC3.3rail is near400 
 `PRODUCTION-TEST-PLAN.md` gives the revision-bound first-power, nOE/reset, rail, DDRboot, VGA/HDMI and thermal sequence. The preserved102-check MS7210 image is not an ADV image. Manufacturing HOLD remains.
 
 Primary sources: https://www.ti.com/lit/ds/symlink/tlv758p.pdf ; https://www.vishay.com/docs/31006/tnpw.pdf ; https://product.samsungsem.com/mlcc/CL10K106MP8NRW.do ; https://www.ti.com/lit/ds/symlink/tps65217.pdf . Primary product data supports component choice, not a board qualification claim.
+
+The dedicated LDO is a reviewed incomplete candidate, not a required final topology. The new old-geometry load diagnostic and dedicated-buck analytic alternative are preserved in `../adv-load-hypothesis/`. They expose a conservative connector-current blocker even though modeled copper voltage passes. `TEMPERATURE-ENVELOPE.md` separates the85°C copper stress, hypothetical85°C ambient screen and actual unestablished operating envelope; per-rail capacitor reviews are conditional, not blanket125°C replacements.

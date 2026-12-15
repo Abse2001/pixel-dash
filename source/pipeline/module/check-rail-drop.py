@@ -142,11 +142,40 @@ if upper is not None:
     io_high = 3.465 if mode == '3.3' else 1.89
     loads['GPIO_IO']['R_PCLK_TERM_UP.pin2'] = io_high / (upper['resistance'] * .995)
     loads['GPIO_IO']['U1@VDDSHV6'] += .006
+adv_hypothesis = os.environ.get('ADV_LOAD_HYPOTHESIS')=='1'
+if adv_hypothesis:
+ assert mode=='3.3' and _circuit_sha=='5f0dbdccd268ae7019fff969cc395c500adc8f9d9bc7bdc8e57471a0b83cc53e', 'Hypothesis is restricted to reviewed old fitted3.3 geometry'
+ # Retire only explicit old MS/PCLK allocations. Keep the250mA bank stress and
+ # old host pullup/CEC allocations conservatively pending the final retirement table.
+ for tag in ['U_HDMI.pin1','U_HDMI.pin34','R_PCLK_TERM_UP.pin2']:loads['GPIO_IO'].pop(tag,None)
+ loads['GPIO_IO']['U1@VDDSHV6'] -= .006
+ for rail in ['HDMI_1V2','HDMI_AVDD12','HDMI_AVDD33']:loads[rail]={}
+ loads['HDMI_3V3']={'C_HDMI_3V3_OUT.pin1':.005}
+ loads['VIN_5V']['U_HDMI_3V3.pin6']=.006
+ raw_ldo_input=.270+1.89/(35800*(1-.0045))+.001
+ loads['CM4_3V3']['C_CM4_3V3_OUT.pin1']=raw_ldo_input
+ loads['VIN_5V']['C_CM4_3V3_IN.pin1']=sum(loads['CM4_3V3'].values())*3.3/(4.75*.85)
+ loads['PMIC_LDO2']['C_PMIC_LDO2.pin1']=.040
+ loads['VSYS']['U_PMIC.pin2'] += .040
+ loads['PMIC_AC']['U_PMIC.pin10'] += .020
+ loads['PMIC_AC']['U_PMIC.pin12'] += .020
+ loads['VIN_5V']['U_LS.pin1'] += .040
+
 gpio_total=sum(loads['GPIO_IO'].values())
 loads['VDD_3V3']['V_R_GPIO_3V3_pin1' if mode=='3.3' else 'V_U_GPIO_1V8_pin6']=gpio_total + (.001 if mode=='1.8' else 0.)
 # Match the existing thermal screen's 1 mA TLV75518 ground-current allowance
 # at its input. This is an engineering allowance, not a guaranteed loaded-corner limit.
 if mode=='1.8':loads['GPIO_1V8']['V_R_GPIO_1V8_pin1']=gpio_total
+
+if adv_hypothesis:
+ # Retain at least the old LDO4 input stress; ensure it does not understate
+ # the now-explicit output current. Couple any positive increment upstream.
+ ldo4_input=max(.38,sum(loads['VDD_3V3'].values()))
+ increment=ldo4_input-.38
+ loads['VSYS']['U_PMIC.pin42']=ldo4_input
+ loads['PMIC_AC']['U_PMIC.pin10']+=increment/2
+ loads['PMIC_AC']['U_PMIC.pin12']+=increment/2
+ loads['VIN_5V']['U_LS.pin1']+=increment
 
 feedback={'VDD_CORE':'U_PMIC.pin29','VDD_MPU':'U_PMIC.pin24','VDDS_DDR':'U_PMIC.pin19','CM4_3V3':'R_CM4_3V3_FB1.pin1','CM4_1V8':'R_CM4_1V8_FB1.pin1'}
 comp={q['source_component_id']:q['name'] for q in cj if q['type']=='source_component'}
@@ -299,6 +328,13 @@ for net,ls in loads.items():
  if residual>1e-6:raise RuntimeError(net+': DC KCL residual exceeds 1 uA')
  drop=float(-min(v[sinks])*1000)
  res[net]={'copperLossMw':float(v@flow)*1000,'kclResidualA':residual,'currentA':sum(ls.values()),'worstDcDropMv':drop,'maxSinkDeltaMv':float(max(v[sinks])*1000),'source':src,'feedbackReference':feedback.get(net),'pitchMm':P,'loadPointDeltaMv':{tag:float(min(v[ns])*1000) for tag,ns in tag_nodes.items()},'worstLoadPoints':sorted([{'name':node_names[node],'deltaMv':float(v[node]*1000)} for node in sinks],key=lambda q:q['deltaMv'])[:12]}
+ if net=='VIN_5V':
+  source_currents={}
+  for tag in (src if isinstance(src,list) else [src]):
+   pad_nodes=set(nodes(point)[0] for point in points_for(tag,net) if nodes(point))
+   source_currents[tag]=float(sum(flow[node]-cur[node] for node in pad_nodes))
+  res[net]['sourcePadCurrentA']=source_currents
+  res[net]['sourcePadBoundary']='Equal ideal source voltages at native pads; excludes contact resistance, cable impedance and contact tolerance. These currents are copper-model sharing only.'
  print(net+': '+str(round(drop,3))+' mV at '+str(sum(ls.values()))+' A',flush=True)
  if net in ('VIN_5V','VSYS','PMIC_AC'):
   # Distribution-loss budget for the high-current input/system feeds. A
@@ -371,10 +407,11 @@ assert hashlib.sha256(circuit_bytes()).hexdigest()==_circuit_sha, 'Circuit chang
 for _kind,_sha in _native['inputsSha256'].items():
  assert hashlib.sha256((R/(_kind+'.json')).read_bytes()).hexdigest()==_sha, 'Inputs changed during DC analysis'
 assumptions=f'{TEMP} C copper, nominal {inner_copper_um:g} um inner/35 um outer, {VIA_PLATING_UM:g} um radial via plating ({VIA_BARREL_MODEL}); DC only; 1.25 A PMIC input stress; 600 mA on one carrier output; approximate layer depths. Regulator feedback references included. Main LDO corners conservatively combine 2% accuracy, 1% line, 1% load; GPIO LDO uses 2%. Excludes connector contact resistance and transient ripple.'
-if 'HDMI_1V2' in loads:
+if 'HDMI_1V2' in loads and not adv_hypothesis:
  assumptions+=' HDMI uses the JLC06101H-3313 copper stackup and includes MS7210 table 9.2 1080p60 maximum domain currents apportioned across the corresponding pins, both DDC and host I2C pull-ups low, and a 1 mA TLV755P ground-current allowance. HDMI 1.2 V regulator accuracy and load regulation use a combined 2% DC estimate.'
  if mode=='1.8': assumptions+=' GPIO 1.8 V TLV75518 input includes the thermal screen\'s separate 1 mA ground-current engineering allowance; this is not a guaranteed loaded-corner specification.'
-report = {'viaBarrelModel':VIA_BARREL_MODEL,'viaPlatingUm':VIA_PLATING_UM,'viaHoleFieldInterpretation':'Native hole_diameter treated as finished bore; mean copper diameter = finished bore + radial plating thickness. This is a nominal assumption, not manufacturing cross-section evidence.','viaPlatingQualification':'18 um is a published average, not a guaranteed minimum; lower plating cases are sensitivity assumptions.','mode':mode,'carrierLoadRail':carrier_load,'scope':scope or 'all','pitchMm':P,'copperTemperatureC':TEMP,'selectorMpn':'PT0402-R-070RL','selectorMaxResistanceOhm':.011,'solverSha256':_solver_sha,'circuitSha256':_circuit_sha,'planSha256':_native['inputsSha256']['plan'],'assumptions':assumptions,'rails':res,'dcFailures':fails}
+if adv_hypothesis: assumptions+=' HYPOTHETICAL ADV load graph on OLD MS native only: 270 mA dedicated 1.8 V output plus divider and 1 mA LDO input allowance at CM4 buck output capacitor; 40 mA AVC VCCA reserve on PMIC LDO2; 5 mA provisional HDMI 3.3 V domain budget. These are engineering allocations, not guaranteed maxima. Connector current and temperature ratings are excluded from copper voltage pass; 85 C is copper resistivity stress, not an established ambient rating.'
+report = {'advLoadHypothesis':adv_hypothesis,'actualAdvNativeQualified':False if adv_hypothesis else None,'viaBarrelModel':VIA_BARREL_MODEL,'viaPlatingUm':VIA_PLATING_UM,'viaHoleFieldInterpretation':'Native hole_diameter treated as finished bore; mean copper diameter = finished bore + radial plating thickness. This is a nominal assumption, not manufacturing cross-section evidence.','viaPlatingQualification':'18 um is a published average, not a guaranteed minimum; lower plating cases are sensitivity assumptions.','mode':mode,'carrierLoadRail':carrier_load,'scope':scope or 'all','pitchMm':P,'copperTemperatureC':TEMP,'selectorMpn':'PT0402-R-070RL','selectorMaxResistanceOhm':.011,'solverSha256':_solver_sha,'circuitSha256':_circuit_sha,'planSha256':_native['inputsSha256']['plan'],'assumptions':assumptions,'rails':res,'dcFailures':fails}
 if retained_digest is not None:
     if hashlib.sha256(retained_path.read_bytes()).hexdigest() != retained_digest:
         raise ValueError('Retained copper changed during DC analysis')
@@ -385,4 +422,4 @@ if _diagnostic:
  _report=json.loads(out.read_text());_report.update(diagnosticOnly=True,pendingProgressSha256=_progress_sha)
  out.write_text(json.dumps(_report,indent=2)+'\n')
 if fails:raise SystemExit(1)
-print(('PASS subset diagnostic only' if scope else 'PASS modeled DC bounds')+'; transient/thermal qualification remains required.')
+print(('PASS OLD-GEOMETRY ADV LOAD HYPOTHESIS ONLY' if adv_hypothesis else 'PASS subset diagnostic only' if scope else 'PASS modeled DC bounds')+'; transient/thermal qualification remains required.')

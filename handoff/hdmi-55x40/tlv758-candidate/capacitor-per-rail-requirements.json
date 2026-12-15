@@ -1,0 +1,375 @@
+{
+  "qualification": false,
+  "scope": "69 native capacitor inventory grouped by declared non-ground rail; no replacement adopted",
+  "requiredEvidencePerPart": [
+    "declared ambient envelope",
+    "measured/modelled local temperature rise and uncertainty",
+    "actual voltage plus transient maximum",
+    "effective capacitance including tolerance, voltage, temperature, aging",
+    "ESR/stability and per-domain transient requirement",
+    "body/pad/height compatibility for any exact replacement",
+    "DDR replay for frozen DDR-domain changes"
+  ],
+  "rails": {
+    "VSYS": [
+      {
+        "name": "C_PMIC_IN1",
+        "mpn": "CL10A106KP8NNNC",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_PMIC_IN2",
+        "mpn": "CL10A106KP8NNNC",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_PMIC_IN3",
+        "mpn": "CL10A106KP8NNNC",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_PMIC_SYS1",
+        "mpn": "CL10A106KP8NNNC",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_PMIC_SYS2",
+        "mpn": "CL10A106KP8NNNC",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_PMIC_LDOIN",
+        "mpn": "CL10A106KP8NNNC",
+        "ceilingC": 85
+      }
+    ],
+    "VDDS_DDR": [
+      {
+        "name": "C_PMIC_OUT1",
+        "mpn": "CL10A106KP8NNNC",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_HS_RAM_A8",
+        "mpn": "TMK063ABJ104KP-F",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_HS_RAM_F1",
+        "mpn": "TMK063ABJ104KP-F",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_HS_RAM_H9",
+        "mpn": "TMK063ABJ104KP-F",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_HS_CPU_U1",
+        "mpn": "TMK063ABJ104KP-F",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_HS_CPU_U2",
+        "mpn": "TMK063ABJ104KP-F",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_HS_CPU_U3",
+        "mpn": "TMK063ABJ104KP-F",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_BULK_DDR_CPU1",
+        "mpn": "CL10A106KP8NNNC",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_BULK_DDR_CPU2",
+        "mpn": "CL10A106KP8NNNC",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_BULK_DDR_RAM1",
+        "mpn": "CL10A106KP8NNNC",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_BULK_DDR_RAM2",
+        "mpn": "CL10A106KP8NNNC",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_HS_CPU_U4",
+        "mpn": "TMK063ABJ104KP-F",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_HS_CPU_U5",
+        "mpn": "TMK063ABJ104KP-F",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_HS_CPU_U6",
+        "mpn": "TMK063ABJ104KP-F",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_HS_CPU_U7",
+        "mpn": "TMK063ABJ104KP-F",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_HS_CPU_U8",
+        "mpn": "TMK063ABJ104KP-F",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_RETURN_DDR_1",
+        "mpn": "TMK063ABJ104KP-F",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_RETURN_DDR_2",
+        "mpn": "TMK063ABJ104KP-F",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_RETURN_DDR_3",
+        "mpn": "TMK063ABJ104KP-F",
+        "ceilingC": 85
+      }
+    ],
+    "VDD_MPU": [
+      {
+        "name": "C_PMIC_OUT2",
+        "mpn": "CL10A106KP8NNNC",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_BULK_MPU",
+        "mpn": "CL10A106KP8NNNC",
+        "ceilingC": 85
+      }
+    ],
+    "VDD_CORE": [
+      {
+        "name": "C_PMIC_OUT3",
+        "mpn": "CL10A106KP8NNNC",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_BULK_CORE1",
+        "mpn": "CL10A106KP8NNNC",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_BULK_CORE2",
+        "mpn": "CL10A106KP8NNNC",
+        "ceilingC": 85
+      }
+    ],
+    "PMIC_AC": [
+      {
+        "name": "C_PMIC_AC1",
+        "mpn": "CL10A106KP8NNNC",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_PMIC_AC2",
+        "mpn": "CL10A106KP8NNNC",
+        "ceilingC": 85
+      }
+    ],
+    "VDDS_RTC": [
+      {
+        "name": "C_PMIC_LDO1",
+        "mpn": "CL05A225MQ5NSNC",
+        "ceilingC": 85
+      }
+    ],
+    "VIN_5V": [
+      {
+        "name": "C_LS_IN",
+        "mpn": "CL10A106KP8NNNC",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_CM4_3V3_IN",
+        "mpn": "CL05A475MP5NRNC",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_CM4_1V8_IN",
+        "mpn": "CL05A475MP5NRNC",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_HDMI_3V3_IN",
+        "mpn": "CL05A225MQ5NSNC",
+        "ceilingC": 85
+      }
+    ],
+    "VDD_1V8": [
+      {
+        "name": "C_PMIC_LS1",
+        "mpn": "CL10A106KP8NNNC",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_BULK_1V8",
+        "mpn": "CL10A106KP8NNNC",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_BULK_1V8_2",
+        "mpn": "CL10A106KP8NNNC",
+        "ceilingC": 85
+      }
+    ],
+    "VDD_3V3": [
+      {
+        "name": "C_PMIC_LS2",
+        "mpn": "CL10A106KP8NNNC",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_GPIO_LDO_IN",
+        "mpn": "CL10A106KP8NNNC",
+        "ceilingC": 85
+      }
+    ],
+    "PMIC_LDO2": [
+      {
+        "name": "C_PMIC_LDO2",
+        "mpn": "CL05A225MQ5NSNC",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_BANK2_BULK",
+        "mpn": "CL10A106KP8NNNC",
+        "ceilingC": 85
+      }
+    ],
+    "CM4_3V3": [
+      {
+        "name": "C_CM4_3V3_OUT",
+        "mpn": "CL10A106KP8NNNC",
+        "ceilingC": 85
+      }
+    ],
+    "CM4_1V8": [
+      {
+        "name": "C_CM4_1V8_OUT",
+        "mpn": "CL10A106KP8NNNC",
+        "ceilingC": 85
+      }
+    ],
+    "DDR_VREF": [
+      {
+        "name": "C_VREF_DQ",
+        "mpn": "TMK063ABJ104KP-F",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_VREF_CA",
+        "mpn": "TMK063ABJ104KP-F",
+        "ceilingC": 85
+      }
+    ],
+    "GPIO_IO": [
+      {
+        "name": "C_BULK_3V3",
+        "mpn": "CL10A106KP8NNNC",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_HDMI_P1",
+        "mpn": "TMK063ABJ104KP-F",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_HDMI_P34",
+        "mpn": "TMK063ABJ104KP-F",
+        "ceilingC": 85
+      }
+    ],
+    "EXTRST_CT": [
+      {
+        "name": "C_EXTRST_CT",
+        "mpn": "CL05A105KA5NQNC",
+        "ceilingC": 85
+      }
+    ],
+    "GPIO_1V8": [
+      {
+        "name": "C_GPIO_LDO_OUT",
+        "mpn": "CL05A475MP5NRNC",
+        "ceilingC": 85
+      }
+    ],
+    "HDMI_3V3": [
+      {
+        "name": "C_HDMI_1V2_IN",
+        "mpn": "CL05A105KA5NQNC",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_HDMI_P13",
+        "mpn": "TMK063ABJ104KP-F",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_HDMI_P19",
+        "mpn": "TMK063ABJ104KP-F",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_HDMI_3V3_OUT",
+        "mpn": "CL05A225MQ5NSNC",
+        "ceilingC": 85
+      }
+    ],
+    "HDMI_1V2": [
+      {
+        "name": "C_HDMI_1V2_OUT",
+        "mpn": "CL05A225MQ5NSNC",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_HDMI_P8",
+        "mpn": "TMK063ABJ104KP-F",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_HDMI_P18",
+        "mpn": "TMK063ABJ104KP-F",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_HDMI_P35",
+        "mpn": "TMK063ABJ104KP-F",
+        "ceilingC": 85
+      }
+    ],
+    "HDMI_AVDD12": [
+      {
+        "name": "C_HDMI_AVDD12_28",
+        "mpn": "TMK063ABJ104KP-F",
+        "ceilingC": 85
+      },
+      {
+        "name": "C_HDMI_AVDD12_23",
+        "mpn": "TMK063ABJ104KP-F",
+        "ceilingC": 85
+      }
+    ],
+    "HDMI_AVDD33": [
+      {
+        "name": "C_HDMI_AVDD33",
+        "mpn": "TMK063ABJ104KP-F",
+        "ceilingC": 85
+      }
+    ]
+  }
+}

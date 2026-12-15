@@ -1,0 +1,13 @@
+# Conditional operating envelope; no ambient rating assigned
+
+The user requirements available to this workstream do not establish an ambient operating range. The solver's85°C copper temperature increases copper resistivity; it does not establish85°C ambient operation. The prior85°C ambient calculation is retained as a named harsh thermal screen. The recommended125°C maximum regulator junction limit is unchanged.
+
+At the prior262.044mA GPIO stress, TLV75518's0.440521W dissipation and100.2°C/W JEDEC thetaJA imply an illustrative maximum ambient80.860°C with zero uncertainty or margin. This is an algebraic envelope under a JEDEC reference thermal path, not a board rating. A measured mounted thermal path and measured worst-case dissipation are needed to replace that assumption.
+
+The dedicated TLV75801 ADV block's doubled-typical-load-regulation sensitivity case gives120.779°C junction at the hypothetical85°C ambient, using80.3°C/W JEDEC thetaJA,270.053mA output, prior buck high voltage and1mA ground-current allowance. The corresponding illustrative ambient ceiling is89.221°C before margin and uncertainty. Neither the doubled typical figure nor1mA allowance is a guaranteed maximum. The prior voltage/thermal receipt retains all numerical inputs.
+
+For each mounted part, require `Ta_max <= T_part_max - rise_above_ambient_max - measurement/model_uncertainty - chosen_margin`. For the regulator use junction temperature; for capacitors use the applicable component temperature including self-heating. Preserve component-specific ratings: the69 listed X5R-family capacitors are not automatically disqualified at every ambient and are not automatically upgraded. Their85°C ceiling requires a lower ambient whenever measured local rise is positive. Their per-rail requirements are in `capacitor-per-rail-requirements.json`.
+
+The exact Hirose DF40C-100DP-0.4V(51) interface has a separately applicable85°C operating ceiling including current rise, and0.3A/contact rating reported from the manufacturer's primary specification. Temperature limits and current limits are independent gates. Six assigned5V contacts conservatively permit1.8A total only if sharing respects every contact's limit. No published exception is assumed. The new hypothetical2.030A load therefore remains blocked by this screen even though copper voltage calculations pass. Actual distribution and the manufacturer's applicable parallel-pin guidance remain required.
+
+Mounted evidence must record calibration, ambient and component/case temperatures, exact revision, workload and uncertainties. A reading at or above a part ceiling fails; missing evidence cannot certify an ambient envelope. No physical pass is claimed.
