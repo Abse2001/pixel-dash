@@ -1,0 +1,9 @@
+Whole-board common-context MODEL STAGING, not board qualification.
+
+Final4f native55×40mm board, all29698layer conductor primitives/1027vias, all4lanes and8terminalpairs retained. Serialized grounded model6,464,640nodes has16×50ohm legs (100differential/25common reference), raisedPECreturn to actualsame-face nativeGND pads. Localground is an engineeringreference, not known deviceVCC/receiver loading. Actualdriver/sink/cable/soldermask/decaps not represented. Floating100 sensitivity model5,064,150nodes separately preserved.
+
+Static geometry audit verifies allnative layer/net Cu projections and16signal/8GNDpost footprints against exactnative pads with0foreignsurface intersections. It does not prove finiteYee topology/R/contact realization. Nativeall8operator/calibration/mesh/boundary and window convergence are pending. Gradedoff-RF .7mmXY/nominalRF .125mm,2.01adjacentgrading; criticalcontacts/caps pinned. Remoteunderresolvedmetal can change discrete topology: no hiddenall-boardtopology claim. PMLinnermargin is recorded, convergence unproved.
+
+LosslessPECcontrol first. Existing tan-delta CLI converts a value at3GHz to constantpositive conductivity: causalpassive Ohmic model, NOT constantbroadbandtanδ or manufacturerguarantee. No nonzero-loss boardrun accepted. No lossfittoforceconvergence.
+
+Reproduction: extract-common-context.py finalnative NEWCONTEXT --expected-sha2564f2e... --pad-helper pinnednative_pad_geometry.py(ab0420bd...) --expected-helper-sha256ab0420bd... --whole-board; then build-common-dut-grounded.py CONTEXT/ALL.json.gz NATIVE OUT --expected-native-sha2564f2e... --expected-context-sha2563ef6... --via-wall-mm .025 --tan-delta0 --max-cells8000000 --max-model-bytes268435456. Fullhashes in scope/receipts. Generator emits compressedXML only and neverlaunches solver. Decks27MB/context41MB remainworkspace; hashes+deterministicproducers preserved here insteadof redundant rawdumps.
