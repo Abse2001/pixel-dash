@@ -1,0 +1,148 @@
+{
+  "scope": "Derived facts/hashes only. Full PDFs, text and renders remain local and are not republished.",
+  "sources": {
+    "adi-filter": {
+      "manufacturer": "Analog Devices",
+      "url": "https://www.analog.com/media/en/technical-documentation/user-guides/ADV7513_Hardware_User_Guide.pdf",
+      "sha256": "27fd2d9ddf92100e0613d0ee67d70c5aff245a981030376a07fa3e4956954b97",
+      "revision": "Rev0 Nov2011",
+      "reviewedPages": [
+        40,
+        42
+      ],
+      "visualReview": true,
+      "facts": {
+        "domainFilterInductanceH": 1e-05,
+        "domainFilterNominalCapacitanceF": 1e-05,
+        "perSupplyBypassNominalF": 1e-07,
+        "topology": "Series power inductors with shunt capacitors; not a ferrite-bead substitution instruction"
+      },
+      "limitations": "Old guide is used for filter/decoupling guidance only, not overriding current RevB package/pin specifications."
+    },
+    "vishay-e3": {
+      "manufacturer": "Vishay",
+      "url": "https://www.vishay.com/docs/28758/tnpw_e3.pdf",
+      "sha256": "6f0508c568cb355aaf2accdd33fe3a780d3ea5ef207c4c9a71839a8acadc33a5",
+      "revision": "10-Apr2026",
+      "reviewedPages": [
+        1,
+        2,
+        4,
+        15
+      ],
+      "visualReviewPages": [
+        4,
+        15
+      ],
+      "facts": {
+        "family": "TNPW e3",
+        "termination": "Pure matte tin, lead-free E.. packaging",
+        "B": "0.1percent",
+        "E": "25ppm/K",
+        "ED": "10000 paper tape reel; exact manufacturer ordering code, not inventory confirmation",
+        "TNPW0402PublishedResistanceRangeOhm": [
+          10,
+          100000
+        ]
+      }
+    },
+    "vishay-land": {
+      "manufacturer": "Vishay",
+      "url": "https://www.vishay.com/docs/28950/recsoldpaddims-drabeyresfus.pdf",
+      "sha256": "9e2b145c937da3be1e926b8afc2856959754eeb4d1103241d838038f7308144e",
+      "revision": "12-Jul2022",
+      "reviewedPages": [
+        1
+      ],
+      "visualReview": true,
+      "facts": {
+        "method": "IPC7351 recommended0402 reflow, application-specific thermal/clearance still separate"
+      }
+    },
+    "vishay-pb-finding": {
+      "manufacturer": "Vishay",
+      "url": "https://www.vishay.com/docs/31006/tnpw.pdf",
+      "sha256": "9f27b9bb2294704209016bfb94a600f921f58853994167e85c1f9f6f442b7026",
+      "revision": "18-Feb2025",
+      "reviewedPages": [
+        1,
+        3
+      ],
+      "facts": {
+        "family": "Pb-bearing TNPW",
+        "termination": "SnPb, Pb>6percent",
+        "packagingCodes": [
+          "TP",
+          "TD",
+          "CN",
+          "TA"
+        ],
+        "TNPW0402PublishedResistanceRangeOhm": [
+          10,
+          100000
+        ]
+      },
+      "action": "Historical BETP/BYTP power selections need explicit termination/process review; no native substitution made."
+    },
+    "samsung100n": {
+      "manufacturer": "Samsung Electro-Mechanics",
+      "url": "https://product.samsungsem.com/mlcc/CL05B104KO5NNN.do",
+      "publicProductPageReviewed": true,
+      "exactPackagedMpnListed": "CL05B104KO5NNNC",
+      "bodyData": "Primary product page; nominal and maximum dimensions retained in package contract",
+      "localHtmlSha256": "a00e749e8cc911a9a8094f3bc1eadd6f5d6032a272bef2e14c5fa851649f0157"
+    },
+    "samsung10u": {
+      "manufacturer": "Samsung Electro-Mechanics",
+      "url": "https://product.samsungsem.com/mlcc/CL10K106MP8NRW.do",
+      "publicProductPageReviewed": true,
+      "exactPackagedMpnListed": "CL10K106MP8NRWC",
+      "localHtmlSha256": "979bc4a703fa5e65530057ef84db7ca10531f4a874da27a99aa5181361508111"
+    },
+    "samsung-land": {
+      "manufacturer": "Samsung Electro-Mechanics",
+      "url": "https://samsungsem.com/resources/file/global/support/product_catalog/MLCC_2512.pdf",
+      "sha256": "99f87a705209ab4e097df75e0bdaf61cb7abd162b60e88fdb376d121f952e0b7",
+      "revision": "Dec2025",
+      "reviewedPages": [
+        48
+      ],
+      "visualReview": true,
+      "facts": {
+        "units": "Chip sizes are METRIC:1005 for inch0402,1608 for inch0603; never apply metric0402 row to inch0402."
+      }
+    },
+    "coilcraft-current": {
+      "manufacturer": "Coilcraft",
+      "url": "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl5030/xgl5030-103/",
+      "pdfUrl": "https://www.coilcraft.com/getmedia/e64ac115-95f2-45c7-b798-1b3769b91583/xgl5030.pdf",
+      "pdfRevision": "19-Feb2026",
+      "primaryPdfByteFetch": "HTTP403",
+      "primaryPdfSha256": null,
+      "primaryWebTextReviewed": true,
+      "facts": {
+        "exactMpn": "XGL5030-103MEC",
+        "Dcr25MaxOhm": 0.0484,
+        "Isat25At10PercentDropA": 2.1,
+        "Irms25At40CRiseA": 5.7,
+        "maximumPartTemperatureC": 165,
+        "operatingVoltageV": 80,
+        "SRFtypHz": 15000000.0
+      },
+      "limitations": "25C electrical/current ratings do not guarantee hot operating behavior or installed rise. No stock claim."
+    },
+    "coilcraft-drawing-copy": {
+      "manufacturer": "Coilcraft",
+      "publicManufacturerPdfUrl": "https://www.coilcraft.com/getmedia/e64ac115-95f2-45c7-b798-1b3769b91583/xgl5030.pdf",
+      "publicCopyUrl": "https://xonstorage.z8.web.core.windows.net/pdf/coilcraft_xgl5030122mec_apr22_xonlink.pdf",
+      "sha256": "b3b07070a824820dce1199bc8c5024531e7efdc86c42db1da863aca4b0115b3f",
+      "drawingRevision": "24-Nov2021",
+      "reviewedPages": [
+        1,
+        2
+      ],
+      "visualReview": true,
+      "facts": "Manufacturer-authored copy used for visual land/body transcription; selected row/dimensions checked against current primary web/PDF text. The copy is not falsely represented as latest PDF bytes."
+    }
+  }
+}

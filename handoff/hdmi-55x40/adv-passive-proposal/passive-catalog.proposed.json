@@ -1,0 +1,1260 @@
+{
+  "schemaVersion": 1,
+  "scope": "Source-level passive selection proposal; no current native/routing mutation",
+  "baseCandidateSha256": "14583095480c2639de6f678cf3bc1aab8a3b67183b62e164e8431db153205516",
+  "intentSha256": "eec556cabe2b8dd0a721f370f6e1ae9893fe4f83433478922c2bc5cc5cd43213",
+  "sourceReviewSha256": "be3f47c3ca267eb7caefc5cc70bc564bff9635b8310b68a77fab0a79ae7aa5f3",
+  "packages": {
+    "R0402_VISHAY_IPC": {
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "landSourceId": "vishay-land",
+      "bodySourceId": "vishay-e3",
+      "pinCount": 2,
+      "padDimensionsMm": [
+        0.55,
+        0.6
+      ],
+      "padCentersMm": [
+        [
+          -0.475,
+          0
+        ],
+        [
+          0.475,
+          0
+        ]
+      ],
+      "gapMm": 0.4,
+      "overallSpanMm": 1.5,
+      "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+    },
+    "C0402_SAMSUNG1005": {
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.55
+      ],
+      "bodySourceId": "samsung100n",
+      "landSourceId": "samsung-land",
+      "metricSize": "1005",
+      "pinCount": 2,
+      "landRangesMm": {
+        "a": [
+          0.36,
+          0.44
+        ],
+        "b": [
+          0.49,
+          0.57
+        ],
+        "c": [
+          0.51,
+          0.59
+        ]
+      },
+      "padDimensionsMm": [
+        0.53,
+        0.55
+      ],
+      "padCentersMm": [
+        [
+          -0.465,
+          0
+        ],
+        [
+          0.465,
+          0
+        ]
+      ],
+      "gapMm": 0.4,
+      "overallSpanMm": 1.46,
+      "qualification": "Selected midpoint of vendor ranges; actual process and stencil review pending"
+    },
+    "C0603_SAMSUNG1608": {
+      "bodyMaxMm": [
+        1.8,
+        1.0,
+        1.0
+      ],
+      "bodySourceId": "samsung10u",
+      "landSourceId": "samsung-land",
+      "metricSize": "1608",
+      "pinCount": 2,
+      "landRangesMm": {
+        "a": [
+          0.67,
+          0.77
+        ],
+        "b": [
+          0.74,
+          0.84
+        ],
+        "c": [
+          0.95,
+          1.05
+        ]
+      },
+      "padDimensionsMm": [
+        0.79,
+        1.0
+      ],
+      "padCentersMm": [
+        [
+          -0.755,
+          0
+        ],
+        [
+          0.755,
+          0
+        ]
+      ],
+      "gapMm": 0.72,
+      "overallSpanMm": 2.3,
+      "qualification": "Selected midpoint of vendor ranges for\u00b10.2mm chip tolerance; actual process and stencil review pending"
+    },
+    "L_XGL5030": {
+      "bodyMaxMm": [
+        5.48,
+        5.68,
+        3.1
+      ],
+      "bodySourceId": "coilcraft-current",
+      "landSourceId": "coilcraft-drawing-copy",
+      "pinCount": 2,
+      "padDimensionsMm": [
+        1.18,
+        4.7
+      ],
+      "padCentersMm": [
+        [
+          -1.655,
+          0
+        ],
+        [
+          1.655,
+          0
+        ]
+      ],
+      "centerSeparationMm": 3.31,
+      "qualification": "Conditional part proposal.3.1mm height exceeds1.5mm underside mating gap; no bottom placement or completed footprint approval. End-to-end land/body/keepout review required."
+    }
+  },
+  "selections": [
+    {
+      "ref": "R_ADV_REXT",
+      "manufacturer": "Vishay",
+      "mpn": "TNPW0402887RBEED",
+      "kind": "resistor",
+      "nominalSI": 887,
+      "unit": "ohm",
+      "packageId": "R0402_VISHAY_IPC",
+      "sourceIds": [
+        "vishay-e3",
+        "vishay-land"
+      ],
+      "toleranceFraction": 0.001,
+      "tcrPpmPerK": 25,
+      "ratingP70W": 0.13,
+      "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+      "applicationQualificationPending": true
+    },
+    {
+      "ref": "R_ADV_PCLK",
+      "manufacturer": "Vishay",
+      "mpn": "TNPW040233R0BEED",
+      "kind": "resistor",
+      "nominalSI": 33,
+      "unit": "ohm",
+      "packageId": "R0402_VISHAY_IPC",
+      "sourceIds": [
+        "vishay-e3",
+        "vishay-land"
+      ],
+      "toleranceFraction": 0.001,
+      "tcrPpmPerK": 25,
+      "ratingP70W": 0.13,
+      "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+      "applicationQualificationPending": true
+    },
+    {
+      "ref": "L_ADV_D",
+      "manufacturer": "Coilcraft",
+      "mpn": "XGL5030-103MEC",
+      "kind": "power-inductor",
+      "nominalSI": 1e-05,
+      "unit": "H",
+      "packageId": "L_XGL5030",
+      "sourceIds": [
+        "adi-filter",
+        "coilcraft-current",
+        "coilcraft-drawing-copy"
+      ],
+      "toleranceFraction": 0.2,
+      "Dcr25MaxOhm": 0.0484,
+      "hotDcrGuaranteedOhm": null,
+      "selectionStatus": "CONDITIONAL_DESIGN_PROPOSAL_NOT_ADOPTED",
+      "LCNoiseTransientAndMechanicalQualified": false
+    },
+    {
+      "ref": "L_ADV_A",
+      "manufacturer": "Coilcraft",
+      "mpn": "XGL5030-103MEC",
+      "kind": "power-inductor",
+      "nominalSI": 1e-05,
+      "unit": "H",
+      "packageId": "L_XGL5030",
+      "sourceIds": [
+        "adi-filter",
+        "coilcraft-current",
+        "coilcraft-drawing-copy"
+      ],
+      "toleranceFraction": 0.2,
+      "Dcr25MaxOhm": 0.0484,
+      "hotDcrGuaranteedOhm": null,
+      "selectionStatus": "CONDITIONAL_DESIGN_PROPOSAL_NOT_ADOPTED",
+      "LCNoiseTransientAndMechanicalQualified": false
+    },
+    {
+      "ref": "L_ADV_P",
+      "manufacturer": "Coilcraft",
+      "mpn": "XGL5030-103MEC",
+      "kind": "power-inductor",
+      "nominalSI": 1e-05,
+      "unit": "H",
+      "packageId": "L_XGL5030",
+      "sourceIds": [
+        "adi-filter",
+        "coilcraft-current",
+        "coilcraft-drawing-copy"
+      ],
+      "toleranceFraction": 0.2,
+      "Dcr25MaxOhm": 0.0484,
+      "hotDcrGuaranteedOhm": null,
+      "selectionStatus": "CONDITIONAL_DESIGN_PROPOSAL_NOT_ADOPTED",
+      "LCNoiseTransientAndMechanicalQualified": false
+    },
+    {
+      "ref": "L_ADV_3",
+      "manufacturer": "Coilcraft",
+      "mpn": "XGL5030-103MEC",
+      "kind": "power-inductor",
+      "nominalSI": 1e-05,
+      "unit": "H",
+      "packageId": "L_XGL5030",
+      "sourceIds": [
+        "adi-filter",
+        "coilcraft-current",
+        "coilcraft-drawing-copy"
+      ],
+      "toleranceFraction": 0.2,
+      "Dcr25MaxOhm": 0.0484,
+      "hotDcrGuaranteedOhm": null,
+      "selectionStatus": "CONDITIONAL_DESIGN_PROPOSAL_NOT_ADOPTED",
+      "LCNoiseTransientAndMechanicalQualified": false
+    },
+    {
+      "ref": "C_ADV_D",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL10K106MP8NRWC",
+      "kind": "capacitor",
+      "nominalSI": 1e-05,
+      "unit": "F",
+      "packageId": "C0603_SAMSUNG1608",
+      "sourceIds": [
+        "samsung10u",
+        "samsung-land"
+      ],
+      "ratedVoltageV": 10,
+      "dielectric": "X7R(S)",
+      "toleranceFraction": 0.2,
+      "componentOperatingRangeC": [
+        -55,
+        125
+      ],
+      "guaranteedHotBiasedCeffF": null,
+      "effectiveCapacitanceQualified": false
+    },
+    {
+      "ref": "C_ADV_A",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL10K106MP8NRWC",
+      "kind": "capacitor",
+      "nominalSI": 1e-05,
+      "unit": "F",
+      "packageId": "C0603_SAMSUNG1608",
+      "sourceIds": [
+        "samsung10u",
+        "samsung-land"
+      ],
+      "ratedVoltageV": 10,
+      "dielectric": "X7R(S)",
+      "toleranceFraction": 0.2,
+      "componentOperatingRangeC": [
+        -55,
+        125
+      ],
+      "guaranteedHotBiasedCeffF": null,
+      "effectiveCapacitanceQualified": false
+    },
+    {
+      "ref": "C_ADV_P",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL10K106MP8NRWC",
+      "kind": "capacitor",
+      "nominalSI": 1e-05,
+      "unit": "F",
+      "packageId": "C0603_SAMSUNG1608",
+      "sourceIds": [
+        "samsung10u",
+        "samsung-land"
+      ],
+      "ratedVoltageV": 10,
+      "dielectric": "X7R(S)",
+      "toleranceFraction": 0.2,
+      "componentOperatingRangeC": [
+        -55,
+        125
+      ],
+      "guaranteedHotBiasedCeffF": null,
+      "effectiveCapacitanceQualified": false
+    },
+    {
+      "ref": "C_ADV_3",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL10K106MP8NRWC",
+      "kind": "capacitor",
+      "nominalSI": 1e-05,
+      "unit": "F",
+      "packageId": "C0603_SAMSUNG1608",
+      "sourceIds": [
+        "samsung10u",
+        "samsung-land"
+      ],
+      "ratedVoltageV": 10,
+      "dielectric": "X7R(S)",
+      "toleranceFraction": 0.2,
+      "componentOperatingRangeC": [
+        -55,
+        125
+      ],
+      "guaranteedHotBiasedCeffF": null,
+      "effectiveCapacitanceQualified": false
+    },
+    {
+      "ref": "C_ADV_PIN1",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL05B104KO5NNNC",
+      "kind": "capacitor",
+      "nominalSI": 1e-07,
+      "unit": "F",
+      "packageId": "C0402_SAMSUNG1005",
+      "sourceIds": [
+        "samsung100n",
+        "samsung-land"
+      ],
+      "ratedVoltageV": 16,
+      "dielectric": "X7R",
+      "toleranceFraction": 0.1,
+      "componentOperatingRangeC": [
+        -55,
+        125
+      ],
+      "guaranteedHotBiasedCeffF": null,
+      "effectiveCapacitanceQualified": false
+    },
+    {
+      "ref": "C_ADV_PIN11",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL05B104KO5NNNC",
+      "kind": "capacitor",
+      "nominalSI": 1e-07,
+      "unit": "F",
+      "packageId": "C0402_SAMSUNG1005",
+      "sourceIds": [
+        "samsung100n",
+        "samsung-land"
+      ],
+      "ratedVoltageV": 16,
+      "dielectric": "X7R",
+      "toleranceFraction": 0.1,
+      "componentOperatingRangeC": [
+        -55,
+        125
+      ],
+      "guaranteedHotBiasedCeffF": null,
+      "effectiveCapacitanceQualified": false
+    },
+    {
+      "ref": "C_ADV_PIN31",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL05B104KO5NNNC",
+      "kind": "capacitor",
+      "nominalSI": 1e-07,
+      "unit": "F",
+      "packageId": "C0402_SAMSUNG1005",
+      "sourceIds": [
+        "samsung100n",
+        "samsung-land"
+      ],
+      "ratedVoltageV": 16,
+      "dielectric": "X7R",
+      "toleranceFraction": 0.1,
+      "componentOperatingRangeC": [
+        -55,
+        125
+      ],
+      "guaranteedHotBiasedCeffF": null,
+      "effectiveCapacitanceQualified": false
+    },
+    {
+      "ref": "C_ADV_PIN51",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL05B104KO5NNNC",
+      "kind": "capacitor",
+      "nominalSI": 1e-07,
+      "unit": "F",
+      "packageId": "C0402_SAMSUNG1005",
+      "sourceIds": [
+        "samsung100n",
+        "samsung-land"
+      ],
+      "ratedVoltageV": 16,
+      "dielectric": "X7R",
+      "toleranceFraction": 0.1,
+      "componentOperatingRangeC": [
+        -55,
+        125
+      ],
+      "guaranteedHotBiasedCeffF": null,
+      "effectiveCapacitanceQualified": false
+    },
+    {
+      "ref": "C_ADV_PIN12",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL05B104KO5NNNC",
+      "kind": "capacitor",
+      "nominalSI": 1e-07,
+      "unit": "F",
+      "packageId": "C0402_SAMSUNG1005",
+      "sourceIds": [
+        "samsung100n",
+        "samsung-land"
+      ],
+      "ratedVoltageV": 16,
+      "dielectric": "X7R",
+      "toleranceFraction": 0.1,
+      "componentOperatingRangeC": [
+        -55,
+        125
+      ],
+      "guaranteedHotBiasedCeffF": null,
+      "effectiveCapacitanceQualified": false
+    },
+    {
+      "ref": "C_ADV_PIN13",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL05B104KO5NNNC",
+      "kind": "capacitor",
+      "nominalSI": 1e-07,
+      "unit": "F",
+      "packageId": "C0402_SAMSUNG1005",
+      "sourceIds": [
+        "samsung100n",
+        "samsung-land"
+      ],
+      "ratedVoltageV": 16,
+      "dielectric": "X7R",
+      "toleranceFraction": 0.1,
+      "componentOperatingRangeC": [
+        -55,
+        125
+      ],
+      "guaranteedHotBiasedCeffF": null,
+      "effectiveCapacitanceQualified": false
+    },
+    {
+      "ref": "C_ADV_PIN15",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL05B104KO5NNNC",
+      "kind": "capacitor",
+      "nominalSI": 1e-07,
+      "unit": "F",
+      "packageId": "C0402_SAMSUNG1005",
+      "sourceIds": [
+        "samsung100n",
+        "samsung-land"
+      ],
+      "ratedVoltageV": 16,
+      "dielectric": "X7R",
+      "toleranceFraction": 0.1,
+      "componentOperatingRangeC": [
+        -55,
+        125
+      ],
+      "guaranteedHotBiasedCeffF": null,
+      "effectiveCapacitanceQualified": false
+    },
+    {
+      "ref": "C_ADV_PIN19",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL05B104KO5NNNC",
+      "kind": "capacitor",
+      "nominalSI": 1e-07,
+      "unit": "F",
+      "packageId": "C0402_SAMSUNG1005",
+      "sourceIds": [
+        "samsung100n",
+        "samsung-land"
+      ],
+      "ratedVoltageV": 16,
+      "dielectric": "X7R",
+      "toleranceFraction": 0.1,
+      "componentOperatingRangeC": [
+        -55,
+        125
+      ],
+      "guaranteedHotBiasedCeffF": null,
+      "effectiveCapacitanceQualified": false
+    },
+    {
+      "ref": "C_ADV_PIN25",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL05B104KO5NNNC",
+      "kind": "capacitor",
+      "nominalSI": 1e-07,
+      "unit": "F",
+      "packageId": "C0402_SAMSUNG1005",
+      "sourceIds": [
+        "samsung100n",
+        "samsung-land"
+      ],
+      "ratedVoltageV": 16,
+      "dielectric": "X7R",
+      "toleranceFraction": 0.1,
+      "componentOperatingRangeC": [
+        -55,
+        125
+      ],
+      "guaranteedHotBiasedCeffF": null,
+      "effectiveCapacitanceQualified": false
+    },
+    {
+      "ref": "C_ADV_PIN29",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL05B104KO5NNNC",
+      "kind": "capacitor",
+      "nominalSI": 1e-07,
+      "unit": "F",
+      "packageId": "C0402_SAMSUNG1005",
+      "sourceIds": [
+        "samsung100n",
+        "samsung-land"
+      ],
+      "ratedVoltageV": 16,
+      "dielectric": "X7R",
+      "toleranceFraction": 0.1,
+      "componentOperatingRangeC": [
+        -55,
+        125
+      ],
+      "guaranteedHotBiasedCeffF": null,
+      "effectiveCapacitanceQualified": false
+    },
+    {
+      "ref": "R_ADV_SDA",
+      "manufacturer": "Vishay",
+      "mpn": "TNPW04022K00BEED",
+      "kind": "resistor",
+      "nominalSI": 2000,
+      "unit": "ohm",
+      "packageId": "R0402_VISHAY_IPC",
+      "sourceIds": [
+        "vishay-e3",
+        "vishay-land"
+      ],
+      "toleranceFraction": 0.001,
+      "tcrPpmPerK": 25,
+      "ratingP70W": 0.13,
+      "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+      "applicationQualificationPending": true
+    },
+    {
+      "ref": "R_ADV_SCL",
+      "manufacturer": "Vishay",
+      "mpn": "TNPW04022K00BEED",
+      "kind": "resistor",
+      "nominalSI": 2000,
+      "unit": "ohm",
+      "packageId": "R0402_VISHAY_IPC",
+      "sourceIds": [
+        "vishay-e3",
+        "vishay-land"
+      ],
+      "toleranceFraction": 0.001,
+      "tcrPpmPerK": 25,
+      "ratingP70W": 0.13,
+      "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+      "applicationQualificationPending": true
+    },
+    {
+      "ref": "R_ADV_DDCSDA",
+      "manufacturer": "Vishay",
+      "mpn": "TNPW04021K80BEED",
+      "kind": "resistor",
+      "nominalSI": 1800,
+      "unit": "ohm",
+      "packageId": "R0402_VISHAY_IPC",
+      "sourceIds": [
+        "vishay-e3",
+        "vishay-land"
+      ],
+      "toleranceFraction": 0.001,
+      "tcrPpmPerK": 25,
+      "ratingP70W": 0.13,
+      "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+      "applicationQualificationPending": true
+    },
+    {
+      "ref": "R_ADV_DDCSCL",
+      "manufacturer": "Vishay",
+      "mpn": "TNPW04021K80BEED",
+      "kind": "resistor",
+      "nominalSI": 1800,
+      "unit": "ohm",
+      "packageId": "R0402_VISHAY_IPC",
+      "sourceIds": [
+        "vishay-e3",
+        "vishay-land"
+      ],
+      "toleranceFraction": 0.001,
+      "tcrPpmPerK": 25,
+      "ratingP70W": 0.13,
+      "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+      "applicationQualificationPending": true
+    },
+    {
+      "ref": "R_ADV_HPD",
+      "manufacturer": "Vishay",
+      "mpn": "TNPW040210K0BEED",
+      "kind": "resistor",
+      "nominalSI": 10000,
+      "unit": "ohm",
+      "packageId": "R0402_VISHAY_IPC",
+      "sourceIds": [
+        "vishay-e3",
+        "vishay-land"
+      ],
+      "toleranceFraction": 0.001,
+      "tcrPpmPerK": 25,
+      "ratingP70W": 0.13,
+      "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+      "applicationQualificationPending": true
+    },
+    {
+      "ref": "R_VIDEO_OE",
+      "manufacturer": "Vishay",
+      "mpn": "TNPW040210K0BEED",
+      "kind": "resistor",
+      "nominalSI": 10000,
+      "unit": "ohm",
+      "packageId": "R0402_VISHAY_IPC",
+      "sourceIds": [
+        "vishay-e3",
+        "vishay-land"
+      ],
+      "toleranceFraction": 0.001,
+      "tcrPpmPerK": 25,
+      "ratingP70W": 0.13,
+      "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+      "applicationQualificationPending": true
+    },
+    {
+      "ref": "R_ISO_OFF_0",
+      "manufacturer": "Vishay",
+      "mpn": "TNPW040247K0BEED",
+      "kind": "resistor",
+      "nominalSI": 47000,
+      "unit": "ohm",
+      "packageId": "R0402_VISHAY_IPC",
+      "sourceIds": [
+        "vishay-e3",
+        "vishay-land"
+      ],
+      "toleranceFraction": 0.001,
+      "tcrPpmPerK": 25,
+      "ratingP70W": 0.13,
+      "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+      "applicationQualificationPending": true
+    },
+    {
+      "ref": "R_ISO_OFF_1",
+      "manufacturer": "Vishay",
+      "mpn": "TNPW040247K0BEED",
+      "kind": "resistor",
+      "nominalSI": 47000,
+      "unit": "ohm",
+      "packageId": "R0402_VISHAY_IPC",
+      "sourceIds": [
+        "vishay-e3",
+        "vishay-land"
+      ],
+      "toleranceFraction": 0.001,
+      "tcrPpmPerK": 25,
+      "ratingP70W": 0.13,
+      "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+      "applicationQualificationPending": true
+    },
+    {
+      "ref": "R_ISO_OFF_2",
+      "manufacturer": "Vishay",
+      "mpn": "TNPW040247K0BEED",
+      "kind": "resistor",
+      "nominalSI": 47000,
+      "unit": "ohm",
+      "packageId": "R0402_VISHAY_IPC",
+      "sourceIds": [
+        "vishay-e3",
+        "vishay-land"
+      ],
+      "toleranceFraction": 0.001,
+      "tcrPpmPerK": 25,
+      "ratingP70W": 0.13,
+      "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+      "applicationQualificationPending": true
+    },
+    {
+      "ref": "R_ISO_OFF_3",
+      "manufacturer": "Vishay",
+      "mpn": "TNPW040247K0BEED",
+      "kind": "resistor",
+      "nominalSI": 47000,
+      "unit": "ohm",
+      "packageId": "R0402_VISHAY_IPC",
+      "sourceIds": [
+        "vishay-e3",
+        "vishay-land"
+      ],
+      "toleranceFraction": 0.001,
+      "tcrPpmPerK": 25,
+      "ratingP70W": 0.13,
+      "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+      "applicationQualificationPending": true
+    },
+    {
+      "ref": "R_ISO_OFF_4",
+      "manufacturer": "Vishay",
+      "mpn": "TNPW040247K0BEED",
+      "kind": "resistor",
+      "nominalSI": 47000,
+      "unit": "ohm",
+      "packageId": "R0402_VISHAY_IPC",
+      "sourceIds": [
+        "vishay-e3",
+        "vishay-land"
+      ],
+      "toleranceFraction": 0.001,
+      "tcrPpmPerK": 25,
+      "ratingP70W": 0.13,
+      "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+      "applicationQualificationPending": true
+    },
+    {
+      "ref": "R_ISO_OFF_5",
+      "manufacturer": "Vishay",
+      "mpn": "TNPW040247K0BEED",
+      "kind": "resistor",
+      "nominalSI": 47000,
+      "unit": "ohm",
+      "packageId": "R0402_VISHAY_IPC",
+      "sourceIds": [
+        "vishay-e3",
+        "vishay-land"
+      ],
+      "toleranceFraction": 0.001,
+      "tcrPpmPerK": 25,
+      "ratingP70W": 0.13,
+      "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+      "applicationQualificationPending": true
+    },
+    {
+      "ref": "R_ISO_OFF_6",
+      "manufacturer": "Vishay",
+      "mpn": "TNPW040247K0BEED",
+      "kind": "resistor",
+      "nominalSI": 47000,
+      "unit": "ohm",
+      "packageId": "R0402_VISHAY_IPC",
+      "sourceIds": [
+        "vishay-e3",
+        "vishay-land"
+      ],
+      "toleranceFraction": 0.001,
+      "tcrPpmPerK": 25,
+      "ratingP70W": 0.13,
+      "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+      "applicationQualificationPending": true
+    },
+    {
+      "ref": "R_ISO_OFF_7",
+      "manufacturer": "Vishay",
+      "mpn": "TNPW040247K0BEED",
+      "kind": "resistor",
+      "nominalSI": 47000,
+      "unit": "ohm",
+      "packageId": "R0402_VISHAY_IPC",
+      "sourceIds": [
+        "vishay-e3",
+        "vishay-land"
+      ],
+      "toleranceFraction": 0.001,
+      "tcrPpmPerK": 25,
+      "ratingP70W": 0.13,
+      "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+      "applicationQualificationPending": true
+    },
+    {
+      "ref": "R_ISO_OFF_8",
+      "manufacturer": "Vishay",
+      "mpn": "TNPW040247K0BEED",
+      "kind": "resistor",
+      "nominalSI": 47000,
+      "unit": "ohm",
+      "packageId": "R0402_VISHAY_IPC",
+      "sourceIds": [
+        "vishay-e3",
+        "vishay-land"
+      ],
+      "toleranceFraction": 0.001,
+      "tcrPpmPerK": 25,
+      "ratingP70W": 0.13,
+      "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+      "applicationQualificationPending": true
+    },
+    {
+      "ref": "R_ISO_OFF_9",
+      "manufacturer": "Vishay",
+      "mpn": "TNPW040247K0BEED",
+      "kind": "resistor",
+      "nominalSI": 47000,
+      "unit": "ohm",
+      "packageId": "R0402_VISHAY_IPC",
+      "sourceIds": [
+        "vishay-e3",
+        "vishay-land"
+      ],
+      "toleranceFraction": 0.001,
+      "tcrPpmPerK": 25,
+      "ratingP70W": 0.13,
+      "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+      "applicationQualificationPending": true
+    },
+    {
+      "ref": "R_ISO_OFF_10",
+      "manufacturer": "Vishay",
+      "mpn": "TNPW040247K0BEED",
+      "kind": "resistor",
+      "nominalSI": 47000,
+      "unit": "ohm",
+      "packageId": "R0402_VISHAY_IPC",
+      "sourceIds": [
+        "vishay-e3",
+        "vishay-land"
+      ],
+      "toleranceFraction": 0.001,
+      "tcrPpmPerK": 25,
+      "ratingP70W": 0.13,
+      "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+      "applicationQualificationPending": true
+    },
+    {
+      "ref": "R_ISO_OFF_11",
+      "manufacturer": "Vishay",
+      "mpn": "TNPW040247K0BEED",
+      "kind": "resistor",
+      "nominalSI": 47000,
+      "unit": "ohm",
+      "packageId": "R0402_VISHAY_IPC",
+      "sourceIds": [
+        "vishay-e3",
+        "vishay-land"
+      ],
+      "toleranceFraction": 0.001,
+      "tcrPpmPerK": 25,
+      "ratingP70W": 0.13,
+      "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+      "applicationQualificationPending": true
+    },
+    {
+      "ref": "R_ISO_OFF_12",
+      "manufacturer": "Vishay",
+      "mpn": "TNPW040247K0BEED",
+      "kind": "resistor",
+      "nominalSI": 47000,
+      "unit": "ohm",
+      "packageId": "R0402_VISHAY_IPC",
+      "sourceIds": [
+        "vishay-e3",
+        "vishay-land"
+      ],
+      "toleranceFraction": 0.001,
+      "tcrPpmPerK": 25,
+      "ratingP70W": 0.13,
+      "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+      "applicationQualificationPending": true
+    },
+    {
+      "ref": "R_ISO_OFF_13",
+      "manufacturer": "Vishay",
+      "mpn": "TNPW040247K0BEED",
+      "kind": "resistor",
+      "nominalSI": 47000,
+      "unit": "ohm",
+      "packageId": "R0402_VISHAY_IPC",
+      "sourceIds": [
+        "vishay-e3",
+        "vishay-land"
+      ],
+      "toleranceFraction": 0.001,
+      "tcrPpmPerK": 25,
+      "ratingP70W": 0.13,
+      "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+      "applicationQualificationPending": true
+    },
+    {
+      "ref": "R_ISO_OFF_14",
+      "manufacturer": "Vishay",
+      "mpn": "TNPW040247K0BEED",
+      "kind": "resistor",
+      "nominalSI": 47000,
+      "unit": "ohm",
+      "packageId": "R0402_VISHAY_IPC",
+      "sourceIds": [
+        "vishay-e3",
+        "vishay-land"
+      ],
+      "toleranceFraction": 0.001,
+      "tcrPpmPerK": 25,
+      "ratingP70W": 0.13,
+      "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+      "applicationQualificationPending": true
+    },
+    {
+      "ref": "R_ISO_OFF_15",
+      "manufacturer": "Vishay",
+      "mpn": "TNPW040247K0BEED",
+      "kind": "resistor",
+      "nominalSI": 47000,
+      "unit": "ohm",
+      "packageId": "R0402_VISHAY_IPC",
+      "sourceIds": [
+        "vishay-e3",
+        "vishay-land"
+      ],
+      "toleranceFraction": 0.001,
+      "tcrPpmPerK": 25,
+      "ratingP70W": 0.13,
+      "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+      "applicationQualificationPending": true
+    },
+    {
+      "ref": "R_ISO_OFF_16",
+      "manufacturer": "Vishay",
+      "mpn": "TNPW040247K0BEED",
+      "kind": "resistor",
+      "nominalSI": 47000,
+      "unit": "ohm",
+      "packageId": "R0402_VISHAY_IPC",
+      "sourceIds": [
+        "vishay-e3",
+        "vishay-land"
+      ],
+      "toleranceFraction": 0.001,
+      "tcrPpmPerK": 25,
+      "ratingP70W": 0.13,
+      "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+      "applicationQualificationPending": true
+    },
+    {
+      "ref": "R_ISO_OFF_17",
+      "manufacturer": "Vishay",
+      "mpn": "TNPW040247K0BEED",
+      "kind": "resistor",
+      "nominalSI": 47000,
+      "unit": "ohm",
+      "packageId": "R0402_VISHAY_IPC",
+      "sourceIds": [
+        "vishay-e3",
+        "vishay-land"
+      ],
+      "toleranceFraction": 0.001,
+      "tcrPpmPerK": 25,
+      "ratingP70W": 0.13,
+      "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+      "applicationQualificationPending": true
+    },
+    {
+      "ref": "R_ISO_OFF_18",
+      "manufacturer": "Vishay",
+      "mpn": "TNPW040247K0BEED",
+      "kind": "resistor",
+      "nominalSI": 47000,
+      "unit": "ohm",
+      "packageId": "R0402_VISHAY_IPC",
+      "sourceIds": [
+        "vishay-e3",
+        "vishay-land"
+      ],
+      "toleranceFraction": 0.001,
+      "tcrPpmPerK": 25,
+      "ratingP70W": 0.13,
+      "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+      "applicationQualificationPending": true
+    },
+    {
+      "ref": "R_ISO_OFF_19",
+      "manufacturer": "Vishay",
+      "mpn": "TNPW040247K0BEED",
+      "kind": "resistor",
+      "nominalSI": 47000,
+      "unit": "ohm",
+      "packageId": "R0402_VISHAY_IPC",
+      "sourceIds": [
+        "vishay-e3",
+        "vishay-land"
+      ],
+      "toleranceFraction": 0.001,
+      "tcrPpmPerK": 25,
+      "ratingP70W": 0.13,
+      "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+      "applicationQualificationPending": true
+    },
+    {
+      "ref": "C_ISO_A0",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL05B104KO5NNNC",
+      "kind": "capacitor",
+      "nominalSI": 1e-07,
+      "unit": "F",
+      "packageId": "C0402_SAMSUNG1005",
+      "sourceIds": [
+        "samsung100n",
+        "samsung-land"
+      ],
+      "ratedVoltageV": 16,
+      "dielectric": "X7R",
+      "toleranceFraction": 0.1,
+      "componentOperatingRangeC": [
+        -55,
+        125
+      ],
+      "guaranteedHotBiasedCeffF": null,
+      "effectiveCapacitanceQualified": false
+    },
+    {
+      "ref": "C_ISO_B0",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL05B104KO5NNNC",
+      "kind": "capacitor",
+      "nominalSI": 1e-07,
+      "unit": "F",
+      "packageId": "C0402_SAMSUNG1005",
+      "sourceIds": [
+        "samsung100n",
+        "samsung-land"
+      ],
+      "ratedVoltageV": 16,
+      "dielectric": "X7R",
+      "toleranceFraction": 0.1,
+      "componentOperatingRangeC": [
+        -55,
+        125
+      ],
+      "guaranteedHotBiasedCeffF": null,
+      "effectiveCapacitanceQualified": false
+    },
+    {
+      "ref": "C_ISO_A1",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL05B104KO5NNNC",
+      "kind": "capacitor",
+      "nominalSI": 1e-07,
+      "unit": "F",
+      "packageId": "C0402_SAMSUNG1005",
+      "sourceIds": [
+        "samsung100n",
+        "samsung-land"
+      ],
+      "ratedVoltageV": 16,
+      "dielectric": "X7R",
+      "toleranceFraction": 0.1,
+      "componentOperatingRangeC": [
+        -55,
+        125
+      ],
+      "guaranteedHotBiasedCeffF": null,
+      "effectiveCapacitanceQualified": false
+    },
+    {
+      "ref": "C_ISO_B1",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL05B104KO5NNNC",
+      "kind": "capacitor",
+      "nominalSI": 1e-07,
+      "unit": "F",
+      "packageId": "C0402_SAMSUNG1005",
+      "sourceIds": [
+        "samsung100n",
+        "samsung-land"
+      ],
+      "ratedVoltageV": 16,
+      "dielectric": "X7R",
+      "toleranceFraction": 0.1,
+      "componentOperatingRangeC": [
+        -55,
+        125
+      ],
+      "guaranteedHotBiasedCeffF": null,
+      "effectiveCapacitanceQualified": false
+    },
+    {
+      "ref": "C_ISO_A2",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL05B104KO5NNNC",
+      "kind": "capacitor",
+      "nominalSI": 1e-07,
+      "unit": "F",
+      "packageId": "C0402_SAMSUNG1005",
+      "sourceIds": [
+        "samsung100n",
+        "samsung-land"
+      ],
+      "ratedVoltageV": 16,
+      "dielectric": "X7R",
+      "toleranceFraction": 0.1,
+      "componentOperatingRangeC": [
+        -55,
+        125
+      ],
+      "guaranteedHotBiasedCeffF": null,
+      "effectiveCapacitanceQualified": false
+    },
+    {
+      "ref": "C_ISO_B2",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL05B104KO5NNNC",
+      "kind": "capacitor",
+      "nominalSI": 1e-07,
+      "unit": "F",
+      "packageId": "C0402_SAMSUNG1005",
+      "sourceIds": [
+        "samsung100n",
+        "samsung-land"
+      ],
+      "ratedVoltageV": 16,
+      "dielectric": "X7R",
+      "toleranceFraction": 0.1,
+      "componentOperatingRangeC": [
+        -55,
+        125
+      ],
+      "guaranteedHotBiasedCeffF": null,
+      "effectiveCapacitanceQualified": false
+    },
+    {
+      "ref": "C_ISO_A3",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL05B104KO5NNNC",
+      "kind": "capacitor",
+      "nominalSI": 1e-07,
+      "unit": "F",
+      "packageId": "C0402_SAMSUNG1005",
+      "sourceIds": [
+        "samsung100n",
+        "samsung-land"
+      ],
+      "ratedVoltageV": 16,
+      "dielectric": "X7R",
+      "toleranceFraction": 0.1,
+      "componentOperatingRangeC": [
+        -55,
+        125
+      ],
+      "guaranteedHotBiasedCeffF": null,
+      "effectiveCapacitanceQualified": false
+    },
+    {
+      "ref": "C_ISO_B3",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL05B104KO5NNNC",
+      "kind": "capacitor",
+      "nominalSI": 1e-07,
+      "unit": "F",
+      "packageId": "C0402_SAMSUNG1005",
+      "sourceIds": [
+        "samsung100n",
+        "samsung-land"
+      ],
+      "ratedVoltageV": 16,
+      "dielectric": "X7R",
+      "toleranceFraction": 0.1,
+      "componentOperatingRangeC": [
+        -55,
+        125
+      ],
+      "guaranteedHotBiasedCeffF": null,
+      "effectiveCapacitanceQualified": false
+    },
+    {
+      "ref": "C_ISO_A4",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL05B104KO5NNNC",
+      "kind": "capacitor",
+      "nominalSI": 1e-07,
+      "unit": "F",
+      "packageId": "C0402_SAMSUNG1005",
+      "sourceIds": [
+        "samsung100n",
+        "samsung-land"
+      ],
+      "ratedVoltageV": 16,
+      "dielectric": "X7R",
+      "toleranceFraction": 0.1,
+      "componentOperatingRangeC": [
+        -55,
+        125
+      ],
+      "guaranteedHotBiasedCeffF": null,
+      "effectiveCapacitanceQualified": false
+    },
+    {
+      "ref": "C_ISO_B4",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL05B104KO5NNNC",
+      "kind": "capacitor",
+      "nominalSI": 1e-07,
+      "unit": "F",
+      "packageId": "C0402_SAMSUNG1005",
+      "sourceIds": [
+        "samsung100n",
+        "samsung-land"
+      ],
+      "ratedVoltageV": 16,
+      "dielectric": "X7R",
+      "toleranceFraction": 0.1,
+      "componentOperatingRangeC": [
+        -55,
+        125
+      ],
+      "guaranteedHotBiasedCeffF": null,
+      "effectiveCapacitanceQualified": false
+    }
+  ],
+  "factorySourcingAcceptance": false,
+  "currentNativeAdopted": false,
+  "completeOrderableBomQualified": false,
+  "manufacturingApproval": false
+}

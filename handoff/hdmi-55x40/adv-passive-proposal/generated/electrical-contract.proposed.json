@@ -1,0 +1,1834 @@
+{
+  "kind": "SOURCE_ONLY_PASSIVE_PROPOSAL_NOT_NATIVE_ADOPTION",
+  "baseCommit": "2bb35dec5b6ddaae77169583e9e45b41fc5646dc",
+  "preservedNativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "components": [
+    {
+      "ref": "U_HDMI_ADV",
+      "value": "ADV7513BSWZ",
+      "footprint": "LQFP-64_EP_10x10mm_P0.5mm_VENDOR_LAND_REVIEW_REQUIRED",
+      "pins": {
+        "1": "ADV_DVDD_1V8",
+        "2": "ISO_LCD_VSYNC",
+        "3": "GND",
+        "4": "GND",
+        "5": "GND",
+        "6": "GND",
+        "7": "GND",
+        "8": "GND",
+        "9": "GND",
+        "10": "GND",
+        "11": "ADV_DVDD_1V8",
+        "12": "ADV_PLL_1V8",
+        "13": "ADV_PLL_1V8",
+        "14": "ADV_REXT",
+        "15": "ADV_AVDD_1V8",
+        "16": "HDMI0_HOTPLUG",
+        "17": "HDMI0_CLK_N",
+        "18": "HDMI0_CLK_P",
+        "19": "ADV_AVDD_1V8",
+        "20": "HDMI0_TX0_N",
+        "21": "HDMI0_TX0_P",
+        "22": "GND",
+        "23": "HDMI0_TX1_N",
+        "24": "HDMI0_TX1_P",
+        "25": "ADV_AVDD_1V8",
+        "26": "HDMI0_TX2_N",
+        "27": "HDMI0_TX2_P",
+        "28": "NC_ADV_INT",
+        "29": "ADV_3V3",
+        "30": "GND",
+        "31": "ADV_DVDD_1V8",
+        "32": "GND",
+        "33": "HDMI0_SCL",
+        "34": "HDMI0_SDA",
+        "35": "HDMI_I2C_SCL",
+        "36": "HDMI_I2C_SDA",
+        "37": "ISO_SYSBOOT15",
+        "38": "ISO_SYSBOOT14",
+        "39": "ISO_SYSBOOT13",
+        "40": "ISO_SYSBOOT12",
+        "41": "ISO_SYSBOOT11",
+        "42": "GND",
+        "43": "GND",
+        "44": "GND",
+        "45": "ISO_SYSBOOT10",
+        "46": "ISO_SYSBOOT9",
+        "47": "ISO_SYSBOOT8",
+        "48": "ISO_SYSBOOT7",
+        "49": "ISO_SYSBOOT6",
+        "50": "ISO_SYSBOOT5",
+        "51": "ADV_DVDD_1V8",
+        "52": "GND",
+        "53": "LCD_PCLK_DIRECT",
+        "54": "GND",
+        "55": "ISO_SYSBOOT4",
+        "56": "ISO_SYSBOOT3",
+        "57": "ISO_SYSBOOT2",
+        "58": "ISO_SYSBOOT1",
+        "59": "ISO_SYSBOOT0",
+        "60": "GND",
+        "61": "GND",
+        "62": "GND",
+        "63": "ISO_LCD_DE",
+        "64": "ISO_LCD_HSYNC",
+        "65": "GND"
+      }
+    },
+    {
+      "ref": "R_ADV_REXT",
+      "value": "887ohm1%",
+      "pins": {
+        "1": "ADV_REXT",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "R_ADV_REXT",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW0402887RBEED",
+        "kind": "resistor",
+        "nominalSI": 887,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      }
+    },
+    {
+      "ref": "R_ADV_PCLK",
+      "value": "33ohm_initial_source_termination",
+      "pins": {
+        "1": "ISO_LCD_PCLK_UPSTREAM",
+        "2": "LCD_PCLK_DIRECT"
+      },
+      "reviewedPartProposal": {
+        "ref": "R_ADV_PCLK",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040233R0BEED",
+        "kind": "resistor",
+        "nominalSI": 33,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      }
+    },
+    {
+      "ref": "L_ADV_D",
+      "value": "10uH_filter_ADI_reference_review_DCR_saturation",
+      "pins": {
+        "1": "ADV_1V8_RAW",
+        "2": "ADV_DVDD_1V8"
+      },
+      "reviewedPartProposal": {
+        "ref": "L_ADV_D",
+        "manufacturer": "Coilcraft",
+        "mpn": "XGL5030-103MEC",
+        "kind": "power-inductor",
+        "nominalSI": 1e-05,
+        "unit": "H",
+        "packageId": "L_XGL5030",
+        "sourceIds": [
+          "adi-filter",
+          "coilcraft-current",
+          "coilcraft-drawing-copy"
+        ],
+        "toleranceFraction": 0.2,
+        "Dcr25MaxOhm": 0.0484,
+        "hotDcrGuaranteedOhm": null,
+        "selectionStatus": "CONDITIONAL_DESIGN_PROPOSAL_NOT_ADOPTED",
+        "LCNoiseTransientAndMechanicalQualified": false
+      }
+    },
+    {
+      "ref": "L_ADV_A",
+      "value": "10uH_filter_ADI_reference_review_DCR_saturation",
+      "pins": {
+        "1": "ADV_1V8_RAW",
+        "2": "ADV_AVDD_1V8"
+      },
+      "reviewedPartProposal": {
+        "ref": "L_ADV_A",
+        "manufacturer": "Coilcraft",
+        "mpn": "XGL5030-103MEC",
+        "kind": "power-inductor",
+        "nominalSI": 1e-05,
+        "unit": "H",
+        "packageId": "L_XGL5030",
+        "sourceIds": [
+          "adi-filter",
+          "coilcraft-current",
+          "coilcraft-drawing-copy"
+        ],
+        "toleranceFraction": 0.2,
+        "Dcr25MaxOhm": 0.0484,
+        "hotDcrGuaranteedOhm": null,
+        "selectionStatus": "CONDITIONAL_DESIGN_PROPOSAL_NOT_ADOPTED",
+        "LCNoiseTransientAndMechanicalQualified": false
+      }
+    },
+    {
+      "ref": "L_ADV_P",
+      "value": "10uH_filter_ADI_reference_review_DCR_saturation",
+      "pins": {
+        "1": "ADV_1V8_RAW",
+        "2": "ADV_PLL_1V8"
+      },
+      "reviewedPartProposal": {
+        "ref": "L_ADV_P",
+        "manufacturer": "Coilcraft",
+        "mpn": "XGL5030-103MEC",
+        "kind": "power-inductor",
+        "nominalSI": 1e-05,
+        "unit": "H",
+        "packageId": "L_XGL5030",
+        "sourceIds": [
+          "adi-filter",
+          "coilcraft-current",
+          "coilcraft-drawing-copy"
+        ],
+        "toleranceFraction": 0.2,
+        "Dcr25MaxOhm": 0.0484,
+        "hotDcrGuaranteedOhm": null,
+        "selectionStatus": "CONDITIONAL_DESIGN_PROPOSAL_NOT_ADOPTED",
+        "LCNoiseTransientAndMechanicalQualified": false
+      }
+    },
+    {
+      "ref": "L_ADV_3",
+      "value": "10uH_filter_ADI_reference_review_DCR_saturation",
+      "pins": {
+        "1": "VDD_3V3",
+        "2": "ADV_3V3"
+      },
+      "reviewedPartProposal": {
+        "ref": "L_ADV_3",
+        "manufacturer": "Coilcraft",
+        "mpn": "XGL5030-103MEC",
+        "kind": "power-inductor",
+        "nominalSI": 1e-05,
+        "unit": "H",
+        "packageId": "L_XGL5030",
+        "sourceIds": [
+          "adi-filter",
+          "coilcraft-current",
+          "coilcraft-drawing-copy"
+        ],
+        "toleranceFraction": 0.2,
+        "Dcr25MaxOhm": 0.0484,
+        "hotDcrGuaranteedOhm": null,
+        "selectionStatus": "CONDITIONAL_DESIGN_PROPOSAL_NOT_ADOPTED",
+        "LCNoiseTransientAndMechanicalQualified": false
+      }
+    },
+    {
+      "ref": "C_ADV_D",
+      "value": "10uF_effective_capacitance_review",
+      "pins": {
+        "1": "ADV_DVDD_1V8",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "C_ADV_D",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL10K106MP8NRWC",
+        "kind": "capacitor",
+        "nominalSI": 1e-05,
+        "unit": "F",
+        "packageId": "C0603_SAMSUNG1608",
+        "sourceIds": [
+          "samsung10u",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 10,
+        "dielectric": "X7R(S)",
+        "toleranceFraction": 0.2,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      }
+    },
+    {
+      "ref": "C_ADV_A",
+      "value": "10uF_effective_capacitance_review",
+      "pins": {
+        "1": "ADV_AVDD_1V8",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "C_ADV_A",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL10K106MP8NRWC",
+        "kind": "capacitor",
+        "nominalSI": 1e-05,
+        "unit": "F",
+        "packageId": "C0603_SAMSUNG1608",
+        "sourceIds": [
+          "samsung10u",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 10,
+        "dielectric": "X7R(S)",
+        "toleranceFraction": 0.2,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      }
+    },
+    {
+      "ref": "C_ADV_P",
+      "value": "10uF_effective_capacitance_review",
+      "pins": {
+        "1": "ADV_PLL_1V8",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "C_ADV_P",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL10K106MP8NRWC",
+        "kind": "capacitor",
+        "nominalSI": 1e-05,
+        "unit": "F",
+        "packageId": "C0603_SAMSUNG1608",
+        "sourceIds": [
+          "samsung10u",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 10,
+        "dielectric": "X7R(S)",
+        "toleranceFraction": 0.2,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      }
+    },
+    {
+      "ref": "C_ADV_3",
+      "value": "10uF_effective_capacitance_review",
+      "pins": {
+        "1": "ADV_3V3",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "C_ADV_3",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL10K106MP8NRWC",
+        "kind": "capacitor",
+        "nominalSI": 1e-05,
+        "unit": "F",
+        "packageId": "C0603_SAMSUNG1608",
+        "sourceIds": [
+          "samsung10u",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 10,
+        "dielectric": "X7R(S)",
+        "toleranceFraction": 0.2,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      }
+    },
+    {
+      "ref": "C_ADV_PIN1",
+      "value": "100nF",
+      "pins": {
+        "1": "ADV_DVDD_1V8",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "C_ADV_PIN1",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      }
+    },
+    {
+      "ref": "C_ADV_PIN11",
+      "value": "100nF",
+      "pins": {
+        "1": "ADV_DVDD_1V8",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "C_ADV_PIN11",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      }
+    },
+    {
+      "ref": "C_ADV_PIN31",
+      "value": "100nF",
+      "pins": {
+        "1": "ADV_DVDD_1V8",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "C_ADV_PIN31",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      }
+    },
+    {
+      "ref": "C_ADV_PIN51",
+      "value": "100nF",
+      "pins": {
+        "1": "ADV_DVDD_1V8",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "C_ADV_PIN51",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      }
+    },
+    {
+      "ref": "C_ADV_PIN12",
+      "value": "100nF",
+      "pins": {
+        "1": "ADV_PLL_1V8",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "C_ADV_PIN12",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      }
+    },
+    {
+      "ref": "C_ADV_PIN13",
+      "value": "100nF",
+      "pins": {
+        "1": "ADV_PLL_1V8",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "C_ADV_PIN13",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      }
+    },
+    {
+      "ref": "C_ADV_PIN15",
+      "value": "100nF",
+      "pins": {
+        "1": "ADV_AVDD_1V8",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "C_ADV_PIN15",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      }
+    },
+    {
+      "ref": "C_ADV_PIN19",
+      "value": "100nF",
+      "pins": {
+        "1": "ADV_AVDD_1V8",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "C_ADV_PIN19",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      }
+    },
+    {
+      "ref": "C_ADV_PIN25",
+      "value": "100nF",
+      "pins": {
+        "1": "ADV_AVDD_1V8",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "C_ADV_PIN25",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      }
+    },
+    {
+      "ref": "C_ADV_PIN29",
+      "value": "100nF",
+      "pins": {
+        "1": "ADV_3V3",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "C_ADV_PIN29",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      }
+    },
+    {
+      "ref": "R_ADV_SDA",
+      "value": "2kohm",
+      "pins": {
+        "1": "GPIO_IO",
+        "2": "HDMI_I2C_SDA"
+      },
+      "reviewedPartProposal": {
+        "ref": "R_ADV_SDA",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW04022K00BEED",
+        "kind": "resistor",
+        "nominalSI": 2000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      }
+    },
+    {
+      "ref": "R_ADV_SCL",
+      "value": "2kohm",
+      "pins": {
+        "1": "GPIO_IO",
+        "2": "HDMI_I2C_SCL"
+      },
+      "reviewedPartProposal": {
+        "ref": "R_ADV_SCL",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW04022K00BEED",
+        "kind": "resistor",
+        "nominalSI": 2000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      }
+    },
+    {
+      "ref": "R_ADV_DDCSDA",
+      "value": "1.8kohm",
+      "pins": {
+        "1": "HDMI_5V_DDC",
+        "2": "HDMI0_SDA"
+      },
+      "reviewedPartProposal": {
+        "ref": "R_ADV_DDCSDA",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW04021K80BEED",
+        "kind": "resistor",
+        "nominalSI": 1800,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      }
+    },
+    {
+      "ref": "R_ADV_DDCSCL",
+      "value": "1.8kohm",
+      "pins": {
+        "1": "HDMI_5V_DDC",
+        "2": "HDMI0_SCL"
+      },
+      "reviewedPartProposal": {
+        "ref": "R_ADV_DDCSCL",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW04021K80BEED",
+        "kind": "resistor",
+        "nominalSI": 1800,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      }
+    },
+    {
+      "ref": "R_ADV_HPD",
+      "value": "10kohm",
+      "pins": {
+        "1": "HDMI0_HOTPLUG",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "R_ADV_HPD",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040210K0BEED",
+        "kind": "resistor",
+        "nominalSI": 10000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      }
+    },
+    {
+      "ref": "U_VIDEO_ISO",
+      "value": "SN74AVC24T245NMUR",
+      "footprint": "nFBGA83_10x4.5mm_VENDOR_LAND_REVIEW_REQUIRED",
+      "pins": {
+        "A1": "GPIO_IO",
+        "A2": "ADV_VIDEO_OE_N",
+        "A3": "ADV_VIDEO_OE_N",
+        "A4": "ADV_VIDEO_OE_N",
+        "A5": "ADV_VIDEO_OE_N",
+        "A6": "ADV_VIDEO_OE_N",
+        "B1": "ISO_SYSBOOT0",
+        "B2": "ISO_SYSBOOT1",
+        "B3": "ADV_DVDD_1V8",
+        "B4": "GPIO_IO",
+        "B5": "SYSBOOT1",
+        "B6": "SYSBOOT0",
+        "C1": "ISO_SYSBOOT2",
+        "C2": "ISO_SYSBOOT3",
+        "C3": "GND",
+        "C4": "GND",
+        "C5": "SYSBOOT3",
+        "C6": "SYSBOOT2",
+        "D1": "ISO_SYSBOOT4",
+        "D2": "ISO_SYSBOOT5",
+        "D3": "ADV_DVDD_1V8",
+        "D4": "GPIO_IO",
+        "D5": "SYSBOOT5",
+        "D6": "SYSBOOT4",
+        "E1": "ISO_SYSBOOT6",
+        "E2": "ISO_SYSBOOT7",
+        "E3": "GND",
+        "E4": "GND",
+        "E5": "SYSBOOT7",
+        "E6": "SYSBOOT6",
+        "F1": "ISO_SYSBOOT8",
+        "F2": "ISO_SYSBOOT9",
+        "F3": "GND",
+        "F4": "GND",
+        "F5": "SYSBOOT9",
+        "F6": "SYSBOOT8",
+        "G1": "ISO_SYSBOOT10",
+        "G2": "ISO_SYSBOOT11",
+        "G4": "GND",
+        "G5": "SYSBOOT11",
+        "G6": "SYSBOOT10",
+        "H1": "ISO_SYSBOOT12",
+        "H2": "ISO_SYSBOOT13",
+        "H3": "ADV_DVDD_1V8",
+        "H4": "GPIO_IO",
+        "H5": "SYSBOOT13",
+        "H6": "SYSBOOT12",
+        "J1": "ISO_SYSBOOT14",
+        "J2": "ISO_SYSBOOT15",
+        "J3": "GND",
+        "J4": "GND",
+        "J5": "SYSBOOT15",
+        "J6": "SYSBOOT14",
+        "K1": "ISO_LCD_DE",
+        "K2": "ISO_LCD_HSYNC",
+        "K3": "GND",
+        "K4": "GND",
+        "K5": "LCD_HSYNC",
+        "K6": "LCD_DE",
+        "L1": "ISO_LCD_VSYNC",
+        "L2": "ISO_LCD_PCLK_UPSTREAM",
+        "L3": "ADV_DVDD_1V8",
+        "L4": "GPIO_IO",
+        "L5": "LCD_PCLK_UPSTREAM",
+        "L6": "LCD_VSYNC",
+        "M1": "NC_AVC_B6_1",
+        "M2": "NC_AVC_B6_2",
+        "M3": "GND",
+        "M4": "GND",
+        "M5": "GND",
+        "M6": "GND",
+        "N1": "NC_AVC_B6_3",
+        "N2": "NC_AVC_B6_4",
+        "N3": "ADV_DVDD_1V8",
+        "N4": "GPIO_IO",
+        "N5": "GND",
+        "N6": "GND",
+        "P1": "GPIO_IO",
+        "P2": "GPIO_IO",
+        "P3": "GPIO_IO",
+        "P4": "GPIO_IO",
+        "P5": "GPIO_IO",
+        "P6": "GPIO_IO"
+      }
+    },
+    {
+      "ref": "R_VIDEO_OE",
+      "value": "10kohm",
+      "pins": {
+        "1": "GPIO_IO",
+        "2": "ADV_VIDEO_OE_N"
+      },
+      "reviewedPartProposal": {
+        "ref": "R_VIDEO_OE",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040210K0BEED",
+        "kind": "resistor",
+        "nominalSI": 10000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      }
+    },
+    {
+      "ref": "R_ISO_OFF_0",
+      "value": "47kohm",
+      "pins": {
+        "1": "ISO_SYSBOOT0",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "R_ISO_OFF_0",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      }
+    },
+    {
+      "ref": "R_ISO_OFF_1",
+      "value": "47kohm",
+      "pins": {
+        "1": "ISO_SYSBOOT1",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "R_ISO_OFF_1",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      }
+    },
+    {
+      "ref": "R_ISO_OFF_2",
+      "value": "47kohm",
+      "pins": {
+        "1": "ISO_SYSBOOT2",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "R_ISO_OFF_2",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      }
+    },
+    {
+      "ref": "R_ISO_OFF_3",
+      "value": "47kohm",
+      "pins": {
+        "1": "ISO_SYSBOOT3",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "R_ISO_OFF_3",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      }
+    },
+    {
+      "ref": "R_ISO_OFF_4",
+      "value": "47kohm",
+      "pins": {
+        "1": "ISO_SYSBOOT4",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "R_ISO_OFF_4",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      }
+    },
+    {
+      "ref": "R_ISO_OFF_5",
+      "value": "47kohm",
+      "pins": {
+        "1": "ISO_SYSBOOT5",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "R_ISO_OFF_5",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      }
+    },
+    {
+      "ref": "R_ISO_OFF_6",
+      "value": "47kohm",
+      "pins": {
+        "1": "ISO_SYSBOOT6",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "R_ISO_OFF_6",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      }
+    },
+    {
+      "ref": "R_ISO_OFF_7",
+      "value": "47kohm",
+      "pins": {
+        "1": "ISO_SYSBOOT7",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "R_ISO_OFF_7",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      }
+    },
+    {
+      "ref": "R_ISO_OFF_8",
+      "value": "47kohm",
+      "pins": {
+        "1": "ISO_SYSBOOT8",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "R_ISO_OFF_8",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      }
+    },
+    {
+      "ref": "R_ISO_OFF_9",
+      "value": "47kohm",
+      "pins": {
+        "1": "ISO_SYSBOOT9",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "R_ISO_OFF_9",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      }
+    },
+    {
+      "ref": "R_ISO_OFF_10",
+      "value": "47kohm",
+      "pins": {
+        "1": "ISO_SYSBOOT10",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "R_ISO_OFF_10",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      }
+    },
+    {
+      "ref": "R_ISO_OFF_11",
+      "value": "47kohm",
+      "pins": {
+        "1": "ISO_SYSBOOT11",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "R_ISO_OFF_11",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      }
+    },
+    {
+      "ref": "R_ISO_OFF_12",
+      "value": "47kohm",
+      "pins": {
+        "1": "ISO_SYSBOOT12",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "R_ISO_OFF_12",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      }
+    },
+    {
+      "ref": "R_ISO_OFF_13",
+      "value": "47kohm",
+      "pins": {
+        "1": "ISO_SYSBOOT13",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "R_ISO_OFF_13",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      }
+    },
+    {
+      "ref": "R_ISO_OFF_14",
+      "value": "47kohm",
+      "pins": {
+        "1": "ISO_SYSBOOT14",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "R_ISO_OFF_14",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      }
+    },
+    {
+      "ref": "R_ISO_OFF_15",
+      "value": "47kohm",
+      "pins": {
+        "1": "ISO_SYSBOOT15",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "R_ISO_OFF_15",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      }
+    },
+    {
+      "ref": "R_ISO_OFF_16",
+      "value": "47kohm",
+      "pins": {
+        "1": "ISO_LCD_DE",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "R_ISO_OFF_16",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      }
+    },
+    {
+      "ref": "R_ISO_OFF_17",
+      "value": "47kohm",
+      "pins": {
+        "1": "ISO_LCD_HSYNC",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "R_ISO_OFF_17",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      }
+    },
+    {
+      "ref": "R_ISO_OFF_18",
+      "value": "47kohm",
+      "pins": {
+        "1": "ISO_LCD_VSYNC",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "R_ISO_OFF_18",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      }
+    },
+    {
+      "ref": "R_ISO_OFF_19",
+      "value": "47kohm",
+      "pins": {
+        "1": "ISO_LCD_PCLK_UPSTREAM",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "R_ISO_OFF_19",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      }
+    },
+    {
+      "ref": "C_ISO_A0",
+      "value": "100nF",
+      "pins": {
+        "1": "GPIO_IO",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "C_ISO_A0",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      }
+    },
+    {
+      "ref": "C_ISO_B0",
+      "value": "100nF",
+      "pins": {
+        "1": "ADV_DVDD_1V8",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "C_ISO_B0",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      }
+    },
+    {
+      "ref": "C_ISO_A1",
+      "value": "100nF",
+      "pins": {
+        "1": "GPIO_IO",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "C_ISO_A1",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      }
+    },
+    {
+      "ref": "C_ISO_B1",
+      "value": "100nF",
+      "pins": {
+        "1": "ADV_DVDD_1V8",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "C_ISO_B1",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      }
+    },
+    {
+      "ref": "C_ISO_A2",
+      "value": "100nF",
+      "pins": {
+        "1": "GPIO_IO",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "C_ISO_A2",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      }
+    },
+    {
+      "ref": "C_ISO_B2",
+      "value": "100nF",
+      "pins": {
+        "1": "ADV_DVDD_1V8",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "C_ISO_B2",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      }
+    },
+    {
+      "ref": "C_ISO_A3",
+      "value": "100nF",
+      "pins": {
+        "1": "GPIO_IO",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "C_ISO_A3",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      }
+    },
+    {
+      "ref": "C_ISO_B3",
+      "value": "100nF",
+      "pins": {
+        "1": "ADV_DVDD_1V8",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "C_ISO_B3",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      }
+    },
+    {
+      "ref": "C_ISO_A4",
+      "value": "100nF",
+      "pins": {
+        "1": "GPIO_IO",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "C_ISO_A4",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      }
+    },
+    {
+      "ref": "C_ISO_B4",
+      "value": "100nF",
+      "pins": {
+        "1": "ADV_DVDD_1V8",
+        "2": "GND"
+      },
+      "reviewedPartProposal": {
+        "ref": "C_ISO_B4",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      }
+    },
+    {
+      "ref": "U_ADV_1V8",
+      "value": "TLV75801PDRVR",
+      "pins": {
+        "1": "ADV_1V8_RAW",
+        "2": "ADV_1V8_FB",
+        "3": "GND",
+        "4": "CM4_3V3",
+        "5": "NC_POWER_5",
+        "6": "CM4_3V3",
+        "7": "GND"
+      }
+    },
+    {
+      "ref": "C_ADV_1V8_IN",
+      "value": "CL10K106MP8NRWC",
+      "pins": {
+        "1": "CM4_3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C_ADV_1V8_OUT",
+      "value": "CL10K106MP8NRWC",
+      "pins": {
+        "1": "ADV_1V8_RAW",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R_ADV_FB_UP",
+      "value": "TNPW040224K9BEED",
+      "pins": {
+        "1": "ADV_1V8_RAW",
+        "2": "ADV_1V8_FB"
+      }
+    },
+    {
+      "ref": "R_ADV_FB_DN",
+      "value": "TNPW040210K9BEED",
+      "pins": {
+        "1": "ADV_1V8_FB",
+        "2": "GND"
+      }
+    }
+  ],
+  "ports": {
+    "rgb565": [
+      "SYSBOOT0",
+      "SYSBOOT1",
+      "SYSBOOT2",
+      "SYSBOOT3",
+      "SYSBOOT4",
+      "SYSBOOT5",
+      "SYSBOOT6",
+      "SYSBOOT7",
+      "SYSBOOT8",
+      "SYSBOOT9",
+      "SYSBOOT10",
+      "SYSBOOT11",
+      "SYSBOOT12",
+      "SYSBOOT13",
+      "SYSBOOT14",
+      "SYSBOOT15"
+    ],
+    "clock": "LCD_PCLK_UPSTREAM",
+    "sync": [
+      "LCD_DE",
+      "LCD_HSYNC",
+      "LCD_VSYNC"
+    ]
+  },
+  "removeFromMs7210Assembly": [
+    "U_HDMI",
+    "HDMI1V2_regulator_and_bypass",
+    "MS7210_REXT_value",
+    "PCLK_split_divider_and_clamps",
+    "old_MS7210_init_service",
+    "CEC_route_to_transmitter"
+  ],
+  "gpioIoAssemblyVoltage": 3.3,
+  "populateIndependent": true,
+  "routed": false,
+  "manufacturingHold": true,
+  "mode": {
+    "name": "640x480p60_VGA_feature_change",
+    "pixelclockHz": 25175000,
+    "hactive": 640,
+    "hfrontPorch": 16,
+    "hsync": 96,
+    "hbackPorch": 48,
+    "vactive": 480,
+    "vfrontPorch": 10,
+    "vsync": 2,
+    "vbackPorch": 33,
+    "hsyncActive": 0,
+    "vsyncActive": 0
+  },
+  "oeControl": {
+    "net": "ADV_VIDEO_OE_N",
+    "reuseOldSocNet": "HDMI_RST_N_GPIO1_27",
+    "removeOldResetPulldown": true,
+    "default": "pulled high disabled",
+    "enable": "drive low only after receiver rails operational; no assumption PD output pin controls this gate"
+  },
+  "powerInput": "CM4_3V3",
+  "powerFragmentSha256": "4b2b3d50fef10226c8ddb1788f05fc6bb258d852c31206faafa8942a79641751",
+  "currentNativeAdopted": false,
+  "completeOrderableBomQualified": false,
+  "manufacturingApproval": false
+}

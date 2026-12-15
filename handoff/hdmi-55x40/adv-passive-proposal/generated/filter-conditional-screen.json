@@ -1,0 +1,39 @@
+{
+  "scope": "Conditional copper-temperature DCR estimate only. Neither raw-LDO corner nor hot DCR is guaranteed; no actual board operating envelope or qualification.",
+  "branchCurrentHypothesisA": 0.23,
+  "notSimultaneousFourBranchLoad": true,
+  "rawLdoMinimumHypothesisV": 1.742,
+  "rawMinimumGuaranteed": false,
+  "copperDropReservedV": 0.004,
+  "requiredDeviceMinimumV": 1.71,
+  "requiredMaximumHotDcrOhm": 0.12173913043478272,
+  "copperTemperatureCoefficientPerC": 0.00393,
+  "rows": [
+    {
+      "componentTemperatureHypothesisC": 25,
+      "modelDcrOhm": 0.0484,
+      "modelDropV": 0.011132,
+      "domainLowHypothesisV": 1.726868,
+      "headroomTo1V71HypothesisV": 0.016868000000000105
+    },
+    {
+      "componentTemperatureHypothesisC": 125,
+      "modelDcrOhm": 0.0674212,
+      "modelDropV": 0.015506876000000001,
+      "domainLowHypothesisV": 1.722493124,
+      "headroomTo1V71HypothesisV": 0.012493124000000133
+    },
+    {
+      "componentTemperatureHypothesisC": 165,
+      "modelDcrOhm": 0.07502968,
+      "modelDropV": 0.0172568264,
+      "domainLowHypothesisV": 1.7207431736,
+      "headroomTo1V71HypothesisV": 0.0107431736000001
+    }
+  ],
+  "nominalLCResonanceHz": 15915.494309189533,
+  "guaranteedCeffF": null,
+  "lcDampingStartupNoiseQualified": false,
+  "mechanicalQualified": false,
+  "manufacturingApproval": false
+}

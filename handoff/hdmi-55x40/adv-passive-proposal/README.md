@@ -1,0 +1,24 @@
+# Reviewed source-only ADV passive proposal
+
+This packet selects exact manufacturer order codes for the56 generic ADV passives while preserving every existing nominal value and all63 ADV source pin bindings. It writes a separate proposed electrical contract and engineering BOM. Neither current authored native records nor routing are changed. Factory sourcing, orderability/availability qualification, current-native adoption and manufacturing approval remain false.
+
+| Cohort | Proposed exact selection | Status |
+|---|---|---|
+|28resistors|Vishay TNPW0402e3, six exact BEED codes in catalog|Primary ordering/range/body and recommended reflow lands reviewed; factory process, stock and application qualification pending|
+|20×100nF|Samsung CL05B104KO5NNNC,0402/1005,16V,X7R|Primary product identity/body plus metric1005 land row reviewed; hot biased Ceff unqualified|
+|4×10uF|Samsung CL10K106MP8NRWC,0603/1608,10V,X7R(S)|Reviewed nominal selection reused;10uF nominal is not guaranteed10uF effective|
+|4×10uH|Coilcraft XGL5030-103MEC|Conditional proposal only; DC, damping/noise, startup and mechanical qualifications remain open|
+
+The four10uH LC sections follow ADI guide Figure21/§7.1; they are not ferrite-bead equivalents. No topology substitution is made. Selected inductor maximum body is5.48×5.68×3.1mm in drawing axes. Height3.1mm exceeds the1.5mm underside mating-gap screen, so this is not an accepted bottom placement or a completed footprint. Top/assembly clearance and actual native placement must be reviewed. The manufacturer land/body drawing and current electrical table are separately identified; the publicly accessible drawing copy is older and is not falsely labeled as current primary PDF bytes. Direct current-PDF byte fetch returned403; current primary web/PDF text was reviewed.
+
+The conditional filter calculation uses each branch separately with a230mA concentration hypothesis,1.742V raw-LDO minimum assumption and4mV PCB reserve. With48.4mΩ maximum25°C DCR and a copper temperature model, estimated DCR is67.42mΩ at125°C, yielding about1.7225V after the reserved drop. These are design assumptions, not guaranteed raw/hot bounds, an ambient rating or proof of noise/step performance. Low DCR alone does not establish LC damping or startup safety; verify all minimum-load, bias/temperature/aging Ceff and source-ramp corners. Recalculate against any later power-source revision.
+
+Resistor selection uses Pb-free e3 document28758 and its ED ordering, not the Pb-bearing31006 TP family. All new ADV resistor values33Ω..47kΩ fall inside the published0402 range10Ω..100kΩ. Existing nominal887Ω current-reference selection retains tighter initial tolerance;33Ω clock-source power/pulses/timing still need actual loading review. A5.25V shorted DDC pullup at1.8kΩ is about15.3mW, below the130mW P70 reference, but mounted-temperature/pulse qualification is not inferred. No stock or factory-library code is invented.
+
+The manufacturer review found historical power issues distinct from the earlier native-versus-authored-contract equality check: eight AUX resistors use Pb-bearing TP codes, and five codes encode105kΩ..402kΩ outside the selected TNPW0402 published range. The finding record retains exact refs and source identities. A suffix swap cannot repair the range error. The power worker is independently developing an explicitly revised series network; this packet does not adopt that network, alter native parts or declare old electrical nominal values wrong.
+
+`passive-catalog.proposed.json` stores exact selections, maximum bodies, land dimensions and qualification holds. Samsung catalog sizes are metric:1005 is inch0402,1608 is inch0603; using the metric0402 row would be wrong. Selected land values lie within the published row ranges. These are proposed manufacturer-guided patterns, not factory zero-angle/stencil approval or a claim that existing AUX capacitor lands match them.
+
+Run `python3 build-proposal.py /fresh/output` from any directory. The producer verifies pinned catalog/source-review/current63-intent hashes, nominal equality, exact56-ref coverage, resistor order-code/range, known capacitor identity and qualified-state holds. It leaves existing source files untouched and always retains approval=false. `python3 test-proposal.py` exercises seven rejected synthetic cases: out-of-range resistor, Pb-bearing substitution, wrong encoded resistance, wrong capacitance, unjustified hot Ceff, ferrite substitution and missing selection. The saved generated receipt binds actual producer/inputs/output bytes.
+
+Only derived facts, primary public links and hashes are committed. Full PDFs, page renders, HTML and extracted text remain local. The source-level selection proposal is ready for SI/power review and future explicit footprint generation; it does not replace the incomplete native board or close full native/CAM, sourcing or physical gates.
