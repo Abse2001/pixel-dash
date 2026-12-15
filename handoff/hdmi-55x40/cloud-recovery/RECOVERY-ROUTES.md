@@ -4,6 +4,7 @@ Manufacturing hold. These searches were performed after the initial checkpoint; 
 
 - Owned Library listing exhausted five pages, 904 items, including generated files; no HDMI recovery bundle or engineering delta filename. Shared-with-me listing exhausted its cursor with zero files. Recursive Google Drive provider traversal is explicitly unsupported by Library; this is a limitation, not evidence about all Drive contents.
 - Visible room HDMI history and bundle-with-attachments search supplied no recovery attachment ID. They expose recent parent reports and an older routing task, not the original task's filesystem or complete transcript. No inaccessible conversation attachment URL was guessed.
+- Direct Google Drive searches for HDMI, recovery and am3354 found no project asset; HDMI returned only unrelated inventory metadata, which was not downloaded. This is a search result, not a universal claim about unindexed files.
 - Public GitHub release listing has one old `am3354-cm4-linux-prototype-0.8.4` release with zero assets. Repository Actions artifact listing reports zero artifacts. Three advertised tags are older checkpoints, not bundle recovery refs.
 - All fetched Git object filenames have no recovery bundle, engineering delta or zero-clearance native circuit. The twelve compressed handoff archive member inventories contain none of these filenames. The documented bundle-only commit remains unavailable from origin (`not our ref`).
 
