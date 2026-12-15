@@ -4,7 +4,7 @@ Recovery reran the real static decoder against the retained source, ARM board ob
 
 Primary pages were visually checked and PDF hashes independently matched: TI SPRUH73Q1457, exact8Gb TwinDie table13, base Micron dynamic-ODT table196, and Uniohm ordering/TCR pages2/6. These support the declared compiled nominal49.9Ω/43.912Ω and60Ω/120Ω settings and low-frequency whole-package capacitance bounds. The resistor endpoints were independently calculated using Decimal initial-tolerance and TCR arithmetic; they are conditional resistor sensitivities, not guaranteed calibrated IO impedances.
 
-The frozen adapter input snapshot is `reviewed-static-adapter/ddr_actual_ms.py`, SHA `c47a5af8f8f39e5f529f2acac5cd632ee55a7b18106e0d212f94d29293545a4e`; its case contract SHA is `bf0bd2ce…`. It is a reviewed input snapshot, not a completed-run result or an in-place production entry point. It expects separately staged route/name files and unchanged numerical helper dependencies. The worker's actual run and its eventual completeness/result validation remain separate receipts.
+The frozen adapter input snapshot is `reviewed-static-adapter/ddr_actual_ms.py`, SHA `c47a5af8f8f39e5f529f2acac5cd632ee55a7b18106e0d212f94d29293545a4e`; its case contract SHA is `bf0bd2ce…`. It is a reviewed input snapshot, not a completed-run result or an in-place production entry point. It expects separately staged route/name files and unchanged numerical helper dependencies. The subsequent actual run completed200 static cases with unchanged c47 math. Its exact coverage is independently validated below; the earlier input-only peer is retained.
 
 The independently executed `review-case-adapter.py` confirms15 function ASTs identical, the entire numerical prefix before the case dispatcher byte-identical, all three per-case acceptance predicates and clock threshold unchanged, and the actual `simulate`/`judge` call ASTs unchanged. New case values, float display, result instrumentation and stricter all-requested-settings aggregation are explicit. 49.9Ω is not rounded to a previously passing48Ω setting. All primary whole-ball endpoint loads match `Cdie + assumed0.5pF`; the unchanged1.5nH package partition remains an assumption.
 
@@ -22,3 +22,11 @@ python review-case-adapter.py --repository <repo> \
 ```
 
 No firmware, copper, native source, judgment threshold or frozen DDR manifest was changed by this review. Manufacturing approval remains false.
+
+## Completed actual cases and hardened metadata check
+
+The subsequent actual run completes200 requested cases:90 address,6 clock,96 write and8 read; every declared case passes. Recovery independently reran the coverage validator against the retained raw log and source-stock selection, without rerunning the numerical suite. The maximum350ps write/307ps read AC160 arrival is an analytical metric against the unchanged1000ps test criterion, not mounted setup/hold closure.
+
+An actual synthetic control demonstrated a metadata gap in the first completion checker: jointly replacing the caller-supplied stock victim list and selecting matching case rows could make it accept50 cases as complete. The original200-case run was correct and is unchanged. The checker is now explicitly versioned for bf0bd2 case contract,679d0a stock-selection log,c47a5a adapter, fixed100/120-bit/one-thread environment and matching printed contract/log/status. It rejects that shrink and four other coupled metadata changes. The original eight controls still behave correctly, including a coherent completed-but-failed model result. All13 controls and fresh200-case completeness are retained. No physical tolerance, numerical helper or judgment threshold changed.
+
+A future DQS or differently configured analysis requires its own versioned coverage contract; it cannot inherit this frozen200-case validator. Original run data and the earlier completeness receipt remain preserved alongside the new recovery validation.

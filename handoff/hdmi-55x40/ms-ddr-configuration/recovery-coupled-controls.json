@@ -1,0 +1,37 @@
+{
+  "allControlsRejected": true,
+  "syntheticOnly": true,
+  "originalRunUnchanged": true,
+  "controls": [
+    {
+      "case": "coupledStockVictimShrink",
+      "rejected": true,
+      "exitCode": 1,
+      "failure": "AssertionError: Unreviewed stock victim selection"
+    },
+    {
+      "case": "coupledRoundedContractAndCases",
+      "rejected": true,
+      "exitCode": 1,
+      "failure": "AssertionError: Unreviewed case contract"
+    },
+    {
+      "case": "shortBitCountStatus",
+      "rejected": true,
+      "exitCode": 1,
+      "failure": "AssertionError: Unreviewed numerical environment/bit lengths"
+    },
+    {
+      "case": "wrongAdapterStatus",
+      "rejected": true,
+      "exitCode": 1,
+      "failure": "AssertionError: Adapter/contract status mismatch"
+    },
+    {
+      "case": "printedContractMismatch",
+      "rejected": true,
+      "exitCode": 1,
+      "failure": "AssertionError: Printed case contract mismatch"
+    }
+  ]
+}
