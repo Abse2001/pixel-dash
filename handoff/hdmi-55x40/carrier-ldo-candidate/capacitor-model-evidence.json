@@ -1,0 +1,81 @@
+{
+  "input": {
+    "exactPart": "CL10K106MP8NRWC",
+    "count": 6,
+    "source": "https://weblib.samsungsem.com/mlcc/mlcc-ec.do?partNumber=CL10K106MP8NRW",
+    "responseSha256": "16fe8b73dde3aff43f55ad5c3452f5f4c9b13b8abd4109bfc0c80b9976bfb1c7",
+    "returnedTemperatureC": 25,
+    "dataIsTypicalNotGuaranteed": true,
+    "selectedTypicalPoint": {
+      "voltageV": 5.11605,
+      "perPartMicroF": 4.231988745
+    },
+    "engineeringStressFactors": [
+      0.8,
+      0.78,
+      0.8
+    ],
+    "engineeringTotalMicroF": 12.675652689024002,
+    "minimumRequiredEffectiveMicroF": 10,
+    "hotBiasAgingQualificationPassed": false,
+    "note": "X7R(S) bias/temperature interaction and aging factors are engineering sensitivity only; no guaranteed Ceff claim."
+  },
+  "output": {
+    "exactPart": "CL31B226KPHNNNE",
+    "retrieval": {
+      "source": "https://weblib.samsungsem.com/mlcc/mlcc-ec.do?partNumber=CL31B226KPHNNN",
+      "responseSha256": "58f4b3e7f16ec102e9849e2a96a977be393dafca5c0168890d167493cc207519",
+      "requestedTemperatureC": 125.0,
+      "returnedTemperatureC": 25.0,
+      "requestedHotTemperatureMatches": false,
+      "dataIsTypicalNotGuaranteed": true,
+      "physicalQualificationPassed": false
+    },
+    "selectedTypicalPoints": [
+      {
+        "v": 3.3,
+        "typicalMicroF": 19.2882907
+      },
+      {
+        "v": 3.4,
+        "typicalMicroF": 19.071170400000003
+      },
+      {
+        "v": 4.88785,
+        "typicalMicroF": 15.910774049999999
+      },
+      {
+        "v": 5.0,
+        "typicalMicroF": 15.6901
+      },
+      {
+        "v": 5.11605,
+        "typicalMicroF": 15.463524399999999
+      },
+      {
+        "v": 5.2344,
+        "typicalMicroF": 15.2324112
+      }
+    ],
+    "qualification": false,
+    "sourceIs25CTypicalDespite125CRequest": true,
+    "count": 2,
+    "minimumRequiredEffectiveMicroF": 20,
+    "esrMaxOhm": 0.02,
+    "eslMaxHenry": 2e-09,
+    "engineeringStressTotalMicroF": 23.343112569600002
+  },
+  "supersededInput": {
+    "part": "CL21K226MPYNNWE",
+    "reason": "TOP placement rejected by protected DDR projection; historical evidence, not selected"
+  },
+  "set": {
+    "exactPart": "CL05B104KO5NNNC",
+    "nominalMicroF": 0.1,
+    "maximumAllowedMicroF": 22,
+    "totalExternalLeakageBudgetNanoA": 10,
+    "includesPCBProbeAndCapacitorLeakage": true,
+    "hotLeakageQualified": false,
+    "guardRingAndLocalKelvinGroundRequired": true
+  }
+}

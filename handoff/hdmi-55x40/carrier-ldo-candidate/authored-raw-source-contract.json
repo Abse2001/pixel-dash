@@ -1,0 +1,77 @@
+{
+  "U_CM4_3V3": {
+    "name": "U_CM4_3V3",
+    "part": "BUCK_TLV62569",
+    "x": -67.5,
+    "y": 28.6,
+    "rot": 0,
+    "layer": "top",
+    "nets": {
+      "pin1": "GPIO_IO",
+      "pin2": "GND",
+      "pin3": "CM4_SW3",
+      "pin4": "VIN_5V",
+      "pin5": "CM4_FB3"
+    }
+  },
+  "L_CM4_3V3": {
+    "name": "L_CM4_3V3",
+    "part": "L2U2_1008",
+    "x": -63.4,
+    "y": 29.6,
+    "rot": 0,
+    "layer": "top",
+    "nets": {
+      "pin1": "CM4_SW3",
+      "pin2": "CM4_3V3"
+    }
+  },
+  "C_CM4_3V3_OUT": {
+    "name": "C_CM4_3V3_OUT",
+    "part": "C10U_0603",
+    "x": -63.4,
+    "y": 27.8,
+    "rot": 180,
+    "layer": "top",
+    "nets": {
+      "pin1": "CM4_3V3",
+      "pin2": "GND"
+    }
+  },
+  "C_CM4_3V3_IN": {
+    "name": "C_CM4_3V3_IN",
+    "part": "C4U7_0402",
+    "x": -68.3,
+    "y": 30.6,
+    "rot": 0,
+    "layer": "top",
+    "nets": {
+      "pin1": "VIN_5V",
+      "pin2": "GND"
+    }
+  },
+  "R_CM4_3V3_FB1": {
+    "name": "R_CM4_3V3_FB1",
+    "part": "R16K2_0P1_0402",
+    "x": -69.9,
+    "y": 28.1,
+    "rot": 270,
+    "layer": "top",
+    "nets": {
+      "pin1": "CM4_3V3",
+      "pin2": "CM4_FB3"
+    }
+  },
+  "R_CM4_3V3_FB2": {
+    "name": "R_CM4_3V3_FB2",
+    "part": "R3K6_0P1_0402",
+    "x": -70.8,
+    "y": 28.1,
+    "rot": 90,
+    "layer": "top",
+    "nets": {
+      "pin1": "CM4_FB3",
+      "pin2": "GND"
+    }
+  }
+}

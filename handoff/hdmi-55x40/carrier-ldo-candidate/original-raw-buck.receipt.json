@@ -1,0 +1,72 @@
+{
+  "originalNativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "fragmentSha256": "4f26cfc8db359ef99f031e3155bc95deccc53805764b312c08955d1ddaf31288",
+  "restoredComponentNames": [
+    "C_CM4_3V3_IN",
+    "C_CM4_3V3_OUT",
+    "L_CM4_3V3",
+    "R_CM4_3V3_FB1",
+    "R_CM4_3V3_FB2",
+    "U_CM4_3V3"
+  ],
+  "recordCount": 115,
+  "componentSourceCorrections": [
+    {
+      "name": "L_CM4_3V3",
+      "before": {
+        "type": "source_component",
+        "source_component_id": "source_component_35",
+        "name": "L_CM4_3V3",
+        "ftype": "simple_inductor",
+        "inductance": "2.2uH",
+        "display_inductance": "2.2\u00b5H",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C86092"
+          ]
+        },
+        "manufacturer_part_number": "LQM2HPN2R2MG0L",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "after": {
+        "type": "source_component",
+        "source_component_id": "source_component_35",
+        "name": "L_CM4_3V3",
+        "ftype": "simple_inductor",
+        "inductance": 2.2e-06,
+        "display_inductance": "2.2\u00b5H",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C86092"
+          ]
+        },
+        "manufacturer_part_number": "LQM2HPN2R2MG0L",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "basis": "ExactMFRLQM2HPN2R2MG0L denotes2.2uH; componentgeometryunchanged"
+    }
+  ],
+  "authoredPlanSha256": "e77a7c4d527b84504dffebdf2b709a033d7c467969b6d4552fb52fcaf27f70ee",
+  "unlabeledNativeKeyBindingsFromAuthoredSource": [
+    {
+      "port": "source_port_738",
+      "component": "U_CM4_3V3",
+      "pin": 3,
+      "nativeConnectivityKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net153",
+      "authoredNet": "CM4_SW3"
+    },
+    {
+      "port": "source_port_741",
+      "component": "L_CM4_3V3",
+      "pin": 1,
+      "nativeConnectivityKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net153",
+      "authoredNet": "CM4_SW3"
+    }
+  ],
+  "globalRoutesViasPoursCopied": false,
+  "newIdsNamespaced": true,
+  "allExistingGlobalNetsRequireRebindingByReviewedIntegration": true,
+  "manufacturingApproval": false
+}

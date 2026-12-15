@@ -1,0 +1,2089 @@
+{
+  "nativeSha256": "8e7deae0f92fe9152d22b1a14088e6738e155ceba486d223dd8f4ff8834b87d3",
+  "fragmentSha256": "c634c802fe68a0111624edf501587aacde037cfbf1be7b3aa15eb3b820419dc3",
+  "extractorSha256": "778ffe6e749648d72dc6ce86ec2d66405c0998cbe560c3bf2bbbb74be3a2f195",
+  "scope": "Projection only: excludes old23-component AUX/precision cohort pads/bodies and all pours(refillrequired); retainsALLtraces,via lands,drills and projectedDDR/VREF/VDDS_DDR. No allnativepass.",
+  "excludedComponentNames": [
+    "C_AUX_DVDT",
+    "C_AUX_IN",
+    "C_AUX_OUT",
+    "C_CARRIER_LIMIT_IN",
+    "C_PRECISE_FF",
+    "C_PRECISE_IN_A",
+    "C_PRECISE_IN_B",
+    "C_PRECISE_OUT_A",
+    "C_PRECISE_OUT_B",
+    "C_PRECISE_OUT_C",
+    "J_AUX_WIRE",
+    "L_CM4_3V3_PRECISE",
+    "R_AUX_ILM",
+    "R_AUX_OV_DN",
+    "R_AUX_OV_UP",
+    "R_AUX_UV_DN",
+    "R_AUX_UV_UP",
+    "R_CARRIER_ILIM",
+    "R_PRECISE_FB_DN",
+    "R_PRECISE_FB_UP",
+    "U_AUX_EFUSE",
+    "U_CARRIER_LIMIT",
+    "U_CM4_3V3_PRECISE"
+  ],
+  "findings": [
+    {
+      "pad": "pcb_smtpad_auxlt3041_J_AUX_WIRE_0",
+      "net": "AUX5V_IN",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_180:1"
+      },
+      "gapMm": 0.029999999999999364
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_J_AUX_WIRE_0",
+      "net": "AUX5V_IN",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_180:0"
+      },
+      "gapMm": 0.029999999999999364
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_J_AUX_WIRE_0",
+      "net": "AUX5V_IN",
+      "foreign": {
+        "layer": "top",
+        "net": "VIN_5V",
+        "type": "pcb_via",
+        "ref": "m_via_940"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_J_AUX_WIRE_0",
+      "net": "AUX5V_IN",
+      "foreign": {
+        "layer": "top",
+        "net": "GND",
+        "type": "pcb_trace",
+        "ref": "source_net_0_74:0"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_J_AUX_WIRE_0",
+      "net": "AUX5V_IN",
+      "foreign": {
+        "layer": "top",
+        "net": "GND",
+        "type": "pcb_trace",
+        "ref": "source_net_0_73:0"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_AUX_IN_0",
+      "net": "AUX5V_IN",
+      "foreign": {
+        "layer": "bottom",
+        "net": "SYSBOOT10",
+        "type": "pcb_via",
+        "ref": "m_via_903"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_AUX_IN_1",
+      "net": "GND",
+      "foreign": {
+        "layer": "bottom",
+        "net": "GPIO_IO",
+        "type": "pcb_via",
+        "ref": "m_via_937"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_AUX_IN_1",
+      "net": "GND",
+      "foreign": {
+        "layer": "bottom",
+        "net": "VIN_5V",
+        "type": "pcb_via",
+        "ref": "m_via_939"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_0",
+      "net": "AUX5V_IN",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_180:11"
+      },
+      "gapMm": 0.029999999999994035
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_0",
+      "net": "AUX5V_IN",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_180:10"
+      },
+      "gapMm": 0.005000000000002559
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_0",
+      "net": "AUX5V_IN",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_180:9"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_0",
+      "net": "AUX5V_IN",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_180:8"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_0",
+      "net": "AUX5V_IN",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_180:7"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_0",
+      "net": "AUX5V_IN",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_180:6"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_0",
+      "net": "AUX5V_IN",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_180:5"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_0",
+      "net": "AUX5V_IN",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_180:4"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_0",
+      "net": "AUX5V_IN",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_180:3"
+      },
+      "gapMm": 0.030000000000001137
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_0",
+      "net": "AUX5V_IN",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_180:2"
+      },
+      "gapMm": 0.05499999999999262
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_0",
+      "net": "AUX5V_IN",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_180:1"
+      },
+      "gapMm": 0.05499999999999262
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_0",
+      "net": "AUX5V_IN",
+      "foreign": {
+        "layer": "top",
+        "net": "VIN_5V",
+        "type": "pcb_via",
+        "ref": "m_via_939"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_1",
+      "net": "AUX_UV",
+      "foreign": {
+        "layer": "top",
+        "net": "GND",
+        "type": "pcb_via",
+        "ref": "m_via_934"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_1",
+      "net": "AUX_UV",
+      "foreign": {
+        "layer": "top",
+        "net": "SYSBOOT10",
+        "type": "pcb_via",
+        "ref": "m_via_903"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_AUX_DVDT_1",
+      "net": "GND",
+      "foreign": {
+        "layer": "bottom",
+        "net": "VIN_5V",
+        "type": "pcb_via",
+        "ref": "m_via_940"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_1",
+      "net": "VIN_5V",
+      "foreign": {
+        "layer": "top",
+        "net": "ADV_VIDEO_OE_N",
+        "type": "pcb_trace",
+        "ref": "source_net_49_1:2"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_1",
+      "net": "VIN_5V",
+      "foreign": {
+        "layer": "top",
+        "net": "ADV_VIDEO_OE_N",
+        "type": "pcb_trace",
+        "ref": "source_net_49_1:1"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_4",
+      "net": "GPIO_IO",
+      "foreign": {
+        "layer": "top",
+        "net": "USB_ID_CARRIER",
+        "type": "pcb_trace",
+        "ref": "source_net_82_0:5"
+      },
+      "gapMm": 0.024999999999996803
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_4",
+      "net": "GPIO_IO",
+      "foreign": {
+        "layer": "top",
+        "net": "USB_ID_CARRIER",
+        "type": "pcb_trace",
+        "ref": "source_net_82_0:4"
+      },
+      "gapMm": 0.024999999999996803
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_4",
+      "net": "GPIO_IO",
+      "foreign": {
+        "layer": "top",
+        "net": "USB_ID_CARRIER",
+        "type": "pcb_trace",
+        "ref": "source_net_82_0:3"
+      },
+      "gapMm": 0.025007753547960476
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_4",
+      "net": "GPIO_IO",
+      "foreign": {
+        "layer": "top",
+        "net": "USB_ID_CARRIER",
+        "type": "pcb_trace",
+        "ref": "source_net_82_0:2"
+      },
+      "gapMm": 0.055458896256453755
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_4",
+      "net": "GPIO_IO",
+      "foreign": {
+        "layer": "top",
+        "net": "PI_LED_NPWR",
+        "type": "pcb_via",
+        "ref": "m_via_2855"
+      },
+      "gapMm": 0.02500000000000213
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_5",
+      "net": "NC:source_port_auxlt3041_U_CARRIER_LDO_6",
+      "foreign": {
+        "layer": "top",
+        "net": "USB_ID_CARRIER",
+        "type": "pcb_trace",
+        "ref": "source_net_82_0:8"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_5",
+      "net": "NC:source_port_auxlt3041_U_CARRIER_LDO_6",
+      "foreign": {
+        "layer": "top",
+        "net": "USB_ID_CARRIER",
+        "type": "pcb_trace",
+        "ref": "source_net_82_0:7"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_5",
+      "net": "NC:source_port_auxlt3041_U_CARRIER_LDO_6",
+      "foreign": {
+        "layer": "top",
+        "net": "USB_ID_CARRIER",
+        "type": "pcb_trace",
+        "ref": "source_net_82_0:6"
+      },
+      "gapMm": 0.025000000000000355
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_5",
+      "net": "NC:source_port_auxlt3041_U_CARRIER_LDO_6",
+      "foreign": {
+        "layer": "top",
+        "net": "USB_ID_CARRIER",
+        "type": "pcb_trace",
+        "ref": "source_net_82_0:5"
+      },
+      "gapMm": 0.025000000000000355
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_7",
+      "net": "VIN_5V",
+      "foreign": {
+        "layer": "top",
+        "net": "USB_ID_CARRIER",
+        "type": "pcb_trace",
+        "ref": "source_net_82_0:10"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_7",
+      "net": "VIN_5V",
+      "foreign": {
+        "layer": "top",
+        "net": "USB_ID_CARRIER",
+        "type": "pcb_trace",
+        "ref": "source_net_82_0:9"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_12",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "ADV_VIDEO_OE_N",
+        "type": "pcb_trace",
+        "ref": "source_net_49_1:6"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_14",
+      "net": "GND",
+      "foreign": {
+        "layer": "top",
+        "net": "ADV_VIDEO_OE_N",
+        "type": "pcb_trace",
+        "ref": "source_net_49_1:6"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_14",
+      "net": "GND",
+      "foreign": {
+        "layer": "top",
+        "net": "ADV_VIDEO_OE_N",
+        "type": "pcb_trace",
+        "ref": "source_net_49_1:5"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_14",
+      "net": "GND",
+      "foreign": {
+        "layer": "top",
+        "net": "ADV_VIDEO_OE_N",
+        "type": "pcb_trace",
+        "ref": "source_net_49_1:4"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_14",
+      "net": "GND",
+      "foreign": {
+        "layer": "top",
+        "net": "USB_ID_CARRIER",
+        "type": "pcb_trace",
+        "ref": "source_net_82_0:9"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_14",
+      "net": "GND",
+      "foreign": {
+        "layer": "top",
+        "net": "USB_ID_CARRIER",
+        "type": "pcb_trace",
+        "ref": "source_net_82_0:8"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_14",
+      "net": "GND",
+      "foreign": {
+        "layer": "top",
+        "net": "ADV_VIDEO_OE_N",
+        "type": "pcb_trace",
+        "ref": "source_net_49_1:3"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_14",
+      "net": "GND",
+      "foreign": {
+        "layer": "top",
+        "net": "ADV_VIDEO_OE_N",
+        "type": "pcb_trace",
+        "ref": "source_net_49_1:2"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_A_0",
+      "net": "CARRIER_SET",
+      "foreign": {
+        "layer": "bottom",
+        "net": "USB0_DM",
+        "type": "pcb_trace",
+        "ref": "source_trace_794_0:9"
+      },
+      "gapMm": 0.05606601717798634
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_A_0",
+      "net": "CARRIER_SET",
+      "foreign": {
+        "layer": "bottom",
+        "net": "USB0_DP",
+        "type": "pcb_trace",
+        "ref": "source_trace_795_0:17"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_B_1",
+      "net": "CARRIER_SET_MID2",
+      "foreign": {
+        "layer": "bottom",
+        "net": "PMIC_LDO2",
+        "type": "pcb_trace",
+        "ref": "source_net_7_2:4"
+      },
+      "gapMm": 0.09000000000000163
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_B_1",
+      "net": "CARRIER_SET_MID2",
+      "foreign": {
+        "layer": "bottom",
+        "net": "SYSBOOT2",
+        "type": "pcb_trace",
+        "ref": "source_net_18_9:21"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_B_1",
+      "net": "CARRIER_SET_MID2",
+      "foreign": {
+        "layer": "bottom",
+        "net": "SYSBOOT6",
+        "type": "pcb_via",
+        "ref": "m_via_877"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_B_1",
+      "net": "CARRIER_SET_MID2",
+      "foreign": {
+        "layer": "bottom",
+        "net": "SYSBOOT2",
+        "type": "pcb_trace",
+        "ref": "source_net_18_9:22"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_B_1",
+      "net": "CARRIER_SET_MID2",
+      "foreign": {
+        "layer": "bottom",
+        "net": "PMIC_LDO2",
+        "type": "pcb_trace",
+        "ref": "source_net_7_2:5"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_B_1",
+      "net": "CARRIER_SET_MID2",
+      "foreign": {
+        "layer": "bottom",
+        "net": "SYSBOOT2",
+        "type": "pcb_trace",
+        "ref": "source_net_18_9:20"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_B_1",
+      "net": "CARRIER_SET_MID2",
+      "foreign": {
+        "layer": "bottom",
+        "net": "SYSBOOT2",
+        "type": "pcb_trace",
+        "ref": "source_net_18_9:19"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_B_1",
+      "net": "CARRIER_SET_MID2",
+      "foreign": {
+        "layer": "bottom",
+        "net": "SYSBOOT6",
+        "type": "pcb_trace",
+        "ref": "source_net_22_7:10"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_B_1",
+      "net": "CARRIER_SET_MID2",
+      "foreign": {
+        "layer": "bottom",
+        "net": "SYSBOOT2",
+        "type": "pcb_trace",
+        "ref": "source_net_18_9:18"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_B_1",
+      "net": "CARRIER_SET_MID2",
+      "foreign": {
+        "layer": "bottom",
+        "net": "SYSBOOT2",
+        "type": "pcb_trace",
+        "ref": "source_net_18_9:24"
+      },
+      "gapMm": 0.05305600000043321
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_B_1",
+      "net": "CARRIER_SET_MID2",
+      "foreign": {
+        "layer": "bottom",
+        "net": "SYSBOOT2",
+        "type": "pcb_trace",
+        "ref": "source_net_18_9:23"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_TRIM_0",
+      "net": "CARRIER_SET_MID2",
+      "foreign": {
+        "layer": "bottom",
+        "net": "PMIC_LDO2",
+        "type": "pcb_trace",
+        "ref": "source_net_7_2:5"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_TRIM_0",
+      "net": "CARRIER_SET_MID2",
+      "foreign": {
+        "layer": "bottom",
+        "net": "SYSBOOT2",
+        "type": "pcb_trace",
+        "ref": "source_net_18_9:18"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_TRIM_0",
+      "net": "CARRIER_SET_MID2",
+      "foreign": {
+        "layer": "bottom",
+        "net": "SYSBOOT2",
+        "type": "pcb_trace",
+        "ref": "source_net_18_9:17"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_TRIM_0",
+      "net": "CARRIER_SET_MID2",
+      "foreign": {
+        "layer": "bottom",
+        "net": "PMIC_LDO2",
+        "type": "pcb_via",
+        "ref": "m_via_834"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_TRIM_1",
+      "net": "GND",
+      "foreign": {
+        "layer": "bottom",
+        "net": "SYSBOOT14",
+        "type": "pcb_trace",
+        "ref": "source_net_29_4:52"
+      },
+      "gapMm": 0.060657916627958754
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_TRIM_1",
+      "net": "GND",
+      "foreign": {
+        "layer": "bottom",
+        "net": "SYSBOOT14",
+        "type": "pcb_trace",
+        "ref": "source_net_29_4:53"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_TRIM_1",
+      "net": "GND",
+      "foreign": {
+        "layer": "bottom",
+        "net": "SYSBOOT14",
+        "type": "pcb_trace",
+        "ref": "source_net_29_4:54"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_TRIM_1",
+      "net": "GND",
+      "foreign": {
+        "layer": "bottom",
+        "net": "SYSBOOT14",
+        "type": "pcb_trace",
+        "ref": "source_net_29_4:56"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_TRIM_1",
+      "net": "GND",
+      "foreign": {
+        "layer": "bottom",
+        "net": "SYSBOOT14",
+        "type": "pcb_trace",
+        "ref": "source_net_29_4:57"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_TRIM_1",
+      "net": "GND",
+      "foreign": {
+        "layer": "bottom",
+        "net": "SYSBOOT14",
+        "type": "pcb_trace",
+        "ref": "source_net_29_4:58"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_TRIM_1",
+      "net": "GND",
+      "foreign": {
+        "layer": "bottom",
+        "net": "SYSBOOT14",
+        "type": "pcb_trace",
+        "ref": "source_net_29_4:55"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_TRIM_1",
+      "net": "GND",
+      "foreign": {
+        "layer": "bottom",
+        "net": "HDMI_I2C_SDA",
+        "type": "pcb_via",
+        "ref": "m_via_879"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_LDO_BLEED_1",
+      "net": "GND",
+      "foreign": {
+        "layer": "bottom",
+        "net": "USB0_DM",
+        "type": "pcb_trace",
+        "ref": "source_trace_794_0:9"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_IN_A_0",
+      "net": "VIN_5V",
+      "foreign": {
+        "layer": "bottom",
+        "net": "USB0_DP",
+        "type": "pcb_trace",
+        "ref": "source_trace_795_0:16"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_IN_A_0",
+      "net": "VIN_5V",
+      "foreign": {
+        "layer": "bottom",
+        "net": "USB0_DP",
+        "type": "pcb_trace",
+        "ref": "source_trace_795_0:15"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_IN_A_0",
+      "net": "VIN_5V",
+      "foreign": {
+        "layer": "bottom",
+        "net": "USB0_DP",
+        "type": "pcb_trace",
+        "ref": "source_trace_795_0:14"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_IN_A_0",
+      "net": "VIN_5V",
+      "foreign": {
+        "layer": "bottom",
+        "net": "PI_LED_NPWR",
+        "type": "pcb_via",
+        "ref": "m_via_2855"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_IN_A_0",
+      "net": "VIN_5V",
+      "foreign": {
+        "layer": "bottom",
+        "net": "USB0_DP",
+        "type": "pcb_trace",
+        "ref": "source_trace_795_0:13"
+      },
+      "gapMm": 0.02005248140959459
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_IN_A_0",
+      "net": "VIN_5V",
+      "foreign": {
+        "layer": "bottom",
+        "net": "PI_LED_NPWR",
+        "type": "pcb_trace",
+        "ref": "source_net_37_3:17"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_IN_B_0",
+      "net": "VIN_5V",
+      "foreign": {
+        "layer": "bottom",
+        "net": "VDD_3V3",
+        "type": "pcb_via",
+        "ref": "m_via_929"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_IN_B_1",
+      "net": "GND",
+      "foreign": {
+        "layer": "bottom",
+        "net": "USB0_DM",
+        "type": "pcb_trace",
+        "ref": "source_trace_794_0:8"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:50"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:51"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:52"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:53"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:54"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:55"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:56"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:57"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:58"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:21"
+      },
+      "gapMm": 0.09555400471569264
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:22"
+      },
+      "gapMm": 0.07500000000000108
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:23"
+      },
+      "gapMm": 0.053473806772851525
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:24"
+      },
+      "gapMm": 0.04736923840533791
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:25"
+      },
+      "gapMm": 0.025000000000000355
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:26"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:27"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:28"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:29"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "USB_ID_CARRIER",
+        "type": "pcb_trace",
+        "ref": "source_net_82_0:11"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:30"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:31"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:32"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:33"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:34"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:35"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:36"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:37"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:38"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:39"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:40"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:41"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:42"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:43"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:44"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:45"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:46"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:47"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:48"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:49"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:59"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_176:60"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "USB_ID_CARRIER",
+        "type": "pcb_trace",
+        "ref": "source_net_82_0:10"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_A_1",
+      "net": "GND",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_79:0"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_B_0",
+      "net": "CARRIER_LDO_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "ADV_VIDEO_OE_N",
+        "type": "pcb_trace",
+        "ref": "source_net_49_1:6"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_B_1",
+      "net": "GND",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_trace",
+        "ref": "source_net_2_79:0"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_B_1",
+      "net": "GND",
+      "foreign": {
+        "layer": "top",
+        "net": "ADV_VIDEO_OE_N",
+        "type": "pcb_trace",
+        "ref": "source_net_49_1:10"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_B_1",
+      "net": "GND",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_via",
+        "ref": "m_via_639"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_B_1",
+      "net": "GND",
+      "foreign": {
+        "layer": "top",
+        "net": "GPIO_IO",
+        "type": "pcb_smtpad",
+        "ref": "pcb_smtpad_1018"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_B_1",
+      "net": "GND",
+      "foreign": {
+        "layer": "top",
+        "net": "ADV_VIDEO_OE_N",
+        "type": "pcb_trace",
+        "ref": "source_net_49_1:9"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_B_1",
+      "net": "GND",
+      "foreign": {
+        "layer": "top",
+        "net": "ADV_VIDEO_OE_N",
+        "type": "pcb_trace",
+        "ref": "source_net_49_1:8"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_B_1",
+      "net": "GND",
+      "foreign": {
+        "layer": "top",
+        "net": "ADV_VIDEO_OE_N",
+        "type": "pcb_trace",
+        "ref": "source_net_49_1:7"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_B_1",
+      "net": "GND",
+      "foreign": {
+        "layer": "top",
+        "net": "ADV_VIDEO_OE_N",
+        "type": "pcb_trace",
+        "ref": "source_net_49_1:6"
+      },
+      "gapMm": 0.0
+    }
+  ],
+  "projectedDdrGuardPads": [],
+  "foreignDrillFindings": [
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_AUX_EFUSE_1",
+      "via": "m_via_815",
+      "gapMm": 0.17570000000000618
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_AUX_EFUSE_1",
+      "via": "m_via_815",
+      "gapMm": 0.17570000000000618
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_AUX_EFUSE_1",
+      "via": "m_via_815",
+      "gapMm": 0.17570000000000618
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_AUX_EFUSE_1",
+      "via": "m_via_815",
+      "gapMm": 0.17570000000000618
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_AUX_EFUSE_1",
+      "via": "m_via_815",
+      "gapMm": 0.17570000000000618
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_AUX_EFUSE_1",
+      "via": "m_via_815",
+      "gapMm": 0.17570000000000618
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_J_AUX_WIRE_0",
+      "via": "m_via_940",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_J_AUX_WIRE_0",
+      "via": "m_via_940",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_J_AUX_WIRE_0",
+      "via": "m_via_940",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_J_AUX_WIRE_0",
+      "via": "m_via_940",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_J_AUX_WIRE_0",
+      "via": "m_via_940",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_J_AUX_WIRE_0",
+      "via": "m_via_940",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_J_AUX_WIRE_1",
+      "via": "m_via_936",
+      "gapMm": 0.18499999999999875
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_J_AUX_WIRE_1",
+      "via": "m_via_936",
+      "gapMm": 0.18499999999999875
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_J_AUX_WIRE_1",
+      "via": "m_via_936",
+      "gapMm": 0.18499999999999875
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_J_AUX_WIRE_1",
+      "via": "m_via_936",
+      "gapMm": 0.18499999999999875
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_J_AUX_WIRE_1",
+      "via": "m_via_936",
+      "gapMm": 0.18499999999999875
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_J_AUX_WIRE_1",
+      "via": "m_via_936",
+      "gapMm": 0.18499999999999875
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_J_AUX_WIRE_1",
+      "via": "m_via_938",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_J_AUX_WIRE_1",
+      "via": "m_via_938",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_J_AUX_WIRE_1",
+      "via": "m_via_938",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_J_AUX_WIRE_1",
+      "via": "m_via_938",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_J_AUX_WIRE_1",
+      "via": "m_via_938",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_J_AUX_WIRE_1",
+      "via": "m_via_938",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_AUX_IN_0",
+      "via": "m_via_903",
+      "gapMm": 0.015000000000000568
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_AUX_IN_0",
+      "via": "m_via_903",
+      "gapMm": 0.015000000000000568
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_AUX_IN_0",
+      "via": "m_via_903",
+      "gapMm": 0.015000000000000568
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_AUX_IN_0",
+      "via": "m_via_903",
+      "gapMm": 0.015000000000000568
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_AUX_IN_0",
+      "via": "m_via_903",
+      "gapMm": 0.015000000000000568
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_AUX_IN_0",
+      "via": "m_via_903",
+      "gapMm": 0.015000000000000568
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_AUX_IN_1",
+      "via": "m_via_937",
+      "gapMm": 0.05000000000000071
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_AUX_IN_1",
+      "via": "m_via_937",
+      "gapMm": 0.05000000000000071
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_AUX_IN_1",
+      "via": "m_via_937",
+      "gapMm": 0.05000000000000071
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_AUX_IN_1",
+      "via": "m_via_937",
+      "gapMm": 0.05000000000000071
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_AUX_IN_1",
+      "via": "m_via_937",
+      "gapMm": 0.05000000000000071
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_AUX_IN_1",
+      "via": "m_via_937",
+      "gapMm": 0.05000000000000071
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_AUX_IN_1",
+      "via": "m_via_939",
+      "gapMm": 0.02499999999999858
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_AUX_IN_1",
+      "via": "m_via_939",
+      "gapMm": 0.02499999999999858
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_AUX_IN_1",
+      "via": "m_via_939",
+      "gapMm": 0.02499999999999858
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_AUX_IN_1",
+      "via": "m_via_939",
+      "gapMm": 0.02499999999999858
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_AUX_IN_1",
+      "via": "m_via_939",
+      "gapMm": 0.02499999999999858
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_AUX_IN_1",
+      "via": "m_via_939",
+      "gapMm": 0.02499999999999858
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_0",
+      "via": "m_via_939",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_0",
+      "via": "m_via_939",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_0",
+      "via": "m_via_939",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_0",
+      "via": "m_via_939",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_0",
+      "via": "m_via_939",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_0",
+      "via": "m_via_939",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_1",
+      "via": "m_via_934",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_1",
+      "via": "m_via_934",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_1",
+      "via": "m_via_934",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_1",
+      "via": "m_via_934",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_1",
+      "via": "m_via_903",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_1",
+      "via": "m_via_903",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_1",
+      "via": "m_via_903",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_1",
+      "via": "m_via_903",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_1",
+      "via": "m_via_903",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_1",
+      "via": "m_via_903",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_1",
+      "via": "m_via_934",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_UV_UP_1",
+      "via": "m_via_934",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_OV_UP_0",
+      "via": "m_via_936",
+      "gapMm": 0.16000000000000017
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_OV_UP_0",
+      "via": "m_via_936",
+      "gapMm": 0.16000000000000017
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_OV_UP_0",
+      "via": "m_via_936",
+      "gapMm": 0.16000000000000017
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_OV_UP_0",
+      "via": "m_via_936",
+      "gapMm": 0.16000000000000017
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_OV_UP_0",
+      "via": "m_via_936",
+      "gapMm": 0.16000000000000017
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_AUX_OV_UP_0",
+      "via": "m_via_936",
+      "gapMm": 0.16000000000000017
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_AUX_DVDT_1",
+      "via": "m_via_940",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_AUX_DVDT_1",
+      "via": "m_via_940",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_AUX_DVDT_1",
+      "via": "m_via_940",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_AUX_DVDT_1",
+      "via": "m_via_940",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_AUX_DVDT_1",
+      "via": "m_via_940",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_AUX_DVDT_1",
+      "via": "m_via_940",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_4",
+      "via": "m_via_2855",
+      "gapMm": 0.07500000000000284
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_4",
+      "via": "m_via_2855",
+      "gapMm": 0.07500000000000284
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_4",
+      "via": "m_via_2855",
+      "gapMm": 0.07500000000000284
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_4",
+      "via": "m_via_2855",
+      "gapMm": 0.07500000000000284
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_4",
+      "via": "m_via_2855",
+      "gapMm": 0.07500000000000284
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_4",
+      "via": "m_via_2855",
+      "gapMm": 0.07500000000000284
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_B_1",
+      "via": "m_via_877",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_B_1",
+      "via": "m_via_877",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_B_1",
+      "via": "m_via_877",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_B_1",
+      "via": "m_via_877",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_B_1",
+      "via": "m_via_877",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_B_1",
+      "via": "m_via_877",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_TRIM_0",
+      "via": "m_via_834",
+      "gapMm": 0.024999999999998575
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_TRIM_0",
+      "via": "m_via_834",
+      "gapMm": 0.024999999999998575
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_TRIM_0",
+      "via": "m_via_834",
+      "gapMm": 0.024999999999998575
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_TRIM_0",
+      "via": "m_via_834",
+      "gapMm": 0.024999999999998575
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_TRIM_0",
+      "via": "m_via_834",
+      "gapMm": 0.024999999999998575
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_TRIM_0",
+      "via": "m_via_834",
+      "gapMm": 0.024999999999998575
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_TRIM_1",
+      "via": "m_via_879",
+      "gapMm": 0.024999999999998575
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_TRIM_1",
+      "via": "m_via_879",
+      "gapMm": 0.024999999999998575
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_TRIM_1",
+      "via": "m_via_879",
+      "gapMm": 0.024999999999998575
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_TRIM_1",
+      "via": "m_via_879",
+      "gapMm": 0.024999999999998575
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_TRIM_1",
+      "via": "m_via_879",
+      "gapMm": 0.024999999999998575
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_R_CARRIER_SET_TRIM_1",
+      "via": "m_via_879",
+      "gapMm": 0.024999999999998575
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_SET_1",
+      "via": "m_via_360",
+      "gapMm": 0.02490000000000059
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_SET_1",
+      "via": "m_via_360",
+      "gapMm": 0.02490000000000059
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_SET_1",
+      "via": "m_via_360",
+      "gapMm": 0.02490000000000059
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_SET_1",
+      "via": "m_via_360",
+      "gapMm": 0.02490000000000059
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_SET_1",
+      "via": "m_via_360",
+      "gapMm": 0.02490000000000059
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_SET_1",
+      "via": "m_via_360",
+      "gapMm": 0.02490000000000059
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_IN_A_0",
+      "via": "m_via_2855",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_IN_A_0",
+      "via": "m_via_2855",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_IN_A_0",
+      "via": "m_via_2855",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_IN_A_0",
+      "via": "m_via_2855",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_IN_A_0",
+      "via": "m_via_2855",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_IN_A_0",
+      "via": "m_via_2855",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_IN_B_0",
+      "via": "m_via_929",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_IN_B_0",
+      "via": "m_via_929",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_IN_B_0",
+      "via": "m_via_929",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_IN_B_0",
+      "via": "m_via_929",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_IN_B_0",
+      "via": "m_via_929",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_IN_B_0",
+      "via": "m_via_929",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_B_1",
+      "via": "m_via_639",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_B_1",
+      "via": "m_via_639",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_B_1",
+      "via": "m_via_639",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_B_1",
+      "via": "m_via_639",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_B_1",
+      "via": "m_via_639",
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_B_1",
+      "via": "m_via_639",
+      "gapMm": 0.0
+    }
+  ],
+  "bodyEnvelopeFindings": [
+    {
+      "component": "pcb_component_auxlt3041_U_CARRIER_LDO",
+      "retained": "C_OSC0_OUT",
+      "gapMm": 0.029884499999999647,
+      "retainedUsesNativeFootprintEnvelopeNotGuaranteedPhysicalBody": true
+    },
+    {
+      "component": "pcb_component_auxlt3041_U_CARRIER_LDO",
+      "retained": "C_BULK_3V3",
+      "gapMm": 0.0,
+      "retainedUsesNativeFootprintEnvelopeNotGuaranteedPhysicalBody": true
+    },
+    {
+      "component": "pcb_component_auxlt3041_C_CARRIER_LDO_OUT_B",
+      "retained": "R_PU_SD_PWR_ON",
+      "gapMm": 0.0,
+      "retainedUsesNativeFootprintEnvelopeNotGuaranteedPhysicalBody": true
+    }
+  ],
+  "edgeFindings": [],
+  "scopedProjectionPass": false,
+  "manufacturingReady": false
+}

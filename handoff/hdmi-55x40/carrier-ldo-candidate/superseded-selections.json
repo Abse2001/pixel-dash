@@ -1,0 +1,12 @@
+{
+  "priorCandidateCommit": "2303d0864106c6b43154372500bb9a1f73c1c082",
+  "priorInductorFixCommit": "205d58cd9ee6d4b7d3cc026f64406fa1a2a294d0",
+  "findings": [
+    "TNPW...BETP/BYTP belongsPb-bearing31006family,notPb-freee3",
+    "TNPW0402resistanceabove100koutsidepublishedrange;402k/140k/118k/105kpatternconstructiondidnotproveactualparts",
+    "Oldswitchlosscalculationused200mAinstead216mA; correctedallocation49.16mVincluding200mAone90mOhmcontactand2mVPcb",
+    "Oldprecisebuckcohortsuperseded; nevermergeboth3.3bucks",
+    "TPS7A52barecandidatehasreverse-currentdamagecaseVOUT>VIN+.3; noadoption"
+  ],
+  "repair": "ExplicitPb-free28758mixed0805/0603/0402partswithinranges; LT3041autonomousreverse-safeLDO; restoreexactoriginalrawbuckownedgeometry"
+}

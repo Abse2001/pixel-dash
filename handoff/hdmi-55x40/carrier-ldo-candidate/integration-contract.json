@@ -1,0 +1,127 @@
+{
+  "profile": "AUX300-3V3_LT3041_INCOMPLETE",
+  "nativeReferenceSha256": "8e7deae0f92fe9152d22b1a14088e6738e155ceba486d223dd8f4ff8834b87d3",
+  "replacementFragmentSha256": "9fce01a2cc78c6a30e93a9b796eff261d6c81fc299ec9eb4bb448e6895e80cc6",
+  "rawRestoreFragmentSha256": "4f26cfc8db359ef99f031e3155bc95deccc53805764b312c08955d1ddaf31288",
+  "retireCompletePreciseBuckCohort": [
+    "U_CM4_3V3_PRECISE",
+    "L_CM4_3V3_PRECISE",
+    "C_PRECISE_IN_A",
+    "C_PRECISE_IN_B",
+    "C_PRECISE_OUT_A",
+    "C_PRECISE_OUT_B",
+    "C_PRECISE_OUT_C",
+    "C_PRECISE_FF",
+    "R_PRECISE_FB_UP",
+    "R_PRECISE_FB_DN"
+  ],
+  "replaceOldAuxAndLimiterOwnedRecordsByName": [
+    "C_AUX_DVDT",
+    "C_AUX_IN",
+    "C_AUX_OUT",
+    "C_CARRIER_LIMIT_IN",
+    "J_AUX_WIRE",
+    "R_AUX_ILM",
+    "R_AUX_OV_DN",
+    "R_AUX_OV_UP",
+    "R_AUX_UV_DN",
+    "R_AUX_UV_UP",
+    "R_CARRIER_ILIM",
+    "U_AUX_EFUSE",
+    "U_CARRIER_LIMIT"
+  ],
+  "restoreOriginalRawBuckExactlyOnce": [
+    "U_CM4_3V3",
+    "L_CM4_3V3",
+    "C_CM4_3V3_IN",
+    "C_CM4_3V3_OUT",
+    "R_CM4_3V3_FB1",
+    "R_CM4_3V3_FB2"
+  ],
+  "isolatedCarrierPads": {
+    "77": "AUX300_ISOLATED_J1_77",
+    "79": "AUX300_ISOLATED_J1_79",
+    "81": "AUX300_ISOLATED_J1_81",
+    "83": "AUX300_ISOLATED_J1_83",
+    "85": "AUX300_ISOLATED_J1_85",
+    "87": "AUX300_ISOLATED_J1_87",
+    "88": "AUX300_ISOLATED_J1_88",
+    "90": "AUX300_ISOLATED_J1_90"
+  },
+  "postLimiterBindings": {
+    "J1": [
+      "pin84",
+      "pin86"
+    ],
+    "U_CARRIER_LEVEL": [
+      "pin14"
+    ],
+    "U_CARRIER_I2C": [
+      "pin8"
+    ],
+    "C_TX_B": [
+      "pin1"
+    ],
+    "C_I2C_B": [
+      "pin1"
+    ],
+    "C_CARRIER_HOLD": [
+      "pin1"
+    ],
+    "U_EXTRST": [
+      "pin6"
+    ],
+    "C_EXTRST": [
+      "pin1"
+    ],
+    "R_EXTRST_OUT": [
+      "pin2"
+    ],
+    "R_SDA0_OUT": [
+      "pin2"
+    ],
+    "R_SCL0_OUT": [
+      "pin2"
+    ],
+    "R_SD_PWR_OUT": [
+      "pin2"
+    ],
+    "R_WARM_MR": [
+      "pin2"
+    ],
+    "U_CM4_PG3": [
+      "pin5"
+    ]
+  },
+  "rawBuckLoads": [
+    "U_ADV_1V8.pin6",
+    "U_ADV_1V8.pin4",
+    "R_CM4_EN1V8.pin1",
+    "U_CARRIER_DISCHARGE.pin5",
+    "C_CARRIER_DISCHARGE.pin1",
+    "original rawbuck feedback and outputcaps",
+    "ADV 3V3 domain5mA engineering allocation, endpoint contract required"
+  ],
+  "carrierLdoOutputLoads": [
+    "U_CARRIER_LIMIT.pin1",
+    "C_CARRIER_LIMIT_IN.pin1",
+    "R_CARRIER_LDO_BLEED.pin1"
+  ],
+  "startup": [
+    "GPIO_IO enables rawbuck, carrierLDO and limiter",
+    "PG3 senses LIMITED3V3 and enables CM4_EN1V8",
+    "PG1/RUN_PG enables carrier buffer stages"
+  ],
+  "globalNetKeysRequireRebinding": true,
+  "noOrphanOldRoutesOrDuplicateSourcePortsPermitted": true,
+  "allPoursRequireRefill": true,
+  "pasteOverlayFromIndependentManufacturerCouponRequired": true,
+  "physicalAndManufacturingApproval": false,
+  "currentProjectionCounts": {
+    "findings": 158,
+    "foreignDrillFindings": 28,
+    "projectedDdrGuardPads": 0,
+    "bodyEnvelopeFindings": 0,
+    "edgeFindings": 0
+  }
+}
