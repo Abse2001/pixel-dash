@@ -1,0 +1,40 @@
+{
+  "kind": "HYPOTHETICAL_LT3041_AUX_SOURCE_BUDGET_NOT_NATIVE_DC",
+  "oldHypothesisReceiptSha256": "1e5a67170a765d57dc19ecc315934f2b76be07b55e906709b5c2e1ec72814b1a",
+  "source": "J_AUX_WIRE through TPS259470L; original six carrier inputs isolated",
+  "oldUpstreamVinStressPreservedA": 1.29778419768841,
+  "rawBuckOutputLoadsA": {
+    "ADV1V8output": 0.27,
+    "ADV1V8divider": 5.303193981856903e-05,
+    "ADV1V8groundAllowance": 0.001,
+    "ADV3V3domainAllowance": 0.005,
+    "carrierDischargeInverterAllowance": 0.001,
+    "rawFeedbackActualHighCorner": 0.00017676767676767677,
+    "enablePullupAllowance": 4e-05
+  },
+  "rawBuckOutputTotalA": 0.27726979961658627,
+  "rawBuckInputAllowanceA": 0.23795414381955948,
+  "rawBuckEfficiencyEngineeringAllowance": 0.85,
+  "rawBuckHighOutputScreenV": 3.465,
+  "carrierLdoInputAllowanceA": 0.2672239442151385,
+  "carrierGroundAllowanceIsNotGuaranteed": true,
+  "setCurrentSeparatelyAddedConservativelyA": 0.000101,
+  "auxiliaryInputTotalEngineeringA": 1.8029622857231078,
+  "auxiliaryInputMinAt4p9VWith65mOhmAllocatedPathV": 4.782807451427998,
+  "carrierLdoMinimumInputToOutputHeadroomV": 1.4179781021394984,
+  "original250mABankStressPreserved": true,
+  "oldAllMsReceiverLoadsNotReintroduced": true,
+  "carrierOtherReturnBudgetA": 0.005,
+  "maximumCarrierOutputAndOtherReturnCombinedA": 0.29558512082536875,
+  "eachContactConservativelyBoundByAggregateNotEqualSharing": true,
+  "carrierSourceAndReturnCaptureStillRequired": true,
+  "assumptions": [
+    "16mA post-limiter internal allocation is not guaranteed dynamic maximum",
+    "85percent buck efficiency,50mA LT3041 ground current and1mA TLV758 ground current are engineering allowances",
+    "Actual copper/contact resistance and source/return current distribution require common-native solver and measurements",
+    "No externally powered carrier output and no extra module-power ground loop permitted in this profile"
+  ],
+  "commonNativePass": false,
+  "physicalPass": false,
+  "manufacturingReady": false
+}
