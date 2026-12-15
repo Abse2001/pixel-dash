@@ -1,0 +1,13 @@
+# AVC placement opportunities on frozen combined v35
+
+Read-only searches bind native SHA `0a5db20fdaf9821f4acc230e22bb55caf72caba06767f4dcafec19f9b2293a1d`, archived catalogue r2 SHA `01520fc4171ffde52e10db26cbd1cfd5931251f8e9078f43ed65ec7d7c5889c4`, and radius-aware primitive helper SHA `ab0420bd220a04041d5684c25c743d108a51a6606f5f919f66fe449e71c5257c`. No native input was modified. These finite searches do not establish global infeasibility or qualify a placement.
+
+`search.py` checks 6,768 BOTTOM positions on a 0.1mm grid, preserving orientation and all 83 source-bound circle lands. 6,559 positions fail the body/mount opportunity screen. All 209 remaining positions fail the projected 0.5mm all-layer DDR pad/via/trace guard. The nearest least-blocked witnesses, including exact retained drill identities, are in `result.json`. No retained drill is presumed movable.
+
+`search-top.py` checks 2,652 TOP opportunities at 90/270 degrees. It mirrors the original BOTTOM land X coordinates before rotation, preserving ball identity and handedness. Of these, 1,352 clear the board/mount screen and projected DDR guard; none clear both fixed bodies and all retained drill-to-pad gaps. One concrete opportunity at (-16.0,-15.5) has no foreign SMT pad or DDR conflicts, but conflicts with U_CM4_PG1 and five retained vias: m_via_935, m_via_817, m_via_870, m_via_813, m_via_826. Exact locations, nets and gaps are retained. Their removal or relocation requires separate source-bound routing and plane review; no such edit is approved by this search.
+
+Body gaps use reviewed r2 manufacturer maxima where available. The listed unresolved fixed bodies use native envelopes only as opportunity bounds. This is explicitly weaker than the production body gate. Non-DDR traces, via lands and pours are not qualified. SMT foreign-net clearance is 0.15mm, all drilled-hole-to-pad clearance 0.2mm, engineering body gap 0.1mm, engineering mounting head radius 2.45mm. These are scoped opportunity constraints, not factory acceptance. TOP adoption additionally requires pin/port/mask/paste/assembly requalification.
+
+Run each script using Python with numpy and Shapely, passing `NATIVE_GZIP ARCHIVED_R2_CATALOGUE PAD_HELPER_DIRECTORY OUTPUT_JSON`. The source hash guards reject other revisions. `search.py` retains full DDR witnesses for its best five blocked placements; `search-top.py` samples at most 20 DDR and foreign-pad witnesses per placement while preserving complete counts and drill identities.
+
+Manufacturing HOLD. Neither script generates production files or changes protected CPU, DDR, connectors, mounting holes or planes.

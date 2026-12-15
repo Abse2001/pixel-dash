@@ -1,0 +1,1078 @@
+{
+  "scope": "Read-only TOP AVC placement opportunity: mirror BOTTOM X then rotate90/270; no native adoption.",
+  "nativeSha256": "0a5db20fdaf9821f4acc230e22bb55caf72caba06767f4dcafec19f9b2293a1d",
+  "catalogueSha256": "01520fc4171ffde52e10db26cbd1cfd5931251f8e9078f43ed65ec7d7c5889c4",
+  "scriptSha256": "67d0e69266efb15810110e75a788c41a37c772afd382783e7782eb4a61dda132",
+  "padHelperSha256": "ab0420bd220a04041d5684c25c743d108a51a6606f5f919f66fe449e71c5257c",
+  "searchWindowMm": {
+    "x": [
+      -19,
+      -14
+    ],
+    "y": [
+      -17.5,
+      -15
+    ]
+  },
+  "gridMm": 0.1,
+  "sourceRef": "U_VIDEO_ISO",
+  "fixedDdrBulk": "C_BULK_DDR_RAM2",
+  "pads": 83,
+  "sourceBallIdentitiesRetained": true,
+  "counters": {
+    "scanned": 2652,
+    "outsideBoardOrMount": 1300,
+    "bodyClear": 0,
+    "ddrClear": 1352,
+    "drillClear": 0,
+    "allScopedClear": 0
+  },
+  "best": [
+    {
+      "centerMm": [
+        -16.0,
+        -15.5
+      ],
+      "targetRotation": 90,
+      "targetLayer": "top",
+      "mirroredXBeforeRotation": true,
+      "distanceFromRequestedCenterMm": 1.4866068747318493,
+      "bodyConflicts": [
+        {
+          "ref": "U_CM4_PG1",
+          "gapMm": 0.0
+        }
+      ],
+      "fixedForeignPadConflicts": 0,
+      "padWitnesses": [],
+      "ddrGuardConflicts": 0,
+      "ddrWitnesses": [],
+      "drillPadConflictPairs": 5,
+      "blockingDrills": [
+        {
+          "id": "m_via_935",
+          "x": -19.799999999999997,
+          "y": -15.8,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.02638462845343313,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B3"
+        },
+        {
+          "id": "m_via_817",
+          "x": -19.39999999999999,
+          "y": -13.6,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.12596012026013692,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B6"
+        },
+        {
+          "id": "m_via_870",
+          "x": -12.299999999999997,
+          "y": -17.45,
+          "radius": 0.075,
+          "net": "SYSBOOT5",
+          "minimumPadGapMm": 0.1482097069296036,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N1"
+        },
+        {
+          "id": "m_via_813",
+          "x": -12.024999999999999,
+          "y": -17.0499,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.06103641508417913,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P1"
+        },
+        {
+          "id": "m_via_826",
+          "x": -11.974999999999994,
+          "y": -16.0999,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.1399558941980556,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P3"
+        }
+      ],
+      "minimumAllDrillToPadGapMm": 0.02638462845343313,
+      "allScopedClear": false
+    },
+    {
+      "centerMm": [
+        -16.0,
+        -15.5
+      ],
+      "targetRotation": 270,
+      "targetLayer": "top",
+      "mirroredXBeforeRotation": true,
+      "distanceFromRequestedCenterMm": 1.4866068747318493,
+      "bodyConflicts": [
+        {
+          "ref": "U_CM4_PG1",
+          "gapMm": 0.0
+        }
+      ],
+      "fixedForeignPadConflicts": 0,
+      "padWitnesses": [],
+      "ddrGuardConflicts": 0,
+      "ddrWitnesses": [],
+      "drillPadConflictPairs": 5,
+      "blockingDrills": [
+        {
+          "id": "m_via_826",
+          "x": -11.974999999999994,
+          "y": -16.0999,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.1399558941980556,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A4"
+        },
+        {
+          "id": "m_via_813",
+          "x": -12.024999999999999,
+          "y": -17.0499,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.06103641508417913,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A6"
+        },
+        {
+          "id": "m_via_870",
+          "x": -12.299999999999997,
+          "y": -17.45,
+          "radius": 0.075,
+          "net": "SYSBOOT5",
+          "minimumPadGapMm": 0.1482097069296036,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B6"
+        },
+        {
+          "id": "m_via_817",
+          "x": -19.39999999999999,
+          "y": -13.6,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.12596012026013692,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N1"
+        },
+        {
+          "id": "m_via_935",
+          "x": -19.799999999999997,
+          "y": -15.8,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.02638462845343313,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N4"
+        }
+      ],
+      "minimumAllDrillToPadGapMm": 0.02638462845343313,
+      "allScopedClear": false
+    },
+    {
+      "centerMm": [
+        -16.0,
+        -15.4
+      ],
+      "targetRotation": 90,
+      "targetLayer": "top",
+      "mirroredXBeforeRotation": true,
+      "distanceFromRequestedCenterMm": 1.581138830084188,
+      "bodyConflicts": [
+        {
+          "ref": "U_CM4_PG1",
+          "gapMm": 0.0
+        }
+      ],
+      "fixedForeignPadConflicts": 0,
+      "padWitnesses": [],
+      "ddrGuardConflicts": 0,
+      "ddrWitnesses": [],
+      "drillPadConflictPairs": 6,
+      "blockingDrills": [
+        {
+          "id": "m_via_935",
+          "x": -19.799999999999997,
+          "y": -15.8,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.03717082451262675,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B3"
+        },
+        {
+          "id": "m_via_817",
+          "x": -19.39999999999999,
+          "y": -13.6,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.04748737341529767,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B6"
+        },
+        {
+          "id": "m_via_841",
+          "x": -12.674999999999997,
+          "y": -16.8,
+          "radius": 0.075,
+          "net": "SYSBOOT2",
+          "minimumPadGapMm": 0.13634060117684105,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N1"
+        },
+        {
+          "id": "m_via_813",
+          "x": -12.024999999999999,
+          "y": -17.0499,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.05123695986060635,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P1"
+        },
+        {
+          "id": "m_via_826",
+          "x": -11.974999999999994,
+          "y": -16.0999,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.14011764141249616,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P2"
+        },
+        {
+          "id": "m_via_794",
+          "x": -12.0784641,
+          "y": -13.5481,
+          "radius": 0.075,
+          "net": "SYSBOOT1",
+          "minimumPadGapMm": 0.1789116915440997,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P6"
+        }
+      ],
+      "minimumAllDrillToPadGapMm": 0.03717082451262675,
+      "allScopedClear": false
+    },
+    {
+      "centerMm": [
+        -16.0,
+        -15.4
+      ],
+      "targetRotation": 270,
+      "targetLayer": "top",
+      "mirroredXBeforeRotation": true,
+      "distanceFromRequestedCenterMm": 1.581138830084188,
+      "bodyConflicts": [
+        {
+          "ref": "U_CM4_PG1",
+          "gapMm": 0.0
+        }
+      ],
+      "fixedForeignPadConflicts": 0,
+      "padWitnesses": [],
+      "ddrGuardConflicts": 0,
+      "ddrWitnesses": [],
+      "drillPadConflictPairs": 6,
+      "blockingDrills": [
+        {
+          "id": "m_via_794",
+          "x": -12.0784641,
+          "y": -13.5481,
+          "radius": 0.075,
+          "net": "SYSBOOT1",
+          "minimumPadGapMm": 0.1789116915440997,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1"
+        },
+        {
+          "id": "m_via_826",
+          "x": -11.974999999999994,
+          "y": -16.0999,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.14011764141249616,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A5"
+        },
+        {
+          "id": "m_via_813",
+          "x": -12.024999999999999,
+          "y": -17.0499,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.05123695986060635,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A6"
+        },
+        {
+          "id": "m_via_841",
+          "x": -12.674999999999997,
+          "y": -16.8,
+          "radius": 0.075,
+          "net": "SYSBOOT2",
+          "minimumPadGapMm": 0.13634060117684105,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B6"
+        },
+        {
+          "id": "m_via_817",
+          "x": -19.39999999999999,
+          "y": -13.6,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.04748737341529767,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N1"
+        },
+        {
+          "id": "m_via_935",
+          "x": -19.799999999999997,
+          "y": -15.8,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.03717082451262675,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N4"
+        }
+      ],
+      "minimumAllDrillToPadGapMm": 0.03717082451262675,
+      "allScopedClear": false
+    },
+    {
+      "centerMm": [
+        -14.7,
+        -15.5
+      ],
+      "targetRotation": 90,
+      "targetLayer": "top",
+      "mirroredXBeforeRotation": true,
+      "distanceFromRequestedCenterMm": 2.2803508501982757,
+      "bodyConflicts": [
+        {
+          "ref": "U_CM4_PG1",
+          "gapMm": 0.0
+        }
+      ],
+      "fixedForeignPadConflicts": 8,
+      "padWitnesses": [
+        {
+          "id": "pcb_smtpad_1085",
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N1",
+          "gapMm": -0.049999999999997144
+        },
+        {
+          "id": "pcb_smtpad_1085",
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N2",
+          "gapMm": -0.049999999999997144
+        },
+        {
+          "id": "pcb_smtpad_1084",
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N5",
+          "gapMm": -0.049999999999997144
+        },
+        {
+          "id": "pcb_smtpad_1084",
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N6",
+          "gapMm": -0.049999999999997144
+        },
+        {
+          "id": "pcb_smtpad_1085",
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P1",
+          "gapMm": -0.125
+        },
+        {
+          "id": "pcb_smtpad_1085",
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P2",
+          "gapMm": -0.125
+        },
+        {
+          "id": "pcb_smtpad_1084",
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P5",
+          "gapMm": -0.125
+        },
+        {
+          "id": "pcb_smtpad_1084",
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P6",
+          "gapMm": -0.125
+        }
+      ],
+      "ddrGuardConflicts": 0,
+      "ddrWitnesses": [],
+      "drillPadConflictPairs": 6,
+      "blockingDrills": [
+        {
+          "id": "m_via_870",
+          "x": -12.299999999999997,
+          "y": -17.45,
+          "radius": 0.075,
+          "net": "SYSBOOT5",
+          "minimumPadGapMm": 0.14820970692960295,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_L1"
+        },
+        {
+          "id": "m_via_813",
+          "x": -12.024999999999999,
+          "y": -17.0499,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.06103641508417913,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_M1"
+        },
+        {
+          "id": "m_via_826",
+          "x": -11.974999999999994,
+          "y": -16.0999,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.1399558941980556,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_M3"
+        },
+        {
+          "id": "m_via_924",
+          "x": -11.324999999999996,
+          "y": -17.225,
+          "radius": 0.075,
+          "net": "HDMI0_CEC",
+          "minimumPadGapMm": 0.023606797749975802,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N1"
+        },
+        {
+          "id": "m_via_352",
+          "x": -10.699999999999996,
+          "y": -15.785,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.02852789764052653,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P3"
+        },
+        {
+          "id": "m_via_699",
+          "x": -10.75,
+          "y": -14.25,
+          "radius": 0.075,
+          "net": "VDDS_RTC",
+          "minimumPadGapMm": 0.18890872965260164,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P5"
+        }
+      ],
+      "minimumAllDrillToPadGapMm": 0.023606797749975802,
+      "allScopedClear": false
+    },
+    {
+      "centerMm": [
+        -14.7,
+        -15.5
+      ],
+      "targetRotation": 270,
+      "targetLayer": "top",
+      "mirroredXBeforeRotation": true,
+      "distanceFromRequestedCenterMm": 2.2803508501982757,
+      "bodyConflicts": [
+        {
+          "ref": "U_CM4_PG1",
+          "gapMm": 0.0
+        }
+      ],
+      "fixedForeignPadConflicts": 8,
+      "padWitnesses": [
+        {
+          "id": "pcb_smtpad_1084",
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "gapMm": -0.125
+        },
+        {
+          "id": "pcb_smtpad_1084",
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A2",
+          "gapMm": -0.125
+        },
+        {
+          "id": "pcb_smtpad_1085",
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A5",
+          "gapMm": -0.125
+        },
+        {
+          "id": "pcb_smtpad_1085",
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A6",
+          "gapMm": -0.125
+        },
+        {
+          "id": "pcb_smtpad_1084",
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B1",
+          "gapMm": -0.049999999999997144
+        },
+        {
+          "id": "pcb_smtpad_1084",
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B2",
+          "gapMm": -0.049999999999997144
+        },
+        {
+          "id": "pcb_smtpad_1085",
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B5",
+          "gapMm": -0.049999999999997144
+        },
+        {
+          "id": "pcb_smtpad_1085",
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B6",
+          "gapMm": -0.049999999999997144
+        }
+      ],
+      "ddrGuardConflicts": 0,
+      "ddrWitnesses": [],
+      "drillPadConflictPairs": 6,
+      "blockingDrills": [
+        {
+          "id": "m_via_699",
+          "x": -10.75,
+          "y": -14.25,
+          "radius": 0.075,
+          "net": "VDDS_RTC",
+          "minimumPadGapMm": 0.18890872965260164,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A2"
+        },
+        {
+          "id": "m_via_352",
+          "x": -10.699999999999996,
+          "y": -15.785,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.02852789764052653,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A4"
+        },
+        {
+          "id": "m_via_924",
+          "x": -11.324999999999996,
+          "y": -17.225,
+          "radius": 0.075,
+          "net": "HDMI0_CEC",
+          "minimumPadGapMm": 0.023606797749975802,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B6"
+        },
+        {
+          "id": "m_via_826",
+          "x": -11.974999999999994,
+          "y": -16.0999,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.1399558941980556,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_C4"
+        },
+        {
+          "id": "m_via_813",
+          "x": -12.024999999999999,
+          "y": -17.0499,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.06103641508417913,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_C6"
+        },
+        {
+          "id": "m_via_870",
+          "x": -12.299999999999997,
+          "y": -17.45,
+          "radius": 0.075,
+          "net": "SYSBOOT5",
+          "minimumPadGapMm": 0.14820970692960295,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_D6"
+        }
+      ],
+      "minimumAllDrillToPadGapMm": 0.023606797749975802,
+      "allScopedClear": false
+    },
+    {
+      "centerMm": [
+        -16.3,
+        -15.6
+      ],
+      "targetRotation": 90,
+      "targetLayer": "top",
+      "mirroredXBeforeRotation": true,
+      "distanceFromRequestedCenterMm": 1.3152946437965893,
+      "bodyConflicts": [
+        {
+          "ref": "U_CM4_PG1",
+          "gapMm": 0.0
+        }
+      ],
+      "fixedForeignPadConflicts": 0,
+      "padWitnesses": [],
+      "ddrGuardConflicts": 0,
+      "ddrWitnesses": [],
+      "drillPadConflictPairs": 7,
+      "blockingDrills": [
+        {
+          "id": "m_via_935",
+          "x": -19.799999999999997,
+          "y": -15.8,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": -0.05422620262886753,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B3"
+        },
+        {
+          "id": "m_via_822",
+          "x": -14.732799999999997,
+          "y": -16.1,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": -0.015701763437626734,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_K3"
+        },
+        {
+          "id": "m_via_878",
+          "x": -12.708899999999998,
+          "y": -17.506999999999998,
+          "radius": 0.075,
+          "net": "SYSBOOT6",
+          "minimumPadGapMm": 0.08245921829531096,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N1"
+        },
+        {
+          "id": "m_via_841",
+          "x": -12.674999999999997,
+          "y": -16.8,
+          "radius": 0.075,
+          "net": "SYSBOOT2",
+          "minimumPadGapMm": 0.030488611432321025,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N2"
+        },
+        {
+          "id": "m_via_813",
+          "x": -12.024999999999999,
+          "y": -17.0499,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": -0.01790109830095009,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P1"
+        },
+        {
+          "id": "m_via_870",
+          "x": -12.299999999999997,
+          "y": -17.45,
+          "radius": 0.075,
+          "net": "SYSBOOT5",
+          "minimumPadGapMm": 0.11819805153394337,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P1"
+        },
+        {
+          "id": "m_via_826",
+          "x": -11.974999999999994,
+          "y": -16.0999,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.0014696255022129817,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P3"
+        }
+      ],
+      "minimumAllDrillToPadGapMm": -0.05422620262886753,
+      "allScopedClear": false
+    },
+    {
+      "centerMm": [
+        -16.3,
+        -15.6
+      ],
+      "targetRotation": 270,
+      "targetLayer": "top",
+      "mirroredXBeforeRotation": true,
+      "distanceFromRequestedCenterMm": 1.3152946437965893,
+      "bodyConflicts": [
+        {
+          "ref": "U_CM4_PG1",
+          "gapMm": 0.0
+        }
+      ],
+      "fixedForeignPadConflicts": 0,
+      "padWitnesses": [],
+      "ddrGuardConflicts": 0,
+      "ddrWitnesses": [],
+      "drillPadConflictPairs": 7,
+      "blockingDrills": [
+        {
+          "id": "m_via_826",
+          "x": -11.974999999999994,
+          "y": -16.0999,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.0014696255022129817,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A4"
+        },
+        {
+          "id": "m_via_813",
+          "x": -12.024999999999999,
+          "y": -17.0499,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": -0.01790109830095009,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A6"
+        },
+        {
+          "id": "m_via_870",
+          "x": -12.299999999999997,
+          "y": -17.45,
+          "radius": 0.075,
+          "net": "SYSBOOT5",
+          "minimumPadGapMm": 0.11819805153394337,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A6"
+        },
+        {
+          "id": "m_via_841",
+          "x": -12.674999999999997,
+          "y": -16.8,
+          "radius": 0.075,
+          "net": "SYSBOOT2",
+          "minimumPadGapMm": 0.030488611432321025,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B5"
+        },
+        {
+          "id": "m_via_878",
+          "x": -12.708899999999998,
+          "y": -17.506999999999998,
+          "radius": 0.075,
+          "net": "SYSBOOT6",
+          "minimumPadGapMm": 0.08245921829531096,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B6"
+        },
+        {
+          "id": "m_via_822",
+          "x": -14.732799999999997,
+          "y": -16.1,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": -0.015701763437626734,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_E4"
+        },
+        {
+          "id": "m_via_935",
+          "x": -19.799999999999997,
+          "y": -15.8,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": -0.05422620262886753,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N4"
+        }
+      ],
+      "minimumAllDrillToPadGapMm": -0.05422620262886753,
+      "allScopedClear": false
+    }
+  ],
+  "bestBodyClear": [],
+  "bestDdrClear": [
+    {
+      "centerMm": [
+        -16.0,
+        -15.5
+      ],
+      "targetRotation": 90,
+      "targetLayer": "top",
+      "mirroredXBeforeRotation": true,
+      "distanceFromRequestedCenterMm": 1.4866068747318493,
+      "bodyConflicts": [
+        {
+          "ref": "U_CM4_PG1",
+          "gapMm": 0.0
+        }
+      ],
+      "fixedForeignPadConflicts": 0,
+      "padWitnesses": [],
+      "ddrGuardConflicts": 0,
+      "ddrWitnesses": [],
+      "drillPadConflictPairs": 5,
+      "blockingDrills": [
+        {
+          "id": "m_via_935",
+          "x": -19.799999999999997,
+          "y": -15.8,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.02638462845343313,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B3"
+        },
+        {
+          "id": "m_via_817",
+          "x": -19.39999999999999,
+          "y": -13.6,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.12596012026013692,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B6"
+        },
+        {
+          "id": "m_via_870",
+          "x": -12.299999999999997,
+          "y": -17.45,
+          "radius": 0.075,
+          "net": "SYSBOOT5",
+          "minimumPadGapMm": 0.1482097069296036,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N1"
+        },
+        {
+          "id": "m_via_813",
+          "x": -12.024999999999999,
+          "y": -17.0499,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.06103641508417913,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P1"
+        },
+        {
+          "id": "m_via_826",
+          "x": -11.974999999999994,
+          "y": -16.0999,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.1399558941980556,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P3"
+        }
+      ],
+      "minimumAllDrillToPadGapMm": 0.02638462845343313,
+      "allScopedClear": false
+    },
+    {
+      "centerMm": [
+        -16.0,
+        -15.5
+      ],
+      "targetRotation": 270,
+      "targetLayer": "top",
+      "mirroredXBeforeRotation": true,
+      "distanceFromRequestedCenterMm": 1.4866068747318493,
+      "bodyConflicts": [
+        {
+          "ref": "U_CM4_PG1",
+          "gapMm": 0.0
+        }
+      ],
+      "fixedForeignPadConflicts": 0,
+      "padWitnesses": [],
+      "ddrGuardConflicts": 0,
+      "ddrWitnesses": [],
+      "drillPadConflictPairs": 5,
+      "blockingDrills": [
+        {
+          "id": "m_via_826",
+          "x": -11.974999999999994,
+          "y": -16.0999,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.1399558941980556,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A4"
+        },
+        {
+          "id": "m_via_813",
+          "x": -12.024999999999999,
+          "y": -17.0499,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.06103641508417913,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A6"
+        },
+        {
+          "id": "m_via_870",
+          "x": -12.299999999999997,
+          "y": -17.45,
+          "radius": 0.075,
+          "net": "SYSBOOT5",
+          "minimumPadGapMm": 0.1482097069296036,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B6"
+        },
+        {
+          "id": "m_via_817",
+          "x": -19.39999999999999,
+          "y": -13.6,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.12596012026013692,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N1"
+        },
+        {
+          "id": "m_via_935",
+          "x": -19.799999999999997,
+          "y": -15.8,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.02638462845343313,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N4"
+        }
+      ],
+      "minimumAllDrillToPadGapMm": 0.02638462845343313,
+      "allScopedClear": false
+    },
+    {
+      "centerMm": [
+        -16.0,
+        -15.4
+      ],
+      "targetRotation": 90,
+      "targetLayer": "top",
+      "mirroredXBeforeRotation": true,
+      "distanceFromRequestedCenterMm": 1.581138830084188,
+      "bodyConflicts": [
+        {
+          "ref": "U_CM4_PG1",
+          "gapMm": 0.0
+        }
+      ],
+      "fixedForeignPadConflicts": 0,
+      "padWitnesses": [],
+      "ddrGuardConflicts": 0,
+      "ddrWitnesses": [],
+      "drillPadConflictPairs": 6,
+      "blockingDrills": [
+        {
+          "id": "m_via_935",
+          "x": -19.799999999999997,
+          "y": -15.8,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.03717082451262675,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B3"
+        },
+        {
+          "id": "m_via_817",
+          "x": -19.39999999999999,
+          "y": -13.6,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.04748737341529767,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B6"
+        },
+        {
+          "id": "m_via_841",
+          "x": -12.674999999999997,
+          "y": -16.8,
+          "radius": 0.075,
+          "net": "SYSBOOT2",
+          "minimumPadGapMm": 0.13634060117684105,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N1"
+        },
+        {
+          "id": "m_via_813",
+          "x": -12.024999999999999,
+          "y": -17.0499,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.05123695986060635,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P1"
+        },
+        {
+          "id": "m_via_826",
+          "x": -11.974999999999994,
+          "y": -16.0999,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.14011764141249616,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P2"
+        },
+        {
+          "id": "m_via_794",
+          "x": -12.0784641,
+          "y": -13.5481,
+          "radius": 0.075,
+          "net": "SYSBOOT1",
+          "minimumPadGapMm": 0.1789116915440997,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P6"
+        }
+      ],
+      "minimumAllDrillToPadGapMm": 0.03717082451262675,
+      "allScopedClear": false
+    },
+    {
+      "centerMm": [
+        -16.0,
+        -15.4
+      ],
+      "targetRotation": 270,
+      "targetLayer": "top",
+      "mirroredXBeforeRotation": true,
+      "distanceFromRequestedCenterMm": 1.581138830084188,
+      "bodyConflicts": [
+        {
+          "ref": "U_CM4_PG1",
+          "gapMm": 0.0
+        }
+      ],
+      "fixedForeignPadConflicts": 0,
+      "padWitnesses": [],
+      "ddrGuardConflicts": 0,
+      "ddrWitnesses": [],
+      "drillPadConflictPairs": 6,
+      "blockingDrills": [
+        {
+          "id": "m_via_794",
+          "x": -12.0784641,
+          "y": -13.5481,
+          "radius": 0.075,
+          "net": "SYSBOOT1",
+          "minimumPadGapMm": 0.1789116915440997,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1"
+        },
+        {
+          "id": "m_via_826",
+          "x": -11.974999999999994,
+          "y": -16.0999,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.14011764141249616,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A5"
+        },
+        {
+          "id": "m_via_813",
+          "x": -12.024999999999999,
+          "y": -17.0499,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.05123695986060635,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A6"
+        },
+        {
+          "id": "m_via_841",
+          "x": -12.674999999999997,
+          "y": -16.8,
+          "radius": 0.075,
+          "net": "SYSBOOT2",
+          "minimumPadGapMm": 0.13634060117684105,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B6"
+        },
+        {
+          "id": "m_via_817",
+          "x": -19.39999999999999,
+          "y": -13.6,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.04748737341529767,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N1"
+        },
+        {
+          "id": "m_via_935",
+          "x": -19.799999999999997,
+          "y": -15.8,
+          "radius": 0.075,
+          "net": "GND",
+          "minimumPadGapMm": 0.03717082451262675,
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N4"
+        }
+      ],
+      "minimumAllDrillToPadGapMm": 0.03717082451262675,
+      "allScopedClear": false
+    }
+  ],
+  "unqualifiedFixedBodiesUsingOnlyNativeEnvelope": [
+    "U_DDR",
+    "U_PMIC",
+    "R_CM4_1V8_FB1",
+    "R_CM4_1V8_FB2",
+    "Q_CARRIER_DISCHARGE",
+    "R_GPIO_3V3",
+    "J_AUX_WIRE",
+    "R_AUX_UV_UP",
+    "R_AUX_UV_DN",
+    "R_AUX_OV_UP",
+    "R_AUX_OV_DN",
+    "R_AUX_ILM",
+    "C_AUX_DVDT",
+    "U_CM4_3V3_PRECISE",
+    "L_CM4_3V3_PRECISE",
+    "C_PRECISE_FF",
+    "R_PRECISE_FB_UP",
+    "R_PRECISE_FB_DN"
+  ],
+  "limits": [
+    "Finite opportunity search, not global infeasibility or physical placement qualification",
+    "No component or drill presumed movable",
+    "NonDDRtrace/vialand/pour cuts and all net reconnections remain separate",
+    "Unknown native envelopes only opportunity bounds",
+    "TOP flip needs native port/mask/paste/assembly handedness requalification; no adoption",
+    "Witness samples capped20 perkind; counts cover all actual pads"
+  ],
+  "inputNativeModified": false,
+  "wholeBoardPlacementPassed": false,
+  "manufacturingHold": true
+}
