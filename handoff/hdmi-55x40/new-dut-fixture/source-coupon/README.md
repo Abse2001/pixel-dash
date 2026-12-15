@@ -1,0 +1,5 @@
+# Actual raised-source isolated air reference
+
+Five exact source XML properties (contacts,R,excitation,V/Iprobes) copied from hash-bound preliminary957 DUT into a53,382-cell isolated air fixture with short known-load bridge. Substrate/neighboring copper/receiver structure omitted: no full-DUT calibration inheritance. Actual one-thread run captured50,274steps (~.612ns) before55s guard ABORT. Source/load terminal tails .0121%/.0107% capturedpeak. Native H has6.09fs halfstep. LoadpositiveH vsV/100 differs11.12%RMS; source negativeH vsV/10023.9% is merelydiagnostic, NOTKCL without injectedsource accounting. Actual load100Ω currentlyXMLnominal; native coefficient readback required, particularly for PEC-contact masking. No incident gain, transfer, electrical pass inferred. Rawcapture+hash receipt preserved.
+
+Stable-headroom120s full-DUT preprocess hit120.06s wall (RSS453.9MB), not disk; no native operator completion/marching. Coordinator authorized separate600s bounded no-march profiling, source supplied here. Its ongoing status is not represented as a completed result.

@@ -1,0 +1,94 @@
+{
+  "scope": "Actual isolated raised-source AIR100\u03a9 coupon partial bounded run; not full-DUT/receiver deembedding or qualification. XMLload not yet independently native-operator verified. Source H versus V/R alone is NOT a source KCL test.",
+  "input": {
+    "deckSha256": "bacd869523d649ebedba6d33439791517818fbb2651dc94f0122652e50014275",
+    "generatorSha256": "9acbcc4d0d08055c93a809d8d0673a45b2f49df8f5e80242262939284e19ead8",
+    "dutDeckSha256": "ac016b5995610c655dab308bf98ec4093a5ffd0a3e28704772ebec4b108f19a0",
+    "sourcePropertyNamesCopiedUnchanged": [
+      "source_raised_contacts",
+      "source_R",
+      "source_excite",
+      "source_ut",
+      "source_it"
+    ],
+    "sourceSourceNativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+    "loadOhm": 100.0,
+    "cells": 53382,
+    "scope": "Small isolated AIR reference with actual raised source properties; added .45mm-height known load. No substrate, neighboring copper, matched receiver fixture, or full-DUT deembedding inheritance.",
+    "boardQualified": false
+  },
+  "run": {
+    "exit": 0,
+    "stopCause": "output-or-wall-guard",
+    "wallSeconds": 56.11582707999878,
+    "minimumReserveBytes": 2147483648,
+    "threads": 1,
+    "nativeFieldStateResumed": false,
+    "files": {
+      "input.json": {
+        "bytes": 782,
+        "sha256": "3c5ad4a6aa02b36b194002c82bf280f82c632b30fa2c840307579de5f297b4cd"
+      },
+      "load_ut": {
+        "bytes": 2008,
+        "sha256": "728d7f4033bfe5d8b311e3863cf09d449cbdb9349921a28d6464e634e1958b0b"
+      },
+      "et": {
+        "bytes": 1050292,
+        "sha256": "e8f2e74c3ddfa200887f9e54977e44ec13aa7c7c5cb10825209cb1c6a4568c91"
+      },
+      "solver.log": {
+        "bytes": 2932,
+        "sha256": "7b9f089029efb9d710a209bfbd233fd782a9d214be396bf65ca65a68695bb874"
+      },
+      "ht": {
+        "bytes": 1050157,
+        "sha256": "44355ffaa538d9fbdf6e01d2090ed808fea8e69317b4971748c5a7610a865384"
+      },
+      "source_ut": {
+        "bytes": 2009,
+        "sha256": "6398b7699e8fc3a2e618751f93cde3bd1936d01cd7005611522bbe513aa4cdf0"
+      },
+      "ABORT": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "deck.xml": {
+        "bytes": 5280,
+        "sha256": "bacd869523d649ebedba6d33439791517818fbb2651dc94f0122652e50014275"
+      },
+      "load_it": {
+        "bytes": 2027,
+        "sha256": "2f8f3d12eb3b72e23a542334ab06f912da4ae72aa4c36d444b5eee05f54782a2"
+      },
+      "source_it": {
+        "bytes": 2026,
+        "sha256": "42ea27ecdc8feeda40f0cf992f618844a1fc3982744c4e04d0aabb04869f5870"
+      }
+    }
+  },
+  "traces": {
+    "source": {
+      "nativeTimeSpanSeconds": [
+        1.24990235811e-11,
+        6.12452155471e-10
+      ],
+      "peakAbsV": 0.000331212773744,
+      "endVOverPeak": 0.00012076267440794794,
+      "positiveHVsVOver100RelativeRms": 2.066198968789923,
+      "negativeHVsVOver100RelativeRms": 0.23897092171281056,
+      "nativeHTimeOffsetSeconds": 6.09114209603e-15
+    },
+    "load": {
+      "nativeTimeSpanSeconds": [
+        1.24990235811e-11,
+        6.12452155471e-10
+      ],
+      "peakAbsV": 0.000323945196914,
+      "endVOverPeak": 0.00010712533953455336,
+      "positiveHVsVOver100RelativeRms": 0.11118990653090687,
+      "negativeHVsVOver100RelativeRms": 2.1111389730510783,
+      "nativeHTimeOffsetSeconds": 6.09114209603e-15
+    }
+  }
+}
