@@ -1,0 +1,112 @@
+{
+  "fragmentSha256": "99e3a59dc2b2b8d5cb16630dfc2967fffa56e0fcd46c67b9a74e8e9f1b5062bb",
+  "preservedAuthoritativeQuietPgFragmentSha256": "f077161f84cea6c7a5811306544279d8877699c554204113dad921be3551e321",
+  "proposedA0BottomXYmm": [
+    13.4,
+    -11.25
+  ],
+  "rows": [
+    {
+      "reserve": "C_BULK_1V8_bottom_preserved_XY",
+      "bodyGapMm": 0.6500000000000004,
+      "minimumDifferentNetPadGapMm": 0.19997679999999818
+    },
+    {
+      "reserve": "C_CARRIER_LDO_IN_B_future",
+      "bodyGapMm": 0.75,
+      "minimumDifferentNetPadGapMm": 0.8500000000000014
+    },
+    {
+      "reserve": "C_BULK_3V3_future_bottom",
+      "bodyGapMm": 0.5500000000000007,
+      "minimumDifferentNetPadGapMm": 0.6500000000000021
+    }
+  ],
+  "reserves": [
+    {
+      "name": "C_BULK_1V8_bottom_preserved_XY",
+      "body": [
+        15.8,
+        -11,
+        1.7,
+        0.9
+      ],
+      "pads": [
+        [
+          15.099976,
+          -11,
+          0.7999984,
+          0.8999982,
+          "VDD_1V8"
+        ],
+        [
+          16.500024,
+          -11,
+          0.7999984,
+          0.8999982,
+          "GND"
+        ]
+      ],
+      "basis": "SI exact retained pad917/916, port908/909; proposedTOPtoBOTTOM+relative180; no source orXY changes"
+    },
+    {
+      "name": "C_CARRIER_LDO_IN_B_future",
+      "body": [
+        12.5,
+        -9.5,
+        1.8,
+        1.0
+      ],
+      "pads": [
+        [
+          13.2,
+          -9.5,
+          0.8,
+          0.9,
+          "VIN_5V"
+        ],
+        [
+          11.8,
+          -9.5,
+          0.8,
+          0.9,
+          "GND"
+        ]
+      ],
+      "basis": "separate carrier closeout candidate, not native adopted"
+    },
+    {
+      "name": "C_BULK_3V3_future_bottom",
+      "body": [
+        14,
+        -12.8,
+        1.8,
+        1.0
+      ],
+      "pads": [
+        [
+          14.7,
+          -12.8,
+          0.8,
+          0.9,
+          "GPIO_IO"
+        ],
+        [
+          13.3,
+          -12.8,
+          0.8,
+          0.9,
+          "GND"
+        ]
+      ],
+      "basis": "conservative1.8x1.0envelope exceeds exactCL10A1061.7x.9; separate closeout reserve"
+    }
+  ],
+  "actualPinnedV47GeometryFindingsZero": true,
+  "globalRetainedCatalogueComplete": false,
+  "noOtherQuietPgPartsAuditedAgainstNativeByThisSinglePartReceipt": true,
+  "sourceAndNativeUnchanged": true,
+  "bulkSideflipNotYetAuthorizedOrImplemented": true,
+  "physicalPass": false,
+  "manufacturingApproval": false
+}

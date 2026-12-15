@@ -1,0 +1,206 @@
+{
+  "inputSha256": "fac367c5948ec0fc3dfefa2310c153261a3b96e4be2f9d9b7338611596c704df",
+  "candidateSha256": "0fa3a2baf4b42e91e3c89d20781a40e35b84653e8091c593e67bbf8781bd6609",
+  "producerSha256": "c46ecd5016747afd4216a675b92713e2ddcbba96756b0f739572db8cf1d6aca8",
+  "sideflip": "TOPR0 toBOTTOMR180 withglobalpad/portXY preserved",
+  "changedOwnedRows": [
+    {
+      "type": "pcb_component",
+      "id": "pcb_component_117"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_916"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_916"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_917"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_917"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_800"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_801"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_802"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_803"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_804"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_805"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_806"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_807"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_808"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_809"
+    },
+    {
+      "type": "pcb_courtyard_outline",
+      "id": "pcb_courtyard_outline_86"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_908"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_909"
+    },
+    {
+      "type": "cad_component",
+      "id": "cad_component_117"
+    }
+  ],
+  "retainedPinViaWitnesses": [
+    {
+      "pin": 2,
+      "net": "GND",
+      "pad": "pcb_smtpad_916",
+      "port": "pcb_port_909",
+      "xy": [
+        16.500024000000003,
+        -11
+      ],
+      "retainedThroughVias": [
+        {
+          "type": "pcb_via",
+          "pcb_via_id": "m_via_536",
+          "x": 16.5,
+          "y": -11.25,
+          "hole_diameter": 0.15,
+          "outer_diameter": 0.25,
+          "layers": [
+            "top",
+            "inner1",
+            "inner2",
+            "inner3",
+            "inner4",
+            "bottom"
+          ],
+          "from_layer": "top",
+          "to_layer": "bottom",
+          "net_name": "GND",
+          "subcircuit_id": "subcircuit_source_group_1",
+          "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+        },
+        {
+          "type": "pcb_via",
+          "pcb_via_id": "m_via_537",
+          "x": 16.5,
+          "y": -10.75,
+          "hole_diameter": 0.15,
+          "outer_diameter": 0.25,
+          "layers": [
+            "top",
+            "inner1",
+            "inner2",
+            "inner3",
+            "inner4",
+            "bottom"
+          ],
+          "from_layer": "top",
+          "to_layer": "bottom",
+          "net_name": "GND",
+          "subcircuit_id": "subcircuit_source_group_1",
+          "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+        }
+      ]
+    },
+    {
+      "pin": 1,
+      "net": "VDD_1V8",
+      "pad": "pcb_smtpad_917",
+      "port": "pcb_port_908",
+      "xy": [
+        15.099976000000005,
+        -11
+      ],
+      "retainedThroughVias": [
+        {
+          "type": "pcb_via",
+          "pcb_via_id": "m_via_534",
+          "x": 15.100000000000001,
+          "y": -11.25,
+          "hole_diameter": 0.15,
+          "outer_diameter": 0.25,
+          "layers": [
+            "top",
+            "inner1",
+            "inner2",
+            "inner3",
+            "inner4",
+            "bottom"
+          ],
+          "from_layer": "top",
+          "to_layer": "bottom",
+          "net_name": "VDD_1V8",
+          "subcircuit_id": "subcircuit_source_group_1",
+          "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net54"
+        },
+        {
+          "type": "pcb_via",
+          "pcb_via_id": "m_via_535",
+          "x": 15.100000000000001,
+          "y": -10.75,
+          "hole_diameter": 0.15,
+          "outer_diameter": 0.25,
+          "layers": [
+            "top",
+            "inner1",
+            "inner2",
+            "inner3",
+            "inner4",
+            "bottom"
+          ],
+          "from_layer": "top",
+          "to_layer": "bottom",
+          "net_name": "VDD_1V8",
+          "subcircuit_id": "subcircuit_source_group_1",
+          "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net54"
+        }
+      ]
+    }
+  ],
+  "detachedTerminalHintsOnly": [],
+  "scopedForeignPourCuts": [],
+  "originalZeroAreaPoursPreserved": [],
+  "allSourcesAndExistingViasUnchanged": true,
+  "approvedDdrLedgerPassed": true,
+  "protectedDdrPlanesUnchanged": true,
+  "bulkHeightMaxMm": 0.9,
+  "matedClearancePasteCplAndPdnNotQualified": true,
+  "requiredFutureQuietA0OverrideSha256": "99e3a59dc2b2b8d5cb16630dfc2967fffa56e0fcd46c67b9a74e8e9f1b5062bb",
+  "quietPowerFragmentNotAdopted": true,
+  "fullNativeElectricalPassed": false,
+  "manufacturingHold": true
+}
