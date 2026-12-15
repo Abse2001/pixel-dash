@@ -1,0 +1,7 @@
+{
+  "scope": "Readback implementation corrections retained, not solver/passivity failures",
+  "preprocessExit": "openEMS no-simulation returns1 with complete operator; accepts0/1 only with explicit preprocess/no-march+complete validoperator validation",
+  "passiveDamping": "VV may be negative for stronger passive resistors; require\u22121<VV<1 andVI>0, notVV>0.25\u03a9 verified fromequivalent edge network.",
+  "nativeLoadValuesSourceAndSink": "fouractualoperatorreadbacks validate100\u03a9 source and25/100/400/200\u03a9 loads withrelative error<1e-7",
+  "caveat": "Native terminalH contour is not automatically accepted incident/source current; no sourcepowerclaim."
+}
