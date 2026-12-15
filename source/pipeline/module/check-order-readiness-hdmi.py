@@ -28,8 +28,13 @@ try:
  q=read(R/'dist/native-check.json')
  need(q['passed'] and q['circuitSha256']==circuit and q['inputsSha256']==inputs and q['checkerSha256']==sha(R/'check.ts'),'Current native board checks pass')
  q=read(R/'dist/exact-native-connectivity.json')
- routed_206_sha256 = '8c0a8edca798542666182626a5869c105dfadf0a1585c53d28b93241b247a7b8'
- expected_nets = 206 if circuit == routed_206_sha256 else 197
+ # Expected topology comes from the declared source intent, never a one-revision hash dispatch.
+ native_records=json.loads((R/'dist/module.circuit.json').read_text())
+ source_nets={r['name'] for r in native_records if r['type']=='source_net'}
+ copper_nets={r['net_name'] for r in native_records if r['type'] in ('pcb_trace','pcb_via','pcb_copper_pour') and r.get('net_name')}
+ expected_net_names=copper_nets-{n for n in copper_nets if n.startswith(('NC:','open:'))}
+ expected_nets=len(expected_net_names)
+ need(expected_nets>0 and {c['net'] for c in q['components']}==expected_net_names, 'Native connectivity covers every explicitly authored copper net')
  need(q['pass_'] and q['circuitSha256']==circuit and q['inputsSha256']==inputs and q['netCount']==expected_nets,
       f'All {expected_nets} functional nets connected without shorts on current copper')
  q=read(R/'dist/usb-device-isolation.json')

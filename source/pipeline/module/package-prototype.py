@@ -1,6 +1,7 @@
 """Collect the passing prototype fabrication variants and matching release evidence."""
 from pathlib import Path
-import argparse,hashlib,json,shutil
+import argparse,hashlib,json,shutil,re
+from zipfile import ZipFile
 R=Path(__file__).resolve().parent
 p=argparse.ArgumentParser(description=__doc__)
 p.add_argument('destination',type=Path)
@@ -63,7 +64,7 @@ GPIO_VREF pin 78 is isolated. External peripherals must match the selected volta
 
 ## Required factory process
 
-55 x 40 mm, six layers, 1.0 mm, ENIG, 0.10 mm through drills,
+55 x 40 mm, six layers, 1.0 mm, ENIG, see ACTUAL-DRILLS.json for the actual plated drill inventory,
 epoxy-filled/copper-capped via-in-pad. Preserve the checked stackup and all locked
 copper. Do not enlarge DDR vias, change layer spacing, or repair locked copper.
 Outer prepreg: 1080 or 3313 (2116 only under the existing SI cases); no 7628.
@@ -127,3 +128,13 @@ proof (software/am3354-cm4/README.md).
 files={str(path.relative_to(target)):sha(path) for path in sorted(target.rglob('*')) if path.is_file()}
 (target/'release-manifest.json').write_text(json.dumps(dict(status='validated prototype package; factory process confirmation and bench qualification required',nativeCircuitSha256=circuit,filesSha256=files),indent=2)+'\n')
 print('Packaged two validated prototype assembly options:',target)
+
+# Fabrication notes must describe the accepted archive, not historical drill defaults.
+if a.hdmi:
+ tools=[]
+ for directory in (a.assembly_1v8,a.assembly_3v3):
+  text=ZipFile(directory/"module-gerbers.zip").read("drill-L1-L6.drl").decode()
+  if "METRIC" not in text:raise SystemExit("Unknown drill units")
+  tools.extend(float(v) for v in re.findall(r"^T\d+C([\d.]+)",text,re.M))
+ if not tools:raise SystemExit("No plated drill inventory")
+ (target/"ACTUAL-DRILLS.json").write_text(json.dumps({"minimumMm":min(tools),"toolsMm":sorted(set(tools)),"source":"accepted assembly Gerber archives"},indent=2)+"\n")

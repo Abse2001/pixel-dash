@@ -1,9 +1,11 @@
+import { exportNative } from "./export-native"
 import { assertDdrFreeze, assertRenderedDdrFreeze } from "./assert-ddr-freeze"
 // Fabrication outputs for the module from module/dist/module.circuit.json and module/plan.json:
 // Gerbers + drills (circuit-json-to-gerber), BOM and pick-and-place in JLCPCB's CSV layout.
 import { convertCircuitJsonToGerberFiles } from "circuit-json-to-gerber"
 import { mkdirSync, rmSync } from "node:fs"
 import { POWER_INFO } from "./imports/power-parts"
+if(process.env.NATIVE_EXPORT_MANIFEST){ await exportNative(process.env.NATIVE_EXPORT_MANIFEST);process.exit(0) }
 assertDdrFreeze()
 assertRenderedDdrFreeze()
 const M = import.meta.dir, OUT = process.env.FAB_OUT || M + "/fab"
