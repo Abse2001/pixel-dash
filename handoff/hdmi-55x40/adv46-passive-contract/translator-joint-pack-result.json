@@ -1,0 +1,460 @@
+{
+  "scope": "Bounded read-only joint packing of recorded held62 clear passive poses.",
+  "producerSha256": "5527126efcf1fe22c526df2f065f3e460dbff1cb0b8a8364c2588407f3db1dfc",
+  "contractSha256": "47dd59362e1d1988f0f6475408231d9c49950423320dac4297a14939bd65cab5",
+  "poseInputSha256": "410d575c27361adf490dea9bd2f013ed39897ac8d911a71ab95932ea217bfb8b",
+  "extraPoseInputSha256": [
+    "526197439e5ff8bacf8cf7103fd23c707e8128b06666a654dca1447c2638cbc4",
+    "65866c80c65e1e4cd171843f6eb329a5293ed2d67785d48491e605cd6f246acb",
+    "081eada036bea2d96ae3b1351a23d0c3f8ba710af791f7d34ddc0e310f9795d1"
+  ],
+  "nativeSha256": "e5fd693bcc4eb25474ea7d4dbd9e39af6e8c3f913732e18fb2d83b7d62ab25ce",
+  "candidateCounts": {
+    "R_ADV_PCLK": 24,
+    "R_ADV_SDA": 24,
+    "R_ADV_SCL": 24,
+    "R_ADV_DDCSDA": 24,
+    "R_ADV_DDCSCL": 24,
+    "R_ADV_HPD": 24,
+    "R_VIDEO_OE": 24,
+    "R_ISO_OFF_0": 24,
+    "R_ISO_OFF_1": 24,
+    "R_ISO_OFF_2": 24,
+    "R_ISO_OFF_3": 24,
+    "R_ISO_OFF_4": 24,
+    "R_ISO_OFF_5": 24,
+    "R_ISO_OFF_6": 24,
+    "R_ISO_OFF_7": 24,
+    "R_ISO_OFF_8": 24,
+    "R_ISO_OFF_9": 24,
+    "R_ISO_OFF_10": 24,
+    "R_ISO_OFF_11": 24,
+    "R_ISO_OFF_12": 24,
+    "R_ISO_OFF_13": 24,
+    "R_ISO_OFF_14": 24,
+    "R_ISO_OFF_15": 24,
+    "R_ISO_OFF_16": 24,
+    "R_ISO_OFF_17": 24,
+    "R_ISO_OFF_18": 24,
+    "R_ISO_OFF_19": 24,
+    "C_ADV_PIN1": 10,
+    "C_ADV_PIN11": 0,
+    "C_ADV_PIN31": 24,
+    "C_ADV_PIN51": 4,
+    "C_ADV_PIN12": 0,
+    "C_ADV_PIN13": 8,
+    "C_ADV_PIN15": 24,
+    "C_ADV_PIN19": 12,
+    "C_ADV_PIN25": 12,
+    "C_ISO_A0": 24,
+    "C_ISO_A1": 24,
+    "C_ISO_A2": 24,
+    "C_ISO_A3": 24,
+    "C_ISO_A4": 24,
+    "C_ISO_B0": 24,
+    "C_ISO_B1": 24,
+    "C_ISO_B2": 24,
+    "C_ISO_B3": 24,
+    "C_ISO_B4": 24
+  },
+  "all46JointPackFound": false,
+  "eligibleSubsetPacked": false,
+  "missingIndividualSites": [
+    "C_ADV_PIN11",
+    "C_ADV_PIN12"
+  ],
+  "eligibleCount": 44,
+  "unavoidableRecordedCandidatePairConflicts": [],
+  "boundedSearchExhausted": false,
+  "limitReached": true,
+  "visits": 59447,
+  "elapsedSeconds": 40.00688631799994,
+  "selected": [
+    {
+      "ref": "C_ADV_PIN1",
+      "centerMm": [
+        15.0,
+        -2.2
+      ],
+      "side": "top",
+      "rotation": 90,
+      "pads": [
+        {
+          "pin": 1,
+          "net": "ADV_1V8_STAR",
+          "centerMm": [
+            15.0,
+            -2.665
+          ]
+        },
+        {
+          "pin": 2,
+          "net": "GND",
+          "centerMm": [
+            15.0,
+            -1.735
+          ]
+        }
+      ],
+      "minimumMatchingAnchorDistanceMm": 1.7534893783539152,
+      "foreignPourWitnesses": []
+    },
+    {
+      "ref": "C_ADV_PIN13",
+      "centerMm": [
+        16.0,
+        -12.6
+      ],
+      "side": "bottom",
+      "rotation": 180,
+      "pads": [
+        {
+          "pin": 1,
+          "net": "ADV_1V8_STAR",
+          "centerMm": [
+            15.535,
+            -12.6
+          ]
+        },
+        {
+          "pin": 2,
+          "net": "GND",
+          "centerMm": [
+            16.465,
+            -12.6
+          ]
+        }
+      ],
+      "minimumMatchingAnchorDistanceMm": 2.6783810408528503,
+      "foreignPourWitnesses": []
+    },
+    {
+      "ref": "C_ADV_PIN15",
+      "centerMm": [
+        12.0,
+        -12.6
+      ],
+      "side": "bottom",
+      "rotation": 90,
+      "pads": [
+        {
+          "pin": 1,
+          "net": "ADV_1V8_STAR",
+          "centerMm": [
+            12.0,
+            -12.135
+          ]
+        },
+        {
+          "pin": 2,
+          "net": "GND",
+          "centerMm": [
+            12.0,
+            -13.065
+          ]
+        }
+      ],
+      "minimumMatchingAnchorDistanceMm": 2.4177934154927296,
+      "foreignPourWitnesses": []
+    },
+    {
+      "ref": "C_ADV_PIN19",
+      "centerMm": [
+        15.6,
+        -16.0
+      ],
+      "side": "bottom",
+      "rotation": 90,
+      "pads": [
+        {
+          "pin": 1,
+          "net": "ADV_1V8_STAR",
+          "centerMm": [
+            15.6,
+            -15.535
+          ]
+        },
+        {
+          "pin": 2,
+          "net": "GND",
+          "centerMm": [
+            15.6,
+            -16.465
+          ]
+        }
+      ],
+      "minimumMatchingAnchorDistanceMm": 2.4307869096241244,
+      "foreignPourWitnesses": []
+    },
+    {
+      "ref": "C_ADV_PIN25",
+      "centerMm": [
+        21.55,
+        -14.4
+      ],
+      "side": "bottom",
+      "rotation": 90,
+      "pads": [
+        {
+          "pin": 1,
+          "net": "ADV_1V8_STAR",
+          "centerMm": [
+            21.55,
+            -13.935
+          ]
+        },
+        {
+          "pin": 2,
+          "net": "GND",
+          "centerMm": [
+            21.55,
+            -14.865
+          ]
+        }
+      ],
+      "minimumMatchingAnchorDistanceMm": 1.3130974830529536,
+      "foreignPourWitnesses": []
+    },
+    {
+      "ref": "C_ADV_PIN31",
+      "centerMm": [
+        24.8,
+        -13.6
+      ],
+      "side": "top",
+      "rotation": 0,
+      "pads": [
+        {
+          "pin": 1,
+          "net": "ADV_1V8_STAR",
+          "centerMm": [
+            24.335,
+            -13.6
+          ]
+        },
+        {
+          "pin": 2,
+          "net": "GND",
+          "centerMm": [
+            25.265,
+            -13.6
+          ]
+        }
+      ],
+      "minimumMatchingAnchorDistanceMm": 1.0953195880655116,
+      "foreignPourWitnesses": []
+    },
+    {
+      "ref": "C_ADV_PIN51",
+      "centerMm": [
+        24.8,
+        -2.0
+      ],
+      "side": "top",
+      "rotation": 0,
+      "pads": [
+        {
+          "pin": 1,
+          "net": "ADV_1V8_STAR",
+          "centerMm": [
+            24.335,
+            -2.0
+          ]
+        },
+        {
+          "pin": 2,
+          "net": "GND",
+          "centerMm": [
+            25.265,
+            -2.0
+          ]
+        }
+      ],
+      "minimumMatchingAnchorDistanceMm": 1.604594964469228,
+      "foreignPourWitnesses": []
+    },
+    {
+      "ref": "C_ISO_A0",
+      "centerMm": [
+        -20.0,
+        -15.0
+      ],
+      "side": "bottom",
+      "rotation": 0,
+      "pads": [
+        {
+          "pin": 1,
+          "net": "CM4_3V3",
+          "centerMm": [
+            -19.535,
+            -15.0
+          ]
+        },
+        {
+          "pin": 2,
+          "net": "GND",
+          "centerMm": [
+            -20.465,
+            -15.0
+          ]
+        }
+      ],
+      "minimumMatchingAnchorDistanceMm": 0.12539936203984464,
+      "foreignPourWitnesses": []
+    },
+    {
+      "ref": "C_ISO_B0",
+      "centerMm": [
+        -19.0,
+        -16.2
+      ],
+      "side": "bottom",
+      "rotation": 90,
+      "pads": [
+        {
+          "pin": 1,
+          "net": "ADV_1V8_STAR",
+          "centerMm": [
+            -19.0,
+            -15.735
+          ]
+        },
+        {
+          "pin": 2,
+          "net": "GND",
+          "centerMm": [
+            -19.0,
+            -16.665
+          ]
+        }
+      ],
+      "minimumMatchingAnchorDistanceMm": 0.5265216044950087,
+      "foreignPourWitnesses": []
+    },
+    {
+      "ref": "R_ADV_DDCSCL",
+      "centerMm": [
+        24.8,
+        -10.6
+      ],
+      "side": "bottom",
+      "rotation": 90,
+      "pads": [
+        {
+          "pin": 1,
+          "net": "HDMI_5V_DDC",
+          "centerMm": [
+            24.8,
+            -10.125
+          ]
+        },
+        {
+          "pin": 2,
+          "net": "HDMI0_SCL",
+          "centerMm": [
+            24.8,
+            -11.075
+          ]
+        }
+      ],
+      "minimumMatchingAnchorDistanceMm": 1.1653862020806662,
+      "foreignPourWitnesses": []
+    },
+    {
+      "ref": "R_ADV_HPD",
+      "centerMm": [
+        12.6,
+        -14.4
+      ],
+      "side": "bottom",
+      "rotation": 0,
+      "pads": [
+        {
+          "pin": 1,
+          "net": "HDMI0_HOTPLUG",
+          "centerMm": [
+            13.075,
+            -14.4
+          ]
+        },
+        {
+          "pin": 2,
+          "net": "GND",
+          "centerMm": [
+            12.125,
+            -14.4
+          ]
+        }
+      ],
+      "minimumMatchingAnchorDistanceMm": 2.8988144128246645,
+      "foreignPourWitnesses": []
+    },
+    {
+      "ref": "R_ISO_OFF_1",
+      "centerMm": [
+        -20.0,
+        -17.2
+      ],
+      "side": "bottom",
+      "rotation": 90,
+      "pads": [
+        {
+          "pin": 1,
+          "net": "ISO_SYSBOOT1",
+          "centerMm": [
+            -20.0,
+            -16.724999999999998
+          ]
+        },
+        {
+          "pin": 2,
+          "net": "GND",
+          "centerMm": [
+            -20.0,
+            -17.675
+          ]
+        }
+      ],
+      "minimumMatchingAnchorDistanceMm": 0.5618051263561055,
+      "foreignPourWitnesses": []
+    },
+    {
+      "ref": "R_VIDEO_OE",
+      "centerMm": [
+        -20.2,
+        -13.4
+      ],
+      "side": "bottom",
+      "rotation": 90,
+      "pads": [
+        {
+          "pin": 1,
+          "net": "CM4_3V3",
+          "centerMm": [
+            -20.2,
+            -12.925
+          ]
+        },
+        {
+          "pin": 2,
+          "net": "HW_ADV_VIDEO_OE_N",
+          "centerMm": [
+            -20.2,
+            -13.875
+          ]
+        }
+      ],
+      "minimumMatchingAnchorDistanceMm": 0.05590169943749474,
+      "foreignPourWitnesses": []
+    }
+  ],
+  "selectedCount": 13,
+  "limits": [
+    "Read-only independent candidate packing, not native placement or routes",
+    "Uses only up to24 recorded nearest clear poses per part; no-fit is not proof of infeasibility",
+    "Same-side body gap.1mm and all intercomponent assembly lands.15mm including same-net lands",
+    "No new vias; current fixed copper and all438 protected regions screened by upstream pose producer",
+    "Manufacturing mask/paste, new routes, decoupling return/loop, SI and final complete export gates remain"
+  ],
+  "manufacturingHold": true
+}

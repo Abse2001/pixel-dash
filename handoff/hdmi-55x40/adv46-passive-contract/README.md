@@ -58,6 +58,17 @@ script's search is limited to up to24 recorded nearest poses per owner, so
 its no-fit result must not be generalized to the board. No candidate has
 been placed in the native file, and no final-board simulation has been run.
 
+`search-pulldowns.py` adds a separately recorded 110,808-pose screen for the
+19 non-clock pulldowns at their actual translator-side signal endpoints.
+Each alternate endpoint is resolved from the exact source-net key to one
+actual translator source port and PCB port; their complete record hashes
+are included. Source connectivity is unchanged. This removes all four
+unavoidable candidate-pair conflicts in the nearest-pose lists. The bounded
+40-second combined packing attempt records 13 mutually compatible candidate
+parts before its limit, **not** a complete placement. Pin11/pin12 still lack
+individual clear sites. A larger or more spatially diverse candidate set and
+the independently reviewed REXT relocation remain useful next steps.
+
 Reproduce with the pinned Python environment:
 
 ```sh
@@ -73,6 +84,11 @@ python search-poses.py "$NATIVE62_GZ" contract.json "$PRIMARY95_DIR" \
   "$PIPELINE_MODULE" pin11-12-fine-opportunities.json --only C_ADV_PIN11,C_ADV_PIN12 --step .05
 python joint-pack.py contract.json pose-opportunities.json joint-pack-result.json \
   --extra pin25-fine-opportunities.json --extra pin11-12-fine-opportunities.json
+python search-pulldowns.py "$NATIVE62_GZ" contract.json "$PRIMARY95_DIR" \
+  "$PIPELINE_MODULE" translator-pulldown-opportunities.json
+python joint-pack.py contract.json pose-opportunities.json translator-joint-pack-result.json \
+  --extra pin25-fine-opportunities.json --extra pin11-12-fine-opportunities.json \
+  --extra translator-pulldown-opportunities.json
 ```
 
 All five input hashes/schema identities are recorded in the output receipts.
