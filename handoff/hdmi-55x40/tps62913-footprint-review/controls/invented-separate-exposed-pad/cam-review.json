@@ -1,0 +1,868 @@
+{
+  "scope": "Independent Gerbonara check against manufacturer p39 dimensions, not native pad boxes.",
+  "checkerSha256": "c971eee8c20b59ed2e992df884bd181e158f224e77343a43648684596c025670",
+  "camGeometryHelperSha256": "42c63e9458630c5c3d72f9188d31cd9d3bdadcef93bd9afc220ec48e5caf354c",
+  "primaryPdfSha256": "6b27cbc00d3de5f5b838cbab15a37c5b136b835e43fdaf98bac290015b862bc5",
+  "passed": false,
+  "errors": [
+    "F_Cu.gbr must have exactly ten lands/apertures; no extra EP",
+    "F_Cu.gbr primary pin2 geometry/registration",
+    "F_Mask.gbr must have exactly ten lands/apertures; no extra EP",
+    "F_Mask.gbr primary pin2 geometry/registration"
+  ],
+  "maximumSymmetricDifferenceMm2": 0.5301713477895658,
+  "layers": [
+    {
+      "file": "F_Cu.gbr",
+      "sha256": "431bc37df75c0a0229f97629f49f033e8fc2c3f12d84bdf0e89c2cb4918d107f",
+      "objects": 11,
+      "pins": [
+        {
+          "pin": 1,
+          "boundsMm": [
+            -3.4499999999999997,
+            -0.35,
+            -2.8000000000000003,
+            -0.15000000000000002
+          ],
+          "areaMm2": 0.12785393235091763,
+          "expectedAnalyticAreaMm2": 0.1278539816339745,
+          "symmetricDifferenceMm2": 1.7654995311842621e-16,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 2,
+          "boundsMm": [
+            -3.8,
+            0.15000000000000002,
+            -2.8,
+            0.35
+          ],
+          "areaMm2": 0.19785393235091786,
+          "expectedAnalyticAreaMm2": 0.1978539816339745,
+          "symmetricDifferenceMm2": 9.13092221963068e-19,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 3,
+          "boundsMm": [
+            -3.45,
+            0.6499999999999999,
+            -2.8,
+            0.8500000000000001
+          ],
+          "areaMm2": 0.12785393235091805,
+          "expectedAnalyticAreaMm2": 0.1278539816339745,
+          "symmetricDifferenceMm2": 1.9500035603206216e-16,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 4,
+          "boundsMm": [
+            -5.2,
+            0.6499999999999999,
+            -4.2,
+            0.8500000000000001
+          ],
+          "areaMm2": 0.19785393235091783,
+          "expectedAnalyticAreaMm2": 0.1978539816339745,
+          "symmetricDifferenceMm2": 2.228094104389137e-16,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 5,
+          "boundsMm": [
+            -5.2,
+            0.15000000000000002,
+            -4.55,
+            0.35
+          ],
+          "areaMm2": 0.12785393235091788,
+          "expectedAnalyticAreaMm2": 0.1278539816339745,
+          "symmetricDifferenceMm2": 1.3287798831746418e-18,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 6,
+          "boundsMm": [
+            -5.2,
+            -0.35,
+            -4.2,
+            -0.15000000000000002
+          ],
+          "areaMm2": 0.19785393235091772,
+          "expectedAnalyticAreaMm2": 0.1978539816339745,
+          "symmetricDifferenceMm2": 1.4249592702083345e-18,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 7,
+          "boundsMm": [
+            -4.875,
+            -1.2000000000000002,
+            -4.625,
+            -0.65
+          ],
+          "areaMm2": 0.13535393235091786,
+          "expectedAnalyticAreaMm2": 0.1353539816339745,
+          "symmetricDifferenceMm2": 1.4266396492539714e-18,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 8,
+          "boundsMm": [
+            -4.375,
+            -1.2000000000000002,
+            -4.125,
+            -0.65
+          ],
+          "areaMm2": 0.13535393235091786,
+          "expectedAnalyticAreaMm2": 0.1353539816339745,
+          "symmetricDifferenceMm2": 1.4266396492539714e-18,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 9,
+          "boundsMm": [
+            -3.875,
+            -1.2000000000000002,
+            -3.625,
+            -0.65
+          ],
+          "areaMm2": 0.13535393235091792,
+          "expectedAnalyticAreaMm2": 0.1353539816339745,
+          "symmetricDifferenceMm2": 7.757476133061491e-19,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 10,
+          "boundsMm": [
+            -3.375,
+            -1.2000000000000002,
+            -3.125,
+            -0.65
+          ],
+          "areaMm2": 0.13535393235091792,
+          "expectedAnalyticAreaMm2": 0.1353539816339745,
+          "symmetricDifferenceMm2": 7.757476133061491e-19,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 2,
+          "boundsMm": [
+            -4.25,
+            -0.25,
+            -3.75,
+            0.25
+          ],
+          "areaMm2": 0.24785393235091807,
+          "expectedAnalyticAreaMm2": 0.1978539816339745,
+          "symmetricDifferenceMm2": 0.43785393235091796,
+          "registrationErrorMm": 0.7433034373659254
+        }
+      ]
+    },
+    {
+      "file": "F_Mask.gbr",
+      "sha256": "842da10444036feba9e7df6cc2629cfaaafd5eb9e9706db5e16fd6f3195a9dd5",
+      "objects": 11,
+      "pins": [
+        {
+          "pin": 1,
+          "boundsMm": [
+            -3.475,
+            -0.375,
+            -2.775,
+            -0.125
+          ],
+          "areaMm2": 0.17017134778956503,
+          "expectedAnalyticAreaMm2": 0.1701714586764426,
+          "symmetricDifferenceMm2": 7.652977985562436e-18,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 2,
+          "boundsMm": [
+            -3.825,
+            0.125,
+            -2.7749999999999995,
+            0.375
+          ],
+          "areaMm2": 0.257671347789565,
+          "expectedAnalyticAreaMm2": 0.2576714586764426,
+          "symmetricDifferenceMm2": 2.2623874244985407e-16,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 3,
+          "boundsMm": [
+            -3.475,
+            0.625,
+            -2.775,
+            0.875
+          ],
+          "areaMm2": 0.1701713477895649,
+          "expectedAnalyticAreaMm2": 0.1701714586764426,
+          "symmetricDifferenceMm2": 9.743821280178294e-17,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 4,
+          "boundsMm": [
+            -5.2250000000000005,
+            0.625,
+            -4.175,
+            0.875
+          ],
+          "areaMm2": 0.25767134778956496,
+          "expectedAnalyticAreaMm2": 0.2576714586764426,
+          "symmetricDifferenceMm2": 7.540789185809684e-18,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 5,
+          "boundsMm": [
+            -5.2250000000000005,
+            0.125,
+            -4.5249999999999995,
+            0.375
+          ],
+          "areaMm2": 0.1701713477895652,
+          "expectedAnalyticAreaMm2": 0.1701714586764426,
+          "symmetricDifferenceMm2": 4.3715544105557066e-16,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 6,
+          "boundsMm": [
+            -5.2250000000000005,
+            -0.375,
+            -4.175,
+            -0.125
+          ],
+          "areaMm2": 0.25767134778956485,
+          "expectedAnalyticAreaMm2": 0.2576714586764426,
+          "symmetricDifferenceMm2": 6.74643036020306e-18,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 7,
+          "boundsMm": [
+            -4.9,
+            -1.225,
+            -4.6,
+            -0.6250000000000001
+          ],
+          "areaMm2": 0.1751713477895653,
+          "expectedAnalyticAreaMm2": 0.1751714586764426,
+          "symmetricDifferenceMm2": 3.9128888079336205e-17,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 8,
+          "boundsMm": [
+            -4.4,
+            -1.225,
+            -4.1,
+            -0.6250000000000001
+          ],
+          "areaMm2": 0.1751713477895653,
+          "expectedAnalyticAreaMm2": 0.1751714586764426,
+          "symmetricDifferenceMm2": 3.9128888079336205e-17,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 9,
+          "boundsMm": [
+            -3.9000000000000004,
+            -1.225,
+            -3.5999999999999996,
+            -0.6250000000000001
+          ],
+          "areaMm2": 0.17517134778956492,
+          "expectedAnalyticAreaMm2": 0.1751714586764426,
+          "symmetricDifferenceMm2": 1.3102432843713958e-16,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 10,
+          "boundsMm": [
+            -3.4000000000000004,
+            -1.225,
+            -3.0999999999999996,
+            -0.6250000000000001
+          ],
+          "areaMm2": 0.17517134778956492,
+          "expectedAnalyticAreaMm2": 0.1751714586764426,
+          "symmetricDifferenceMm2": 1.3102432843713958e-16,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 2,
+          "boundsMm": [
+            -4.275,
+            -0.275,
+            -3.7249999999999996,
+            0.275
+          ],
+          "areaMm2": 0.29767134778956494,
+          "expectedAnalyticAreaMm2": 0.2576714586764426,
+          "symmetricDifferenceMm2": 0.5301713477895658,
+          "registrationErrorMm": 0.7433034373659254
+        }
+      ]
+    },
+    {
+      "file": "F_Paste.gbr",
+      "sha256": "b6d53dcaa39915b9fab8769a14fc0151142a65925bf805b9a17a3a5ffd161b4f",
+      "objects": 10,
+      "pins": [
+        {
+          "pin": 1,
+          "boundsMm": [
+            -3.45,
+            -0.35,
+            -2.8,
+            -0.15
+          ],
+          "areaMm2": 0.12784136029999998,
+          "expectedAnalyticAreaMm2": 0.1278539816339745,
+          "symmetricDifferenceMm2": 1.2572168292681949e-05,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 2,
+          "boundsMm": [
+            -3.8,
+            0.15,
+            -2.8,
+            0.35
+          ],
+          "areaMm2": 0.19784136029999996,
+          "expectedAnalyticAreaMm2": 0.1978539816339745,
+          "symmetricDifferenceMm2": 1.2572168292654036e-05,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 3,
+          "boundsMm": [
+            -3.45,
+            0.65,
+            -2.8,
+            0.85
+          ],
+          "areaMm2": 0.1278413603,
+          "expectedAnalyticAreaMm2": 0.1278539816339745,
+          "symmetricDifferenceMm2": 1.2572168292651866e-05,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 4,
+          "boundsMm": [
+            -5.2,
+            0.65,
+            -4.2,
+            0.85
+          ],
+          "areaMm2": 0.1978413602999999,
+          "expectedAnalyticAreaMm2": 0.1978539816339745,
+          "symmetricDifferenceMm2": 1.257216829260471e-05,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 5,
+          "boundsMm": [
+            -5.2,
+            0.15,
+            -4.55,
+            0.35
+          ],
+          "areaMm2": 0.12784136030000004,
+          "expectedAnalyticAreaMm2": 0.1278539816339745,
+          "symmetricDifferenceMm2": 1.2572168292654525e-05,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 6,
+          "boundsMm": [
+            -5.2,
+            -0.35,
+            -4.2,
+            -0.15
+          ],
+          "areaMm2": 0.19784136029999994,
+          "expectedAnalyticAreaMm2": 0.1978539816339745,
+          "symmetricDifferenceMm2": 1.2572168292650992e-05,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 7,
+          "boundsMm": [
+            -4.875,
+            -1.2,
+            -4.625,
+            -0.65
+          ],
+          "areaMm2": 0.1353413602999999,
+          "expectedAnalyticAreaMm2": 0.1353539816339745,
+          "symmetricDifferenceMm2": 1.257216829265724e-05,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 8,
+          "boundsMm": [
+            -4.375,
+            -1.2,
+            -4.125,
+            -0.65
+          ],
+          "areaMm2": 0.1353413602999999,
+          "expectedAnalyticAreaMm2": 0.1353539816339745,
+          "symmetricDifferenceMm2": 1.257216829265724e-05,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 9,
+          "boundsMm": [
+            -3.875,
+            -1.2,
+            -3.625,
+            -0.65
+          ],
+          "areaMm2": 0.1353413602999999,
+          "expectedAnalyticAreaMm2": 0.1353539816339745,
+          "symmetricDifferenceMm2": 1.2572168292672767e-05,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 10,
+          "boundsMm": [
+            -3.375,
+            -1.2,
+            -3.125,
+            -0.65
+          ],
+          "areaMm2": 0.1353413602999999,
+          "expectedAnalyticAreaMm2": 0.1353539816339745,
+          "symmetricDifferenceMm2": 1.2572168292672767e-05,
+          "registrationErrorMm": 0.0
+        }
+      ]
+    },
+    {
+      "file": "B_Cu.gbr",
+      "sha256": "d5d9882502850d60e40f79782d2accc644aebc66f0a303ec28acbec621a6bfaf",
+      "objects": 10,
+      "pins": [
+        {
+          "pin": 1,
+          "boundsMm": [
+            2.8000000000000003,
+            -0.35,
+            3.4499999999999997,
+            -0.15000000000000002
+          ],
+          "areaMm2": 0.12785393235091763,
+          "expectedAnalyticAreaMm2": 0.1278539816339745,
+          "symmetricDifferenceMm2": 1.7654995311842621e-16,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 2,
+          "boundsMm": [
+            2.8,
+            0.15000000000000002,
+            3.8,
+            0.35
+          ],
+          "areaMm2": 0.19785393235091786,
+          "expectedAnalyticAreaMm2": 0.1978539816339745,
+          "symmetricDifferenceMm2": 9.13092221963068e-19,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 3,
+          "boundsMm": [
+            2.8,
+            0.6499999999999999,
+            3.45,
+            0.8500000000000001
+          ],
+          "areaMm2": 0.12785393235091802,
+          "expectedAnalyticAreaMm2": 0.1278539816339745,
+          "symmetricDifferenceMm2": 1.9510893300003647e-16,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 4,
+          "boundsMm": [
+            4.2,
+            0.6499999999999999,
+            5.2,
+            0.8500000000000001
+          ],
+          "areaMm2": 0.19785393235091783,
+          "expectedAnalyticAreaMm2": 0.1978539816339745,
+          "symmetricDifferenceMm2": 2.228094104389137e-16,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 5,
+          "boundsMm": [
+            4.55,
+            0.15000000000000002,
+            5.2,
+            0.35
+          ],
+          "areaMm2": 0.12785393235091788,
+          "expectedAnalyticAreaMm2": 0.1278539816339745,
+          "symmetricDifferenceMm2": 1.3287798831746418e-18,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 6,
+          "boundsMm": [
+            4.2,
+            -0.35,
+            5.2,
+            -0.15000000000000002
+          ],
+          "areaMm2": 0.19785393235091772,
+          "expectedAnalyticAreaMm2": 0.1978539816339745,
+          "symmetricDifferenceMm2": 1.4249596837986531e-18,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 7,
+          "boundsMm": [
+            4.625,
+            -1.2000000000000002,
+            4.875,
+            -0.65
+          ],
+          "areaMm2": 0.13535393235091786,
+          "expectedAnalyticAreaMm2": 0.1353539816339745,
+          "symmetricDifferenceMm2": 1.4266396492539714e-18,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 8,
+          "boundsMm": [
+            4.125,
+            -1.2000000000000002,
+            4.375,
+            -0.65
+          ],
+          "areaMm2": 0.13535393235091786,
+          "expectedAnalyticAreaMm2": 0.1353539816339745,
+          "symmetricDifferenceMm2": 1.4266396492539714e-18,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 9,
+          "boundsMm": [
+            3.625,
+            -1.2000000000000002,
+            3.875,
+            -0.65
+          ],
+          "areaMm2": 0.13535393235091792,
+          "expectedAnalyticAreaMm2": 0.1353539816339745,
+          "symmetricDifferenceMm2": 7.757476133061491e-19,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 10,
+          "boundsMm": [
+            3.125,
+            -1.2000000000000002,
+            3.375,
+            -0.65
+          ],
+          "areaMm2": 0.13535393235091792,
+          "expectedAnalyticAreaMm2": 0.1353539816339745,
+          "symmetricDifferenceMm2": 7.757476133061491e-19,
+          "registrationErrorMm": 0.0
+        }
+      ]
+    },
+    {
+      "file": "B_Mask.gbr",
+      "sha256": "08c5aea32dd7281b86d066ac74ad899707b02cfa50a5a975b00a638bc0f35cf3",
+      "objects": 10,
+      "pins": [
+        {
+          "pin": 1,
+          "boundsMm": [
+            2.775,
+            -0.375,
+            3.475,
+            -0.125
+          ],
+          "areaMm2": 0.17017134778956503,
+          "expectedAnalyticAreaMm2": 0.1701714586764426,
+          "symmetricDifferenceMm2": 7.652977985562436e-18,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 2,
+          "boundsMm": [
+            2.7749999999999995,
+            0.125,
+            3.825,
+            0.375
+          ],
+          "areaMm2": 0.257671347789565,
+          "expectedAnalyticAreaMm2": 0.2576714586764426,
+          "symmetricDifferenceMm2": 2.2623874244985407e-16,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 3,
+          "boundsMm": [
+            2.775,
+            0.625,
+            3.475,
+            0.875
+          ],
+          "areaMm2": 0.1701713477895649,
+          "expectedAnalyticAreaMm2": 0.1701714586764426,
+          "symmetricDifferenceMm2": 9.743821280178294e-17,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 4,
+          "boundsMm": [
+            4.175,
+            0.625,
+            5.2250000000000005,
+            0.875
+          ],
+          "areaMm2": 0.25767134778956496,
+          "expectedAnalyticAreaMm2": 0.2576714586764426,
+          "symmetricDifferenceMm2": 7.540789185809684e-18,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 5,
+          "boundsMm": [
+            4.5249999999999995,
+            0.125,
+            5.2250000000000005,
+            0.375
+          ],
+          "areaMm2": 0.1701713477895652,
+          "expectedAnalyticAreaMm2": 0.1701714586764426,
+          "symmetricDifferenceMm2": 4.3715544105557066e-16,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 6,
+          "boundsMm": [
+            4.175,
+            -0.375,
+            5.2250000000000005,
+            -0.125
+          ],
+          "areaMm2": 0.25767134778956485,
+          "expectedAnalyticAreaMm2": 0.2576714586764426,
+          "symmetricDifferenceMm2": 6.746417125313247e-18,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 7,
+          "boundsMm": [
+            4.6,
+            -1.225,
+            4.9,
+            -0.6250000000000001
+          ],
+          "areaMm2": 0.1751713477895653,
+          "expectedAnalyticAreaMm2": 0.1751714586764426,
+          "symmetricDifferenceMm2": 3.9128888079336205e-17,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 8,
+          "boundsMm": [
+            4.1,
+            -1.225,
+            4.4,
+            -0.6250000000000001
+          ],
+          "areaMm2": 0.1751713477895653,
+          "expectedAnalyticAreaMm2": 0.1751714586764426,
+          "symmetricDifferenceMm2": 3.9128888079336205e-17,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 9,
+          "boundsMm": [
+            3.5999999999999996,
+            -1.225,
+            3.9000000000000004,
+            -0.6250000000000001
+          ],
+          "areaMm2": 0.17517134778956492,
+          "expectedAnalyticAreaMm2": 0.1751714586764426,
+          "symmetricDifferenceMm2": 1.3102432843713958e-16,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 10,
+          "boundsMm": [
+            3.0999999999999996,
+            -1.225,
+            3.4000000000000004,
+            -0.6250000000000001
+          ],
+          "areaMm2": 0.17517134778956492,
+          "expectedAnalyticAreaMm2": 0.1751714586764426,
+          "symmetricDifferenceMm2": 1.3102432843713958e-16,
+          "registrationErrorMm": 0.0
+        }
+      ]
+    },
+    {
+      "file": "B_Paste.gbr",
+      "sha256": "abd49fe0d46649a5cb37bd76890c846f7a54be76441e6444bd3d1a7fbdbb2df0",
+      "objects": 10,
+      "pins": [
+        {
+          "pin": 1,
+          "boundsMm": [
+            2.8,
+            -0.35,
+            3.45,
+            -0.15
+          ],
+          "areaMm2": 0.12784136029999998,
+          "expectedAnalyticAreaMm2": 0.1278539816339745,
+          "symmetricDifferenceMm2": 1.2572168292681949e-05,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 2,
+          "boundsMm": [
+            2.8,
+            0.15,
+            3.8,
+            0.35
+          ],
+          "areaMm2": 0.19784136029999996,
+          "expectedAnalyticAreaMm2": 0.1978539816339745,
+          "symmetricDifferenceMm2": 1.2572168292654934e-05,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 3,
+          "boundsMm": [
+            2.8,
+            0.65,
+            3.45,
+            0.85
+          ],
+          "areaMm2": 0.1278413603,
+          "expectedAnalyticAreaMm2": 0.1278539816339745,
+          "symmetricDifferenceMm2": 1.2572168292651866e-05,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 4,
+          "boundsMm": [
+            4.2,
+            0.65,
+            5.2,
+            0.85
+          ],
+          "areaMm2": 0.1978413602999999,
+          "expectedAnalyticAreaMm2": 0.1978539816339745,
+          "symmetricDifferenceMm2": 1.257216829260471e-05,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 5,
+          "boundsMm": [
+            4.55,
+            0.15,
+            5.2,
+            0.35
+          ],
+          "areaMm2": 0.12784136030000004,
+          "expectedAnalyticAreaMm2": 0.1278539816339745,
+          "symmetricDifferenceMm2": 1.2572168292654525e-05,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 6,
+          "boundsMm": [
+            4.2,
+            -0.35,
+            5.2,
+            -0.15
+          ],
+          "areaMm2": 0.19784136029999994,
+          "expectedAnalyticAreaMm2": 0.1978539816339745,
+          "symmetricDifferenceMm2": 1.2572168292650937e-05,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 7,
+          "boundsMm": [
+            4.625,
+            -1.2,
+            4.875,
+            -0.65
+          ],
+          "areaMm2": 0.1353413602999999,
+          "expectedAnalyticAreaMm2": 0.1353539816339745,
+          "symmetricDifferenceMm2": 1.257216829265724e-05,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 8,
+          "boundsMm": [
+            4.125,
+            -1.2,
+            4.375,
+            -0.65
+          ],
+          "areaMm2": 0.1353413602999999,
+          "expectedAnalyticAreaMm2": 0.1353539816339745,
+          "symmetricDifferenceMm2": 1.257216829265724e-05,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 9,
+          "boundsMm": [
+            3.625,
+            -1.2,
+            3.875,
+            -0.65
+          ],
+          "areaMm2": 0.1353413602999999,
+          "expectedAnalyticAreaMm2": 0.1353539816339745,
+          "symmetricDifferenceMm2": 1.2572168292672767e-05,
+          "registrationErrorMm": 0.0
+        },
+        {
+          "pin": 10,
+          "boundsMm": [
+            3.125,
+            -1.2,
+            3.375,
+            -0.65
+          ],
+          "areaMm2": 0.1353413602999999,
+          "expectedAnalyticAreaMm2": 0.1353539816339745,
+          "symmetricDifferenceMm2": 1.2572168292672767e-05,
+          "registrationErrorMm": 0.0
+        }
+      ]
+    }
+  ],
+  "nominalFootprintCouponOnly": true,
+  "fullBoardCamPassed": false,
+  "stencilThicknessOrAssemblyProcessQualified": false,
+  "manufacturingApproval": false
+}

@@ -1,0 +1,64 @@
+{
+  "couponSha256": "2bb9308a951bde7332ece0fa248e6805fd828ed423d12cc09172549a43bf3818",
+  "javascriptImplementationSha256": {
+    "circuit-json-to-gerber/dist/index.js": "dabd0fa247ad9ec90313c8d27994b4c7074022c237d3812c86aef1d4d092b3c2",
+    "circuit-json-to-gerber/dist/chunk-GC3SJLDJ.js": "87ece7907a3ae96b0383b98e8e1296662c37a3c1e576274f93ddfd112496f46b",
+    "circuit-json/dist/index.mjs": "546bb1db00b059ad9245990414e6403c47a0f9d9f9aa88ec30e5dc0094a48716",
+    "tscircuit/node_modules/circuit-json/dist/index.mjs": "4319678c899a0165ebdf9b374310426c7c13b590f3977c68a5b76e125522b1b1"
+  },
+  "reviewToolSha256": {
+    "build-coupon.py": "fe5b4f323df5097b31fc1fad93e830ed8099b230e60bca708cefe769f3c8a84c",
+    "audit-coupon.py": "12b9e0592e7d83b39911a230c26ae52a981e65b7aebea565cdc1cf6015e26998",
+    "validate-coupon.mjs": "21659740596a15410565efbed4a3677e86e318e3d91423f42708711c071e69a1",
+    "export-coupon.mjs": "9324f97655203c9edd25c02b2509468b21d8e7d2486d7701a4894f33f5295808",
+    "check-cam.py": "c971eee8c20b59ed2e992df884bd181e158f224e77343a43648684596c025670",
+    "gerber_geometry.py": "42c63e9458630c5c3d72f9188d31cd9d3bdadcef93bd9afc220ec48e5caf354c",
+    "test-cam-controls.py": "694496cf1bddcfd59fe7c0c5850f159e89ba794f19490d717cf0702683af339b",
+    "run-review.py": "23d14ae5490418d6a4f9f26064aad1d0a41c4b07820107b31b1ea9115573baa2"
+  },
+  "packageVersions": {
+    "gerbonara": "1.6.3",
+    "shapely": "2.1.2"
+  },
+  "steps": [
+    {
+      "step": "build-reference",
+      "exitCode": 0,
+      "stdoutSha256": "8669abe4c181aaf165ef49baa02e0bc6b3db6ef65572ef63c818682c06293725",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "independent-primary-audit",
+      "exitCode": 0,
+      "stdoutSha256": "70f42f5fa462ec487837ac9b32595d71243885dd7971ae5999e3a98b0cef94ae",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "both-real-schemas",
+      "exitCode": 0,
+      "stdoutSha256": "50a2c14b724c54768857308b4448638d1cba4f1123f0a5e5ac87502310cdbef0",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "actual-converter",
+      "exitCode": 0,
+      "stdoutSha256": "1e81146c6809704dd189d7965b1ae86bd547e06360dc06a978ca23f47c59a99e",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "independent-plotted-CAM",
+      "exitCode": 0,
+      "stdoutSha256": "c9d3597c8ffcf556e3cdd4ccc597ce8f15d817ccc7c6f1c6bc73b1488c155249",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "five-actual-CAM-negative-controls",
+      "exitCode": 0,
+      "stdoutSha256": "21431d30bde84f2e89d4c5b45b4926f1c457a1492566c828530ec7ed190df272",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "allCouponChecksAndNegativeControlsPassed": true,
+  "fullBoardCamPassed": false,
+  "manufacturingApproval": false
+}

@@ -1,0 +1,85 @@
+%TF.GenerationSoftware,tscircuit,circuit-json-to-gerber,0.0.124*%
+%TF.CreationDate,2026-12-15T18:02:27.235Z*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Soldermask,Bot*%
+%TF.FilePolarity,Negative*%
+%FSLAX46Y46*%
+%MOMM*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by tscircuit (builder) date 2026-12-15T18:02:27.235Z*
+G01*
+%LPD*%
+G75*
+G04 APERTURE MACROS START*
+%AMHORZPILL*
+0 Horizontal pill (stadium) shape macro*
+0 Parameters:*
+0 $1 = Total width*
+0 $2 = Total height*
+0 $3 = Circle diameter (equal to height)*
+0 $4 = Circle center offset
+0 21 = Center Line(Exposure, Width, Height, Center X, Center Y, Rotation)*
+0 1 = Circle(Exposure, Diameter, Center X, Center Y, Rotation)*
+21,1,$1-$3,$2,0.0,0.0,0.0*
+1,1,$3,0.0-$4,0.0*
+1,1,$3,$4,0.0*%
+%AMVERTPILL*
+0 Vertical pill (stadium) shape macro*
+0 Parameters:*
+0 $1 = Total width*
+0 $2 = Total height*
+0 $3 = Circle diameter (equal to width)*
+0 $4 = Circle center offset
+0 21 = Center Line(Exposure, Width, Height, Center X, Center Y, Rotation)*
+21,1,$1,$2-$3,0.0,0.0,0.0*
+1,1,$3,0.0,0.0-$4*
+1,1,$3,0.0,$4*%
+%AMROUNDRECT*
+0 Rectangle with rounded corners*
+0 $1 Corner radius*
+0 $2 $3 $4 $5 $6 $7 $8 $9 X,Y Position of each corner*
+0 Polygon box body*
+4,1,4,$2,$3,$4,$5,$6,$7,$8,$9,$2,$3,0*
+0 Circles for rounded corners*
+1,1,$1+$1,$2,$3*
+1,1,$1+$1,$4,$5*
+1,1,$1+$1,$6,$7*
+1,1,$1+$1,$8,$9*
+0 Rectangles between the rounded corners*
+20,1,$1+$1,$2,$3,$4,$5,0*
+20,1,$1+$1,$4,$5,$6,$7,0*
+20,1,$1+$1,$6,$7,$8,$9,0*
+20,1,$1+$1,$8,$9,$2,$3,0*%
+%AMROTATEDPILL*
+0 Rotated pill: diameter, endpoint offset X, endpoint offset Y*
+20,1,$1,0-$2,0-$3,$2,$3,0*
+1,1,$1,0-$2,0-$3*
+1,1,$1,$2,$3*%
+G04 APERTURE MACROS END*
+G04 aperture START LIST*
+%ADD10ROUNDRECT,0.075000X-0.275000X0.050000X0.275000X0.050000X0.275000X-0.050000X-0.275000X-0.050000*%
+%ADD11ROUNDRECT,0.075000X-0.450000X0.050000X0.450000X0.050000X0.450000X-0.050000X-0.450000X-0.050000*%
+%ADD12ROUNDRECT,0.075000X-0.075000X0.225000X0.075000X0.225000X0.075000X-0.225000X-0.075000X-0.225000*%
+%TD*%
+G04 aperture END LIST*
+D10*
+X003125000Y-00250000D03*
+D11*
+X003300000Y000250000D03*
+D10*
+X003125000Y000750000D03*
+D11*
+X004700000Y000750000D03*
+D10*
+X004875000Y000250000D03*
+D11*
+X004700000Y-00250000D03*
+D12*
+X004750000Y-00925000D03*
+D12*
+X004250000Y-00925000D03*
+D12*
+X003750000Y-00925000D03*
+D12*
+X003250000Y-00925000D03*
+M02*
