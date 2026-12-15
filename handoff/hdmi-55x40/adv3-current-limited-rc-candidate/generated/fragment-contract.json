@@ -1,0 +1,86 @@
+{
+  "kind": "UNADOPTED_CURRENT_LIMITED_ADV3_RC_SOURCE_AND_FOOTPRINT",
+  "producerSha256": "136ac6e0914706c75f90bf7297e280c28c04464ef8dcc53d500df60db4e4d6cf",
+  "fragmentSha256": "2392721204d7a6a400ddda24aa8f9059d96b7e863c8c2ede81c63451e51a0576",
+  "parts": {
+    "U_ADV3_LIMIT": {
+      "mpn": "TPS22950YBHR",
+      "localCenterMm": [
+        0,
+        0
+      ],
+      "bodyMaxMm": [
+        0.726,
+        1.126
+      ]
+    },
+    "R_ADV3_DAMP": {
+      "mpn": "TNPW080510R0BEED",
+      "localCenterMm": [
+        2.3,
+        0
+      ],
+      "bodyMaxMm": [
+        2.1,
+        1.4
+      ]
+    },
+    "C_ADV3_LIMIT_IN": {
+      "mpn": "CL10B105KA8NNNC",
+      "localCenterMm": [
+        -2.2,
+        0
+      ],
+      "bodyMaxMm": [
+        1.7,
+        0.9
+      ]
+    },
+    "R_ADV3_ILIM_A": {
+      "mpn": "TNPW040219K1BEED",
+      "localCenterMm": [
+        0,
+        -1.5
+      ],
+      "bodyMaxMm": [
+        1.05,
+        0.55
+      ]
+    },
+    "R_ADV3_ILIM_B": {
+      "mpn": "TNPW0402100RBEED",
+      "localCenterMm": [
+        1.5,
+        -1.5
+      ],
+      "bodyMaxMm": [
+        1.05,
+        0.55
+      ]
+    }
+  },
+  "retiresExistingL_ADV_3": true,
+  "retireOldOwnedSourceAndAttachedCopperExplicitly": true,
+  "replacesPgUpResistor": {
+    "ref": "R_VIDEO_SENSE_ADV3_UP",
+    "oldOhm": 40700,
+    "newOhm": 40200,
+    "oldTcrPpmPerK": 5,
+    "newTcrPpmPerK": 5,
+    "noGeometryOrPortChangePermitted": true
+  },
+  "sourceInput": "CARRIER_LDO_3V3_PRE_LIMITER",
+  "enableTiedToOwnVin": true,
+  "nominalIlimSeriesOhm": [
+    19100,
+    100
+  ],
+  "allGlobalNetsNeedCanonicalRebinding": true,
+  "outputCapacitorRetained": "C_ADV_3 existing10uF + endpoint100nF; Ceff\u22650.5uF requirement",
+  "onlyIcPasteProvided": true,
+  "passivePasteRequiresExistingManufacturerOverlay": true,
+  "requiresIndependentPrimaryPeerAndCam": true,
+  "fullBoardCamPassed": false,
+  "nativeAdopted": false,
+  "manufacturingHold": true
+}

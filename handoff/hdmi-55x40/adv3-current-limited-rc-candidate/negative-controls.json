@@ -1,0 +1,122 @@
+[
+  {
+    "case": "Cu-radius",
+    "rejected": true,
+    "errors": [
+      "A1 explicit Cu/mask",
+      "F_Cu.gbr diameter",
+      "F_Cu.gbr primary shape",
+      "F_Mask.gbr diameter",
+      "F_Mask.gbr primary shape"
+    ],
+    "inputSha256": "7d3d26248040a28ee626c725f7bd55f17d8c76760e3ac730c48a6815f5458a05",
+    "reportSha256": "02e52d55f6ebd0aa49efed115eaf97236ebc613f1afc4a7b1e6881025aefbb59",
+    "plottedSymmetryAloneNotBallIdentity": false
+  },
+  {
+    "case": "mask-omitted",
+    "rejected": true,
+    "errors": [
+      "A1 explicit Cu/mask",
+      "F_Mask.gbr diameter",
+      "F_Mask.gbr primary shape"
+    ],
+    "inputSha256": "312480feb512f6caed87d73655f59d0fb21e59430c6d0d81d2fe67b989211bdc",
+    "reportSha256": "1e5fa06be4eef2e184353e47ceabb04839b7e8c1a0f772c8f7146e1a6d13c77c",
+    "plottedSymmetryAloneNotBallIdentity": false
+  },
+  {
+    "case": "mask-025",
+    "rejected": true,
+    "errors": [
+      "A1 explicit Cu/mask",
+      "F_Mask.gbr diameter",
+      "F_Mask.gbr primary shape"
+    ],
+    "inputSha256": "bbb36171342f3a4cde61f9a353c7afd533bc94b523051d1dec01ee66c268cda6",
+    "reportSha256": "5d9e09d620494722d09a28e27b230710ac4bc29ae877b3488c85629c2dbe536e",
+    "plottedSymmetryAloneNotBallIdentity": false
+  },
+  {
+    "case": "square-paste",
+    "rejected": true,
+    "errors": [
+      "F_Paste.gbr primary shape"
+    ],
+    "inputSha256": "9372c8ecb92bdcdcdd1d76528eff65fe92963829e1c410539244f37dfe9c41d7",
+    "reportSha256": "66b75110462986f614b54f09cb195b063b913d7b9a96aac2e1f3448542190df0",
+    "plottedSymmetryAloneNotBallIdentity": false
+  },
+  {
+    "case": "wrong-L-device",
+    "rejected": true,
+    "errors": [
+      "Exact low-current part/26-row ownership"
+    ],
+    "inputSha256": "ff5b0f252430fbac772f7c774b01e896571ae82093a83c48256ca0a78c9f3f52",
+    "reportSha256": "3053c593df4030f4c7b1ed420ae94d2cf4451be86002e295f3abcb90a7a226ff",
+    "plottedSymmetryAloneNotBallIdentity": false
+  },
+  {
+    "case": "mirrored-ball-map",
+    "rejected": true,
+    "errors": [
+      "A1 primary source/physical registration",
+      "A1 primary source/physical registration",
+      "A2 primary source/physical registration",
+      "A2 primary source/physical registration",
+      "B1 primary source/physical registration",
+      "B1 primary source/physical registration",
+      "B2 primary source/physical registration",
+      "B2 primary source/physical registration",
+      "C1 primary source/physical registration",
+      "C1 primary source/physical registration",
+      "C2 primary source/physical registration",
+      "C2 primary source/physical registration"
+    ],
+    "inputSha256": "39f10ff14f0f2b1bccf82affd76116dc4f5befb8c0b13bd823173e1249eb3968",
+    "reportSha256": "8a5aadf5548ec1e8afca03c401b4365e9a49f73ccf7f011a45f9fd5b32cf249b",
+    "plottedSymmetryAloneNotBallIdentity": true
+  },
+  {
+    "case": "ball-name-duplicate",
+    "rejected": true,
+    "errors": [
+      "A2 function",
+      "A2 source net",
+      "A2 ordinal",
+      "A2 primary source/physical registration",
+      "A2 primary source/physical registration",
+      "Unexpected/duplicate ball",
+      "Incomplete6-ball ownership"
+    ],
+    "inputSha256": "76fc961a4d5e60950dfa3cac802fe5a8ef6f560cfad70746d122ae0b0ed5185a",
+    "reportSha256": "408c1609bcbbdcf733e96f5797533ecf447212b6ea6a00e4eac81ae604dfc906",
+    "plottedSymmetryAloneNotBallIdentity": false
+  },
+  {
+    "case": "ON-grounded",
+    "rejected": true,
+    "errors": [
+      "A1 source net"
+    ],
+    "inputSha256": "8ca33fe610d5b23c9d4496e1c001622917c342d688ab1cfd571df9206895b5b8",
+    "reportSha256": "c84beef8f46204164face043fd5a350b658f313a63b57e90bc0d65edf44032f1",
+    "plottedSymmetryAloneNotBallIdentity": false
+  },
+  {
+    "case": "missing-Cu",
+    "rejected": true,
+    "errors": [
+      "Exact low-current part/26-row ownership",
+      "Incomplete6-ball ownership",
+      "F_Cu.gbr object count",
+      "F_Cu.gbr incomplete grid",
+      "F_Mask.gbr object count",
+      "F_Mask.gbr incomplete grid"
+    ],
+    "inputSha256": "16e10f11676ca18c459dbde03a07881759af4540a47ebadee32a5b7a4b9314c1",
+    "reportSha256": "2f1601e81f42e54b53b99ee8df2b2eb47e3663fcb19f839f83eb6a2974a2636b",
+    "plottedSymmetryAloneNotBallIdentity": false
+  }
+]
