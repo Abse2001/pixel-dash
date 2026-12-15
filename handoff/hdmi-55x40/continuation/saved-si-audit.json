@@ -1,0 +1,163 @@
+{
+  "scope": "Sealed baseline evidence audit; no solver rerun or current-board qualification",
+  "baseline": "8f68e73f381c631ee3cd705da96f59867f87c9e4",
+  "archives": {
+    "native-terminal-captures.tar.gz": {
+      "bytes": 77141,
+      "sha256": "077b4a05d569d64cedf180cde9536212ccab25dabdcaa0eac00e7c66194e69da"
+    },
+    "tx1-capture-tools.tar.gz": {
+      "bytes": 7363,
+      "sha256": "9782a7bfde20e85f6186275591555336e1a012b21a44326fc5c15d4c85539598"
+    },
+    "tx1-controlled-raw.tar.gz": {
+      "bytes": 10906,
+      "sha256": "673563173f3aa2e18c2c914fe44fc1f0e93e71dd14e26760389bb0fc9ddea375"
+    },
+    "tx2-controlled-raw.tar.gz": {
+      "bytes": 458765,
+      "sha256": "b88422bb3088bb43ee9ba148e59a3a31a5b6a0b958404c80e7ec7c52d05f6309"
+    },
+    "tx2-controlled-run-setup.tar.gz": {
+      "bytes": 2566,
+      "sha256": "7e3e1be6aae408499e54a7538e9496bc19f4d13ec0eeda70893bf9cacb06a866"
+    },
+    "tx2-replay-provenance.tar.gz": {
+      "bytes": 27812,
+      "sha256": "82c9413194459d1e0f680f7edf7b22da85cd2ec0a4fceefcdf24e1e433e15d03"
+    },
+    "tx2-separate-pilot-evidence.tar.gz": {
+      "bytes": 197825,
+      "sha256": "73e6a13163cf22f11fd806bfd746201087d1312f144a936ce328406a7f8637d6"
+    },
+    "tx2-separate-reference.tar.gz": {
+      "bytes": 4360,
+      "sha256": "7f95f074abbbea82b77de189d4fa0e17cf46de945d12a8bafca63ac1a4110848"
+    }
+  },
+  "nativeManifestFilesVerified": 50,
+  "pilotRawFilesVerified": 12,
+  "pilotNative": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "pilotDeck": "95445546e28db6b3700d3d46ee48546041bba3d43641839528718921d206985d",
+  "pilotPlannedHorizonNs": 0.33716723039999996,
+  "pilotCapReached": true,
+  "pilotLastLoggedStep": 14256,
+  "pilotLastLoggedResidualDb": -44.76,
+  "pilotResidualTargetDb": -50,
+  "pilotResidualPassed": false,
+  "pilotTraces": {
+    "et": {
+      "samples": 14256,
+      "startSeconds": 0.0,
+      "endSeconds": 3.37143e-10,
+      "peakAbs": 0.606531,
+      "endToPeakAbs": 0.0
+    },
+    "ht": {
+      "samples": 14256,
+      "startSeconds": 1.18254e-14,
+      "endSeconds": 3.37155e-10,
+      "peakAbs": 0.606531,
+      "endToPeakAbs": 0.0
+    },
+    "port_ut_1": {
+      "samples": 28,
+      "startSeconds": 0.0,
+      "endSeconds": 3.37166932809e-10,
+      "peakAbs": 1.10015400878e-06,
+      "endToPeakAbs": 0.86852872727847
+    },
+    "port_it_1": {
+      "samples": 28,
+      "startSeconds": 1.18254395626e-14,
+      "endSeconds": 3.37178758248e-10,
+      "peakAbs": 1.09893063538e-08,
+      "endToPeakAbs": 0.8762245653967364
+    },
+    "port_ut_2": {
+      "samples": 28,
+      "startSeconds": 0.0,
+      "endSeconds": 3.37166932809e-10,
+      "peakAbs": 1.27626844915e-06,
+      "endToPeakAbs": 0.020687735186891577
+    },
+    "port_it_2": {
+      "samples": 28,
+      "startSeconds": 1.18254395626e-14,
+      "endSeconds": 3.37178758248e-10,
+      "peakAbs": 1.30444721691e-08,
+      "endToPeakAbs": 0.01931106618408922
+    },
+    "source_gap_voltage": {
+      "samples": 28,
+      "startSeconds": 0.0,
+      "endSeconds": 3.37166932809e-10,
+      "peakAbs": 0.0135141825303,
+      "endToPeakAbs": 2.6922510206906557e-06
+    },
+    "source_H_low_1": {
+      "samples": 28,
+      "startSeconds": 1.18254395626e-14,
+      "endSeconds": 3.37178758248e-10,
+      "peakAbs": 5.72750451511e-08,
+      "endToPeakAbs": 5.8092242974270246e-05
+    },
+    "source_H_low_2": {
+      "samples": 28,
+      "startSeconds": 1.18254395626e-14,
+      "endSeconds": 3.37178758248e-10,
+      "peakAbs": 6.58235563833e-08,
+      "endToPeakAbs": 3.834593820686324e-05
+    },
+    "source_H_high_1": {
+      "samples": 28,
+      "startSeconds": 1.18254395626e-14,
+      "endSeconds": 3.37178758248e-10,
+      "peakAbs": 2.12694288848e-07,
+      "endToPeakAbs": 7.482505914850121e-06
+    },
+    "source_H_high_2": {
+      "samples": 28,
+      "startSeconds": 1.18254395626e-14,
+      "endSeconds": 3.37178758248e-10,
+      "peakAbs": 1.29288395101e-07,
+      "endToPeakAbs": 3.493300665896399e-05
+    }
+  },
+  "controlledReceipts": {
+    "tx1": {
+      "gracefulDiskAbort": true,
+      "native": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+      "lane": "tx1",
+      "airPaddingControl": false,
+      "separateSource": false,
+      "extendedCapture": false,
+      "deckSha256": "53371f9d13d04135f28d66a830811f62625ed043849a2d396906bc46c95b3c5e",
+      "steps": 30408,
+      "dtSeconds": 2.29849e-14,
+      "terminalSha256": {
+        "port_ut_1": "546956f999ad19d9f5881507bba89ed69f74101a3da0d2ade36bc2e1f0b94a7b",
+        "port_it_1": "2b3a349a565ff4dff1139f6a7d8023861a9d931724597be4fe796281a49c1ce5",
+        "port_ut_2": "dbd65a1b1cb469cf07c4d4c860bc43ca70917f4d4722b9e50caaa1eb83af5e6e",
+        "port_it_2": "147bae4aeb9e33bbad37f2dbf5e5c4ae994b6aeb0f89b7cf52fa2d0eb9a80a13"
+      },
+      "lastReportedEnergyDb": -8.47,
+      "scope": "Bounded passive channel diagnostic. Requires current normalization, power and convergence checks."
+    },
+    "tx2": {
+      "lane": "tx2",
+      "separateSource": false,
+      "native": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+      "deckSha256": "f4f6f464c14089a246ad051f05382180ea5d724d2e14ae3dfaee5a66f2bc5343",
+      "dtSeconds": 2.36509e-14,
+      "terminalSha256": {
+        "et": "2e3d52b98edc641289700f358bb87d02e4839a2c57179edfa0bf32f2d01ddd1b",
+        "ht": "54e43a774ffe0059e6bb9a19a2572fba04461e9c3daf3773708009322e9113da",
+        "port_ut_1": "fe9a52918c2b57370ac0e6194d8f5284332bf32497bd0553e9ac251bace6c8ef",
+        "port_it_1": "4ae2861e3de7b236be52f4f8a241d65bfa7092328d59197fe3b9fe2a8fa2c9b8",
+        "port_ut_2": "4c671d71c0504dbc5d3cc444980d49bf1ddddb13946956931ff4c72bb78da15b",
+        "port_it_2": "85b4b515be4ee32c94f34df43d545d35c6798cf174fa5676d60581c2bc2b3947"
+      }
+    }
+  }
+}
