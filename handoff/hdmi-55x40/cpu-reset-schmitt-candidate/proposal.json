@@ -1,0 +1,215 @@
+{
+  "scope": "Explicit CPU_COLD Schmitt/pushpull proposal; not a RUN_PG wired-output substitution.",
+  "nativeSha256": "0a5db20fdaf9821f4acc230e22bb55caf72caba06767f4dcafec19f9b2293a1d",
+  "scriptSha256": "1f0dd61e34baa15b7654ad6035586ebb2fd18fc077c484727bf7da2fcf5a84c9",
+  "before": {
+    "type": "source_component",
+    "source_component_id": "source_component_198",
+    "ftype": "simple_chip",
+    "name": "U_CPU_COLD",
+    "manufacturer_part_number": "SN74LVC1G07DBVR",
+    "supplier_part_numbers": {
+      "jlcpcb": [
+        "C7829"
+      ]
+    },
+    "source_group_id": "source_group_0"
+  },
+  "beforeSourceSha256": "dec9e9389e0a8b02fca89fa5fa0169988846df85d79f40e8d5dfc691028e0793",
+  "proposedAfter": {
+    "type": "source_component",
+    "source_component_id": "source_component_198",
+    "ftype": "simple_chip",
+    "name": "U_CPU_COLD",
+    "manufacturer_part_number": "SN74LVC1G17DBVR",
+    "source_group_id": "source_group_0"
+  },
+  "afterSourceSha256": "4904100a7697a6e3f651c5ff694ac7763f0c42262250cc985e2caaacc6a947a1",
+  "oldSupplierMappingRemoved": true,
+  "unchangedSourcePortsSha256": "48ade4bcdcc517d93879a02d00fbcecfbe4224d4eacf5eaf2ab584c60af83c3f",
+  "unchangedPhysicalRowsSha256": "44f41bc361a3cf6636652dee72bc53bc3ebeac04cd3e5bcd3d3e44c6136322a8",
+  "physicalRows": 17,
+  "sourcePorts": 5,
+  "actualCpuPorzEndpoints": [
+    {
+      "ref": "U1",
+      "port": "source_port_253",
+      "pin": 254,
+      "sha256": "2509be665845f70b7daabc6f0502f0a7b70d5c8c7b6b326809ac8544ad3c8bf0"
+    },
+    {
+      "ref": "U_CPU_COLD",
+      "port": "source_port_1102",
+      "pin": 4,
+      "sha256": "08e40ff0aa770cc5d6fd67a0b7fa4ee0ddcb9ecaddb4818b2e1b9aa0458c2ce5"
+    },
+    {
+      "ref": "R_CPU_PORZ",
+      "port": "source_port_1106",
+      "pin": 1,
+      "sha256": "9a1ae51bc5df91be9f49811af1aacca91840e164140bd7e66b66855b64ae083b"
+    },
+    {
+      "ref": "TP_CPU_PORZ",
+      "port": "source_port_1119",
+      "pin": 1,
+      "sha256": "73519c7b1efd06330d11f6244e8c9b123957a11efdebe2686ebd109d2403895c"
+    }
+  ],
+  "soleIcOutputDriver": true,
+  "outputNotWiredTogetherOnRunPg": true,
+  "physicalPadReview": {
+    "count": 5,
+    "dimensionsMm": [
+      1.1,
+      0.6
+    ],
+    "splitPitchMm": 0.95,
+    "rowDistanceMm": 2.6002,
+    "manufacturerExampleRowDistanceMm": 2.6,
+    "manufacturerExampleCornerRadiusMm": 0.05,
+    "nativeCornerRadiusMm": 0,
+    "scope": "Existing geometry unchanged;0.2umrowseparationdifference; squarecorners vs exampleR.05TYP. Factorymask/paste/pin1/CPL review remains required."
+  },
+  "partFacts": {
+    "exactMpn": "SN74LVC1G17DBVR",
+    "primaryPdfUrl": "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf",
+    "primaryPdfSha256": "008258178704e94bd61b81ca2bf082cc16c0ba765e1afaab6a1019812e1b27b9",
+    "revision": "SCES351Y Oct2025",
+    "pagesVisuallyReviewed": [
+      3,
+      5,
+      6,
+      10,
+      15,
+      40
+    ],
+    "function": "Y=A, trueSchmitt input, pushpull output",
+    "package": "DBV0005A4214839/K08/2024",
+    "pins": {
+      "1": "NC",
+      "2": "A",
+      "3": "GND",
+      "4": "Y",
+      "5": "VCC"
+    },
+    "operatingVccV": [
+      1.65,
+      5.5
+    ],
+    "operatingTaC": [
+      -40,
+      125
+    ],
+    "bareBodyCanonicalMaxMm": [
+      1.75,
+      3.05
+    ],
+    "perSidePlanFlashMaxMm": 0.25,
+    "conservativeBodyCanonicalMaxMm": [
+      2.25,
+      3.55
+    ],
+    "heightMaxMm": 1.45,
+    "bodyAxis": {
+      "pins": [
+        1,
+        3
+      ],
+      "canonicalDirection": [
+        0,
+        1
+      ],
+      "distanceMm": 1.9,
+      "signScope": "Unsigned bodyaxis only; no CPL/pin1assemblyapproval"
+    },
+    "threeVoltFullTempFixture": {
+      "vtPlusMaxV": 1.92,
+      "vtMinusMinV": 0.89,
+      "hysteresisMinV": 0.51,
+      "vohMinV": 2.4,
+      "vohCurrentA": -0.016,
+      "volMaxV": 0.4,
+      "volCurrentA": 0.016
+    },
+    "inputLeakageFixture": {
+      "vccV": [
+        0,
+        5.5
+      ],
+      "viV": [
+        0,
+        5.5
+      ],
+      "maximumMagnitudeA": 5e-06
+    },
+    "poweroffFixture": {
+      "vccV": 0,
+      "viOrVoV": 5.5,
+      "maximumMagnitudeA": 1e-05
+    },
+    "inputCapacitancePf": 4.5,
+    "inputCapacitanceClassification": "25C TYPICAL ONLY; no Cmax invention"
+  },
+  "cpuFacts": {
+    "primaryUrl": "https://www.ti.com/lit/ds/symlink/am3354.pdf",
+    "primaryPdfSha256": "ec145b6b19a7ff35118bb0ec06b5ae9c51aa97ccdf4da935f2176d9168af0205",
+    "revision": "SPRS717L Mar2020",
+    "pagesVisuallyReviewed": [
+      41,
+      46,
+      89
+    ],
+    "ball": "B15ZCZ",
+    "pinRole": "PWRONRSTn INPUT only, VDDSHV6domain",
+    "vihMinV": 1.35,
+    "vilMaxV": 0.5,
+    "inputLeakageAt3p3vMaxA": 2e-06,
+    "actualHv6PowerBalls": [
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "F14",
+      "G14",
+      "N5",
+      "P5",
+      "P6"
+    ],
+    "actualHv6Net": "GPIO_IO",
+    "primaryProfile": "Fitted3.3VGPIO link only; old1.8Vvariant separate"
+  },
+  "oldInputEdgeIllustration": {
+    "oldPart": "SN74LVC1G07DBVR",
+    "primaryPdfSha256": "771bc49a138ebfe0adbb87aeffbfab1112cb74a742da38323331dd085cdbc4b1",
+    "primaryPageVisuallyReviewed": 5,
+    "tenNsPerVoltLimitVccRangeV": [
+      3,
+      3.6
+    ],
+    "pullupWorstOhm": 10100,
+    "engineeringPullupLowV": 3.087,
+    "atViV": 2.0,
+    "conditionalCapPf": 10,
+    "rcOnlyWorstNsPerVolt": 92.91628334866604,
+    "allowedNsPerVolt": 10,
+    "maximumRcOnlyCapPf": 1.0762376237623765,
+    "scope": "Conditional worst RCcase. No minimum assistcurrent assumed from TCAEN pullup; not an actual board waveform or claimallunitsfail.10pF is TCAENpublishedmax at3.3V/VI0or3V; othercaps/trace/probe not included."
+  },
+  "threeVoltFixtureMargins": {
+    "cpuHighMarginV": 1.0499999999999998,
+    "cpuLowMarginV": 0.09999999999999998,
+    "inputLowMarginToVtMinusV": 0.5900000000000001,
+    "scope": "Specified3V datasheetfixture, not interpolated fullrail transferguarantee"
+  },
+  "adopted": false,
+  "nativeWritten": false,
+  "remaining": [
+    "Actual3.087..3.465Vrange inputthresholds/railramp/zero-supplyintervals andcold/warm/brownoutreset requirequalification; do not extrapolate discrete3Vtable into universalanalogguarantee",
+    "RUN_PGwiredODsink/leakage budget remainsseparate; thisreplacementonlydrivesCPU_PORZ",
+    "No testpoint/externaldriver maycontendwithpushpullCPU_PORZ; TPismeasurementonly",
+    "ManufacturerCPL/pin1/mask/pasteandallnative/CAMgatesstillrequired",
+    "ActualCPU/BSPboot neverclaimed"
+  ],
+  "manufacturingHold": true
+}
