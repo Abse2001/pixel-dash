@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Stage real IC footprints in a separately digest-bound native board. Unrouted engineering increment."""
 import argparse,collections,copy,gzip,hashlib,importlib.util,json,math,pathlib
+from nominal_values import nominal
 p=argparse.ArgumentParser(description=__doc__);p.add_argument('native',type=pathlib.Path);p.add_argument('output',type=pathlib.Path);a=p.parse_args();here=pathlib.Path(__file__).resolve().parent;raw=a.native.read_bytes();sha=lambda b:hashlib.sha256(b).hexdigest();assert sha(raw)=='957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8';old=json.loads(raw);r=copy.deepcopy(old);design=json.loads((here/'adv7513-isolated-vga.json').read_bytes());byref={c['ref']:c for c in design['components']}
 retire={x['source_component_id'] for x in r if x['type']=='source_component' and (x.get('name','').startswith(('U_HDMI','C_HDMI','R_HDMI','FB_HDMI','R_LCD','C_LCD')) or ('SYSBOOT' in x.get('name','') and x.get('name','').endswith('_DAMP')) or x.get('name') in ['D_HDMI_CEC_BIAS','U_GPIO_1V8','C_GPIO_LDO_IN','C_GPIO_LDO_OUT','R_GPIO_1V8'])}
 retired_names=[x['name'] for x in r if x['type']=='source_component' and x['source_component_id'] in retire]
@@ -31,10 +32,9 @@ for c in design['components']:
  q=dict(type='source_component',source_component_id=sid,name=ref,source_group_id='source_group_0',ftype='simple_chip')
  if ref.startswith('U_'):q['manufacturer_part_number']=c['value']
  elif ref.startswith('R_'):
-  import re
-  z=re.match(r'([0-9.]+)([kM]?)ohm',c['value']);assert z,c;q.update(ftype='simple_resistor',resistance=float(z[1])*{'':1,'k':1000,'M':1e6}[z[2]])
- elif ref.startswith('C_'):q.update(ftype='simple_capacitor',capacitance=10e-6 if c['value'].startswith('10uF') else 100e-9)
- elif ref.startswith('L_'):q.update(ftype='simple_inductor',inductance=10e-6)
+  q.update(ftype='simple_resistor',resistance=nominal(c['value'],'ohm'))
+ elif ref.startswith('C_'):q.update(ftype='simple_capacitor',capacitance=nominal(c['value'],'F'))
+ elif ref.startswith('L_'):q.update(ftype='simple_inductor',inductance=nominal(c['value'],'H'))
  r.append(q)
  for pin,net in c['pins'].items():
   key=netkeys.setdefault(net,'adv_alternative_'+net);sp='source_port_adv_'+ref+'_'+pin;pids[ref,pin]=sp;r.append(dict(type='source_port',source_port_id=sp,name=pin,pin_number=int(pin) if pin.isdigit() else list(c['pins']).index(pin)+1,port_hints=[pin,'pin'+pin],source_component_id=sid,subcircuit_id=sub,subcircuit_connectivity_map_key=key));newports[net].append(sp)
