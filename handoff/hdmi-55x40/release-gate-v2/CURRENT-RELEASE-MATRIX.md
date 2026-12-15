@@ -1,6 +1,12 @@
 # Current release matrix
 
-**No common revision is released. Manufacturing HOLD.** Stable archived ADV failure reference remains v11; newer trials and source proposals are preserved separately. Scoped passes cannot be combined across hashes.
+**No common revision is released. Manufacturing HOLD.** Latest reviewed engineering native is PRIMARY69 `faaeaf3e`: 241 metal nets, 110 disconnected nets, 222 short contacts; actual r5 export stops at 147 source failures / 49 unplaced sources and produces no artwork. Its r5 body screen has 277 known components, one unsupported custom wire, nine conflicts and zero axis failures. Standalone analytic DFM has 1,384 findings and scoped drill screen has nine. These downstream standalone results are not production-export passes.
+
+Current exact native and direct62→69 functional/tap checks are indexed in `../primary69-independent-review/` and `release-matrix.json`. The ADV46 source/placement contracts are unadopted proposals bound to62; they do not change69. A final same-revision simulation/spec matrix and physical qualification remain open. Scoped passes cannot be combined across hashes.
+
+## Archived revision history
+
+The table below preserves earlier revisions and their gate versions. Older “current” references describe their dated checkpoint, not the active r5 result above.
 
 | Revision or evidence | Actual result | Remaining hold |
 | --- | --- | --- |
