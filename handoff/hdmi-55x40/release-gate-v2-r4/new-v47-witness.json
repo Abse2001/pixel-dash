@@ -1,0 +1,36 @@
+{
+  "findings": [
+    {
+      "parts": [
+        "U_CPU_COLD",
+        "C_CPU_COLD"
+      ],
+      "side": "top",
+      "gapMm": 0.05000000000000071,
+      "overlapMm2": 0.0,
+      "envelopes": [
+        {
+          "bodyMaxMm": [
+            2.25,
+            3.55
+          ],
+          "bodyView": "Exact TI DBV molded body plus allowed0.25mm flash per side; lead span separate",
+          "sourceComponentSha256": "4904100a7697a6e3f651c5ff694ac7763f0c42262250cc985e2caaacc6a947a1",
+          "binding": "exact reviewed MPN"
+        },
+        {
+          "bodyMaxMm": [
+            1.05,
+            0.55
+          ],
+          "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+          "sourceComponentSha256": "04da5ee406011eebd3f1a32f85338dd57c347800ac08e5b52acde5413281a0ec",
+          "binding": "exact reviewed MPN"
+        }
+      ]
+    }
+  ],
+  "reason": "New exact G17 body now known; prior unknown suppressed this pair screen",
+  "nativeSha256": "159e3e53524a98406107c306c79804f008a31b5db4138a5ced94250ebb0528d7",
+  "electricalOrPhysicalPass": false
+}

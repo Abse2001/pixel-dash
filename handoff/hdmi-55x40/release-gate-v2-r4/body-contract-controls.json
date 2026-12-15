@@ -1,0 +1,82 @@
+{
+  "nativeSha256": "159e3e53524a98406107c306c79804f008a31b5db4138a5ced94250ebb0528d7",
+  "checkerSha256": "c5ccba604d81f0132a8ef9f626e3e19d38c6c3298cdd1aa1672b474faf0380fb",
+  "catalogueSha256": "c90f7895888733e97e076aa9c98cfbc228e3d8abea55cf9cbb354b810fe46640",
+  "cases": [
+    {
+      "case": "actual-R_ADV_REXT",
+      "actualCheckerExitCode": 0,
+      "expectedResultVerified": true,
+      "reportSha256": "23d61a2347cee03da2affa0b10b6d824b7cc9a9a76e3c5948ffe5b35bcae9604"
+    },
+    {
+      "case": "wrong-axis-R_ADV_REXT",
+      "actualCheckerExitCode": 1,
+      "expectedResultVerified": true,
+      "reportSha256": "d806eb201b7ce2478f692705119a06f979c058dd3353a3759b83190aa099fd1b"
+    },
+    {
+      "case": "duplicate-pin-R_ADV_REXT",
+      "actualCheckerExitCode": 1,
+      "expectedResultVerified": true,
+      "reportSha256": "b4c578217f8a1f70d2b849aa8b2f94795b20f4328e301f5ae8cad4a73162593a"
+    },
+    {
+      "case": "actual-C_LS_CT",
+      "actualCheckerExitCode": 0,
+      "expectedResultVerified": true,
+      "reportSha256": "4ab98370612bc22375c392d516461db85f4d3dcb52797da8b7d559863611dc69"
+    },
+    {
+      "case": "wrong-axis-C_LS_CT",
+      "actualCheckerExitCode": 1,
+      "expectedResultVerified": true,
+      "reportSha256": "6c766c543e521fb0b9f08086f87037631bd814741a4f515b143e2dfa6f6e7bb6"
+    },
+    {
+      "case": "duplicate-pin-C_LS_CT",
+      "actualCheckerExitCode": 1,
+      "expectedResultVerified": true,
+      "reportSha256": "d28f77b6253a899e332f8c150d8c2d050d437c8a3b97fb85461d91f5e915f141"
+    },
+    {
+      "case": "actual-U_CPU_COLD",
+      "actualCheckerExitCode": 0,
+      "expectedResultVerified": true,
+      "reportSha256": "02d40d1dc56d190e6e2aee1608198e95a0c6c0cfeb963d42eb1ba0bce8e845c4"
+    },
+    {
+      "case": "wrong-axis-U_CPU_COLD",
+      "actualCheckerExitCode": 1,
+      "expectedResultVerified": true,
+      "reportSha256": "b2120e80bdd86bd93ae14d3462a68eea6fd8d68a732642849e99d988731ba9b9"
+    },
+    {
+      "case": "duplicate-pin-U_CPU_COLD",
+      "actualCheckerExitCode": 1,
+      "expectedResultVerified": true,
+      "reportSha256": "80b07bc3a571a61917368fc37e878c6a1fc5f706fe96f7164504149e1f2be5b8"
+    },
+    {
+      "case": "unsupported-order-C_LS_CT",
+      "actualCheckerExitCode": 1,
+      "expectedResultVerified": true,
+      "reportSha256": "0d3cec716709194d39871d91506377e0e1d71a7da450cd36895feaaded92998d"
+    },
+    {
+      "case": "unsupported-order-R_ADV_REXT",
+      "actualCheckerExitCode": 1,
+      "expectedResultVerified": true,
+      "reportSha256": "480b98099d0e3f6628558a80e8d6a781ca5590a6b23b378964a2bd6880ce3505"
+    },
+    {
+      "case": "unsupported-order-U_CPU_COLD",
+      "actualCheckerExitCode": 1,
+      "expectedResultVerified": true,
+      "reportSha256": "30c3552a4a49087adc0f16a37027ab72ba8daf26db9ff1c3bcbb10a7eb8b334e"
+    }
+  ],
+  "allExpectedResultsVerified": true,
+  "scope": "Exact body/source-axis units only; not functional, CPL, electrical or global native pass",
+  "manufacturingApproval": false
+}
