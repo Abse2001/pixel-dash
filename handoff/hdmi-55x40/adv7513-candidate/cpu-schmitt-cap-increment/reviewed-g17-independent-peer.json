@@ -1,0 +1,48 @@
+{
+  "kind": "PEER_REVIEW_SOURCE_ONLY_CPU_COLD_G17_PROPOSAL",
+  "proposalSha256": "7c9e47345ff1645860c9b6db2ac60cdc000e0152c00453d89c9fa94a6b76b3b1",
+  "proposalNativeSha256": "0a5db20fdaf9821f4acc230e22bb55caf72caba06767f4dcafec19f9b2293a1d",
+  "reviewedExactSubstitution": {
+    "before": "SN74LVC1G07DBVR",
+    "after": "SN74LVC1G17DBVR"
+  },
+  "actualSourcePinNetsIndependentlyChecked": true,
+  "sourceEndpointClosure": [
+    [
+      "U1",
+      "B15"
+    ],
+    [
+      "U_CPU_COLD",
+      "pin4"
+    ],
+    [
+      "R_CPU_PORZ",
+      "pin1"
+    ],
+    [
+      "TP_CPU_PORZ",
+      "pin1"
+    ]
+  ],
+  "boardInternalSecondOutputDriverFound": false,
+  "noninvertingLogicPreserved": true,
+  "openDrainBehaviorNotRequiredByTheseBoardEndpoints": true,
+  "runPgWiredOutputsUntouched": true,
+  "bodyFunctionPinmapAndThreeVoltFixtureMarginsConsistent": true,
+  "cpuHighMarginAtStatedFixtureV": 1.0499999999999998,
+  "cpuLowMarginAtStatedFixtureV": 0.09999999999999998,
+  "fullActualRailContinuousThresholdTransferNotEstablishedByDiscreteFixture": true,
+  "vccZeroIoffRowNotUniversalRampGuarantee": true,
+  "gpioSupplyAndCpuHv6BothBoundToGpioIo": true,
+  "keepExistingPullupAndCheckItsActualToleranceLeakAndDynamicLoad": true,
+  "testpointMustBeObservationOnlyWhilePowered": true,
+  "noExternalForceLowAgainstPushpullOutputPermitted": true,
+  "productionResetMustUseRunPgOrPmicControlRatherThanForcingCpuPorzTestpoint": true,
+  "sourceOnlyProposalPeerAck": true,
+  "actualAdoptionAuthorizedByThisReview": false,
+  "clockResetStartupShutdownBrownoutAndBootCapturesStillRequired": true,
+  "factoryPin1CplMaskPasteAndSourceGradeGatesRemain": true,
+  "hardwareBooted": false,
+  "manufacturingApproval": false
+}

@@ -1,0 +1,142 @@
+{
+  "inputSha256": "9f4cbaf9c92c8c3ee85f7e16fa26d9869d01c21a3f542b0f31513f80625af1a7",
+  "candidateSha256": "159e3e53524a98406107c306c79804f008a31b5db4138a5ced94250ebb0528d7",
+  "proposalSha256": "0a873b52ad61204247c8c251bf9db042e9a9c10bef6781b14a84d7ca427e2c27",
+  "producerSha256": "241f25f052dbeb3bb75eb6a0805c0ab3afad94ff4e936fbfe3f8acd9a67cb47f",
+  "beforeSource": {
+    "type": "source_component",
+    "source_component_id": "source_component_198",
+    "ftype": "simple_chip",
+    "name": "U_CPU_COLD",
+    "manufacturer_part_number": "SN74LVC1G07DBVR",
+    "supplier_part_numbers": {
+      "jlcpcb": [
+        "C7829"
+      ]
+    },
+    "source_group_id": "source_group_0"
+  },
+  "afterSource": {
+    "type": "source_component",
+    "source_component_id": "source_component_198",
+    "ftype": "simple_chip",
+    "name": "U_CPU_COLD",
+    "manufacturer_part_number": "SN74LVC1G17DBVR",
+    "source_group_id": "source_group_0"
+  },
+  "unchanged5PortsSha256": "48ade4bcdcc517d93879a02d00fbcecfbe4224d4eacf5eaf2ab584c60af83c3f",
+  "unchanged17PhysicalRowsSha256": "44f41bc361a3cf6636652dee72bc53bc3ebeac04cd3e5bcd3d3e44c6136322a8",
+  "cpuPorzFourEndpoints": [
+    {
+      "ref": "U1",
+      "port": "source_port_253",
+      "pin": 254,
+      "sha256": "2509be665845f70b7daabc6f0502f0a7b70d5c8c7b6b326809ac8544ad3c8bf0"
+    },
+    {
+      "ref": "U_CPU_COLD",
+      "port": "source_port_1102",
+      "pin": 4,
+      "sha256": "08e40ff0aa770cc5d6fd67a0b7fa4ee0ddcb9ecaddb4818b2e1b9aa0458c2ce5"
+    },
+    {
+      "ref": "R_CPU_PORZ",
+      "port": "source_port_1106",
+      "pin": 1,
+      "sha256": "9a1ae51bc5df91be9f49811af1aacca91840e164140bd7e66b66855b64ae083b"
+    },
+    {
+      "ref": "TP_CPU_PORZ",
+      "port": "source_port_1119",
+      "pin": 1,
+      "sha256": "73519c7b1efd06330d11f6244e8c9b123957a11efdebe2686ebd109d2403895c"
+    }
+  ],
+  "soleOutputDriverCpuPorz": true,
+  "runPgWiredDriverUnchanged": true,
+  "allOtherRecordsUnchanged": true,
+  "partFacts": {
+    "exactMpn": "SN74LVC1G17DBVR",
+    "primaryPdfUrl": "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf",
+    "primaryPdfSha256": "008258178704e94bd61b81ca2bf082cc16c0ba765e1afaab6a1019812e1b27b9",
+    "revision": "SCES351Y Oct2025",
+    "pagesVisuallyReviewed": [
+      3,
+      5,
+      6,
+      10,
+      15,
+      40
+    ],
+    "function": "Y=A, trueSchmitt input, pushpull output",
+    "package": "DBV0005A4214839/K08/2024",
+    "pins": {
+      "1": "NC",
+      "2": "A",
+      "3": "GND",
+      "4": "Y",
+      "5": "VCC"
+    },
+    "operatingVccV": [
+      1.65,
+      5.5
+    ],
+    "operatingTaC": [
+      -40,
+      125
+    ],
+    "bareBodyCanonicalMaxMm": [
+      1.75,
+      3.05
+    ],
+    "perSidePlanFlashMaxMm": 0.25,
+    "conservativeBodyCanonicalMaxMm": [
+      2.25,
+      3.55
+    ],
+    "heightMaxMm": 1.45,
+    "bodyAxis": {
+      "pins": [
+        1,
+        3
+      ],
+      "canonicalDirection": [
+        0,
+        1
+      ],
+      "distanceMm": 1.9,
+      "signScope": "Unsigned bodyaxis only; no CPL/pin1assemblyapproval"
+    },
+    "threeVoltFullTempFixture": {
+      "vtPlusMaxV": 1.92,
+      "vtMinusMinV": 0.89,
+      "hysteresisMinV": 0.51,
+      "vohMinV": 2.4,
+      "vohCurrentA": -0.016,
+      "volMaxV": 0.4,
+      "volCurrentA": 0.016
+    },
+    "inputLeakageFixture": {
+      "vccV": [
+        0,
+        5.5
+      ],
+      "viV": [
+        0,
+        5.5
+      ],
+      "maximumMagnitudeA": 5e-06
+    },
+    "poweroffFixture": {
+      "vccV": 0,
+      "viOrVoV": 5.5,
+      "maximumMagnitudeA": 1e-05
+    },
+    "inputCapacitancePf": 4.5,
+    "inputCapacitanceClassification": "25C TYPICAL ONLY; no Cmax invention"
+  },
+  "scope": "Held new source PN Schmitt/pushpull on sole CPU_PORZ driver only; not a physical or boot claim",
+  "requiresR4BodyCatalogBinding": true,
+  "fullNativeElectricalPassed": false,
+  "manufacturingHold": true
+}
