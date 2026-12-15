@@ -1,0 +1,160 @@
+{
+  "scope": "Archived native short pilot signed terminal and settling diagnostics; no calibrated incident wave, S parameters, accepted source power, or current-board qualification",
+  "native": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "deckSha256": "95445546e28db6b3700d3d46ee48546041bba3d43641839528718921d206985d",
+  "pilotArchiveSha256": "8e50d080138d003c74088c3f15b8bfac775a03ff7481fa89347efb573bfdb6ad",
+  "method": "Linear interpolation only within native common support; trapezoid quadrature; 100 ohm resistor comparison; no extrapolation",
+  "ports": {
+    "1": {
+      "nativeMagneticTimeOffsetSeconds": 1.1825439600000895e-14,
+      "passiveConvention": "-native H current; diagnostic sign inferred from passive resistor consistency",
+      "alignedPassiveCurrentRelativeRmsError": 0.011888199822784017,
+      "unalignedSamplePairedRelativeRmsError": 0.012382327308920863,
+      "voltagePeakTimeSeconds": 2.87216276096e-10,
+      "capturedVoltagePeakAbs": 1.10015400878e-06,
+      "endVoltageOverCapturedPeak": 0.86852872727847,
+      "last20PctDissipationFraction": 0.8071328740349559,
+      "windows": {
+        "full": {
+          "timeSeconds": [
+            1.18254395626e-14,
+            3.37166932809e-10
+          ],
+          "resistorDissipationProxyJ": 5.439827378562658e-25,
+          "passiveSignedTerminalWorkJ": 5.450710063438022e-25,
+          "relativeWorkDifference": 0.0020005570247045457
+        },
+        "last20pct": {
+          "timeSeconds": [
+            2.6973591133511254e-10,
+            3.37166932809e-10
+          ],
+          "resistorDissipationProxyJ": 4.390663506313318e-25,
+          "passiveSignedTerminalWorkJ": 4.390932984572778e-25,
+          "relativeWorkDifference": 6.137529306734693e-05
+        }
+      },
+      "voltageWindowSensitivity": [
+        {
+          "frequencyHz": 742500000.0,
+          "fullVoltageIntegralMagnitudeVs": 4.648754589889392e-17,
+          "prefix80RelativeComplexDifference": 0.5894370590908333,
+          "prefix90RelativeComplexDifference": 0.12425636928638363
+        },
+        {
+          "frequencyHz": 1485000000.0,
+          "fullVoltageIntegralMagnitudeVs": 4.6965253695425635e-17,
+          "prefix80RelativeComplexDifference": 0.5990606899541051,
+          "prefix90RelativeComplexDifference": 0.12776917699683274
+        },
+        {
+          "frequencyHz": 2970000000.0,
+          "fullVoltageIntegralMagnitudeVs": 4.8307825740519256e-17,
+          "prefix80RelativeComplexDifference": 0.6347847913363286,
+          "prefix90RelativeComplexDifference": 0.14076943781255896
+        },
+        {
+          "frequencyHz": 4000000000.0,
+          "fullVoltageIntegralMagnitudeVs": 4.89574233769127e-17,
+          "prefix80RelativeComplexDifference": 0.6705799970000023,
+          "prefix90RelativeComplexDifference": 0.15389062888679808
+        },
+        {
+          "frequencyHz": 5000000000.0,
+          "fullVoltageIntegralMagnitudeVs": 4.892478800939049e-17,
+          "prefix80RelativeComplexDifference": 0.7134311925574035,
+          "prefix90RelativeComplexDifference": 0.16992767094187278
+        },
+        {
+          "frequencyHz": 10000000000.0,
+          "fullVoltageIntegralMagnitudeVs": 3.5935549246221556e-17,
+          "prefix80RelativeComplexDifference": 1.0704041715931993,
+          "prefix90RelativeComplexDifference": 0.3306022975400151
+        }
+      ]
+    },
+    "2": {
+      "nativeMagneticTimeOffsetSeconds": 1.1825439600000895e-14,
+      "passiveConvention": "-native H current; diagnostic sign inferred from passive resistor consistency",
+      "alignedPassiveCurrentRelativeRmsError": 0.026242717677824205,
+      "unalignedSamplePairedRelativeRmsError": 0.02653906071836066,
+      "voltagePeakTimeSeconds": 1.24876641781e-10,
+      "capturedVoltagePeakAbs": 1.27626844915e-06,
+      "endVoltageOverCapturedPeak": 0.020687735186891577,
+      "last20PctDissipationFraction": 0.0013657606728166177,
+      "windows": {
+        "full": {
+          "timeSeconds": [
+            1.18254395626e-14,
+            3.37166932809e-10
+          ],
+          "resistorDissipationProxyJ": 1.1459511705206871e-24,
+          "passiveSignedTerminalWorkJ": 1.1732364246371503e-24,
+          "relativeWorkDifference": 0.023810136782761487
+        },
+        "last20pct": {
+          "timeSeconds": [
+            2.6973591133511254e-10,
+            3.37166932809e-10
+          ],
+          "resistorDissipationProxyJ": 1.5650950416653242e-27,
+          "passiveSignedTerminalWorkJ": 1.5617052078451616e-27,
+          "relativeWorkDifference": -0.0021658964662974642
+        }
+      },
+      "voltageWindowSensitivity": [
+        {
+          "frequencyHz": 742500000.0,
+          "fullVoltageIntegralMagnitudeVs": 2.5712948204819722e-17,
+          "prefix80RelativeComplexDifference": 0.1144386235713767,
+          "prefix90RelativeComplexDifference": 0.07200024880819587
+        },
+        {
+          "frequencyHz": 1485000000.0,
+          "fullVoltageIntegralMagnitudeVs": 4.824820711541484e-17,
+          "prefix80RelativeComplexDifference": 0.060136305632854034,
+          "prefix90RelativeComplexDifference": 0.038270989355513554
+        },
+        {
+          "frequencyHz": 2970000000.0,
+          "fullVoltageIntegralMagnitudeVs": 7.979560211648896e-17,
+          "prefix80RelativeComplexDifference": 0.034358318956888505,
+          "prefix90RelativeComplexDifference": 0.02289975391297878
+        },
+        {
+          "frequencyHz": 4000000000.0,
+          "fullVoltageIntegralMagnitudeVs": 8.993292744005762e-17,
+          "prefix80RelativeComplexDifference": 0.028646546983025323,
+          "prefix90RelativeComplexDifference": 0.02008913597052301
+        },
+        {
+          "frequencyHz": 5000000000.0,
+          "fullVoltageIntegralMagnitudeVs": 9.269906141396977e-17,
+          "prefix80RelativeComplexDifference": 0.025680738295775416,
+          "prefix90RelativeComplexDifference": 0.019214172289964766
+        },
+        {
+          "frequencyHz": 10000000000.0,
+          "fullVoltageIntegralMagnitudeVs": 4.703054399227267e-17,
+          "prefix80RelativeComplexDifference": 0.02614218458097387,
+          "prefix90RelativeComplexDifference": 0.033626348260819255
+        }
+      ]
+    }
+  },
+  "sourceContourConsistency": {
+    "low": {
+      "peakRatioInnerOverOuter": 0.8701299093834919,
+      "relativeRmsDifferenceToOuter": 0.12975219786264078,
+      "innerFinalOverPeak": 5.8092242974270246e-05,
+      "outerFinalOverPeak": 3.834593820686324e-05
+    },
+    "high": {
+      "peakRatioInnerOverOuter": 1.6451150830810712,
+      "relativeRmsDifferenceToOuter": 0.645257954374762,
+      "innerFinalOverPeak": 7.482505914850121e-06,
+      "outerFinalOverPeak": 3.493300665896399e-05
+    }
+  },
+  "complianceEstablished": false
+}
