@@ -40,7 +40,7 @@ Outer-pad/pour drill diagnostics, process capability and physical assembly are
 separate from the scoped drill result.
 
 No actual DDR signal copper, its 0.5 mm exclusion region, or any of the 436
-protected secondary windows is edited. Two foreign-net passive ties lie inside
+protected secondary windows is edited. Three foreign-net passive ties lie inside
 the historical broad DDR bounding box and are individually recorded for ECO
 review. **The historical rendered-freeze check is not declared passed**: it
 already reports failures on the recovered original. Independent explicit pose
