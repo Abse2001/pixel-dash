@@ -27,7 +27,7 @@ additional_dc_reserve=.002
 outputlo=lo-(rdhi+ron_requirement+route_r_requirement)*i-dynamic_reserve-additional_dc_reserve
 outputhi=hi+dynamic_reserve
 assert 3.15<pglo<pghi<outputlo<outputhi<3.45
-clo,chi=.5e-6,12e-6
+clo,chi=.5e-6,15e-6
 timeconstant_max=(rdhi+ron_requirement+route_r_requirement)*chi
 startup_to_pg=-timeconstant_max*math.log(1-pghi/(lo-(rdhi+ron_requirement+route_r_requirement)*i))
 resistor_fault=required_fault_limit**2*rdhi

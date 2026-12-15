@@ -1,0 +1,117 @@
+{
+  "scope": "Read-only held50 existing ADV3V3 endpoint/source binding; no native edit",
+  "nativeSha256": "0fa3a2baf4b42e91e3c89d20781a40e35b84653e8091c593e67bbf8781bd6609",
+  "ports": [
+    {
+      "reference": "U_HDMI_ADV",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_adv_U_HDMI_ADV_29",
+        "name": "29",
+        "pin_number": 29,
+        "port_hints": [
+          "29",
+          "pin29"
+        ],
+        "source_component_id": "source_component_adv_U_HDMI_ADV",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "adv_alternative_ADV_3V3"
+      },
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_U_HDMI_ADV",
+        "name": "U_HDMI_ADV",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_chip",
+        "manufacturer_part_number": "ADV7513BSWZ"
+      },
+      "canonicalPortSha256": "7755d108f137af713753eee6f78cbe9b7b4258d3416c89233e9b3ba6ddb7c1ea",
+      "canonicalSourceSha256": "c933c1f9f274e2cc8f7b9a93b930c290f0d225edc736dd36ac54c98dac1d04e8"
+    },
+    {
+      "reference": "L_ADV_3",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_adv_L_ADV_3_2",
+        "name": "2",
+        "pin_number": 2,
+        "port_hints": [
+          "2",
+          "pin2"
+        ],
+        "source_component_id": "source_component_adv_L_ADV_3",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "adv_alternative_ADV_3V3"
+      },
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_L_ADV_3",
+        "name": "L_ADV_3",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_inductor",
+        "inductance": 1e-05
+      },
+      "canonicalPortSha256": "e79ac27f7ecfef500c289bad573dcd71ac941c6b67061c44e7d0d99c978931ec",
+      "canonicalSourceSha256": "1e0d3f1f85439709fe4cbb7fc93127c80af1c32b52ba159c2e30b516eec79bec"
+    },
+    {
+      "reference": "C_ADV_3",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_adv_C_ADV_3_1",
+        "name": "1",
+        "pin_number": 1,
+        "port_hints": [
+          "1",
+          "pin1"
+        ],
+        "source_component_id": "source_component_adv_C_ADV_3",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "adv_alternative_ADV_3V3"
+      },
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_C_ADV_3",
+        "name": "C_ADV_3",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_capacitor",
+        "capacitance": 1e-05
+      },
+      "canonicalPortSha256": "1214873ed0eeea58dc982a16a14beeb60b68ede08de5ec46750b8bec2efa4e30",
+      "canonicalSourceSha256": "41cfe6b3f8c61ffbb9feefe4c2744293e44cd7ddc069f8c0de0d5f30a37d649a"
+    },
+    {
+      "reference": "C_ADV_PIN29",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_adv_C_ADV_PIN29_1",
+        "name": "1",
+        "pin_number": 1,
+        "port_hints": [
+          "1",
+          "pin1"
+        ],
+        "source_component_id": "source_component_adv_C_ADV_PIN29",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "adv_alternative_ADV_3V3"
+      },
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_C_ADV_PIN29",
+        "name": "C_ADV_PIN29",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_capacitor",
+        "capacitance": 1e-07
+      },
+      "canonicalPortSha256": "7de04099dee9e0e78d209f3e38fb7c4a41567a7ff99b1c14093e49e196ade502",
+      "canonicalSourceSha256": "d43f6fb3635add2eb8e7867bc5f6806ab9412d09590a6906fdf9a37b7c59eb22"
+    }
+  ],
+  "nominalOutputCapacitanceF": 1.01e-05,
+  "maximumNominalWith20percentToleranceF": 1.212e-05,
+  "selectedRcEffectiveUpperRequirementF": 1.5e-05,
+  "sourceMpnForTwoRetainedCapacitorsStillRequiresReviewedAdoption": true,
+  "newPgSensePortIsInSeparateUnadopted95Contract": true,
+  "newSourceDoesNotPreserveWrongOldInputVdd3V3": true,
+  "manufacturingHold": true
+}

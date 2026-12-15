@@ -11,6 +11,12 @@ section with an RC section to avoid its startup resonance. This is a documented
 deviation from the ADI reference filter. It does not replace the three1.8V
 quiet-star branches, connect the receiver to RAW, or claim equal RF behaviour.
 
+The actual held50 output has exactly the receiver pin29, the old inductor
+output and10µF/100nF capacitor ports. Their bound record hashes are preserved
+in `retained-endpoint-binding.json`. Its12.12µF maximum nominal+tolerance
+capacitance is covered by a15µF effective upper requirement; the.5µF lower
+requirement still needs actual bias/temperature evidence.
+
 The exact low-current switch uses19.1kΩ+100Ω series programming resistors,
 nominal19.2kΩ, and a local1µF input capacitor. ON ties to its own input; FLT is
 unused. The C/L variants start at0.5A and are excluded. The existing downstream
@@ -45,7 +51,7 @@ threshold is not promoted to a guaranteed protection limit.
 Required residual tests include the initial short-current excursion, response,
 retry duty/average dissipation and resistor pulse envelope at each corner;
 regulator collapse/backfeed and receiver power sequencing; final5mA budget;
-effective output capacitance≥.5µF, source reserve, filtered ripple/noise and
+effective output capacitance.5..15µF, source reserve, filtered ripple/noise and
 physical PG behaviour. A practical short test must demonstrate return to≤70mA
 within2ms, pulse peak≤1.2W for that interval and average resistor dissipation
 below its qualified local-temperature envelope. These are acceptance
