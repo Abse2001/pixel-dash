@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check compiled boot artifacts and on-image files; never claim a hardware boot."""
 from pathlib import Path
-import argparse,hashlib,json,struct,subprocess,tempfile,zlib
+import argparse,hashlib,json,struct,subprocess,tempfile,zlib,shutil
 p=argparse.ArgumentParser(description=__doc__);p.add_argument('--output',type=Path,required=True);a=p.parse_args()
 o=a.output.resolve();images=o/'images';board=Path(__file__).resolve().parent
 checks=[]
@@ -26,15 +26,29 @@ def dtb(path):
  return nodes
 def compat(nodes,name):return [(path,props) for path,props in nodes.items() if name.encode()+b'\0' in props.get('compatible',b'')]
 def val(props,key):return props.get(key,b'').rstrip(b'\0').decode()
+def check_patch_series(source,patches,label):
+ # Later patches can change a file introduced by an earlier patch. Reverse
+ # the complete series in an isolated minimal tree, never the build source.
+ with tempfile.TemporaryDirectory(prefix='bsp-patch-review-') as td:
+  root=Path(td)
+  for patch in patches:
+   for line in patch.read_text().splitlines():
+    if not line.startswith('+++ b/'):continue
+    rel=Path(line[6:].split('\t',1)[0]);assert not rel.is_absolute() and '..' not in rel.parts
+    original=source/rel
+    if original.is_file():
+     target=root/rel;target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(original,target)
+  for patch in reversed(patches):
+   result=subprocess.run(['patch','-R','--batch','--no-backup-if-mismatch','-p1','-i',str(patch)],cwd=root,capture_output=True)
+   need(result.returncode==0,'Compiled '+label+' source contains exact series step '+patch.name)
 try:
  kdir=next((o/'build').glob('linux-6.12.117'));udir=next((o/'build').glob('uboot-2025.01'))
  k=config(kdir/'.config');u=config(udir/'.config')
- for patch in sorted((board/'patches/uboot').glob('*.patch')):
-  result=subprocess.run(['patch','-R','--dry-run','--batch','-p1','-i',str(patch)],cwd=udir,capture_output=True)
-  need(result.returncode==0,'Compiled U-Boot source contains exact '+patch.name)
- for patch in sorted((board/'patches/linux').glob('*.patch')):
-  result=subprocess.run(['patch','-R','--dry-run','--batch','-p1','-i',str(patch)],cwd=kdir,capture_output=True)
-  need(result.returncode==0,'Compiled Linux source contains exact '+patch.name)
+ check_patch_series(udir,sorted((board/'patches/uboot').glob('*.patch')),'U-Boot')
+ check_patch_series(kdir,sorted((board/'patches/linux').glob('*.patch')),'Linux')
+ early=(udir/'board/abse/am3354_cm4/board.c').read_text()
+ need('{OFFSET(gpmc_a11), MODE(7) | RXACTIVE | PULLUP_EN}' in early and early.count('configure_module_pin_mux(video_oe_mux);')==2,'Early U-Boot request pad mux/receiver/pull-up initialized explicitly')
+ need(early.index('configure_module_pin_mux(video_oe_mux);')<early.index('configure_module_pin_mux(uart_mux);'),'Video request pad bias precedes console mux; GPIO direction not inferred')
  need((udir/'arch/arm/dts/am3354-cm4.dts').read_bytes()==(board/'board/dts/ti/omap/am3354-cm4.dts').read_bytes(),'Both firmware stages use the canonical board DTS')
  plan=json.loads((board.parents[1]/'source/pipeline/module/plan.json').read_text())
  straps={int(part['name'][9:]):part for part in plan['parts'] if part['name'].startswith('R_SYSBOOT')}
@@ -43,6 +57,18 @@ try:
  need(value==0x4017,'Physical SYSBOOT 0x4017: 24 MHz, MMC0/SPI0/UART0/USB0')
  for name in ['SOC_AM33XX','HIGHMEM','DEVTMPFS','SERIAL_8250_OMAP','I2C_OMAP','MFD_TPS65217','REGULATOR_TPS65217','MMC_SDHCI','MMC_SDHCI_PLTFM','MMC_SDHCI_OMAP','EXT4_FS','NOP_USB_XCEIV','AM335X_PHY_USB','USB_MUSB_DSPS','USB_MUSB_GADGET','I2C_GPIO','DRM','DRM_TILCDC','DRM_PANEL_SIMPLE','DRM_FBDEV_EMULATION']:
   need(k.get('CONFIG_'+name)=='y','Built-in Linux '+name)
+ need(k.get('CONFIG_GPIOLIB')=='y','Built-in GPIO descriptor API for optional video request')
+ nm=next(iter(sorted((o/'host/bin').glob('*-nm'))))
+ for name,expected in [('tilcdc_drv.o',['devm_gpiod_get_optional','gpiod_direction_output','gpiod_is_active_low','gpiod_set_value_cansleep']),('tilcdc_crtc.o',['gpiod_set_value_cansleep','cancel_work_sync'])]:
+  obj=kdir/'drivers/gpu/drm/tilcdc'/name
+  symbols=subprocess.run([str(nm),'-u',str(obj)],capture_output=True,text=True)
+  need(symbols.returncode==0 and all(symbol in symbols.stdout.split() for symbol in expected),'Compiled '+name+' contains optional request and cleanup calls')
+ lifecycle=images/'video-lifecycle-check'
+ tested=subprocess.run(['python3',str(board/'tests/check-video-lifecycle.py'),'--linux',str(kdir),'--output',str(lifecycle)],capture_output=True,text=True)
+ need(tested.returncode==0,'Exact compiled Linux video-request lifecycle harness passes')
+ if tested.returncode==0:
+  result=json.loads((lifecycle/'lifecycle-result.json').read_text())
+  need(result['casesPassed']==20 and len(result['negativeControls'])==3 and all(row['rejected'] for row in result['negativeControls']),'Twenty lifecycle cases and three semantic negative controls')
  need(k.get('CONFIG_USB_ETH')=='m' and k.get('CONFIG_USB_ETH_RNDIS')=='y','USB Ethernet/RNDIS module included')
  need(k.get('CONFIG_CPU_FREQ')!='y' and k.get('CONFIG_SUSPEND')!='y','Initial CPU clock remains 600 MHz; suspend disabled')
  for name in ['TARGET_AM3354_CM4','SPL_SYS_DCACHE_OFF','SPL_OF_CONTROL','SPL_MMC','OMAP_SERIAL','SPL_DM_SERIAL','SPL_FS_FAT','SPL_USB_ETHER','SPL_YMODEM_SUPPORT','CMD_BOOTZ','CMD_USB_MASS_STORAGE','USB_FUNCTION_MASS_STORAGE','CMD_DFU','DFU_OVER_USB','USB_GADGET_DOWNLOAD']:
@@ -63,6 +89,7 @@ try:
  for path in [images/'am3354-cm4.dtb',udir/'u-boot.dtb',udir/'spl/u-boot-spl.dtb']:
   nodes=dtb(path)
   root=nodes['/'];need(b'abse,am3354-cm4\0' in root['compatible'],'Board identity '+path.name)
+  need(not any('video-enable-gpios' in props for props in nodes.values()),'Diagnostic DTB has no video-enable opt-in '+path.name)
   serial=compat(nodes,'ti,am3352-uart');mmc=compat(nodes,'ti,omap4-hsmmc')+compat(nodes,'ti,am335-sdhci');usb=compat(nodes,'ti,musb-am33xx')
   need(any(val(props,'status')=='okay' for _,props in serial),'UART0 retained '+path.name)
   good=[props for _,props in mmc if val(props,'status')=='okay'];need(len(good)==1,'Exactly one enabled SD controller '+path.name)

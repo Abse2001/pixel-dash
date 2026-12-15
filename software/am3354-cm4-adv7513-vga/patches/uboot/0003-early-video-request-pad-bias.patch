@@ -1,0 +1,34 @@
+From: Abse board support <noreply@abse.local>
+Subject: [PATCH] board: initialize video request pad bias before console mux
+
+--- a/board/abse/am3354_cm4/board.c
++++ b/board/abse/am3354_cm4/board.c
+@@ -18,6 +18,12 @@
+ #include <i2c.h>
+ #include <power/tps65217.h>
+ DECLARE_GLOBAL_DATA_PTR;
++/* Bias/mux initialization only: GPIO bank direction is a separate state.
++ * The external pull-up and hardware video interlock are still required.
++ */
++static struct module_pin_mux video_oe_mux[] = {
++ {OFFSET(gpmc_a11), MODE(7) | RXACTIVE | PULLUP_EN}, {-1},
++};
+ static struct module_pin_mux uart_mux[] = {
+  {OFFSET(uart0_rxd), MODE(0) | PULLUP_EN | RXACTIVE},
+  {OFFSET(uart0_txd), MODE(0) | PULLUDEN}, {-1},
+@@ -37,9 +43,14 @@
+   * Never apply generic EVM WP/CD pinmux to this board. */
+  {OFFSET(mii1_txd3), MODE(7) | RXACTIVE | PULLUP_EN}, {-1},
+ };
+-void set_uart_mux_conf(void) { configure_module_pin_mux(uart_mux); }
++void set_uart_mux_conf(void)
++{
++ configure_module_pin_mux(video_oe_mux);
++ configure_module_pin_mux(uart_mux);
++}
+ void set_mux_conf_regs(void)
+ {
++ configure_module_pin_mux(video_oe_mux);
+  configure_module_pin_mux(i2c_mux);
+  configure_module_pin_mux(mmc_mux);
+ }
