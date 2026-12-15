@@ -82,3 +82,7 @@ receiver, HDMI, thermal, boot and memory tests. Existing MS103 software-image
 verification and historical TX2 −44.76 dB solver-energy pilot must retain their
 own revision and scope. −50 dB is not mandatory, and the residual is not HDMI
 signal loss.
+
+## Actual complete production export
+
+[Native035 engineering artwork and complete real-entrypoint receipts](actual-export-0358/README.md) now pass the geometry/CAM composite. Assembly/order approval remains false; the separately approved connector paste-only update is still required.

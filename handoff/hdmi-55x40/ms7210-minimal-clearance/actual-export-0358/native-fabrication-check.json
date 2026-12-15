@@ -1,0 +1,117 @@
+{
+  "gateVersion": 2,
+  "checkerSha256": "bd9cc09d3097c4675cd36dd7e8bb72ee53f1f1cd8c045f16b4d8943e3f5ae6cd",
+  "nativeSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+  "fabricationArtworkChecksPassed": true,
+  "factoryAssemblyFileReadiness": false,
+  "physicalElectricalQualificationPassed": false,
+  "manufacturingApproval": false,
+  "checks": [
+    {
+      "passed": true,
+      "check": "Explicit native digest matches actual bytes"
+    },
+    {
+      "passed": true,
+      "check": "Explicit staged plan digest matches"
+    },
+    {
+      "passed": true,
+      "check": "All physical sources/ports placed; land and virtual-source exceptions independently registered and digest-bound"
+    },
+    {
+      "passed": true,
+      "check": "All same-side component body pairs covered by independently reviewed source/MPN envelopes; unknown bodies fail"
+    },
+    {
+      "passed": true,
+      "check": "Controlled package-occupied envelopes remain explicitly conditional on incoming inspection; no universal resin-body guarantee"
+    },
+    {
+      "passed": true,
+      "check": "Actual analytic native DFM has matching producer and revision"
+    },
+    {
+      "passed": true,
+      "check": "Actual via diameters, hole spacing and scoped foreign-copper drill checks match producer/revision"
+    },
+    {
+      "passed": true,
+      "check": "Supplemental project NPTH all-copper screen matches actual producer/inputs; not a universal supplier rule"
+    },
+    {
+      "passed": true,
+      "check": "All authored copper nets connected without shorts"
+    },
+    {
+      "passed": true,
+      "check": "Connectivity is bound to actual staged planner/source label inputs"
+    },
+    {
+      "passed": true,
+      "check": "Independent retained-land baseline and registered change review identities preserved"
+    },
+    {
+      "passed": true,
+      "check": "Independent baseline bytes match"
+    },
+    {
+      "passed": true,
+      "check": "Protected mechanical references cannot be exempted"
+    },
+    {
+      "passed": true,
+      "check": "Actual retained lands, board and bores equal independent baseline outside explicitly named changes"
+    },
+    {
+      "passed": true,
+      "check": "All reported native courtyard pairs have matching actual body review"
+    },
+    {
+      "passed": true,
+      "check": "Body review covers every native diagnostic pair"
+    },
+    {
+      "passed": true,
+      "check": "Independent actual CAM audit matches archive and native"
+    },
+    {
+      "passed": true,
+      "check": "CAM producer and all actual source-label inputs are bound"
+    }
+  ],
+  "artifactsSha256": {
+    "native-source-completeness.json": "9c073d02f16ba4998ff4b0a255e3dea436955a432978729e7364f9ca44a95082",
+    "native-all-bodies.json": "695339ebc5ea35f8101d81694ace44d8ba84397ca0b2f41e40acfb2f197c9ad3",
+    "native-dfm.json": "95265eaa76025beb8b579792e36b72cd1eb3e66bd90e42010ef1bc409b0fad1a",
+    "native-drills.json": "8d2da394dcb89019f9dc11f326eb288e5147f5e52baa32090e295a9c7b24665e",
+    "native-npth.json": "14d5009c8cab8cb717c9942b286173202ce8ea8c7dc0172adf62d179962ad1ed",
+    "native-connectivity.json": "ffd31dbc1537f3a220d1f54dd40c79e35357d61f6f8b667186b90bcc85b00fc3",
+    "protected-lands.json": "af29cb25965fe8412d14650c7530da3b23dfa057caf2f157edc287afcd3fec4e",
+    "native-body.json": "040407633f2c561428823c1bb3c30c8447de30c1ad7403e3915b8a845ea2dbd2",
+    "audit.json": "6a272cf9b2c2fdbb9bfb9507acd5dc5a70014a25f42591a93b3ba77c008200a2"
+  },
+  "conditionalPackageEnvelopeContracts": [
+    {
+      "reference": "U_CARRIER_I2C",
+      "sourceComponentSha256": "a3a7fad18d9df3f45cf7cedd6565285fb2f55b87b7ab03d0556b6424a2fb7803",
+      "exactMpn": "TCA9517DR",
+      "contractId": "TI-D0008A-occupied-inspection-20261215",
+      "occupiedMaxMm": [
+        6.2,
+        5.3086
+      ],
+      "heightMaxMm": 1.75,
+      "incomingInspectionRequired": true,
+      "incomingInspectionQualified": false,
+      "manufacturerUniversalBodyMaximumClaim": false
+    }
+  ],
+  "remaining": [
+    "Incoming inspection of controlled package-occupied envelope limits",
+    "Exact source and factory sourcing acceptance",
+    "Factory component library orientation and CPL zero-angle review",
+    "Physical/receiver/thermal/electrical qualification"
+  ],
+  "scope": "Composite native/CAM artwork checks require source/physical completeness, registered land exemptions and all-pair body envelopes. Reported diagnostic body review remains separate. No electrical/order approval."
+}
