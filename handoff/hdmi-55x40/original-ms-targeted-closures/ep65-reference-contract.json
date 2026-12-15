@@ -1,0 +1,244 @@
+{
+  "scope": "Original MS7210 external PCB reference and true die-ground topology; no numeric package guarantee",
+  "basisNativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "translationTrialSha256": "33626ecf8651843bd6327afc7640ffac9efe5bf2df19b264ca1b9e49437f3db8",
+  "manufacturerSourceUrl": "https://datasheet.lcsc.com/datasheet/pdf/e4439f1d9c6dbcdd582eb2467d0e45cf.pdf?productCode=C2914249",
+  "manufacturerSourceSha256": null,
+  "manufacturerSourcePagesOneBased": [
+    8,
+    9,
+    10
+  ],
+  "trueManufacturerGroundPins": [
+    65
+  ],
+  "dieGroundBondPins": [
+    65
+  ],
+  "externalPassiveReferencePin": 52,
+  "receiverCapAndClampsReturnTo": "DIE_VSS_VIA_EP65",
+  "requiresPad52ToEp65Transfer": true,
+  "requiresSignalAndEpPackageDrops": true,
+  "boardGroundedInputOrStrapPinsNotDieGround": [
+    {
+      "pin": 2,
+      "name": "12SDATA3_SPDIF"
+    },
+    {
+      "pin": 3,
+      "name": "12SDATA2"
+    },
+    {
+      "pin": 4,
+      "name": "12SDATA1"
+    },
+    {
+      "pin": 5,
+      "name": "12SDATA0"
+    },
+    {
+      "pin": 6,
+      "name": "WS"
+    },
+    {
+      "pin": 7,
+      "name": "SCLK_MCLK"
+    },
+    {
+      "pin": 32,
+      "name": "SA"
+    },
+    {
+      "pin": 41,
+      "name": "D18"
+    },
+    {
+      "pin": 42,
+      "name": "D17"
+    },
+    {
+      "pin": 43,
+      "name": "D16"
+    },
+    {
+      "pin": 50,
+      "name": "D9"
+    },
+    {
+      "pin": 52,
+      "name": "D8"
+    },
+    {
+      "pin": 59,
+      "name": "D2"
+    },
+    {
+      "pin": 60,
+      "name": "D1"
+    },
+    {
+      "pin": 61,
+      "name": "D0"
+    }
+  ],
+  "endpoints": {
+    "51": {
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1182",
+        "name": "PCLK",
+        "pin_number": 51,
+        "port_hints": [
+          "PCLK",
+          "pin51",
+          "51"
+        ],
+        "source_component_id": "source_component_211",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net192"
+      },
+      "pcbPort": {
+        "type": "pcb_port",
+        "pcb_port_id": "pcb_port_1182",
+        "pcb_component_id": "pcb_component_211",
+        "layers": [
+          "top"
+        ],
+        "subcircuit_id": "subcircuit_source_group_1",
+        "pcb_group_id": "pcb_group_0",
+        "x": -12.075027999999996,
+        "y": -16.550058,
+        "source_port_id": "source_port_1182"
+      },
+      "pcbSmtpad": {
+        "type": "pcb_smtpad",
+        "pcb_smtpad_id": "pcb_smtpad_1202",
+        "pcb_component_id": "pcb_component_211",
+        "pcb_port_id": "pcb_port_1182",
+        "layer": "top",
+        "shape": "rotated_pill",
+        "x": -12.075027999999996,
+        "y": -16.550058,
+        "radius": 0.125,
+        "height": 0.25,
+        "width": 0.750062,
+        "ccw_rotation": 180,
+        "port_hints": [
+          "pin51"
+        ],
+        "is_covered_with_solder_mask": false,
+        "subcircuit_id": "subcircuit_source_group_1",
+        "pcb_group_id": "pcb_group_0"
+      },
+      "threeRowsSha256": "f74bad65b31c159dcb3575b3732909f3fed26d73d4f3ac2d7fae354026d0a4cb",
+      "unchangedInTranslationTrial": true
+    },
+    "52": {
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1183",
+        "name": "D8",
+        "pin_number": 52,
+        "port_hints": [
+          "D8",
+          "pin52",
+          "52"
+        ],
+        "source_component_id": "source_component_211",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+      },
+      "pcbPort": {
+        "type": "pcb_port",
+        "pcb_port_id": "pcb_port_1183",
+        "pcb_component_id": "pcb_component_211",
+        "layers": [
+          "top"
+        ],
+        "subcircuit_id": "subcircuit_source_group_1",
+        "pcb_group_id": "pcb_group_0",
+        "x": -12.075027999999996,
+        "y": -16.049932000000002,
+        "source_port_id": "source_port_1183"
+      },
+      "pcbSmtpad": {
+        "type": "pcb_smtpad",
+        "pcb_smtpad_id": "pcb_smtpad_1201",
+        "pcb_component_id": "pcb_component_211",
+        "pcb_port_id": "pcb_port_1183",
+        "layer": "top",
+        "shape": "rotated_pill",
+        "x": -12.075027999999996,
+        "y": -16.049932000000002,
+        "radius": 0.125,
+        "height": 0.25,
+        "width": 0.750062,
+        "ccw_rotation": 180,
+        "port_hints": [
+          "pin52"
+        ],
+        "is_covered_with_solder_mask": false,
+        "subcircuit_id": "subcircuit_source_group_1",
+        "pcb_group_id": "pcb_group_0"
+      },
+      "threeRowsSha256": "a17a140e2f93ef2f9e4b605a269cfa96671fee8658d76276c90eec1e9d13def5",
+      "unchangedInTranslationTrial": true
+    },
+    "65": {
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1196",
+        "name": "E_PAD",
+        "pin_number": 65,
+        "port_hints": [
+          "E_PAD",
+          "pin65",
+          "65"
+        ],
+        "source_component_id": "source_component_211",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+      },
+      "pcbPort": {
+        "type": "pcb_port",
+        "pcb_port_id": "pcb_port_1196",
+        "pcb_component_id": "pcb_component_211",
+        "layers": [
+          "top"
+        ],
+        "subcircuit_id": "subcircuit_source_group_1",
+        "pcb_group_id": "pcb_group_0",
+        "x": -16.550254,
+        "y": -13.8,
+        "source_port_id": "source_port_1196"
+      },
+      "pcbSmtpad": {
+        "type": "pcb_smtpad",
+        "pcb_smtpad_id": "pcb_smtpad_1156",
+        "pcb_component_id": "pcb_component_211",
+        "pcb_port_id": "pcb_port_1196",
+        "layer": "top",
+        "shape": "rect",
+        "width": 7.200011,
+        "height": 7.200011,
+        "port_hints": [
+          "pin65"
+        ],
+        "is_covered_with_solder_mask": false,
+        "x": -16.550254,
+        "y": -13.8,
+        "subcircuit_id": "subcircuit_source_group_1",
+        "pcb_group_id": "pcb_group_0"
+      },
+      "threeRowsSha256": "c65309d09a12c216bd0ca56cf5699a6e67ced299827a7be18499ebe9010d5244",
+      "unchangedInTranslationTrial": true
+    }
+  },
+  "packageReturnRLCBound": null,
+  "physicalPad52ToEpTransferBound": null,
+  "sourceStatus": "Primary web PDF confirms E-PAD65 ground/PCLK51/D8_52; no local PDF-byte hash claim",
+  "historicalStatus": "51-minus52 passive PCB fixture can be valid. It may not be promoted to die-input-to-die-VSS voltage without board transfer and package terms. Archived causal model core split.py and linked-data-caps-expanded.py are unavailable at their saved old-workspace path; no assertion those internals have been repaired.",
+  "nativeWritten": false,
+  "actualClockPass": false,
+  "manufacturingApproval": false
+}

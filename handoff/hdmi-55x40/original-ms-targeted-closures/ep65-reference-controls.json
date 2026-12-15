@@ -1,0 +1,45 @@
+{
+  "scope": "Synthetic topology/reference algebra only; not a waveform or field/receiver pass",
+  "contractSha256": "0078ecd8d4fd1e712009caf4f078848b07989ff760551a77988557997cc32729",
+  "sample": {
+    "timeS": 1e-09,
+    "pad51MinusPad52V": 0.8,
+    "pad52MinusEp65V": 0.07,
+    "pad51MinusDieInputV": 0.02,
+    "dieVssMinusEp65V": 0.03
+  },
+  "converted": {
+    "timeS": 1e-09,
+    "pad51MinusEp65V": 0.8700000000000001,
+    "dieInputMinusDieVssV": 0.8200000000000001
+  },
+  "naivePad51Minus52WouldDifferFromDieVssByV": 0.02,
+  "negativeControls": [
+    {
+      "control": "D8 promoted to die ground",
+      "rejected": true
+    },
+    {
+      "control": "D8 to EP transfer omitted",
+      "rejected": true
+    },
+    {
+      "control": "Capacitor tied to D8 return",
+      "rejected": true
+    },
+    {
+      "control": "Missing physical board reference-transfer waveform",
+      "rejected": true
+    }
+  ],
+  "conditionalErrorBound": "abs(Vdie_input_minus_Vdie_VSS - Vpad51_minus_Vpad52) <= Bboard52_EP + Bsignal_package + BdieVSS_EP",
+  "conditionalTimingErrorBound": "Only if a positive minimum crossing slope is established: delta_t <= summed_voltage_error_bound / minimum_slope. No supplied production package/board bound is invented.",
+  "syntheticSensitivityOnly": {
+    "summedVoltageErrorV": 0.05,
+    "minimumCrossingSlopeVPerS": 500000000.0,
+    "timingBoundS": 1e-10
+  },
+  "numericalBoundsGuaranteedByManufacturer": false,
+  "actualClockPass": false,
+  "manufacturingApproval": false
+}
