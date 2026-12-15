@@ -1,0 +1,903 @@
+{
+  "scope": "Existing reference checker and complete stock-model/native geometry binding audit; no changed frozen baseline, no full-wave or physical acceptance",
+  "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "ledgerValidatedNativeSha256": "138766153574ef7a36b52b12600556353b05233cfd8835d6f6ee6189cccff4ae",
+  "ledgerNativeChanges": 18,
+  "approvedRecordsDigestCheckPassed": true,
+  "negativeChangedPlaneRejected": "Native DDR revision has missing or changed approved records: [('pcb_copper_pour', 'm_pour_2923')]",
+  "manifestFileChecks": {
+    "source/pipeline/module/ddr/ddr-cpu-ram.routed.json": {
+      "expectedSha256": "09fd4ae8e3576e8f91df137a2935ea65a7adbab35bd43a0753491e4327753866",
+      "actualSha256": "09fd4ae8e3576e8f91df137a2935ea65a7adbab35bd43a0753491e4327753866",
+      "matches": true
+    },
+    "source/pipeline/module/ddr/net-names.json": {
+      "expectedSha256": "e46fede84b1f6336853a26bd627549deb59e9cff75f44e2f4d25f431a7a0210d",
+      "actualSha256": "e46fede84b1f6336853a26bd627549deb59e9cff75f44e2f4d25f431a7a0210d",
+      "matches": true
+    },
+    "source/pipeline/module/power-balls.json": {
+      "expectedSha256": "14c4ca73bf71e509918dcfeec309dcc87f62f0cdc063cc4260a2fb737c0265bc",
+      "actualSha256": "14c4ca73bf71e509918dcfeec309dcc87f62f0cdc063cc4260a2fb737c0265bc",
+      "matches": true
+    },
+    "imports/AM3354BZCZD80.tsx": {
+      "expectedSha256": "e45a3e7d5da3b66d450d9df77befcdeba1291c39366dfa1f9fc101c04fd7afb1",
+      "actualSha256": "e45a3e7d5da3b66d450d9df77befcdeba1291c39366dfa1f9fc101c04fd7afb1",
+      "matches": true
+    },
+    "imports/MT41K512M16VRP_107_IT_P.tsx": {
+      "expectedSha256": "b040189ba73332abbded8bd19bbbc3568884bd33de989be7bbf49ba2f52bb65c",
+      "actualSha256": "b040189ba73332abbded8bd19bbbc3568884bd33de989be7bbf49ba2f52bb65c",
+      "matches": true
+    },
+    "source/pipeline/module/si/results3.txt": {
+      "expectedSha256": "74d728a42e713376ed931bcddc52538c5143cb1e86e0bc7757001a18e4487a68",
+      "actualSha256": "74d728a42e713376ed931bcddc52538c5143cb1e86e0bc7757001a18e4487a68",
+      "matches": true
+    },
+    "source/pipeline/module/si/zo_fd.py": {
+      "expectedSha256": "b19a3e74530680832eb97a388ea14b5616fbe38f49c99d4e6ec592ad1e3a9221",
+      "actualSha256": "b19a3e74530680832eb97a388ea14b5616fbe38f49c99d4e6ec592ad1e3a9221",
+      "matches": true
+    },
+    "source/pipeline/module/si/addr_si.py": {
+      "expectedSha256": "f48ebd0f586e0a48cb25e6181adfa9f4bef81d22f047eb50d7de85d2a7166f13",
+      "actualSha256": "f48ebd0f586e0a48cb25e6181adfa9f4bef81d22f047eb50d7de85d2a7166f13",
+      "matches": true
+    },
+    "source/pipeline/module/si/results2.txt": {
+      "expectedSha256": "e89976da4a25d2d761d69921d5098053b0f6fa91d03a2c46070721908448a5ee",
+      "actualSha256": "e89976da4a25d2d761d69921d5098053b0f6fa91d03a2c46070721908448a5ee",
+      "matches": true
+    },
+    "source/pipeline/module/si/ddr_si3.py": {
+      "expectedSha256": "da98d729e865eba63b7d137c24b7fdaf2f91dcef81e764c2799ecbf61c4e7772",
+      "actualSha256": "da98d729e865eba63b7d137c24b7fdaf2f91dcef81e764c2799ecbf61c4e7772",
+      "matches": true
+    },
+    "source/pipeline/module/si/addr_si2.py": {
+      "expectedSha256": "15876a94682be6f0792e4d1608505c38b8c84b0b92fee742a2de3aec64b9bba5",
+      "actualSha256": "15876a94682be6f0792e4d1608505c38b8c84b0b92fee742a2de3aec64b9bba5",
+      "matches": true
+    },
+    "source/pipeline/module/si/results.txt": {
+      "expectedSha256": "f43d145755d51b86f6f27d2be54702421503935430808056601459b0bc4ccf5d",
+      "actualSha256": "f43d145755d51b86f6f27d2be54702421503935430808056601459b0bc4ccf5d",
+      "matches": true
+    },
+    "source/pipeline/module/si/zo_results.txt": {
+      "expectedSha256": "31158d8651b412fa31a39e1b84c081fe554558537381513998d55ee7cc5c842e",
+      "actualSha256": "31158d8651b412fa31a39e1b84c081fe554558537381513998d55ee7cc5c842e",
+      "matches": true
+    },
+    "source/pipeline/module/si/README.md": {
+      "expectedSha256": "d642b5f11c67773e9f6bc182dcce3c25f01a9ec324fded90f4551fdb80f46286",
+      "actualSha256": "d642b5f11c67773e9f6bc182dcce3c25f01a9ec324fded90f4551fdb80f46286",
+      "matches": true
+    },
+    "source/pipeline/module/frozen-inputs/baseline-model.json.gz": {
+      "expectedSha256": "32918d9e2886ea40660901934c0de7ebab07a7ad99af5afab3e9391a5af7c294",
+      "actualSha256": "32918d9e2886ea40660901934c0de7ebab07a7ad99af5afab3e9391a5af7c294",
+      "matches": true
+    },
+    "source/pipeline/module/frozen-inputs/protected-secondary.json": {
+      "expectedSha256": "c163bd03549d01f3cade256ff759aabb896a4378f2be4d9bf9aee64dd9a50ced",
+      "actualSha256": "c163bd03549d01f3cade256ff759aabb896a4378f2be4d9bf9aee64dd9a50ced",
+      "matches": true
+    },
+    "source/pipeline/am3354/imports/AM3354BZCZD80.tsx": {
+      "expectedSha256": "e45a3e7d5da3b66d450d9df77befcdeba1291c39366dfa1f9fc101c04fd7afb1",
+      "actualSha256": "e45a3e7d5da3b66d450d9df77befcdeba1291c39366dfa1f9fc101c04fd7afb1",
+      "matches": true
+    },
+    "source/pipeline/am3354/imports/MT41K512M16VRP_107_IT_P.tsx": {
+      "expectedSha256": "b040189ba73332abbded8bd19bbbc3568884bd33de989be7bbf49ba2f52bb65c",
+      "actualSha256": "b040189ba73332abbded8bd19bbbc3568884bd33de989be7bbf49ba2f52bb65c",
+      "matches": true
+    },
+    "imports/TMK063ABJ104KP_F.tsx": {
+      "expectedSha256": "87aef70dc72176b18f90a39791601ef506b2457ba2cf563f035a67638df2d588",
+      "actualSha256": "87aef70dc72176b18f90a39791601ef506b2457ba2cf563f035a67638df2d588",
+      "matches": true
+    },
+    "source/pipeline/am3354/imports/TMK063ABJ104KP_F.tsx": {
+      "expectedSha256": "87aef70dc72176b18f90a39791601ef506b2457ba2cf563f035a67638df2d588",
+      "actualSha256": "87aef70dc72176b18f90a39791601ef506b2457ba2cf563f035a67638df2d588",
+      "matches": true
+    },
+    "imports/RC0201FR_07240RL.tsx": {
+      "expectedSha256": "939cb477d077985fd1cd77a655a2bbb4dd745ac199bf3df143a09c766850f5a4",
+      "actualSha256": "939cb477d077985fd1cd77a655a2bbb4dd745ac199bf3df143a09c766850f5a4",
+      "matches": true
+    },
+    "source/pipeline/am3354/imports/RC0201FR_07240RL.tsx": {
+      "expectedSha256": "939cb477d077985fd1cd77a655a2bbb4dd745ac199bf3df143a09c766850f5a4",
+      "actualSha256": "939cb477d077985fd1cd77a655a2bbb4dd745ac199bf3df143a09c766850f5a4",
+      "matches": true
+    },
+    "imports/A_0402WGF499JTCE.tsx": {
+      "expectedSha256": "4ea11948bd3977a0a1679b179b97478b8ab575c55aa1c8231bd572a929b74971",
+      "actualSha256": "4ea11948bd3977a0a1679b179b97478b8ab575c55aa1c8231bd572a929b74971",
+      "matches": true
+    },
+    "source/pipeline/am3354/imports/A_0402WGF499JTCE.tsx": {
+      "expectedSha256": "4ea11948bd3977a0a1679b179b97478b8ab575c55aa1c8231bd572a929b74971",
+      "actualSha256": "4ea11948bd3977a0a1679b179b97478b8ab575c55aa1c8231bd572a929b74971",
+      "matches": true
+    },
+    "imports/CL05B104KO5NNNC.tsx": {
+      "expectedSha256": "7c454636e1126d24164ca3e4d4d9a510b018b3c0c65c90378b4e289cdd4e07c7",
+      "actualSha256": "7c454636e1126d24164ca3e4d4d9a510b018b3c0c65c90378b4e289cdd4e07c7",
+      "matches": true
+    },
+    "source/pipeline/imports/CL05B104KO5NNNC.tsx": {
+      "expectedSha256": "7c454636e1126d24164ca3e4d4d9a510b018b3c0c65c90378b4e289cdd4e07c7",
+      "actualSha256": "7c454636e1126d24164ca3e4d4d9a510b018b3c0c65c90378b4e289cdd4e07c7",
+      "matches": true
+    },
+    "imports/CL10A106KP8NNNC.tsx": {
+      "expectedSha256": "85c22530eb6b00a66043b1174facdd7a3e1f378b52d1a03251ad60b253e1a77f",
+      "actualSha256": "85c22530eb6b00a66043b1174facdd7a3e1f378b52d1a03251ad60b253e1a77f",
+      "matches": true
+    },
+    "source/pipeline/imports/CL10A106KP8NNNC.tsx": {
+      "expectedSha256": "85c22530eb6b00a66043b1174facdd7a3e1f378b52d1a03251ad60b253e1a77f",
+      "actualSha256": "85c22530eb6b00a66043b1174facdd7a3e1f378b52d1a03251ad60b253e1a77f",
+      "matches": true
+    },
+    "imports/A_0402CG150F500NT.tsx": {
+      "expectedSha256": "327b0b3145ba91d7f1eb6fd1c68984cea569127dc39c761f5ca372fb618b265c",
+      "actualSha256": "327b0b3145ba91d7f1eb6fd1c68984cea569127dc39c761f5ca372fb618b265c",
+      "matches": true
+    },
+    "source/pipeline/imports/A_0402CG150F500NT.tsx": {
+      "expectedSha256": "327b0b3145ba91d7f1eb6fd1c68984cea569127dc39c761f5ca372fb618b265c",
+      "actualSha256": "327b0b3145ba91d7f1eb6fd1c68984cea569127dc39c761f5ca372fb618b265c",
+      "matches": true
+    },
+    "imports/A_0402WGF1001TCE.tsx": {
+      "expectedSha256": "713a551becf6400801525d62f8dd4443fb853b5fd993c2a90ca3749037e28835",
+      "actualSha256": "713a551becf6400801525d62f8dd4443fb853b5fd993c2a90ca3749037e28835",
+      "matches": true
+    },
+    "source/pipeline/imports/A_0402WGF1001TCE.tsx": {
+      "expectedSha256": "713a551becf6400801525d62f8dd4443fb853b5fd993c2a90ca3749037e28835",
+      "actualSha256": "713a551becf6400801525d62f8dd4443fb853b5fd993c2a90ca3749037e28835",
+      "matches": true
+    },
+    "imports/TXM24M0004322DBCDO00T.tsx": {
+      "expectedSha256": "3c188c581dd8842f35df8ff5b18a0368385b513f7f8ddbb1a0a094143e4c3e21",
+      "actualSha256": "3c188c581dd8842f35df8ff5b18a0368385b513f7f8ddbb1a0a094143e4c3e21",
+      "matches": true
+    },
+    "source/pipeline/module/imports/TXM24M0004322DBCDO00T.tsx": {
+      "expectedSha256": "3c188c581dd8842f35df8ff5b18a0368385b513f7f8ddbb1a0a094143e4c3e21",
+      "actualSha256": "3c188c581dd8842f35df8ff5b18a0368385b513f7f8ddbb1a0a094143e4c3e21",
+      "matches": true
+    },
+    "imports/CL05A105KA5NQNC.tsx": {
+      "expectedSha256": "5d8f4cca2aba63b5813b8947a7e7f1a012087b901c354d90f408a2d4fef84a15",
+      "actualSha256": "5d8f4cca2aba63b5813b8947a7e7f1a012087b901c354d90f408a2d4fef84a15",
+      "matches": true
+    },
+    "source/pipeline/module/imports/CL05A105KA5NQNC.tsx": {
+      "expectedSha256": "5d8f4cca2aba63b5813b8947a7e7f1a012087b901c354d90f408a2d4fef84a15",
+      "actualSha256": "5d8f4cca2aba63b5813b8947a7e7f1a012087b901c354d90f408a2d4fef84a15",
+      "matches": true
+    },
+    "source/pipeline/module/frozen-inputs/published-pad-lock.json": {
+      "expectedSha256": "3ece7ad9c733bd32c195c56497f68ea3a80e5e6364cb02088572d8240ea47cb3",
+      "actualSha256": "3ece7ad9c733bd32c195c56497f68ea3a80e5e6364cb02088572d8240ea47cb3",
+      "matches": true
+    },
+    "source/pipeline/module/ddr/reference-revision.json": {
+      "expectedSha256": "8f42ff896f4aada03fb0ecb74118dca1444a1a4f314eb11b6d5a89c061d24e29",
+      "actualSha256": "8f42ff896f4aada03fb0ecb74118dca1444a1a4f314eb11b6d5a89c061d24e29",
+      "matches": true
+    }
+  },
+  "allManifestFilesMatch": true,
+  "declaredBuildCoordinateTranslationMm": [
+    -50.2,
+    17.0
+  ],
+  "coordinateQuantizationMm": 1e-08,
+  "nativeDdrInventory": {
+    "pcb_trace": {
+      "records": 52,
+      "canonicalSha256": "f7b5b2fe1c6414e2f97f8bbeacb1a7d4b820df41eb3c00682215df55d3d1502b",
+      "changedFrom118": [
+        "source_trace_27_0",
+        "source_trace_33_0",
+        "source_trace_35_0",
+        "source_trace_650_0"
+      ]
+    },
+    "pcb_via": {
+      "records": 97,
+      "canonicalSha256": "640f0355ba9994d2e5895199e583e78ad7a01f4d8b276731662f35b930242892",
+      "changedFrom118": []
+    }
+  },
+  "stockNetCount": 50,
+  "wireSegmentMatchingNetCount": 49,
+  "perNetWireComparison": {
+    "DDR_CK": {
+      "stockSourceWireSegments": 66,
+      "nativeWireSegments": 66,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_CKn": {
+      "stockSourceWireSegments": 65,
+      "nativeWireSegments": 65,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_DQS0": {
+      "stockSourceWireSegments": 58,
+      "nativeWireSegments": 58,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_DQSn0": {
+      "stockSourceWireSegments": 44,
+      "nativeWireSegments": 44,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_DQS1": {
+      "stockSourceWireSegments": 37,
+      "nativeWireSegments": 41,
+      "sameQuantizedWireSegmentMultiset": false,
+      "sourceOnlySegments": [
+        {
+          "geometry": [
+            "top",
+            [
+              -2.6417,
+              -2.909
+            ],
+            [
+              -2.1001,
+              -2.909
+            ]
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "nativeOnlySegments": [
+        {
+          "geometry": [
+            "top",
+            [
+              -2.6417,
+              -2.909
+            ],
+            [
+              -2.4801,
+              -2.909
+            ]
+          ],
+          "multiplicity": 1
+        },
+        {
+          "geometry": [
+            "top",
+            [
+              -2.4801,
+              -2.909
+            ],
+            [
+              -2.3801,
+              -2.927
+            ]
+          ],
+          "multiplicity": 1
+        },
+        {
+          "geometry": [
+            "top",
+            [
+              -2.3801,
+              -2.927
+            ],
+            [
+              -2.2201,
+              -2.927
+            ]
+          ],
+          "multiplicity": 1
+        },
+        {
+          "geometry": [
+            "top",
+            [
+              -2.2201,
+              -2.927
+            ],
+            [
+              -2.1201,
+              -2.909
+            ]
+          ],
+          "multiplicity": 1
+        },
+        {
+          "geometry": [
+            "top",
+            [
+              -2.1201,
+              -2.909
+            ],
+            [
+              -2.1001,
+              -2.909
+            ]
+          ],
+          "multiplicity": 1
+        }
+      ]
+    },
+    "DDR_DQSn1": {
+      "stockSourceWireSegments": 38,
+      "nativeWireSegments": 38,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_A5": {
+      "stockSourceWireSegments": 132,
+      "nativeWireSegments": 132,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_A9": {
+      "stockSourceWireSegments": 156,
+      "nativeWireSegments": 156,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_BA1": {
+      "stockSourceWireSegments": 151,
+      "nativeWireSegments": 151,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_CASn": {
+      "stockSourceWireSegments": 144,
+      "nativeWireSegments": 144,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_ODT": {
+      "stockSourceWireSegments": 150,
+      "nativeWireSegments": 150,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_A1": {
+      "stockSourceWireSegments": 152,
+      "nativeWireSegments": 152,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_D8": {
+      "stockSourceWireSegments": 49,
+      "nativeWireSegments": 49,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_D9": {
+      "stockSourceWireSegments": 62,
+      "nativeWireSegments": 62,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_D15": {
+      "stockSourceWireSegments": 90,
+      "nativeWireSegments": 90,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_D2": {
+      "stockSourceWireSegments": 120,
+      "nativeWireSegments": 120,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_WEn": {
+      "stockSourceWireSegments": 136,
+      "nativeWireSegments": 136,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_A4": {
+      "stockSourceWireSegments": 141,
+      "nativeWireSegments": 141,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_A7": {
+      "stockSourceWireSegments": 134,
+      "nativeWireSegments": 134,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_A11": {
+      "stockSourceWireSegments": 161,
+      "nativeWireSegments": 161,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_RESETn": {
+      "stockSourceWireSegments": 60,
+      "nativeWireSegments": 60,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_CSn0": {
+      "stockSourceWireSegments": 144,
+      "nativeWireSegments": 144,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_DQM1": {
+      "stockSourceWireSegments": 54,
+      "nativeWireSegments": 54,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_D10": {
+      "stockSourceWireSegments": 69,
+      "nativeWireSegments": 69,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_DQM0": {
+      "stockSourceWireSegments": 140,
+      "nativeWireSegments": 140,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_D3": {
+      "stockSourceWireSegments": 80,
+      "nativeWireSegments": 80,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_BA2": {
+      "stockSourceWireSegments": 129,
+      "nativeWireSegments": 129,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_A3": {
+      "stockSourceWireSegments": 81,
+      "nativeWireSegments": 81,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_A15": {
+      "stockSourceWireSegments": 135,
+      "nativeWireSegments": 135,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_A12": {
+      "stockSourceWireSegments": 118,
+      "nativeWireSegments": 118,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_A0": {
+      "stockSourceWireSegments": 150,
+      "nativeWireSegments": 150,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_CKE": {
+      "stockSourceWireSegments": 180,
+      "nativeWireSegments": 180,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_A13": {
+      "stockSourceWireSegments": 132,
+      "nativeWireSegments": 132,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_D11": {
+      "stockSourceWireSegments": 35,
+      "nativeWireSegments": 35,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_D13": {
+      "stockSourceWireSegments": 62,
+      "nativeWireSegments": 62,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_D0": {
+      "stockSourceWireSegments": 113,
+      "nativeWireSegments": 113,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_D4": {
+      "stockSourceWireSegments": 92,
+      "nativeWireSegments": 92,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_D6": {
+      "stockSourceWireSegments": 71,
+      "nativeWireSegments": 71,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_BA0": {
+      "stockSourceWireSegments": 131,
+      "nativeWireSegments": 131,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_A8": {
+      "stockSourceWireSegments": 57,
+      "nativeWireSegments": 57,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_A2": {
+      "stockSourceWireSegments": 110,
+      "nativeWireSegments": 110,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_A10": {
+      "stockSourceWireSegments": 149,
+      "nativeWireSegments": 149,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_RASn": {
+      "stockSourceWireSegments": 116,
+      "nativeWireSegments": 116,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_A14": {
+      "stockSourceWireSegments": 160,
+      "nativeWireSegments": 160,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_D12": {
+      "stockSourceWireSegments": 67,
+      "nativeWireSegments": 67,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_D14": {
+      "stockSourceWireSegments": 55,
+      "nativeWireSegments": 55,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_D1": {
+      "stockSourceWireSegments": 120,
+      "nativeWireSegments": 120,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_D5": {
+      "stockSourceWireSegments": 73,
+      "nativeWireSegments": 73,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_D7": {
+      "stockSourceWireSegments": 94,
+      "nativeWireSegments": 94,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    },
+    "DDR_A6": {
+      "stockSourceWireSegments": 130,
+      "nativeWireSegments": 130,
+      "sameQuantizedWireSegmentMultiset": true,
+      "sourceOnlySegments": [],
+      "nativeOnlySegments": []
+    }
+  },
+  "stockRoutedViaLocations": 88,
+  "nativeDdrViaLocations": 97,
+  "stockOnlyViaLocations": [
+    {
+      "geometry": [
+        "DDR_A0",
+        0.5499,
+        -1.9
+      ],
+      "multiplicity": 1
+    },
+    {
+      "geometry": [
+        "DDR_D1",
+        1.0,
+        -3.85
+      ],
+      "multiplicity": 1
+    },
+    {
+      "geometry": [
+        "DDR_D10",
+        -12.9501,
+        -2.3
+      ],
+      "multiplicity": 1
+    },
+    {
+      "geometry": [
+        "DDR_D13",
+        -11.7001,
+        0.55
+      ],
+      "multiplicity": 1
+    },
+    {
+      "geometry": [
+        "DDR_D2",
+        -17.1501,
+        -0.8
+      ],
+      "multiplicity": 1
+    },
+    {
+      "geometry": [
+        "DDR_D7",
+        -2.3501,
+        -6.25
+      ],
+      "multiplicity": 1
+    },
+    {
+      "geometry": [
+        "DDR_D7",
+        1.0,
+        -5.4499
+      ],
+      "multiplicity": 1
+    },
+    {
+      "geometry": [
+        "DDR_DQS0",
+        -1.8501,
+        -5.25
+      ],
+      "multiplicity": 1
+    },
+    {
+      "geometry": [
+        "DDR_DQSn0",
+        -1.9501,
+        -5.95
+      ],
+      "multiplicity": 1
+    },
+    {
+      "geometry": [
+        "DDR_ODT",
+        -11.3001,
+        0.65
+      ],
+      "multiplicity": 1
+    }
+  ],
+  "nativeOnlyViaLocations": [
+    {
+      "geometry": [
+        "DDR_A0",
+        0.5559,
+        -1.893
+      ],
+      "multiplicity": 1
+    },
+    {
+      "geometry": [
+        "DDR_D1",
+        0.99,
+        -3.854
+      ],
+      "multiplicity": 1
+    },
+    {
+      "geometry": [
+        "DDR_D10",
+        -12.9341,
+        -2.318
+      ],
+      "multiplicity": 1
+    },
+    {
+      "geometry": [
+        "DDR_D13",
+        -11.7131,
+        0.545
+      ],
+      "multiplicity": 1
+    },
+    {
+      "geometry": [
+        "DDR_D2",
+        -17.1421,
+        -0.782
+      ],
+      "multiplicity": 1
+    },
+    {
+      "geometry": [
+        "DDR_D7",
+        -2.3561,
+        -6.243
+      ],
+      "multiplicity": 1
+    },
+    {
+      "geometry": [
+        "DDR_D7",
+        0.996,
+        -5.4399
+      ],
+      "multiplicity": 1
+    },
+    {
+      "geometry": [
+        "DDR_DQS0",
+        -1.8511,
+        -5.262
+      ],
+      "multiplicity": 1
+    },
+    {
+      "geometry": [
+        "DDR_DQSn0",
+        -1.9811,
+        -5.95
+      ],
+      "multiplicity": 1
+    },
+    {
+      "geometry": [
+        "DDR_ODT",
+        -11.2861,
+        0.651
+      ],
+      "multiplicity": 1
+    },
+    {
+      "geometry": [
+        "DDR_VREF",
+        -22.600096,
+        -4.250046
+      ],
+      "multiplicity": 1
+    },
+    {
+      "geometry": [
+        "DDR_VREF",
+        -19.39595,
+        1.339892
+      ],
+      "multiplicity": 1
+    },
+    {
+      "geometry": [
+        "DDR_VREF",
+        -8.2328,
+        -11.5
+      ],
+      "multiplicity": 1
+    },
+    {
+      "geometry": [
+        "DDR_VREF",
+        -7.3799,
+        -10.7
+      ],
+      "multiplicity": 1
+    },
+    {
+      "geometry": [
+        "DDR_VREF",
+        -7.3672,
+        -12.3
+      ],
+      "multiplicity": 1
+    },
+    {
+      "geometry": [
+        "DDR_VREF",
+        -3.9799,
+        -5.75
+      ],
+      "multiplicity": 1
+    },
+    {
+      "geometry": [
+        "DDR_VREF",
+        0.999958,
+        -1.44995
+      ],
+      "multiplicity": 1
+    },
+    {
+      "geometry": [
+        "DDR_VTP",
+        0.200112,
+        -1.44995
+      ],
+      "multiplicity": 1
+    },
+    {
+      "geometry": [
+        "DDR_ZQ",
+        -21.799996,
+        -4.250046
+      ],
+      "multiplicity": 1
+    }
+  ],
+  "modelLimit": "Stock solver consumes wire-node coordinates, ideal layer transitions and fixed0.25pF vias, not native via lands/barrels or final reference pours",
+  "exactBoardModelPassed": false
+}
