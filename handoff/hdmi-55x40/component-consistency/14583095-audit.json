@@ -1,0 +1,609 @@
+{
+  "historicalGenericIntentComponents": 61,
+  "currentAdvContractComponents": 63,
+  "scope": "Digest-bound component intent/nominal-value audit; no procurement, routing or qualification approval.",
+  "nativeSha256": "14583095480c2639de6f678cf3bc1aab8a3b67183b62e164e8431db153205516",
+  "checkerSha256": "ee665c5454398d112c41c3cce79a9cb4c6e8268816aae3c07947261babc52e30",
+  "inputSha256": {
+    "aux-component-selection-contract.json": "f5551c5e7728e68d50823d5991d16e1055186ecaaddddcaa2bfe54c1fa728942",
+    "aux-electrical-contract.json": "fd3b6dc25c0238728bc193466db9e7151a89584b3d193ca7a10e08fb3677c995",
+    "aux-footprint-contract.json": "7192f46b6fad6fb3c2964e7f0069f986ebe10e12aa013d47c938664cd874dd6b",
+    "aux-footprint-source-fragment.json": "ab2f95589d03a1c434fe0c12e4a6d6a906aa052db41d6bc9fcf61492e9d3b356",
+    "aux-source-binding.json": "3d8f06c35d78c632458f11b40999cbae35dbb3c73870096dbab43b3c6000bb1b",
+    "current-adv63-intent.json": "eec556cabe2b8dd0a721f370f6e1ae9893fe4f83433478922c2bc5cc5cd43213",
+    "historical-adv61-intent.json": "a094fa823cd5cf02e1967567059b35f78afeea2aed5b8b4ce296fca3c42f9ba3",
+    "tlv-contract.json": "6162a6bef4a54434c92fcc18de275cf50fa93cf807b8074a75617fb07493ee40",
+    "tlv-fragment.json": "4b2b3d50fef10226c8ddb1788f05fc6bb258d852c31206faafa8942a79641751"
+  },
+  "nativeIntentSha256": "710bcf8adfafa3ca7b9a4dcc5fe9e0030683f2abeb03fc8317b2a98247206a00",
+  "nativeSourceComponents": 291,
+  "contractCohorts": {
+    "aux23": 23,
+    "tlv5": 5
+  },
+  "supersededHistorical61References": [
+    "U_ADV_1V8",
+    "C_ADV_IN",
+    "C_ADV_OUT"
+  ],
+  "genericADVPassiveRefs": [
+    "R_ADV_REXT",
+    "R_ADV_PCLK",
+    "L_ADV_D",
+    "L_ADV_A",
+    "L_ADV_P",
+    "L_ADV_3",
+    "C_ADV_D",
+    "C_ADV_A",
+    "C_ADV_P",
+    "C_ADV_3",
+    "C_ADV_PIN1",
+    "C_ADV_PIN11",
+    "C_ADV_PIN31",
+    "C_ADV_PIN51",
+    "C_ADV_PIN12",
+    "C_ADV_PIN13",
+    "C_ADV_PIN15",
+    "C_ADV_PIN19",
+    "C_ADV_PIN25",
+    "C_ADV_PIN29",
+    "R_ADV_SDA",
+    "R_ADV_SCL",
+    "R_ADV_DDCSDA",
+    "R_ADV_DDCSCL",
+    "R_ADV_HPD",
+    "R_VIDEO_OE",
+    "R_ISO_OFF_0",
+    "R_ISO_OFF_1",
+    "R_ISO_OFF_2",
+    "R_ISO_OFF_3",
+    "R_ISO_OFF_4",
+    "R_ISO_OFF_5",
+    "R_ISO_OFF_6",
+    "R_ISO_OFF_7",
+    "R_ISO_OFF_8",
+    "R_ISO_OFF_9",
+    "R_ISO_OFF_10",
+    "R_ISO_OFF_11",
+    "R_ISO_OFF_12",
+    "R_ISO_OFF_13",
+    "R_ISO_OFF_14",
+    "R_ISO_OFF_15",
+    "R_ISO_OFF_16",
+    "R_ISO_OFF_17",
+    "R_ISO_OFF_18",
+    "R_ISO_OFF_19",
+    "C_ISO_A0",
+    "C_ISO_B0",
+    "C_ISO_A1",
+    "C_ISO_B1",
+    "C_ISO_A2",
+    "C_ISO_B2",
+    "C_ISO_A3",
+    "C_ISO_B3",
+    "C_ISO_A4",
+    "C_ISO_B4"
+  ],
+  "checkCount": 1660,
+  "failedChecks": [],
+  "warnings": [
+    {
+      "ref": "R_ADV_REXT",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "887ohm1%"
+    },
+    {
+      "ref": "R_ADV_REXT",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "R_ADV_PCLK",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "33ohm_initial_source_termination"
+    },
+    {
+      "ref": "R_ADV_PCLK",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "L_ADV_D",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "10uH_filter_ADI_reference_review_DCR_saturation"
+    },
+    {
+      "ref": "L_ADV_D",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "L_ADV_A",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "10uH_filter_ADI_reference_review_DCR_saturation"
+    },
+    {
+      "ref": "L_ADV_A",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "L_ADV_P",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "10uH_filter_ADI_reference_review_DCR_saturation"
+    },
+    {
+      "ref": "L_ADV_P",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "L_ADV_3",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "10uH_filter_ADI_reference_review_DCR_saturation"
+    },
+    {
+      "ref": "L_ADV_3",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "C_ADV_D",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "10uF_effective_capacitance_review"
+    },
+    {
+      "ref": "C_ADV_D",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "C_ADV_A",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "10uF_effective_capacitance_review"
+    },
+    {
+      "ref": "C_ADV_A",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "C_ADV_P",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "10uF_effective_capacitance_review"
+    },
+    {
+      "ref": "C_ADV_P",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "C_ADV_3",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "10uF_effective_capacitance_review"
+    },
+    {
+      "ref": "C_ADV_3",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "C_ADV_PIN1",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "100nF"
+    },
+    {
+      "ref": "C_ADV_PIN1",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "C_ADV_PIN11",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "100nF"
+    },
+    {
+      "ref": "C_ADV_PIN11",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "C_ADV_PIN31",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "100nF"
+    },
+    {
+      "ref": "C_ADV_PIN31",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "C_ADV_PIN51",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "100nF"
+    },
+    {
+      "ref": "C_ADV_PIN51",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "C_ADV_PIN12",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "100nF"
+    },
+    {
+      "ref": "C_ADV_PIN12",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "C_ADV_PIN13",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "100nF"
+    },
+    {
+      "ref": "C_ADV_PIN13",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "C_ADV_PIN15",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "100nF"
+    },
+    {
+      "ref": "C_ADV_PIN15",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "C_ADV_PIN19",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "100nF"
+    },
+    {
+      "ref": "C_ADV_PIN19",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "C_ADV_PIN25",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "100nF"
+    },
+    {
+      "ref": "C_ADV_PIN25",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "C_ADV_PIN29",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "100nF"
+    },
+    {
+      "ref": "C_ADV_PIN29",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "R_ADV_SDA",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "2kohm"
+    },
+    {
+      "ref": "R_ADV_SDA",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "R_ADV_SCL",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "2kohm"
+    },
+    {
+      "ref": "R_ADV_SCL",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "R_ADV_DDCSDA",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "1.8kohm"
+    },
+    {
+      "ref": "R_ADV_DDCSDA",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "R_ADV_DDCSCL",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "1.8kohm"
+    },
+    {
+      "ref": "R_ADV_DDCSCL",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "R_ADV_HPD",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "10kohm"
+    },
+    {
+      "ref": "R_ADV_HPD",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "R_VIDEO_OE",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "10kohm"
+    },
+    {
+      "ref": "R_VIDEO_OE",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "R_ISO_OFF_0",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "47kohm"
+    },
+    {
+      "ref": "R_ISO_OFF_0",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "R_ISO_OFF_1",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "47kohm"
+    },
+    {
+      "ref": "R_ISO_OFF_1",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "R_ISO_OFF_2",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "47kohm"
+    },
+    {
+      "ref": "R_ISO_OFF_2",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "R_ISO_OFF_3",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "47kohm"
+    },
+    {
+      "ref": "R_ISO_OFF_3",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "R_ISO_OFF_4",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "47kohm"
+    },
+    {
+      "ref": "R_ISO_OFF_4",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "R_ISO_OFF_5",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "47kohm"
+    },
+    {
+      "ref": "R_ISO_OFF_5",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "R_ISO_OFF_6",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "47kohm"
+    },
+    {
+      "ref": "R_ISO_OFF_6",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "R_ISO_OFF_7",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "47kohm"
+    },
+    {
+      "ref": "R_ISO_OFF_7",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "R_ISO_OFF_8",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "47kohm"
+    },
+    {
+      "ref": "R_ISO_OFF_8",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "R_ISO_OFF_9",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "47kohm"
+    },
+    {
+      "ref": "R_ISO_OFF_9",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "R_ISO_OFF_10",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "47kohm"
+    },
+    {
+      "ref": "R_ISO_OFF_10",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "R_ISO_OFF_11",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "47kohm"
+    },
+    {
+      "ref": "R_ISO_OFF_11",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "R_ISO_OFF_12",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "47kohm"
+    },
+    {
+      "ref": "R_ISO_OFF_12",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "R_ISO_OFF_13",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "47kohm"
+    },
+    {
+      "ref": "R_ISO_OFF_13",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "R_ISO_OFF_14",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "47kohm"
+    },
+    {
+      "ref": "R_ISO_OFF_14",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "R_ISO_OFF_15",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "47kohm"
+    },
+    {
+      "ref": "R_ISO_OFF_15",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "R_ISO_OFF_16",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "47kohm"
+    },
+    {
+      "ref": "R_ISO_OFF_16",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "R_ISO_OFF_17",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "47kohm"
+    },
+    {
+      "ref": "R_ISO_OFF_17",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "R_ISO_OFF_18",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "47kohm"
+    },
+    {
+      "ref": "R_ISO_OFF_18",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "R_ISO_OFF_19",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "47kohm"
+    },
+    {
+      "ref": "R_ISO_OFF_19",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "C_ISO_A0",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "100nF"
+    },
+    {
+      "ref": "C_ISO_A0",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "C_ISO_B0",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "100nF"
+    },
+    {
+      "ref": "C_ISO_B0",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "C_ISO_A1",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "100nF"
+    },
+    {
+      "ref": "C_ISO_A1",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "C_ISO_B1",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "100nF"
+    },
+    {
+      "ref": "C_ISO_B1",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "C_ISO_A2",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "100nF"
+    },
+    {
+      "ref": "C_ISO_A2",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "C_ISO_B2",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "100nF"
+    },
+    {
+      "ref": "C_ISO_B2",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "C_ISO_A3",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "100nF"
+    },
+    {
+      "ref": "C_ISO_A3",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "C_ISO_B3",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "100nF"
+    },
+    {
+      "ref": "C_ISO_B3",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "C_ISO_A4",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "100nF"
+    },
+    {
+      "ref": "C_ISO_A4",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "C_ISO_B4",
+      "kind": "No exact MPN; generic nominal is not orderable BOM identity",
+      "value": "100nF"
+    },
+    {
+      "ref": "C_ISO_B4",
+      "kind": "No placed footprint/package can be validated"
+    },
+    {
+      "ref": "J_AUX_WIRE",
+      "kind": "CUSTOM hand-solder termination; not orderable factory component or qualified harness"
+    }
+  ],
+  "componentConsistencyPassed": true,
+  "completeOrderableBomPassed": false,
+  "manufacturingApproval": false,
+  "limitations": [
+    "Native-intent fidelity is self-derived and does not independently validate electrical design.",
+    "Values are nominal; hot/bias/aging Ceff, ferrite impedance, inductor DCR/current/saturation and procurement remain separate.",
+    "No unit defaults accepted. Four generic ADV filters are declared10uH but no exact MPN/package is selected; never infer a ferrite from their designators.",
+    "AUX0.47uH TFM is a power inductor, not a ferrite bead; explicit type/value required.",
+    "No routing edits, full native DRC/CAM, physical validation or source availability inferred."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "fragmentSha256": "4b2b3d50fef10226c8ddb1788f05fc6bb258d852c31206faafa8942a79641751",
+  "regionMm": [
+    20.25,
+    25.75,
+    -3.0,
+    3.0
+  ],
+  "layer": "bottom",
+  "view": "Coordinates as viewed through board from top; bottom pin locations explicitly mirrored.",
+  "input": "CM4_3V3",
+  "output": "ADV_1V8_RAW",
+  "ground": "GND",
+  "nominalOutputV": 1.806422018348624,
+  "loadBudgetA": 0.27,
+  "powerGoodPinAvailable": false,
+  "requiresRemovalOfOldGpio1V8Feature": true,
+  "requiresRebindingExistingGlobalNetIDs": true,
+  "requiresFullBoardRoutingAndChecks": true,
+  "manufacturingReady": false,
+  "notes": [
+    "No PG output; OE/reset control needs external rail evidence/monitoring and Ioff sequencing review.",
+    "X7R(S) capacitor family temperature125C verified; bias/temp/aging Ceff and procurement still unqualified.",
+    "This fragment is not a complete board and has not passed full-board DRC."
+  ]
+}

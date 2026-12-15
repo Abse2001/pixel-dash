@@ -1,0 +1,49 @@
+[
+  {
+    "test": "isolated-source-semantics-corrected",
+    "expectedExitCode": 0,
+    "syntheticFixtureOnly": true,
+    "completeOrderableBomPassed": false,
+    "manufacturingApproval": false
+  },
+  {
+    "test": "wrong-CFF-nominal",
+    "expectedExitCode": 1,
+    "syntheticFixtureOnly": true,
+    "completeOrderableBomPassed": false,
+    "manufacturingApproval": false
+  },
+  {
+    "test": "wrong-feedback-resistance",
+    "expectedExitCode": 1,
+    "syntheticFixtureOnly": true,
+    "completeOrderableBomPassed": false,
+    "manufacturingApproval": false
+  },
+  {
+    "test": "wrong-exact-MPN",
+    "expectedExitCode": 1,
+    "syntheticFixtureOnly": true,
+    "completeOrderableBomPassed": false,
+    "manufacturingApproval": false
+  },
+  {
+    "test": "wrong-limiter-enable-net",
+    "expectedExitCode": 1,
+    "syntheticFixtureOnly": true,
+    "completeOrderableBomPassed": false,
+    "manufacturingApproval": false
+  },
+  {
+    "test": "ferrite-for-power-inductor",
+    "expectedExitCode": 1,
+    "syntheticFixtureOnly": true,
+    "completeOrderableBomPassed": false,
+    "manufacturingApproval": false
+  },
+  {
+    "test": "No capacitor/inductor default; unknown and ferrite-impedance-as-H rejected",
+    "passed": true,
+    "syntheticFixtureOnly": true
+  }
+]
