@@ -1,0 +1,610 @@
+{
+  "scope": "Measure actual-native pour differences against frozen ROIs without changing references.",
+  "producerSha256": "a8accd33f2cd6b0921b4cfc125cc7a5225128568e8f2760c2b97da28aca0e495",
+  "recoveredNativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "candidateNativeSha256": "85255311e751d2a9f8856d2c8baa850598dd3a6450b68123d1c297000d6da676",
+  "referencePins": {
+    "ddr/frozen-layout.json": "4e6483b82ac82cc4fe8e79bbf7c23d141e0e8b2be22051818dc8ae8d647a531a",
+    "frozen-inputs/protected-secondary.json": "c163bd03549d01f3cade256ff759aabb896a4378f2be4d9bf9aee64dd9a50ced",
+    "frozen-inputs/baseline-model.json.gz": "32918d9e2886ea40660901934c0de7ebab07a7ad99af5afab3e9391a5af7c294"
+  },
+  "protectedWindows": 437,
+  "changedPourCount": 42,
+  "changes": [
+    {
+      "id": "m_pour_2930",
+      "kind": "modified",
+      "layer": "inner2",
+      "net": "VDDS_DDR",
+      "wholeChangedAreaMm2": 0.802025722778853,
+      "boundsNativeMm": [
+        -20.126,
+        -18.7759,
+        -13.049,
+        -12.474
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_2938",
+      "kind": "removed",
+      "layer": "inner2",
+      "net": "CM4_1V8",
+      "wholeChangedAreaMm2": 78.14254768879107,
+      "boundsNativeMm": [
+        -27.25,
+        14.524999999999999,
+        -9.60994557144091,
+        19.75
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_2967",
+      "kind": "modified",
+      "layer": "bottom",
+      "net": "VDD_3V3",
+      "wholeChangedAreaMm2": 0.23818326761910502,
+      "boundsNativeMm": [
+        25.59322320631665,
+        1.46339678325252,
+        26.326623401907693,
+        2.2003016135779445
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_2967_body_bcc376e4_1",
+      "kind": "added",
+      "layer": "bottom",
+      "net": "VDD_3V3",
+      "wholeChangedAreaMm2": 0.03349030453658458,
+      "boundsNativeMm": [
+        26.030478881451703,
+        1.9008212208349653,
+        26.30565395927257,
+        2.1759962986558334
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_2968",
+      "kind": "modified",
+      "layer": "inner4",
+      "net": "GND",
+      "wholeChangedAreaMm2": 0.23162552232039915,
+      "boundsNativeMm": [
+        -14.026,
+        -18.726,
+        -13.474,
+        -18.174
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_2986",
+      "kind": "modified",
+      "layer": "inner1",
+      "net": "GND",
+      "wholeChangedAreaMm2": 0.23162552232039915,
+      "boundsNativeMm": [
+        -14.026,
+        -18.726,
+        -13.474,
+        -18.174
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_2987",
+      "kind": "modified",
+      "layer": "top",
+      "net": "GPIO_IO",
+      "wholeChangedAreaMm2": 1.0428807661608037,
+      "boundsNativeMm": [
+        12.426155000000001,
+        -12.495500180105779,
+        14.430294000000004,
+        -11.600000999999999
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_2987_body_f9f7d140_1",
+      "kind": "added",
+      "layer": "top",
+      "net": "GPIO_IO",
+      "wholeChangedAreaMm2": 0.36737809365367025,
+      "boundsNativeMm": [
+        13.251000000000001,
+        -12.239001,
+        14.430294000000004,
+        -11.600000999999999
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_2990",
+      "kind": "modified",
+      "layer": "bottom",
+      "net": "GPIO_IO",
+      "wholeChangedAreaMm2": 0.007656664521451562,
+      "boundsNativeMm": [
+        14.44106814018268,
+        13.429,
+        14.577893052581217,
+        13.57863721958288
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_2996",
+      "kind": "removed",
+      "layer": "inner3",
+      "net": "CM4_1V8",
+      "wholeChangedAreaMm2": 9.165231260641209,
+      "boundsNativeMm": [
+        -10.449999999999996,
+        -13.107508,
+        17.425000000000004,
+        17.275
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_2999",
+      "kind": "modified",
+      "layer": "bottom",
+      "net": "GPIO_IO",
+      "wholeChangedAreaMm2": 1.7364406137198796,
+      "boundsNativeMm": [
+        19.288615649004328,
+        12.100225885977846,
+        22.320993353056277,
+        16.601917155612874
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_2999_body_bcc376e4_1",
+      "kind": "added",
+      "layer": "bottom",
+      "net": "GPIO_IO",
+      "wholeChangedAreaMm2": 0.17943940728520213,
+      "boundsNativeMm": [
+        19.2886194510584,
+        12.101125520732845,
+        20.092399299161816,
+        12.817754780820701
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_2999_body_bcc376e4_2",
+      "kind": "added",
+      "layer": "bottom",
+      "net": "GPIO_IO",
+      "wholeChangedAreaMm2": 0.013095095289723318,
+      "boundsNativeMm": [
+        19.288615649004328,
+        13.182245219179299,
+        19.454000000000665,
+        13.37751205258209
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3006",
+      "kind": "removed",
+      "layer": "inner1",
+      "net": "CM4_DUMP_DRAIN",
+      "wholeChangedAreaMm2": 7.761402153799256,
+      "boundsNativeMm": [
+        19.300000000000004,
+        -6.25,
+        24.875,
+        17.375
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3009",
+      "kind": "modified",
+      "layer": "bottom",
+      "net": "GPIO_IO",
+      "wholeChangedAreaMm2": 0.8223738960205107,
+      "boundsNativeMm": [
+        14.788888670776885,
+        -15.698472755122376,
+        15.653121409826028,
+        -13.125306460413666
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3009_i2csplit1",
+      "kind": "added",
+      "layer": "bottom",
+      "net": "GPIO_IO",
+      "wholeChangedAreaMm2": 0.0007781507122032123,
+      "boundsNativeMm": [
+        15.446000000000605,
+        -13.705604708644529,
+        15.494938291772005,
+        -13.671002000000003
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3009_i2csplit2",
+      "kind": "added",
+      "layer": "bottom",
+      "net": "GPIO_IO",
+      "wholeChangedAreaMm2": 0.008498907100943174,
+      "boundsNativeMm": [
+        15.446000000000605,
+        -14.193999999999999,
+        15.650360410183564,
+        -14.094395291355472
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3035",
+      "kind": "modified",
+      "layer": "top",
+      "net": "GPIO_IO",
+      "wholeChangedAreaMm2": 0.5086796421588934,
+      "boundsNativeMm": [
+        11.629,
+        13.182646376938166,
+        12.320002000000002,
+        14.00094297153074
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3037",
+      "kind": "removed",
+      "layer": "inner3",
+      "net": "CM4_EN1V8",
+      "wholeChangedAreaMm2": 4.65877438456061,
+      "boundsNativeMm": [
+        -17.0807715187092,
+        11.01715334352317,
+        25.430870229712678,
+        17.721608535050052
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3052",
+      "kind": "removed",
+      "layer": "inner1",
+      "net": "CM4_DUMP_GATE",
+      "wholeChangedAreaMm2": 3.546251797337813,
+      "boundsNativeMm": [
+        11.800000000000004,
+        -6.800000000000001,
+        26.325000000000006,
+        18.875
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3061",
+      "kind": "modified",
+      "layer": "bottom",
+      "net": "VDD_1V8",
+      "wholeChangedAreaMm2": 0.1532081658802701,
+      "boundsNativeMm": [
+        14.200225885977858,
+        -12.148654921679098,
+        15.055130101786277,
+        -11.022850511543767
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3083",
+      "kind": "modified",
+      "layer": "bottom",
+      "net": "GPIO_IO",
+      "wholeChangedAreaMm2": 0.6004812366130736,
+      "boundsNativeMm": [
+        20.000225885977848,
+        -9.994774114022151,
+        21.799774114022156,
+        -8.19543667660643
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3084",
+      "kind": "removed",
+      "layer": "bottom",
+      "net": "CM4_1V8",
+      "wholeChangedAreaMm2": 2.5438799254828077,
+      "boundsNativeMm": [
+        16.450225885977858,
+        16.30022588597786,
+        18.24977411402215,
+        18.099774114022146
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3086",
+      "kind": "removed",
+      "layer": "bottom",
+      "net": "CM4_1V8",
+      "wholeChangedAreaMm2": 2.5431926244078777,
+      "boundsNativeMm": [
+        -11.146549313471205,
+        14.559001772403136,
+        -9.053462296337656,
+        16.685000000000002
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3091",
+      "kind": "removed",
+      "layer": "bottom",
+      "net": "CM4_1V8",
+      "wholeChangedAreaMm2": 2.442698916021569,
+      "boundsNativeMm": [
+        -17.299774114022128,
+        18.100225885977856,
+        -15.500225885977855,
+        19.75
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3115",
+      "kind": "modified",
+      "layer": "bottom",
+      "net": "GPIO_IO",
+      "wholeChangedAreaMm2": 0.11137516292068392,
+      "boundsNativeMm": [
+        18.79808284438709,
+        -11.197953304439153,
+        20.499774114022156,
+        -9.918198844387039
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3118",
+      "kind": "removed",
+      "layer": "inner1",
+      "net": "CM4_EN1V8",
+      "wholeChangedAreaMm2": 2.160187291627741,
+      "boundsNativeMm": [
+        9.98917298352523,
+        11.065507420086337,
+        25.443133848573886,
+        19.172722144895445
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3125",
+      "kind": "removed",
+      "layer": "bottom",
+      "net": "CM4_1V8",
+      "wholeChangedAreaMm2": 2.060696850661005,
+      "boundsNativeMm": [
+        -10.699773999999998,
+        -17.459,
+        -8.945786999999996,
+        -16.050226
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3147",
+      "kind": "removed",
+      "layer": "bottom",
+      "net": "CM4_1V8",
+      "wholeChangedAreaMm2": 1.75851308134064,
+      "boundsNativeMm": [
+        -21.332574114022137,
+        14.524999999999999,
+        -19.533025885977864,
+        15.699774114022155
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3204",
+      "kind": "modified",
+      "layer": "bottom",
+      "net": "GPIO_IO",
+      "wholeChangedAreaMm2": 0.20597825260934588,
+      "boundsNativeMm": [
+        -0.5464839999999995,
+        -14.099540000000001,
+        0.199774000000005,
+        -13.178678999999999
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3204_body_5aca27f8_1",
+      "kind": "added",
+      "layer": "bottom",
+      "net": "GPIO_IO",
+      "wholeChangedAreaMm2": 0.01904869084802689,
+      "boundsNativeMm": [
+        -0.4118298063887518,
+        -13.35399999999991,
+        -0.0951168262544355,
+        -13.178678999999999
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3204_body_5aca27f8_2",
+      "kind": "added",
+      "layer": "bottom",
+      "net": "GPIO_IO",
+      "wholeChangedAreaMm2": 0.012796856218566749,
+      "boundsNativeMm": [
+        0.0846390000000028,
+        -14.042551857462247,
+        0.15400000000039152,
+        -13.745128583708427
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3213",
+      "kind": "removed",
+      "layer": "inner3",
+      "net": "CM4_1V8",
+      "wholeChangedAreaMm2": 1.1877084840311447,
+      "boundsNativeMm": [
+        -9.875,
+        -17.05,
+        -2.6712689999999952,
+        -15.0
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3225",
+      "kind": "removed",
+      "layer": "inner4",
+      "net": "CM4_DUMP_GATE",
+      "wholeChangedAreaMm2": 1.1128691363511587,
+      "boundsNativeMm": [
+        17.717384957729166,
+        -13.049799042270838,
+        26.300000000000004,
+        -6.699999999999999
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3265",
+      "kind": "modified",
+      "layer": "bottom",
+      "net": "GPIO_IO",
+      "wholeChangedAreaMm2": 0.03772137863024856,
+      "boundsNativeMm": [
+        0.06911650000000014,
+        -15.035886,
+        0.23259000000000185,
+        -14.578478
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3299",
+      "kind": "modified",
+      "layer": "top",
+      "net": "VDD_3V3",
+      "wholeChangedAreaMm2": 0.011008986826133577,
+      "boundsNativeMm": [
+        14.726927593187739,
+        2.7609999999999992,
+        14.96020965811609,
+        2.81981082293143
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3334",
+      "kind": "removed",
+      "layer": "inner4",
+      "net": "GPIO_1V8",
+      "wholeChangedAreaMm2": 0.4877686919745014,
+      "boundsNativeMm": [
+        -7.574999999999996,
+        -17.4,
+        -5.093933999999997,
+        -15.35
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3425",
+      "kind": "removed",
+      "layer": "inner3",
+      "net": "CM4_1V8",
+      "wholeChangedAreaMm2": 0.21645649650500107,
+      "boundsNativeMm": [
+        0.8509090000000015,
+        -14.25,
+        2.2614360000000033,
+        -13.59463
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3580",
+      "kind": "removed",
+      "layer": "inner2",
+      "net": "CM4_1V8",
+      "wholeChangedAreaMm2": 0.08420402035361095,
+      "boundsNativeMm": [
+        17.1862543926051,
+        17.036254392605095,
+        17.51374560739491,
+        17.363745607394904
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3592",
+      "kind": "removed",
+      "layer": "inner2",
+      "net": "CM4_1V8",
+      "wholeChangedAreaMm2": 0.081478948127,
+      "boundsNativeMm": [
+        -9.963746,
+        -17.113746,
+        -9.636253999999994,
+        -16.81
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3679",
+      "kind": "removed",
+      "layer": "inner4",
+      "net": "GPIO_1V8",
+      "wholeChangedAreaMm2": 0.05044304442749999,
+      "boundsNativeMm": [
+        -1.8960659999999976,
+        -14.935,
+        -1.4502219999999966,
+        -14.700025
+      ],
+      "protectedHits": []
+    },
+    {
+      "id": "m_pour_3741",
+      "kind": "removed",
+      "layer": "bottom",
+      "net": "CM4_1V8",
+      "wholeChangedAreaMm2": 0.014669793533999304,
+      "boundsNativeMm": [
+        -10.067882999999995,
+        -17.849774,
+        -9.532117,
+        -17.809
+      ],
+      "protectedHits": []
+    }
+  ],
+  "incrementalProtectedCopperUnchanged": true,
+  "limits": [
+    "Actual copper-pour lineage only, not a full release or electrical gate",
+    "No baseline/reference edits or assertion that the historical baseline matches recovered native",
+    "No claim about traces, drills, components, SI or mounted tests"
+  ],
+  "manufacturingHold": true
+}

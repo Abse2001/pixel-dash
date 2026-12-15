@@ -1,0 +1,56 @@
+{
+  "nativeSha256": "a2c3f654018bd4b3829adb18f22870cec0380e6b935eb3959badf84b0e1159d4",
+  "producerSha256": "b19515b2b3ad5503eaa403d54d9839128ba9e9f30098d41cc428a29a3e081854",
+  "geometryHelperSha256": "84ab5d0e3758a6a238e2db9070ef5ff6d00758e0983cccd31595dcb22c699849",
+  "routeCount": 4,
+  "routes": [
+    {
+      "route": "pcb_trace_adv_fourvia_m_via_817_bottom",
+      "net": "GND",
+      "layer": "bottom",
+      "minimumForeignCopperGapMm": 0.6499999999999999,
+      "minimumNonterminalBoreGapMm": 1.4245660715180826,
+      "explicitSameNetViaTerminalIds": [
+        "m_via_817"
+      ],
+      "findings": [],
+      "all438RegionSupportsExterior": true
+    },
+    {
+      "route": "pcb_trace_adv_fourvia_bridge_m_via_813_bottom",
+      "net": "GND",
+      "layer": "bottom",
+      "minimumForeignCopperGapMm": 0.10097322318745318,
+      "minimumNonterminalBoreGapMm": 0.3755507067221068,
+      "explicitSameNetViaTerminalIds": [],
+      "findings": [],
+      "all438RegionSupportsExterior": true
+    },
+    {
+      "route": "pcb_trace_adv_fourvia_bridge_m_via_813_inner1",
+      "net": "GND",
+      "layer": "inner1",
+      "minimumForeignCopperGapMm": 0.10123175571949204,
+      "minimumNonterminalBoreGapMm": 0.4196606814311059,
+      "explicitSameNetViaTerminalIds": [],
+      "findings": [],
+      "all438RegionSupportsExterior": true
+    },
+    {
+      "route": "pcb_trace_adv_fourvia_alternate_m_via_870_top",
+      "net": "SYSBOOT5",
+      "layer": "top",
+      "minimumForeignCopperGapMm": 0.10028559183898578,
+      "minimumNonterminalBoreGapMm": 0.20057641192199327,
+      "explicitSameNetViaTerminalIds": [
+        "m_via_836",
+        "m_via_870"
+      ],
+      "findings": [],
+      "all438RegionSupportsExterior": true
+    }
+  ],
+  "findings": [],
+  "passed": true,
+  "existingDrcOrManufacturingPassed": false
+}
