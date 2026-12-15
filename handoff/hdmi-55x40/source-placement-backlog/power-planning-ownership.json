@@ -1,0 +1,198 @@
+{
+  "basisNativeSha256": "0a5db20fdaf9821f4acc230e22bb55caf72caba06767f4dcafec19f9b2293a1d",
+  "asOfWorkerInputSha256": "0698200e7509679eb0d3628e1d7c220609e8bd138ea3eeffdc4b2b9b48765ede",
+  "inputWorkerPath": "/workspace/hdmi-carrier-ldo/handoff/hdmi-55x40/adv-quiet-star-candidate/source-port-eco.json",
+  "workerPacketNotYetIntegrated": true,
+  "actualOldPortGuardsVerified": 54,
+  "unplacedSourcePortOperations": [
+    {
+      "component": "C_ISO_A0",
+      "pin": "1",
+      "sourcePortId": "source_port_adv_C_ISO_A0_1",
+      "expectedOldSourcePortSha256": "fd026b2636ee5cd6051ccc86cc08c96b10fce798abc2d85801f5c750bcef8e17",
+      "expectedOldNet": "GPIO_IO",
+      "newNet": "CM4_3V3"
+    },
+    {
+      "component": "C_ISO_A1",
+      "pin": "1",
+      "sourcePortId": "source_port_adv_C_ISO_A1_1",
+      "expectedOldSourcePortSha256": "1e5aa0987ab9eb1c509a0f5d114d4d6b666b9b22634daa167aa8b328a486a608",
+      "expectedOldNet": "GPIO_IO",
+      "newNet": "CM4_3V3"
+    },
+    {
+      "component": "C_ISO_A2",
+      "pin": "1",
+      "sourcePortId": "source_port_adv_C_ISO_A2_1",
+      "expectedOldSourcePortSha256": "2f44d7239946cc23a7a05a129da9b7d56a37dfeecb55e0a13e4b873ffa696694",
+      "expectedOldNet": "GPIO_IO",
+      "newNet": "CM4_3V3"
+    },
+    {
+      "component": "C_ISO_A3",
+      "pin": "1",
+      "sourcePortId": "source_port_adv_C_ISO_A3_1",
+      "expectedOldSourcePortSha256": "ec527c039005159ec76add62762e06bff62514d105e8b4096d6f1bca1236db32",
+      "expectedOldNet": "GPIO_IO",
+      "newNet": "CM4_3V3"
+    },
+    {
+      "component": "C_ISO_A4",
+      "pin": "1",
+      "sourcePortId": "source_port_adv_C_ISO_A4_1",
+      "expectedOldSourcePortSha256": "bfa85ab04412148f20884527aa18fe00661be45722261710ccd16f1c061a1dee",
+      "expectedOldNet": "GPIO_IO",
+      "newNet": "CM4_3V3"
+    },
+    {
+      "component": "R_VIDEO_OE",
+      "pin": "1",
+      "sourcePortId": "source_port_adv_R_VIDEO_OE_1",
+      "expectedOldSourcePortSha256": "08574967365057951126db2dbff172930d75a34a72fd931c9c48d3d598b20d07",
+      "expectedOldNet": "GPIO_IO",
+      "newNet": "CM4_3V3"
+    },
+    {
+      "component": "R_VIDEO_OE",
+      "pin": "2",
+      "sourcePortId": "source_port_adv_R_VIDEO_OE_2",
+      "expectedOldSourcePortSha256": "e2feb3ed5284c3afd73236d81db1e6b41808c82305b54ce3c7ab947aba4d01ae",
+      "expectedOldNet": "ADV_VIDEO_OE_N",
+      "newNet": "HW_ADV_VIDEO_OE_N"
+    },
+    {
+      "component": "L_ADV_3",
+      "pin": "1",
+      "sourcePortId": "source_port_adv_L_ADV_3_1",
+      "expectedOldSourcePortSha256": "49e62b07be3ab4dd841058d2213042a3affab80b52904ca29e5df2b603ea5246",
+      "expectedOldNet": "VDD_3V3",
+      "newNet": "CARRIER_LDO_3V3"
+    },
+    {
+      "component": "C_ADV_PIN1",
+      "pin": "1",
+      "sourcePortId": "source_port_adv_C_ADV_PIN1_1",
+      "expectedOldSourcePortSha256": "5e1488e533f8097f1eb4e0cdf42defbc2a31d56fce9949137251acc9cb5a85b4",
+      "expectedOldNet": "ADV_DVDD_1V8",
+      "newNet": "ADV_1V8_STAR"
+    },
+    {
+      "component": "C_ADV_PIN11",
+      "pin": "1",
+      "sourcePortId": "source_port_adv_C_ADV_PIN11_1",
+      "expectedOldSourcePortSha256": "76441a191f87a93837479ee92bd32011bbe522fc3b7e5c9a2bec362be32bd786",
+      "expectedOldNet": "ADV_DVDD_1V8",
+      "newNet": "ADV_1V8_STAR"
+    },
+    {
+      "component": "C_ADV_PIN12",
+      "pin": "1",
+      "sourcePortId": "source_port_adv_C_ADV_PIN12_1",
+      "expectedOldSourcePortSha256": "6dd842ade369d8dd132496569a42dec99c499286ca01c8346292b81f80fd2070",
+      "expectedOldNet": "ADV_PLL_1V8",
+      "newNet": "ADV_1V8_STAR"
+    },
+    {
+      "component": "C_ADV_PIN13",
+      "pin": "1",
+      "sourcePortId": "source_port_adv_C_ADV_PIN13_1",
+      "expectedOldSourcePortSha256": "4047d35a029a83f7dc2bba22ff99d6e0384e64e1851e55fb81fb18680070ae81",
+      "expectedOldNet": "ADV_PLL_1V8",
+      "newNet": "ADV_1V8_STAR"
+    },
+    {
+      "component": "C_ADV_PIN15",
+      "pin": "1",
+      "sourcePortId": "source_port_adv_C_ADV_PIN15_1",
+      "expectedOldSourcePortSha256": "db7daa4e0cc1f32760c08588a9be2c674075848c8973d007cd6a911a13b9f0d3",
+      "expectedOldNet": "ADV_AVDD_1V8",
+      "newNet": "ADV_1V8_STAR"
+    },
+    {
+      "component": "C_ADV_PIN19",
+      "pin": "1",
+      "sourcePortId": "source_port_adv_C_ADV_PIN19_1",
+      "expectedOldSourcePortSha256": "982eee7e5a5992d80c4f0328b96ff3e330cd41bf395a8078bfc8117c91209d3e",
+      "expectedOldNet": "ADV_AVDD_1V8",
+      "newNet": "ADV_1V8_STAR"
+    },
+    {
+      "component": "C_ADV_PIN25",
+      "pin": "1",
+      "sourcePortId": "source_port_adv_C_ADV_PIN25_1",
+      "expectedOldSourcePortSha256": "5458af5b29c6f5219ae54ce9f0a77c437b2c0bbb11cbd254220129f917262b8d",
+      "expectedOldNet": "ADV_AVDD_1V8",
+      "newNet": "ADV_1V8_STAR"
+    },
+    {
+      "component": "C_ADV_PIN31",
+      "pin": "1",
+      "sourcePortId": "source_port_adv_C_ADV_PIN31_1",
+      "expectedOldSourcePortSha256": "792910ca041c8714e52c8448214b34961f341abb9613e86df31e110768e01456",
+      "expectedOldNet": "ADV_DVDD_1V8",
+      "newNet": "ADV_1V8_STAR"
+    },
+    {
+      "component": "C_ADV_PIN51",
+      "pin": "1",
+      "sourcePortId": "source_port_adv_C_ADV_PIN51_1",
+      "expectedOldSourcePortSha256": "19efc24c5880d0e964e4e3ac89d37c5b638d67411cfa66ae6575c153c3fe49a7",
+      "expectedOldNet": "ADV_DVDD_1V8",
+      "newNet": "ADV_1V8_STAR"
+    },
+    {
+      "component": "C_ISO_B0",
+      "pin": "1",
+      "sourcePortId": "source_port_adv_C_ISO_B0_1",
+      "expectedOldSourcePortSha256": "105b734f0da4162e3b44834a566c57c461f65981a68400ac83210e1c2edf33e6",
+      "expectedOldNet": "ADV_DVDD_1V8",
+      "newNet": "ADV_1V8_STAR"
+    },
+    {
+      "component": "C_ISO_B1",
+      "pin": "1",
+      "sourcePortId": "source_port_adv_C_ISO_B1_1",
+      "expectedOldSourcePortSha256": "56c18e58004c5bdec292eb44ac31e20403169de9291951be873acbceebaae24d",
+      "expectedOldNet": "ADV_DVDD_1V8",
+      "newNet": "ADV_1V8_STAR"
+    },
+    {
+      "component": "C_ISO_B2",
+      "pin": "1",
+      "sourcePortId": "source_port_adv_C_ISO_B2_1",
+      "expectedOldSourcePortSha256": "ccb81784c977adcb7f22eabc827f2b66acd83727b73a7baadd7968184d951ac0",
+      "expectedOldNet": "ADV_DVDD_1V8",
+      "newNet": "ADV_1V8_STAR"
+    },
+    {
+      "component": "C_ISO_B3",
+      "pin": "1",
+      "sourcePortId": "source_port_adv_C_ISO_B3_1",
+      "expectedOldSourcePortSha256": "db1c912fd4833a3a018eafaf1d4b0241daab30c89ad0d7083d2f699ddb990940",
+      "expectedOldNet": "ADV_DVDD_1V8",
+      "newNet": "ADV_1V8_STAR"
+    },
+    {
+      "component": "C_ISO_B4",
+      "pin": "1",
+      "sourcePortId": "source_port_adv_C_ISO_B4_1",
+      "expectedOldSourcePortSha256": "aa126135aba4ee9d4c5ef57abbdfcc259ac801e8c877b6641d901643bcae91c1",
+      "expectedOldNet": "ADV_DVDD_1V8",
+      "newNet": "ADV_1V8_STAR"
+    }
+  ],
+  "proposedRetireUnplaced": [
+    "L_ADV_D",
+    "L_ADV_A",
+    "L_ADV_P",
+    "C_ADV_D",
+    "C_ADV_A",
+    "C_ADV_P"
+  ],
+  "retainedRVideoOe": "10k explicitlyrepurposedGPIO_IO/oldsharedOE\u2192CM4_3V3/HW_ADV_VIDEO_OE_N. New2.2kSWpullup separate; never addduplicateHW10k.",
+  "retainedLAdv3": "Original10uH3V3placeholder staysconditional. Input movesVDD_3V3\u2192CARRIER_LDO_3V3, outputADV_3V3 unchanged.",
+  "powerWorkerConfirmedTheseDispositions": true,
+  "sourceAdopted": false,
+  "manufacturingApproval": false
+}

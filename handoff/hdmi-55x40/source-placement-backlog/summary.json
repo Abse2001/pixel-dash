@@ -1,0 +1,36 @@
+{
+  "nativeSha256": "0a5db20fdaf9821f4acc230e22bb55caf72caba06767f4dcafec19f9b2293a1d",
+  "checkerSha256": "bc1eb95306117529abecae6ba7e0fcd809e1a60a368c942bd6bb41585713919f",
+  "sourceComponents": 291,
+  "pcbComponents": 235,
+  "unplaced": 56,
+  "resistors": 28,
+  "capacitors": 24,
+  "inductors": 4,
+  "allCurrentUnplacedMpnsMissing": true,
+  "immediateRcPlanningSubset": 48,
+  "heldPlanningSubset": 8,
+  "duplicateReferenceOrIdFound": false,
+  "duplicateTwoTerminalResistorCohortsFound": false,
+  "topologicallyRepeatedCapacitorsAreNotDeletionEvidence": true,
+  "roles": {
+    "Original domain bulk/filter capacitor": 4,
+    "ADV local supply-pin bypass": 10,
+    "AVC local supply bypass": 10,
+    "Original LC filter series element": 4,
+    "Connector DDC pull-up": 2,
+    "HPD pulldown": 1,
+    "Isolated PCLK series damping": 1,
+    "ADV external reference resistor": 1,
+    "Host-side I2C pull-up": 2,
+    "Isolated receiver-signal inactive pulldown": 20,
+    "Original shared active-low video-OE pull-up; ECO required": 1
+  },
+  "futureSiSurvivorSubset": "Current48 R/C planning plus8held. Conditional future49R/C only after threebulk/threeLretirements AND exactoldOE\u2192HWOEreuse ECO; plus one remaining3V3inductor; excludes entirely new power/PG hardware",
+  "proposalInputsSha256": {
+    "handoff/hdmi-55x40/adv-passive-proposal/passive-catalog.proposed.json": "da4dda43ab257509986fb2306c6049eeae953b53e5031d86f3dcacd5b87d2951",
+    "handoff/hdmi-55x40/adv7513-candidate/adv7513-isolated-vga.json": "a094fa823cd5cf02e1967567059b35f78afeea2aed5b8b4ce296fca3c42f9ba3"
+  },
+  "sourceGraphModified": false,
+  "manufacturingApproval": false
+}

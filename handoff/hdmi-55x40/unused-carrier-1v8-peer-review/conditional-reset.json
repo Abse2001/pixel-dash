@@ -1,0 +1,37 @@
+{
+  "contractSha256": "18630a4f3c321c8c6d0c018436756416fc9e74bde03061e236c386efcb3a45de",
+  "checkerSha256": "930b6057d75d0680218b344ae0b9ba92454c816ac62408c5f8cc45ea822b737b",
+  "primaryTps3808PdfSha256": "b25476cfb25be6ec75733b5a468123cc01a57996e4d75981cef11523876b0c83",
+  "primaryTps3808Revision": "SBVS050N Aug2026",
+  "primaryFullTempFixedVITHiFraction": ".015",
+  "primaryFixedHysteresisMaximumFraction": ".025",
+  "conditionalConservativeRiseV": "3.19395125",
+  "conditionalExternalLowV": "3.2351641384114997",
+  "conditionalSenseLowV": "3.2531641384114997",
+  "conditionalExternalMarginV": "0.0412128884114997",
+  "conditionalSenseMarginV": "0.0592128884114997",
+  "worst10kPullupCurrentA": "0.00035",
+  "remainingDot4mAFixtureBeforeOtherLoadsA": "0.00005",
+  "tca9517EnableLowInputSourceCurrentMaxA": "0.000030",
+  "tca9517EnableCurrentFixture": "VI=.2V,VCCB2.7..5.5V; not a universal loading guarantee",
+  "runPgEdgeHold": "ExistingSN74LVC1G07DBVR CPU_COLD input rise/fall-rate qualification unresolved; separate explicitSchmitt proposal is not adopted",
+  "resetCtNative": "OPEN; C_CM4_PG3 is VDDS_RTC bypass, not a timing capacitor",
+  "openCtTableDelayMs": [
+    12,
+    20,
+    28
+  ],
+  "delayFixture": "RL100k CL50pF; not actual10k plus header/probe loads",
+  "senseFalling20us": "TYPICAL ONLY; not a guaranteed maximum",
+  "retirementIntent": "Remove unused1V8 buck and subsequentPG1release stage only under named3V3-only profile",
+  "sourceClosureIsNotResetTimingOrVoltageGuarantee": true,
+  "currentV35HasAdoptedLt3041": false,
+  "functionalOrHardwareApproval": false,
+  "remaining": [
+    "KeepVDDS_RTC within specified1.7..6.5V range; lowVDD/startup behavior and slew fixtures are separate",
+    "All internal and external RUN_PG leakage/pullups must fit0.4mA sink fixture below1.8V; TCA9517ENalone can source30uA and apparent50uA remainder is not an external allowance",
+    "Actual source/load/inrush/brownout/reset waveforms must be measured; table timing and conditionalLDO margin do not prove them",
+    "Rebuild exact held native then rerun source/physical/Cu/DRC/CAM/protected gates; eight source-singleton headers are not physical isolation proof"
+  ],
+  "manufacturingHold": true
+}

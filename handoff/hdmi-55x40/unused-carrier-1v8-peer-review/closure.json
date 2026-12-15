@@ -1,0 +1,70 @@
+{
+  "nativeSha256": "0a5db20fdaf9821f4acc230e22bb55caf72caba06767f4dcafec19f9b2293a1d",
+  "peerLedgerSha256": "be5409c70de92eb4f962bf5832d6088c4526107ff159fb31920266d16e4dee06",
+  "checkerSha256": "bde2b42865879504948a4909e6c8cfe3a1176df05376ed9f6a66e8dde3e9cfc9",
+  "authoredPlanSha256": "50866f2990f0520d6854fa5c9713ee95c4e69c2c65a427953877ab20ba5851ef",
+  "sourceClosurePassed": true,
+  "privateSw1AliasIndependentlyBound": true,
+  "ownedComponents": 15,
+  "ownedSourcePorts": 41,
+  "privateCopperCounts": {
+    "pcb_via": 14,
+    "pcb_trace": 10,
+    "pcb_copper_pour": 18
+  },
+  "affectedSourceTracesRequiringRebuild": 40,
+  "privateCohorts": {
+    "CM4_1V8": {
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net159",
+      "sourceEndpoints": 5,
+      "survivingPortIds": []
+    },
+    "CM4_FB1": {
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net158",
+      "sourceEndpoints": 3,
+      "survivingPortIds": []
+    },
+    "CM4_EN1V8": {
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net156",
+      "sourceEndpoints": 5,
+      "survivingPortIds": [
+        "source_port_1066"
+      ]
+    },
+    "CM4_DUMP_GATE": {
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net161",
+      "sourceEndpoints": 3,
+      "survivingPortIds": []
+    },
+    "CM4_DUMP_DRAIN": {
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net162",
+      "sourceEndpoints": 2,
+      "survivingPortIds": []
+    },
+    "CM4_SW1": {
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net157",
+      "sourceLabelAbsent": true,
+      "authoredPlanAliasProved": true,
+      "sourceEndpoints": 2,
+      "retainedEndpoints": 0
+    }
+  },
+  "isolatedHeaderSingletons": 8,
+  "runPgEndpointsBefore": 9,
+  "runPgEndpointsAfter": 9,
+  "onlyProposedPortRebind": "source_port_1066",
+  "pg3SenseAlreadyLimited3V3": true,
+  "pg3CtOpen": true,
+  "pg3BypassIsNotTimingCap": true,
+  "profile": "Held PRIMARY AUX3003V3 only, not old1.8 or600mA variant",
+  "sourceGeometryModified": false,
+  "functionalOrHardwareApproval": false,
+  "requirements": [
+    "Atomic15-component removal plusPG3RESET source rebind and actual reroute, not a metadata-only net swap",
+    "Rebuild40affected source-trace interactions without dangling source/PCB references",
+    "Do not delete globalVIN5/GND/VDDS_RTC/CM4_3V3 copper under this private ownership",
+    "OldPG1release delay removed intentionally only for3V3-only profile",
+    "Actualcommon-native connectivity, body, drill/DFM/CAM/protected-object and reset/backfeed hardware checks required"
+  ],
+  "manufacturingHold": true
+}

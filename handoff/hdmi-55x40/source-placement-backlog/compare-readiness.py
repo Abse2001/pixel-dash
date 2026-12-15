@@ -1,0 +1,9 @@
+#!/usr/bin/env python3
+"""Independent comparison of exact v35 source/port/value/ref planning manifests."""
+import argparse,gzip,hashlib,json
+from pathlib import Path
+p=argparse.ArgumentParser();p.add_argument('backlog_gzip',type=Path);p.add_argument('peer_manifest',type=Path);p.add_argument('output',type=Path);a=p.parse_args();own=json.loads(gzip.decompress(a.backlog_gzip.read_bytes()));raw=a.peer_manifest.read_bytes();peer=json.loads(raw);byref={q['reference']:q for q in own};assert peer['nativeSha256']=='0a5db20fdaf9821f4acc230e22bb55caf72caba06767f4dcafec19f9b2293a1d';assert len(peer['entries'])==len(byref)==56;checked=0
+for e in peer['entries']:
+ q=byref[e['ref']];assert q['source']==e['sourceComponent'] and q['sourceComponentSha256']==e['sourceComponentSha256'];assert q['proposedPart']==e['selection'];ours={v['nativePort']['source_port_id']:(v['nativePort'],v['sourcePortSha256'],v['netName']) for v in q['terminals']};theirs={v['record']['source_port_id']:(v['record'],v['sha256'],v['net']) for v in e['sourcePorts']};assert ours==theirs;assert (e['status']=='ELIGIBLE_FOR_GUARDED_PLACEMENT')==(not q['heldFromImmediatePlacementPlanning']);checked+=len(e['sourcePorts'])
+assert checked==112 and peer['eligibleCount']==48 and peer['heldCount']==8
+a.output.write_text(json.dumps(dict(nativeSha256=peer['nativeSha256'],peerManifestSha256=hashlib.sha256(raw).hexdigest(),peerProducerSha256=peer['producerSha256'],checkerSha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),peerWorkPath=str(a.peer_manifest),peerPacketNotYetIntegrated=True,all56SourceRowsAnd112FullPortRowsAndCanonicalHashesMatched=True,all56ProposedSelectionRecordsMatched=True,planningClassificationsMatched=dict(eligibleRc=48,held=8),physicalAdoption=False,sourceDeletionApproved=False,manufacturingApproval=False),indent=2)+'\n');print('56 source records /112 port rows /48+8 planning classifications match')
