@@ -1,0 +1,146 @@
+{
+  "mode": "3.3",
+  "carrierLoadRail": "3.3",
+  "scope": "VDD_3V3,GPIO_1V8,GPIO_IO",
+  "pitchMm": 0.025,
+  "copperTemperatureC": 85.0,
+  "selectorMpn": "PT0402-R-070RL",
+  "selectorMaxResistanceOhm": 0.011,
+  "solverSha256": "15faddf40def0a87d069cd40d402ae3c5c16afff172b0db85261584cee2e4519",
+  "circuitSha256": "5f0dbdccd268ae7019fff969cc395c500adc8f9d9bc7bdc8e57471a0b83cc53e",
+  "planSha256": "0349dc98bb4f8c8602115923eefd3d7115adc78717484254afd4e7a4fcfc9334",
+  "assumptions": "85.0 C copper, nominal 15.2 um inner/35 um outer, 18 um via plating; DC only; 1.25 A PMIC input stress; 600 mA on one carrier output; approximate layer depths. Regulator feedback references included. Main LDO corners conservatively combine 2% accuracy, 1% line, 1% load; GPIO LDO uses 2%. Excludes connector contact resistance and transient ripple. HDMI uses the JLC06101H-3313 copper stackup and includes MS7210 table 9.2 1080p60 maximum domain currents apportioned across the corresponding pins, both DDC and host I2C pull-ups low, and a 1 mA TLV755P ground-current allowance. HDMI 1.2 V regulator accuracy and load regulation use a combined 2% DC estimate.",
+  "rails": {
+    "VDD_3V3": {
+      "copperLossMw": 6.208822752443491,
+      "kclResidualA": 8.171241461241152e-14,
+      "currentA": 0.39474320741215935,
+      "worstDcDropMv": 18.12126972345556,
+      "maxSinkDeltaMv": -10.496937580649169,
+      "source": "U_PMIC.pin43",
+      "feedbackReference": null,
+      "pitchMm": 0.025,
+      "loadPointDeltaMv": {
+        "U1": -11.195825310999453,
+        "D_HDMI_CEC_BIAS.pin2": -17.978091168308023,
+        "V_R_GPIO_3V3_pin1": -18.12126972345556
+      },
+      "worstLoadPoints": [
+        {
+          "name": "V_R_GPIO_3V3_pin1",
+          "deltaMv": -18.12126972345556
+        },
+        {
+          "name": "D_HDMI_CEC_BIAS.pin2",
+          "deltaMv": -17.978091168308023
+        },
+        {
+          "name": "P_U1_J14",
+          "deltaMv": -11.195825310999453
+        },
+        {
+          "name": "P_U1_H14",
+          "deltaMv": -11.195785267811456
+        },
+        {
+          "name": "P_U1_N15",
+          "deltaMv": -10.537859323752206
+        },
+        {
+          "name": "P_U1_R15",
+          "deltaMv": -10.496937580649169
+        }
+      ],
+      "lowDc": 3.1498787302765443,
+      "highDc": 3.432,
+      "lowAtReference": 3.1679999999999997,
+      "highNoLoad": 3.432,
+      "allowed": [
+        3.135,
+        3.465
+      ]
+    },
+    "GPIO_IO": {
+      "copperLossMw": 1.8214097677444414,
+      "kclResidualA": 4.263256414560601e-14,
+      "currentA": 0.2646135777825297,
+      "worstDcDropMv": 7.813132483218833,
+      "maxSinkDeltaMv": -0.6931063546539428,
+      "source": "R_GPIO_3V3.pin2",
+      "feedbackReference": null,
+      "pitchMm": 0.025,
+      "loadPointDeltaMv": {
+        "U_HDMI.pin1": -0.841131020171689,
+        "U_HDMI.pin34": -1.07123137819159,
+        "R_HDMI_I2C_SCL_PU.pin2": -0.8335423855164038,
+        "R_HDMI_I2C_SDA_PU.pin2": -0.6931063546539428,
+        "U_HDMI_3V3.pin4": -0.9863235701053168,
+        "U1@VDDSHV1": -7.378752668483581,
+        "U1@VDDSHV3": -6.506232558568237,
+        "U1@VDDSHV5": -6.211355230572213,
+        "U1@VDDSHV6": -7.813132483218833,
+        "R_PCLK_TERM_UP.pin2": -0.7572729799166065
+      },
+      "worstLoadPoints": [
+        {
+          "name": "P_U1_E10",
+          "deltaMv": -7.813132483218833
+        },
+        {
+          "name": "P_U1_N5",
+          "deltaMv": -7.8056524746098574
+        },
+        {
+          "name": "P_U1_E11",
+          "deltaMv": -7.802346260755625
+        },
+        {
+          "name": "P_U1_E12",
+          "deltaMv": -7.798427919643089
+        },
+        {
+          "name": "P_U1_E13",
+          "deltaMv": -7.779858618671764
+        },
+        {
+          "name": "P_U1_P5",
+          "deltaMv": -7.730483040001022
+        },
+        {
+          "name": "P_U1_F14",
+          "deltaMv": -7.544921825835689
+        },
+        {
+          "name": "P_U1_P6",
+          "deltaMv": -7.4635308196945465
+        },
+        {
+          "name": "P_U1_G14",
+          "deltaMv": -7.401764186408608
+        },
+        {
+          "name": "P_U1_P7",
+          "deltaMv": -7.378752668483581
+        },
+        {
+          "name": "P_U1_P8",
+          "deltaMv": -7.232587451720789
+        },
+        {
+          "name": "P_U1_P13",
+          "deltaMv": -6.506232558568237
+        }
+      ],
+      "lowDc": 3.139154848437718,
+      "highDc": 3.432,
+      "allowed": [
+        3.135,
+        3.465
+      ],
+      "selectorMaxResistanceOhm": 0.011,
+      "upstreamTap": "V_R_GPIO_3V3_pin1",
+      "upstreamTapLowDc": 3.1498787302765443
+    }
+  },
+  "dcFailures": []
+}

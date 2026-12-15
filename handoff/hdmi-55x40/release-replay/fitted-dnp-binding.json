@@ -1,0 +1,50 @@
+{
+  "1.8": {
+    "camPlanSha256": "80a4586b6b87f8908613ae4dfa307d34944189efea08ae6217b1fcf201ad81f6",
+    "dcPlanSha256": "ff47bd4b24f109919329f8a59fa1887af64621531c1e0125aa17b56f9ec7b4e9",
+    "annotations": [
+      {
+        "name": "R_GPIO_3V3",
+        "manufacturerPartNumber": "DNP",
+        "pcbDoNotPlace": true,
+        "pcbComponentId": "pcb_component_195"
+      },
+      {
+        "name": "D_PCLK_CLAMP",
+        "manufacturerPartNumber": "DNP",
+        "pcbDoNotPlace": true,
+        "pcbComponentId": "pcb_component_pclk_termination_D_PCLK_CLAMP"
+      }
+    ],
+    "unresolvedPopulationMetadata": [
+      {
+        "name": "C_CM4_EN1V8",
+        "manufacturerPartNumber": "DNP",
+        "pcbDoNotPlace": false,
+        "action": "not changed; population metadata needs review"
+      }
+    ],
+    "scope": "CAM assembly-population metadata only; electrical DC plans and all native copper/pads remain unchanged."
+  },
+  "3.3": {
+    "camPlanSha256": "0349dc98bb4f8c8602115923eefd3d7115adc78717484254afd4e7a4fcfc9334",
+    "dcPlanSha256": "0349dc98bb4f8c8602115923eefd3d7115adc78717484254afd4e7a4fcfc9334",
+    "annotations": [
+      {
+        "name": "R_GPIO_1V8",
+        "manufacturerPartNumber": "DNP",
+        "pcbDoNotPlace": true,
+        "pcbComponentId": "pcb_component_196"
+      }
+    ],
+    "unresolvedPopulationMetadata": [
+      {
+        "name": "C_CM4_EN1V8",
+        "manufacturerPartNumber": "DNP",
+        "pcbDoNotPlace": false,
+        "action": "not changed; population metadata needs review"
+      }
+    ],
+    "scope": "CAM assembly-population metadata only; electrical DC plans and all native copper/pads remain unchanged."
+  }
+}
