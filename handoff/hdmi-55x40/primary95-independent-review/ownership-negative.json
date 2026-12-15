@@ -1,0 +1,8 @@
+{
+  "case": "Actual apply with deleted retirement owner",
+  "exitCode": 1,
+  "ownershipDigestRejected": true,
+  "stdout": "",
+  "stderr": "Traceback (most recent call last):\n  File \"/workspace/hdmi-primary95-corrected-independent/apply-to-candidate.py\", line 8, in <module>\n    c=json.loads((p/'contract.json').read_text());proof=json.loads((p/'source-proof.json').read_text());obytes=(p/'ownership-contract.json').read_bytes();assert sha(obytes)==c['ownershipContractSha256'],'Ownership contract hash mismatch';o=json.loads(obytes);intentbytes=(p/'source-intent.circuit.json').read_bytes();fragmentbytes=(p/'combined-95parts.fragment.json').read_bytes()\n                                                                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Ownership contract hash mismatch\n",
+  "outputWritten": false
+}
