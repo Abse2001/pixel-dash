@@ -1,0 +1,3645 @@
+{
+  "scope": "Bind 46 unplaced passives to actual held62 source ports and reviewed lands.\n\nProduces guarded source-only MPN operations and coordinate-free footprint\ntemplates. It does not place parts or edit a native board.\n",
+  "producerSha256": "01239441b6aa4b78d5a9e7cef8dbec8601e6cf53d18834420dda5f2c9be6b980",
+  "nativeSha256": "e5fd693bcc4eb25474ea7d4dbd9e39af6e8c3f913732e18fb2d83b7d62ab25ce",
+  "catalogueSha256": "da4dda43ab257509986fb2306c6049eeae953b53e5031d86f3dcacd5b87d2951",
+  "sourceReviewSha256": "be3f47c3ca267eb7caefc5cc70bc564bff9635b8310b68a77fab0a79ae7aa5f3",
+  "parts": [
+    {
+      "ref": "R_ADV_PCLK",
+      "sourceComponentId": "source_component_adv_R_ADV_PCLK",
+      "currentSourceSha256": "da11cd4c44361d0fbca7868daaea36430747621e203b6fd16714e4bb65a57193",
+      "manufacturerPartNumber": "TNPW040233R0BEED",
+      "nominalSI": 33,
+      "kind": "resistor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_R_ADV_PCLK_1",
+          "sourcePortSha256": "531066107187ebc86ee5ff0369fb696f4c9566dc1e2c718588e4aed326777376",
+          "netKey": "adv_alternative_ISO_LCD_PCLK_UPSTREAM",
+          "net": "ISO_LCD_PCLK_UPSTREAM"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_R_ADV_PCLK_2",
+          "sourcePortSha256": "7f5a4537d28f7223431a299a6dfba5cd00a867303d8320b9f294813eaa884c48",
+          "netKey": "adv_alternative_LCD_PCLK_DIRECT",
+          "net": "LCD_PCLK_DIRECT"
+        }
+      ],
+      "packageId": "R0402_VISHAY_IPC",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.475,
+          0
+        ],
+        "pin2": [
+          0.475,
+          0
+        ],
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_VIDEO_ISO",
+          "pin": "L2",
+          "sourcePortId": "source_port_adv_U_VIDEO_ISO_L2",
+          "sourcePortSha256": "1df3b1c85bcd6757554b53adc092bbc56ffec2d6ba4058fff935fbcd568ba8dc",
+          "pcbPortSha256": "9bca757b70ddf36637902cd1d0d2fee414de887586f9926d0869fe6188e9b136",
+          "centerMm": [
+            -13.674999999999999,
+            -16.425
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ISO_LCD_PCLK_UPSTREAM"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "R_ADV_SDA",
+      "sourceComponentId": "source_component_adv_R_ADV_SDA",
+      "currentSourceSha256": "9b1a14d2c6facf114f1787548f245e13095c5fd01cce62b80da5524075a5f197",
+      "manufacturerPartNumber": "TNPW04022K00BEED",
+      "nominalSI": 2000,
+      "kind": "resistor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_R_ADV_SDA_1",
+          "sourcePortSha256": "2f693ad653a86f24b15341f56d13dcff96105a16c5d92e02606c2e19e14037f3",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net52",
+          "net": "GPIO_IO"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_R_ADV_SDA_2",
+          "sourcePortSha256": "f8b2922438a4498feaecd8b72f6ae1e2bae06938a14be82e5a7d10793be1775c",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net140",
+          "net": "HDMI_I2C_SDA"
+        }
+      ],
+      "packageId": "R0402_VISHAY_IPC",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.475,
+          0
+        ],
+        "pin2": [
+          0.475,
+          0
+        ],
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "36",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_36",
+          "sourcePortSha256": "8cef833040f4c2f62fc443ecbf7fff16ef3c31919867d2663803eb335d251b1f",
+          "pcbPortSha256": "78392e472ecabb22028ca1aea0c1556c54b0f49dc5e5bfb28252ae507e170766",
+          "centerMm": [
+            25.75,
+            -10.25
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "HDMI_I2C_SDA"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "R_ADV_SCL",
+      "sourceComponentId": "source_component_adv_R_ADV_SCL",
+      "currentSourceSha256": "0b86f698cc72be583a6fba980d42197d3ef80e9808adad0a9f69d92fc17042cf",
+      "manufacturerPartNumber": "TNPW04022K00BEED",
+      "nominalSI": 2000,
+      "kind": "resistor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_R_ADV_SCL_1",
+          "sourcePortSha256": "df40081d20f48aeec078250cf3072d1a153c875eb96fa09fd9fdc3997f02685a",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net52",
+          "net": "GPIO_IO"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_R_ADV_SCL_2",
+          "sourcePortSha256": "323cdcea74b54df9dd48ed029d8435bef285d30f8cb7bf757d72d86edecc3c94",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net138",
+          "net": "HDMI_I2C_SCL"
+        }
+      ],
+      "packageId": "R0402_VISHAY_IPC",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.475,
+          0
+        ],
+        "pin2": [
+          0.475,
+          0
+        ],
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "35",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_35",
+          "sourcePortSha256": "1ce680e4306bb419e57b631b973a44d7396030072824693f030ee64126f24299",
+          "pcbPortSha256": "c7dd45cc691a7974b16349d2b3a0a339a0358b2ee8e7e8b320343b37a68a1253",
+          "centerMm": [
+            25.75,
+            -10.75
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "HDMI_I2C_SCL"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "R_ADV_DDCSDA",
+      "sourceComponentId": "source_component_adv_R_ADV_DDCSDA",
+      "currentSourceSha256": "9348d93beed2c761bded69d097c41db3a6af13ced3012a88854035c8339c162b",
+      "manufacturerPartNumber": "TNPW04021K80BEED",
+      "nominalSI": 1800,
+      "kind": "resistor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_R_ADV_DDCSDA_1",
+          "sourcePortSha256": "fc7a9bb292381b9025b5caf36611dddd91b91f3acf5d7c2ffde0a1d090d49601",
+          "netKey": "adv_alternative_HDMI_5V_DDC",
+          "net": "HDMI_5V_DDC"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_R_ADV_DDCSDA_2",
+          "sourcePortSha256": "20c9fc078771360dd4eb19f05476bbbf994ad640f861f01d303d0b2cdeb8d200",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net178",
+          "net": "HDMI0_SDA"
+        }
+      ],
+      "packageId": "R0402_VISHAY_IPC",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.475,
+          0
+        ],
+        "pin2": [
+          0.475,
+          0
+        ],
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "34",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_34",
+          "sourcePortSha256": "fc460d3e75efb9574f4cdec195a787b8ffd3d8593d1575bdb1335885890bc7ef",
+          "pcbPortSha256": "44cfb4909d6023f153df885b3d3e9ce609bc5c1c812f7fad1b7a72dd4e92c820",
+          "centerMm": [
+            25.75,
+            -11.25
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "HDMI0_SDA"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "R_ADV_DDCSCL",
+      "sourceComponentId": "source_component_adv_R_ADV_DDCSCL",
+      "currentSourceSha256": "f051f0c320a41632ad3ca7b460611b16bc7846e87512cb0720264a6aac3e24d2",
+      "manufacturerPartNumber": "TNPW04021K80BEED",
+      "nominalSI": 1800,
+      "kind": "resistor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_R_ADV_DDCSCL_1",
+          "sourcePortSha256": "4f29e5b407c6d10f8f3d8497aa2a43488e01937a5f207fa1ec56d2611e720d87",
+          "netKey": "adv_alternative_HDMI_5V_DDC",
+          "net": "HDMI_5V_DDC"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_R_ADV_DDCSCL_2",
+          "sourcePortSha256": "5fa9f8b1f8bd35dc9a39be9d092deb4de02db664aef129ec224cbc2470a9c2f3",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net179",
+          "net": "HDMI0_SCL"
+        }
+      ],
+      "packageId": "R0402_VISHAY_IPC",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.475,
+          0
+        ],
+        "pin2": [
+          0.475,
+          0
+        ],
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "33",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_33",
+          "sourcePortSha256": "5f7579dded478c16f179cc0cebd6ada9f9ad99a30be84f43ab6a374104cdda21",
+          "pcbPortSha256": "f0809253ec52b913ad60496799b9d784b0f56a8dcd2dfee0c3203e2bbfa1d7a2",
+          "centerMm": [
+            25.75,
+            -11.75
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "HDMI0_SCL"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "R_ADV_HPD",
+      "sourceComponentId": "source_component_adv_R_ADV_HPD",
+      "currentSourceSha256": "50575d49e194b8f7e720c5de389a602b720b027935041f6dc30387e8ca8eb3f2",
+      "manufacturerPartNumber": "TNPW040210K0BEED",
+      "nominalSI": 10000,
+      "kind": "resistor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_R_ADV_HPD_1",
+          "sourcePortSha256": "132125b767f708851b63eab0f60b37dd6ffdbc02fdb351a17adcaedb565c6437",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net177",
+          "net": "HDMI0_HOTPLUG"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_R_ADV_HPD_2",
+          "sourcePortSha256": "2d887bb5950344535894c9f7f65cbefd0c0771731e820722b9905ecdd038d1dc",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "R0402_VISHAY_IPC",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.475,
+          0
+        ],
+        "pin2": [
+          0.475,
+          0
+        ],
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "16",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_16",
+          "sourcePortSha256": "1ac93b80ed0056ddfac41cf3081998f8545bf9e0eef453e69140734f273df2ee",
+          "pcbPortSha256": "153a66de4c862e97ea05b3f0f49ea8c4e8e581a3f49e41f96799cba4d68ca61b",
+          "centerMm": [
+            14.25,
+            -11.75
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "HDMI0_HOTPLUG"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "R_VIDEO_OE",
+      "sourceComponentId": "source_component_adv_R_VIDEO_OE",
+      "currentSourceSha256": "b8111f5c5f27293f464f8f7ae779715d4dfe88f7dee4ac339c0785d4aa52b61a",
+      "manufacturerPartNumber": "TNPW040210K0BEED",
+      "nominalSI": 10000,
+      "kind": "resistor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_R_VIDEO_OE_1",
+          "sourcePortSha256": "506502f5166f39dc62dfc636bd314ade4f68cb770380ea1914684eca14ab8d66",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net155",
+          "net": "CM4_3V3"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_R_VIDEO_OE_2",
+          "sourcePortSha256": "45f847bb3c7b42bb21512a98d5da18d86726657d27d990f0d47b9b3610fb2571",
+          "netKey": "primary_power_HW_ADV_VIDEO_OE_N",
+          "net": "HW_ADV_VIDEO_OE_N"
+        }
+      ],
+      "packageId": "R0402_VISHAY_IPC",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.475,
+          0
+        ],
+        "pin2": [
+          0.475,
+          0
+        ],
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_VIDEO_ISO",
+          "pin": "A2",
+          "sourcePortId": "source_port_adv_U_VIDEO_ISO_A2",
+          "sourcePortSha256": "0641e08c6f310546ed26984c094789003fa7207fd4a3a9dede3aba4f6bc0414e",
+          "pcbPortSha256": "ea74e08b099c4b00bdcfbbbac991114d28a14a6ea34b493f8adcb76aa531017b",
+          "centerMm": [
+            -20.175,
+            -16.425
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "HW_ADV_VIDEO_OE_N"
+        },
+        {
+          "ref": "U_VIDEO_ISO",
+          "pin": "A3",
+          "sourcePortId": "source_port_adv_U_VIDEO_ISO_A3",
+          "sourcePortSha256": "84c2bfd69855dd57d368f3713cd62bfcba60c47113e5d058bce34b064861fefe",
+          "pcbPortSha256": "2a28212901d5a23560b40c5ded6614f7fe295f2b9105dbe9f83e1c182a734842",
+          "centerMm": [
+            -20.175,
+            -15.774999999999999
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "HW_ADV_VIDEO_OE_N"
+        },
+        {
+          "ref": "U_VIDEO_ISO",
+          "pin": "A4",
+          "sourcePortId": "source_port_adv_U_VIDEO_ISO_A4",
+          "sourcePortSha256": "777c3c3592562628823898505cdec920fd3fe1505aa2428f92b4209bfadd96bd",
+          "pcbPortSha256": "20ac0fc3d42592e3e9cdd6d53b4f1e7615513f0a4d6343fc2d1abf92d8d44c45",
+          "centerMm": [
+            -20.175,
+            -15.125
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "HW_ADV_VIDEO_OE_N"
+        },
+        {
+          "ref": "U_VIDEO_ISO",
+          "pin": "A5",
+          "sourcePortId": "source_port_adv_U_VIDEO_ISO_A5",
+          "sourcePortSha256": "839bfb5139315eb17c3bbf253bb71969b6b11b13721e73eeb983328ac368a6d7",
+          "pcbPortSha256": "83f0e27a6670b3807143a9f26e0be811df1a4d4e5f8113ffe7aedbd99fdaccca",
+          "centerMm": [
+            -20.175,
+            -14.474999999999998
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "HW_ADV_VIDEO_OE_N"
+        },
+        {
+          "ref": "U_VIDEO_ISO",
+          "pin": "A6",
+          "sourcePortId": "source_port_adv_U_VIDEO_ISO_A6",
+          "sourcePortSha256": "91c6a242546bf147f683afc9c57613fbee610ef45ec4ee66025f27f217d2287f",
+          "pcbPortSha256": "ad069420398c2f9484fd9701c13da1731b38168387ba82dd01eba058e1462ac0",
+          "centerMm": [
+            -20.175,
+            -13.825
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "HW_ADV_VIDEO_OE_N"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "R_ISO_OFF_0",
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_0",
+      "currentSourceSha256": "6e2f94b490918f0706776fff506e754b1fc0b8f8090a77696cff2f8a58174646",
+      "manufacturerPartNumber": "TNPW040247K0BEED",
+      "nominalSI": 47000,
+      "kind": "resistor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_0_1",
+          "sourcePortSha256": "87ea79a6c7eb5a78e4079d51046412f06544ad88c2b051baaab6a8372307e20e",
+          "netKey": "adv_alternative_ISO_SYSBOOT0",
+          "net": "ISO_SYSBOOT0"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_0_2",
+          "sourcePortSha256": "0bc66880b64accc241ace1e4a4bb5692a17b7037d8c6f8e84781a22dcb6a7378",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "R0402_VISHAY_IPC",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.475,
+          0
+        ],
+        "pin2": [
+          0.475,
+          0
+        ],
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "59",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_59",
+          "sourcePortSha256": "20645cd0196543b5de6b756899f85df6327e71bd1f1a25f06b7c4a686b474bcd",
+          "pcbPortSha256": "03cdf0b33e81907665e685f3c7e5bbabe462ad6dfd3359c1a95208f6cddc96e2",
+          "centerMm": [
+            18.75,
+            -2.25
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ISO_SYSBOOT0"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "R_ISO_OFF_1",
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_1",
+      "currentSourceSha256": "e072a484d211a4679799dc93122d05ae5e8a5208714079fd66130a9057e1df73",
+      "manufacturerPartNumber": "TNPW040247K0BEED",
+      "nominalSI": 47000,
+      "kind": "resistor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_1_1",
+          "sourcePortSha256": "430a5e1a1e05469a8cf99c2f4bf8cd4c94d5171cc8cf5a1afdb79dcacf679a95",
+          "netKey": "adv_alternative_ISO_SYSBOOT1",
+          "net": "ISO_SYSBOOT1"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_1_2",
+          "sourcePortSha256": "72acc083524b749233e24e3d596593b88f4e433dee400c86d3565ebc088087d4",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "R0402_VISHAY_IPC",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.475,
+          0
+        ],
+        "pin2": [
+          0.475,
+          0
+        ],
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "58",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_58",
+          "sourcePortSha256": "f31bfdf78b28e1b713ed0b8719f67a568919adfbe94acf08a7937d329be75bc1",
+          "pcbPortSha256": "0b70ae3d37b90a99fd690486a1e73a78869d7e85cffe9e7faad00d4699b856c9",
+          "centerMm": [
+            19.25,
+            -2.25
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ISO_SYSBOOT1"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "R_ISO_OFF_2",
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_2",
+      "currentSourceSha256": "807c8b0d024a9f3fa3c1de59bdac8da1a3ec29730f129f0adda8d6cc77f10c33",
+      "manufacturerPartNumber": "TNPW040247K0BEED",
+      "nominalSI": 47000,
+      "kind": "resistor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_2_1",
+          "sourcePortSha256": "49cd58ae8795f487c34add23f370eab9d8b2de021d819405fd22a995141d8fcd",
+          "netKey": "adv_alternative_ISO_SYSBOOT2",
+          "net": "ISO_SYSBOOT2"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_2_2",
+          "sourcePortSha256": "a0a54c717e64cd4adb98b959ba382894d9ea852b387ac016ee5f97359d9ed049",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "R0402_VISHAY_IPC",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.475,
+          0
+        ],
+        "pin2": [
+          0.475,
+          0
+        ],
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "57",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_57",
+          "sourcePortSha256": "5fe9369eba535c40ebef7b9058c92586bd0f34fb963b759e08ce4c4c6720c0b0",
+          "pcbPortSha256": "033720f34673c07b71de83bd9f29931d137fa212efb7aed10a9e6c7ed755a96b",
+          "centerMm": [
+            19.75,
+            -2.25
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ISO_SYSBOOT2"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "R_ISO_OFF_3",
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_3",
+      "currentSourceSha256": "e8024d43f66efeee60134befdb5e824931e269769dc21515b70290cf774560f3",
+      "manufacturerPartNumber": "TNPW040247K0BEED",
+      "nominalSI": 47000,
+      "kind": "resistor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_3_1",
+          "sourcePortSha256": "a0c44189cef79c05b59bd79f13d6f66e6381c2856c2b875c9b0b685148923aa0",
+          "netKey": "adv_alternative_ISO_SYSBOOT3",
+          "net": "ISO_SYSBOOT3"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_3_2",
+          "sourcePortSha256": "7f01b6d3f6c19cd04bad99fa8c4ef5d4639b440fef360dc79cc82a4b82d3bd3f",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "R0402_VISHAY_IPC",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.475,
+          0
+        ],
+        "pin2": [
+          0.475,
+          0
+        ],
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "56",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_56",
+          "sourcePortSha256": "f381f1e181c8f638c84a56e0fbfcd7ffdf71aacbbcc47c2b02b7063dd72b3405",
+          "pcbPortSha256": "34853b35cfc16954441185a8772750c503cce15de77463358fdceb24ba06bcf4",
+          "centerMm": [
+            20.25,
+            -2.25
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ISO_SYSBOOT3"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "R_ISO_OFF_4",
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_4",
+      "currentSourceSha256": "68eeccfa9c8569f69f21c7faa2497a1982412adcc41a5592365ae008961e3229",
+      "manufacturerPartNumber": "TNPW040247K0BEED",
+      "nominalSI": 47000,
+      "kind": "resistor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_4_1",
+          "sourcePortSha256": "913c6cf9d0cded1116d103e48dace82bc42d5936dbfa12ffca897c8ca7191ee6",
+          "netKey": "adv_alternative_ISO_SYSBOOT4",
+          "net": "ISO_SYSBOOT4"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_4_2",
+          "sourcePortSha256": "9510f6504f33218202c13bc778d70f32a7953484798d3dd2e65865c97bf0f03c",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "R0402_VISHAY_IPC",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.475,
+          0
+        ],
+        "pin2": [
+          0.475,
+          0
+        ],
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "55",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_55",
+          "sourcePortSha256": "443fd5fa8ec7a5b373664e66e00d24984447fe9895c49ae3897918b3a4022aba",
+          "pcbPortSha256": "62549f54ece9a9ff1952d2419636ce0a8b60e8e7bd2c4eb698605b4d12cd8400",
+          "centerMm": [
+            20.75,
+            -2.25
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ISO_SYSBOOT4"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "R_ISO_OFF_5",
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_5",
+      "currentSourceSha256": "918f75c5643bd02d691da78c04e2a30e224da815ab4bfcf1ca60dc26a76590f6",
+      "manufacturerPartNumber": "TNPW040247K0BEED",
+      "nominalSI": 47000,
+      "kind": "resistor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_5_1",
+          "sourcePortSha256": "5126dde89a725724cfd51b3a9094e4971579363c43ab3a6aec02a99eedb701f8",
+          "netKey": "adv_alternative_ISO_SYSBOOT5",
+          "net": "ISO_SYSBOOT5"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_5_2",
+          "sourcePortSha256": "2f3c669439b237ceb6e02c8621e7b3f89cfe09b4db8e261e24cce68df091a3a6",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "R0402_VISHAY_IPC",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.475,
+          0
+        ],
+        "pin2": [
+          0.475,
+          0
+        ],
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "50",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_50",
+          "sourcePortSha256": "0f3fed895ca63058e07bd7d029fcc5e9379643359c5dc49478c4105f3bb1511a",
+          "pcbPortSha256": "757100246b55ebb33f8dc8356af82fe336babc640abc24aa350e7eead42e2e70",
+          "centerMm": [
+            23.25,
+            -2.25
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ISO_SYSBOOT5"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "R_ISO_OFF_6",
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_6",
+      "currentSourceSha256": "a52fd3c68e8cab3c59abac02c93d6541d96048a6327ce72bbf63bbd269194589",
+      "manufacturerPartNumber": "TNPW040247K0BEED",
+      "nominalSI": 47000,
+      "kind": "resistor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_6_1",
+          "sourcePortSha256": "73abc84e944f3b030ef2c067207a4f20514a90e30fd32cfda71d3e5967811464",
+          "netKey": "adv_alternative_ISO_SYSBOOT6",
+          "net": "ISO_SYSBOOT6"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_6_2",
+          "sourcePortSha256": "12ff02235b0e6bc5bbdf34821dcf80a4da348337b4dd44199d2facd15fb8471e",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "R0402_VISHAY_IPC",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.475,
+          0
+        ],
+        "pin2": [
+          0.475,
+          0
+        ],
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "49",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_49",
+          "sourcePortSha256": "8ffea550bcc3afb08b43ecdf2f57a877f0ea725783ade8cb641a61ed29c81d5b",
+          "pcbPortSha256": "dd1b54f69e961cab84611ec6718cb1a056bc84f37f6652a3d90b8d26c0743d25",
+          "centerMm": [
+            23.75,
+            -2.25
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ISO_SYSBOOT6"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "R_ISO_OFF_7",
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_7",
+      "currentSourceSha256": "4a89e16e313aeed2c0e152a8812de5f7a662dad4f0d0c2eee5394bfebfc89efe",
+      "manufacturerPartNumber": "TNPW040247K0BEED",
+      "nominalSI": 47000,
+      "kind": "resistor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_7_1",
+          "sourcePortSha256": "872c97b53336b7a88ace83fa8bc6bc8f876f86c8f1f88019468ca0bd0e97c0f1",
+          "netKey": "adv_alternative_ISO_SYSBOOT7",
+          "net": "ISO_SYSBOOT7"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_7_2",
+          "sourcePortSha256": "bcec532d10398529d1939fcf0ad3783ab0f2bcdd817fdb7c74363fb54230dc8b",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "R0402_VISHAY_IPC",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.475,
+          0
+        ],
+        "pin2": [
+          0.475,
+          0
+        ],
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "48",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_48",
+          "sourcePortSha256": "f51092c835c7a64660e29c1fc439e8c7b77107fea6ef39ad1eac05479ae0b5b6",
+          "pcbPortSha256": "609a1f0a2fde3221f6028e2e9bb0b8b2008d4a2c610894d2e6c284b18df821a9",
+          "centerMm": [
+            25.75,
+            -4.25
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ISO_SYSBOOT7"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "R_ISO_OFF_8",
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_8",
+      "currentSourceSha256": "b8efed4783cb727a5f5cba9d917ec4cbae185df9e8242c0242fb37f1a5f8626a",
+      "manufacturerPartNumber": "TNPW040247K0BEED",
+      "nominalSI": 47000,
+      "kind": "resistor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_8_1",
+          "sourcePortSha256": "fd9913505d0626de3b0edee9c227971824ec1f8db84e6e3d2c27997749d09021",
+          "netKey": "adv_alternative_ISO_SYSBOOT8",
+          "net": "ISO_SYSBOOT8"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_8_2",
+          "sourcePortSha256": "f64d51278b077d7730279b87e52b500136da356265f781806f4df5fb7025c8c9",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "R0402_VISHAY_IPC",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.475,
+          0
+        ],
+        "pin2": [
+          0.475,
+          0
+        ],
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "47",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_47",
+          "sourcePortSha256": "47b09738c43f08f76720a32d1f796581621554796376d42242b2f4e1bb7ce2c3",
+          "pcbPortSha256": "e60b9d51ad3dadadfd2596dd314b218775a64d4a77ced4224c4de7be27fa53fb",
+          "centerMm": [
+            25.75,
+            -4.75
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ISO_SYSBOOT8"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "R_ISO_OFF_9",
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_9",
+      "currentSourceSha256": "27c27b7750ef0b1bd90d56dd518de27914e7ce533f4440134b6f620901ec626b",
+      "manufacturerPartNumber": "TNPW040247K0BEED",
+      "nominalSI": 47000,
+      "kind": "resistor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_9_1",
+          "sourcePortSha256": "c941b3fc0ef152407cc4d7627a654c430df1b7f5c97bafe47a5c2399f7fcf22c",
+          "netKey": "adv_alternative_ISO_SYSBOOT9",
+          "net": "ISO_SYSBOOT9"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_9_2",
+          "sourcePortSha256": "ada061e0c0f56247af8c9832f721eb97b8afe57d04520599f6af6fcc1038db8a",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "R0402_VISHAY_IPC",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.475,
+          0
+        ],
+        "pin2": [
+          0.475,
+          0
+        ],
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "46",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_46",
+          "sourcePortSha256": "26edd927c24ceb01c8f37587e8ead1d7f24670e590e33615e19da14053d19795",
+          "pcbPortSha256": "94f74231d3d5bb7ee7ed94c59d2e85a8e5e4fb1f126da5bbf7c6c1294db7f4d5",
+          "centerMm": [
+            25.75,
+            -5.25
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ISO_SYSBOOT9"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "R_ISO_OFF_10",
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_10",
+      "currentSourceSha256": "9c6508ae8f6b64d80854993a677f2b8efe6168f680832177a3d47f05e4d83335",
+      "manufacturerPartNumber": "TNPW040247K0BEED",
+      "nominalSI": 47000,
+      "kind": "resistor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_10_1",
+          "sourcePortSha256": "96f9b2257c1aea1a1323b7603f870502e0d35e176ede21b646f516e5a9ecb265",
+          "netKey": "adv_alternative_ISO_SYSBOOT10",
+          "net": "ISO_SYSBOOT10"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_10_2",
+          "sourcePortSha256": "d5b0c9f3245c57df15837c9f041e9d92106f346bad64a6817b3ddd4dcad012bc",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "R0402_VISHAY_IPC",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.475,
+          0
+        ],
+        "pin2": [
+          0.475,
+          0
+        ],
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "45",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_45",
+          "sourcePortSha256": "b07fc25c6c2c2b3b71f1c307d6f5418bf9223131372844cad22620a3983bb1fe",
+          "pcbPortSha256": "0c01ad8a7b5590e0099ae6d07deabb681b6403d425aa264e5b9af5d6ca5662b5",
+          "centerMm": [
+            25.75,
+            -5.75
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ISO_SYSBOOT10"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "R_ISO_OFF_11",
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_11",
+      "currentSourceSha256": "3177a7d8c5700e7438ad2cd0ffe3739a8485871c7d767f4df3d214e29701f077",
+      "manufacturerPartNumber": "TNPW040247K0BEED",
+      "nominalSI": 47000,
+      "kind": "resistor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_11_1",
+          "sourcePortSha256": "6a7165214048115e850918f6d53158add64e6a47ebd369b7b3ddbd7f415ad6e9",
+          "netKey": "adv_alternative_ISO_SYSBOOT11",
+          "net": "ISO_SYSBOOT11"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_11_2",
+          "sourcePortSha256": "7d6d241d261f3a5f3221788967590c7f8962321e9428ed24100c6c64f109db19",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "R0402_VISHAY_IPC",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.475,
+          0
+        ],
+        "pin2": [
+          0.475,
+          0
+        ],
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "41",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_41",
+          "sourcePortSha256": "9c821982b84112b6baab4fec23afbe70bfe8633d2591bf225eba60ba7116c2c5",
+          "pcbPortSha256": "fc065f9c7e45f0309fc85f46e7fa5d8962172eada1e50b09b70975a4b2f50ba8",
+          "centerMm": [
+            25.75,
+            -7.75
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ISO_SYSBOOT11"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "R_ISO_OFF_12",
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_12",
+      "currentSourceSha256": "13e4878d2cdf6eef6622034f313a999c0feb35c3a071593a2b2ed3089120076f",
+      "manufacturerPartNumber": "TNPW040247K0BEED",
+      "nominalSI": 47000,
+      "kind": "resistor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_12_1",
+          "sourcePortSha256": "c55e412f16717dbe702f15e2d0e8c5288bd5dcf873607cdf2f04e8840db5ac4a",
+          "netKey": "adv_alternative_ISO_SYSBOOT12",
+          "net": "ISO_SYSBOOT12"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_12_2",
+          "sourcePortSha256": "26ed0d726f43ab588d03ebef8be03d05506272ee7b8c3b761f7ae9d6dd857974",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "R0402_VISHAY_IPC",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.475,
+          0
+        ],
+        "pin2": [
+          0.475,
+          0
+        ],
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "40",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_40",
+          "sourcePortSha256": "6f1ef6f60b0f816f4c031c72fd0cc142274c91512087be5b0e275a6798633829",
+          "pcbPortSha256": "43d6246543d5938637ee78af0c3fad1ee5de5098b5495a5a33b46654c078843e",
+          "centerMm": [
+            25.75,
+            -8.25
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ISO_SYSBOOT12"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "R_ISO_OFF_13",
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_13",
+      "currentSourceSha256": "065bab93ee0ff028f34e758d4ba940cc053f6ef6c36c5205628f0548e662187f",
+      "manufacturerPartNumber": "TNPW040247K0BEED",
+      "nominalSI": 47000,
+      "kind": "resistor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_13_1",
+          "sourcePortSha256": "8be883467443562f955f5cc3464d56c3f23a4886102cdd5b49134cfa5f726d69",
+          "netKey": "adv_alternative_ISO_SYSBOOT13",
+          "net": "ISO_SYSBOOT13"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_13_2",
+          "sourcePortSha256": "7e5418c52f19a1c6b0a0ec6498f7c2b6933c2edaa278fcca5d7f25a1111b0c70",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "R0402_VISHAY_IPC",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.475,
+          0
+        ],
+        "pin2": [
+          0.475,
+          0
+        ],
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "39",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_39",
+          "sourcePortSha256": "bcb0e6d9597d03b14f6f17516b21b58c2d7de6bf7c1a2fde76fd6aba1a99cdbe",
+          "pcbPortSha256": "49ab5ba8d188fc2da85ecbbd562e8c2f4bbc24937d872aa6165f9baf6e9cd234",
+          "centerMm": [
+            25.75,
+            -8.75
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ISO_SYSBOOT13"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "R_ISO_OFF_14",
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_14",
+      "currentSourceSha256": "954b69933f242f50fd6f3a594341b46e8f1f99ab158f0b33e176f6edf835f814",
+      "manufacturerPartNumber": "TNPW040247K0BEED",
+      "nominalSI": 47000,
+      "kind": "resistor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_14_1",
+          "sourcePortSha256": "08588e59187b0bacc1341df221190bf7f544263acf7c6f6bb9f2683fe41fba0f",
+          "netKey": "adv_alternative_ISO_SYSBOOT14",
+          "net": "ISO_SYSBOOT14"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_14_2",
+          "sourcePortSha256": "6d43a13e4a7aded4a491846366953bdedbe98d6bf83728d08b5e64e148548b76",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "R0402_VISHAY_IPC",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.475,
+          0
+        ],
+        "pin2": [
+          0.475,
+          0
+        ],
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "38",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_38",
+          "sourcePortSha256": "8d309ae752f392ee779bc3ac37d9451ac442fcc24adf2ead642c7ae49313342b",
+          "pcbPortSha256": "11980eb8961c61b92c0ccccbf5643c7691b327600db1f59560f9db6aa19e23f6",
+          "centerMm": [
+            25.75,
+            -9.25
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ISO_SYSBOOT14"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "R_ISO_OFF_15",
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_15",
+      "currentSourceSha256": "7028b9a20862ecd489839f7b545648ef9147b32dd5a6ddd60fa8243dffcfaa2d",
+      "manufacturerPartNumber": "TNPW040247K0BEED",
+      "nominalSI": 47000,
+      "kind": "resistor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_15_1",
+          "sourcePortSha256": "40b1749094baf79ca422e4c4ad83f6e7979f828cb902725e16576e1c87f52b11",
+          "netKey": "adv_alternative_ISO_SYSBOOT15",
+          "net": "ISO_SYSBOOT15"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_15_2",
+          "sourcePortSha256": "6f705f35a1b6610cd09ee85c6f8b329c2742e99b567d63a241b83e6957e4a901",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "R0402_VISHAY_IPC",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.475,
+          0
+        ],
+        "pin2": [
+          0.475,
+          0
+        ],
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "37",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_37",
+          "sourcePortSha256": "a75fc32ee9ef5b051b246700660586a59fb8597d84bd31b23a7cb2a5f6af9521",
+          "pcbPortSha256": "063e4bfcf8110d9e83f389569afd4e310832f49eefe406cb12749fcfc3a6c666",
+          "centerMm": [
+            25.75,
+            -9.75
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ISO_SYSBOOT15"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "R_ISO_OFF_16",
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_16",
+      "currentSourceSha256": "26f86261617dfc34050948675a517385e4fba81241ef62b981860764c790e0e4",
+      "manufacturerPartNumber": "TNPW040247K0BEED",
+      "nominalSI": 47000,
+      "kind": "resistor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_16_1",
+          "sourcePortSha256": "104b4a48dc6613364d0fbe7f01d4229b69022119ee483f31421692ccb2ee391e",
+          "netKey": "adv_alternative_ISO_LCD_DE",
+          "net": "ISO_LCD_DE"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_16_2",
+          "sourcePortSha256": "62620a9f85df6c6bb27c7fb6abbf392975765645cba88e734363189f3d5cabbf",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "R0402_VISHAY_IPC",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.475,
+          0
+        ],
+        "pin2": [
+          0.475,
+          0
+        ],
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "63",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_63",
+          "sourcePortSha256": "21e605e8239f4edf64910cca23c5eb54d3552206309ea24718e56d986e16a228",
+          "pcbPortSha256": "8efcd9287ad7005ff1cb1fdc27a54cf5dfed3a6fa816e92f4f3d3deb31fe7126",
+          "centerMm": [
+            16.75,
+            -2.25
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ISO_LCD_DE"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "R_ISO_OFF_17",
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_17",
+      "currentSourceSha256": "5e38e27c83e0c747c11baca6bdffa453897b660a3078785a0ab0994eff414530",
+      "manufacturerPartNumber": "TNPW040247K0BEED",
+      "nominalSI": 47000,
+      "kind": "resistor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_17_1",
+          "sourcePortSha256": "a09d545fce9a1439057bf4eac03f82631f3ce62972ddcdd5574463a95b1761aa",
+          "netKey": "adv_alternative_ISO_LCD_HSYNC",
+          "net": "ISO_LCD_HSYNC"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_17_2",
+          "sourcePortSha256": "c8b2846360de5f5fc92952bf64cb74c6f9bedb1a59a405c525035078a7ae1e9e",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "R0402_VISHAY_IPC",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.475,
+          0
+        ],
+        "pin2": [
+          0.475,
+          0
+        ],
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "64",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_64",
+          "sourcePortSha256": "69a33d833416248fb2d93e8e9a5195e762fca3c1c47ac4b01cd9c5dd7b0bda5f",
+          "pcbPortSha256": "44aeb05a57319698b04af238de723ea9e663197dbde0643747b79b1b4638241b",
+          "centerMm": [
+            16.25,
+            -2.25
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ISO_LCD_HSYNC"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "R_ISO_OFF_18",
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_18",
+      "currentSourceSha256": "2b4a50405248b23048950b285cdc03420130c6dc9717b67c96da2f7e66b27984",
+      "manufacturerPartNumber": "TNPW040247K0BEED",
+      "nominalSI": 47000,
+      "kind": "resistor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_18_1",
+          "sourcePortSha256": "4b0d2f0836adc744393fdf002b562d9262fc1a1e187e449dc69cd1d48b5bb014",
+          "netKey": "adv_alternative_ISO_LCD_VSYNC",
+          "net": "ISO_LCD_VSYNC"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_18_2",
+          "sourcePortSha256": "07171d9a8e4ce4c01564dc97a19c01ebf51211037a2a5a2d52372d67651a8a35",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "R0402_VISHAY_IPC",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.475,
+          0
+        ],
+        "pin2": [
+          0.475,
+          0
+        ],
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "2",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_2",
+          "sourcePortSha256": "187db1fb0ca89045118d8c01209fc018c748ebb50ca595648531ade732929ca3",
+          "pcbPortSha256": "6a9145ffea1c554523b245b37693b1eb6274d385bcb59125654e153c004af5fa",
+          "centerMm": [
+            14.25,
+            -4.75
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ISO_LCD_VSYNC"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "R_ISO_OFF_19",
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_19",
+      "currentSourceSha256": "73fcc0d6624fca3e19f35638d95cd31c07634c0d1b62ab56964683dd74b9c44b",
+      "manufacturerPartNumber": "TNPW040247K0BEED",
+      "nominalSI": 47000,
+      "kind": "resistor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_19_1",
+          "sourcePortSha256": "22f67b557d333c70456194dcf4bc62563dcc57f85a2273e0b615cbee42744c64",
+          "netKey": "adv_alternative_ISO_LCD_PCLK_UPSTREAM",
+          "net": "ISO_LCD_PCLK_UPSTREAM"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_R_ISO_OFF_19_2",
+          "sourcePortSha256": "9a032cb451aba82993fa628fc7c003ddf5d62e4a4b527d52908d9fd4581f4bf9",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "R0402_VISHAY_IPC",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.4
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.475,
+          0
+        ],
+        "pin2": [
+          0.475,
+          0
+        ],
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_VIDEO_ISO",
+          "pin": "L2",
+          "sourcePortId": "source_port_adv_U_VIDEO_ISO_L2",
+          "sourcePortSha256": "1df3b1c85bcd6757554b53adc092bbc56ffec2d6ba4058fff935fbcd568ba8dc",
+          "pcbPortSha256": "9bca757b70ddf36637902cd1d0d2fee414de887586f9926d0869fe6188e9b136",
+          "centerMm": [
+            -13.674999999999999,
+            -16.425
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ISO_LCD_PCLK_UPSTREAM"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "C_ADV_PIN1",
+      "sourceComponentId": "source_component_adv_C_ADV_PIN1",
+      "currentSourceSha256": "633f74ad9e613ebcae2c9cc5bfd0879eec069b95e2bfb4198591482c2794960c",
+      "manufacturerPartNumber": "CL05B104KO5NNNC",
+      "nominalSI": 1e-07,
+      "kind": "capacitor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_C_ADV_PIN1_1",
+          "sourcePortSha256": "9d0cf3c1590feb013a2a5e8606b58875aba2f6b581f3c977f46705566f3582fb",
+          "netKey": "primary_power_ADV_1V8_STAR",
+          "net": "ADV_1V8_STAR"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_C_ADV_PIN1_2",
+          "sourcePortSha256": "ca9976dccc0e4c3f18ba5ed542f39b794865688c74fddf813ddb1231ae8f06cf",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "C0402_SAMSUNG1005",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.55
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.465,
+          0
+        ],
+        "pin2": [
+          0.465,
+          0
+        ],
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "1",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_1",
+          "sourcePortSha256": "6a1f640d47bd8a20e2c9dddf3554507f50af552bdb964729700ef02fa101cb42",
+          "pcbPortSha256": "55187112bc893200a60df5d3020255cbc71fba6a3e1b487fc7d7908a86fae373",
+          "centerMm": [
+            14.25,
+            -4.25
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ADV_1V8_STAR"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "C_ADV_PIN11",
+      "sourceComponentId": "source_component_adv_C_ADV_PIN11",
+      "currentSourceSha256": "c1d0960888eb59fbfd8213458acee8d10501f7caae127c87d1189e2b528ee9f9",
+      "manufacturerPartNumber": "CL05B104KO5NNNC",
+      "nominalSI": 1e-07,
+      "kind": "capacitor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_C_ADV_PIN11_1",
+          "sourcePortSha256": "024b2caa61e5be2e75ca5342a3a7c860eb110e8d48a796e0a2a5e0bc80336699",
+          "netKey": "primary_power_ADV_1V8_STAR",
+          "net": "ADV_1V8_STAR"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_C_ADV_PIN11_2",
+          "sourcePortSha256": "6bf78d1d23e31ceb6685ea6abcb64fc4fabc340b8a0ff14cf8fc2491704ba627",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "C0402_SAMSUNG1005",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.55
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.465,
+          0
+        ],
+        "pin2": [
+          0.465,
+          0
+        ],
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "11",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_11",
+          "sourcePortSha256": "fe0c7d06119555635d35fd16be76bc72be5d450f153cb14d0035d57da0265f38",
+          "pcbPortSha256": "8dd169e785b9398fe3aaaedaa9988e0a92070ee84bb6550ec02567fb1d1f6b5d",
+          "centerMm": [
+            14.25,
+            -9.25
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ADV_1V8_STAR"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "C_ADV_PIN31",
+      "sourceComponentId": "source_component_adv_C_ADV_PIN31",
+      "currentSourceSha256": "8ec8f58d9d2d0bbe2af54eafefe2de3bde16a47337e01f0e93b7327e3c98216c",
+      "manufacturerPartNumber": "CL05B104KO5NNNC",
+      "nominalSI": 1e-07,
+      "kind": "capacitor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_C_ADV_PIN31_1",
+          "sourcePortSha256": "e6dfdf8ca849d089df404ce9e225861bbfb46909313f35c0c3f5125090794647",
+          "netKey": "primary_power_ADV_1V8_STAR",
+          "net": "ADV_1V8_STAR"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_C_ADV_PIN31_2",
+          "sourcePortSha256": "dce6fd00cb723a389fd56854bdadbe356bccf05798e686589448f72ba4e0d012",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "C0402_SAMSUNG1005",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.55
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.465,
+          0
+        ],
+        "pin2": [
+          0.465,
+          0
+        ],
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "31",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_31",
+          "sourcePortSha256": "e5c812fd8f05e9b3b91f8a0277da6a0cfae3fbea26164776f92b296b88d70359",
+          "pcbPortSha256": "ffbbb77911b953beee146d59b3eaeab0ccd418da741c3a775edf7346ae042df8",
+          "centerMm": [
+            23.25,
+            -13.75
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ADV_1V8_STAR"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "C_ADV_PIN51",
+      "sourceComponentId": "source_component_adv_C_ADV_PIN51",
+      "currentSourceSha256": "f17c917db132ea0b15952e0805114714783c27ee4a38046bf4f5aac71d8dfc87",
+      "manufacturerPartNumber": "CL05B104KO5NNNC",
+      "nominalSI": 1e-07,
+      "kind": "capacitor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_C_ADV_PIN51_1",
+          "sourcePortSha256": "c60b27512bf4b8d55ad0db4a959cb8af9a4e8c425e3718514c47268b8a5ce61d",
+          "netKey": "primary_power_ADV_1V8_STAR",
+          "net": "ADV_1V8_STAR"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_C_ADV_PIN51_2",
+          "sourcePortSha256": "be4f1dec09a61b6bde7e458bf65fe7e3ebdf83ef705d97739a68db184708d845",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "C0402_SAMSUNG1005",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.55
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.465,
+          0
+        ],
+        "pin2": [
+          0.465,
+          0
+        ],
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "51",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_51",
+          "sourcePortSha256": "510aed2c81b0562dc9271d6c43d30ae244de66ed1970a3addf88972ec0503d6e",
+          "pcbPortSha256": "536cd65ead5e75f0b4d70abbd4608f35608ec50b3f9827e59e7db92bd8463b24",
+          "centerMm": [
+            22.75,
+            -2.25
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ADV_1V8_STAR"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "C_ADV_PIN12",
+      "sourceComponentId": "source_component_adv_C_ADV_PIN12",
+      "currentSourceSha256": "d3ac535fe29441fbda133390668b8d869fe458336390c6e2268a4973c798b213",
+      "manufacturerPartNumber": "CL05B104KO5NNNC",
+      "nominalSI": 1e-07,
+      "kind": "capacitor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_C_ADV_PIN12_1",
+          "sourcePortSha256": "82bbf105636e9dbe077dd92f4154045e62e5ab6e896cbd953f2f1bd59fb8a27d",
+          "netKey": "primary_power_ADV_1V8_STAR",
+          "net": "ADV_1V8_STAR"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_C_ADV_PIN12_2",
+          "sourcePortSha256": "bc71d004fc9f77292d332ae7bb6479de99c592471abddc944b1ed481ae53782b",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "C0402_SAMSUNG1005",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.55
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.465,
+          0
+        ],
+        "pin2": [
+          0.465,
+          0
+        ],
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "12",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_12",
+          "sourcePortSha256": "9da0979bfdb10dab9eb2580f82c92c1a0ecb427f33ce904b72f0c008486fe1fe",
+          "pcbPortSha256": "3d28093dcf1cbbe36482a6558ac5dfb3e5ac9affe6be0176bb8cb1f5360ef757",
+          "centerMm": [
+            14.25,
+            -9.75
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ADV_1V8_STAR"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "C_ADV_PIN13",
+      "sourceComponentId": "source_component_adv_C_ADV_PIN13",
+      "currentSourceSha256": "7d30191d85013ac9f88e709d3ad31df6e6e821852b1c0e4ee4da89e4f48146e5",
+      "manufacturerPartNumber": "CL05B104KO5NNNC",
+      "nominalSI": 1e-07,
+      "kind": "capacitor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_C_ADV_PIN13_1",
+          "sourcePortSha256": "5caa204c8331eeaa0231be3957200230faafc0aabb4a558b1fe1f64ff09ba4c8",
+          "netKey": "primary_power_ADV_1V8_STAR",
+          "net": "ADV_1V8_STAR"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_C_ADV_PIN13_2",
+          "sourcePortSha256": "777a4409ec4db0441d595ea3a29e5fe50d96b5eb6ece1f7e888e3e64196ed386",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "C0402_SAMSUNG1005",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.55
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.465,
+          0
+        ],
+        "pin2": [
+          0.465,
+          0
+        ],
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "13",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_13",
+          "sourcePortSha256": "1af4f6a0572490b6cc297f272c1fb43f8ec3f28adf44c1e1477e4d2b91e86fdc",
+          "pcbPortSha256": "fc318a1b5e5d5170dd9694e4c5c2895fc811b202119a4f56f9abe16c490afdbf",
+          "centerMm": [
+            14.25,
+            -10.25
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ADV_1V8_STAR"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "C_ADV_PIN15",
+      "sourceComponentId": "source_component_adv_C_ADV_PIN15",
+      "currentSourceSha256": "208d989dd813cd198db6fb790770cc94cf3cf01271b3e2a4b4599f99e8d9e914",
+      "manufacturerPartNumber": "CL05B104KO5NNNC",
+      "nominalSI": 1e-07,
+      "kind": "capacitor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_C_ADV_PIN15_1",
+          "sourcePortSha256": "da33368013c7f249e6f0c572ce8666a5f5a0e41b2fab575dd82b8c528aea44a7",
+          "netKey": "primary_power_ADV_1V8_STAR",
+          "net": "ADV_1V8_STAR"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_C_ADV_PIN15_2",
+          "sourcePortSha256": "3078c9f35c57e219c5cd326c2f4dd6199d977c3f03438f965d761a66bbb41640",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "C0402_SAMSUNG1005",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.55
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.465,
+          0
+        ],
+        "pin2": [
+          0.465,
+          0
+        ],
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "15",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_15",
+          "sourcePortSha256": "ae33f45ee13bd95bfc50fc1ee7235dca285f0784fdedc7e220ae67c0dfecaa66",
+          "pcbPortSha256": "210c16b343377a49bc58b0ac5b132dbeef7b07e1167ca7c09285fcc3281d86c5",
+          "centerMm": [
+            14.25,
+            -11.25
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ADV_1V8_STAR"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "C_ADV_PIN19",
+      "sourceComponentId": "source_component_adv_C_ADV_PIN19",
+      "currentSourceSha256": "effd8563555d55d713192af1745b1068244e32270b1669f3bae4dd85dd882a56",
+      "manufacturerPartNumber": "CL05B104KO5NNNC",
+      "nominalSI": 1e-07,
+      "kind": "capacitor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_C_ADV_PIN19_1",
+          "sourcePortSha256": "f83bd3a5f215bcd2220d1c8b6d86691aed4c4935f9295c0794c16d64afd4c691",
+          "netKey": "primary_power_ADV_1V8_STAR",
+          "net": "ADV_1V8_STAR"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_C_ADV_PIN19_2",
+          "sourcePortSha256": "0007b16ae04e789903c4cf68441cba4f7d78a4072f287695340a45b08404ffcf",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "C0402_SAMSUNG1005",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.55
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.465,
+          0
+        ],
+        "pin2": [
+          0.465,
+          0
+        ],
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "19",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_19",
+          "sourcePortSha256": "6ce5f413795c1d05b186873c00b31ae5662fd5af27a66efb7f25ef27af4d1263",
+          "pcbPortSha256": "69a6ca43e9618caa710176543ccf498efe81e9995a8bcf2e4409f54ec6d96c72",
+          "centerMm": [
+            17.25,
+            -13.75
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ADV_1V8_STAR"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "C_ADV_PIN25",
+      "sourceComponentId": "source_component_adv_C_ADV_PIN25",
+      "currentSourceSha256": "127735b0e7c9ccc9807657ba3e342541df6716f5587451b726cce1198452230d",
+      "manufacturerPartNumber": "CL05B104KO5NNNC",
+      "nominalSI": 1e-07,
+      "kind": "capacitor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_C_ADV_PIN25_1",
+          "sourcePortSha256": "f1772f436afb97c7c55adcdd97eb101d0a7cccdf78639d6ac21650a65bd182f6",
+          "netKey": "primary_power_ADV_1V8_STAR",
+          "net": "ADV_1V8_STAR"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_C_ADV_PIN25_2",
+          "sourcePortSha256": "cde0303037bb7df42305c3e0ca337a678f4b86acec686d203730ef213435d01a",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "C0402_SAMSUNG1005",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.55
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.465,
+          0
+        ],
+        "pin2": [
+          0.465,
+          0
+        ],
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_HDMI_ADV",
+          "pin": "25",
+          "sourcePortId": "source_port_adv_U_HDMI_ADV_25",
+          "sourcePortSha256": "75910985aade597b13f5f6360733ade92cfe7cc8459ca1946a3b13e95b67b3ee",
+          "pcbPortSha256": "d0f74f3532867ebf59fc30d0ca4eff838e3c74c04ae597f0a349d28192b7babe",
+          "centerMm": [
+            20.25,
+            -13.75
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ADV_1V8_STAR"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "C_ISO_A0",
+      "sourceComponentId": "source_component_adv_C_ISO_A0",
+      "currentSourceSha256": "f8a3f60552b04f8bea7a5be0948ae1812ad65fa630ce6ec376e526dae7b662a5",
+      "manufacturerPartNumber": "CL05B104KO5NNNC",
+      "nominalSI": 1e-07,
+      "kind": "capacitor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_C_ISO_A0_1",
+          "sourcePortSha256": "6f6f8b908fa0f777b34e6eeb5b32a724affa5fd3df3550336b0b15efe9e21686",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net155",
+          "net": "CM4_3V3"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_C_ISO_A0_2",
+          "sourcePortSha256": "8235b3b3d98913230a45d110708827766e76f5b0c540322758b91d2d2da6b46d",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "C0402_SAMSUNG1005",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.55
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.465,
+          0
+        ],
+        "pin2": [
+          0.465,
+          0
+        ],
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_VIDEO_ISO",
+          "pin": "B4",
+          "sourcePortId": "source_port_adv_U_VIDEO_ISO_B4",
+          "sourcePortSha256": "38ea0ba1499647ddae515fc5cd95ed02c80bf59d9e34de9d31526e163cdb54ac",
+          "pcbPortSha256": "038d8c5cf5a3b660606eebfb96e21916ae4a59d0b63f3d4540c9554cac6657a2",
+          "centerMm": [
+            -19.525,
+            -15.125
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "CM4_3V3"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "C_ISO_A1",
+      "sourceComponentId": "source_component_adv_C_ISO_A1",
+      "currentSourceSha256": "2e993e5362001b3ee35a8f4d11bbbb61cbffaed2cfe3189773f124c0d1fe03ef",
+      "manufacturerPartNumber": "CL05B104KO5NNNC",
+      "nominalSI": 1e-07,
+      "kind": "capacitor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_C_ISO_A1_1",
+          "sourcePortSha256": "d0cab9295638a9dab5d3549f824f31f276d047423667d3bee91ea180325263fd",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net155",
+          "net": "CM4_3V3"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_C_ISO_A1_2",
+          "sourcePortSha256": "41b49466f516982c0c3f7c0d480df3fdfa9bc29d3c38e709ebf5ebf938910524",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "C0402_SAMSUNG1005",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.55
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.465,
+          0
+        ],
+        "pin2": [
+          0.465,
+          0
+        ],
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_VIDEO_ISO",
+          "pin": "D4",
+          "sourcePortId": "source_port_adv_U_VIDEO_ISO_D4",
+          "sourcePortSha256": "b9997bdf04b3dab92a531e47aecb154dcea637a44ea910807c17af77239232be",
+          "pcbPortSha256": "1399f5838f896819af1290e8b6d09ee66271c58fdf83d60e9db5c1615022ca0f",
+          "centerMm": [
+            -18.225,
+            -15.125
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "CM4_3V3"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "C_ISO_A2",
+      "sourceComponentId": "source_component_adv_C_ISO_A2",
+      "currentSourceSha256": "68d590bb3185706c96a718b2f9e72cd23a99058d0bd507566c2a3bbb39773896",
+      "manufacturerPartNumber": "CL05B104KO5NNNC",
+      "nominalSI": 1e-07,
+      "kind": "capacitor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_C_ISO_A2_1",
+          "sourcePortSha256": "62fb377406369ed426c1327c3a2178f45965b9d5cea3ce3198cb4c6ed031489e",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net155",
+          "net": "CM4_3V3"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_C_ISO_A2_2",
+          "sourcePortSha256": "0db6529eda86832f5f1ca90b508a6497953ce5f1f7bdaf06b1b7ebea701e5920",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "C0402_SAMSUNG1005",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.55
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.465,
+          0
+        ],
+        "pin2": [
+          0.465,
+          0
+        ],
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_VIDEO_ISO",
+          "pin": "H4",
+          "sourcePortId": "source_port_adv_U_VIDEO_ISO_H4",
+          "sourcePortSha256": "0894fe657a950e992f0efc9e6bcc8105532ac7630a76e6737417aaa4faf69300",
+          "pcbPortSha256": "34df5b559c238dd4bb4f7dcb52071c4c91ed24a90811459d4227e5a285be904d",
+          "centerMm": [
+            -15.625,
+            -15.125
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "CM4_3V3"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "C_ISO_A3",
+      "sourceComponentId": "source_component_adv_C_ISO_A3",
+      "currentSourceSha256": "740b7e36db992e901d63b979f4b2fca7ef65d63796b278401a7b694318ce2270",
+      "manufacturerPartNumber": "CL05B104KO5NNNC",
+      "nominalSI": 1e-07,
+      "kind": "capacitor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_C_ISO_A3_1",
+          "sourcePortSha256": "596b2998b0c3c43f5f27e97211230c9eb7e10968fd30ac4c825c889f55a514b6",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net155",
+          "net": "CM4_3V3"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_C_ISO_A3_2",
+          "sourcePortSha256": "6e9fae0dee37558e979cc5e691488d27659dc12f310f24dcba5e00498469fdc3",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "C0402_SAMSUNG1005",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.55
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.465,
+          0
+        ],
+        "pin2": [
+          0.465,
+          0
+        ],
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_VIDEO_ISO",
+          "pin": "L4",
+          "sourcePortId": "source_port_adv_U_VIDEO_ISO_L4",
+          "sourcePortSha256": "13e22d9582ff4b31d1846048f984fe3c86e708608495a495b2a9384a064f6445",
+          "pcbPortSha256": "4c9cbe5ffc4fc535b074af388b41fb46d0a35794e124db783ccd9d784b725f8b",
+          "centerMm": [
+            -13.674999999999999,
+            -15.125
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "CM4_3V3"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "C_ISO_A4",
+      "sourceComponentId": "source_component_adv_C_ISO_A4",
+      "currentSourceSha256": "3f6db5faaf55ef51a0861fda3d4863db2b3f18d6c0082daf6ecd4e1b4c904888",
+      "manufacturerPartNumber": "CL05B104KO5NNNC",
+      "nominalSI": 1e-07,
+      "kind": "capacitor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_C_ISO_A4_1",
+          "sourcePortSha256": "a9e8393ffdc705946a723b6516a80687a4795ea5dc8a1014fb29f922912c0713",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net155",
+          "net": "CM4_3V3"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_C_ISO_A4_2",
+          "sourcePortSha256": "636d38f88e9440870dbfeee02172ba9a9fc0860db07f68d1007da3cc24bbe496",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "C0402_SAMSUNG1005",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.55
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.465,
+          0
+        ],
+        "pin2": [
+          0.465,
+          0
+        ],
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_VIDEO_ISO",
+          "pin": "N4",
+          "sourcePortId": "source_port_adv_U_VIDEO_ISO_N4",
+          "sourcePortSha256": "244aa55423e516ba0963ddfd02873eed052a76157edaab226f7b41ba8efaa800",
+          "pcbPortSha256": "2a77d190348a344ceda51f7827fd59c238baf4843b98a1e5a952e670de2cb65e",
+          "centerMm": [
+            -12.375,
+            -15.125
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "CM4_3V3"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "C_ISO_B0",
+      "sourceComponentId": "source_component_adv_C_ISO_B0",
+      "currentSourceSha256": "40bcc456ded50695d89fefd7644eb2b8e8a1b7dccef57623df72a8752743b89e",
+      "manufacturerPartNumber": "CL05B104KO5NNNC",
+      "nominalSI": 1e-07,
+      "kind": "capacitor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_C_ISO_B0_1",
+          "sourcePortSha256": "101ec85335867bec42dbb0d96e91444f32363d0f0560f457494a2edfb250a5ca",
+          "netKey": "primary_power_ADV_1V8_STAR",
+          "net": "ADV_1V8_STAR"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_C_ISO_B0_2",
+          "sourcePortSha256": "0ca5b08df5ed0276bc4e0be1ce4c71c2fa675e7675b486148ee6029ff34adcad",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "C0402_SAMSUNG1005",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.55
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.465,
+          0
+        ],
+        "pin2": [
+          0.465,
+          0
+        ],
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_VIDEO_ISO",
+          "pin": "B3",
+          "sourcePortId": "source_port_adv_U_VIDEO_ISO_B3",
+          "sourcePortSha256": "c86cde18844a58ef59b0e7823e2f286a9f20d3a628ceadaaca6f95912a4b3b38",
+          "pcbPortSha256": "eca2170c8271312d100f375b973659265084abf8d2b86b620fc25e6815cb5b47",
+          "centerMm": [
+            -19.525,
+            -15.774999999999999
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ADV_1V8_STAR"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "C_ISO_B1",
+      "sourceComponentId": "source_component_adv_C_ISO_B1",
+      "currentSourceSha256": "fde7c0afe181e9092d8fa1be9b319f5ba30cff17d0461c260c4b64030599ac60",
+      "manufacturerPartNumber": "CL05B104KO5NNNC",
+      "nominalSI": 1e-07,
+      "kind": "capacitor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_C_ISO_B1_1",
+          "sourcePortSha256": "dbcd298e7a54b97375ac72708719b32c1b00e48f675cb26cd6a1a3e1c99840ca",
+          "netKey": "primary_power_ADV_1V8_STAR",
+          "net": "ADV_1V8_STAR"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_C_ISO_B1_2",
+          "sourcePortSha256": "d0d2ed834aed2ca84aa44568d2b72a2f35c050d2dc457f1da5a5e7095d40b430",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "C0402_SAMSUNG1005",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.55
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.465,
+          0
+        ],
+        "pin2": [
+          0.465,
+          0
+        ],
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_VIDEO_ISO",
+          "pin": "D3",
+          "sourcePortId": "source_port_adv_U_VIDEO_ISO_D3",
+          "sourcePortSha256": "b81a78d222d107ab6a2a401ec41f22ab34649391cdbaae740b00351959ce7b4d",
+          "pcbPortSha256": "dc7a3a01491faf1bee0e2c590deac02eb6215f037a1b251672db578cfd375d01",
+          "centerMm": [
+            -18.225,
+            -15.774999999999999
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ADV_1V8_STAR"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "C_ISO_B2",
+      "sourceComponentId": "source_component_adv_C_ISO_B2",
+      "currentSourceSha256": "a78094839101022d3f690e4249db09f78907aec555527aa122fe67b28a3f9090",
+      "manufacturerPartNumber": "CL05B104KO5NNNC",
+      "nominalSI": 1e-07,
+      "kind": "capacitor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_C_ISO_B2_1",
+          "sourcePortSha256": "ed38c6a5c58298699701b719eeba31074f5619e02e66215f3730162887b6c104",
+          "netKey": "primary_power_ADV_1V8_STAR",
+          "net": "ADV_1V8_STAR"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_C_ISO_B2_2",
+          "sourcePortSha256": "627893814681915332813240fa0ee1664d54329f4654a1a5525f44dacde55d38",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "C0402_SAMSUNG1005",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.55
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.465,
+          0
+        ],
+        "pin2": [
+          0.465,
+          0
+        ],
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_VIDEO_ISO",
+          "pin": "H3",
+          "sourcePortId": "source_port_adv_U_VIDEO_ISO_H3",
+          "sourcePortSha256": "82514aa6804901db13b6c08bf101a3bed3bad07f2d08770163aa80d87ab8727a",
+          "pcbPortSha256": "88015a29d1b4d28a31449522e8840d3333a6c3fdef9f3a1a1dd207b77ff2c212",
+          "centerMm": [
+            -15.625,
+            -15.774999999999999
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ADV_1V8_STAR"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "C_ISO_B3",
+      "sourceComponentId": "source_component_adv_C_ISO_B3",
+      "currentSourceSha256": "481ea6d6e9559c97936f487b738172f2b15bd718b6d759b1ac4e9ac22dcd1a3c",
+      "manufacturerPartNumber": "CL05B104KO5NNNC",
+      "nominalSI": 1e-07,
+      "kind": "capacitor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_C_ISO_B3_1",
+          "sourcePortSha256": "a51b798e5ad2a3f16ad7c0d202f001ca8cbaeed2c0af3c5b5f2bfc8aab039127",
+          "netKey": "primary_power_ADV_1V8_STAR",
+          "net": "ADV_1V8_STAR"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_C_ISO_B3_2",
+          "sourcePortSha256": "2b0ff4f2066e301b5ed9dca7d5440ca32bb9a1b7ea65b0cbf65b251c8ec4bf8c",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "C0402_SAMSUNG1005",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.55
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.465,
+          0
+        ],
+        "pin2": [
+          0.465,
+          0
+        ],
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_VIDEO_ISO",
+          "pin": "L3",
+          "sourcePortId": "source_port_adv_U_VIDEO_ISO_L3",
+          "sourcePortSha256": "f2676429a959191969b78c30f2ab806b7fb2200958c929667706da705a1bc555",
+          "pcbPortSha256": "a7deba73a6e79e8d2a7dfd7c6d4112b75a46cdf7e5310f74712df42510865db4",
+          "centerMm": [
+            -13.674999999999999,
+            -15.774999999999999
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ADV_1V8_STAR"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    },
+    {
+      "ref": "C_ISO_B4",
+      "sourceComponentId": "source_component_adv_C_ISO_B4",
+      "currentSourceSha256": "d1b370693fa7ead1e427fd8545d7c566cff2919940644a4632f318ca903267a6",
+      "manufacturerPartNumber": "CL05B104KO5NNNC",
+      "nominalSI": 1e-07,
+      "kind": "capacitor",
+      "pins": [
+        {
+          "pin": 1,
+          "sourcePortId": "source_port_adv_C_ISO_B4_1",
+          "sourcePortSha256": "cfaa67105281d618b87ed1d9be31e7addce9e3fdaecbc904734307d3095c01e1",
+          "netKey": "primary_power_ADV_1V8_STAR",
+          "net": "ADV_1V8_STAR"
+        },
+        {
+          "pin": 2,
+          "sourcePortId": "source_port_adv_C_ISO_B4_2",
+          "sourcePortSha256": "14499e220a52ebc9a4efde5a2e9d3a65831962c7ab39f0b84dc8ce96a83b30a1",
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND"
+        }
+      ],
+      "packageId": "C0402_SAMSUNG1005",
+      "bodyMaxMm": [
+        1.05,
+        0.55,
+        0.55
+      ],
+      "landTemplate": {
+        "pin1": [
+          -0.465,
+          0
+        ],
+        "pin2": [
+          0.465,
+          0
+        ],
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "bottomTransform": "mirror X then proper rotation"
+      },
+      "physicalAnchors": [
+        {
+          "ref": "U_VIDEO_ISO",
+          "pin": "N3",
+          "sourcePortId": "source_port_adv_U_VIDEO_ISO_N3",
+          "sourcePortSha256": "a387ef3001cb5135a6a803b632e33da33b482be1a4c6676cf1adb43621bf1960",
+          "pcbPortSha256": "932b2596d3f7c87fd4c3e1447abc1e96b002377df09ef79c0fdc8f09a9b2328c",
+          "centerMm": [
+            -12.375,
+            -15.774999999999999
+          ],
+          "layers": [
+            "top"
+          ],
+          "net": "ADV_1V8_STAR"
+        }
+      ],
+      "placement": null,
+      "routeQualified": false,
+      "pasteAndMaskQualified": false
+    }
+  ],
+  "sourceOnlyOperations": [
+    {
+      "sourceComponentId": "source_component_adv_R_ADV_PCLK",
+      "beforeSha256": "da11cd4c44361d0fbca7868daaea36430747621e203b6fd16714e4bb65a57193",
+      "before": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ADV_PCLK",
+        "name": "R_ADV_PCLK",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 33.0
+      },
+      "after": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ADV_PCLK",
+        "name": "R_ADV_PCLK",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 33.0,
+        "manufacturer_part_number": "TNPW040233R0BEED"
+      },
+      "afterSha256": "084398ab67022e81a2be12f0722b472a045a770f11bf44dbfd93bb603c5c08e5"
+    },
+    {
+      "sourceComponentId": "source_component_adv_R_ADV_SDA",
+      "beforeSha256": "9b1a14d2c6facf114f1787548f245e13095c5fd01cce62b80da5524075a5f197",
+      "before": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ADV_SDA",
+        "name": "R_ADV_SDA",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 2000.0
+      },
+      "after": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ADV_SDA",
+        "name": "R_ADV_SDA",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 2000.0,
+        "manufacturer_part_number": "TNPW04022K00BEED"
+      },
+      "afterSha256": "d7d96146cde8b5caa099e81168ebfc5cbdf69e8633c0cbf0cc6afbd2e6ffc69c"
+    },
+    {
+      "sourceComponentId": "source_component_adv_R_ADV_SCL",
+      "beforeSha256": "0b86f698cc72be583a6fba980d42197d3ef80e9808adad0a9f69d92fc17042cf",
+      "before": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ADV_SCL",
+        "name": "R_ADV_SCL",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 2000.0
+      },
+      "after": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ADV_SCL",
+        "name": "R_ADV_SCL",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 2000.0,
+        "manufacturer_part_number": "TNPW04022K00BEED"
+      },
+      "afterSha256": "fcc6505c39bf639ce77442c26528ed4f877aa7eaab7aa05e0b59e7fecb929871"
+    },
+    {
+      "sourceComponentId": "source_component_adv_R_ADV_DDCSDA",
+      "beforeSha256": "9348d93beed2c761bded69d097c41db3a6af13ced3012a88854035c8339c162b",
+      "before": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ADV_DDCSDA",
+        "name": "R_ADV_DDCSDA",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 1800.0
+      },
+      "after": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ADV_DDCSDA",
+        "name": "R_ADV_DDCSDA",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 1800.0,
+        "manufacturer_part_number": "TNPW04021K80BEED"
+      },
+      "afterSha256": "d358356fd6ffb9d7d0c2f786a570833e1380c1ad3232373bcc15a49612307a6f"
+    },
+    {
+      "sourceComponentId": "source_component_adv_R_ADV_DDCSCL",
+      "beforeSha256": "f051f0c320a41632ad3ca7b460611b16bc7846e87512cb0720264a6aac3e24d2",
+      "before": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ADV_DDCSCL",
+        "name": "R_ADV_DDCSCL",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 1800.0
+      },
+      "after": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ADV_DDCSCL",
+        "name": "R_ADV_DDCSCL",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 1800.0,
+        "manufacturer_part_number": "TNPW04021K80BEED"
+      },
+      "afterSha256": "3914962810c932c83fdbffe01b0ea38838c0c68a19ca82acf8e36e58227419d4"
+    },
+    {
+      "sourceComponentId": "source_component_adv_R_ADV_HPD",
+      "beforeSha256": "50575d49e194b8f7e720c5de389a602b720b027935041f6dc30387e8ca8eb3f2",
+      "before": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ADV_HPD",
+        "name": "R_ADV_HPD",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 10000.0
+      },
+      "after": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ADV_HPD",
+        "name": "R_ADV_HPD",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 10000.0,
+        "manufacturer_part_number": "TNPW040210K0BEED"
+      },
+      "afterSha256": "56c82ca9d2b5580eb2dc3c24ea6a53b7c0898d15c272f0bab253b0c4714e7cb8"
+    },
+    {
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_0",
+      "beforeSha256": "6e2f94b490918f0706776fff506e754b1fc0b8f8090a77696cff2f8a58174646",
+      "before": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_0",
+        "name": "R_ISO_OFF_0",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "after": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_0",
+        "name": "R_ISO_OFF_0",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0,
+        "manufacturer_part_number": "TNPW040247K0BEED"
+      },
+      "afterSha256": "b4d21d7a4f25a9626e31f923e48b5f8fff551f1196c3f6e9158e5510cd6f3207"
+    },
+    {
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_1",
+      "beforeSha256": "e072a484d211a4679799dc93122d05ae5e8a5208714079fd66130a9057e1df73",
+      "before": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_1",
+        "name": "R_ISO_OFF_1",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "after": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_1",
+        "name": "R_ISO_OFF_1",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0,
+        "manufacturer_part_number": "TNPW040247K0BEED"
+      },
+      "afterSha256": "a178303f6778ebae77f5bd4121ec8fba1654bc7eb8f2530c09e74ddaa2150e55"
+    },
+    {
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_2",
+      "beforeSha256": "807c8b0d024a9f3fa3c1de59bdac8da1a3ec29730f129f0adda8d6cc77f10c33",
+      "before": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_2",
+        "name": "R_ISO_OFF_2",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "after": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_2",
+        "name": "R_ISO_OFF_2",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0,
+        "manufacturer_part_number": "TNPW040247K0BEED"
+      },
+      "afterSha256": "5c32b1d260d4b415767d1a39d89560ce9719f9ef2abedcd8bb2932eb54dafcf4"
+    },
+    {
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_3",
+      "beforeSha256": "e8024d43f66efeee60134befdb5e824931e269769dc21515b70290cf774560f3",
+      "before": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_3",
+        "name": "R_ISO_OFF_3",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "after": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_3",
+        "name": "R_ISO_OFF_3",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0,
+        "manufacturer_part_number": "TNPW040247K0BEED"
+      },
+      "afterSha256": "e0f70d94d254292a584b53e73b209d7a9f7e7c7ac182b8becdaaa3a0a1a39d46"
+    },
+    {
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_4",
+      "beforeSha256": "68eeccfa9c8569f69f21c7faa2497a1982412adcc41a5592365ae008961e3229",
+      "before": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_4",
+        "name": "R_ISO_OFF_4",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "after": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_4",
+        "name": "R_ISO_OFF_4",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0,
+        "manufacturer_part_number": "TNPW040247K0BEED"
+      },
+      "afterSha256": "2cbfa579e5f6dbf70c4069315b867313a7f8695c1bb6129e9202effcaab0dfe1"
+    },
+    {
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_5",
+      "beforeSha256": "918f75c5643bd02d691da78c04e2a30e224da815ab4bfcf1ca60dc26a76590f6",
+      "before": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_5",
+        "name": "R_ISO_OFF_5",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "after": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_5",
+        "name": "R_ISO_OFF_5",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0,
+        "manufacturer_part_number": "TNPW040247K0BEED"
+      },
+      "afterSha256": "42b5789b123c0f56167e79d42d39268f708b387c39cf4c58c555a4efbd2e7b41"
+    },
+    {
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_6",
+      "beforeSha256": "a52fd3c68e8cab3c59abac02c93d6541d96048a6327ce72bbf63bbd269194589",
+      "before": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_6",
+        "name": "R_ISO_OFF_6",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "after": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_6",
+        "name": "R_ISO_OFF_6",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0,
+        "manufacturer_part_number": "TNPW040247K0BEED"
+      },
+      "afterSha256": "4c94afc751cf6430eece161e8e728d8810fe2a7cbec8a50914cc5037e68ac11b"
+    },
+    {
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_7",
+      "beforeSha256": "4a89e16e313aeed2c0e152a8812de5f7a662dad4f0d0c2eee5394bfebfc89efe",
+      "before": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_7",
+        "name": "R_ISO_OFF_7",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "after": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_7",
+        "name": "R_ISO_OFF_7",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0,
+        "manufacturer_part_number": "TNPW040247K0BEED"
+      },
+      "afterSha256": "25b62a9f115ae0880ec66bb7feca6687f5f308ff00d4de454f7c183d242204a7"
+    },
+    {
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_8",
+      "beforeSha256": "b8efed4783cb727a5f5cba9d917ec4cbae185df9e8242c0242fb37f1a5f8626a",
+      "before": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_8",
+        "name": "R_ISO_OFF_8",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "after": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_8",
+        "name": "R_ISO_OFF_8",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0,
+        "manufacturer_part_number": "TNPW040247K0BEED"
+      },
+      "afterSha256": "3ae53b5e66fc1c6268182dec7aa5ec35df1b1e5aa951088ab2e489518f87c969"
+    },
+    {
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_9",
+      "beforeSha256": "27c27b7750ef0b1bd90d56dd518de27914e7ce533f4440134b6f620901ec626b",
+      "before": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_9",
+        "name": "R_ISO_OFF_9",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "after": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_9",
+        "name": "R_ISO_OFF_9",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0,
+        "manufacturer_part_number": "TNPW040247K0BEED"
+      },
+      "afterSha256": "5e247632ff8e605d952a9be7189bec1fb5da2ad0548f83bcf97a20f1efb4ca25"
+    },
+    {
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_10",
+      "beforeSha256": "9c6508ae8f6b64d80854993a677f2b8efe6168f680832177a3d47f05e4d83335",
+      "before": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_10",
+        "name": "R_ISO_OFF_10",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "after": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_10",
+        "name": "R_ISO_OFF_10",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0,
+        "manufacturer_part_number": "TNPW040247K0BEED"
+      },
+      "afterSha256": "e76e5fe1f47d41883f3ae0d0838ddf283d969066816d8349ea7c4598a3dd8883"
+    },
+    {
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_11",
+      "beforeSha256": "3177a7d8c5700e7438ad2cd0ffe3739a8485871c7d767f4df3d214e29701f077",
+      "before": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_11",
+        "name": "R_ISO_OFF_11",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "after": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_11",
+        "name": "R_ISO_OFF_11",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0,
+        "manufacturer_part_number": "TNPW040247K0BEED"
+      },
+      "afterSha256": "3c58a9393c2321b61b6db87746dd27e4b3221edecf78687dd590e195b4a656c7"
+    },
+    {
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_12",
+      "beforeSha256": "13e4878d2cdf6eef6622034f313a999c0feb35c3a071593a2b2ed3089120076f",
+      "before": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_12",
+        "name": "R_ISO_OFF_12",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "after": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_12",
+        "name": "R_ISO_OFF_12",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0,
+        "manufacturer_part_number": "TNPW040247K0BEED"
+      },
+      "afterSha256": "48c429f6d516cfccd87c043dbe70b216bda3d21337da45b7789d73a3a7bb4b3c"
+    },
+    {
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_13",
+      "beforeSha256": "065bab93ee0ff028f34e758d4ba940cc053f6ef6c36c5205628f0548e662187f",
+      "before": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_13",
+        "name": "R_ISO_OFF_13",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "after": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_13",
+        "name": "R_ISO_OFF_13",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0,
+        "manufacturer_part_number": "TNPW040247K0BEED"
+      },
+      "afterSha256": "23816b2d2dcc2609ee593d22d1a9a9ef579eaa79bf4a432e653ea21b424fb354"
+    },
+    {
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_14",
+      "beforeSha256": "954b69933f242f50fd6f3a594341b46e8f1f99ab158f0b33e176f6edf835f814",
+      "before": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_14",
+        "name": "R_ISO_OFF_14",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "after": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_14",
+        "name": "R_ISO_OFF_14",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0,
+        "manufacturer_part_number": "TNPW040247K0BEED"
+      },
+      "afterSha256": "1efee1706387652378c21015bb1d691fb67b9d0d946eea7d69e83992e3b36f95"
+    },
+    {
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_15",
+      "beforeSha256": "7028b9a20862ecd489839f7b545648ef9147b32dd5a6ddd60fa8243dffcfaa2d",
+      "before": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_15",
+        "name": "R_ISO_OFF_15",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "after": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_15",
+        "name": "R_ISO_OFF_15",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0,
+        "manufacturer_part_number": "TNPW040247K0BEED"
+      },
+      "afterSha256": "957eeecde91d1f683250fca3cbf758b9cce28aedd316315ea0aa30eb05d5f7e4"
+    },
+    {
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_16",
+      "beforeSha256": "26f86261617dfc34050948675a517385e4fba81241ef62b981860764c790e0e4",
+      "before": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_16",
+        "name": "R_ISO_OFF_16",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "after": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_16",
+        "name": "R_ISO_OFF_16",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0,
+        "manufacturer_part_number": "TNPW040247K0BEED"
+      },
+      "afterSha256": "97ef0bb16e051992d44bcf64cbc1960d71a32deb5d74a5db59bbeb4052d869d1"
+    },
+    {
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_17",
+      "beforeSha256": "5e38e27c83e0c747c11baca6bdffa453897b660a3078785a0ab0994eff414530",
+      "before": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_17",
+        "name": "R_ISO_OFF_17",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "after": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_17",
+        "name": "R_ISO_OFF_17",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0,
+        "manufacturer_part_number": "TNPW040247K0BEED"
+      },
+      "afterSha256": "4df7cd2a9f922846042e092571d77929c717c88548d99f9337968cce8db0b9df"
+    },
+    {
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_18",
+      "beforeSha256": "2b4a50405248b23048950b285cdc03420130c6dc9717b67c96da2f7e66b27984",
+      "before": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_18",
+        "name": "R_ISO_OFF_18",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "after": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_18",
+        "name": "R_ISO_OFF_18",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0,
+        "manufacturer_part_number": "TNPW040247K0BEED"
+      },
+      "afterSha256": "0e58faa517b8b78405a100f5bfb737d6c9f92c7004e799a1a0faf7472c0c77d6"
+    },
+    {
+      "sourceComponentId": "source_component_adv_R_ISO_OFF_19",
+      "beforeSha256": "73fcc0d6624fca3e19f35638d95cd31c07634c0d1b62ab56964683dd74b9c44b",
+      "before": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_19",
+        "name": "R_ISO_OFF_19",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "after": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_19",
+        "name": "R_ISO_OFF_19",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0,
+        "manufacturer_part_number": "TNPW040247K0BEED"
+      },
+      "afterSha256": "279318482f733295243b751342c3e3aab574f53105fcd814505257976392ae2b"
+    }
+  ],
+  "protectedSourceAndNativeEdits": 0,
+  "sourcePortMutations": 0,
+  "placedParts": 0,
+  "manufacturingHold": true,
+  "limits": [
+    "No native output or placeholder coordinates",
+    "Existing RC7 source owners L_ADV_3/C_ADV_3/C_ADV_PIN29 excluded",
+    "Current R_VIDEO_OE physical anchors describe held62 only; pending buffered derivative requires explicit rebinding",
+    "0402 resistor power/rating remains application-specific; catalogue advanced-mode P70 is not a general-mode guarantee",
+    "Existing body/copper/drill/connectivity failures remain",
+    "Manufacturer mask/paste, placement, routes, decoupling loop and complete native/CAM checks still required"
+  ]
+}
