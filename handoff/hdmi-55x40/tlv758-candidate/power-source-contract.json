@@ -1,0 +1,21 @@
+{
+  "inputNet": "CM4_3V3",
+  "rawOutputNet": "ADV_1V8_RAW",
+  "rawExternalLoadEngineeringBudgetA": 0.27,
+  "feedbackAdditionalMaxA": 5.303193981856903e-05,
+  "bankStressU1A": 0.25,
+  "retiredExplicitLoadsA": {
+    "oldPclk750OhmPullup": 0.00464321608040201,
+    "oldExtraDriver": 0.006,
+    "oldMs7210Io": 0.00248
+  },
+  "forbiddenInference": "Do not subtract retired LCD shunt currents from fixed 250mA bank stress without source proof.",
+  "alternativeAvcVccaSource": "PMIC_LDO2",
+  "pmicLdo2RatedA": 0.1,
+  "pmicLdo2ExistingStressA": 0.05,
+  "avcVccaWorstCaseA": null,
+  "pmicDatasheetSha256": "2de40c068b123c9dd77bee69d41164725df89c13e2b3c15719412d98f531d5e3",
+  "pmicDatasheetUrl": "https://www.ti.com/lit/ds/symlink/tps65217.pdf",
+  "actualAdvPowerSourceFullDCPassed": false,
+  "rawDistributionMustIncludeReceiverEndRailDrop": true
+}
