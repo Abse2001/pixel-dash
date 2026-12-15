@@ -1,0 +1,52 @@
+{
+  "sourceCommits": [
+    "e6a729de1e6d62d761a933a3c603ac9cfab7d4c5",
+    "a2c33dad5a906572aca800195d0dda41b3bf5e62",
+    "cde5634112a6dfea3cb7f5949b5616f6102f6558",
+    "32b0c205666a14e676b0fb6271299dab8215cb68"
+  ],
+  "dependencyFixCommits": [
+    "083b1e9cc871fdfee779fe322ab817c45ab83a82",
+    "616ad9610417b0b0ebbdd32e4271e9f7dd03ec42"
+  ],
+  "actualSuccessfulChecks": [
+    {
+      "case": "A0-producer",
+      "actualExitCode": 0,
+      "logSha256": "2a9ba81ccf5e0e569b5566f8124f5e199e585357914288991de77a1b6546454e"
+    },
+    {
+      "case": "A0-three-reserves",
+      "actualExitCode": 0,
+      "logSha256": "e7f3d6a9dccabb964feafcb73b6af42da53d245059417b7f2a11e5d69b606b44"
+    },
+    {
+      "case": "RPU-fixed-producer",
+      "actualExitCode": 0,
+      "logSha256": "200cb83ccc3b95effaa1e89fae424cb680a814845cb6562754603b12ff9ddc9e"
+    },
+    {
+      "case": "RPU-fixed-contract-controls",
+      "actualExitCode": 0,
+      "logSha256": "8ef904cc71df5f170949c6fc17fd420b3f4d8036e386d3729532338a15094d9a"
+    },
+    {
+      "case": "GPIO-reset-feasibility",
+      "actualExitCode": 0,
+      "logSha256": "d2bc761fafcfe96dba8fba1c3fd80ceebd6c44a935ab3e762a5cc05344693242"
+    }
+  ],
+  "missingRpuPrimitiveDependencyActuallyObservedAndFixed": true,
+  "missingArchivedFeasibilityPathObservedAndFixed": true,
+  "rpuRegeneratedFragmentSha256": "c76fc5d66aeb8f7a89029ca5caab06143f1a123d8c1b5a7bc47a23105ebd075b",
+  "rpuAll148RecordsRetainedByBothActualSchemas": true,
+  "rtcNineActualV47PortsBound": true,
+  "cpuPrimaryPdfSha256": "ec145b6b19a7ff35118bb0ec06b5ae9c51aa97ccdf4da935f2176d9168af0205",
+  "cpuAbsoluteMaximumPages79And80IndependentlyVisuallyReviewed": true,
+  "rtcThresholdExceptionDoesNotEstablishPoweredOffTolerance": true,
+  "retainedInputSupplyGpioIoAndCpuResetUnchanged": true,
+  "unadoptedA0StillSeparateFromQuietF077Packet": true,
+  "currentHeld50BulkSideflipDoesNotAdoptA0OrQuietStar": true,
+  "manufacturingApproval": false,
+  "noNewFullBoardNativeDesignOrExporterOrSolverRun": true
+}
