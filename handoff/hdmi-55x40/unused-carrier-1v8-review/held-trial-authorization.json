@@ -1,0 +1,22 @@
+{
+  "decision": "AUTHORIZED_REVERSIBLE_HELD_PRIMARY3V3_TRIAL_ONLY",
+  "scope": "Exact15owner/42privatecopperretirement andU_CM4_PG3RESETsource_port_1066 rebind+reroute toRUN_PG",
+  "ledgerSha256": "be5409c70de92eb4f962bf5832d6088c4526107ff159fb31920266d16e4dee06",
+  "independentClosureSha256": "2eddd51c904f4b50bf6928fff5a561108450b037f5fa6a171c9a6a5c17420efe",
+  "nativeReferenceSha256": "0a5db20fdaf9821f4acc230e22bb55caf72caba06767f4dcafec19f9b2293a1d",
+  "sourceOwnershipReviewPassed": true,
+  "sourceOrNativeActuallyModifiedByThisPacket": false,
+  "functionalOrManufacturingApproval": false,
+  "requirements": [
+    "Atomic15-component removal plusPG3RESET source rebind and actual reroute, not a metadata-only net swap",
+    "Rebuild40affected source-trace interactions without dangling source/PCB references",
+    "Do not delete globalVIN5/GND/VDDS_RTC/CM4_3V3 copper under this private ownership",
+    "OldPG1release delay removed intentionally only for3V3-only profile",
+    "Actualcommon-native connectivity, body, drill/DFM/CAM/protected-object and reset/backfeed hardware checks required",
+    "ActualLT3041adoptionanditsconditionsrequired beforeusingconditionalDCreleasecalculation",
+    "TCA9517ENlowinputsourcecurrentmax30uA andallinternal/externalleakage mustfitresetdriverfixture",
+    "RUN_PGrisetimetoU_CPU_COLDLVCinputunderreview; strictsourcehandoffmustcarrythishold"
+  ],
+  "globalCopperDeletionAuthorized": false,
+  "original1p8And600VariantsPreserved": true
+}
