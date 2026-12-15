@@ -1,0 +1,80 @@
+{
+  "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "logicalSourcePinChecks": [
+    {
+      "component": "U1",
+      "pin": "V8",
+      "sourcePortId": "source_port_143",
+      "declaredNet": "HDMI_I2C_SDA",
+      "passed": true
+    },
+    {
+      "component": "U1",
+      "pin": "V7",
+      "sourcePortId": "source_port_125",
+      "declaredNet": "HDMI_I2C_SCL",
+      "passed": true
+    },
+    {
+      "component": "U1",
+      "pin": "V17",
+      "sourcePortId": "source_port_305",
+      "declaredNet": "HDMI_RST_N",
+      "passed": true
+    },
+    {
+      "component": "U_HDMI",
+      "pin": 51,
+      "declaredPclkSourceTrace": {
+        "type": "source_trace",
+        "source_trace_id": "source_trace_1006",
+        "connected_source_port_ids": [
+          "source_port_1182",
+          "source_port_1298"
+        ],
+        "connected_source_net_ids": [],
+        "subcircuit_id": "subcircuit_source_group_1",
+        "display_name": ".U_HDMI > .pin51 to .R_LCD_PCLK_SRC > .pin2",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net192"
+      },
+      "sourceResistorOutputPort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1298",
+        "name": "pin2",
+        "pin_number": 2,
+        "port_hints": [
+          "pin2",
+          "cathode",
+          "neg",
+          "right",
+          "2"
+        ],
+        "source_component_id": "source_component_258",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net192"
+      },
+      "passed": true
+    }
+  ],
+  "completedBspSourceHashesMatch": {
+    "Config.in": true,
+    "external.mk": true,
+    "verify.py": true,
+    "external.desc": true,
+    "build.sh": true,
+    "README.md": true,
+    "board/linux.config": true,
+    "board/genimage.cfg": true,
+    "configs/am3354_cm4_defconfig": true,
+    "board/dts/ti/omap/am3354-cm4.dts": true,
+    "patches/uboot/0002-ti-musb-peripheral-ops.patch": true,
+    "patches/uboot/0001-am3354-cm4-board.patch": true,
+    "overlay/etc/init.d/S60ms7210": true,
+    "overlay/etc/init.d/S40usbnet": true,
+    "overlay/usr/sbin/ms7210-init": true
+  },
+  "priorBspChecks": 102,
+  "priorBspReceiptSha256": "c9bba650c59c0ac2e35929e1137ffea74860dbeb63b94594c10d8b088b7d09b7",
+  "scope": "Declared source graph and exact software source identity only; native copper continuity replay is separate. No boot or electrical claim.",
+  "manufacturingHold": true
+}

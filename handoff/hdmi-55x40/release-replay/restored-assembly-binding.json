@@ -1,0 +1,76 @@
+{
+  "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "generatorSha256": "a83616ce242e043e447d3fa5471f1cd248da83a8d1bd654dc519c338a5f22362",
+  "originalNativeRecords": 13387,
+  "manufacturingHold": true,
+  "physicalEvidencePassed": false,
+  "scope": "Exact deterministic assembly replay and declared metadata; not native connectivity, DC, transient or physical qualification.",
+  "variants": {
+    "1.8": {
+      "assemblySha256": "850e9f8cc33b0cdf3b561b5e075b5fe397d9cb824be2870e47b9d67b235aee33",
+      "matchesArchivedExpected": true,
+      "records": 13441,
+      "downstreamPclkTraceRecordsPreserved": 3,
+      "pin51": {
+        "type": "source_port",
+        "source_port_id": "source_port_1182",
+        "name": "PCLK",
+        "pin_number": 51,
+        "port_hints": [
+          "PCLK",
+          "pin51",
+          "51"
+        ],
+        "source_component_id": "source_component_211",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net192"
+      },
+      "receiverMpn": "MS7210",
+      "fitted1V8Regulator": "TLV75518PDRVR",
+      "recipeOhm": {
+        "R_LCD_PCLK_SRC": 51,
+        "R_PCLK_TERM_UP": 412,
+        "R_PCLK_TERM_DN": 487
+      },
+      "externalClamp": "DNP",
+      "capacitorsF": {
+        "C_LCD_RC9": 2e-11,
+        "C_LCD_RC11": 1.8e-11,
+        "C_SYSBOOT13_DAMP": 2.7e-11
+      }
+    },
+    "3.3": {
+      "assemblySha256": "5f0dbdccd268ae7019fff969cc395c500adc8f9d9bc7bdc8e57471a0b83cc53e",
+      "matchesArchivedExpected": true,
+      "records": 13443,
+      "downstreamPclkTraceRecordsPreserved": 3,
+      "pin51": {
+        "type": "source_port",
+        "source_port_id": "source_port_1182",
+        "name": "PCLK",
+        "pin_number": 51,
+        "port_hints": [
+          "PCLK",
+          "pin51",
+          "51"
+        ],
+        "source_component_id": "source_component_211",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net192"
+      },
+      "receiverMpn": "MS7210",
+      "fitted1V8Regulator": "TLV75518PDRVR",
+      "recipeOhm": {
+        "R_LCD_PCLK_SRC": 52.3,
+        "R_PCLK_TERM_UP": 750,
+        "R_PCLK_TERM_DN": 511
+      },
+      "externalClamp": "BAT24-02LS E6327",
+      "capacitorsF": {
+        "C_LCD_RC9": 2e-11,
+        "C_LCD_RC11": 1.8e-11,
+        "C_SYSBOOT13_DAMP": 2.7e-11
+      }
+    }
+  }
+}
