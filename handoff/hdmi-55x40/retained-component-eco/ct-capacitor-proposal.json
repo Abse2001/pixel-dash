@@ -1,0 +1,116 @@
+{
+  "scope": "Derive an explicit source-only CT capacitor proposal; no native adoption.",
+  "nativeSha256": "0a5db20fdaf9821f4acc230e22bb55caf72caba06767f4dcafec19f9b2293a1d",
+  "scriptSha256": "fcd551ab367eb7ca9e53bf51f168aa7c8b78014e10b4f579dd378e155fb312b7",
+  "beforeSourceSha256": "6e5a4188dd84c6b175ac296ece6fe4a80b15e8164dc5b4498af939f7eacf74f1",
+  "afterSourceSha256": "a8a90468eea248d5241e196dc8e85b227a1c36aa8d86e3ac96d03fa55b862e60",
+  "before": {
+    "type": "source_component",
+    "source_component_id": "source_component_25",
+    "ftype": "simple_capacitor",
+    "name": "C_LS_CT",
+    "manufacturer_part_number": "0402B102K500NT",
+    "supplier_part_numbers": {
+      "jlcpcb": [
+        "C1523"
+      ]
+    },
+    "capacitance": 1e-09,
+    "display_capacitance": "1nF",
+    "are_pins_interchangeable": true,
+    "source_group_id": "source_group_0"
+  },
+  "proposedAfter": {
+    "type": "source_component",
+    "source_component_id": "source_component_25",
+    "ftype": "simple_capacitor",
+    "name": "C_LS_CT",
+    "manufacturer_part_number": "CL05C102JB5NNNC",
+    "capacitance": 1e-09,
+    "display_capacitance": "1nF",
+    "are_pins_interchangeable": true,
+    "source_group_id": "source_group_0"
+  },
+  "changedFields": [
+    "manufacturer_part_number",
+    "supplier_part_numbers removed"
+  ],
+  "portsSha256": "c91e8d77e9870b324fd6206664964e2756671440ee329223a635b2c7baa548cd",
+  "physicalRowsSha256": "2faf2f98bb3385f2df5700477e5639a47ee63ea7e25ec2d6181d852c8472cd1a",
+  "unchangedPhysicalRows": 8,
+  "sourcePortCount": 2,
+  "sourcePortNetsUnchanged": true,
+  "originalNativeWritten": false,
+  "proposalAdopted": false,
+  "facts": {
+    "exactMpn": "CL05C102JB5NNNC",
+    "manufacturer": "Samsung Electro-Mechanics",
+    "capacitanceF": 1e-09,
+    "toleranceFraction": 0.05,
+    "ratingV": 50,
+    "dielectric": "C0G",
+    "bodyMaxMm": [
+      1.05,
+      0.55
+    ],
+    "heightMaxMm": 0.55,
+    "terminationBandWidthMm": [
+      0.15,
+      0.35
+    ],
+    "temperatureCoefficientPpmPerC": [
+      -30,
+      30
+    ],
+    "temperatureCharacteristicRangeC": [
+      -55,
+      125
+    ],
+    "primaryUrl": "https://product.samsungsem.com/part/download.do",
+    "publicPost": {
+      "masterKey": "CL05C102JB5NNN",
+      "type": "specsheet"
+    },
+    "primaryPdfSha256": "fb290da6117f2c20e88778b0c294f80e59ce395cce908c353a79a2c1d7a2552f",
+    "primaryIssued": "2020-07-17",
+    "pages": [
+      1,
+      2
+    ],
+    "pagesRenderedAndVisuallyReviewed": [
+      1,
+      2
+    ],
+    "scope": "Exact publicly fetched reference sheet, not factory acceptance or guaranteed board rise time"
+  },
+  "nominalTimingIllustration": {
+    "referenceTps22918PdfSha256": "766d8364c068a616f89506ab8bc777162d8716edc8a6a5d939ebdf4ed2aeb046",
+    "equationPage": 14,
+    "formula": "SRtyp_us_per_V=0.55*C_pF+30; tr_typillustration=VIN*SR; datasheet approximate, not guaranteed",
+    "nominalCapacitancePf": 1000,
+    "capacitanceOnlyTolerancePf": [
+      950,
+      1050
+    ],
+    "slewRateFromNominalAndToleranceUsPerV": [
+      552.5,
+      580,
+      607.5
+    ],
+    "riseTimeAt5vFromEquationUs": [
+      2762.5,
+      2900,
+      3037.5
+    ],
+    "datasheet25cTypicalTableAt5vUs": 2540,
+    "guaranteedRiseTimeBoundEstablished": false
+  },
+  "remaining": [
+    "Manufacturer min/max board rise-time not established by typical formula/table",
+    "Full operating load/inrush/sourceimpedance and actual PG/reset rail sequencing must be checked",
+    "No nativebody/DRC/CAM pass from this sourceonlyproposal; originalheldboard unchanged",
+    "Remove old supplierpart mapping; do not assert newdistributorPN/availability",
+    "Independent fullsource/copper/assembly gates on anyadoptedcommonrevision"
+  ],
+  "manufacturingHold": true
+}

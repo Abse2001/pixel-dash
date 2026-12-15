@@ -1,0 +1,67 @@
+{
+  "kind": "Legacy component evidence; proposed activeprofile retirement preferred; no alias or MPN adoption",
+  "primaryPdfUrl": "https://www.diodes.com/assets/Datasheets/DMN2053UW.pdf",
+  "primaryPdfSha256": "7fabd1b866a75a68c0d6bdd48c7c5bb47aaa7f048085a3ce483b8d8697f5981d",
+  "document": "DS41138 Rev2-2 July2019",
+  "pagesVisuallyReviewed": [
+    1,
+    2,
+    6
+  ],
+  "nativeExactMpn": "DMN2053UW-TP",
+  "primaryListedOrderable": [
+    "DMN2053UW-7",
+    "DMN2053UW-13"
+  ],
+  "nativeSuffixListed": false,
+  "substitutionApproved": false,
+  "pinRoleEvidence": "Primarytopview has Gbottomleft/Sbottomright/Dtopcenter. Nativegenericport1/GATE and2/GND areleft/right row andport3/DRAINopposite afterinverse90deg; numbers are native conventions, not printed numericpinmapping inthisPDF.",
+  "nominalNativeLandMm": {
+    "canonicalWidth": 0.47,
+    "canonicalHeight": 0.6,
+    "rowSeparation": 1.9,
+    "splitPadPitch": 1.3
+  },
+  "manufacturerSuggestedLandMm": {
+    "width": 0.47,
+    "height": 0.6,
+    "innerGap": 1.3,
+    "outerSpan": 2.5,
+    "halfSplitPitch": 0.65
+  },
+  "bodyCanonicalMaxMm": [
+    2.2,
+    1.35
+  ],
+  "heightConservativeMaxMm": 1.1,
+  "heightExplanation": "A2max1.0+A1max.1; no separate Amaximum inreviewedtable",
+  "electrical": {
+    "vdsMaxV": 20,
+    "vgsAbsMaxV": 12,
+    "rdsAt2p5vMaxOhm": 0.065,
+    "rdsAt2p5vTestCurrentA": 2,
+    "rdsTableTemperatureC": 25,
+    "rdsTablePulseTest": true,
+    "fullTemperatureRdsMaximumEstablished": false,
+    "thermalMinimumFootprintThetaCPerW": 268,
+    "thermalOneSquareInch2ozReferenceThetaCPerW": 178,
+    "actualMountedThetaEstablished": false
+  },
+  "dischargeResistor": {
+    "nativeMpn": "0805W8F100KT5E",
+    "manufacturerAuthoredMirrorSha256": "77df41139a5f3c901e03d9335c771988e8aec7b5ff4bc748c1c3ccd422281bf1",
+    "mirrorUrl": "https://uploadcdn.oneyac.com/attachments/files/brand_pdf/uni-ohm/B0/F7/Chip_Series.pdf",
+    "document": "SMD-SP-001V7 Oct13,2022",
+    "page": 2,
+    "visuallyReviewed": true,
+    "code": "W8=1/8W,F=1%,100K=100*10^-2=1ohm",
+    "ohm": 1,
+    "ratedPowerW": 0.125,
+    "idealInitialPowerAtNominal1p8vW": 3.24,
+    "actualPulseOrFaultThermalQualified": false,
+    "scope": "InitialidealP is not steady dissipation or proof of failure; actual capload,waveform,duty,faultbackfeed andpulsecapability must be checked iflegacyvariant retained"
+  },
+  "activeProfileAction": "Review controlledretirement ofunusedCM4_1V8/PG1/dump instead ofsilentlycorrecting suffix or inventing discharge deadline",
+  "nativeModified": false,
+  "manufacturingHold": true
+}
