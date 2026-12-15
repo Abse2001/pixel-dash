@@ -278,9 +278,10 @@ POWER_FP.LDO_GPIO_1V8 = { pads: [
   ...Array.from({length:3},(_,i)=>({pin:`pin${i+1}`,x:-.975,y:.65-i*.65,w:.45,h:.3})),
   ...Array.from({length:3},(_,i)=>({pin:`pin${i+4}`,x:.975,y:-.65+i*.65,w:.45,h:.3})),
   {pin:"pin7",x:0,y:0,w:1,h:1.6},
-], body:[2.4,2.05] }
-const ownChip = (fp: string, mpn: string, lcsc: string) => (props: any) => <chip {...props} manufacturerPartNumber={mpn} supplierPartNumbers={{ jlcpcb: [lcsc] }} footprint={<footprint>{POWER_FP[fp].pads.map((p) => <smtpad key={p.pin} portHints={[p.pin]} pcbX={p.x} pcbY={p.y} width={p.w} height={p.h} shape="rect" />)}</footprint>} />
-export const LDO_GPIO_1V8 = ownChip("LDO_GPIO_1V8","TLV75518PDRVR","C2868686")
+], body:[2.4,2.2] }
+const ownChip = (fp: string, mpn: string, lcsc: string | null) => (props: any) => <chip {...props} manufacturerPartNumber={mpn} supplierPartNumbers={lcsc ? { jlcpcb: [lcsc] } : undefined} footprint={<footprint>{POWER_FP[fp].pads.map((p) => <smtpad key={p.pin} portHints={[p.pin]} pcbX={p.x} pcbY={p.y} width={p.w} height={p.h} shape="rect" />)}</footprint>} />
+// TPS7A26 fixed: pin3 PG may be grounded; pin5 MUST be grounded. Max plastic body 2.1 x 2.1 mm.
+export const LDO_GPIO_1V8 = ownChip("LDO_GPIO_1V8","TPS7A2618DRVR",null)
 export const INV_LVC1G04 = ownChip("INV_LVC1G04", "SN74LVC1G04DBVR", "C7827")
 // Diodes DMN2053UW DS41138 Rev 2-2, p6: X=.47, Y=.60, C=.65, G=1.30, Y1=2.50 mm.
 // Standard top-view numbering: lower-left gate 1, lower-right source 2, upper drain 3.
@@ -330,7 +331,7 @@ POWER_INFO.DNP_C0402 = ["DNP", "0402", "", "C0402"]
 POWER_INFO.LEVEL_TXU0104 = ["TXU0104PWR", "TSSOP-14", "C2938871", null]
 POWER_INFO.I2C_TCA9517 = ["TCA9517DR", "SOIC-8", "C182421", null]
 POWER_INFO.TESTPOINT = ["Copper testpoint (no assembly)", "TP", "", null]
-POWER_INFO.LDO_GPIO_1V8 = ["TLV75518PDRVR 1.8V 500mA", "WSON-6 2x2", "C2868686", null]
+POWER_INFO.LDO_GPIO_1V8 = ["TPS7A2618DRVR 1.8V 500mA engineering candidate", "WSON-6 2x2", "", null]
 POWER_INFO.INV_LVC1G04 = ["SN74LVC1G04DBVR", "SOT-23-5", "C7827", null]
 POWER_INFO.NFET_DMN2053UW = ["DMN2053UW-TP 20V N-MOSFET (G-S-D as DMN2053UW-7)", "SOT323", "C51939544", null]
 POWER_INFO.NFET_AO3400 = ["AO3400A", "SOT-23", "C20917", null]

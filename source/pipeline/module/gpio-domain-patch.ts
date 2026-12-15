@@ -43,7 +43,7 @@ export function patchGpio({plan,routes,B,place,addVia,viaOK,innerLinks,additions
     if(p?.nets[pin]) g.net=p.nets[pin]
   }
   // A separate LDO avoids overloading the PMIC's shared 1.8 V rail and starts after VDDS.
-  const ldo=place("U_GPIO_1V8","LDO_GPIO_1V8",{x:-56,y:.2},{pin1:"GPIO_1V8",pin3:"GND",pin4:"VDD_3V3",pin6:"VDD_3V3",pin7:"GND"},7)
+  const ldo=place("U_GPIO_1V8","LDO_GPIO_1V8",{x:-56,y:.2},{pin1:"GPIO_1V8",pin3:"GND",pin4:"VDD_3V3",pin5:"GND",pin6:"VDD_3V3",pin7:"GND"},7)
   place("C_GPIO_LDO_IN","C10U_0603",{x:ldo.x+2.5,y:ldo.y},{pin1:"VDD_3V3",pin2:"GND"},5)
   place("C_GPIO_LDO_OUT","C4U7_0402",{x:ldo.x-2,y:ldo.y},{pin1:"GPIO_1V8",pin2:"GND"},4)
   const r3=place("R_GPIO_3V3","R0_0402",{x:ldo.x+3,y:ldo.y+1.5},{pin1:"VDD_3V3",pin2:"GPIO_IO"},5)

@@ -1,0 +1,103 @@
+{
+  "nativeSha256": "42615c467a5d796c215b585016ac1e9ad9cb17c8d4fbc3324be6f7251a070c9a",
+  "ldoConservativeBodyMm": [
+    2.2,
+    2.2
+  ],
+  "scope": "Every same-side placed component within 5mm centre distance or 2mm of the native footprint envelope. Explicit package envelopes, no inference from component footprint dimensions for acceptance.",
+  "unresolvedNeighbors": [],
+  "checks": [
+    {
+      "part": "U_CM4_PG1",
+      "mpn": "TPS3808G18DBVR",
+      "maximumBodyMm": [
+        3.15,
+        3.1
+      ],
+      "gapMm": 1.3500000000000032,
+      "passed": true
+    },
+    {
+      "part": "C_GPIO_LDO_IN",
+      "mpn": "CL10A106KP8NNNC",
+      "maximumBodyMm": [
+        1.75,
+        0.95
+      ],
+      "gapMm": 0.8249999999999976,
+      "passed": true
+    },
+    {
+      "part": "C_GPIO_LDO_OUT",
+      "mpn": "CL05A475MP5NRNC",
+      "maximumBodyMm": [
+        1.15,
+        0.65
+      ],
+      "gapMm": 0.2750000000000039,
+      "passed": true
+    },
+    {
+      "part": "D_HDMI_CEC",
+      "mpn": "PESD5V0S1UL,315",
+      "maximumBodyMm": [
+        1.02,
+        0.62
+      ],
+      "gapMm": 2.6900000000000035,
+      "passed": true
+    },
+    {
+      "part": "R_HDMI_CEC_PU",
+      "mpn": "0402WGF2702TCE",
+      "maximumBodyMm": [
+        1.05,
+        0.55
+      ],
+      "gapMm": 3.1749999999999994,
+      "passed": true
+    },
+    {
+      "part": "D_HDMI_CEC_BIAS",
+      "mpn": "RB751S40T1G",
+      "maximumBodyMm": [
+        1.7,
+        0.9
+      ],
+      "gapMm": 1.500000000000003,
+      "passed": true
+    },
+    {
+      "part": "R_SYSBOOT5_DAMP",
+      "mpn": "RC0201FR-0733RL",
+      "maximumBodyMm": [
+        0.66,
+        0.36
+      ],
+      "gapMm": 0.3979999999999997,
+      "passed": true
+    },
+    {
+      "part": "C_SYSBOOT5_DAMP",
+      "mpn": "0402CG220J500NT",
+      "maximumBodyMm": [
+        1.1,
+        0.6
+      ],
+      "gapMm": 0.24799999999999753,
+      "passed": true
+    },
+    {
+      "part": "R_PCLK_TERM_DN",
+      "mpn": "0201WMF4870TEE",
+      "maximumBodyMm": [
+        0.66,
+        0.36
+      ],
+      "gapMm": 2.919999999999998,
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "manufacturingApproval": false
+}
