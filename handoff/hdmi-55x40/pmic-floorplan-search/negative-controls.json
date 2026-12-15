@@ -1,0 +1,29 @@
+{
+  "testScriptSha256": "eb35de7fc5ea0349b403962cc2d168a0b7797c3ef32baa7e9c88c35734efaa8f",
+  "scope": "Reject stale native binding, mixed layer indices and electrically reversed sideflip.",
+  "controls": [
+    {
+      "name": "wrong-native-digest",
+      "exitCode": 1,
+      "outputAbsent": true,
+      "rejected": true
+    },
+    {
+      "name": "mixed-layer-index",
+      "exitCode": 1,
+      "mutantSha256": "2d782903758db7dca67fffd7b690c69577c072023af80bb5a5c36695130d67b7",
+      "outputAbsent": true,
+      "rejected": true
+    },
+    {
+      "name": "mirror-only-swaps-core-ground",
+      "exitCode": 1,
+      "mutantSha256": "38d564ade90e77852b58de82d6f626736b8462e6977c48e6f96ff8112e952da8",
+      "geometricOpportunityStillPassed": true,
+      "foreignViaMatches": 4,
+      "rejected": true
+    }
+  ],
+  "passed": true,
+  "manufacturingApproval": false
+}

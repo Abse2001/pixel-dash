@@ -1,0 +1,6963 @@
+{
+  "nativeSha256": "8e7deae0f92fe9152d22b1a14088e6738e155ceba486d223dd8f4ff8834b87d3",
+  "scriptSha256": "5a88b491d783495a46e54378e6a32b91531faf59de89a1dd6882efea4eee02cd",
+  "scope": "Read-only rigid PMIC cohort placement opportunities on pinned incomplete ADV v11.\nAnalytic core/radius distances; no routing, geometry edits, source adoption or release.\n",
+  "cohortMembers": [
+    "C_PMIC_AC1",
+    "C_PMIC_AC2",
+    "C_PMIC_BYP",
+    "C_PMIC_IN1",
+    "C_PMIC_IN2",
+    "C_PMIC_IN3",
+    "C_PMIC_INT",
+    "C_PMIC_LDO1",
+    "C_PMIC_LDO2",
+    "C_PMIC_LDOIN",
+    "C_PMIC_LS1",
+    "C_PMIC_LS2",
+    "C_PMIC_OUT1",
+    "C_PMIC_OUT2",
+    "C_PMIC_OUT3",
+    "C_PMIC_SYS1",
+    "C_PMIC_SYS2",
+    "L_PMIC1",
+    "L_PMIC2",
+    "L_PMIC3",
+    "U_PMIC"
+  ],
+  "cohortParts": 21,
+  "cohortPads": 89,
+  "fixedPadCount": 1251,
+  "ddrPrimitives": 5335,
+  "gridCentersChecked": 504,
+  "fixedHardRefs": [
+    "U1",
+    "U_DDR",
+    "J1",
+    "J2",
+    "U_HDMI_ADV",
+    "U_VIDEO_ISO",
+    "C_BULK_CORE1",
+    "C_BULK_CORE2",
+    "C_OSC0_IN",
+    "C_OSC0_OUT",
+    "X1"
+  ],
+  "gridSpec": {
+    "rotationDeg": [
+      0,
+      180
+    ],
+    "dxMm": [
+      -2,
+      0.2,
+      0.2
+    ],
+    "dyMm": [
+      5.5,
+      9.5,
+      0.2
+    ]
+  },
+  "zeroHardCandidates": 0,
+  "zeroPadAndBodyCandidates": 0,
+  "bestCandidates": [
+    {
+      "rotationDeg": 180,
+      "translationMm": [
+        -1.4,
+        5.5
+      ],
+      "newPmicCenterMm": [
+        20.200000000000003,
+        6.5
+      ],
+      "hardFindingCount": 3,
+      "movingHardRefs": [
+        "C_PMIC_LS1",
+        "U_PMIC"
+      ],
+      "extraFixedRelocationRefs": [
+        "C_BULK_CORE1",
+        "C_BULK_MPU",
+        "C_LS_CT",
+        "C_LS_IN",
+        "R_GLOBAL_EN",
+        "R_PU_GPIO2",
+        "R_PU_GPIO3",
+        "R_PU_ID_SC",
+        "R_PU_SDA0",
+        "R_PU_WAKE",
+        "U_CM4_PG3",
+        "U_LS"
+      ],
+      "padFindingCount": 40,
+      "conservativeBodyFindingCount": 15,
+      "hardFindings": [
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "C_PMIC_LS1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "U_PMIC",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "C_PMIC_LS1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        }
+      ],
+      "padFindings": [
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_WAKE",
+          "movingPad": "pcb_smtpad_636",
+          "fixedPad": "pcb_smtpad_786",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_655",
+          "fixedPad": "pcb_smtpad_713",
+          "layer": "top",
+          "distanceMm": 0.07499999999999574
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_656",
+          "fixedPad": "pcb_smtpad_713",
+          "layer": "top",
+          "distanceMm": 0.07499999999999574
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_656",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_657",
+          "fixedPad": "pcb_smtpad_713",
+          "layer": "top",
+          "distanceMm": 0.07905694150420584
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_657",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_657",
+          "fixedPad": "pcb_smtpad_714",
+          "layer": "top",
+          "distanceMm": 0.10606601717797862
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_658",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_658",
+          "fixedPad": "pcb_smtpad_714",
+          "layer": "top",
+          "distanceMm": 0.07499999999999574
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_659",
+          "fixedPad": "pcb_smtpad_714",
+          "layer": "top",
+          "distanceMm": 0.07499999999999574
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_659",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_660",
+          "fixedPad": "pcb_smtpad_715",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_661",
+          "fixedPad": "pcb_smtpad_715",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_662",
+          "fixedPad": "pcb_smtpad_715",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_666",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_667",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_668",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_669",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_713",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_714",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_718",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_717",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_IN1",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_686",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC2",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_694",
+          "fixedPad": "pcb_smtpad_1074",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC2",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_694",
+          "fixedPad": "pcb_smtpad_1075",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC2",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_694",
+          "fixedPad": "pcb_smtpad_1076",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT2",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_696",
+          "fixedPad": "pcb_smtpad_1076",
+          "layer": "top",
+          "distanceMm": 0.14997679999999922
+        },
+        {
+          "moving": "C_PMIC_IN3",
+          "fixed": "R_PU_SDA0",
+          "movingPad": "pcb_smtpad_697",
+          "fixedPad": "pcb_smtpad_792",
+          "layer": "top",
+          "distanceMm": 0.08433180000000107
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_699",
+          "fixedPad": "pcb_smtpad_723",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_699",
+          "fixedPad": "pcb_smtpad_726",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_699",
+          "fixedPad": "pcb_smtpad_724",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_700",
+          "fixedPad": "pcb_smtpad_784",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_PU_GPIO2",
+          "movingPad": "pcb_smtpad_700",
+          "fixedPad": "pcb_smtpad_788",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_700",
+          "fixedPad": "pcb_smtpad_785",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_PU_GPIO2",
+          "movingPad": "pcb_smtpad_700",
+          "fixedPad": "pcb_smtpad_789",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT3",
+          "fixed": "R_PU_GPIO3",
+          "movingPad": "pcb_smtpad_702",
+          "fixedPad": "pcb_smtpad_791",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "R_PU_WAKE",
+          "movingPad": "pcb_smtpad_712",
+          "fixedPad": "pcb_smtpad_787",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "R_PU_WAKE",
+          "movingPad": "pcb_smtpad_712",
+          "fixedPad": "pcb_smtpad_786",
+          "layer": "top",
+          "distanceMm": 0.14996380000000187
+        },
+        {
+          "moving": "C_PMIC_LS1",
+          "fixed": "C_BULK_CORE1",
+          "movingPad": "pcb_smtpad_727",
+          "fixedPad": "pcb_smtpad_909",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO2",
+          "fixed": "C_BULK_MPU",
+          "movingPad": "pcb_smtpad_736",
+          "fixedPad": "pcb_smtpad_912",
+          "layer": "bottom",
+          "distanceMm": 0.0
+        }
+      ],
+      "bodyFindings": [
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_WAKE",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_IN1",
+          "fixed": "C_LS_IN",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC2",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_IN3",
+          "fixed": "R_PU_SDA0",
+          "layer": "top",
+          "distanceMm": 0.08433180000000107
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_GLOBAL_EN",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "C_LS_CT",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_PU_ID_SC",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_PU_GPIO2",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT3",
+          "fixed": "R_PU_GPIO3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "R_PU_WAKE",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LS1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO2",
+          "fixed": "C_BULK_MPU",
+          "layer": "bottom",
+          "distanceMm": 0.0
+        }
+      ]
+    },
+    {
+      "rotationDeg": 0,
+      "translationMm": [
+        -0.8,
+        5.9
+      ],
+      "newPmicCenterMm": [
+        20.8,
+        6.9
+      ],
+      "hardFindingCount": 4,
+      "movingHardRefs": [
+        "C_PMIC_OUT3",
+        "L_PMIC1"
+      ],
+      "extraFixedRelocationRefs": [
+        "C_BULK_CORE1",
+        "C_LS_CT",
+        "C_LS_IN",
+        "R_GLOBAL_EN",
+        "R_PU_ID_SC",
+        "U_CM4_PG3",
+        "U_CPU_WARM",
+        "U_HDMI_ADV",
+        "U_LS"
+      ],
+      "padFindingCount": 52,
+      "conservativeBodyFindingCount": 14,
+      "hardFindings": [
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "C_PMIC_OUT3",
+          "fixed": "U_HDMI_ADV",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "C_PMIC_OUT3",
+          "fixed": "U_HDMI_ADV",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        }
+      ],
+      "padFindings": [
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_636",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_637",
+          "fixedPad": "pcb_smtpad_715",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_638",
+          "fixedPad": "pcb_smtpad_715",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_638",
+          "fixedPad": "pcb_smtpad_725",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_639",
+          "fixedPad": "pcb_smtpad_715",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_639",
+          "fixedPad": "pcb_smtpad_725",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_640",
+          "fixedPad": "pcb_smtpad_715",
+          "layer": "top",
+          "distanceMm": 0.07499999999999928
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_640",
+          "fixedPad": "pcb_smtpad_725",
+          "layer": "top",
+          "distanceMm": 0.02498699999999587
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_640",
+          "fixedPad": "pcb_smtpad_726",
+          "layer": "top",
+          "distanceMm": 0.02498700000000298
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_641",
+          "fixedPad": "pcb_smtpad_726",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_642",
+          "fixedPad": "pcb_smtpad_726",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_643",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.07499999999999928
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_644",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_644",
+          "fixedPad": "pcb_smtpad_723",
+          "layer": "top",
+          "distanceMm": 0.10500000000000043
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_645",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_645",
+          "fixedPad": "pcb_smtpad_723",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_646",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_646",
+          "fixedPad": "pcb_smtpad_723",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_679",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_680",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_681",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_682",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_683",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_713",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_714",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_718",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_717",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.12499999999999645
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_715",
+          "layer": "top",
+          "distanceMm": 0.12499999999999645
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "movingPad": "pcb_smtpad_690",
+          "fixedPad": "pcb_smtpad_909",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_690",
+          "fixedPad": "pcb_smtpad_1117",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_690",
+          "fixedPad": "pcb_smtpad_1116",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_690",
+          "fixedPad": "pcb_smtpad_1118",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_691",
+          "fixedPad": "pcb_smtpad_1119",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_692",
+          "fixedPad": "pcb_smtpad_1117",
+          "layer": "top",
+          "distanceMm": 0.07497679999999816
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_692",
+          "fixedPad": "pcb_smtpad_1118",
+          "layer": "top",
+          "distanceMm": 0.07497679999999816
+        },
+        {
+          "moving": "C_PMIC_OUT3",
+          "fixed": "U_HDMI_ADV",
+          "movingPad": "pcb_smtpad_701",
+          "fixedPad": "pcb_smtpad_adv_U_HDMI_ADV_58",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT3",
+          "fixed": "U_HDMI_ADV",
+          "movingPad": "pcb_smtpad_701",
+          "fixedPad": "pcb_smtpad_adv_U_HDMI_ADV_57",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_703",
+          "fixedPad": "pcb_smtpad_784",
+          "layer": "top",
+          "distanceMm": 0.1299767999999979
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_704",
+          "fixedPad": "pcb_smtpad_723",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_704",
+          "fixedPad": "pcb_smtpad_724",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_705",
+          "fixedPad": "pcb_smtpad_785",
+          "layer": "top",
+          "distanceMm": 0.1299767999999979
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_706",
+          "fixedPad": "pcb_smtpad_726",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO1",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_709",
+          "fixedPad": "pcb_smtpad_725",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO1",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_709",
+          "fixedPad": "pcb_smtpad_1079",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO1",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_710",
+          "fixedPad": "pcb_smtpad_1079",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO1",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_710",
+          "fixedPad": "pcb_smtpad_1078",
+          "layer": "top",
+          "distanceMm": 0.029883999999997354
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_711",
+          "fixedPad": "pcb_smtpad_1078",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_711",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_712",
+          "fixedPad": "pcb_smtpad_1079",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_712",
+          "fixedPad": "pcb_smtpad_1078",
+          "layer": "top",
+          "distanceMm": 0.10002479999999991
+        },
+        {
+          "moving": "C_PMIC_BYP",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_731",
+          "fixedPad": "pcb_smtpad_1074",
+          "layer": "top",
+          "distanceMm": 0.0
+        }
+      ],
+      "bodyFindings": [
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_CPU_WARM",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "C_LS_CT",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_GLOBAL_EN",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO1",
+          "fixed": "R_GLOBAL_EN",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO1",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_BYP",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_INT",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        }
+      ]
+    },
+    {
+      "rotationDeg": 0,
+      "translationMm": [
+        -0.8,
+        8.1
+      ],
+      "newPmicCenterMm": [
+        20.8,
+        9.1
+      ],
+      "hardFindingCount": 4,
+      "movingHardRefs": [
+        "C_PMIC_LDOIN",
+        "L_PMIC1"
+      ],
+      "extraFixedRelocationRefs": [
+        "C_BULK_CORE1",
+        "C_EXTRST_CT",
+        "C_LS_CT",
+        "C_LS_IN",
+        "R_GLOBAL_EN",
+        "R_PU_GPIO2",
+        "R_PU_GPIO3",
+        "R_PU_ID_SC",
+        "R_PU_SDA0",
+        "U_CM4_PG3",
+        "U_CPU_WARM",
+        "U_EXTRST",
+        "U_LS"
+      ],
+      "padFindingCount": 50,
+      "conservativeBodyFindingCount": 22,
+      "hardFindings": [
+        {
+          "kind": "npth",
+          "ref": "C_PMIC_LDOIN",
+          "object": "pcb_smtpad_711",
+          "hole": "pcb_hole_3",
+          "distanceMm": -0.04139771109055079
+        },
+        {
+          "kind": "bodyMountKeepout",
+          "ref": "C_PMIC_LDOIN",
+          "hole": "pcb_hole_3",
+          "distanceMm": -0.04139771109055079
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        }
+      ],
+      "padFindings": [
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_636",
+          "fixedPad": "pcb_smtpad_1078",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_637",
+          "fixedPad": "pcb_smtpad_1078",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_638",
+          "fixedPad": "pcb_smtpad_1078",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_GPIO3",
+          "movingPad": "pcb_smtpad_639",
+          "fixedPad": "pcb_smtpad_790",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_GPIO3",
+          "movingPad": "pcb_smtpad_640",
+          "fixedPad": "pcb_smtpad_790",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_GPIO3",
+          "movingPad": "pcb_smtpad_641",
+          "fixedPad": "pcb_smtpad_790",
+          "layer": "top",
+          "distanceMm": 0.10500000000000043
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_673",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_674",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_675",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_677",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_678",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_679",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_681",
+          "fixedPad": "pcb_smtpad_1079",
+          "layer": "top",
+          "distanceMm": 0.125
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_682",
+          "fixedPad": "pcb_smtpad_1079",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_683",
+          "fixedPad": "pcb_smtpad_1079",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_713",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_714",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_718",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_717",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_723",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_715",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_725",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_726",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_1079",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_724",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "movingPad": "pcb_smtpad_689",
+          "fixedPad": "pcb_smtpad_909",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_689",
+          "fixedPad": "pcb_smtpad_1117",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_689",
+          "fixedPad": "pcb_smtpad_1116",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_689",
+          "fixedPad": "pcb_smtpad_1118",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_690",
+          "fixedPad": "pcb_smtpad_1120",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_690",
+          "fixedPad": "pcb_smtpad_1119",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_EXTRST",
+          "movingPad": "pcb_smtpad_691",
+          "fixedPad": "pcb_smtpad_1023",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_EXTRST",
+          "movingPad": "pcb_smtpad_691",
+          "fixedPad": "pcb_smtpad_1024",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_EXTRST",
+          "movingPad": "pcb_smtpad_692",
+          "fixedPad": "pcb_smtpad_1023",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_692",
+          "fixedPad": "pcb_smtpad_1119",
+          "layer": "top",
+          "distanceMm": 0.07497679999999816
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_EXTRST",
+          "movingPad": "pcb_smtpad_692",
+          "fixedPad": "pcb_smtpad_1024",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "R_PU_GPIO2",
+          "movingPad": "pcb_smtpad_703",
+          "fixedPad": "pcb_smtpad_788",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_704",
+          "fixedPad": "pcb_smtpad_784",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_GPIO2",
+          "movingPad": "pcb_smtpad_705",
+          "fixedPad": "pcb_smtpad_789",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_706",
+          "fixedPad": "pcb_smtpad_785",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO1",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_709",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO1",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_710",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.12011600000000121
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_712",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC2",
+          "fixed": "R_PU_SDA0",
+          "movingPad": "pcb_smtpad_720",
+          "fixedPad": "pcb_smtpad_793",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC2",
+          "fixed": "C_EXTRST_CT",
+          "movingPad": "pcb_smtpad_720",
+          "fixedPad": "pcb_smtpad_1026",
+          "layer": "top",
+          "distanceMm": 0.07988540000000022
+        },
+        {
+          "moving": "C_PMIC_LS2",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_729",
+          "fixedPad": "pcb_smtpad_1074",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_BYP",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_731",
+          "fixedPad": "pcb_smtpad_1076",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_BYP",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_732",
+          "fixedPad": "pcb_smtpad_1074",
+          "layer": "top",
+          "distanceMm": 0.14997679999999747
+        },
+        {
+          "moving": "C_PMIC_BYP",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_732",
+          "fixedPad": "pcb_smtpad_1075",
+          "layer": "top",
+          "distanceMm": 0.0
+        }
+      ],
+      "bodyFindings": [
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_GPIO3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_SDA0",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_CPU_WARM",
+          "layer": "top",
+          "distanceMm": 0.07497679999999816
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_EXTRST",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "R_PU_ID_SC",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "R_PU_GPIO2",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_ID_SC",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_GPIO2",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO1",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC2",
+          "fixed": "R_PU_SDA0",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC2",
+          "fixed": "C_EXTRST_CT",
+          "layer": "top",
+          "distanceMm": 0.07988540000000022
+        },
+        {
+          "moving": "C_PMIC_LS2",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_BYP",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_INT",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        }
+      ]
+    },
+    {
+      "rotationDeg": 0,
+      "translationMm": [
+        -0.8,
+        8.3
+      ],
+      "newPmicCenterMm": [
+        20.8,
+        9.3
+      ],
+      "hardFindingCount": 4,
+      "movingHardRefs": [
+        "C_PMIC_LDOIN",
+        "L_PMIC1"
+      ],
+      "extraFixedRelocationRefs": [
+        "C_BULK_CORE1",
+        "C_EXTRST_CT",
+        "C_LS_CT",
+        "C_LS_IN",
+        "R_GLOBAL_EN",
+        "R_PU_GPIO2",
+        "R_PU_GPIO3",
+        "R_PU_ID_SC",
+        "R_PU_SDA0",
+        "U_CM4_PG3",
+        "U_CPU_WARM",
+        "U_EXTRST",
+        "U_LS"
+      ],
+      "padFindingCount": 51,
+      "conservativeBodyFindingCount": 21,
+      "hardFindings": [
+        {
+          "kind": "npth",
+          "ref": "C_PMIC_LDOIN",
+          "object": "pcb_smtpad_711",
+          "hole": "pcb_hole_3",
+          "distanceMm": -0.2398427000919865
+        },
+        {
+          "kind": "bodyMountKeepout",
+          "ref": "C_PMIC_LDOIN",
+          "hole": "pcb_hole_3",
+          "distanceMm": -0.2398427000919865
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        }
+      ],
+      "padFindings": [
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_636",
+          "fixedPad": "pcb_smtpad_1078",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_636",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.10999999999999766
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_637",
+          "fixedPad": "pcb_smtpad_1078",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_637",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.10999999999999766
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_638",
+          "fixedPad": "pcb_smtpad_1078",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_638",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.10999999999999766
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_GPIO3",
+          "movingPad": "pcb_smtpad_639",
+          "fixedPad": "pcb_smtpad_790",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_GPIO3",
+          "movingPad": "pcb_smtpad_640",
+          "fixedPad": "pcb_smtpad_790",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_GPIO3",
+          "movingPad": "pcb_smtpad_641",
+          "fixedPad": "pcb_smtpad_790",
+          "layer": "top",
+          "distanceMm": 0.10500000000000043
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_673",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_674",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_675",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_676",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_677",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_678",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_681",
+          "fixedPad": "pcb_smtpad_1079",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_682",
+          "fixedPad": "pcb_smtpad_1079",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_683",
+          "fixedPad": "pcb_smtpad_1079",
+          "layer": "top",
+          "distanceMm": 0.02499999999999858
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_683",
+          "fixedPad": "pcb_smtpad_1078",
+          "layer": "top",
+          "distanceMm": 0.07499999999999928
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_713",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_714",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_718",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_717",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_723",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_715",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_725",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_726",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_1079",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_724",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "movingPad": "pcb_smtpad_689",
+          "fixedPad": "pcb_smtpad_909",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_689",
+          "fixedPad": "pcb_smtpad_1117",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_689",
+          "fixedPad": "pcb_smtpad_1116",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_689",
+          "fixedPad": "pcb_smtpad_1118",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_690",
+          "fixedPad": "pcb_smtpad_1120",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_690",
+          "fixedPad": "pcb_smtpad_1119",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_EXTRST",
+          "movingPad": "pcb_smtpad_691",
+          "fixedPad": "pcb_smtpad_1023",
+          "layer": "top",
+          "distanceMm": 0.05002480000000097
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_EXTRST",
+          "movingPad": "pcb_smtpad_691",
+          "fixedPad": "pcb_smtpad_1024",
+          "layer": "top",
+          "distanceMm": 0.05002480000000097
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_EXTRST",
+          "movingPad": "pcb_smtpad_692",
+          "fixedPad": "pcb_smtpad_1023",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_EXTRST",
+          "movingPad": "pcb_smtpad_692",
+          "fixedPad": "pcb_smtpad_1024",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "R_PU_GPIO2",
+          "movingPad": "pcb_smtpad_703",
+          "fixedPad": "pcb_smtpad_788",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_704",
+          "fixedPad": "pcb_smtpad_784",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_GPIO2",
+          "movingPad": "pcb_smtpad_705",
+          "fixedPad": "pcb_smtpad_789",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_706",
+          "fixedPad": "pcb_smtpad_785",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO1",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_709",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_712",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC2",
+          "fixed": "R_PU_SDA0",
+          "movingPad": "pcb_smtpad_720",
+          "fixedPad": "pcb_smtpad_793",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC2",
+          "fixed": "C_EXTRST_CT",
+          "movingPad": "pcb_smtpad_720",
+          "fixedPad": "pcb_smtpad_1026",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LS2",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_729",
+          "fixedPad": "pcb_smtpad_1074",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_BYP",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_731",
+          "fixedPad": "pcb_smtpad_1076",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_BYP",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_732",
+          "fixedPad": "pcb_smtpad_1075",
+          "layer": "top",
+          "distanceMm": 0.0
+        }
+      ],
+      "bodyFindings": [
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_GPIO3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_SDA0",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_EXTRST",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "R_PU_ID_SC",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "R_PU_GPIO2",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_ID_SC",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_GPIO2",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO1",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC2",
+          "fixed": "R_PU_SDA0",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC2",
+          "fixed": "C_EXTRST_CT",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LS2",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_BYP",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_INT",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        }
+      ]
+    },
+    {
+      "rotationDeg": 0,
+      "translationMm": [
+        -0.8,
+        8.5
+      ],
+      "newPmicCenterMm": [
+        20.8,
+        9.5
+      ],
+      "hardFindingCount": 4,
+      "movingHardRefs": [
+        "C_PMIC_LDOIN",
+        "L_PMIC1"
+      ],
+      "extraFixedRelocationRefs": [
+        "C_BULK_CORE1",
+        "C_EXTRST_CT",
+        "C_LS_CT",
+        "C_LS_IN",
+        "R_GLOBAL_EN",
+        "R_PU_GPIO2",
+        "R_PU_GPIO3",
+        "R_PU_ID_SC",
+        "R_PU_SDA0",
+        "U_CM4_PG3",
+        "U_CPU_WARM",
+        "U_EXTRST",
+        "U_LS"
+      ],
+      "padFindingCount": 56,
+      "conservativeBodyFindingCount": 21,
+      "hardFindings": [
+        {
+          "kind": "npth",
+          "ref": "C_PMIC_LDOIN",
+          "object": "pcb_smtpad_711",
+          "hole": "pcb_hole_3",
+          "distanceMm": -0.4376083568230953
+        },
+        {
+          "kind": "bodyMountKeepout",
+          "ref": "C_PMIC_LDOIN",
+          "hole": "pcb_hole_3",
+          "distanceMm": -0.4376083568230953
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        }
+      ],
+      "padFindings": [
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_636",
+          "fixedPad": "pcb_smtpad_1078",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_636",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_637",
+          "fixedPad": "pcb_smtpad_1078",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_637",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_638",
+          "fixedPad": "pcb_smtpad_1078",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_638",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_GPIO3",
+          "movingPad": "pcb_smtpad_639",
+          "fixedPad": "pcb_smtpad_790",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_GPIO3",
+          "movingPad": "pcb_smtpad_640",
+          "fixedPad": "pcb_smtpad_790",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_GPIO3",
+          "movingPad": "pcb_smtpad_641",
+          "fixedPad": "pcb_smtpad_790",
+          "layer": "top",
+          "distanceMm": 0.10500000000000043
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_642",
+          "fixedPad": "pcb_smtpad_785",
+          "layer": "top",
+          "distanceMm": 0.05935500000000359
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_643",
+          "fixedPad": "pcb_smtpad_785",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_644",
+          "fixedPad": "pcb_smtpad_784",
+          "layer": "top",
+          "distanceMm": 0.12498700000000085
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_644",
+          "fixedPad": "pcb_smtpad_785",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_645",
+          "fixedPad": "pcb_smtpad_784",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_646",
+          "fixedPad": "pcb_smtpad_784",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_672",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_673",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_674",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_676",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_677",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_678",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_680",
+          "fixedPad": "pcb_smtpad_1079",
+          "layer": "top",
+          "distanceMm": 0.125
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_681",
+          "fixedPad": "pcb_smtpad_1079",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_682",
+          "fixedPad": "pcb_smtpad_1079",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_683",
+          "fixedPad": "pcb_smtpad_1078",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_713",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_714",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_718",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_717",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_723",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_715",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_725",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_726",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_1079",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_724",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "movingPad": "pcb_smtpad_689",
+          "fixedPad": "pcb_smtpad_909",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_689",
+          "fixedPad": "pcb_smtpad_1117",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_689",
+          "fixedPad": "pcb_smtpad_1116",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_689",
+          "fixedPad": "pcb_smtpad_1118",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_690",
+          "fixedPad": "pcb_smtpad_1120",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_690",
+          "fixedPad": "pcb_smtpad_1119",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_EXTRST",
+          "movingPad": "pcb_smtpad_692",
+          "fixedPad": "pcb_smtpad_1023",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_EXTRST",
+          "movingPad": "pcb_smtpad_692",
+          "fixedPad": "pcb_smtpad_1024",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "R_PU_GPIO2",
+          "movingPad": "pcb_smtpad_703",
+          "fixedPad": "pcb_smtpad_788",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_704",
+          "fixedPad": "pcb_smtpad_784",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_GPIO2",
+          "movingPad": "pcb_smtpad_705",
+          "fixedPad": "pcb_smtpad_789",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_706",
+          "fixedPad": "pcb_smtpad_785",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO1",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_709",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_712",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.14997680000000102
+        },
+        {
+          "moving": "C_PMIC_AC2",
+          "fixed": "R_PU_SDA0",
+          "movingPad": "pcb_smtpad_720",
+          "fixedPad": "pcb_smtpad_793",
+          "layer": "top",
+          "distanceMm": 0.034355899999999544
+        },
+        {
+          "moving": "C_PMIC_AC2",
+          "fixed": "C_EXTRST_CT",
+          "movingPad": "pcb_smtpad_720",
+          "fixedPad": "pcb_smtpad_1026",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LS2",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_729",
+          "fixedPad": "pcb_smtpad_1074",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_BYP",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_731",
+          "fixedPad": "pcb_smtpad_1076",
+          "layer": "top",
+          "distanceMm": 0.0500247999999992
+        },
+        {
+          "moving": "C_PMIC_BYP",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_732",
+          "fixedPad": "pcb_smtpad_1075",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_BYP",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_732",
+          "fixedPad": "pcb_smtpad_1076",
+          "layer": "top",
+          "distanceMm": 0.0
+        }
+      ],
+      "bodyFindings": [
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_ID_SC",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_GPIO3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_SDA0",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_EXTRST",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "R_PU_ID_SC",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "R_PU_GPIO2",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_ID_SC",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_GPIO2",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO1",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC2",
+          "fixed": "R_PU_SDA0",
+          "layer": "top",
+          "distanceMm": 0.034355899999999544
+        },
+        {
+          "moving": "C_PMIC_AC2",
+          "fixed": "C_EXTRST_CT",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LS2",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_BYP",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_INT",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        }
+      ]
+    },
+    {
+      "rotationDeg": 0,
+      "translationMm": [
+        -0.6,
+        8.1
+      ],
+      "newPmicCenterMm": [
+        21.0,
+        9.1
+      ],
+      "hardFindingCount": 4,
+      "movingHardRefs": [
+        "C_PMIC_LDOIN",
+        "L_PMIC1"
+      ],
+      "extraFixedRelocationRefs": [
+        "C_BULK_CORE1",
+        "C_CM4_PG3",
+        "C_EXTRST_CT",
+        "C_LS_CT",
+        "C_LS_IN",
+        "R_GLOBAL_EN",
+        "R_PU_GPIO2",
+        "R_PU_GPIO3",
+        "R_PU_ID_SC",
+        "R_PU_SDA0",
+        "U_CM4_PG3",
+        "U_CPU_WARM",
+        "U_EXTRST",
+        "U_LS"
+      ],
+      "padFindingCount": 52,
+      "conservativeBodyFindingCount": 23,
+      "hardFindings": [
+        {
+          "kind": "npth",
+          "ref": "C_PMIC_LDOIN",
+          "object": "pcb_smtpad_711",
+          "hole": "pcb_hole_3",
+          "distanceMm": -0.05002320000000049
+        },
+        {
+          "kind": "bodyMountKeepout",
+          "ref": "C_PMIC_LDOIN",
+          "hole": "pcb_hole_3",
+          "distanceMm": -0.05002320000000049
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        }
+      ],
+      "padFindings": [
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_636",
+          "fixedPad": "pcb_smtpad_1078",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_637",
+          "fixedPad": "pcb_smtpad_1078",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_638",
+          "fixedPad": "pcb_smtpad_1078",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_GPIO3",
+          "movingPad": "pcb_smtpad_639",
+          "fixedPad": "pcb_smtpad_790",
+          "layer": "top",
+          "distanceMm": 0.10500000000000043
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_GPIO3",
+          "movingPad": "pcb_smtpad_640",
+          "fixedPad": "pcb_smtpad_790",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_GPIO3",
+          "movingPad": "pcb_smtpad_641",
+          "fixedPad": "pcb_smtpad_790",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_673",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_674",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_675",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_CM4_PG3",
+          "movingPad": "pcb_smtpad_677",
+          "fixedPad": "pcb_smtpad_1081",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_677",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_CM4_PG3",
+          "movingPad": "pcb_smtpad_678",
+          "fixedPad": "pcb_smtpad_1081",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_678",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_679",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_CM4_PG3",
+          "movingPad": "pcb_smtpad_679",
+          "fixedPad": "pcb_smtpad_1080",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_CM4_PG3",
+          "movingPad": "pcb_smtpad_680",
+          "fixedPad": "pcb_smtpad_1080",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_713",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_714",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_718",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_717",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_723",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_715",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_725",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_726",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_1079",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_724",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "movingPad": "pcb_smtpad_689",
+          "fixedPad": "pcb_smtpad_909",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_689",
+          "fixedPad": "pcb_smtpad_1117",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_689",
+          "fixedPad": "pcb_smtpad_1116",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_689",
+          "fixedPad": "pcb_smtpad_1118",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_690",
+          "fixedPad": "pcb_smtpad_1120",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_690",
+          "fixedPad": "pcb_smtpad_1119",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_EXTRST",
+          "movingPad": "pcb_smtpad_691",
+          "fixedPad": "pcb_smtpad_1024",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_692",
+          "fixedPad": "pcb_smtpad_1119",
+          "layer": "top",
+          "distanceMm": 0.07497679999999816
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_EXTRST",
+          "movingPad": "pcb_smtpad_692",
+          "fixedPad": "pcb_smtpad_1024",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "R_PU_GPIO2",
+          "movingPad": "pcb_smtpad_703",
+          "fixedPad": "pcb_smtpad_788",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_704",
+          "fixedPad": "pcb_smtpad_784",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_GPIO2",
+          "movingPad": "pcb_smtpad_705",
+          "fixedPad": "pcb_smtpad_789",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_GPIO3",
+          "movingPad": "pcb_smtpad_706",
+          "fixedPad": "pcb_smtpad_790",
+          "layer": "top",
+          "distanceMm": 0.13000090000000242
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_706",
+          "fixedPad": "pcb_smtpad_785",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_GPIO3",
+          "movingPad": "pcb_smtpad_706",
+          "fixedPad": "pcb_smtpad_791",
+          "layer": "top",
+          "distanceMm": 0.13000090000000242
+        },
+        {
+          "moving": "C_PMIC_LDO1",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_709",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO1",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_710",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.12011600000000121
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_712",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC2",
+          "fixed": "R_PU_SDA0",
+          "movingPad": "pcb_smtpad_720",
+          "fixedPad": "pcb_smtpad_793",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC2",
+          "fixed": "C_EXTRST_CT",
+          "movingPad": "pcb_smtpad_720",
+          "fixedPad": "pcb_smtpad_1026",
+          "layer": "top",
+          "distanceMm": 0.07988540000000022
+        },
+        {
+          "moving": "C_PMIC_LS2",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_729",
+          "fixedPad": "pcb_smtpad_1074",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_BYP",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_731",
+          "fixedPad": "pcb_smtpad_1076",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_BYP",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_732",
+          "fixedPad": "pcb_smtpad_1074",
+          "layer": "top",
+          "distanceMm": 0.14997679999999747
+        },
+        {
+          "moving": "C_PMIC_BYP",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_732",
+          "fixedPad": "pcb_smtpad_1075",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_INT",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_734",
+          "fixedPad": "pcb_smtpad_1076",
+          "layer": "top",
+          "distanceMm": 0.1299980000000005
+        }
+      ],
+      "bodyFindings": [
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_GPIO3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_SDA0",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_CPU_WARM",
+          "layer": "top",
+          "distanceMm": 0.07497679999999816
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_EXTRST",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "R_PU_ID_SC",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "R_PU_GPIO2",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_ID_SC",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_GPIO2",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO1",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC2",
+          "fixed": "R_PU_SDA0",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC2",
+          "fixed": "C_EXTRST_CT",
+          "layer": "top",
+          "distanceMm": 0.07988540000000022
+        },
+        {
+          "moving": "C_PMIC_LS2",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_BYP",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_INT",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        }
+      ]
+    },
+    {
+      "rotationDeg": 0,
+      "translationMm": [
+        -0.6,
+        8.3
+      ],
+      "newPmicCenterMm": [
+        21.0,
+        9.3
+      ],
+      "hardFindingCount": 4,
+      "movingHardRefs": [
+        "C_PMIC_LDOIN",
+        "L_PMIC1"
+      ],
+      "extraFixedRelocationRefs": [
+        "C_BULK_CORE1",
+        "C_CM4_PG3",
+        "C_EXTRST_CT",
+        "C_LS_CT",
+        "C_LS_IN",
+        "R_GLOBAL_EN",
+        "R_PU_GPIO2",
+        "R_PU_GPIO3",
+        "R_PU_ID_SC",
+        "R_PU_SDA0",
+        "U_CM4_PG3",
+        "U_CPU_WARM",
+        "U_EXTRST",
+        "U_LS"
+      ],
+      "padFindingCount": 54,
+      "conservativeBodyFindingCount": 22,
+      "hardFindings": [
+        {
+          "kind": "npth",
+          "ref": "C_PMIC_LDOIN",
+          "object": "pcb_smtpad_711",
+          "hole": "pcb_hole_3",
+          "distanceMm": -0.25002319999999956
+        },
+        {
+          "kind": "bodyMountKeepout",
+          "ref": "C_PMIC_LDOIN",
+          "hole": "pcb_hole_3",
+          "distanceMm": -0.25002319999999956
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        }
+      ],
+      "padFindings": [
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_636",
+          "fixedPad": "pcb_smtpad_1078",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_636",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.10999999999999766
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_637",
+          "fixedPad": "pcb_smtpad_1078",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_637",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.10999999999999766
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_638",
+          "fixedPad": "pcb_smtpad_1078",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_638",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.10999999999999766
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_GPIO3",
+          "movingPad": "pcb_smtpad_639",
+          "fixedPad": "pcb_smtpad_790",
+          "layer": "top",
+          "distanceMm": 0.10500000000000043
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_GPIO3",
+          "movingPad": "pcb_smtpad_640",
+          "fixedPad": "pcb_smtpad_790",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_GPIO3",
+          "movingPad": "pcb_smtpad_641",
+          "fixedPad": "pcb_smtpad_790",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_673",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_674",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_675",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_CM4_PG3",
+          "movingPad": "pcb_smtpad_676",
+          "fixedPad": "pcb_smtpad_1081",
+          "layer": "top",
+          "distanceMm": 0.0048845000000010685
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_676",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_CM4_PG3",
+          "movingPad": "pcb_smtpad_677",
+          "fixedPad": "pcb_smtpad_1081",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_677",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_CM4_PG3",
+          "movingPad": "pcb_smtpad_678",
+          "fixedPad": "pcb_smtpad_1081",
+          "layer": "top",
+          "distanceMm": 0.04511650000000067
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_678",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_CM4_PG3",
+          "movingPad": "pcb_smtpad_678",
+          "fixedPad": "pcb_smtpad_1080",
+          "layer": "top",
+          "distanceMm": 0.04511650000000067
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_CM4_PG3",
+          "movingPad": "pcb_smtpad_679",
+          "fixedPad": "pcb_smtpad_1080",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_CM4_PG3",
+          "movingPad": "pcb_smtpad_680",
+          "fixedPad": "pcb_smtpad_1080",
+          "layer": "top",
+          "distanceMm": 0.0048845000000010685
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_713",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_714",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_718",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_717",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_723",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_715",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_725",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_726",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_1079",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_724",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "movingPad": "pcb_smtpad_689",
+          "fixedPad": "pcb_smtpad_909",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_689",
+          "fixedPad": "pcb_smtpad_1117",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_689",
+          "fixedPad": "pcb_smtpad_1116",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_689",
+          "fixedPad": "pcb_smtpad_1118",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_690",
+          "fixedPad": "pcb_smtpad_1120",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_690",
+          "fixedPad": "pcb_smtpad_1119",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_EXTRST",
+          "movingPad": "pcb_smtpad_691",
+          "fixedPad": "pcb_smtpad_1024",
+          "layer": "top",
+          "distanceMm": 0.05002480000000097
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_EXTRST",
+          "movingPad": "pcb_smtpad_692",
+          "fixedPad": "pcb_smtpad_1024",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "R_PU_GPIO2",
+          "movingPad": "pcb_smtpad_703",
+          "fixedPad": "pcb_smtpad_788",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_704",
+          "fixedPad": "pcb_smtpad_784",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_GPIO2",
+          "movingPad": "pcb_smtpad_705",
+          "fixedPad": "pcb_smtpad_789",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_GPIO3",
+          "movingPad": "pcb_smtpad_706",
+          "fixedPad": "pcb_smtpad_790",
+          "layer": "top",
+          "distanceMm": 0.13000090000000242
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_706",
+          "fixedPad": "pcb_smtpad_785",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_GPIO3",
+          "movingPad": "pcb_smtpad_706",
+          "fixedPad": "pcb_smtpad_791",
+          "layer": "top",
+          "distanceMm": 0.13000090000000242
+        },
+        {
+          "moving": "C_PMIC_LDO1",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_709",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_712",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC2",
+          "fixed": "R_PU_SDA0",
+          "movingPad": "pcb_smtpad_720",
+          "fixedPad": "pcb_smtpad_793",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC2",
+          "fixed": "C_EXTRST_CT",
+          "movingPad": "pcb_smtpad_720",
+          "fixedPad": "pcb_smtpad_1026",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LS2",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_729",
+          "fixedPad": "pcb_smtpad_1074",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_BYP",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_731",
+          "fixedPad": "pcb_smtpad_1076",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_BYP",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_732",
+          "fixedPad": "pcb_smtpad_1075",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_INT",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_734",
+          "fixedPad": "pcb_smtpad_1076",
+          "layer": "top",
+          "distanceMm": 0.1299980000000005
+        }
+      ],
+      "bodyFindings": [
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_GPIO3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_SDA0",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_EXTRST",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "R_PU_ID_SC",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "R_PU_GPIO2",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_ID_SC",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_GPIO2",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO1",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC2",
+          "fixed": "R_PU_SDA0",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC2",
+          "fixed": "C_EXTRST_CT",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LS2",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_BYP",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_INT",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        }
+      ]
+    },
+    {
+      "rotationDeg": 0,
+      "translationMm": [
+        -0.6,
+        8.5
+      ],
+      "newPmicCenterMm": [
+        21.0,
+        9.5
+      ],
+      "hardFindingCount": 4,
+      "movingHardRefs": [
+        "C_PMIC_LDOIN",
+        "L_PMIC1"
+      ],
+      "extraFixedRelocationRefs": [
+        "C_BULK_CORE1",
+        "C_CM4_PG3",
+        "C_EXTRST_CT",
+        "C_LS_CT",
+        "C_LS_IN",
+        "R_GLOBAL_EN",
+        "R_PU_GPIO2",
+        "R_PU_GPIO3",
+        "R_PU_ID_SC",
+        "R_PU_SDA0",
+        "U_CM4_PG3",
+        "U_CPU_WARM",
+        "U_EXTRST",
+        "U_LS"
+      ],
+      "padFindingCount": 57,
+      "conservativeBodyFindingCount": 22,
+      "hardFindings": [
+        {
+          "kind": "npth",
+          "ref": "C_PMIC_LDOIN",
+          "object": "pcb_smtpad_711",
+          "hole": "pcb_hole_3",
+          "distanceMm": -0.45002319999999896
+        },
+        {
+          "kind": "bodyMountKeepout",
+          "ref": "C_PMIC_LDOIN",
+          "hole": "pcb_hole_3",
+          "distanceMm": -0.45002319999999896
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        }
+      ],
+      "padFindings": [
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_636",
+          "fixedPad": "pcb_smtpad_1078",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_636",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_637",
+          "fixedPad": "pcb_smtpad_1078",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_637",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_638",
+          "fixedPad": "pcb_smtpad_1078",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_638",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_GPIO3",
+          "movingPad": "pcb_smtpad_639",
+          "fixedPad": "pcb_smtpad_790",
+          "layer": "top",
+          "distanceMm": 0.10500000000000043
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_GPIO3",
+          "movingPad": "pcb_smtpad_640",
+          "fixedPad": "pcb_smtpad_790",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_GPIO3",
+          "movingPad": "pcb_smtpad_641",
+          "fixedPad": "pcb_smtpad_790",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_643",
+          "fixedPad": "pcb_smtpad_785",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_644",
+          "fixedPad": "pcb_smtpad_785",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_645",
+          "fixedPad": "pcb_smtpad_784",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_645",
+          "fixedPad": "pcb_smtpad_785",
+          "layer": "top",
+          "distanceMm": 0.12498699999999728
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_646",
+          "fixedPad": "pcb_smtpad_784",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_647",
+          "fixedPad": "pcb_smtpad_784",
+          "layer": "top",
+          "distanceMm": 0.05935500000000005
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_672",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_673",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_674",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_CM4_PG3",
+          "movingPad": "pcb_smtpad_676",
+          "fixedPad": "pcb_smtpad_1081",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_676",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_CM4_PG3",
+          "movingPad": "pcb_smtpad_677",
+          "fixedPad": "pcb_smtpad_1081",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_677",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_678",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_CM4_PG3",
+          "movingPad": "pcb_smtpad_678",
+          "fixedPad": "pcb_smtpad_1080",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_CM4_PG3",
+          "movingPad": "pcb_smtpad_679",
+          "fixedPad": "pcb_smtpad_1080",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_713",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_714",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_718",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_717",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_723",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_715",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_725",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_726",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_1079",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_724",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "movingPad": "pcb_smtpad_689",
+          "fixedPad": "pcb_smtpad_909",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_689",
+          "fixedPad": "pcb_smtpad_1117",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_689",
+          "fixedPad": "pcb_smtpad_1116",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_689",
+          "fixedPad": "pcb_smtpad_1118",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_690",
+          "fixedPad": "pcb_smtpad_1120",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_690",
+          "fixedPad": "pcb_smtpad_1119",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_EXTRST",
+          "movingPad": "pcb_smtpad_692",
+          "fixedPad": "pcb_smtpad_1024",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "R_PU_GPIO2",
+          "movingPad": "pcb_smtpad_703",
+          "fixedPad": "pcb_smtpad_788",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_704",
+          "fixedPad": "pcb_smtpad_784",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_GPIO2",
+          "movingPad": "pcb_smtpad_705",
+          "fixedPad": "pcb_smtpad_789",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_706",
+          "fixedPad": "pcb_smtpad_785",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_GPIO3",
+          "movingPad": "pcb_smtpad_706",
+          "fixedPad": "pcb_smtpad_791",
+          "layer": "top",
+          "distanceMm": 0.13000090000000242
+        },
+        {
+          "moving": "C_PMIC_LDO1",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_709",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_712",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.14997680000000102
+        },
+        {
+          "moving": "C_PMIC_AC2",
+          "fixed": "R_PU_SDA0",
+          "movingPad": "pcb_smtpad_720",
+          "fixedPad": "pcb_smtpad_793",
+          "layer": "top",
+          "distanceMm": 0.03435589999999955
+        },
+        {
+          "moving": "C_PMIC_AC2",
+          "fixed": "C_EXTRST_CT",
+          "movingPad": "pcb_smtpad_720",
+          "fixedPad": "pcb_smtpad_1026",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LS2",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_729",
+          "fixedPad": "pcb_smtpad_1074",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_BYP",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_731",
+          "fixedPad": "pcb_smtpad_1076",
+          "layer": "top",
+          "distanceMm": 0.0500247999999992
+        },
+        {
+          "moving": "C_PMIC_BYP",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_732",
+          "fixedPad": "pcb_smtpad_1075",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_BYP",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_732",
+          "fixedPad": "pcb_smtpad_1076",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_INT",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_734",
+          "fixedPad": "pcb_smtpad_1076",
+          "layer": "top",
+          "distanceMm": 0.1299980000000005
+        }
+      ],
+      "bodyFindings": [
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_ID_SC",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_GPIO3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_SDA0",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_EXTRST",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "R_PU_ID_SC",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "R_PU_GPIO2",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_ID_SC",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_GPIO2",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO1",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC2",
+          "fixed": "R_PU_SDA0",
+          "layer": "top",
+          "distanceMm": 0.03435589999999955
+        },
+        {
+          "moving": "C_PMIC_AC2",
+          "fixed": "C_EXTRST_CT",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LS2",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_BYP",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_INT",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        }
+      ]
+    },
+    {
+      "rotationDeg": 180,
+      "translationMm": [
+        -1.4,
+        5.7
+      ],
+      "newPmicCenterMm": [
+        20.200000000000003,
+        6.7
+      ],
+      "hardFindingCount": 5,
+      "movingHardRefs": [
+        "C_PMIC_LS1",
+        "C_PMIC_OUT2",
+        "U_PMIC"
+      ],
+      "extraFixedRelocationRefs": [
+        "C_BULK_CORE1",
+        "C_BULK_MPU",
+        "C_LS_CT",
+        "C_LS_IN",
+        "R_GLOBAL_EN",
+        "R_PU_GPIO2",
+        "R_PU_ID_SC",
+        "R_PU_SDA0",
+        "R_PU_WAKE",
+        "U_CM4_PG3",
+        "U_LS"
+      ],
+      "padFindingCount": 41,
+      "conservativeBodyFindingCount": 12,
+      "hardFindings": [
+        {
+          "kind": "bodyMountKeepout",
+          "ref": "C_PMIC_OUT2",
+          "hole": "pcb_hole_3",
+          "distanceMm": 0.44233660079211745
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "U_PMIC",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.025000900000000215
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "C_PMIC_LS1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "U_PMIC",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "C_PMIC_LS1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        }
+      ],
+      "padFindings": [
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_WAKE",
+          "movingPad": "pcb_smtpad_636",
+          "fixedPad": "pcb_smtpad_786",
+          "layer": "top",
+          "distanceMm": 0.14435499999999823
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_654",
+          "fixedPad": "pcb_smtpad_713",
+          "layer": "top",
+          "distanceMm": 0.14577379737112955
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_655",
+          "fixedPad": "pcb_smtpad_713",
+          "layer": "top",
+          "distanceMm": 0.07499999999999574
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_655",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_656",
+          "fixedPad": "pcb_smtpad_713",
+          "layer": "top",
+          "distanceMm": 0.07499999999999574
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_656",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_657",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_657",
+          "fixedPad": "pcb_smtpad_714",
+          "layer": "top",
+          "distanceMm": 0.07499999999999574
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_658",
+          "fixedPad": "pcb_smtpad_714",
+          "layer": "top",
+          "distanceMm": 0.07499999999999574
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_659",
+          "fixedPad": "pcb_smtpad_714",
+          "layer": "top",
+          "distanceMm": 0.10606601717797862
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_659",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_659",
+          "fixedPad": "pcb_smtpad_715",
+          "layer": "top",
+          "distanceMm": 0.07905694150420499
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_660",
+          "fixedPad": "pcb_smtpad_715",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_661",
+          "fixedPad": "pcb_smtpad_715",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_662",
+          "fixedPad": "pcb_smtpad_715",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_666",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_667",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_668",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_669",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_BULK_CORE1",
+          "movingPad": "pcb_smtpad_672",
+          "fixedPad": "pcb_smtpad_908",
+          "layer": "top",
+          "distanceMm": 0.025000900000000215
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_713",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_714",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_718",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_717",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_IN1",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_686",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC2",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_693",
+          "fixedPad": "pcb_smtpad_1074",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC2",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_694",
+          "fixedPad": "pcb_smtpad_1074",
+          "layer": "top",
+          "distanceMm": 0.09999999999999787
+        },
+        {
+          "moving": "L_PMIC2",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_694",
+          "fixedPad": "pcb_smtpad_1075",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC2",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_694",
+          "fixedPad": "pcb_smtpad_1076",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_IN3",
+          "fixed": "R_PU_SDA0",
+          "movingPad": "pcb_smtpad_697",
+          "fixedPad": "pcb_smtpad_792",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_699",
+          "fixedPad": "pcb_smtpad_726",
+          "layer": "top",
+          "distanceMm": 0.14500000000000135
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_699",
+          "fixedPad": "pcb_smtpad_724",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_700",
+          "fixedPad": "pcb_smtpad_784",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_PU_GPIO2",
+          "movingPad": "pcb_smtpad_700",
+          "fixedPad": "pcb_smtpad_788",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_700",
+          "fixedPad": "pcb_smtpad_785",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_PU_GPIO2",
+          "movingPad": "pcb_smtpad_700",
+          "fixedPad": "pcb_smtpad_789",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "R_PU_WAKE",
+          "movingPad": "pcb_smtpad_712",
+          "fixedPad": "pcb_smtpad_787",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "R_PU_WAKE",
+          "movingPad": "pcb_smtpad_712",
+          "fixedPad": "pcb_smtpad_786",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LS1",
+          "fixed": "C_BULK_CORE1",
+          "movingPad": "pcb_smtpad_727",
+          "fixedPad": "pcb_smtpad_909",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO2",
+          "fixed": "C_BULK_MPU",
+          "movingPad": "pcb_smtpad_735",
+          "fixedPad": "pcb_smtpad_912",
+          "layer": "bottom",
+          "distanceMm": 0.07761689999999799
+        },
+        {
+          "moving": "C_PMIC_LDO2",
+          "fixed": "C_BULK_MPU",
+          "movingPad": "pcb_smtpad_736",
+          "fixedPad": "pcb_smtpad_912",
+          "layer": "bottom",
+          "distanceMm": 0.0
+        }
+      ],
+      "bodyFindings": [
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_IN1",
+          "fixed": "C_LS_IN",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC2",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_IN3",
+          "fixed": "R_PU_SDA0",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "C_LS_CT",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_PU_ID_SC",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_PU_GPIO2",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "R_PU_WAKE",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LS1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO2",
+          "fixed": "C_BULK_MPU",
+          "layer": "bottom",
+          "distanceMm": 0.0
+        }
+      ]
+    },
+    {
+      "rotationDeg": 180,
+      "translationMm": [
+        -1.6,
+        5.7
+      ],
+      "newPmicCenterMm": [
+        20.0,
+        6.7
+      ],
+      "hardFindingCount": 5,
+      "movingHardRefs": [
+        "C_PMIC_LS1",
+        "C_PMIC_OUT2",
+        "U_PMIC"
+      ],
+      "extraFixedRelocationRefs": [
+        "C_BULK_CORE1",
+        "C_BULK_MPU",
+        "C_CM4_PG3",
+        "C_LS_CT",
+        "C_LS_IN",
+        "R_PU_GPIO2",
+        "R_PU_ID_SC",
+        "R_PU_SDA0",
+        "R_PU_WAKE",
+        "U_CM4_PG3",
+        "U_LS"
+      ],
+      "padFindingCount": 43,
+      "conservativeBodyFindingCount": 13,
+      "hardFindings": [
+        {
+          "kind": "bodyMountKeepout",
+          "ref": "C_PMIC_OUT2",
+          "hole": "pcb_hole_3",
+          "distanceMm": 0.2601149432692793
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "U_PMIC",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.025000900000000215
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "C_PMIC_LS1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "U_PMIC",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "C_PMIC_LS1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        }
+      ],
+      "padFindings": [
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_WAKE",
+          "movingPad": "pcb_smtpad_636",
+          "fixedPad": "pcb_smtpad_786",
+          "layer": "top",
+          "distanceMm": 0.14435499999999826
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_PU_WAKE",
+          "movingPad": "pcb_smtpad_637",
+          "fixedPad": "pcb_smtpad_786",
+          "layer": "top",
+          "distanceMm": 0.14444156612623463
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_654",
+          "fixedPad": "pcb_smtpad_713",
+          "layer": "top",
+          "distanceMm": 0.1249999999999991
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_655",
+          "fixedPad": "pcb_smtpad_713",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_655",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_656",
+          "fixedPad": "pcb_smtpad_713",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_656",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_657",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_657",
+          "fixedPad": "pcb_smtpad_714",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_658",
+          "fixedPad": "pcb_smtpad_714",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_659",
+          "fixedPad": "pcb_smtpad_714",
+          "layer": "top",
+          "distanceMm": 0.07499999999999928
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_659",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_659",
+          "fixedPad": "pcb_smtpad_715",
+          "layer": "top",
+          "distanceMm": 0.02499999999999858
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_660",
+          "fixedPad": "pcb_smtpad_715",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_661",
+          "fixedPad": "pcb_smtpad_715",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_662",
+          "fixedPad": "pcb_smtpad_715",
+          "layer": "top",
+          "distanceMm": 0.07500000000000284
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_665",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.07499999999999929
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_666",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_667",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_668",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_BULK_CORE1",
+          "movingPad": "pcb_smtpad_672",
+          "fixedPad": "pcb_smtpad_908",
+          "layer": "top",
+          "distanceMm": 0.025000900000000215
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_713",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_714",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_718",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_717",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_IN1",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_686",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC2",
+          "fixed": "C_CM4_PG3",
+          "movingPad": "pcb_smtpad_693",
+          "fixedPad": "pcb_smtpad_1081",
+          "layer": "top",
+          "distanceMm": 0.049997999999995095
+        },
+        {
+          "moving": "L_PMIC2",
+          "fixed": "C_CM4_PG3",
+          "movingPad": "pcb_smtpad_693",
+          "fixedPad": "pcb_smtpad_1080",
+          "layer": "top",
+          "distanceMm": 0.049997999999995095
+        },
+        {
+          "moving": "L_PMIC2",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_693",
+          "fixedPad": "pcb_smtpad_1074",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC2",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_694",
+          "fixedPad": "pcb_smtpad_1074",
+          "layer": "top",
+          "distanceMm": 0.09999999999999787
+        },
+        {
+          "moving": "L_PMIC2",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_694",
+          "fixedPad": "pcb_smtpad_1075",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC2",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_694",
+          "fixedPad": "pcb_smtpad_1076",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_IN3",
+          "fixed": "R_PU_SDA0",
+          "movingPad": "pcb_smtpad_697",
+          "fixedPad": "pcb_smtpad_792",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_699",
+          "fixedPad": "pcb_smtpad_724",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_700",
+          "fixedPad": "pcb_smtpad_784",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_PU_GPIO2",
+          "movingPad": "pcb_smtpad_700",
+          "fixedPad": "pcb_smtpad_788",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_700",
+          "fixedPad": "pcb_smtpad_785",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_PU_GPIO2",
+          "movingPad": "pcb_smtpad_700",
+          "fixedPad": "pcb_smtpad_789",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "R_PU_WAKE",
+          "movingPad": "pcb_smtpad_712",
+          "fixedPad": "pcb_smtpad_787",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "R_PU_WAKE",
+          "movingPad": "pcb_smtpad_712",
+          "fixedPad": "pcb_smtpad_786",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LS1",
+          "fixed": "C_BULK_CORE1",
+          "movingPad": "pcb_smtpad_727",
+          "fixedPad": "pcb_smtpad_909",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO2",
+          "fixed": "C_BULK_MPU",
+          "movingPad": "pcb_smtpad_735",
+          "fixedPad": "pcb_smtpad_912",
+          "layer": "bottom",
+          "distanceMm": 0.07761689999999799
+        },
+        {
+          "moving": "C_PMIC_LDO2",
+          "fixed": "C_BULK_MPU",
+          "movingPad": "pcb_smtpad_736",
+          "fixedPad": "pcb_smtpad_912",
+          "layer": "bottom",
+          "distanceMm": 0.0
+        }
+      ],
+      "bodyFindings": [
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_IN1",
+          "fixed": "C_LS_IN",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC2",
+          "fixed": "C_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.04999799999999155
+        },
+        {
+          "moving": "L_PMIC2",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_IN3",
+          "fixed": "R_PU_SDA0",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "C_LS_CT",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_PU_ID_SC",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_PU_GPIO2",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "R_PU_WAKE",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LS1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO2",
+          "fixed": "C_BULK_MPU",
+          "layer": "bottom",
+          "distanceMm": 0.0
+        }
+      ]
+    },
+    {
+      "rotationDeg": 180,
+      "translationMm": [
+        -1.4,
+        5.9
+      ],
+      "newPmicCenterMm": [
+        20.200000000000003,
+        6.9
+      ],
+      "hardFindingCount": 5,
+      "movingHardRefs": [
+        "C_PMIC_LS1",
+        "C_PMIC_OUT2",
+        "U_PMIC"
+      ],
+      "extraFixedRelocationRefs": [
+        "C_BULK_CORE1",
+        "C_BULK_MPU",
+        "C_LS_CT",
+        "C_LS_IN",
+        "R_GLOBAL_EN",
+        "R_PU_GPIO2",
+        "R_PU_ID_SC",
+        "R_PU_SDA0",
+        "R_PU_WAKE",
+        "U_CM4_PG3",
+        "U_LS"
+      ],
+      "padFindingCount": 50,
+      "conservativeBodyFindingCount": 14,
+      "hardFindings": [
+        {
+          "kind": "bodyMountKeepout",
+          "ref": "C_PMIC_OUT2",
+          "hole": "pcb_hole_3",
+          "distanceMm": 0.3740880982534054
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "U_PMIC",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "C_PMIC_LS1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "U_PMIC",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "C_PMIC_LS1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        }
+      ],
+      "padFindings": [
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_654",
+          "fixedPad": "pcb_smtpad_713",
+          "layer": "top",
+          "distanceMm": 0.07499999999999574
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_655",
+          "fixedPad": "pcb_smtpad_713",
+          "layer": "top",
+          "distanceMm": 0.07499999999999574
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_655",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_656",
+          "fixedPad": "pcb_smtpad_713",
+          "layer": "top",
+          "distanceMm": 0.07905694150420584
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_656",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_656",
+          "fixedPad": "pcb_smtpad_714",
+          "layer": "top",
+          "distanceMm": 0.10606601717797862
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_657",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_657",
+          "fixedPad": "pcb_smtpad_714",
+          "layer": "top",
+          "distanceMm": 0.07499999999999574
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_658",
+          "fixedPad": "pcb_smtpad_714",
+          "layer": "top",
+          "distanceMm": 0.07499999999999574
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_658",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_659",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_659",
+          "fixedPad": "pcb_smtpad_715",
+          "layer": "top",
+          "distanceMm": 0.07499999999999574
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_660",
+          "fixedPad": "pcb_smtpad_715",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_661",
+          "fixedPad": "pcb_smtpad_715",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_661",
+          "fixedPad": "pcb_smtpad_725",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_662",
+          "fixedPad": "pcb_smtpad_715",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_662",
+          "fixedPad": "pcb_smtpad_725",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_663",
+          "fixedPad": "pcb_smtpad_726",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_664",
+          "fixedPad": "pcb_smtpad_726",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_666",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_667",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_667",
+          "fixedPad": "pcb_smtpad_723",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_668",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_668",
+          "fixedPad": "pcb_smtpad_723",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_669",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_669",
+          "fixedPad": "pcb_smtpad_723",
+          "layer": "top",
+          "distanceMm": 0.10499999999999687
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_BULK_CORE1",
+          "movingPad": "pcb_smtpad_672",
+          "fixedPad": "pcb_smtpad_908",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_713",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_714",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_718",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_717",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.12499999999999646
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_715",
+          "layer": "top",
+          "distanceMm": 0.12499999999999645
+        },
+        {
+          "moving": "C_PMIC_IN1",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_686",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC2",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_693",
+          "fixedPad": "pcb_smtpad_1074",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC2",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_694",
+          "fixedPad": "pcb_smtpad_1075",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC2",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_694",
+          "fixedPad": "pcb_smtpad_1076",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_IN3",
+          "fixed": "R_PU_SDA0",
+          "movingPad": "pcb_smtpad_697",
+          "fixedPad": "pcb_smtpad_792",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_699",
+          "fixedPad": "pcb_smtpad_724",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_699",
+          "fixedPad": "pcb_smtpad_784",
+          "layer": "top",
+          "distanceMm": 0.08000000000000006
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_699",
+          "fixedPad": "pcb_smtpad_785",
+          "layer": "top",
+          "distanceMm": 0.08000000000000006
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_700",
+          "fixedPad": "pcb_smtpad_784",
+          "layer": "top",
+          "distanceMm": 0.08000000000000006
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_PU_GPIO2",
+          "movingPad": "pcb_smtpad_700",
+          "fixedPad": "pcb_smtpad_788",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_700",
+          "fixedPad": "pcb_smtpad_785",
+          "layer": "top",
+          "distanceMm": 0.08000000000000006
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_PU_GPIO2",
+          "movingPad": "pcb_smtpad_700",
+          "fixedPad": "pcb_smtpad_789",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "R_PU_WAKE",
+          "movingPad": "pcb_smtpad_712",
+          "fixedPad": "pcb_smtpad_787",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "R_PU_WAKE",
+          "movingPad": "pcb_smtpad_712",
+          "fixedPad": "pcb_smtpad_786",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LS1",
+          "fixed": "C_BULK_CORE1",
+          "movingPad": "pcb_smtpad_727",
+          "fixedPad": "pcb_smtpad_909",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO2",
+          "fixed": "C_BULK_MPU",
+          "movingPad": "pcb_smtpad_735",
+          "fixedPad": "pcb_smtpad_912",
+          "layer": "bottom",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO2",
+          "fixed": "C_BULK_MPU",
+          "movingPad": "pcb_smtpad_736",
+          "fixedPad": "pcb_smtpad_912",
+          "layer": "bottom",
+          "distanceMm": 0.0
+        }
+      ],
+      "bodyFindings": [
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_IN1",
+          "fixed": "C_LS_IN",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC2",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_IN3",
+          "fixed": "R_PU_SDA0",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "C_LS_CT",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_PU_ID_SC",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC3",
+          "fixed": "R_PU_GPIO2",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "R_PU_WAKE",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LS1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO2",
+          "fixed": "C_BULK_MPU",
+          "layer": "bottom",
+          "distanceMm": 0.0
+        }
+      ]
+    },
+    {
+      "rotationDeg": 0,
+      "translationMm": [
+        -0.8,
+        7.1
+      ],
+      "newPmicCenterMm": [
+        20.8,
+        8.1
+      ],
+      "hardFindingCount": 5,
+      "movingHardRefs": [
+        "C_PMIC_IN2",
+        "L_PMIC1"
+      ],
+      "extraFixedRelocationRefs": [
+        "C_BULK_CORE1",
+        "C_BULK_CORE2",
+        "C_LS_CT",
+        "C_LS_IN",
+        "R_GLOBAL_EN",
+        "R_PU_ID_SC",
+        "R_PU_SDA0",
+        "U_CM4_PG3",
+        "U_CPU_WARM",
+        "U_EXTRST",
+        "U_LS"
+      ],
+      "padFindingCount": 52,
+      "conservativeBodyFindingCount": 17,
+      "hardFindings": [
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "C_PMIC_IN2",
+          "fixed": "C_BULK_CORE2",
+          "layer": "bottom",
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "C_PMIC_IN2",
+          "fixed": "C_BULK_CORE2",
+          "layer": "bottom",
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "C_PMIC_IN2",
+          "fixed": "C_BULK_CORE2",
+          "layer": "bottom",
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "retainedProtectedPadOrBody",
+          "ref": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        }
+      ],
+      "padFindings": [
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_636",
+          "fixedPad": "pcb_smtpad_1079",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_637",
+          "fixedPad": "pcb_smtpad_1079",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_638",
+          "fixedPad": "pcb_smtpad_725",
+          "layer": "top",
+          "distanceMm": 0.005000000000000782
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_638",
+          "fixedPad": "pcb_smtpad_1079",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_639",
+          "fixedPad": "pcb_smtpad_725",
+          "layer": "top",
+          "distanceMm": 0.005000000000002558
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_640",
+          "fixedPad": "pcb_smtpad_725",
+          "layer": "top",
+          "distanceMm": 0.025482350146715654
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_640",
+          "fixedPad": "pcb_smtpad_726",
+          "layer": "top",
+          "distanceMm": 0.02548235014672262
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_641",
+          "fixedPad": "pcb_smtpad_726",
+          "layer": "top",
+          "distanceMm": 0.005000000000002558
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_642",
+          "fixedPad": "pcb_smtpad_726",
+          "layer": "top",
+          "distanceMm": 0.005000000000002558
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_644",
+          "fixedPad": "pcb_smtpad_723",
+          "layer": "top",
+          "distanceMm": 0.11428234096307315
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_644",
+          "fixedPad": "pcb_smtpad_724",
+          "layer": "top",
+          "distanceMm": 0.10500000000000043
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_645",
+          "fixedPad": "pcb_smtpad_723",
+          "layer": "top",
+          "distanceMm": 0.045116000000000156
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_645",
+          "fixedPad": "pcb_smtpad_724",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_646",
+          "fixedPad": "pcb_smtpad_723",
+          "layer": "top",
+          "distanceMm": 0.045116000000000156
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_646",
+          "fixedPad": "pcb_smtpad_724",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_676",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_677",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_678",
+          "fixedPad": "pcb_smtpad_722",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_679",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_680",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "movingPad": "pcb_smtpad_681",
+          "fixedPad": "pcb_smtpad_721",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_713",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_714",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_718",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_717",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_716",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_723",
+          "layer": "top",
+          "distanceMm": 0.0048840000000005546
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_715",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_725",
+          "layer": "top",
+          "distanceMm": 0.004999999999999005
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "movingPad": "pcb_smtpad_684",
+          "fixedPad": "pcb_smtpad_726",
+          "layer": "top",
+          "distanceMm": 0.004999999999999005
+        },
+        {
+          "moving": "C_PMIC_IN2",
+          "fixed": "C_BULK_CORE2",
+          "movingPad": "pcb_smtpad_687",
+          "fixedPad": "pcb_smtpad_910",
+          "layer": "bottom",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_IN2",
+          "fixed": "C_BULK_CORE2",
+          "movingPad": "pcb_smtpad_688",
+          "fixedPad": "pcb_smtpad_911",
+          "layer": "bottom",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "movingPad": "pcb_smtpad_689",
+          "fixedPad": "pcb_smtpad_909",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_690",
+          "fixedPad": "pcb_smtpad_1117",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_690",
+          "fixedPad": "pcb_smtpad_1116",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_690",
+          "fixedPad": "pcb_smtpad_1118",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_EXTRST",
+          "movingPad": "pcb_smtpad_691",
+          "fixedPad": "pcb_smtpad_1023",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_EXTRST",
+          "movingPad": "pcb_smtpad_691",
+          "fixedPad": "pcb_smtpad_1024",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_CPU_WARM",
+          "movingPad": "pcb_smtpad_692",
+          "fixedPad": "pcb_smtpad_1119",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_703",
+          "fixedPad": "pcb_smtpad_784",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "C_LS_CT",
+          "movingPad": "pcb_smtpad_704",
+          "fixedPad": "pcb_smtpad_724",
+          "layer": "top",
+          "distanceMm": 0.12986079999999944
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_ID_SC",
+          "movingPad": "pcb_smtpad_705",
+          "fixedPad": "pcb_smtpad_785",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO1",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_709",
+          "fixedPad": "pcb_smtpad_1078",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO1",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_710",
+          "fixedPad": "pcb_smtpad_1078",
+          "layer": "top",
+          "distanceMm": 0.07011600000000051
+        },
+        {
+          "moving": "C_PMIC_LDO1",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_710",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_712",
+          "fixedPad": "pcb_smtpad_1078",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_712",
+          "fixedPad": "pcb_smtpad_1077",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC2",
+          "fixed": "R_PU_SDA0",
+          "movingPad": "pcb_smtpad_720",
+          "fixedPad": "pcb_smtpad_792",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC2",
+          "fixed": "R_PU_SDA0",
+          "movingPad": "pcb_smtpad_720",
+          "fixedPad": "pcb_smtpad_793",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_BYP",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_731",
+          "fixedPad": "pcb_smtpad_1075",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_BYP",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_731",
+          "fixedPad": "pcb_smtpad_1076",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_BYP",
+          "fixed": "U_CM4_PG3",
+          "movingPad": "pcb_smtpad_732",
+          "fixedPad": "pcb_smtpad_1074",
+          "layer": "top",
+          "distanceMm": 0.0
+        }
+      ],
+      "bodyFindings": [
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_LS",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_IN",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "R_GLOBAL_EN",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "C_LS_CT",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "U_PMIC",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_IN2",
+          "fixed": "C_BULK_CORE2",
+          "layer": "bottom",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "C_BULK_CORE1",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "L_PMIC1",
+          "fixed": "U_CPU_WARM",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_CPU_WARM",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_OUT1",
+          "fixed": "U_EXTRST",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC1",
+          "fixed": "R_PU_ID_SC",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_SYS1",
+          "fixed": "R_PU_ID_SC",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDO1",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_LDOIN",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_AC2",
+          "fixed": "R_PU_SDA0",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_BYP",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        },
+        {
+          "moving": "C_PMIC_INT",
+          "fixed": "U_CM4_PG3",
+          "layer": "top",
+          "distanceMm": 0.0
+        }
+      ]
+    }
+  ],
+  "manufacturingApproval": false,
+  "geometryChanged": false,
+  "limitations": [
+    "Other nets existing traces/pours/vias are not fixed placement obstacles: they require separately checked rerouting",
+    "Native body rectangles are conservative envelopes, not new manufacturer body dimensions",
+    "0.5mm all-layer DDR signal guard does not validate its power/return planes or altered PMIC supply behavior",
+    "No thermal/loop/EMI/DC/CAM or component lifetime approval"
+  ]
+}
