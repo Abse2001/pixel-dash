@@ -1,0 +1,52 @@
+{
+  "mpn": "TLV75801PDRVR",
+  "activeDischarge": true,
+  "thetaJaReferenceCPerW": 80.3,
+  "upperResistor": {
+    "mpn": "TNPW040224K9BEED",
+    "ohm": 24900.0,
+    "catalogIdentity": "https://www.lcsc.com/product-detail/C2075982.html"
+  },
+  "lowerResistor": {
+    "mpn": "TNPW040210K9BEED",
+    "ohm": 10900.0,
+    "catalogIdentity": "https://www.lcsc.com/product-detail/C1694239.html"
+  },
+  "resistorTolerance": 0.001,
+  "resistorTcrPerK": 2.5e-05,
+  "temperatureOffsetK": 100,
+  "agingEngineeringAllowance": 0.001,
+  "dividerNominalV": 1.806422018348624,
+  "referenceToleranceAt125C": 0.015,
+  "maxFeedbackBiasA": 1e-07,
+  "lineRegulationBoundV": 0.0075,
+  "loadRegulationTypicalVPerA": 0.03,
+  "selectedLoadCases": {
+    "1": {
+      "sourceLowV": 1.7501346082001574,
+      "sourceHighV": 1.8631504415560454,
+      "availableFilterAndCopperDropBudgetMv": 40.13460820015746,
+      "highMarginV": 0.026849558443954535,
+      "modeledPassAtRegulatorOnly": true,
+      "thermalAt85CUsingPriorBuckHighAnd1mAGroundC": 120.60293664384729
+    },
+    "2": {
+      "sourceLowV": 1.742033017241963,
+      "sourceHighV": 1.8712520325142399,
+      "availableFilterAndCopperDropBudgetMv": 32.033017241962945,
+      "highMarginV": 0.01874796748576002,
+      "modeledPassAtRegulatorOnly": true,
+      "thermalAt85CUsingPriorBuckHighAnd1mAGroundC": 120.77862173775156
+    }
+  },
+  "productionGuaranteedPass": false,
+  "reason": "load-regulation number is typical; doubled sensitivity is engineeringstress, not vendor-guaranteedcorner. Mountedtransient/thermalandCeffstillrequired.",
+  "sources": [
+    "https://www.ti.com/lit/ds/symlink/tlv758p.pdf",
+    "https://www.vishay.com/docs/31006/tnpw.pdf"
+  ],
+  "architecture": "ADV 3.3V GPIO-only variant; dedicated ADV raw rail from CM4_3V3; no GPIO_1V8 bank load.",
+  "outputLoadBudgetA": 0.2700530319398186,
+  "inputHighFromPriorCM4BuckV": 3.379424336383005,
+  "inputVoltageFreshFullBoardPass": false
+}

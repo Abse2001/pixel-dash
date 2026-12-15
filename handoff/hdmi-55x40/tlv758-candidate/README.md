@@ -1,0 +1,19 @@
+# Dedicated ADV power-cluster candidate
+
+This worktree starts at2bb35de. It does not adopt the unqualifiedTPS candidate or alter the preserved957df native. The new ADV variant is3.3VGPIO-only; the old GPIO1V8 option can be retired and replaced with this dedicated raw ADV supply, pending full integration.
+
+Actual component: TLV75801PDRVR, adjustable active-discharge500mA LDO, fixed1.8Vordercode not assumed. TI DRV pin1OUT/2FB/3GND/4EN/5DNC/6IN/thermalGND are represented explicitly. Pin5 is NOT grounded. The TLV75718PDRVR alternative retains100.2C/W reference thermal resistance and does not solve the screen; TPS7A2618 loses the old active-discharge behavior and remains unadopted. TLV758 reference80.3C/W improves the conditional screen but is not a mounted thermal result.
+
+`build-power-cluster.py` generates an actual native CAD fragment with mirrored bottom pad locations, local copper, source graph, five exact MPNs and no invented supplier codes. `audit-local-cluster.py` passes internal foreign-copper checks with minimum0.125mm. This is NOT a complete board DRC: the integration must remove old overlapping components/GPIO1V8feature, bind global GND/CM4_3V3net IDs, route actual loads and replay complete connectivity, DFM, DDR/reference and power checks. The region isx[-26.5,-21],y[-14.5,-8.5],bottom. It requires0.5mm more rightward space than the initialSIreservation.
+
+Feedback is24.9k/10.9k0.1%,25ppm/K Vishay TNPW040224K9BEED/TNPW040210K9BEED, nominal1.806422V. Exact catalog identity is linked in the voltage contract; manufacturer seriescoding/maximum body1.05x.55 is from Vishay31006. Source/line/reference/bias and selected1x/2x typical-load-regulation stresses are explicit in `voltage-thermal-corners.json`; the doubled case is an engineering sensitivity, not a guaranteed load-regulation specification. The input is proposedCM4_3V3, outputADV_1V8_RAW. No internalPG exists: actualrailmonitor/OE/reset/Ioffsequence must be reviewed.
+
+Both caps are proposedCL10K106MP8NRWC: Samsung primary product page confirms massproduction,10uF±20%,10V,0603,125 °C X7R(S),maximum1.8x1.0mm. This is a deliberate temperature upgrade, not the oldX5R. The specialX7R(S) bias/temperature/agingCeff behavior must be qualified; nominal rating or generic50%derating alone does not close this requirement. All-CAD physical and supplier checks remain open for the integrated revision.
+
+`x5r-inventory.json` identifies69 old native capacitor instances across5 exact families, with positions, side, source nets and provenance. These include frozen DDR decouplers. No blanket substitution is applied: package bodies, voltage ratings, DCbias/Ceff, thermal conditions and layout/timing qualification must be reviewed by value and rail. A10Vpart cannot silently become6.3V to obtain125 °Crating. A same-size125 °C alternate can have a different temperature coefficient.
+
+Power graph must be settled before adoption. The originalPMIC3.3rail is near400 mA, but removedMS/PCLK loads must be retired before addingADV/AVC loads; preserve the250 mAU1bank stress. PMICLDO2 is100 mA, not200 mA; its50 mAstress plus an AVCCAreserve needs actual current/sequence review. CM4_3V3buck has2 A rating but oldcarrier minimum has only0.880mV static margin: new load points and feedback-corner/dropout/PSRR/input-current coupling must be replayed. A long west-to-east1.8Vroute requires a wide distribution path and receiver-side voltage evidence.
+
+`PRODUCTION-TEST-PLAN.md` gives the revision-bound first-power, nOE/reset, rail, DDRboot, VGA/HDMI and thermal sequence. The preserved102-check MS7210 image is not an ADV image. Manufacturing HOLD remains.
+
+Primary sources: https://www.ti.com/lit/ds/symlink/tlv758p.pdf ; https://www.vishay.com/docs/31006/tnpw.pdf ; https://product.samsungsem.com/mlcc/CL10K106MP8NRW.do ; https://www.ti.com/lit/ds/symlink/tps65217.pdf . Primary product data supports component choice, not a board qualification claim.
