@@ -1,0 +1,857 @@
+{
+  "viaBarrelModel": "native-finished-hole",
+  "viaPlatingUm": 10.0,
+  "viaHoleFieldInterpretation": "Native hole_diameter treated as finished bore; mean copper diameter = finished bore + radial plating thickness. This is a nominal assumption, not manufacturing cross-section evidence.",
+  "viaPlatingQualification": "18 um is a published average, not a guaranteed minimum; lower plating cases are sensitivity assumptions.",
+  "mode": "3.3",
+  "carrierLoadRail": "3.3",
+  "scope": "all",
+  "pitchMm": 0.025,
+  "copperTemperatureC": 85.0,
+  "selectorMpn": "PT0402-R-070RL",
+  "selectorMaxResistanceOhm": 0.011,
+  "solverSha256": "c3008b2848a3e12f787dc74362fadec825a26e38906b03a0eb5440218777b328",
+  "circuitSha256": "5f0dbdccd268ae7019fff969cc395c500adc8f9d9bc7bdc8e57471a0b83cc53e",
+  "planSha256": "a6ef54e9eca7328c2d5e52de32eece5048342efce781f807c7e24dce1bcc9e11",
+  "assumptions": "85.0 C copper, nominal 15.2 um inner/35 um outer, 10 um radial via plating (native-finished-hole); DC only; 1.25 A PMIC input stress; 600 mA on one carrier output; approximate layer depths. Regulator feedback references included. Main LDO corners conservatively combine 2% accuracy, 1% line, 1% load; GPIO LDO uses 2%. Excludes connector contact resistance and transient ripple. HDMI uses the JLC06101H-3313 copper stackup and includes MS7210 table 9.2 1080p60 maximum domain currents apportioned across the corresponding pins, both DDC and host I2C pull-ups low, and a 1 mA TLV755P ground-current allowance. HDMI 1.2 V regulator accuracy and load regulation use a combined 2% DC estimate.",
+  "rails": {
+    "VDD_CORE": {
+      "copperLossMw": 8.046561569438449,
+      "kclResidualA": 9.237055564881302e-14,
+      "currentA": 0.4,
+      "worstDcDropMv": 18.837086127471153,
+      "maxSinkDeltaMv": -17.79412431574312,
+      "source": "V_SRC_VDD_CORE",
+      "feedbackReference": "U_PMIC.pin29",
+      "pitchMm": 0.025,
+      "loadPointDeltaMv": {
+        "U1": -18.837086127471153
+      },
+      "worstLoadPoints": [
+        {
+          "name": "P_U1_F6",
+          "deltaMv": -18.837086127471153
+        },
+        {
+          "name": "P_U1_G6",
+          "deltaMv": -18.825471137336056
+        },
+        {
+          "name": "P_U1_F7",
+          "deltaMv": -18.819463551356275
+        },
+        {
+          "name": "P_U1_G7",
+          "deltaMv": -18.79752986085497
+        },
+        {
+          "name": "P_U1_K6",
+          "deltaMv": -18.761133625966472
+        },
+        {
+          "name": "P_U1_L6",
+          "deltaMv": -18.747373569317116
+        },
+        {
+          "name": "P_U1_L7",
+          "deltaMv": -18.72515958382988
+        },
+        {
+          "name": "P_U1_L8",
+          "deltaMv": -18.691250520069694
+        },
+        {
+          "name": "P_U1_K8",
+          "deltaMv": -18.646268292774383
+        },
+        {
+          "name": "P_U1_L9",
+          "deltaMv": -18.59414701781707
+        },
+        {
+          "name": "P_U1_N8",
+          "deltaMv": -18.535316487757296
+        },
+        {
+          "name": "P_U1_N9",
+          "deltaMv": -18.51029472682372
+        }
+      ],
+      "lowDc": 1.059162913872529,
+      "highDc": 1.1330000000000002,
+      "lowAtReference": 1.078,
+      "highNoLoad": 1.1330000000000002,
+      "allowed": [
+        1.056,
+        1.144
+      ]
+    },
+    "VDD_MPU": {
+      "copperLossMw": 13.351552798915561,
+      "kclResidualA": 6.750155989720952e-14,
+      "currentA": 1.0,
+      "worstDcDropMv": 13.18442761013679,
+      "maxSinkDeltaMv": -11.713107010131745,
+      "source": "V_SRC_VDD_MPU",
+      "feedbackReference": "U_PMIC.pin24",
+      "pitchMm": 0.025,
+      "loadPointDeltaMv": {
+        "U1": -13.18442761013679
+      },
+      "worstLoadPoints": [
+        {
+          "name": "P_U1_F10",
+          "deltaMv": -13.18442761013679
+        },
+        {
+          "name": "P_U1_F11",
+          "deltaMv": -12.874800267341078
+        },
+        {
+          "name": "P_U1_F12",
+          "deltaMv": -12.830594725559124
+        },
+        {
+          "name": "P_U1_F13",
+          "deltaMv": -12.727161468330262
+        },
+        {
+          "name": "P_U1_G13",
+          "deltaMv": -12.184550516488624
+        },
+        {
+          "name": "P_U1_H13",
+          "deltaMv": -11.791372771396496
+        },
+        {
+          "name": "P_U1_J13",
+          "deltaMv": -11.713107010131745
+        }
+      ],
+      "lowDc": 1.0648155723898634,
+      "highDc": 1.1330000000000002,
+      "lowAtReference": 1.078,
+      "highNoLoad": 1.1330000000000002,
+      "allowed": [
+        1.056,
+        1.144
+      ]
+    },
+    "VDDS_DDR": {
+      "copperLossMw": 9.960017185287908,
+      "kclResidualA": 7.815970093361102e-14,
+      "currentA": 0.6,
+      "worstDcDropMv": 15.186942379209663,
+      "maxSinkDeltaMv": -14.45915614117963,
+      "source": "V_SRC_VDDS_DDR",
+      "feedbackReference": "U_PMIC.pin19",
+      "pitchMm": 0.025,
+      "loadPointDeltaMv": {
+        "U1": -14.965474183444867,
+        "U_DDR": -15.186942379209663
+      },
+      "worstLoadPoints": [
+        {
+          "name": "P_U_DDR_R9",
+          "deltaMv": -15.186942379209663
+        },
+        {
+          "name": "P_U_DDR_N9",
+          "deltaMv": -15.180549015081873
+        },
+        {
+          "name": "P_U_DDR_R1",
+          "deltaMv": -15.174974761626391
+        },
+        {
+          "name": "P_U_DDR_N1",
+          "deltaMv": -15.165730536899554
+        },
+        {
+          "name": "P_U_DDR_K2",
+          "deltaMv": -15.152803977767517
+        },
+        {
+          "name": "P_U_DDR_K8",
+          "deltaMv": -15.144431798771564
+        },
+        {
+          "name": "P_U_DDR_H9",
+          "deltaMv": -15.131417805224977
+        },
+        {
+          "name": "P_U_DDR_H2",
+          "deltaMv": -15.115614639570458
+        },
+        {
+          "name": "P_U_DDR_G7",
+          "deltaMv": -15.111421926675595
+        },
+        {
+          "name": "P_U_DDR_E9",
+          "deltaMv": -15.084110641946879
+        },
+        {
+          "name": "P_U_DDR_F1",
+          "deltaMv": -15.07856285196857
+        },
+        {
+          "name": "P_U_DDR_D9",
+          "deltaMv": -15.067935420112782
+        }
+      ],
+      "lowDc": 1.3078130576207903,
+      "highDc": 1.3905,
+      "lowAtReference": 1.323,
+      "highNoLoad": 1.3905,
+      "allowed": [
+        1.283,
+        1.418
+      ]
+    },
+    "VDD_1V8": {
+      "copperLossMw": 1.8107574583959425,
+      "kclResidualA": 6.039613253960852e-14,
+      "currentA": 0.175,
+      "worstDcDropMv": 14.211881698326948,
+      "maxSinkDeltaMv": -5.3125762651799855,
+      "source": "U_PMIC.pin40",
+      "feedbackReference": null,
+      "pitchMm": 0.025,
+      "loadPointDeltaMv": {
+        "U1": -14.211881698326948
+      },
+      "worstLoadPoints": [
+        {
+          "name": "P_U1_E6",
+          "deltaMv": -14.211881698326948
+        },
+        {
+          "name": "P_U1_E7",
+          "deltaMv": -14.136347624161662
+        },
+        {
+          "name": "P_U1_D8",
+          "deltaMv": -13.933565526099441
+        },
+        {
+          "name": "P_U1_F9",
+          "deltaMv": -13.660347888170778
+        },
+        {
+          "name": "P_U1_E9",
+          "deltaMv": -13.636271358881634
+        },
+        {
+          "name": "P_U1_D10",
+          "deltaMv": -13.201282711509872
+        },
+        {
+          "name": "P_U1_E14",
+          "deltaMv": -11.092736026117604
+        },
+        {
+          "name": "P_U1_H15",
+          "deltaMv": -10.635466855419827
+        },
+        {
+          "name": "P_U1_N16",
+          "deltaMv": -10.628160235178171
+        },
+        {
+          "name": "P_U1_K13",
+          "deltaMv": -10.235624572527158
+        },
+        {
+          "name": "P_U1_N6",
+          "deltaMv": -8.053828793013954
+        },
+        {
+          "name": "P_U1_P9",
+          "deltaMv": -7.835851419194659
+        }
+      ],
+      "lowDc": 1.713788118301673,
+      "highDc": 1.872,
+      "lowAtReference": 1.728,
+      "highNoLoad": 1.872,
+      "allowed": [
+        1.71,
+        1.89
+      ]
+    },
+    "PMIC_LDO2": {
+      "copperLossMw": 0.6061620676572125,
+      "kclResidualA": 9.059419880941277e-14,
+      "currentA": 0.05,
+      "worstDcDropMv": 12.19266989417723,
+      "maxSinkDeltaMv": -12.053812812602755,
+      "source": "U_PMIC.pin1",
+      "feedbackReference": null,
+      "pitchMm": 0.025,
+      "loadPointDeltaMv": {
+        "U1": -12.19266989417723
+      },
+      "worstLoadPoints": [
+        {
+          "name": "P_U1_P11",
+          "deltaMv": -12.19266989417723
+        },
+        {
+          "name": "P_U1_P10",
+          "deltaMv": -12.053812812602755
+        }
+      ],
+      "lowDc": 3.1558073301058225,
+      "highDc": 3.432,
+      "lowAtReference": 3.1679999999999997,
+      "highNoLoad": 3.432,
+      "allowed": [
+        3.135,
+        3.465
+      ]
+    },
+    "VDD_3V3": {
+      "copperLossMw": 6.245017575529713,
+      "kclResidualA": 8.526512829121202e-14,
+      "currentA": 0.39474320741215935,
+      "worstDcDropMv": 18.19997278031427,
+      "maxSinkDeltaMv": -10.63293276757372,
+      "source": "U_PMIC.pin43",
+      "feedbackReference": null,
+      "pitchMm": 0.025,
+      "loadPointDeltaMv": {
+        "U1": -11.297870800002471,
+        "D_HDMI_CEC_BIAS.pin2": -18.045616624498745,
+        "V_R_GPIO_3V3_pin1": -18.19997278031427
+      },
+      "worstLoadPoints": [
+        {
+          "name": "V_R_GPIO_3V3_pin1",
+          "deltaMv": -18.19997278031427
+        },
+        {
+          "name": "D_HDMI_CEC_BIAS.pin2",
+          "deltaMv": -18.045616624498745
+        },
+        {
+          "name": "P_U1_J14",
+          "deltaMv": -11.297870800002471
+        },
+        {
+          "name": "P_U1_H14",
+          "deltaMv": -11.297834356406424
+        },
+        {
+          "name": "P_U1_N15",
+          "deltaMv": -10.67039024587645
+        },
+        {
+          "name": "P_U1_R15",
+          "deltaMv": -10.63293276757372
+        }
+      ],
+      "lowDc": 3.1498000272196855,
+      "highDc": 3.432,
+      "lowAtReference": 3.1679999999999997,
+      "highNoLoad": 3.432,
+      "allowed": [
+        3.135,
+        3.465
+      ]
+    },
+    "GPIO_IO": {
+      "copperLossMw": 1.8673866224180842,
+      "kclResidualA": 7.460698725481052e-14,
+      "currentA": 0.2646135777825297,
+      "worstDcDropMv": 8.022457598812386,
+      "maxSinkDeltaMv": -0.6943002978973177,
+      "source": "R_GPIO_3V3.pin2",
+      "feedbackReference": null,
+      "pitchMm": 0.025,
+      "loadPointDeltaMv": {
+        "U_HDMI.pin1": -0.8490940519955912,
+        "U_HDMI.pin34": -1.0814896391364275,
+        "R_HDMI_I2C_SCL_PU.pin2": -0.8415054173401232,
+        "R_HDMI_I2C_SDA_PU.pin2": -0.6943002978973177,
+        "U_HDMI_3V3.pin4": -0.995435604174613,
+        "U1@VDDSHV1": -7.5928552703596885,
+        "U1@VDDSHV3": -6.6903835561783245,
+        "U1@VDDSHV5": -6.3328207367227565,
+        "U1@VDDSHV6": -8.022457598812386,
+        "R_PCLK_TERM_UP.pin2": -0.7643357262327218
+      },
+      "worstLoadPoints": [
+        {
+          "name": "P_U1_N5",
+          "deltaMv": -8.022457598812386
+        },
+        {
+          "name": "P_U1_E10",
+          "deltaMv": -7.995250016020337
+        },
+        {
+          "name": "P_U1_E11",
+          "deltaMv": -7.983041031368739
+        },
+        {
+          "name": "P_U1_E12",
+          "deltaMv": -7.9789874145631146
+        },
+        {
+          "name": "P_U1_E13",
+          "deltaMv": -7.961546019443966
+        },
+        {
+          "name": "P_U1_P5",
+          "deltaMv": -7.947288164203371
+        },
+        {
+          "name": "P_U1_F14",
+          "deltaMv": -7.7101586194999125
+        },
+        {
+          "name": "P_U1_P6",
+          "deltaMv": -7.67217245340434
+        },
+        {
+          "name": "P_U1_P7",
+          "deltaMv": -7.5928552703596885
+        },
+        {
+          "name": "P_U1_G14",
+          "deltaMv": -7.566275939047538
+        },
+        {
+          "name": "P_U1_P8",
+          "deltaMv": -7.4466900535859795
+        },
+        {
+          "name": "P_U1_P13",
+          "deltaMv": -6.6903835561783245
+        }
+      ],
+      "lowDc": 3.138866820265265,
+      "highDc": 3.432,
+      "allowed": [
+        3.135,
+        3.465
+      ],
+      "selectorMaxResistanceOhm": 0.011,
+      "upstreamTap": "V_R_GPIO_3V3_pin1",
+      "upstreamTapLowDc": 3.1498000272196855
+    },
+    "CM4_3V3": {
+      "copperLossMw": 2.8814866173518032,
+      "kclResidualA": 5.1514348342607263e-14,
+      "currentA": 0.6176887544483985,
+      "worstDcDropMv": 5.515540752193186,
+      "maxSinkDeltaMv": 0.0,
+      "source": "V_SRC_CM4_3V3",
+      "feedbackReference": "R_CM4_3V3_FB1.pin1",
+      "pitchMm": 0.025,
+      "loadPointDeltaMv": {
+        "J1.pin84": -2.7100271040545754,
+        "J1.pin86": -2.9104438336507608,
+        "U_CARRIER_LEVEL.pin14": -5.515540752193186,
+        "U_CARRIER_I2C.pin8": -5.272933104627951,
+        "U_CARRIER_DISCHARGE.pin5": -3.3506882693458473,
+        "R_SDA0_OUT.pin2": -5.408111869750879,
+        "R_SCL0_OUT.pin2": -5.423892919745415,
+        "R_WARM_MR.pin2": -3.2849644366281403,
+        "R_SD_PWR_OUT.pin2": -5.428542593183505,
+        "R_CM4_3V3_FB1.pin1": 0.0
+      },
+      "worstLoadPoints": [
+        {
+          "name": "U_CARRIER_LEVEL.pin14",
+          "deltaMv": -5.515540752193186
+        },
+        {
+          "name": "R_SD_PWR_OUT.pin2",
+          "deltaMv": -5.428542593183505
+        },
+        {
+          "name": "R_SCL0_OUT.pin2",
+          "deltaMv": -5.423892919745415
+        },
+        {
+          "name": "R_SDA0_OUT.pin2",
+          "deltaMv": -5.408111869750879
+        },
+        {
+          "name": "U_CARRIER_I2C.pin8",
+          "deltaMv": -5.272933104627951
+        },
+        {
+          "name": "U_CARRIER_DISCHARGE.pin5",
+          "deltaMv": -3.3506882693458473
+        },
+        {
+          "name": "R_WARM_MR.pin2",
+          "deltaMv": -3.2849644366281403
+        },
+        {
+          "name": "J1.pin86",
+          "deltaMv": -2.9104438336507608
+        },
+        {
+          "name": "J1.pin84",
+          "deltaMv": -2.7100271040545754
+        },
+        {
+          "name": "R_CM4_3V3_FB1.pin1",
+          "deltaMv": 0.0
+        }
+      ],
+      "lowDcAtConnector": 3.218187521507329,
+      "highDcAtConnector": 3.379424336383005,
+      "highNoLoad": 3.379424336383005,
+      "remainingLowBudgetMv": 0.6875215073289089,
+      "remainingHighBudgetMv": 3.0756636169941842
+    },
+    "CM4_1V8": {
+      "copperLossMw": 2.866187578931437e-06,
+      "kclResidualA": 2.2551405187698492e-17,
+      "currentA": 0.00061,
+      "worstDcDropMv": 0.004155854738397187,
+      "maxSinkDeltaMv": 0.0026729371880257267,
+      "source": "V_SRC_CM4_1V8",
+      "feedbackReference": "R_CM4_1V8_FB1.pin1",
+      "pitchMm": 0.025,
+      "loadPointDeltaMv": {
+        "J1.pin88": 0.0026729269210978915,
+        "J1.pin90": 0.0026729371880257267,
+        "U_CM4_PG1.pin5": -0.004155854738397187,
+        "R_CM4_1V8_FB1.pin1": 0.0
+      },
+      "worstLoadPoints": [
+        {
+          "name": "U_CM4_PG1.pin5",
+          "deltaMv": -0.004155854738397187
+        },
+        {
+          "name": "R_CM4_1V8_FB1.pin1",
+          "deltaMv": 0.0
+        },
+        {
+          "name": "J1.pin88",
+          "deltaMv": 0.0026729269210978915
+        },
+        {
+          "name": "J1.pin90",
+          "deltaMv": 0.0026729371880257267
+        }
+      ],
+      "lowDcAtConnector": 1.759928265698847,
+      "highDcAtConnector": 1.8402485486320848,
+      "highNoLoad": 1.8402458756948967,
+      "remainingLowBudgetMv": 4.928265698847155,
+      "remainingHighBudgetMv": 4.751451367915221
+    },
+    "VDDS_RTC": {
+      "copperLossMw": 0.009629284417226026,
+      "kclResidualA": 1.2434497875801753e-14,
+      "currentA": 0.00602,
+      "worstDcDropMv": 1.8532139749437397,
+      "maxSinkDeltaMv": -0.35600804976844613,
+      "source": "U_PMIC.pin3",
+      "feedbackReference": null,
+      "pitchMm": 0.025,
+      "loadPointDeltaMv": {
+        "U1": -1.8532139749437397,
+        "V_PMIC_VIO": -0.35600804976844613,
+        "V_U_CM4_PG3_pin6": -0.3598498008438578,
+        "U_CM4_PG1.pin6": -0.36079945446512207
+      },
+      "worstLoadPoints": [
+        {
+          "name": "P_U1_D7",
+          "deltaMv": -1.8532139749437397
+        },
+        {
+          "name": "U_CM4_PG1.pin6",
+          "deltaMv": -0.36079945446512207
+        },
+        {
+          "name": "V_U_CM4_PG3_pin6",
+          "deltaMv": -0.3598498008438578
+        },
+        {
+          "name": "V_PMIC_VIO",
+          "deltaMv": -0.35600804976844613
+        }
+      ],
+      "lowDc": 1.7261467860250563,
+      "highDc": 1.872,
+      "lowAtReference": 1.728,
+      "highNoLoad": 1.872,
+      "allowed": [
+        1.71,
+        1.89
+      ]
+    },
+    "VIN_5V": {
+      "copperLossMw": 133.88945456974554,
+      "kclResidualA": 4.831690603168681e-13,
+      "currentA": 1.8353543647912567,
+      "worstDcDropMv": 95.90897157194503,
+      "maxSinkDeltaMv": -18.52679226096612,
+      "source": [
+        "J1.pin77",
+        "J1.pin79",
+        "J1.pin81",
+        "J1.pin83",
+        "J1.pin85",
+        "J1.pin87"
+      ],
+      "feedbackReference": null,
+      "pitchMm": 0.025,
+      "loadPointDeltaMv": {
+        "U_LS.pin1": -95.90897157194503,
+        "C_CM4_3V3_IN.pin1": -22.18888901165869,
+        "C_CM4_1V8_IN.pin1": -18.52679226096612,
+        "R_HDMI_SCL_PU.pin2": -33.23098505729971,
+        "R_HDMI_SDA_PU.pin2": -33.82765751018572,
+        "U_HDMI_3V3.pin6": -34.95698052205325
+      },
+      "worstLoadPoints": [
+        {
+          "name": "U_LS.pin1",
+          "deltaMv": -95.90897157194503
+        },
+        {
+          "name": "U_HDMI_3V3.pin6",
+          "deltaMv": -34.95698052205325
+        },
+        {
+          "name": "R_HDMI_SDA_PU.pin2",
+          "deltaMv": -33.82765751018572
+        },
+        {
+          "name": "R_HDMI_SCL_PU.pin2",
+          "deltaMv": -33.23098505729971
+        },
+        {
+          "name": "C_CM4_3V3_IN.pin1",
+          "deltaMv": -22.18888901165869
+        },
+        {
+          "name": "C_CM4_1V8_IN.pin1",
+          "deltaMv": -18.52679226096612
+        }
+      ],
+      "maximumDistributionDropMv": 100.0
+    },
+    "PMIC_AC": {
+      "copperLossMw": 8.22539980120355,
+      "kclResidualA": 2.3092638912203256e-14,
+      "currentA": 1.25,
+      "worstDcDropMv": 6.744091618780037,
+      "maxSinkDeltaMv": -6.416548063135131,
+      "source": "U_LS.pin6",
+      "feedbackReference": null,
+      "pitchMm": 0.025,
+      "loadPointDeltaMv": {
+        "U_PMIC.pin10": -6.744091618780037,
+        "U_PMIC.pin12": -6.416548063135131
+      },
+      "worstLoadPoints": [
+        {
+          "name": "U_PMIC.pin10",
+          "deltaMv": -6.744091618780037
+        },
+        {
+          "name": "U_PMIC.pin12",
+          "deltaMv": -6.416548063135131
+        }
+      ],
+      "maximumDistributionDropMv": 100.0
+    },
+    "VSYS": {
+      "copperLossMw": 18.75976838007828,
+      "kclResidualA": 9.237055564881302e-14,
+      "currentA": 1.2810000000000001,
+      "worstDcDropMv": 19.75237924780737,
+      "maxSinkDeltaMv": -5.722095323066641,
+      "source": [
+        "U_PMIC.pin7",
+        "U_PMIC.pin8"
+      ],
+      "feedbackReference": null,
+      "pitchMm": 0.025,
+      "loadPointDeltaMv": {
+        "U_PMIC.pin39": -16.969670715724444,
+        "U_PMIC.pin42": -19.75237924780737,
+        "U_PMIC.pin21": -11.958291322912737,
+        "U_PMIC.pin22": -11.948092586741085,
+        "U_PMIC.pin32": -11.578991477500404,
+        "U_PMIC.pin2": -5.722095323066641
+      },
+      "worstLoadPoints": [
+        {
+          "name": "U_PMIC.pin42",
+          "deltaMv": -19.75237924780737
+        },
+        {
+          "name": "U_PMIC.pin39",
+          "deltaMv": -16.969670715724444
+        },
+        {
+          "name": "U_PMIC.pin21",
+          "deltaMv": -11.958291322912737
+        },
+        {
+          "name": "U_PMIC.pin22",
+          "deltaMv": -11.948092586741085
+        },
+        {
+          "name": "U_PMIC.pin32",
+          "deltaMv": -11.578991477500404
+        },
+        {
+          "name": "U_PMIC.pin2",
+          "deltaMv": -5.722095323066641
+        }
+      ],
+      "maximumDistributionDropMv": 100.0
+    },
+    "HDMI_1V2": {
+      "copperLossMw": 0.07679610997806605,
+      "kclResidualA": 4.884981308350689e-15,
+      "currentA": 0.06448,
+      "worstDcDropMv": 1.558743052507992,
+      "maxSinkDeltaMv": -0.22362233712384696,
+      "source": "U_HDMI_1V2.pin5",
+      "feedbackReference": null,
+      "pitchMm": 0.025,
+      "loadPointDeltaMv": {
+        "U_HDMI.pin8": -0.3899481066223845,
+        "U_HDMI.pin18": -0.22362233712384696,
+        "U_HDMI.pin35": -0.6525472016077131,
+        "FB_HDMI_AVDD12.pin1": -1.558743052507992
+      },
+      "worstLoadPoints": [
+        {
+          "name": "FB_HDMI_AVDD12.pin1",
+          "deltaMv": -1.558743052507992
+        },
+        {
+          "name": "U_HDMI.pin35",
+          "deltaMv": -0.6525472016077131
+        },
+        {
+          "name": "U_HDMI.pin8",
+          "deltaMv": -0.3899481066223845
+        },
+        {
+          "name": "U_HDMI.pin18",
+          "deltaMv": -0.22362233712384696
+        }
+      ],
+      "lowDc": 1.174441256947492,
+      "highDc": 1.224,
+      "allowed": [
+        1.08,
+        1.32
+      ]
+    },
+    "HDMI_3V3": {
+      "copperLossMw": 0.10353162845533313,
+      "kclResidualA": 5.329070518200751e-15,
+      "currentA": 0.07332999999999999,
+      "worstDcDropMv": 1.5390546034938655,
+      "maxSinkDeltaMv": -0.35083797010898476,
+      "source": "U_HDMI_3V3.pin1",
+      "feedbackReference": null,
+      "pitchMm": 0.025,
+      "loadPointDeltaMv": {
+        "U_HDMI.pin13": -0.3533874960901634,
+        "U_HDMI_1V2.pin1": -1.5390546034938655,
+        "FB_HDMI_AVDD33.pin1": -0.35083797010898476
+      },
+      "worstLoadPoints": [
+        {
+          "name": "U_HDMI_1V2.pin1",
+          "deltaMv": -1.5390546034938655
+        },
+        {
+          "name": "U_HDMI.pin13",
+          "deltaMv": -0.3533874960901634
+        },
+        {
+          "name": "FB_HDMI_AVDD33.pin1",
+          "deltaMv": -0.35083797010898476
+        }
+      ],
+      "lowDc": 3.232460945396506,
+      "highDc": 3.3659999999999997,
+      "allowed": [
+        2.97,
+        3.63
+      ],
+      "minimumInputDc": 4.715043019477947,
+      "minimumEnableDc": 3.138866820265265
+    },
+    "HDMI_AVDD33": {
+      "copperLossMw": 0.000716317278177185,
+      "kclResidualA": 3.885780586188048e-16,
+      "currentA": 0.00775,
+      "worstDcDropMv": 0.09242803589382682,
+      "maxSinkDeltaMv": -0.09242803589382682,
+      "source": "FB_HDMI_AVDD33.pin2",
+      "feedbackReference": null,
+      "pitchMm": 0.025,
+      "loadPointDeltaMv": {
+        "U_HDMI.pin19": -0.09242803589382682
+      },
+      "worstLoadPoints": [
+        {
+          "name": "U_HDMI.pin19",
+          "deltaMv": -0.09242803589382682
+        }
+      ],
+      "lowDc": 3.2319810173606123,
+      "highDc": 3.3659999999999997,
+      "allowed": [
+        2.97,
+        3.63
+      ],
+      "beadMaximumHotDcrOhm": 0.05,
+      "upstreamTap": "FB_HDMI_AVDD33.pin1"
+    },
+    "HDMI_AVDD12": {
+      "copperLossMw": 0.03316623879787171,
+      "kclResidualA": 3.774758283725532e-15,
+      "currentA": 0.04362,
+      "worstDcDropMv": 0.960586696930506,
+      "maxSinkDeltaMv": -0.5601028398769609,
+      "source": "FB_HDMI_AVDD12.pin2",
+      "feedbackReference": null,
+      "pitchMm": 0.025,
+      "loadPointDeltaMv": {
+        "U_HDMI.pin23": -0.5601028398769609,
+        "U_HDMI.pin28": -0.960586696930506
+      },
+      "worstLoadPoints": [
+        {
+          "name": "U_HDMI.pin28",
+          "deltaMv": -0.960586696930506
+        },
+        {
+          "name": "U_HDMI.pin23",
+          "deltaMv": -0.5601028398769609
+        }
+      ],
+      "lowDc": 1.1712996702505616,
+      "highDc": 1.224,
+      "allowed": [
+        1.08,
+        1.32
+      ],
+      "beadMaximumHotDcrOhm": 0.05,
+      "upstreamTap": "FB_HDMI_AVDD12.pin1"
+    }
+  },
+  "dcFailures": []
+}

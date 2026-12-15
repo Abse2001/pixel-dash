@@ -1,0 +1,9 @@
+# Per-native via barrel model
+
+The default DC barrel area now uses each actual native via's `hole_diameter`, treated explicitly as the target finished bore. For radial plating t and finished bore d, area isπ(d+t)t. At d=0.15mm and nominal t=18µm, area is9.500176e-9m². The prior fixedπ×0.118mm×18µm area was6.672743e-9m² and represented a0.1mmfinishedhole, not the restored0.15mmgeometry.
+
+`VIA_BARREL_MODEL=legacy-0.118mm-stress` preserves that exact former area. `VIA_PLATING_UM` selects an explicit radial-plating sensitivity for the native model;18µm is a published average assumption, not a guaranteed production minimum. A finished-bore interpretation and nominal plating are model inputs, not metallographic evidence. The old area is conservative against the new18µm nominal case but does not bound arbitrary thin plating: for a0.15mmbore the crossover is about13.03µm.
+
+The actual full3.3Vassembly/3.3Vcarrier static suite was rerun with identical geometry and sourcebound plan under both modes. All17loadedrails pass. Legacy rail result dictionaries match the previous fullDC report exactly. Native nominal VIN5Vdrop is94.915mV versus95.390mV legacy. An explicitly hypothetical10µm case also passes all17modeled rails, with VINdrop95.909mV and carrier3.3Vlow3.218188V. This sensitivity is not a claim that the fabricator guarantees10µm or any other minimum. Zero-plating negative control rejects before altering the prior receipt.
+
+Reports bind the same actual solver/native/plan hashes and record model/plating interpretation. Resource receipts retain the bounded execution settings. These results cover the restored MS7210 fitted board only, not the incomplete ADV candidate. No new geometry was adopted and no manufacturing approval is implied. Full model/thermal/transient and source-current validation must be repeated on the common ADV native revision.

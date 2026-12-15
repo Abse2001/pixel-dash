@@ -46,6 +46,11 @@ if hdmi:
 else:
  depth=[0,.1,.4,.6,.9,1.0]
  inner_copper_um=17.5
+VIA_BARREL_MODEL=os.environ.get('VIA_BARREL_MODEL','native-finished-hole')
+assert VIA_BARREL_MODEL in ('native-finished-hole','legacy-0.118mm-stress')
+VIA_PLATING_UM=float(os.environ.get('VIA_PLATING_UM','18'))
+assert 0 < VIA_PLATING_UM <= 100
+if VIA_BARREL_MODEL=='legacy-0.118mm-stress': assert VIA_PLATING_UM==18
 TEMP=float(os.environ.get('COPPER_TEMP','85'));RHO=1.72e-8*(1+.00393*(TEMP-20))
 P=float(os.environ.get('IR_PITCH','.05'));e=p['edge'];cx=(e['x0']+e['x1'])/2;cy=(e['y0']+e['y1'])/2
 _diagnostic=os.environ.get('RAIL_DIAGNOSTIC_PROGRESS')=='1'
@@ -255,7 +260,8 @@ for net,ls in loads.items():
  for v in mine:
   j,i=cell(v);on=[l for l in range(6) if ix[l,j,i]>=0]
   for a,b in zip(on,on[1:]):
-   rv=RHO*(depth[b]-depth[a])*1e-3/(math.pi*.118e-3*18e-6)
+   area = math.pi*.118e-3*18e-6 if VIA_BARREL_MODEL=='legacy-0.118mm-stress' else math.pi*(v['hole']*1e-3+VIA_PLATING_UM*1e-6)*VIA_PLATING_UM*1e-6
+   rv=RHO*(depth[b]-depth[a])*1e-3/area
    link(ix[a,j,i],ix[b,j,i],1/rv)
  A=sp.csr_matrix((np.concatenate(vals),(np.concatenate(rows),np.concatenate(cols))),shape=(n,n));cur=np.zeros(n);sinks=[];tag_nodes={};node_names={}
  for tag,amps in ls.items():
@@ -364,11 +370,11 @@ if _diagnostic:
 assert hashlib.sha256(circuit_bytes()).hexdigest()==_circuit_sha, 'Circuit changed during DC analysis'
 for _kind,_sha in _native['inputsSha256'].items():
  assert hashlib.sha256((R/(_kind+'.json')).read_bytes()).hexdigest()==_sha, 'Inputs changed during DC analysis'
-assumptions=f'{TEMP} C copper, nominal {inner_copper_um:g} um inner/35 um outer, 18 um via plating; DC only; 1.25 A PMIC input stress; 600 mA on one carrier output; approximate layer depths. Regulator feedback references included. Main LDO corners conservatively combine 2% accuracy, 1% line, 1% load; GPIO LDO uses 2%. Excludes connector contact resistance and transient ripple.'
+assumptions=f'{TEMP} C copper, nominal {inner_copper_um:g} um inner/35 um outer, {VIA_PLATING_UM:g} um radial via plating ({VIA_BARREL_MODEL}); DC only; 1.25 A PMIC input stress; 600 mA on one carrier output; approximate layer depths. Regulator feedback references included. Main LDO corners conservatively combine 2% accuracy, 1% line, 1% load; GPIO LDO uses 2%. Excludes connector contact resistance and transient ripple.'
 if 'HDMI_1V2' in loads:
  assumptions+=' HDMI uses the JLC06101H-3313 copper stackup and includes MS7210 table 9.2 1080p60 maximum domain currents apportioned across the corresponding pins, both DDC and host I2C pull-ups low, and a 1 mA TLV755P ground-current allowance. HDMI 1.2 V regulator accuracy and load regulation use a combined 2% DC estimate.'
  if mode=='1.8': assumptions+=' GPIO 1.8 V TLV75518 input includes the thermal screen\'s separate 1 mA ground-current engineering allowance; this is not a guaranteed loaded-corner specification.'
-report = {'mode':mode,'carrierLoadRail':carrier_load,'scope':scope or 'all','pitchMm':P,'copperTemperatureC':TEMP,'selectorMpn':'PT0402-R-070RL','selectorMaxResistanceOhm':.011,'solverSha256':_solver_sha,'circuitSha256':_circuit_sha,'planSha256':_native['inputsSha256']['plan'],'assumptions':assumptions,'rails':res,'dcFailures':fails}
+report = {'viaBarrelModel':VIA_BARREL_MODEL,'viaPlatingUm':VIA_PLATING_UM,'viaHoleFieldInterpretation':'Native hole_diameter treated as finished bore; mean copper diameter = finished bore + radial plating thickness. This is a nominal assumption, not manufacturing cross-section evidence.','viaPlatingQualification':'18 um is a published average, not a guaranteed minimum; lower plating cases are sensitivity assumptions.','mode':mode,'carrierLoadRail':carrier_load,'scope':scope or 'all','pitchMm':P,'copperTemperatureC':TEMP,'selectorMpn':'PT0402-R-070RL','selectorMaxResistanceOhm':.011,'solverSha256':_solver_sha,'circuitSha256':_circuit_sha,'planSha256':_native['inputsSha256']['plan'],'assumptions':assumptions,'rails':res,'dcFailures':fails}
 if retained_digest is not None:
     if hashlib.sha256(retained_path.read_bytes()).hexdigest() != retained_digest:
         raise ValueError('Retained copper changed during DC analysis')
