@@ -2,13 +2,18 @@
   "tests": [
     {
       "case": "wrong-axis",
-      "rejectedBeforeReport": true
+      "rejectedBeforeReportForExpectedPart": true
     },
     {
       "case": "duplicate-pin-number",
-      "rejectedBeforeReport": true
+      "rejectedBeforeReportForExpectedPart": true
+    },
+    {
+      "case": "wrong-DDR-ball-name",
+      "rejectedBeforeReportForExpectedPart": true
     }
   ],
-  "checkerSha256": "9fa5505943b75407d3603003ccd45f038dfb660e28f772c7f6e8fe920bac8871",
+  "checkerSha256": "7e0d449a3d884209c561e61d99cf035c123341e97a225cc1ff339e12d5bfe1fb",
+  "testScriptSha256": "3291cc0a91216549fc9f6e2a5eb19e93d184076f3d4b3baa9776bd801c709e5f",
   "manufacturingApproval": false
 }
