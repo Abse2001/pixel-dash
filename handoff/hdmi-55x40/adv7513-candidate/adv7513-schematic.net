@@ -138,7 +138,12 @@
       <node ref="U_HDMI_ADV" pin="14" />
       <node ref="R_ADV_REXT" pin="1" />
     </net>
-    <net code="7" name="GND">
+    <net code="7" name="CM4_3V3">
+      <node ref="U_ADV_1V8" pin="4" />
+      <node ref="U_ADV_1V8" pin="6" />
+      <node ref="C_ADV_IN" pin="1" />
+    </net>
+    <net code="8" name="GND">
       <node ref="U_HDMI_ADV" pin="3" />
       <node ref="U_HDMI_ADV" pin="4" />
       <node ref="U_HDMI_ADV" pin="5" />
@@ -182,127 +187,124 @@
       <node ref="C_ADV_PIN29" pin="2" />
       <node ref="R_ADV_HPD" pin="2" />
     </net>
-    <net code="8" name="GPIO_IO">
+    <net code="9" name="GPIO_IO">
       <node ref="R_ADV_SDA" pin="1" />
       <node ref="R_ADV_SCL" pin="1" />
     </net>
-    <net code="9" name="HDMI0_CLK_N">
+    <net code="10" name="HDMI0_CLK_N">
       <node ref="U_HDMI_ADV" pin="17" />
     </net>
-    <net code="10" name="HDMI0_CLK_P">
+    <net code="11" name="HDMI0_CLK_P">
       <node ref="U_HDMI_ADV" pin="18" />
     </net>
-    <net code="11" name="HDMI0_HOTPLUG">
+    <net code="12" name="HDMI0_HOTPLUG">
       <node ref="U_HDMI_ADV" pin="16" />
       <node ref="R_ADV_HPD" pin="1" />
     </net>
-    <net code="12" name="HDMI0_SCL">
+    <net code="13" name="HDMI0_SCL">
       <node ref="U_HDMI_ADV" pin="33" />
       <node ref="R_ADV_DDCSCL" pin="2" />
     </net>
-    <net code="13" name="HDMI0_SDA">
+    <net code="14" name="HDMI0_SDA">
       <node ref="U_HDMI_ADV" pin="34" />
       <node ref="R_ADV_DDCSDA" pin="2" />
     </net>
-    <net code="14" name="HDMI0_TX0_N">
+    <net code="15" name="HDMI0_TX0_N">
       <node ref="U_HDMI_ADV" pin="20" />
     </net>
-    <net code="15" name="HDMI0_TX0_P">
+    <net code="16" name="HDMI0_TX0_P">
       <node ref="U_HDMI_ADV" pin="21" />
     </net>
-    <net code="16" name="HDMI0_TX1_N">
+    <net code="17" name="HDMI0_TX1_N">
       <node ref="U_HDMI_ADV" pin="23" />
     </net>
-    <net code="17" name="HDMI0_TX1_P">
+    <net code="18" name="HDMI0_TX1_P">
       <node ref="U_HDMI_ADV" pin="24" />
     </net>
-    <net code="18" name="HDMI0_TX2_N">
+    <net code="19" name="HDMI0_TX2_N">
       <node ref="U_HDMI_ADV" pin="26" />
     </net>
-    <net code="19" name="HDMI0_TX2_P">
+    <net code="20" name="HDMI0_TX2_P">
       <node ref="U_HDMI_ADV" pin="27" />
     </net>
-    <net code="20" name="HDMI_5V_DDC">
+    <net code="21" name="HDMI_5V_DDC">
       <node ref="R_ADV_DDCSDA" pin="1" />
       <node ref="R_ADV_DDCSCL" pin="1" />
     </net>
-    <net code="21" name="HDMI_I2C_SCL">
+    <net code="22" name="HDMI_I2C_SCL">
       <node ref="U_HDMI_ADV" pin="35" />
       <node ref="R_ADV_SCL" pin="2" />
     </net>
-    <net code="22" name="HDMI_I2C_SDA">
+    <net code="23" name="HDMI_I2C_SDA">
       <node ref="U_HDMI_ADV" pin="36" />
       <node ref="R_ADV_SDA" pin="2" />
     </net>
-    <net code="23" name="LCD_DE">
+    <net code="24" name="LCD_DE">
       <node ref="U_HDMI_ADV" pin="63" />
     </net>
-    <net code="24" name="LCD_HSYNC">
+    <net code="25" name="LCD_HSYNC">
       <node ref="U_HDMI_ADV" pin="64" />
     </net>
-    <net code="25" name="LCD_PCLK_DIRECT">
+    <net code="26" name="LCD_PCLK_DIRECT">
       <node ref="U_HDMI_ADV" pin="53" />
       <node ref="R_ADV_PCLK" pin="2" />
     </net>
-    <net code="26" name="LCD_PCLK_UPSTREAM">
+    <net code="27" name="LCD_PCLK_UPSTREAM">
       <node ref="R_ADV_PCLK" pin="1" />
     </net>
-    <net code="27" name="LCD_VSYNC">
+    <net code="28" name="LCD_VSYNC">
       <node ref="U_HDMI_ADV" pin="2" />
     </net>
-    <net code="28" name="SYSBOOT0">
+    <net code="29" name="SYSBOOT0">
       <node ref="U_HDMI_ADV" pin="59" />
     </net>
-    <net code="29" name="SYSBOOT1">
+    <net code="30" name="SYSBOOT1">
       <node ref="U_HDMI_ADV" pin="58" />
     </net>
-    <net code="30" name="SYSBOOT10">
+    <net code="31" name="SYSBOOT10">
       <node ref="U_HDMI_ADV" pin="45" />
     </net>
-    <net code="31" name="SYSBOOT11">
+    <net code="32" name="SYSBOOT11">
       <node ref="U_HDMI_ADV" pin="41" />
     </net>
-    <net code="32" name="SYSBOOT12">
+    <net code="33" name="SYSBOOT12">
       <node ref="U_HDMI_ADV" pin="40" />
     </net>
-    <net code="33" name="SYSBOOT13">
+    <net code="34" name="SYSBOOT13">
       <node ref="U_HDMI_ADV" pin="39" />
     </net>
-    <net code="34" name="SYSBOOT14">
+    <net code="35" name="SYSBOOT14">
       <node ref="U_HDMI_ADV" pin="38" />
     </net>
-    <net code="35" name="SYSBOOT15">
+    <net code="36" name="SYSBOOT15">
       <node ref="U_HDMI_ADV" pin="37" />
     </net>
-    <net code="36" name="SYSBOOT2">
+    <net code="37" name="SYSBOOT2">
       <node ref="U_HDMI_ADV" pin="57" />
     </net>
-    <net code="37" name="SYSBOOT3">
+    <net code="38" name="SYSBOOT3">
       <node ref="U_HDMI_ADV" pin="56" />
     </net>
-    <net code="38" name="SYSBOOT4">
+    <net code="39" name="SYSBOOT4">
       <node ref="U_HDMI_ADV" pin="55" />
     </net>
-    <net code="39" name="SYSBOOT5">
+    <net code="40" name="SYSBOOT5">
       <node ref="U_HDMI_ADV" pin="50" />
     </net>
-    <net code="40" name="SYSBOOT6">
+    <net code="41" name="SYSBOOT6">
       <node ref="U_HDMI_ADV" pin="49" />
     </net>
-    <net code="41" name="SYSBOOT7">
+    <net code="42" name="SYSBOOT7">
       <node ref="U_HDMI_ADV" pin="48" />
     </net>
-    <net code="42" name="SYSBOOT8">
+    <net code="43" name="SYSBOOT8">
       <node ref="U_HDMI_ADV" pin="47" />
     </net>
-    <net code="43" name="SYSBOOT9">
+    <net code="44" name="SYSBOOT9">
       <node ref="U_HDMI_ADV" pin="46" />
     </net>
-    <net code="44" name="VDD_3V3">
-      <node ref="U_ADV_1V8" pin="4" />
-      <node ref="U_ADV_1V8" pin="6" />
+    <net code="45" name="VDD_3V3">
       <node ref="L_ADV_3" pin="1" />
-      <node ref="C_ADV_IN" pin="1" />
     </net>
   </nets>
 </export>

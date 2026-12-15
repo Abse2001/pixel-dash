@@ -14,10 +14,10 @@ def add(ref,value,connections):components.append(dict(ref=ref,value=value,pins=c
 add('R_ADV_REXT','887ohm1%',{'1':'ADV_REXT','2':'GND'})
 add('R_ADV_PCLK','33ohm_initial_source_termination',{'1':'LCD_PCLK_UPSTREAM','2':'LCD_PCLK_DIRECT'})
 # Independent designated 1.8V regulator: never share GPIO_IO or inherit the MS7210 1.2V supply.
-add('U_ADV_1V8','TPS7A2618DRVR',{'1':'ADV_1V8_RAW','2':'GND','3':'GND','4':'VDD_3V3','5':'GND','6':'VDD_3V3','7':'GND'})
+add('U_ADV_1V8','TPS7A2618DRVR',{'1':'ADV_1V8_RAW','2':'GND','3':'GND','4':'CM4_3V3','5':'GND','6':'CM4_3V3','7':'GND'})
 for ref,rail in [('L_ADV_D','ADV_DVDD_1V8'),('L_ADV_A','ADV_AVDD_1V8'),('L_ADV_P','ADV_PLL_1V8')]:add(ref,'10uH_filter_ADI_reference_review_DCR_saturation',{'1':'ADV_1V8_RAW','2':rail})
 add('L_ADV_3','10uH_filter_ADI_reference_review_DCR_saturation',{'1':'VDD_3V3','2':'ADV_3V3'})
-for ref,rail in [('C_ADV_IN','VDD_3V3'),('C_ADV_OUT','ADV_1V8_RAW'),('C_ADV_D','ADV_DVDD_1V8'),('C_ADV_A','ADV_AVDD_1V8'),('C_ADV_P','ADV_PLL_1V8'),('C_ADV_3','ADV_3V3')]:add(ref,'10uF_effective_capacitance_review',{'1':rail,'2':'GND'})
+for ref,rail in [('C_ADV_IN','CM4_3V3'),('C_ADV_OUT','ADV_1V8_RAW'),('C_ADV_D','ADV_DVDD_1V8'),('C_ADV_A','ADV_AVDD_1V8'),('C_ADV_P','ADV_PLL_1V8'),('C_ADV_3','ADV_3V3')]:add(ref,'10uF_effective_capacitance_review',{'1':rail,'2':'GND'})
 for pin in [1,11,31,51,12,13,15,19,25,29]:add(f'C_ADV_PIN{pin}','100nF',{'1':pins[pin],'2':'GND'})
 for ref,net in [('R_ADV_SDA','HDMI_I2C_SDA'),('R_ADV_SCL','HDMI_I2C_SCL')]:add(ref,'2kohm',{'1':'GPIO_IO','2':net})
 for ref,net in [('R_ADV_DDCSDA','HDMI0_SDA'),('R_ADV_DDCSCL','HDMI0_SCL')]:add(ref,'1.8kohm',{'1':'HDMI_5V_DDC','2':net})
