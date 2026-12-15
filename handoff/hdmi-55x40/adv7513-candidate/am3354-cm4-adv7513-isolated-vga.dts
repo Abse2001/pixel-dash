@@ -15,10 +15,7 @@
   gpio = <&gpio0 16 GPIO_ACTIVE_HIGH>; enable-active-high;
   regulator-boot-on; regulator-always-on; startup-delay-us = <10000>;
  };
- /* MS7210 HDMI transmitter on the HDMI board: RGB565 from the LCD controller
-  * (LCD_DATA[15:11] -> R7..R3, [10:5] -> G7..G2, [4:0] -> B7..B3), fixed 1280x720 at 60 Hz.
-  * The MS7210 has no Linux driver here; it is held in reset (HDMI_RST_N, gpio1_27) until
-  * software configures it over the bit-banged HDMI I2C bus below. */
+ /* ADV7513 isolated VGA candidate; OE starts as input with pull-up. */
  adv1v8: regulator-adv1v8 {
   compatible = "regulator-fixed"; regulator-name = "adv1v8-independent";
   regulator-min-microvolt = <1800000>; regulator-max-microvolt = <1800000>;
@@ -87,7 +84,7 @@
  hdmi_ctrl_pins: pinmux-hdmi-ctrl { pinctrl-single,pins = <
   AM33XX_PADCONF(AM335X_PIN_GPMC_AD5, PIN_INPUT, MUX_MODE7)   /* V8 gpio1_5 HDMI_I2C_SDA */
   AM33XX_PADCONF(AM335X_PIN_GPMC_AD1, PIN_INPUT, MUX_MODE7)   /* V7 gpio1_1 HDMI_I2C_SCL */
-  AM33XX_PADCONF(AM335X_PIN_GPMC_A11, PIN_OUTPUT_PULLDOWN, MUX_MODE7)  /* V17 gpio1_27 HDMI_RST_N */
+  AM33XX_PADCONF(AM335X_PIN_GPMC_A11, PIN_INPUT_PULLUP, MUX_MODE7)  /* V17 gpio1_27 ADV_VIDEO_OE_N */
  >; };
 };
 &uart0 { status = "okay"; pinctrl-names = "default"; pinctrl-0 = <&uart0_pins>; };
@@ -123,13 +120,12 @@
  blue-and-red-wiring = "straight";  /* RGB565 on LCD_DATA[15:0]; fbdev uses 16 bpp */
  port { lcdc_ep: endpoint { remote-endpoint = <&adv7513_in>; }; };
 };
-/* HDMI_RST_N (ball V17, gpio1_27) has a 10 kohm pull-down: the MS7210 stays in reset until
- * user space releases it, e.g. gpioset -c gpiochip1 HDMI_RST_N=1. */
+/* GPIO1_27 is active-low video OE; default input pull-up keeps isolation disabled. */
 &gpio1 { gpio-line-names =
  "", "HDMI_I2C_SCL", "", "", "", "HDMI_I2C_SDA", "", "",
  "", "", "", "", "", "", "", "",
  "", "", "", "", "", "", "", "",
- "", "", "", "HDMI_RST_N", "", "", "", "";
+ "", "", "", "ADV_VIDEO_OE_N", "", "", "", "";
 };
 &tscadc { status = "disabled"; };
 

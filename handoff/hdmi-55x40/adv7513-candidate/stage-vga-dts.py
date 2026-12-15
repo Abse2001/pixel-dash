@@ -40,6 +40,11 @@ s+='''
  * No early GPIO hog, because that would defeat deliberate startup isolation.
  */
 '''
+import re
+s=re.sub(r'/\* MS7210 HDMI transmitter.*?\*/', '/* ADV7513 isolated VGA candidate; OE starts as input with pull-up. */',s,flags=re.S)
+s=re.sub(r'/\* HDMI_RST_N \(ball.*?\*/','/* GPIO1_27 is active-low video OE; default input pull-up keeps isolation disabled. */',s,flags=re.S)
+s=s.replace('AM335X_PIN_GPMC_A11, PIN_OUTPUT_PULLDOWN, MUX_MODE7','AM335X_PIN_GPMC_A11, PIN_INPUT_PULLUP, MUX_MODE7')
+s=s.replace('HDMI_RST_N','ADV_VIDEO_OE_N')
 (p/'am3354-cm4-adv7513-isolated-vga.dts').write_text(s)
 (p/'linux-adv7513.fragment').write_text('CONFIG_DRM_I2C_ADV7511=y\nCONFIG_DRM_I2C_ADV7511_CEC=n\n')
 print('Created separate VGA DTS/DRM fragment; full image integration and OE startup service pending')
