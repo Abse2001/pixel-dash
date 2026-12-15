@@ -2,6 +2,8 @@
 
 ## Current independent reviews and candidate repair
 
+The [separate closer-COUT85-land trial review](carrier-ldo-closeout-manufacturing-review/README.md) preserves the current AVC-source ledger mismatch and a new manufacturing-only overlay without native adoption. Converter/schema/geometry checks pass, but four same-net paste overlaps retain a process hold, and the power trial still has188 projected copper/32drill conflicts. The earlier83-land CAM is not evidence for this trial.
+
 The [carrier LT3041 manufacturing fragment review](carrier-ldo-manufacturing-review/README.md) preserves the separate27-part power proposal and its repaired standalone budget dependency. Its15-land pin/orientation audit, two schema checks and actual fragment CAM pass with all83 copper lands unchanged. RPW/LT3041/DBV aperture transfer and candidate passive paste remain subject to stencil/process qualification; the power fragment is not adopted into a common native board.
 
 The [GPIO lifecycle source review](video-oe-review/README.md) checks the optional Linux request only. The [completed124-check diagnostic rebuild](adv7513-oe-bsp/README.md) now preserves the matching compiled kernel/U-Boot image, with video-enable opt-in absent and hardware qualification still open. The [TFP410-EP review](tfp410-ep-review/README.md) is a conditional DVI-video-only alternative, with no native/BSP pivot. Its published thresholds support further common-rail analysis, not a power-off or timing qualification.
