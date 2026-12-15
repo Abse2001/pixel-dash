@@ -1,0 +1,150 @@
+{
+  "exactMpn": "TPS62913RPUR",
+  "primaryUrl": "https://www.ti.com/lit/ds/symlink/tps62913.pdf",
+  "primaryPdfSha256": "6b27cbc00d3de5f5b838cbab15a37c5b136b835e43fdaf98bac290015b862bc5",
+  "primaryRevision": "SLVSFP4B March2021",
+  "drawing": "RPU0010A4224937/A04/2019",
+  "primaryPagesVisuallyReviewed": [
+    3,
+    6,
+    35,
+    38,
+    39,
+    40
+  ],
+  "topView": "Figure5-1 p3 pin1 right-below package center; 7..10 bottom left-to-right",
+  "exampleLandStencilToCanonicalTopRotationDegrees": 180,
+  "packageMaxBodyMm": [
+    2.1,
+    2.1
+  ],
+  "packageMaxHeightMm": 1.0,
+  "pins": {
+    "1": "EN_SYNC",
+    "2": "SW",
+    "3": "VO",
+    "4": "PGND",
+    "5": "PG",
+    "6": "VIN",
+    "7": "PSNS",
+    "8": "NR_SS",
+    "9": "FB",
+    "10": "S_CONF"
+  },
+  "canonicalTopLands": {
+    "1": {
+      "centerMm": [
+        0.875,
+        -0.25
+      ],
+      "widthMm": 0.65,
+      "heightMm": 0.2
+    },
+    "2": {
+      "centerMm": [
+        0.7,
+        0.25
+      ],
+      "widthMm": 1.0,
+      "heightMm": 0.2
+    },
+    "3": {
+      "centerMm": [
+        0.875,
+        0.75
+      ],
+      "widthMm": 0.65,
+      "heightMm": 0.2
+    },
+    "4": {
+      "centerMm": [
+        -0.7,
+        0.75
+      ],
+      "widthMm": 1.0,
+      "heightMm": 0.2
+    },
+    "5": {
+      "centerMm": [
+        -0.875,
+        0.25
+      ],
+      "widthMm": 0.65,
+      "heightMm": 0.2
+    },
+    "6": {
+      "centerMm": [
+        -0.7,
+        -0.25
+      ],
+      "widthMm": 1.0,
+      "heightMm": 0.2
+    },
+    "7": {
+      "centerMm": [
+        -0.75,
+        -0.925
+      ],
+      "widthMm": 0.25,
+      "heightMm": 0.55
+    },
+    "8": {
+      "centerMm": [
+        -0.25,
+        -0.925
+      ],
+      "widthMm": 0.25,
+      "heightMm": 0.55
+    },
+    "9": {
+      "centerMm": [
+        0.25,
+        -0.925
+      ],
+      "widthMm": 0.25,
+      "heightMm": 0.55
+    },
+    "10": {
+      "centerMm": [
+        0.75,
+        -0.925
+      ],
+      "widthMm": 0.25,
+      "heightMm": 0.55
+    }
+  },
+  "cornerRadiusMm": 0.05,
+  "maskMarginMm": 0.025,
+  "maskChoice": "NSMD +0.025 per edge inside p39 example0.05MAX; factory process not approved",
+  "pasteExampleThicknessMm": 0.1,
+  "pasteChoice": "p40 same nominal rounded apertures; no customwire rectangle/paste or extra EP",
+  "pasteChordMaximumInwardErrorMm": 6.022718974137975e-05,
+  "independentExposedPadOrPin11": false,
+  "components": [
+    {
+      "name": "U_RPU_TOP",
+      "side": "top",
+      "centerMm": [
+        -4.0,
+        0.0
+      ],
+      "mirrorXBeforeRotation": false,
+      "rotation": 0
+    },
+    {
+      "name": "U_RPU_BOTTOM",
+      "side": "bottom",
+      "centerMm": [
+        4.0,
+        0.0
+      ],
+      "mirrorXBeforeRotation": true,
+      "rotation": 0
+    }
+  ],
+  "couponSha256": "2bb9308a951bde7332ece0fa248e6805fd828ed423d12cc09172549a43bf3818",
+  "sourcePinNetAssignmentsNotCircuitOrNativeAdopted": true,
+  "fullBoardCamPassed": false,
+  "factoryAssemblyQualified": false,
+  "manufacturingApproval": false
+}

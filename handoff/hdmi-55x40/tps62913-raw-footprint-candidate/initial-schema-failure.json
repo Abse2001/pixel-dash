@@ -1,0 +1,46 @@
+{
+  "kind": "INITIAL_SCHEMA_FAILURE_COMPACT_RECEIPT",
+  "inputSha256": "14e65048aec50e87c2338ffe2695ad205f0af5003f1bbea3cb3717654a1f3ad7",
+  "reports": [
+    {
+      "schemaModuleSha256": "546bb1db00b059ad9245990414e6403c47a0f9d9f9aa88ec30e5dc0094a48716",
+      "checked": 148,
+      "failedIds": [
+        "source_net_raw62913_GPIO_IO",
+        "source_net_raw62913_RAW_62913_SW",
+        "source_net_raw62913_CM4_3V3",
+        "source_net_raw62913_GND",
+        "source_net_raw62913_VIN_5V",
+        "source_net_raw62913_RAW_62913_NR",
+        "source_net_raw62913_RAW_62913_FB"
+      ],
+      "directSourceNetParserIssue": {
+        "path": [
+          "member_source_group_ids"
+        ],
+        "message": "Required"
+      }
+    },
+    {
+      "schemaModuleSha256": "4319678c899a0165ebdf9b374310426c7c13b590f3977c68a5b76e125522b1b1",
+      "checked": 148,
+      "failedIds": [
+        "source_net_raw62913_GPIO_IO",
+        "source_net_raw62913_RAW_62913_SW",
+        "source_net_raw62913_CM4_3V3",
+        "source_net_raw62913_GND",
+        "source_net_raw62913_VIN_5V",
+        "source_net_raw62913_RAW_62913_NR",
+        "source_net_raw62913_RAW_62913_FB"
+      ],
+      "directSourceNetParserIssue": {
+        "path": [
+          "member_source_group_ids"
+        ],
+        "message": "Required"
+      }
+    }
+  ],
+  "fix": "producer now sets source_component source_group_id and source_net member_source_group_ids to existing intended source_group_0; no native write",
+  "manufacturingApproval": false
+}
