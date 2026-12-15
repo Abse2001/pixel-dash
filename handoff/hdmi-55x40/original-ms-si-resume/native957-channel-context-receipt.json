@@ -1,0 +1,238 @@
+{
+  "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "generatorSha256": "ccb0ec22ae31b47464fc308add972c6c72b6873919d485a6b21b92f0a9038275",
+  "padGeometryHelperSha256": "ab0420bd220a04041d5684c25c743d108a51a6606f5f919f66fe449e71c5257c",
+  "scope": "Geometry-only preparation; no original metal writes or EM simulation",
+  "lanes": {
+    "TX0": {
+      "geometryPayloadSha256": "9a27362945d8278dc24b2cd15b50f57157059e44ee0c701d785806934e7b43c8",
+      "compressedSha256": "a4a72cd6b9aa89b4ab202cbcf192b505f296fb224dc1e808e045fa26bd549c34",
+      "compressedBytes": 7184410,
+      "roiMm": [
+        -23.599999999999994,
+        -21.535,
+        -6.574999999999996,
+        -11.379999999999999
+      ],
+      "layerPrimitiveCount": 5292,
+      "viaCount": 94,
+      "terminals": [
+        {
+          "net": "HDMI0_TX0_P",
+          "ref": "J2",
+          "name": "pin82",
+          "xyMm": [
+            -8.7,
+            -18.315
+          ],
+          "layer": "bottom"
+        },
+        {
+          "net": "HDMI0_TX0_N",
+          "ref": "J2",
+          "name": "pin84",
+          "xyMm": [
+            -9.100000000000001,
+            -18.315
+          ],
+          "layer": "bottom"
+        },
+        {
+          "net": "HDMI0_TX0_P",
+          "ref": "U_HDMI",
+          "name": "HDMITX0P",
+          "xyMm": [
+            -21.024971999999998,
+            -14.049936
+          ],
+          "layer": "top"
+        },
+        {
+          "net": "HDMI0_TX0_N",
+          "ref": "U_HDMI",
+          "name": "HDMITX0N",
+          "xyMm": [
+            -21.024971999999998,
+            -13.550064
+          ],
+          "layer": "top"
+        }
+      ],
+      "uniformFineGridEstimateCells": 49890060,
+      "notes": "Uniform estimate only; needs mesh calibration, nonuniform refinement, material corners, solver-memory admission and crop controls before launch."
+    },
+    "TX1": {
+      "geometryPayloadSha256": "7234e3bbc76070b79287a65aa568105e02156f451054f3d65ecef7d1267d478a",
+      "compressedSha256": "ba26fe69c5a0f069eb998c1a5a029b897fb04e8ef3370e2f9bb5e42e39f21ab9",
+      "compressedBytes": 7132301,
+      "roiMm": [
+        -23.400002999999998,
+        -21.168334918799324,
+        -5.375,
+        -12.425062
+      ],
+      "layerPrimitiveCount": 5225,
+      "viaCount": 94,
+      "terminals": [
+        {
+          "net": "HDMI0_TX1_P",
+          "ref": "J2",
+          "name": "pin76",
+          "xyMm": [
+            -7.5,
+            -18.315
+          ],
+          "layer": "bottom"
+        },
+        {
+          "net": "HDMI0_TX1_N",
+          "ref": "J2",
+          "name": "pin78",
+          "xyMm": [
+            -7.9,
+            -18.315
+          ],
+          "layer": "bottom"
+        },
+        {
+          "net": "HDMI0_TX1_P",
+          "ref": "U_HDMI",
+          "name": "HDMITX1P",
+          "xyMm": [
+            -21.024971999999998,
+            -15.049934
+          ],
+          "layer": "top"
+        },
+        {
+          "net": "HDMI0_TX1_N",
+          "ref": "U_HDMI",
+          "name": "HDMITX1N",
+          "xyMm": [
+            -21.024971999999998,
+            -14.550062
+          ],
+          "layer": "top"
+        }
+      ],
+      "uniformFineGridEstimateCells": 45486000,
+      "notes": "Uniform estimate only; needs mesh calibration, nonuniform refinement, material corners, solver-memory admission and crop controls before launch."
+    },
+    "TX2": {
+      "geometryPayloadSha256": "8c644bc0f720764d8648b17ba868ad56a08218472810185f39c0b0d7a7466fc3",
+      "compressedSha256": "370ef286a765fb29c5d409ee729b107d511f029be3cdd57278ff9126920f438a",
+      "compressedBytes": 5919158,
+      "roiMm": [
+        -23.400002999999998,
+        -21.639999999999997,
+        -4.174999999999997,
+        -13.924900000000001
+      ],
+      "layerPrimitiveCount": 4281,
+      "viaCount": 81,
+      "terminals": [
+        {
+          "net": "HDMI0_TX2_P",
+          "ref": "J2",
+          "name": "pin70",
+          "xyMm": [
+            -6.300000000000001,
+            -18.315
+          ],
+          "layer": "bottom"
+        },
+        {
+          "net": "HDMI0_TX2_N",
+          "ref": "J2",
+          "name": "pin72",
+          "xyMm": [
+            -6.699999999999999,
+            -18.315
+          ],
+          "layer": "bottom"
+        },
+        {
+          "net": "HDMI0_TX2_P",
+          "ref": "U_HDMI",
+          "name": "HDMITX2P",
+          "xyMm": [
+            -21.024971999999998,
+            -16.550058
+          ],
+          "layer": "top"
+        },
+        {
+          "net": "HDMI0_TX2_N",
+          "ref": "U_HDMI",
+          "name": "HDMITX2N",
+          "xyMm": [
+            -21.024971999999998,
+            -16.049932
+          ],
+          "layer": "top"
+        }
+      ],
+      "uniformFineGridEstimateCells": 42827400,
+      "notes": "Uniform estimate only; needs mesh calibration, nonuniform refinement, material corners, solver-memory admission and crop controls before launch."
+    },
+    "CLK": {
+      "geometryPayloadSha256": "0034aa83b54de7fc174bb316db3b8f70a976769dd54531df17c223e163acbce8",
+      "compressedSha256": "2875ea9dc6e4a5e9c9dddddb9d4861ebf69d48c523ad58d88cf851ea4fb66857",
+      "compressedBytes": 7435257,
+      "roiMm": [
+        -23.599999999999994,
+        -20.935,
+        -7.774999999999999,
+        -9.924900000000001
+      ],
+      "layerPrimitiveCount": 5562,
+      "viaCount": 97,
+      "terminals": [
+        {
+          "net": "HDMI0_CLK_P",
+          "ref": "J2",
+          "name": "pin88",
+          "xyMm": [
+            -9.899999999999999,
+            -18.315
+          ],
+          "layer": "bottom"
+        },
+        {
+          "net": "HDMI0_CLK_N",
+          "ref": "J2",
+          "name": "pin90",
+          "xyMm": [
+            -10.3,
+            -18.315
+          ],
+          "layer": "bottom"
+        },
+        {
+          "net": "HDMI0_CLK_P",
+          "ref": "U_HDMI",
+          "name": "HDMITXCP",
+          "xyMm": [
+            -21.024971999999998,
+            -12.550066000000001
+          ],
+          "layer": "top"
+        },
+        {
+          "net": "HDMI0_CLK_N",
+          "ref": "U_HDMI",
+          "name": "HDMITXCN",
+          "xyMm": [
+            -21.024971999999998,
+            -12.04994
+          ],
+          "layer": "top"
+        }
+      ],
+      "uniformFineGridEstimateCells": 50247540,
+      "notes": "Uniform estimate only; needs mesh calibration, nonuniform refinement, material corners, solver-memory admission and crop controls before launch."
+    }
+  },
+  "deckGenerated": false,
+  "boardQualified": false
+}

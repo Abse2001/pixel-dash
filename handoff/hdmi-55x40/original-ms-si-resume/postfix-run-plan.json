@@ -1,0 +1,48 @@
+{
+  "scope": "Baseline957 preliminary inputs only; MUST regenerate on final postfix before DUT solve. No sim result.",
+  "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "localGeometryDirectory": "/workspace/hdmi-ms-channels957-v2",
+  "nativeSourceRequired": "exact post-fix raw/gzip native and expected hash from coordinator",
+  "sourceMode": "new explicitly identified passive balanced differential channel; historical954455 bytes not reproduced",
+  "calibration": [
+    "Regenerate known load standards with SAME realized source/receive modal probes/mesh conventions as DUT",
+    "Independent fourth load and second length; signed Yee current and de-embedding verification",
+    "Differential and common-mode return paths; receiver AC network and finite board edge",
+    "Calibrate fullpath ports before labelling waveform ratio S parameters"
+  ],
+  "corners": {
+    "documentedNominalStack": "JLC06101H-3313:1.0324mm physical thickness, outerCu.035/innerCu.0152, dielectric .0994/.25/.2028/.25/.0994; native metadata thickness1.0mm remains preserved",
+    "nominalEr": [
+      4.1,
+      4.23,
+      4.4,
+      4.23,
+      4.1
+    ],
+    "tanDelta": "requires supported frequency/temperature bounds; not invented",
+    "plating": "native land/hole dimensions recovered, barrel wall thickness not inferred from landOD",
+    "receiverLoad": "100\u03a9 differential engineering reference is not actual common-mode/package/sink model; use explicit supported load corners",
+    "MS7210Output": "ideal stimulus can characterize passive channel; actual output drive/jitter/load model or guaranteed bounds required for functional margins"
+  },
+  "execution": {
+    "oneThread": true,
+    "minimumFreeDiskBytes": 2147483648,
+    "portOutputsOnly": true,
+    "nativeCheckpointResumeAvailable": false,
+    "continuation": "New cap reruns start from zero; verify identical prefix. No fake solver state resume.",
+    "stopCriterion": "Accepted pilot\u221244.76dB energy residual retained. Physical receiver settling and calibrated window/mesh stability are independently required.",
+    "currentTinyRunnerWallLimitSeconds": 55,
+    "fullDutRunner": "requires explicit admitted wall/RAM/mesh budget, disk/output guards and source/operator/readback; not dispatched"
+  },
+  "capacity": {
+    "observedCgroupMemoryLimitBytes": 17179869184,
+    "uniform025mmXy180ZCellEstimates": {
+      "TX0": 49890060,
+      "TX1": 45486000,
+      "TX2": 42827400,
+      "CLK": 50247540
+    },
+    "note": "43\u201350M cells per uniform reference estimate: avoid blind launch; nonuniform mesh/actualdt/RSS/throughput admission required. Port-only lowers disk, not field-memory/CPU cost."
+  },
+  "finalSimulationQualified": false
+}
