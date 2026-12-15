@@ -1,0 +1,64 @@
+{
+  "scope": "Review existing PG3 against the actual unadopted LT3041 contract, not another supply revision.",
+  "scriptSha256": "cf4e62f1b48849e24d11a47eb221652f81e30f95e1d918d62769225d093bd289",
+  "lt3041ContractSha256": "18630a4f3c321c8c6d0c018436756416fc9e74bde03061e236c386efcb3a45de",
+  "lt3041ContractCandidate": "LT3041_CARRIER_AUX300_INCOMPLETE",
+  "primaryUrl": "https://www.ti.com/lit/ds/symlink/tps3808.pdf",
+  "primaryPdfSha256": "b25476cfb25be6ec75733b5a468123cc01a57996e4d75981cef11523876b0c83",
+  "primaryRevision": "SBVS050N Aug2026",
+  "primaryPagesVisuallyReviewed": [
+    6,
+    7
+  ],
+  "fittedSupervisor": "TPS3808G33DBVR",
+  "fallNominalV": 3.07,
+  "fullTempThresholdTolerance": 0.015,
+  "fixedHysteresisMaximumFraction": 0.025,
+  "fallThresholdMaximumV": 3.1160499999999995,
+  "conservativeRiseThresholdMaximumV": 3.193951249999999,
+  "lt3041SourceLowV": 3.2843241384115,
+  "conditionalLoadedExternalLowV": 3.2351641384114997,
+  "conditionalLimitedSenseLowV": 3.2531641384114995,
+  "conservativeExternalReleaseMarginV": 0.041212888411500614,
+  "conditionalSenseReleaseMarginV": 0.05921288841150041,
+  "conditionalDcReleaseCheckPassed": true,
+  "actualCommonNativeHasAdoptedLt3041": false,
+  "currentV35FunctionalPass": false,
+  "resetElectrical": {
+    "vddMinimumRecommendedV": 1.7,
+    "lowFixtureVddRangeV": [
+      1.3,
+      1.8
+    ],
+    "lowFixtureCurrentA": 0.0004,
+    "lowFixtureVolMaxV": 0.3,
+    "runPullupOhm": 10000,
+    "runPullupTolerance": 0.01,
+    "pullupVoltageEngineeringMaximumV": 3.465,
+    "maximumPullupCurrentAtVol0A": 0.00035,
+    "remainingSinkFixtureA_BEFOREinternalAndExternalLeakage": 5.000000000000002e-05,
+    "fixtureQualifiedLoadBudget": false
+  },
+  "timing": {
+    "ctState": "OPEN; C_CM4_PG3 is VDD bypass, not CT capacitor",
+    "openCtDelayMs": [
+      12,
+      20,
+      28
+    ],
+    "delayTableFixture": "1.7..6.5V,RLRESET100k,CLRESET50pF,TJ-40..125unlessnoted",
+    "actual10kAndExternalLoadingTimingQualified": false,
+    "removedPg1": "OldintermediateOPEN_CT12..28ms plusunusedbuckstartup, not a requiredcarrier1.8delay onnewprofile",
+    "senseFallingPropagationUs": 20,
+    "senseFallingPropagationClassification": "TYPICAL ONLY; not guaranteed maximum"
+  },
+  "remaining": [
+    "LT3041mustactuallyreplaceoldsourceandallrelatedsource/budgetcontracts beforethisDCmarginapplies",
+    "Leakage/SET/capacitance/transient/thermalconditionsfromLT3041contractremainconditional",
+    "Internal/externalRUN_PGleakageandwiredODsum mustfit.4mAfixture; external50uAbudgetcannotbeassumedbeforeinternaldeductions",
+    "Capturestartup,brownout,shutdown,warmreset withactual10k/outputload/probes; delayfixtureandtypical20usfallingpropagationdonotguaranteeactualwaveform",
+    "Headerisolationphysicalandbackfeedtestsremainopen"
+  ],
+  "retirementFunctionalReview": "Supports removal ofunusedPG1stage onlyundercontrolledPRIMARYLT3041profile; no presenthardwarepass",
+  "manufacturingHold": true
+}
