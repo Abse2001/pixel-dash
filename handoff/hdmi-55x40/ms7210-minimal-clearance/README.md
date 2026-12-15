@@ -31,6 +31,8 @@ Recorded checks on this provisional revision:
 | Scoped drill policy | Zero findings; original 1,027 through vias; foreign traces and inner copper ≥0.20 mm |
 | Whole-board body spacing before Cu repair | 265 known fitted bodies; zero unknowns/findings; Cu repair does not change their geometry |
 | Portable Cu repair replay | Reproduces the exact retained native bytes |
+| Actual private local CLI build | Exit 0; all 13,255 staged records retained exactly; only 135 inherited courtyard diagnostics omitted from CLI input |
+| Retained-original comparison | All eight differential-conductor Cu projections, DDR Cu, chip/connector physical records, logical ports/traces/nets and all drills/vias retained |
 
 The body result retains the controlled TCA9517DR occupied-envelope incoming
 inspection condition; it is not a universal manufacturer resin/flash guarantee.

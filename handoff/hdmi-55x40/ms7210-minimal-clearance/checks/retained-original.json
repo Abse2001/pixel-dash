@@ -1,0 +1,99 @@
+{
+  "scope": "Compare exact original/current native records; no inferred signal qualification.",
+  "originalNativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "candidateNativeSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+  "producerSha256": "1e6affc3b8841addf2a2ce8026185c092a1084b994d46d3044b8a326592bfb6f",
+  "checks": [
+    {
+      "check": "Complete logical source ports/traces/nets",
+      "passed": true,
+      "records": 2436,
+      "beforeProjectionSha256": "d444193d810c2da241c708a28ab9640b74678a632e2bc5420ce858c1b3ee728d",
+      "afterProjectionSha256": "d444193d810c2da241c708a28ab9640b74678a632e2bc5420ce858c1b3ee728d"
+    },
+    {
+      "check": "Board and all actual drill/via records",
+      "passed": true,
+      "records": 1032,
+      "beforeProjectionSha256": "c602272d877a80217e10fb656d3e7ac0daefeac0c3a4c83e7b620508c0a996fe",
+      "afterProjectionSha256": "c602272d877a80217e10fb656d3e7ac0daefeac0c3a4c83e7b620508c0a996fe"
+    },
+    {
+      "check": "Processor, DDR, HDMI transmitter and connector physical records",
+      "passed": true,
+      "records": 2105,
+      "beforeProjectionSha256": "4ce76d2065fa9bad2772232420d519eeaa4e4386b9cadb95608d0d77a257afe2",
+      "afterProjectionSha256": "4ce76d2065fa9bad2772232420d519eeaa4e4386b9cadb95608d0d77a257afe2"
+    },
+    {
+      "check": "All explicit DDR/VREF/VDDS_DDR trace/via/pour copper records",
+      "passed": true,
+      "records": 309,
+      "beforeProjectionSha256": "c5926ee8b022f9ac02f9dba3b0eea0dc747b80845eac9fd040eec32a9026ecd1",
+      "afterProjectionSha256": "c5926ee8b022f9ac02f9dba3b0eea0dc747b80845eac9fd040eec32a9026ecd1"
+    },
+    {
+      "check": "All eight explicit HDMI differential conductor copper records",
+      "passed": true,
+      "records": 57,
+      "beforeProjectionSha256": "35e2b027fe67f9962e762983c69f0314908d4e5a017755c1aa8f0658c643f24e",
+      "afterProjectionSha256": "35e2b027fe67f9962e762983c69f0314908d4e5a017755c1aa8f0658c643f24e"
+    }
+  ],
+  "hdmiDifferentialNetNames": [
+    "HDMI0_CLK_N",
+    "HDMI0_CLK_P",
+    "HDMI0_TX0_N",
+    "HDMI0_TX0_P",
+    "HDMI0_TX1_N",
+    "HDMI0_TX1_P",
+    "HDMI0_TX2_N",
+    "HDMI0_TX2_P"
+  ],
+  "changedPassiveOwners": [
+    "C_CM4_1V8_IN",
+    "C_CM4_1V8_OUT",
+    "C_CM4_3V3_IN",
+    "C_CPU_COLD",
+    "C_HDMI_1V2_IN",
+    "C_HDMI_3V3_IN",
+    "C_HDMI_3V3_OUT",
+    "C_PMIC_OUT3",
+    "R_CM4_1V8_FB1",
+    "R_GLOBAL_EN",
+    "R_HDMI_SCL_PU",
+    "R_PU_RUN_PG"
+  ],
+  "changedSourceIds": [
+    "source_component_166",
+    "source_component_168"
+  ],
+  "changedPourIds": [
+    "m_pour_2950",
+    "m_pour_2979",
+    "m_pour_3034",
+    "m_pour_3228",
+    "m_pour_3243"
+  ],
+  "removedTraceIds": [
+    "source_net_57_17",
+    "source_net_57_18",
+    "source_net_57_19",
+    "source_net_57_20",
+    "source_net_57_21"
+  ],
+  "addedTraceIds": [
+    "ms_release_runpg_cm4_3v3_local",
+    "ms_release_tie_pcb_smtpad_1210",
+    "ms_release_tie_pcb_smtpad_1211",
+    "ms_release_tie_pcb_smtpad_1242",
+    "ms_release_tie_pcb_smtpad_1280",
+    "ms_release_tie_pcb_smtpad_1281",
+    "ms_release_tie_pcb_smtpad_1282",
+    "ms_release_tie_pcb_smtpad_779"
+  ],
+  "allAssertionsPassed": true,
+  "legacyRenderedFreezePassed": false,
+  "physicalSignalQualificationPassed": false,
+  "manufacturingApproval": false
+}
