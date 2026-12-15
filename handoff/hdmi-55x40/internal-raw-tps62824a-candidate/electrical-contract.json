@@ -1,0 +1,143 @@
+{
+  "name": "INTERNAL_RAW_TPS62824A_3V310",
+  "fragmentSha256": "beac4ac5731f5b4f337634bb371bab5f18356ca7a679436c92f55666b5b2fd42",
+  "scriptSha256": "77151e71b3cd1ce9719638416f5980a1c036b829d288c9f5cc4c01f51243b91d",
+  "loadScenarioSha256": "b7dad431734d60e379333dd131eea909d093168031b86bef0c56e0420041a621",
+  "primary": {
+    "tiPdfSha256": "8a309f2a40486a380242d3f178eb4bda3ef4dca3deca647fa82f763d14866f63",
+    "tdkPdfSha256": "a3db8c72774e66d2f5cfd9ed97006471e9fe83e6d46f9dc9b46b2f65d512d953",
+    "ffSamsungPdfSha256": "fb290da6117f2c20e88778b0c294f80e59ce395cce908c353a79a2c1d7a2552f"
+  },
+  "mpn": "TPS62824ADMQR",
+  "continuousOutputRatingA": 1,
+  "notTwoAmpPart": true,
+  "forcedPwm": true,
+  "fullTempFeedbackV": [
+    0.594,
+    0.606
+  ],
+  "junctionRangeC": [
+    -40,
+    125
+  ],
+  "inputOperatingRangeV": [
+    2.4,
+    5.5
+  ],
+  "feedbackLeakMaxA": 5e-08,
+  "upperOhm": 54200.0,
+  "lowerOhm": 12000.0,
+  "nominalV": 3.31,
+  "resistorDeviation": [
+    0.004500369003690038,
+    0.004501666666666667
+  ],
+  "endurance8000hBasisNotArbitraryLifetime": true,
+  "dcLowV": 3.250134477541275,
+  "dcHighV": 3.3705730880992664,
+  "requiredDynamicExcursionV": 0.075,
+  "dynamicBoundIsRequiredMeasurementNotVendorGuarantee": true,
+  "totalRequiredRangeV": [
+    3.175134477541275,
+    3.4455730880992665
+  ],
+  "interfaceRequiredV": [
+    3.135,
+    3.465
+  ],
+  "rawPgRisingMaximumV": 3.119,
+  "minimumConditionalPgMarginV": 0.05613447754127465,
+  "steadyAllowanceA": 0.3382414328053386,
+  "startupAllowanceA": 0.4141988796138492,
+  "additional10mASensitivityPeakA": 0.4241988796138492,
+  "capacitance": {
+    "inputNominalMicroF": 22,
+    "outputNominalMicroF": 22,
+    "minimumEffectiveInputMicroF": 3,
+    "minimumEffectiveOutputMicroF": 10,
+    "matrixRecommendedNominalInductorMicroH": 0.47,
+    "matrixRecommendedNominalOutputMicroF": 22,
+    "anticipatedEffectiveInductanceMicroH": [
+      0.329,
+      0.564
+    ],
+    "anticipatedMatrixCapacitanceMicroF": [
+      14.3,
+      26.4
+    ],
+    "below14u3CeffRequiresExplicitStabilityQualification": true,
+    "guaranteedHotBiasedCeff": false
+  },
+  "feedforward": {
+    "capacitanceFarad": 1e-09,
+    "bottomResistanceOhm": 12000.0,
+    "formula": "Cff=12us/Rbottom",
+    "nominalTimeConstantSeconds": 1.2e-05
+  },
+  "switchingRows": [
+    {
+      "frequencyHz": 2200000.0,
+      "frequencyIsSensitivityNotGuaranteedMinimum": true,
+      "ripplePeakToPeakA": 1.8542944248802296,
+      "peakInductorA": 1.351346092053964,
+      "minimumHighSideCurrentLimitA": 1.7,
+      "belowMinimumCurrentLimit": true,
+      "inductorRecommendedSaturationA": 1.7567499196701533,
+      "idealCapRippleV": 0.010535763777728576
+    },
+    {
+      "frequencyHz": 1800000.0,
+      "frequencyIsSensitivityNotGuaranteedMinimum": true,
+      "ripplePeakToPeakA": 2.2663598526313917,
+      "peakInductorA": 1.557378805929545,
+      "minimumHighSideCurrentLimitA": 1.7,
+      "belowMinimumCurrentLimit": true,
+      "inductorRecommendedSaturationA": 2.0245924477084087,
+      "idealCapRippleV": 0.015738610087718
+    },
+    {
+      "frequencyHz": 1500000.0,
+      "frequencyIsSensitivityNotGuaranteedMinimum": true,
+      "ripplePeakToPeakA": 2.71963182315767,
+      "peakInductorA": 1.7840147911926842,
+      "minimumHighSideCurrentLimitA": 1.7,
+      "belowMinimumCurrentLimit": false,
+      "inductorRecommendedSaturationA": 2.3192192285504896,
+      "idealCapRippleV": 0.022663598526313916
+    },
+    {
+      "frequencyHz": 1000000.0,
+      "frequencyIsSensitivityNotGuaranteedMinimum": true,
+      "ripplePeakToPeakA": 4.079447734736505,
+      "peakInductorA": 2.4639227469821017,
+      "minimumHighSideCurrentLimitA": 1.7,
+      "belowMinimumCurrentLimit": false,
+      "inductorRecommendedSaturationA": 3.2030995710767325,
+      "idealCapRippleV": 0.050993096684206304
+    }
+  ],
+  "requiredFrequencyForCurrentLimitAtGivenStressHz": 1598778.8651187913,
+  "frequencyGuaranteedMinimumAvailable": false,
+  "fpwmQuiescent8mATypicalOnly": true,
+  "efficiency85PercentIsAcceptanceRequirementNotGuarantee": true,
+  "thermalActualPathQualified": false,
+  "requiredOverallEfficiencyMinimum": 0.85,
+  "thermalAtPeakWithRequiredEfficiency": {
+    "maximumLossW": 0.25793086651753055,
+    "jedecThetaCperW": 129.5,
+    "evmThetaCperW": 71.4,
+    "notActualMountedPath": true,
+    "ambient85IsPreservedStressNotUserRequirement": true
+  },
+  "activeDischarge75mAMinOnlyAtSwPoint0p4V": true,
+  "autonomousReverseCurrentProtectionNotEstablished": true,
+  "enableRailRampAndCollapseCaptureRequired": true,
+  "negativeControls": {
+    "nonAAtLightLoadCannotUsePwmOnlyCorner": true,
+    "oneMicroHenryNotMarkedSupportedInTable8_3": true,
+    "oneMHzSensitivityExceedsMinimumCurrentLimit": true,
+    "oldCarrierCoupledVoltageProofNotReused": true
+  },
+  "physicalPass": false,
+  "manufacturingApproval": false
+}
