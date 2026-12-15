@@ -1,0 +1,11 @@
+# Separate A0 opportunity for retained bulk-cap sideflip
+
+Propose `C_ADV_STAR_A0` at **BOTTOM (13.4, −11.25)**, with its existing exact MPN, rotation, source functions and two pad offsets preserved. The authoritative 56-part `quiet-pg.fragment.json` SHAf077161f… remains unchanged. This one-part fragment is a projection input, not an adopted replacement for that packet.
+
+At x13.5, A0's right STAR pad would have only approximately 0.10 mm gap to the retained bulk capacitor's VDD_1V8 left pad after its proposed TOP→BOTTOM +relative180 sideflip. Moving A0 to x13.4 gives **0.1999768 mm** copper gap and **0.65 mm** body gap. The bulk's exact retained pad917/916 and port908/909 coordinates supplied by the native writer are preserved in the reserve check. Its MPN remains CL10A106KP8NNNC; the exact primary body maximum is 1.70×0.90 mm, height0.90 mm. No bulk source, geometry or layer is edited here.
+
+The future carrier input capacitor at BOTTOM(12.5,−9.5) and the proposed bulk3V3 at BOTTOM(14,−12.8) retain 0.85/0.65 mm different-net pad gaps to A0. The bulk3V3 reserve uses the older conservative 1.8×1.0 mm body, exceeding its reviewed exact1.7×0.9 mm dimensions. These future parts are not assumed already adopted.
+
+Read-only native projection binds v47 SHA159e3e53524a98406107c306c79804f008a31b5db4138a5ced94250ebb0528d7, frozen r3 catalogue SHA24ef27ed…, and selected body facts SHA0135ca2d…. It reports **zero copper, drill, projected DDR/VREF/VDDS_DDR, known-body and edge findings** for this single-cap opportunity. The frozen retained-body catalogue is incomplete, so its overall gate remains false. This result does not qualify all other quiet-PG parts, future routing/pours, electrical PDN, mask/paste, or underside fit. The native writer must separately authorize and check the bulk sideflip, its attached copper and full candidate. Manufacturing HOLD remains.
+
+`build-opportunity.py` reproduces the single-part bytes from the hash-pinned unchanged packet. Use the sibling `adv-pg-candidate/audit-pg-projection.py` with the named v47 native, explicit catalogue/facts hashes and the local empty `retire-names.json`; all native traces, barrels and drills remain present. `check-future-reserves.py` independently calculates the three named future reservations and rejects insufficient clearance.
