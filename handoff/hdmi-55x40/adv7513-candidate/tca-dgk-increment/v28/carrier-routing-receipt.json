@@ -1,0 +1,95 @@
+{
+  "inputSha256": "cf02c16b707484239217118eb92909412bf3200a25b22172ade1e069a4bbd5a6",
+  "candidateSha256": "d32834b7fd40475a504e53b5cbd09b1bdd25d44b3bba67399b7b2177ebc89d5f",
+  "component": "U_CARRIER_I2C",
+  "movedComponent": null,
+  "newCenterMm": [
+    19.0,
+    -16.5
+  ],
+  "side": "bottom",
+  "manufacturerBodyMaxMm": [
+    3.1,
+    3.1
+  ],
+  "changedPhysicalRecords": [],
+  "routes": [
+    {
+      "pin": "1",
+      "net": "GPIO_IO",
+      "lengthMm": 4.49567168132871,
+      "vertices": 6,
+      "expandedNodes": 675,
+      "foreignGuardPassed": true
+    },
+    {
+      "pin": "8",
+      "net": "CARRIER_3V3_LIMITED",
+      "lengthMm": 10.362576437160394,
+      "vertices": 12,
+      "expandedNodes": 11969,
+      "foreignGuardPassed": true
+    }
+  ],
+  "unrouted": [],
+  "carvedGroundPours": [
+    "m_pour_3115"
+  ],
+  "approvedDdrLedgerPassed": true,
+  "addedDrills": 0,
+  "singleSurfaceLayerOnly": true,
+  "requestedPins": [
+    "1",
+    "8"
+  ],
+  "goalReferenceNativeSha256": "3c7a1e27915f8de8891da74e3b1491ff0861decf653d9a263b6d44ecff2fd00b",
+  "explicitGoalAnchors": {
+    "1": {
+      "x": 20.00000000000067,
+      "y": -11.499999999999883,
+      "net": "GPIO_IO",
+      "sourceTrace": "pcb_trace_adv_carrier_i2c_1",
+      "sourceTraceSha256": "fcc9cd6c540e0eb3c85a1972453a2d4581ce9d6385070c684f902554374ca41c"
+    },
+    "8": {
+      "x": 21.40000000000069,
+      "y": -7.09999999999982,
+      "net": "CARRIER_3V3_LIMITED",
+      "sourceTrace": "pcb_trace_adv_carrier_i2c_8",
+      "sourceTraceSha256": "156e406beec481d0e6917a1d6abfdd5ae65ca50b0591c841b9658523db9bd049"
+    }
+  },
+  "goalExcludedReferences": [
+    "C_I2C_A",
+    "C_I2C_B"
+  ],
+  "goalExcludedMetalIds": [
+    "pcb_smtpad_1058",
+    "pcb_smtpad_1059",
+    "pcb_smtpad_1060",
+    "pcb_smtpad_1061",
+    "pcb_trace_adv_local_C_I2C_A_1",
+    "pcb_trace_adv_local_C_I2C_A_2",
+    "pcb_trace_adv_local_C_I2C_B_1",
+    "pcb_trace_adv_local_C_I2C_B_2"
+  ],
+  "retiredPriorRoutes": [
+    {
+      "id": "pcb_trace_adv_carrier_i2c_1",
+      "net": "GPIO_IO",
+      "sha256": "36653a24329eeeffc9889cd8cd7de585e316578365c6e8f851e9baff415fcb73"
+    },
+    {
+      "id": "pcb_trace_adv_carrier_i2c_8",
+      "net": "CARRIER_3V3_LIMITED",
+      "sha256": "246dc8de6909b3e24f8552cd2cfbb31fe2ebfc4ce0d4486aa808042e90a78097"
+    }
+  ],
+  "existingPlacement": true,
+  "refillAllSurfacePours": true,
+  "gridMm": 0.1,
+  "maxExpandedNodesPerPin": 250000,
+  "elapsedSeconds": 40.23951623999892,
+  "promoted": false,
+  "manufacturingHold": true
+}

@@ -1,0 +1,86 @@
+{
+  "nativeSha256": "734c4aa3f21031611d355817072e93c581fa23136a2d31c2a01cc57daba302d0",
+  "checkerSha256": "538c767079d54fa68f560b9dab6af6185f358b043b03993f5ce1831b0e3340d0",
+  "primarySourceUrl": "https://www.ti.com/lit/ds/symlink/tca9517.pdf",
+  "primaryPdfSha256": "3affd28ba6c0ba3abf3bc58481efcd6518738b2d3d3547e1267508747b1681cd",
+  "drawing": "DGK0008A,4214862/A04/2023",
+  "landAndSourcePortPasteContractPassed": true,
+  "bottomMirroringPassed": true,
+  "pinNets": [
+    {
+      "pin": 1,
+      "net": "GPIO_IO",
+      "pad": "pcb_smtpad_1046",
+      "x": 21.2,
+      "y": -15.525
+    },
+    {
+      "pin": 2,
+      "net": "SCL0",
+      "pad": "pcb_smtpad_1047",
+      "x": 21.2,
+      "y": -16.175
+    },
+    {
+      "pin": 3,
+      "net": "SDA0",
+      "pad": "pcb_smtpad_1048",
+      "x": 21.2,
+      "y": -16.825
+    },
+    {
+      "pin": 4,
+      "net": "GND",
+      "pad": "pcb_smtpad_1049",
+      "x": 21.2,
+      "y": -17.475
+    },
+    {
+      "pin": 5,
+      "net": "RUN_PG",
+      "pad": "pcb_smtpad_1050",
+      "x": 16.8,
+      "y": -17.475
+    },
+    {
+      "pin": 6,
+      "net": "SDA0_OUT",
+      "pad": "pcb_smtpad_1051",
+      "x": 16.8,
+      "y": -16.825
+    },
+    {
+      "pin": 7,
+      "net": "SCL0_OUT",
+      "pad": "pcb_smtpad_1052",
+      "x": 16.8,
+      "y": -16.175
+    },
+    {
+      "pin": 8,
+      "net": "CARRIER_3V3_LIMITED",
+      "pad": "pcb_smtpad_1053",
+      "x": 16.8,
+      "y": -15.525
+    }
+  ],
+  "negativeControls": [
+    {
+      "test": "landShift",
+      "rejected": true
+    },
+    {
+      "test": "pinSourceSwap",
+      "rejected": true
+    },
+    {
+      "test": "wrongOrderCode",
+      "rejected": true
+    }
+  ],
+  "maskPasteNominalOnly": true,
+  "tiR05RoundedLandCornerNotImplemented": true,
+  "physicalMatingHeightWarpageQualified": false,
+  "wholeBoardDrcPassed": false,
+  "manufacturingHold": true
+}
