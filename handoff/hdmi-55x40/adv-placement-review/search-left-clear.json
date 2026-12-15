@@ -1,0 +1,51 @@
+{
+  "nativeSha256": "14583095480c2639de6f678cf3bc1aab8a3b67183b62e164e8431db153205516",
+  "searchScriptSha256": "af09628f78988d0fe47639feb3c1c371ba95776cd156da8b2716ba163e741034",
+  "centersChecked": 1,
+  "checkedTopPads": 701,
+  "movingAdvPads": 65,
+  "deliberatelyMovingRefs": [
+    "C_CM4_PG1",
+    "U_CARRIER_I2C",
+    "U_CM4_PG1",
+    "U_HDMI_ADV"
+  ],
+  "allOtherSourcePadsRetained": true,
+  "spacingRequirementMm": 0.15,
+  "npthCopperRequirementMm": 0.2,
+  "bodyGapScreenMm": 0.1,
+  "bodyHoleKeepoutExtraMm": 0.5,
+  "padFeasibleCenters": 1,
+  "conservativeBodyFeasibleCenters": 1,
+  "feasibleExamples": [
+    {
+      "centerMm": [
+        -13.0,
+        -13.0
+      ],
+      "padAndEdgeFindings": 0,
+      "conservativeBodyEnvelopeFindings": [],
+      "minimumNpthCopperGapMm": 3.1511109739707597,
+      "findings": []
+    }
+  ],
+  "bestCandidates": [
+    {
+      "centerMm": [
+        -13.0,
+        -13.0
+      ],
+      "padAndEdgeFindings": 0,
+      "conservativeBodyEnvelopeFindings": [],
+      "minimumNpthCopperGapMm": 3.1511109739707597,
+      "findings": []
+    }
+  ],
+  "limitations": [
+    "Read-only placement opportunity, no global copper reroute or native modification",
+    "Body screen uses retained native component bounds, not newly asserted manufacturer dimensions",
+    "All existing traces/pours/vias, components on opposite side, new passive placement, electrical and common revision DRC still need checks",
+    "Circle-distance polygons are broad numeric exploratory approximations; production analytic DFM must decide final clearance"
+  ],
+  "manufacturingApproval": false
+}

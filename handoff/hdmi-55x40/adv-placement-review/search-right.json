@@ -1,0 +1,6782 @@
+{
+  "nativeSha256": "14583095480c2639de6f678cf3bc1aab8a3b67183b62e164e8431db153205516",
+  "searchScriptSha256": "b867f4a40f67a5272ccc5995971662ed294e7a94dba9fb2fd6af0a8d8134b125",
+  "centersChecked": 1558,
+  "checkedTopPads": 709,
+  "movingAdvPads": 65,
+  "deliberatelyMovingRefs": [
+    "U_CARRIER_I2C",
+    "U_HDMI_ADV"
+  ],
+  "allOtherSourcePadsRetained": true,
+  "spacingRequirementMm": 0.09,
+  "npthCopperRequirementMm": 0.2,
+  "bodyGapScreenMm": 0.1,
+  "bodyHoleKeepoutExtraMm": 0.5,
+  "padFeasibleCenters": 0,
+  "conservativeBodyFeasibleCenters": 0,
+  "feasibleExamples": [],
+  "bestCandidates": [
+    {
+      "centerMm": [
+        19.1,
+        -10.0
+      ],
+      "padAndEdgeFindings": 45,
+      "conservativeBodyEnvelopeFindings": [
+        "L_PMIC2",
+        "C_PMIC_OUT2",
+        "L_PMIC3",
+        "C_PMIC_OUT3",
+        "U_RUNPG",
+        "C_RUNPG",
+        "R_PU_RUN_PG",
+        "C_BULK_3V3",
+        "C_BULK_1V8",
+        "Q_CARRIER_DISCHARGE",
+        "U_CARRIER_LEVEL",
+        "C_TX_A",
+        "C_TX_B",
+        "C_I2C_A",
+        "R_SDA0_OUT",
+        "R_SCL0_OUT",
+        "R_SD_PWR_OUT",
+        "R_DUMP_GATE",
+        "pcb_hole_1"
+      ],
+      "minimumNpthCopperGapMm": -0.34999999999999654,
+      "findings": [
+        {
+          "kind": "pad",
+          "movingPad": 12,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 13,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 14,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "npth",
+          "movingPad": 30,
+          "id": "pcb_hole_1",
+          "distanceMm": 0.15000000000000346
+        },
+        {
+          "kind": "npth",
+          "movingPad": 31,
+          "id": "pcb_hole_1",
+          "distanceMm": -0.34999999999999654
+        },
+        {
+          "kind": "pad",
+          "movingPad": 43,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 44,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 47,
+          "fixed": {
+            "id": "pcb_smtpad_1016",
+            "ref": "Q_CARRIER_DISCHARGE"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 48,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 49,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 50,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 51,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 52,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.020000000000003123
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_782",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_783",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_782",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_783",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 60,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 61,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 62,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 63,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1064",
+            "ref": "R_SCL0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1062",
+            "ref": "R_SDA0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1063",
+            "ref": "R_SDA0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_916",
+            "ref": "C_BULK_1V8"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1065",
+            "ref": "R_SCL0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1059",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_743",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_742",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1058",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_740",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_741",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_701",
+            "ref": "C_PMIC_OUT3"
+          },
+          "distanceMm": 0.0
+        }
+      ]
+    },
+    {
+      "centerMm": [
+        19.1,
+        -9.8
+      ],
+      "padAndEdgeFindings": 45,
+      "conservativeBodyEnvelopeFindings": [
+        "L_PMIC2",
+        "C_PMIC_OUT2",
+        "C_PMIC_IN3",
+        "L_PMIC3",
+        "C_PMIC_OUT3",
+        "U_RUNPG",
+        "C_RUNPG",
+        "R_PU_RUN_PG",
+        "C_BULK_3V3",
+        "C_BULK_1V8",
+        "Q_CARRIER_DISCHARGE",
+        "U_CARRIER_LEVEL",
+        "C_TX_A",
+        "C_TX_B",
+        "C_I2C_A",
+        "R_SDA0_OUT",
+        "R_SCL0_OUT",
+        "R_SD_PWR_OUT",
+        "R_DUMP_GATE",
+        "pcb_hole_1"
+      ],
+      "minimumNpthCopperGapMm": -0.3301960972814397,
+      "findings": [
+        {
+          "kind": "pad",
+          "movingPad": 13,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 14,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "npth",
+          "movingPad": 30,
+          "id": "pcb_hole_1",
+          "distanceMm": 0.1632745950421588
+        },
+        {
+          "kind": "npth",
+          "movingPad": 31,
+          "id": "pcb_hole_1",
+          "distanceMm": -0.3301960972814397
+        },
+        {
+          "kind": "pad",
+          "movingPad": 43,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 44,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 46,
+          "fixed": {
+            "id": "pcb_smtpad_1016",
+            "ref": "Q_CARRIER_DISCHARGE"
+          },
+          "distanceMm": 0.06500000000000039
+        },
+        {
+          "kind": "pad",
+          "movingPad": 47,
+          "fixed": {
+            "id": "pcb_smtpad_1016",
+            "ref": "Q_CARRIER_DISCHARGE"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 48,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 49,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 50,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 51,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 52,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.020000000000003123
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_782",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_783",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_782",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_783",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 60,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 61,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 62,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 63,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1064",
+            "ref": "R_SCL0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1062",
+            "ref": "R_SDA0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1063",
+            "ref": "R_SDA0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_916",
+            "ref": "C_BULK_1V8"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1065",
+            "ref": "R_SCL0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1059",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_743",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_742",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1058",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_740",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_741",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_701",
+            "ref": "C_PMIC_OUT3"
+          },
+          "distanceMm": 0.0
+        }
+      ]
+    },
+    {
+      "centerMm": [
+        19.1,
+        -9.9
+      ],
+      "padAndEdgeFindings": 45,
+      "conservativeBodyEnvelopeFindings": [
+        "L_PMIC2",
+        "C_PMIC_OUT2",
+        "C_PMIC_IN3",
+        "L_PMIC3",
+        "C_PMIC_OUT3",
+        "U_RUNPG",
+        "C_RUNPG",
+        "R_PU_RUN_PG",
+        "C_BULK_3V3",
+        "C_BULK_1V8",
+        "Q_CARRIER_DISCHARGE",
+        "U_CARRIER_LEVEL",
+        "C_TX_A",
+        "C_TX_B",
+        "C_I2C_A",
+        "R_SDA0_OUT",
+        "R_SCL0_OUT",
+        "R_SD_PWR_OUT",
+        "R_DUMP_GATE",
+        "pcb_hole_1"
+      ],
+      "minimumNpthCopperGapMm": -0.34501243788790736,
+      "findings": [
+        {
+          "kind": "pad",
+          "movingPad": 12,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.05000090000000057
+        },
+        {
+          "kind": "pad",
+          "movingPad": 13,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 14,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "npth",
+          "movingPad": 30,
+          "id": "pcb_hole_1",
+          "distanceMm": 0.15332963783729436
+        },
+        {
+          "kind": "npth",
+          "movingPad": 31,
+          "id": "pcb_hole_1",
+          "distanceMm": -0.34501243788790736
+        },
+        {
+          "kind": "pad",
+          "movingPad": 43,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 44,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 47,
+          "fixed": {
+            "id": "pcb_smtpad_1016",
+            "ref": "Q_CARRIER_DISCHARGE"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 48,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 49,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 50,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 51,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 52,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.020000000000003123
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_782",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_783",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_782",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_783",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 60,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 61,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 62,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 63,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1064",
+            "ref": "R_SCL0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1062",
+            "ref": "R_SDA0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1063",
+            "ref": "R_SDA0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_916",
+            "ref": "C_BULK_1V8"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1065",
+            "ref": "R_SCL0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1059",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_743",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_742",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1058",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_740",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_741",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_701",
+            "ref": "C_PMIC_OUT3"
+          },
+          "distanceMm": 0.0
+        }
+      ]
+    },
+    {
+      "centerMm": [
+        19.1,
+        -9.5
+      ],
+      "padAndEdgeFindings": 47,
+      "conservativeBodyEnvelopeFindings": [
+        "L_PMIC2",
+        "C_PMIC_OUT2",
+        "C_PMIC_IN3",
+        "L_PMIC3",
+        "C_PMIC_OUT3",
+        "U_RUNPG",
+        "C_RUNPG",
+        "R_PU_RUN_PG",
+        "R_PU_ID_SD",
+        "C_BULK_3V3",
+        "C_BULK_1V8",
+        "Q_CARRIER_DISCHARGE",
+        "C_TX_A",
+        "C_TX_B",
+        "C_I2C_A",
+        "R_SDA0_OUT",
+        "R_SCL0_OUT",
+        "R_SD_PWR_OUT",
+        "R_DUMP_GATE"
+      ],
+      "minimumNpthCopperGapMm": -0.23196601125010208,
+      "findings": [
+        {
+          "kind": "pad",
+          "movingPad": 13,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 14,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 15,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "npth",
+          "movingPad": 31,
+          "id": "pcb_hole_1",
+          "distanceMm": -0.23196601125010208
+        },
+        {
+          "kind": "pad",
+          "movingPad": 42,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 43,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 46,
+          "fixed": {
+            "id": "pcb_smtpad_1016",
+            "ref": "Q_CARRIER_DISCHARGE"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 47,
+          "fixed": {
+            "id": "pcb_smtpad_1016",
+            "ref": "Q_CARRIER_DISCHARGE"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 48,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 49,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 50,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 51,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 52,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.020000000000003123
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_782",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_783",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_782",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_783",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 60,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 60,
+          "fixed": {
+            "id": "pcb_smtpad_693",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 61,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 61,
+          "fixed": {
+            "id": "pcb_smtpad_693",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 62,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 62,
+          "fixed": {
+            "id": "pcb_smtpad_693",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 63,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 63,
+          "fixed": {
+            "id": "pcb_smtpad_693",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1064",
+            "ref": "R_SCL0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1062",
+            "ref": "R_SDA0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1063",
+            "ref": "R_SDA0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_916",
+            "ref": "C_BULK_1V8"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1065",
+            "ref": "R_SCL0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1059",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_743",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_742",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1058",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_740",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_741",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_701",
+            "ref": "C_PMIC_OUT3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_702",
+            "ref": "C_PMIC_OUT3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_700",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        }
+      ]
+    },
+    {
+      "centerMm": [
+        19.2,
+        -10.0
+      ],
+      "padAndEdgeFindings": 47,
+      "conservativeBodyEnvelopeFindings": [
+        "L_PMIC2",
+        "C_PMIC_OUT2",
+        "L_PMIC3",
+        "C_PMIC_OUT3",
+        "U_RUNPG",
+        "C_RUNPG",
+        "R_PU_RUN_PG",
+        "C_BULK_3V3",
+        "C_BULK_1V8",
+        "Q_CARRIER_DISCHARGE",
+        "U_CARRIER_LEVEL",
+        "C_TX_A",
+        "C_TX_B",
+        "C_I2C_A",
+        "R_SDA0_OUT",
+        "R_SCL0_OUT",
+        "R_SD_PWR_OUT",
+        "R_DUMP_GATE",
+        "pcb_hole_1"
+      ],
+      "minimumNpthCopperGapMm": -0.4499999999999944,
+      "findings": [
+        {
+          "kind": "pad",
+          "movingPad": 12,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 13,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 14,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "npth",
+          "movingPad": 30,
+          "id": "pcb_hole_1",
+          "distanceMm": 0.050000000000005596
+        },
+        {
+          "kind": "npth",
+          "movingPad": 31,
+          "id": "pcb_hole_1",
+          "distanceMm": -0.4499999999999944
+        },
+        {
+          "kind": "pad",
+          "movingPad": 43,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 43,
+          "fixed": {
+            "id": "pcb_smtpad_1060",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.07011650000000103
+        },
+        {
+          "kind": "pad",
+          "movingPad": 44,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 44,
+          "fixed": {
+            "id": "pcb_smtpad_1060",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.07011650000000103
+        },
+        {
+          "kind": "pad",
+          "movingPad": 47,
+          "fixed": {
+            "id": "pcb_smtpad_1016",
+            "ref": "Q_CARRIER_DISCHARGE"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 48,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 49,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 50,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 51,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 52,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_782",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_783",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_782",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_783",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 60,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.019999999999999574
+        },
+        {
+          "kind": "pad",
+          "movingPad": 61,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 62,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 63,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1064",
+            "ref": "R_SCL0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1062",
+            "ref": "R_SDA0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1063",
+            "ref": "R_SDA0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_916",
+            "ref": "C_BULK_1V8"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1065",
+            "ref": "R_SCL0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1059",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_743",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_742",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1058",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_740",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_741",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_701",
+            "ref": "C_PMIC_OUT3"
+          },
+          "distanceMm": 0.0
+        }
+      ]
+    },
+    {
+      "centerMm": [
+        19.1,
+        -10.1
+      ],
+      "padAndEdgeFindings": 47,
+      "conservativeBodyEnvelopeFindings": [
+        "L_PMIC2",
+        "C_PMIC_OUT2",
+        "L_PMIC3",
+        "C_PMIC_OUT3",
+        "U_RUNPG",
+        "C_RUNPG",
+        "R_PU_RUN_PG",
+        "C_BULK_3V3",
+        "C_BULK_1V8",
+        "Q_CARRIER_DISCHARGE",
+        "U_CARRIER_LEVEL",
+        "C_TX_A",
+        "C_TX_B",
+        "C_I2C_A",
+        "R_SDA0_OUT",
+        "R_SCL0_OUT",
+        "R_SD_PWR_OUT",
+        "R_DUMP_GATE",
+        "pcb_hole_1"
+      ],
+      "minimumNpthCopperGapMm": -0.34999999999999654,
+      "findings": [
+        {
+          "kind": "pad",
+          "movingPad": 12,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 13,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 14,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "npth",
+          "movingPad": 30,
+          "id": "pcb_hole_1",
+          "distanceMm": 0.15000000000000346
+        },
+        {
+          "kind": "npth",
+          "movingPad": 31,
+          "id": "pcb_hole_1",
+          "distanceMm": -0.34999999999999654
+        },
+        {
+          "kind": "pad",
+          "movingPad": 43,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.02999799999999908
+        },
+        {
+          "kind": "pad",
+          "movingPad": 44,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 47,
+          "fixed": {
+            "id": "pcb_smtpad_1016",
+            "ref": "Q_CARRIER_DISCHARGE"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 48,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 49,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 50,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 51,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 52,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.020000000000003123
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_782",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_783",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_782",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_783",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 60,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 61,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 62,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 63,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1139",
+            "ref": "R_DUMP_GATE"
+          },
+          "distanceMm": 0.030000000000001137
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1138",
+            "ref": "R_DUMP_GATE"
+          },
+          "distanceMm": 0.030000000000001137
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1064",
+            "ref": "R_SCL0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1062",
+            "ref": "R_SDA0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1063",
+            "ref": "R_SDA0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_916",
+            "ref": "C_BULK_1V8"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1065",
+            "ref": "R_SCL0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1059",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_743",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_742",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1058",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_740",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_741",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_701",
+            "ref": "C_PMIC_OUT3"
+          },
+          "distanceMm": 0.0
+        }
+      ]
+    },
+    {
+      "centerMm": [
+        19.2,
+        -9.8
+      ],
+      "padAndEdgeFindings": 47,
+      "conservativeBodyEnvelopeFindings": [
+        "L_PMIC2",
+        "C_PMIC_OUT2",
+        "C_PMIC_IN3",
+        "L_PMIC3",
+        "C_PMIC_OUT3",
+        "U_RUNPG",
+        "C_RUNPG",
+        "R_PU_RUN_PG",
+        "C_BULK_3V3",
+        "C_BULK_1V8",
+        "Q_CARRIER_DISCHARGE",
+        "U_CARRIER_LEVEL",
+        "C_TX_A",
+        "C_TX_B",
+        "C_I2C_A",
+        "R_SDA0_OUT",
+        "R_SCL0_OUT",
+        "R_SD_PWR_OUT",
+        "R_DUMP_GATE",
+        "pcb_hole_1"
+      ],
+      "minimumNpthCopperGapMm": -0.4280455542707059,
+      "findings": [
+        {
+          "kind": "pad",
+          "movingPad": 13,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 14,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "npth",
+          "movingPad": 30,
+          "id": "pcb_hole_1",
+          "distanceMm": 0.06421356237310039
+        },
+        {
+          "kind": "npth",
+          "movingPad": 31,
+          "id": "pcb_hole_1",
+          "distanceMm": -0.4280455542707059
+        },
+        {
+          "kind": "pad",
+          "movingPad": 43,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 43,
+          "fixed": {
+            "id": "pcb_smtpad_1060",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.07011650000000103
+        },
+        {
+          "kind": "pad",
+          "movingPad": 44,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 44,
+          "fixed": {
+            "id": "pcb_smtpad_1060",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.07011650000000103
+        },
+        {
+          "kind": "pad",
+          "movingPad": 46,
+          "fixed": {
+            "id": "pcb_smtpad_1016",
+            "ref": "Q_CARRIER_DISCHARGE"
+          },
+          "distanceMm": 0.06500000000000039
+        },
+        {
+          "kind": "pad",
+          "movingPad": 47,
+          "fixed": {
+            "id": "pcb_smtpad_1016",
+            "ref": "Q_CARRIER_DISCHARGE"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 48,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 49,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 50,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 51,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 52,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_782",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_783",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_782",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_783",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 60,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.019999999999999574
+        },
+        {
+          "kind": "pad",
+          "movingPad": 61,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 62,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 63,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1064",
+            "ref": "R_SCL0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1062",
+            "ref": "R_SDA0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1063",
+            "ref": "R_SDA0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_916",
+            "ref": "C_BULK_1V8"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1065",
+            "ref": "R_SCL0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1059",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_743",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_742",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1058",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_740",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_741",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_701",
+            "ref": "C_PMIC_OUT3"
+          },
+          "distanceMm": 0.0
+        }
+      ]
+    },
+    {
+      "centerMm": [
+        19.2,
+        -9.9
+      ],
+      "padAndEdgeFindings": 47,
+      "conservativeBodyEnvelopeFindings": [
+        "L_PMIC2",
+        "C_PMIC_OUT2",
+        "C_PMIC_IN3",
+        "L_PMIC3",
+        "C_PMIC_OUT3",
+        "U_RUNPG",
+        "C_RUNPG",
+        "R_PU_RUN_PG",
+        "C_BULK_3V3",
+        "C_BULK_1V8",
+        "Q_CARRIER_DISCHARGE",
+        "U_CARRIER_LEVEL",
+        "C_TX_A",
+        "C_TX_B",
+        "C_I2C_A",
+        "R_SDA0_OUT",
+        "R_SCL0_OUT",
+        "R_SD_PWR_OUT",
+        "R_DUMP_GATE",
+        "pcb_hole_1"
+      ],
+      "minimumNpthCopperGapMm": -0.4444614861862526,
+      "findings": [
+        {
+          "kind": "pad",
+          "movingPad": 12,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.05000090000000057
+        },
+        {
+          "kind": "pad",
+          "movingPad": 13,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 14,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "npth",
+          "movingPad": 30,
+          "id": "pcb_hole_1",
+          "distanceMm": 0.053566884761825584
+        },
+        {
+          "kind": "npth",
+          "movingPad": 31,
+          "id": "pcb_hole_1",
+          "distanceMm": -0.4444614861862526
+        },
+        {
+          "kind": "pad",
+          "movingPad": 43,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 43,
+          "fixed": {
+            "id": "pcb_smtpad_1060",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.07011650000000103
+        },
+        {
+          "kind": "pad",
+          "movingPad": 44,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 44,
+          "fixed": {
+            "id": "pcb_smtpad_1060",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.07011650000000103
+        },
+        {
+          "kind": "pad",
+          "movingPad": 47,
+          "fixed": {
+            "id": "pcb_smtpad_1016",
+            "ref": "Q_CARRIER_DISCHARGE"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 48,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 49,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 50,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 51,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 52,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_782",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_783",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_782",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_783",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 60,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.019999999999999574
+        },
+        {
+          "kind": "pad",
+          "movingPad": 61,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 62,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 63,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1064",
+            "ref": "R_SCL0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1062",
+            "ref": "R_SDA0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1063",
+            "ref": "R_SDA0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_916",
+            "ref": "C_BULK_1V8"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1065",
+            "ref": "R_SCL0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1059",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_743",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_742",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1058",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_740",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_741",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_701",
+            "ref": "C_PMIC_OUT3"
+          },
+          "distanceMm": 0.0
+        }
+      ]
+    },
+    {
+      "centerMm": [
+        19.1,
+        -9.7
+      ],
+      "padAndEdgeFindings": 47,
+      "conservativeBodyEnvelopeFindings": [
+        "L_PMIC2",
+        "C_PMIC_OUT2",
+        "C_PMIC_IN3",
+        "L_PMIC3",
+        "C_PMIC_OUT3",
+        "U_RUNPG",
+        "C_RUNPG",
+        "R_PU_RUN_PG",
+        "R_PU_ID_SD",
+        "C_BULK_3V3",
+        "C_BULK_1V8",
+        "Q_CARRIER_DISCHARGE",
+        "U_CARRIER_LEVEL",
+        "C_TX_A",
+        "C_TX_B",
+        "C_I2C_A",
+        "R_SDA0_OUT",
+        "R_SCL0_OUT",
+        "R_SD_PWR_OUT",
+        "R_DUMP_GATE",
+        "pcb_hole_1"
+      ],
+      "minimumNpthCopperGapMm": -0.30596934910894147,
+      "findings": [
+        {
+          "kind": "pad",
+          "movingPad": 13,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 14,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 15,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.050000899999998794
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "npth",
+          "movingPad": 30,
+          "id": "pcb_hole_1",
+          "distanceMm": 0.1797058540778389
+        },
+        {
+          "kind": "npth",
+          "movingPad": 31,
+          "id": "pcb_hole_1",
+          "distanceMm": -0.30596934910894147
+        },
+        {
+          "kind": "pad",
+          "movingPad": 43,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 44,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.029998000000000857
+        },
+        {
+          "kind": "pad",
+          "movingPad": 46,
+          "fixed": {
+            "id": "pcb_smtpad_1016",
+            "ref": "Q_CARRIER_DISCHARGE"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 47,
+          "fixed": {
+            "id": "pcb_smtpad_1016",
+            "ref": "Q_CARRIER_DISCHARGE"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 48,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 49,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 50,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 51,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 52,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.020000000000003123
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_782",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_783",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_782",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_783",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 60,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 61,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 62,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 63,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1064",
+            "ref": "R_SCL0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1062",
+            "ref": "R_SDA0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1063",
+            "ref": "R_SDA0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_916",
+            "ref": "C_BULK_1V8"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1065",
+            "ref": "R_SCL0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1059",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_743",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_742",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1058",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_740",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_741",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_701",
+            "ref": "C_PMIC_OUT3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_700",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.01499999999999968
+        }
+      ]
+    },
+    {
+      "centerMm": [
+        19.0,
+        -10.0
+      ],
+      "padAndEdgeFindings": 48,
+      "conservativeBodyEnvelopeFindings": [
+        "L_PMIC2",
+        "C_PMIC_OUT2",
+        "L_PMIC3",
+        "C_PMIC_OUT3",
+        "U_RUNPG",
+        "C_RUNPG",
+        "R_PU_RUN_PG",
+        "C_BULK_3V3",
+        "C_BULK_1V8",
+        "Q_CARRIER_DISCHARGE",
+        "U_CARRIER_LEVEL",
+        "C_TX_A",
+        "C_TX_B",
+        "C_I2C_A",
+        "R_SDA0_OUT",
+        "R_SCL0_OUT",
+        "R_SD_PWR_OUT",
+        "R_DUMP_GATE",
+        "pcb_hole_1"
+      ],
+      "minimumNpthCopperGapMm": -0.24999999999999512,
+      "findings": [
+        {
+          "kind": "pad",
+          "movingPad": 12,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 13,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 14,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 16,
+          "fixed": {
+            "id": "pcb_smtpad_1034",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.049999999999998934
+        },
+        {
+          "kind": "pad",
+          "movingPad": 16,
+          "fixed": {
+            "id": "pcb_smtpad_1033",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.049999999999998934
+        },
+        {
+          "kind": "pad",
+          "movingPad": 16,
+          "fixed": {
+            "id": "pcb_smtpad_1032",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.049999999999998934
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "npth",
+          "movingPad": 31,
+          "id": "pcb_hole_1",
+          "distanceMm": -0.24999999999999512
+        },
+        {
+          "kind": "pad",
+          "movingPad": 43,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 44,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 47,
+          "fixed": {
+            "id": "pcb_smtpad_1016",
+            "ref": "Q_CARRIER_DISCHARGE"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 48,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 49,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 50,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 51,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_782",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_783",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_782",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.030000000000004686
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_783",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.03000000000000469
+        },
+        {
+          "kind": "pad",
+          "movingPad": 60,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 61,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 62,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 63,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1064",
+            "ref": "R_SCL0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1062",
+            "ref": "R_SDA0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1063",
+            "ref": "R_SDA0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_916",
+            "ref": "C_BULK_1V8"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1065",
+            "ref": "R_SCL0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1059",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_743",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_742",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1058",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_779",
+            "ref": "R_PU_RUN_PG"
+          },
+          "distanceMm": 0.029999999999997584
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_740",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_741",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_778",
+            "ref": "R_PU_RUN_PG"
+          },
+          "distanceMm": 0.029999999999997584
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_701",
+            "ref": "C_PMIC_OUT3"
+          },
+          "distanceMm": 0.0
+        }
+      ]
+    },
+    {
+      "centerMm": [
+        19.1,
+        -10.3
+      ],
+      "padAndEdgeFindings": 48,
+      "conservativeBodyEnvelopeFindings": [
+        "L_PMIC2",
+        "C_PMIC_OUT2",
+        "L_PMIC3",
+        "C_PMIC_OUT3",
+        "U_RUNPG",
+        "C_RUNPG",
+        "R_PU_RUN_PG",
+        "C_BULK_3V3",
+        "C_BULK_1V8",
+        "Q_CARRIER_DISCHARGE",
+        "U_CARRIER_LEVEL",
+        "C_TX_A",
+        "C_TX_B",
+        "C_I2C_A",
+        "R_SDA0_OUT",
+        "R_SCL0_OUT",
+        "R_SD_PWR_OUT",
+        "R_DUMP_GATE",
+        "pcb_hole_1"
+      ],
+      "minimumNpthCopperGapMm": -0.34999999999999654,
+      "findings": [
+        {
+          "kind": "pad",
+          "movingPad": 12,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 13,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1042",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.025000000000000355
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1042",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.025000000000000355
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1042",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.025000000000000355
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1042",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.025000000000000355
+        },
+        {
+          "kind": "npth",
+          "movingPad": 30,
+          "id": "pcb_hole_1",
+          "distanceMm": 0.15000000000000346
+        },
+        {
+          "kind": "npth",
+          "movingPad": 31,
+          "id": "pcb_hole_1",
+          "distanceMm": -0.34999999999999654
+        },
+        {
+          "kind": "pad",
+          "movingPad": 44,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 45,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 47,
+          "fixed": {
+            "id": "pcb_smtpad_1016",
+            "ref": "Q_CARRIER_DISCHARGE"
+          },
+          "distanceMm": 0.06500000000000039
+        },
+        {
+          "kind": "pad",
+          "movingPad": 48,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 49,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 50,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 51,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 52,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.020000000000003123
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_783",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_783",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 60,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 61,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 62,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 63,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1139",
+            "ref": "R_DUMP_GATE"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1138",
+            "ref": "R_DUMP_GATE"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1064",
+            "ref": "R_SCL0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1062",
+            "ref": "R_SDA0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1063",
+            "ref": "R_SDA0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_916",
+            "ref": "C_BULK_1V8"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1065",
+            "ref": "R_SCL0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1059",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_743",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_742",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1058",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_740",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_741",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_701",
+            "ref": "C_PMIC_OUT3"
+          },
+          "distanceMm": 0.0
+        }
+      ]
+    },
+    {
+      "centerMm": [
+        19.3,
+        -9.8
+      ],
+      "padAndEdgeFindings": 48,
+      "conservativeBodyEnvelopeFindings": [
+        "L_PMIC2",
+        "C_PMIC_OUT2",
+        "C_PMIC_IN3",
+        "L_PMIC3",
+        "C_PMIC_OUT3",
+        "U_RUNPG",
+        "C_RUNPG",
+        "R_PU_RUN_PG",
+        "C_BULK_3V3",
+        "C_BULK_1V8",
+        "Q_CARRIER_DISCHARGE",
+        "U_CARRIER_LEVEL",
+        "C_TX_A",
+        "C_TX_B",
+        "C_I2C_A",
+        "R_SDA0_OUT",
+        "R_SCL0_OUT",
+        "R_SD_PWR_OUT",
+        "R_DUMP_GATE",
+        "pcb_hole_1"
+      ],
+      "minimumNpthCopperGapMm": -0.5253788748764641,
+      "findings": [
+        {
+          "kind": "pad",
+          "movingPad": 13,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 13,
+          "fixed": {
+            "id": "pcb_smtpad_914",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 2.4799999998492694e-05
+        },
+        {
+          "kind": "pad",
+          "movingPad": 14,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 14,
+          "fixed": {
+            "id": "pcb_smtpad_914",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 2.4799999998492694e-05
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.050000000000000704
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.05000000000000071
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.05000000000000071
+        },
+        {
+          "kind": "npth",
+          "movingPad": 30,
+          "id": "pcb_hole_1",
+          "distanceMm": -0.034705356203405424
+        },
+        {
+          "kind": "npth",
+          "movingPad": 31,
+          "id": "pcb_hole_1",
+          "distanceMm": -0.5253788748764641
+        },
+        {
+          "kind": "pad",
+          "movingPad": 43,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 43,
+          "fixed": {
+            "id": "pcb_smtpad_1060",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 44,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 44,
+          "fixed": {
+            "id": "pcb_smtpad_1060",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 46,
+          "fixed": {
+            "id": "pcb_smtpad_1016",
+            "ref": "Q_CARRIER_DISCHARGE"
+          },
+          "distanceMm": 0.06500000000000039
+        },
+        {
+          "kind": "pad",
+          "movingPad": 47,
+          "fixed": {
+            "id": "pcb_smtpad_1016",
+            "ref": "Q_CARRIER_DISCHARGE"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 48,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 49,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 50,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 51,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 52,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_782",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_783",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_782",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_783",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 61,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 62,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 63,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1064",
+            "ref": "R_SCL0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1062",
+            "ref": "R_SDA0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1063",
+            "ref": "R_SDA0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_916",
+            "ref": "C_BULK_1V8"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1065",
+            "ref": "R_SCL0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1059",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_743",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_742",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1058",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_740",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_741",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_701",
+            "ref": "C_PMIC_OUT3"
+          },
+          "distanceMm": 0.0
+        }
+      ]
+    },
+    {
+      "centerMm": [
+        19.0,
+        -9.8
+      ],
+      "padAndEdgeFindings": 48,
+      "conservativeBodyEnvelopeFindings": [
+        "L_PMIC2",
+        "C_PMIC_OUT2",
+        "C_PMIC_IN3",
+        "L_PMIC3",
+        "C_PMIC_OUT3",
+        "U_RUNPG",
+        "C_RUNPG",
+        "R_PU_RUN_PG",
+        "C_BULK_3V3",
+        "C_BULK_1V8",
+        "Q_CARRIER_DISCHARGE",
+        "U_CARRIER_LEVEL",
+        "C_TX_A",
+        "C_TX_B",
+        "C_I2C_A",
+        "R_SDA0_OUT",
+        "R_SCL0_OUT",
+        "R_SD_PWR_OUT",
+        "R_DUMP_GATE",
+        "pcb_hole_1"
+      ],
+      "minimumNpthCopperGapMm": -0.23196601125010052,
+      "findings": [
+        {
+          "kind": "pad",
+          "movingPad": 13,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 14,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 16,
+          "fixed": {
+            "id": "pcb_smtpad_1034",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.049999999999998934
+        },
+        {
+          "kind": "pad",
+          "movingPad": 16,
+          "fixed": {
+            "id": "pcb_smtpad_1033",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.049999999999998934
+        },
+        {
+          "kind": "pad",
+          "movingPad": 16,
+          "fixed": {
+            "id": "pcb_smtpad_1032",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.049999999999998934
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "npth",
+          "movingPad": 31,
+          "id": "pcb_hole_1",
+          "distanceMm": -0.23196601125010052
+        },
+        {
+          "kind": "pad",
+          "movingPad": 43,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 44,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 46,
+          "fixed": {
+            "id": "pcb_smtpad_1016",
+            "ref": "Q_CARRIER_DISCHARGE"
+          },
+          "distanceMm": 0.06500000000000039
+        },
+        {
+          "kind": "pad",
+          "movingPad": 47,
+          "fixed": {
+            "id": "pcb_smtpad_1016",
+            "ref": "Q_CARRIER_DISCHARGE"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 48,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 49,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 50,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 51,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_782",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_783",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_782",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.030000000000004686
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_783",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.03000000000000469
+        },
+        {
+          "kind": "pad",
+          "movingPad": 60,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 61,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 62,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 63,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1064",
+            "ref": "R_SCL0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1062",
+            "ref": "R_SDA0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1063",
+            "ref": "R_SDA0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_916",
+            "ref": "C_BULK_1V8"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1065",
+            "ref": "R_SCL0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1059",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_743",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_742",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1058",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_779",
+            "ref": "R_PU_RUN_PG"
+          },
+          "distanceMm": 0.029999999999997584
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_740",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_741",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_778",
+            "ref": "R_PU_RUN_PG"
+          },
+          "distanceMm": 0.029999999999997584
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_701",
+            "ref": "C_PMIC_OUT3"
+          },
+          "distanceMm": 0.0
+        }
+      ]
+    },
+    {
+      "centerMm": [
+        19.0,
+        -9.9
+      ],
+      "padAndEdgeFindings": 48,
+      "conservativeBodyEnvelopeFindings": [
+        "L_PMIC2",
+        "C_PMIC_OUT2",
+        "C_PMIC_IN3",
+        "L_PMIC3",
+        "C_PMIC_OUT3",
+        "U_RUNPG",
+        "C_RUNPG",
+        "R_PU_RUN_PG",
+        "C_BULK_3V3",
+        "C_BULK_1V8",
+        "Q_CARRIER_DISCHARGE",
+        "U_CARRIER_LEVEL",
+        "C_TX_A",
+        "C_TX_B",
+        "C_I2C_A",
+        "R_SDA0_OUT",
+        "R_SCL0_OUT",
+        "R_SD_PWR_OUT",
+        "R_DUMP_GATE",
+        "pcb_hole_1"
+      ],
+      "minimumNpthCopperGapMm": -0.2454638982812689,
+      "findings": [
+        {
+          "kind": "pad",
+          "movingPad": 12,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.05000090000000057
+        },
+        {
+          "kind": "pad",
+          "movingPad": 13,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 14,
+          "fixed": {
+            "id": "pcb_smtpad_915",
+            "ref": "C_BULK_3V3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 16,
+          "fixed": {
+            "id": "pcb_smtpad_1034",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.049999999999998934
+        },
+        {
+          "kind": "pad",
+          "movingPad": 16,
+          "fixed": {
+            "id": "pcb_smtpad_1033",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.04999999999999894
+        },
+        {
+          "kind": "pad",
+          "movingPad": 16,
+          "fixed": {
+            "id": "pcb_smtpad_1032",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.04999999999999894
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 26,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1043",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1044",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 27,
+          "fixed": {
+            "id": "pcb_smtpad_1045",
+            "ref": "U_CARRIER_LEVEL"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "npth",
+          "movingPad": 31,
+          "id": "pcb_hole_1",
+          "distanceMm": -0.2454638982812689
+        },
+        {
+          "kind": "pad",
+          "movingPad": 43,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 44,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 47,
+          "fixed": {
+            "id": "pcb_smtpad_1016",
+            "ref": "Q_CARRIER_DISCHARGE"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 48,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 49,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 50,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 51,
+          "fixed": {
+            "id": "pcb_smtpad_699",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_782",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_783",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_782",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.030000000000004686
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_783",
+            "ref": "R_PU_ID_SD"
+          },
+          "distanceMm": 0.03000000000000469
+        },
+        {
+          "kind": "pad",
+          "movingPad": 60,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 61,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 62,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 63,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1064",
+            "ref": "R_SCL0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1062",
+            "ref": "R_SDA0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1063",
+            "ref": "R_SDA0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_916",
+            "ref": "C_BULK_1V8"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1065",
+            "ref": "R_SCL0_OUT"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1059",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_743",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_742",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1058",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_779",
+            "ref": "R_PU_RUN_PG"
+          },
+          "distanceMm": 0.029999999999997584
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_740",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_741",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_778",
+            "ref": "R_PU_RUN_PG"
+          },
+          "distanceMm": 0.029999999999997584
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_701",
+            "ref": "C_PMIC_OUT3"
+          },
+          "distanceMm": 0.0
+        }
+      ]
+    },
+    {
+      "centerMm": [
+        19.1,
+        -7.7
+      ],
+      "padAndEdgeFindings": 49,
+      "conservativeBodyEnvelopeFindings": [
+        "L_PMIC2",
+        "C_PMIC_OUT2",
+        "C_PMIC_IN3",
+        "L_PMIC3",
+        "C_PMIC_OUT3",
+        "U_RUNPG",
+        "C_RUNPG",
+        "R_PU_RUN_PG",
+        "R_PU_ID_SD",
+        "C_BULK_3V3",
+        "C_BULK_1V8",
+        "Q_CARRIER_DISCHARGE",
+        "C_I2C_A",
+        "R_SDA0_OUT",
+        "R_SCL0_OUT",
+        "R_SD_PWR_OUT",
+        "R_DUMP_GATE"
+      ],
+      "minimumNpthCopperGapMm": 1.1579872407968925,
+      "findings": [
+        {
+          "kind": "pad",
+          "movingPad": 16,
+          "fixed": {
+            "id": "pcb_smtpad_1054",
+            "ref": "C_TX_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 17,
+          "fixed": {
+            "id": "pcb_smtpad_1054",
+            "ref": "C_TX_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 20,
+          "fixed": {
+            "id": "pcb_smtpad_1138",
+            "ref": "R_DUMP_GATE"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 21,
+          "fixed": {
+            "id": "pcb_smtpad_1138",
+            "ref": "R_DUMP_GATE"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 22,
+          "fixed": {
+            "id": "pcb_smtpad_1057",
+            "ref": "C_TX_B"
+          },
+          "distanceMm": 0.029884500000001424
+        },
+        {
+          "kind": "pad",
+          "movingPad": 22,
+          "fixed": {
+            "id": "pcb_smtpad_1139",
+            "ref": "R_DUMP_GATE"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 23,
+          "fixed": {
+            "id": "pcb_smtpad_1057",
+            "ref": "C_TX_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 23,
+          "fixed": {
+            "id": "pcb_smtpad_1139",
+            "ref": "R_DUMP_GATE"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 24,
+          "fixed": {
+            "id": "pcb_smtpad_1056",
+            "ref": "C_TX_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 25,
+          "fixed": {
+            "id": "pcb_smtpad_1056",
+            "ref": "C_TX_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 39,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 40,
+          "fixed": {
+            "id": "pcb_smtpad_1061",
+            "ref": "C_I2C_B"
+          },
+          "distanceMm": 0.02999799999999997
+        },
+        {
+          "kind": "pad",
+          "movingPad": 42,
+          "fixed": {
+            "id": "pcb_smtpad_1016",
+            "ref": "Q_CARRIER_DISCHARGE"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 43,
+          "fixed": {
+            "id": "pcb_smtpad_1016",
+            "ref": "Q_CARRIER_DISCHARGE"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 46,
+          "fixed": {
+            "id": "pcb_smtpad_697",
+            "ref": "C_PMIC_IN3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 47,
+          "fixed": {
+            "id": "pcb_smtpad_697",
+            "ref": "C_PMIC_IN3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 48,
+          "fixed": {
+            "id": "pcb_smtpad_669",
+            "ref": "U_PMIC"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 48,
+          "fixed": {
+            "id": "pcb_smtpad_668",
+            "ref": "U_PMIC"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 49,
+          "fixed": {
+            "id": "pcb_smtpad_668",
+            "ref": "U_PMIC"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 49,
+          "fixed": {
+            "id": "pcb_smtpad_667",
+            "ref": "U_PMIC"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 50,
+          "fixed": {
+            "id": "pcb_smtpad_667",
+            "ref": "U_PMIC"
+          },
+          "distanceMm": 0.07499999999999929
+        },
+        {
+          "kind": "pad",
+          "movingPad": 50,
+          "fixed": {
+            "id": "pcb_smtpad_666",
+            "ref": "U_PMIC"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 51,
+          "fixed": {
+            "id": "pcb_smtpad_664",
+            "ref": "U_PMIC"
+          },
+          "distanceMm": 0.0750000000000064
+        },
+        {
+          "kind": "pad",
+          "movingPad": 51,
+          "fixed": {
+            "id": "pcb_smtpad_665",
+            "ref": "U_PMIC"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 52,
+          "fixed": {
+            "id": "pcb_smtpad_663",
+            "ref": "U_PMIC"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 52,
+          "fixed": {
+            "id": "pcb_smtpad_664",
+            "ref": "U_PMIC"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_663",
+            "ref": "U_PMIC"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 53,
+          "fixed": {
+            "id": "pcb_smtpad_662",
+            "ref": "U_PMIC"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_661",
+            "ref": "U_PMIC"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 54,
+          "fixed": {
+            "id": "pcb_smtpad_662",
+            "ref": "U_PMIC"
+          },
+          "distanceMm": 0.07499999999999929
+        },
+        {
+          "kind": "pad",
+          "movingPad": 55,
+          "fixed": {
+            "id": "pcb_smtpad_660",
+            "ref": "U_PMIC"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 56,
+          "fixed": {
+            "id": "pcb_smtpad_659",
+            "ref": "U_PMIC"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 57,
+          "fixed": {
+            "id": "pcb_smtpad_659",
+            "ref": "U_PMIC"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 60,
+          "fixed": {
+            "id": "pcb_smtpad_693",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 61,
+          "fixed": {
+            "id": "pcb_smtpad_693",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 62,
+          "fixed": {
+            "id": "pcb_smtpad_693",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 63,
+          "fixed": {
+            "id": "pcb_smtpad_693",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_743",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_742",
+            "ref": "C_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_1058",
+            "ref": "C_I2C_A"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_740",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_741",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_738",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_737",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_739",
+            "ref": "U_RUNPG"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_694",
+            "ref": "L_PMIC2"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_701",
+            "ref": "C_PMIC_OUT3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_702",
+            "ref": "C_PMIC_OUT3"
+          },
+          "distanceMm": 0.0
+        },
+        {
+          "kind": "pad",
+          "movingPad": 64,
+          "fixed": {
+            "id": "pcb_smtpad_700",
+            "ref": "L_PMIC3"
+          },
+          "distanceMm": 0.0
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Read-only placement opportunity, no global copper reroute or native modification",
+    "Body screen uses retained native component bounds, not newly asserted manufacturer dimensions",
+    "All existing traces/pours/vias, components on opposite side, new passive placement, electrical and common revision DRC still need checks",
+    "Circle-distance polygons are broad numeric exploratory approximations; production analytic DFM must decide final clearance"
+  ],
+  "manufacturingApproval": false
+}
