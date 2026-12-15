@@ -1,0 +1,198 @@
+{
+  "nativeSha256": "0a5db20fdaf9821f4acc230e22bb55caf72caba06767f4dcafec19f9b2293a1d",
+  "fragmentSha256": "18ba41200fde0e230f52c4f561241ff660a176c8e4e0d0b636c8e03cc4890ef2",
+  "extractorSha256": "778ffe6e749648d72dc6ce86ec2d66405c0998cbe560c3bf2bbbb74be3a2f195",
+  "scope": "Projection only: excludes explicitly listed owned component pads/bodies and all pours(refillrequired); retainsALLtraces,via lands,drills and projectedDDR/VREF/VDDS_DDR. No allnativepass.",
+  "excludedComponentNames": [
+    "C_CM4_3V3_IN",
+    "C_CM4_3V3_OUT",
+    "C_PRECISE_FF",
+    "C_PRECISE_IN_A",
+    "C_PRECISE_IN_B",
+    "C_PRECISE_OUT_A",
+    "C_PRECISE_OUT_B",
+    "C_PRECISE_OUT_C",
+    "L_CM4_3V3",
+    "L_CM4_3V3_PRECISE",
+    "R_CM4_3V3_FB1",
+    "R_CM4_3V3_FB2",
+    "R_PRECISE_FB_DN",
+    "R_PRECISE_FB_UP",
+    "U_CM4_3V3",
+    "U_CM4_3V3_PRECISE"
+  ],
+  "findings": [
+    {
+      "pad": "pcb_smtpad_raw22_C_CM4_3V3_IN_0",
+      "net": "VIN_5V",
+      "foreign": {
+        "layer": "top",
+        "net": "CM4_3V3",
+        "type": "pcb_smtpad",
+        "ref": "pcb_smtpad_766"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_raw22_C_CM4_3V3_IN_0",
+      "net": "VIN_5V",
+      "foreign": {
+        "layer": "top",
+        "net": "NC:L_CM4_1V8.pin1",
+        "type": "pcb_smtpad",
+        "ref": "pcb_smtpad_764"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_raw22_C_CM4_3V3_IN_0",
+      "net": "VIN_5V",
+      "foreign": {
+        "layer": "top",
+        "net": "CM4_3V3",
+        "type": "pcb_via",
+        "ref": "m_via_430"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_raw22_C_CM4_3V3_IN_0",
+      "net": "VIN_5V",
+      "foreign": {
+        "layer": "top",
+        "net": "CM4_EN1V8",
+        "type": "pcb_smtpad",
+        "ref": "pcb_smtpad_767"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_raw22_C_CM4_3V3_IN_0",
+      "net": "VIN_5V",
+      "foreign": {
+        "layer": "top",
+        "net": "CM4_EN1V8",
+        "type": "pcb_trace",
+        "ref": "source_net_58_0:0"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_raw22_C_CM4_3V3_IN_0",
+      "net": "VIN_5V",
+      "foreign": {
+        "layer": "top",
+        "net": "CM4_EN1V8",
+        "type": "pcb_smtpad",
+        "ref": "pcb_smtpad_759"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_raw22_C_CM4_3V3_IN_1",
+      "net": "GND",
+      "foreign": {
+        "layer": "top",
+        "net": "NC:L_CM4_1V8.pin1",
+        "type": "pcb_smtpad",
+        "ref": "pcb_smtpad_764"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_raw22_C_CM4_3V3_OUT_0",
+      "net": "CM4_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "DDR_A3",
+        "type": "pcb_trace",
+        "ref": "source_trace_34_0:29"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_raw22_C_CM4_3V3_OUT_0",
+      "net": "CM4_3V3",
+      "foreign": {
+        "layer": "top",
+        "net": "DDR_A3",
+        "type": "pcb_trace",
+        "ref": "source_trace_34_0:30"
+      },
+      "gapMm": 0.0
+    },
+    {
+      "pad": "pcb_smtpad_raw22_C_CM4_3V3_OUT_1",
+      "net": "GND",
+      "foreign": {
+        "layer": "top",
+        "net": "RUN_PG",
+        "type": "pcb_trace",
+        "ref": "source_net_55_1:74"
+      },
+      "gapMm": 1.7763568394002505e-15
+    },
+    {
+      "pad": "pcb_smtpad_raw22_C_CM4_3V3_OUT_1",
+      "net": "GND",
+      "foreign": {
+        "layer": "top",
+        "net": "RUN_PG",
+        "type": "pcb_trace",
+        "ref": "source_net_55_1:72"
+      },
+      "gapMm": 0.061836911173599615
+    },
+    {
+      "pad": "pcb_smtpad_raw22_C_CM4_3V3_OUT_1",
+      "net": "GND",
+      "foreign": {
+        "layer": "top",
+        "net": "RUN_PG",
+        "type": "pcb_trace",
+        "ref": "source_net_55_1:73"
+      },
+      "gapMm": 1.7763568394002505e-15
+    }
+  ],
+  "projectedDdrGuardPads": [
+    "pcb_smtpad_raw22_C_CM4_3V3_OUT_0"
+  ],
+  "foreignDrillFindings": [
+    {
+      "pad": "pcb_smtpad_raw22_U_CM4_3V3_0",
+      "via": "m_via_422",
+      "gapMm": 0.0,
+      "x": -15.999899999999997,
+      "y": 10.649999999999999,
+      "net": "GPIO_IO"
+    },
+    {
+      "pad": "pcb_smtpad_raw22_U_CM4_3V3_1",
+      "via": "m_via_421",
+      "gapMm": 0.0,
+      "x": -15.999899999999997,
+      "y": 11.600000000000001,
+      "net": "GND"
+    },
+    {
+      "pad": "pcb_smtpad_raw22_C_CM4_3V3_IN_0",
+      "via": "m_via_430",
+      "gapMm": 0.0,
+      "x": -16.89999999999999,
+      "y": 13.967199999999998,
+      "net": "CM4_3V3"
+    }
+  ],
+  "bodyEnvelopeFindings": [
+    {
+      "component": "pcb_component_raw22_C_CM4_3V3_IN",
+      "retained": "L_CM4_1V8",
+      "gapMm": 0.0,
+      "retainedBodyContract": "nativeFootprintEnvelopeConservative"
+    }
+  ],
+  "edgeFindings": [],
+  "scopedProjectionPass": false,
+  "manufacturingReady": false
+}
