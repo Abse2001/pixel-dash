@@ -1,0 +1,90 @@
+{
+  "allPassed": true,
+  "syntheticOnly": true,
+  "hardwareTested": false,
+  "controls": [
+    {
+      "case": "expectedActive",
+      "input": "LCDC_RASTER_CTRL_REG: 00000001\nLCDC_RASTER_TIMING_2_REG: 03512345\n",
+      "exitCode": 0,
+      "result": {
+        "passed": true,
+        "rasterEnabled": true,
+        "timing2": "0x03512345",
+        "polarityMask": "0x03400000",
+        "expectedMask": "0x03400000",
+        "scope": "Readback-content arithmetic only. Operator must bind actual board/image/time/capture provenance. Not pin51 timing, EP65/die-VSS, receiver threshold or manufacturing qualification.",
+        "hardwareProvenanceVerified": false
+      }
+    },
+    {
+      "case": "oldIgnoredFlags",
+      "input": "LCDC_RASTER_CTRL_REG: 00000001\nLCDC_RASTER_TIMING_2_REG: 02112345\n",
+      "exitCode": 1,
+      "result": {
+        "passed": false,
+        "rasterEnabled": true,
+        "timing2": "0x02112345",
+        "polarityMask": "0x02000000",
+        "expectedMask": "0x03400000",
+        "scope": "Readback-content arithmetic only. Operator must bind actual board/image/time/capture provenance. Not pin51 timing, EP65/die-VSS, receiver threshold or manufacturing qualification.",
+        "hardwareProvenanceVerified": false
+      }
+    },
+    {
+      "case": "rasterOff",
+      "input": "LCDC_RASTER_CTRL_REG: 00000000\nLCDC_RASTER_TIMING_2_REG: 03512345\n",
+      "exitCode": 1,
+      "result": {
+        "passed": false,
+        "rasterEnabled": false,
+        "timing2": "0x03512345",
+        "polarityMask": "0x03400000",
+        "expectedMask": "0x03400000",
+        "scope": "Readback-content arithmetic only. Operator must bind actual board/image/time/capture provenance. Not pin51 timing, EP65/die-VSS, receiver threshold or manufacturing qualification.",
+        "hardwareProvenanceVerified": false
+      }
+    },
+    {
+      "case": "missing",
+      "input": "LCDC_RASTER_CTRL_REG: 00000001\n",
+      "exitCode": 1,
+      "result": {
+        "passed": false,
+        "error": "Need exactly one readback line for LCDC_RASTER_TIMING_2_REG",
+        "hardwareProvenanceVerified": false
+      }
+    },
+    {
+      "case": "duplicate",
+      "input": "LCDC_RASTER_CTRL_REG: 00000001\nLCDC_RASTER_TIMING_2_REG: 03400000\nLCDC_RASTER_TIMING_2_REG: 03400000\n",
+      "exitCode": 1,
+      "result": {
+        "passed": false,
+        "error": "Need exactly one readback line for LCDC_RASTER_TIMING_2_REG",
+        "hardwareProvenanceVerified": false
+      }
+    },
+    {
+      "case": "badHex",
+      "input": "LCDC_RASTER_CTRL_REG: 00000001\nLCDC_RASTER_TIMING_2_REG: xyz\n",
+      "exitCode": 1,
+      "result": {
+        "passed": false,
+        "error": "Need an eight-hex readback for LCDC_RASTER_TIMING_2_REG",
+        "hardwareProvenanceVerified": false
+      }
+    },
+    {
+      "case": "malformedDuplicate",
+      "input": "LCDC_RASTER_CTRL_REG: 00000001\nLCDC_RASTER_TIMING_2_REG: 03400000\nLCDC_RASTER_TIMING_2_REG: bad\n",
+      "exitCode": 1,
+      "result": {
+        "passed": false,
+        "error": "Need exactly one readback line for LCDC_RASTER_TIMING_2_REG",
+        "hardwareProvenanceVerified": false
+      }
+    }
+  ],
+  "checkerSha256": "f38c9cc6dd5acc0d79a020755068c13b8d22dada094b5da6c63fb65da26ad1ca"
+}
