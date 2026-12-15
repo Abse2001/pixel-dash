@@ -1,0 +1,13 @@
+# Actual compiled-MS case run (static analytical evidence)
+
+Completed240.15s, one numerical thread,414MB peakRSS,2GiB disk/8GiB address-space guards. All200 requested cases pass:90ADDR/6CK/96write/8read. Exact5address victims and4data victims, both primary-capacitance endpoints, three conditionalRext values, stockfull100/80/120-bit patterns and staticwriteRTT120/60 are checked by `completeness.json`. This is not transient coverage of all50nets. DQS analog waveform is not covered; stock uses its route flight time as DQ timing reference.
+
+Worst AC lateness across requested cases: ADDR499ps versus stock2100ps criterion; writeDQ350ps and readDQ307ps versus stock1000ps criterion. CK threshold arrival337ps within its1250ps half-period (stock criterion, not receiver setup/hold proof). Worst over/under:ADDR0.17477/0.17496V; CK0.03273/0.03273V; write0/0V; read0.23786/0.23999V. These source-ramp/model/package assumptions are in the contract; no hardware timing/PHY calibration is inferred.
+
+Every stock numerical helper is byte-identical. Diff changes case parameters/labels, records case verdicts and uses a stricter all-requested-cases conjunction in the summary instead of electing any passing setting. Independent recovery peer confirmed15helper ASTs, numericalprefix, simulate/judgecalls and threeinlinegoodpredicates plusclockthreshold unchanged. No solver thresholds were relaxed.
+
+`solver.log.gz` rawSHA13adb5ebbbfa7583507799579ee5f0ba922119e388e6fadf270c37decdf690f2. The completion checker requires exact case coverage, boolean verdicts, summary and RESULTtext agreement, and completed process status. Eight controls reject missing/empty/rounded/misreported cases, while a deliberately coherent modelFAIL is reported as completed-but-failed. Exit0 alone is never a pass.
+
+Inputs include exact final4f50wire projection, name mapping, stocksolver/fieldsolver and parentnative-binding receipt. `restore-replay.py <new-empty-directory> --python <Python-with-Numpy-and-SciPy>` restores them and recreates the exactc47a5af8 adapter; staging does not launch an extra solver. Its copied bounded runner changes only the explicitly selected interpreter path from the original workspace; then run it and `check-actual-completion.py` as printed. Numeric-runtime versions are recorded. No original/native/frozen DDR inputs are edited. Original source/output bytes and source-case assumptions remain archived separately.
+
+Static120Ω represents the active dynamic-write window only; nominal60/ODT transitions, trueSlow/PVT ramps, actual DQS waveform/phase and CPU input-capacitance bounds remain separate. No firmware/image/native change or physical approval.

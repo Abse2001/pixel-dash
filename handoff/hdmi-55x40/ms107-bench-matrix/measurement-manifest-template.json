@@ -1,0 +1,70 @@
+{
+  "status": "NOT_MEASURED",
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "imageSha256": "7b9c315cdb1aeb5f2fa6b8fa3218053ae1d24833d0f48daeb34958d3db6b17eb",
+  "assembly": "Original MS default GPIO3.3V; no historical extraPCLKcohort/C24 change",
+  "cpuMHz": 600,
+  "ddrClockMHz": 400,
+  "productAmbientRangeEstablished": false,
+  "maximumVinPerContactA": 0.3,
+  "necessaryAggregateVinMaximumA": 1.8,
+  "equalSharingAssumed": false,
+  "vinPins": [
+    77,
+    79,
+    81,
+    83,
+    85,
+    87
+  ],
+  "outputs": {
+    "3.3": {
+      "pins": [
+        84,
+        86
+      ],
+      "referenceTargetA": 0.6,
+      "guaranteedUsableRatingEstablished": false,
+      "projectVoltageScreenV": [
+        3.2175,
+        3.3825
+      ]
+    },
+    "1.8": {
+      "pins": [
+        88,
+        90
+      ],
+      "referenceTargetA": 0.6,
+      "guaranteedUsableRatingEstablished": false,
+      "projectVoltageScreenV": [
+        1.755,
+        1.845
+      ]
+    }
+  },
+  "thermalUpperLimitsC": {
+    "regulatorJunction": 125,
+    "exactCpuDgradeJunction": 90,
+    "exactDdrITcase": 95,
+    "connectorIncludingCurrentRise": 85,
+    "retainedX5Rcase": 85
+  },
+  "evidenceRecords": [],
+  "requiredEvidenceFields": [
+    "boardSerial",
+    "nativeSha256",
+    "imageSha256",
+    "fittedBOM",
+    "supplyVoltageV",
+    "loadProfile",
+    "ambientC",
+    "instrumentCalibration",
+    "fixtureAndProbeLoading",
+    "uncertainty",
+    "captureFilesAndSha256",
+    "actualLimitSourceAndComparison"
+  ],
+  "hardwareTested": false,
+  "manufacturingApproval": false
+}

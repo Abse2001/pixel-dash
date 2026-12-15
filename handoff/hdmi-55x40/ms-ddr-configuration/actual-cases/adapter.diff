@@ -1,0 +1,102 @@
+--- stock/ddr_si3.py
++++ actual/ddr_actual_ms.py
+@@ -147,8 +147,18 @@
+         else: hold_lo = max(hold_lo, seg[f:].max()); un = max(un, -float(seg.min()))
+     return dict(late=late * DT * 1e12, hi=hold, lo=hold_lo, ov=ov, un=un)
+ 
++
++ACTUAL_ADDR_RON = (49.104594, 49.9, 50.701394)
++ACTUAL_CLOCK_RON = (43.21204272, 43.912, 44.61722672)
++ACTUAL_ADDR_CD = (1.9e-12, 4.1e-12)
++ACTUAL_CLOCK_CD = (1.9e-12, 3.5e-12)
++ACTUAL_WRITE_CD = (2.3e-12, 3.7e-12)
++ACTUAL_CASE_CONTRACT = {'scope': 'Actual compiled MS boot nominal settings plus explicitly conditional resistor/capacitance static sensitivities. No firmware/native change or hardware qualification.', 'nativeSha256': '4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6', 'addrWriteRonOhm': (49.104594, 49.9, 50.701394), 'clockRonOhm': (43.21204272, 43.912, 44.61722672), 'readDramRonOhm': [40.0], 'staticWriteRttOhm': [120.0, 60.0], 'addrCdiePf': [1.9, 4.1], 'clockCdiePf': [1.9, 3.5], 'writeCdiePf': [2.3, 3.7], 'readCpuCdiePf': [2.5], 'stockSourceRampsPs': {'addr': 250, 'clock': 200, 'data': 150}, 'bitCounts': {'addr': 100, 'clock': 80, 'data': 120}, 'patterns': 'Unmodified stockselection and PRBS/aggressorpatterns; allstockvictims', 'packagePartition': 'Existing0.5pF receiverPCBnode plus1.5nH beforeCdie; primarywholeballcap minus0.5 is a declaredapproximation, not deembedding', 'DQSanalogWaveformCoverage': False, 'DQSscope': 'Stock onlyusesDQSrouteflight as DQtimingreference. CK43.912Ohm waveform cases do not implyDQSanalogcoverage.', 'dynamicODTtransitionModeled': False, 'temperatureScope': 'Ronendpoints deriveinitial1%+100ppm/60K resistorfactor only; notIOcalibration/PVT-guaranteedRon', 'readCpuCapPrimaryBoundEstablished': False, 'numericSlowSlewGuaranteeEstablished': False}
++
+ if __name__ == "__main__":
+     NB = int(os.environ.get("NB", 100))
++    actual_case_results = []
++    print("ACTUAL_MS_CASE_CONTRACT " + json.dumps(ACTUAL_CASE_CONTRACT, sort_keys=True), flush=True)
+     data = lambda n: n.startswith(("DDR_D", "DDR_DQ"))
+     ctrl = [n for n in routes if not data(n) and n not in ("DDR_CK", "DDR_CKn", "DDR_RESETn")]
+     combos = list(itertools.product(OUTER, INNER))
+@@ -177,7 +187,7 @@
+         byscore = sorted(ctrl, key=score, reverse=True)
+         picked = list(dict.fromkeys(byscore[:2] + [max(ctrl, key=lambda n: mm(n, "sl"))] + [max(ctrl, key=lambda n: min(mm(n, "sl"), mm(n, "ms")))] + [max(ctrl, key=lambda n: mm(n, "ms"))]))
+     pats = {"against": lambda v: [1 - x for x in v], "with": lambda v: v, "random": None}
+-    cases = [dict(outer=o, inner=i, Rs=rs, Cdie=cd, pat=p) for (o, i), rs, cd, p in itertools.product(combos, (34, 40, 48, 60), (1.5e-12, 3.0e-12), pats)]
++    cases = [dict(outer=o, inner=i, Rs=rs, Cdie=cd, pat=p) for (o, i), rs, cd, p in itertools.product(combos, ACTUAL_ADDR_RON, ACTUAL_ADDR_CD, pats)]
+     vic = prbs7(0x55)
+     def drive(m, l):
+         if l == 1: return vic
+@@ -193,21 +203,22 @@
+             ck = (flight("DDR_CK", c["outer"], c["inner"]) + flight("DDR_CKn", c["outer"], c["inner"])) / 2
+             r = judge(out[:, m, 1], bits[m, 1], steps, int(round(ck / DT)))
+             good = r is not None and r["hi"] >= VREF + 0.09 and r["lo"] <= VREF - 0.09 and r["ov"] <= 0.4 and r["un"] <= 0.4 and r["late"] <= 2500 - 400
++            actual_case_results.append(dict(phase="addr", net=net, case=c, passed=bool(good), metrics=r))
+             key = (c["outer"], c["inner"], c["Rs"]); verdict[key] = verdict.get(key, True) and good
+             w = worst.setdefault(key, dict(late=0, hi=9, lo=-9, ov=0, un=0, ok=True)); w["ok"] = w["ok"] and good
+             if r: w.update(late=max(w["late"], r["late"]), hi=min(w["hi"], r["hi"]), lo=max(w["lo"], r["lo"]), ov=max(w["ov"], r["ov"]), un=max(w["un"], r["un"]))
+         print("  prepreg/inner  Rs | AC135 reached after (<= 2100 ps) | holds high >= (0.765) | holds low <= (0.585) | over / under (<= 0.4 V) | worst of 6 cases (2 die loads x 3 aggressor patterns)")
+         for (o, i, rs), w in worst.items():
+-            print(f"  {o}/{i:5s}  {rs:3d} | {w['late']:5.0f} ps | {w['hi']:.3f} V | {w['lo']:.3f} V | {w['ov']:.3f} / {w['un']:.3f} V | {'OK' if w['ok'] else 'FAIL'}", flush=True)
++            print(f"  {o}/{i:5s}  {rs:.9g} | {w['late']:5.0f} ps | {w['hi']:.3f} V | {w['lo']:.3f} V | {w['ov']:.3f} / {w['un']:.3f} V | {'OK' if w['ok'] else 'FAIL'}", flush=True)
+     print("\nprocessor ADDR/CTRL output impedance settings that pass every simulated net and case, per build:")
+-    for o, i in combos: print(f"  outer {o}, {i} middle prepreg: " + (", ".join(f"{rs} ohm" for rs in (34, 40, 48, 60) if verdict[(o, i, rs)]) or "none"))
++    for o, i in combos: print(f"  outer {o}, {i} middle prepreg: " + (", ".join(f"{rs} ohm" for rs in ACTUAL_ADDR_RON if verdict[(o, i, rs)]) or "none"))
+     # ---- CK / CKn: the pair as routed, complementary drive, 400 MHz ----
+     cells, vias, per = cells_of_cached("DDR_CK")
+     print(f"\nCK / CKn pair as routed (top {per['top']:.2f} mm, layer 4 {per['inner3']:.2f} mm, {len(vias)} vias), 400 MHz, complementary drive; differential level at the memory ball (DDR3L VIHdiff(AC) >= 0.27 V)")
+     # CK is entirely on the outer copper. For the generic sweep, omit duplicate
+     # inner assumptions. A specified supplier stack already has one combination.
+     clock_builds = combos if stackup or per["inner3"] > 0 else [(o, "thin") for o in OUTER]
+-    ckc = [dict(outer=o, inner=i, Rs=rs, Cdie=1.5e-12, pat=None) for (o, i), rs in itertools.product(clock_builds, (34, 40, 48))]
++    ckc = [dict(outer=o, inner=i, Rs=rs, Cdie=cd, pat=None) for (o, i), rs, cd in itertools.product(clock_builds, ACTUAL_CLOCK_RON, ACTUAL_CLOCK_CD)]
+     clk = [k % 2 for k in range(80)]
+     o2, b2, s2 = simulate(ckc, [(k, 0.1) for k, _ in cells], vias, 2, lambda m, l: clk if l == 0 else [1 - x for x in clk], 80, 1.25e-9, 200e-12)
+     ckok = True
+@@ -220,6 +231,7 @@
+             if not ok.any(): okall = False; break
+             lat = max(lat, int(np.argmax(ok)))
+         good = okall and ov <= 0.4 and un <= 0.4; ckok = ckok and good
++        actual_case_results.append(dict(phase="clock", net="DDR_CK/DDR_CKn", case=c, passed=bool(good), metrics=dict(late=lat*DT*1e12, ov=ov, un=un)))
+         print(f"  outer {c['outer']} Rs {c['Rs']}: differential peak {seg.max():.3f} / {seg.min():.3f} V, +-0.27 V reached after {lat * DT * 1e12:.0f} ps of each 1250 ps half period, single-ended over/under {ov:.3f}/{un:.3f} V {'OK' if good else 'FAIL'}")
+     # ---- data bytes: DQ against its strobe, write (processor drives, memory ODT) and read (memory drives) ----
+     # DDR3-800 data: 1.25 ns per bit, rise 150 ps; DDR3L DQ input levels VIH/VIL(AC160), DC90 (JESD79-3-1A).
+@@ -233,10 +245,11 @@
+             cells, vias, per = cells_of_cached(net)
+             print(f"\nbyte {byte} {net}: top {per['top']:.2f} + layer 4 {per['inner3']:.2f} + bottom {per['bottom']:.2f} mm, {len(vias)} vias; DDR3-800 data, {DQB} bits", flush=True)
+             for mode in ("write", "read"):
+-                drives = (34, 40, 48) if mode == "write" else (34, 40)
+-                odts = (60, 120, None) if mode == "write" else (None,)
+-                dcases = [dict(outer=o, inner=i, Rs=rs, Cdie=(1.5e-12 if mode == "write" else 2.5e-12), Rtt=rtt, pat=p)
+-                          for (o, i), rs, rtt, p in itertools.product(builds, drives, odts, ("against", "random"))]
++                drives = ACTUAL_ADDR_RON if mode == "write" else (40.0,)
++                odts = (120.0, 60.0) if mode == "write" else (None,)
++                caps = ACTUAL_WRITE_CD if mode == "write" else (2.5e-12,)
++                dcases = [dict(outer=o, inner=i, Rs=rs, Cdie=cd, Rtt=rtt, pat=p)
++                          for (o, i), rs, rtt, cd, p in itertools.product(builds, drives, odts, caps, ("against", "random"))]
+                 cl = cells if mode == "write" else cells[::-1]
+                 vl = vias if mode == "write" else [len(cells) - k for k in vias]
+                 def ddrive(m, l):
+@@ -248,15 +261,18 @@
+                     dq = flight(strobe, c["outer"], c["inner"])
+                     r = judge(out[:, m, 1], bits[m, 1], steps, int(round(dq / DT)), ac=0.160)
+                     good = r is not None and r["hi"] >= VREF + 0.09 and r["lo"] <= VREF - 0.09 and r["ov"] <= 0.4 and r["un"] <= 0.4 and r["late"] <= 1250 - 250
++                    actual_case_results.append(dict(phase=mode, net=net, case=c, passed=bool(good), metrics=r))
+                     key = (mode, c["Rs"], c["Rtt"]); w = worst.setdefault(key, dict(late=0, hi=9, lo=-9, ov=0, un=0, ok=True)); w["ok"] = w["ok"] and good
+                     if r: w.update(late=max(w["late"], r["late"]), hi=min(w["hi"], r["hi"]), lo=max(w["lo"], r["lo"]), ov=max(w["ov"], r["ov"]), un=max(w["un"], r["un"]))
+                 print(f"  {mode}: drive  ODT | AC160 reached after (<= 1000 ps) | holds high | holds low | over / under | worst of {len(builds)} builds x 2 aggressor patterns")
+                 for (md, rs, rtt), w in worst.items():
+                     dq_settings[(md, rs, rtt)] = dq_settings.get((md, rs, rtt), True) and w["ok"]
+-                    print(f"  {md:5s}  {rs:3d}  {str(rtt or 'off'):>4s} | {w['late']:5.0f} ps | {w['hi']:.3f} V | {w['lo']:.3f} V | {w['ov']:.3f} / {w['un']:.3f} V | {'OK' if w['ok'] else 'FAIL'}", flush=True)
++                    print(f"  {md:5s}  {rs:.9g}  {str(rtt or 'off'):>4s} | {w['late']:5.0f} ps | {w['hi']:.3f} V | {w['lo']:.3f} V | {w['ov']:.3f} / {w['un']:.3f} V | {'OK' if w['ok'] else 'FAIL'}", flush=True)
+     write_ok = [k for k, v in dq_settings.items() if k[0] == "write" and v]; read_ok = [k for k, v in dq_settings.items() if k[0] == "read" and v]
+     dqok = bool(write_ok) and bool(read_ok)
+     print("\ndata settings that pass every simulated net and build: write " + (", ".join(f"{rs} ohm / ODT {rtt or 'off'}" for _, rs, rtt in write_ok) or "none") + "; read " + (", ".join(f"memory {rs} ohm" for _, rs, _ in read_ok) or "none"))
+-    allok = any(all(verdict[(o, i, rs)] for o, i in combos) for rs in (34, 40, 48, 60)) and ckok and dqok
+-    print("\nRESULT: " + ("PASS" if allok else "FAIL") + " - drive settings that pass on every build: " + (", ".join(f"{rs} ohm" for rs in (34, 40, 48, 60) if all(verdict[(o, i, rs)] for o, i in combos)) or "none")
++    allok = all(verdict.values()) and ckok and all(dq_settings.values())
++    print("\nRESULT: " + ("PASS" if allok else "FAIL") + " - drive settings that pass on every build: " + (", ".join(f"{rs} ohm" for rs in ACTUAL_ADDR_RON if all(verdict[(o, i, rs)] for o, i in combos)) or "none")
+           + "; worst flight-time skew to clock/strobe: " + ", ".join(f"{k} {v:.1f} ps" for k, v in worst_skew.items()))
++
++    print("ACTUAL_MS_CASE_RESULTS " + json.dumps(dict(allRequestedStaticCasesPass=bool(allok), hardwareTested=False, DQSanalogWaveformCoverage=False, cases=actual_case_results), default=float, sort_keys=True), flush=True)

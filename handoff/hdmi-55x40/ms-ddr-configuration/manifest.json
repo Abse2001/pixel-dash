@@ -11,6 +11,82 @@
     "bytes": 2126,
     "sha256": "936035beb8c5d899a66dbc4e1645b524894912ff0a2af276385b02b6c3216d7b"
   },
+  "actual-cases/README.md": {
+    "bytes": 2660,
+    "sha256": "43a5987286f7f566232719b1fbddca91b9e3cfe45cc7b694fde987076753344c"
+  },
+  "actual-cases/adapter-receipt.json": {
+    "bytes": 4698,
+    "sha256": "0aa3f9b7480dd127549c67fd2b5c0a115f8cbe2a5f28b5734068cd11c1e48f68"
+  },
+  "actual-cases/adapter.diff": {
+    "bytes": 10929,
+    "sha256": "2d3c48fb64431211b4c64b3bec2ba022e0e69b2d968c3449ee11823ab93270ab"
+  },
+  "actual-cases/case-contract.json": {
+    "bytes": 1456,
+    "sha256": "bf0bd2cef369c0645b14179ee1d92e307804c43ac3f5d7041909d5e90d3be3f9"
+  },
+  "actual-cases/case-results.json.gz": {
+    "bytes": 7668,
+    "sha256": "af0205d6b542e7d9f3a0f7e4e7956b5c73aceecd0fd22fd4857811fe9c6dc042"
+  },
+  "actual-cases/completeness.json": {
+    "bytes": 1133,
+    "sha256": "0dfdbf5c472738445540e2d4a167fa0bcc8578dc6c0dee63a0e396abfb11d9cc"
+  },
+  "actual-cases/completion-controls.json": {
+    "bytes": 3575,
+    "sha256": "593d24cf2bfe7464a2cc95ee3bd371d166c64ba67afb5d105830251e6a26d81b"
+  },
+  "actual-cases/ddr_actual_ms.py.gz": {
+    "bytes": 8522,
+    "sha256": "2b81060fe43976ff6452c99609e44af4cf6450a0a6f544b58d4b67f72040bfc0"
+  },
+  "actual-cases/inputs/ddr/ddr-cpu-ram.routed.json.gz": {
+    "bytes": 41628,
+    "sha256": "740244223270293d1cfbaca8baea358805f859fcc460bf101e4cc51c07e9fa7e"
+  },
+  "actual-cases/inputs/ddr/net-names.json.gz": {
+    "bytes": 319,
+    "sha256": "dc7bf746257ba52a14aeaa091b6bb07f33a9202a79c1184d7615f511bf7e46f1"
+  },
+  "actual-cases/inputs/native-route-binding.json": {
+    "bytes": 2735,
+    "sha256": "b42f4421ddc8d359772cbaead0b456b940a7c8649a5fb52b42d8677b7e452db5"
+  },
+  "actual-cases/inputs/si/ddr_si3.py": {
+    "bytes": 20263,
+    "sha256": "da98d729e865eba63b7d137c24b7fdaf2f91dcef81e764c2799ecbf61c4e7772"
+  },
+  "actual-cases/inputs/si/zo_fd.py": {
+    "bytes": 5624,
+    "sha256": "b19a3e74530680832eb97a388ea14b5616fbe38f49c99d4e6ec592ad1e3a9221"
+  },
+  "actual-cases/numeric-runtime.json": {
+    "bytes": 151,
+    "sha256": "2c2134e141ec058848b061a1038af5a1137a185e10e7d1cf317e3265a5d25f71"
+  },
+  "actual-cases/run-bounded.py": {
+    "bytes": 2571,
+    "sha256": "5966f3fdc20684c7111aeff68e60bc7aefa872ce2a34cde4c226a8b33b8482d3"
+  },
+  "actual-cases/run-status.json": {
+    "bytes": 1136,
+    "sha256": "06368b0f7f0f73e59d6fc6b7b29f3c39b50feea28db0f2522501020c764c16ca"
+  },
+  "actual-cases/solver.log.gz": {
+    "bytes": 10254,
+    "sha256": "393d0f7e2ceedec8eb6675f6d85c79f383662c72c42f93d7efbae1274687b988"
+  },
+  "actual-cases/stock-coverage-source.log.gz": {
+    "bytes": 2016,
+    "sha256": "d6b79c94eb2f8e6ef93c22b7d9c2a18035564641bbda4edfa2113365697130ba"
+  },
+  "actual-cases/worst-metrics.json": {
+    "bytes": 677,
+    "sha256": "cc196137d00c844de927a321ec1413172597ed51f841d10b125d13e65edf8d6a"
+  },
   "actual-spl-board.o.gz": {
     "bytes": 12751,
     "sha256": "07852bce25517ddc8849f49b100eedc573e5d827650797eb6bc6213a11a92222"
@@ -18,6 +94,14 @@
   "actual-spl.elf.gz": {
     "bytes": 702827,
     "sha256": "ffc0e2151d2496c1e24d7d874b31d184241c177018090eb41c15cc29d18761cb"
+  },
+  "build-actual-adapter.py": {
+    "bytes": 6457,
+    "sha256": "3c12797703d034645ef808a988483b9403bde3e4c79cd6e2681ed978ed37c39b"
+  },
+  "check-actual-completion.py": {
+    "bytes": 3496,
+    "sha256": "613b834b0c2115110bd67bf6438f849d82d659855020ba7ebea5c932c83fb918"
   },
   "compiled-configuration.json": {
     "bytes": 8197,
@@ -43,6 +127,10 @@
     "bytes": 2290,
     "sha256": "358f525c7d86bd559395682d4a3e1370de76ab9a7bc85ade0e5636246bbc83f2"
   },
+  "restore-replay.py": {
+    "bytes": 1543,
+    "sha256": "f21ee6b2677c61e23f7af69a2578eaeb1af1e15b65b8508277320cdc7d25d774"
+  },
   "review-case-adapter.py": {
     "bytes": 5803,
     "sha256": "bed371b3b54f1e9538ecb1f4d1d431c049ea19d2e25b2c9a10f977cccb16e5c5"
@@ -58,5 +146,9 @@
   "reviewed-static-adapter/ddr_actual_ms.py": {
     "bytes": 22534,
     "sha256": "c47a5af8f8f39e5f529f2acac5cd632ee55a7b18106e0d212f94d29293545a4e"
+  },
+  "test-completion-controls.py": {
+    "bytes": 2138,
+    "sha256": "85a8e477c5fa77983e53acc22856b478eb8eb3851e3b64295e2dc8ff3d17781d"
   }
 }

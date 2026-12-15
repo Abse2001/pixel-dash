@@ -1,0 +1,36 @@
+{
+  "completedCoverageValidated": true,
+  "allRequestedStaticCasesPass": true,
+  "nominalActiveDynamicWriteSettingsAllCapsPass": true,
+  "phaseCounts": {
+    "addr": 90,
+    "clock": 6,
+    "write": 96,
+    "read": 8
+  },
+  "failedCases": 0,
+  "stockSelectedAddressVictims": [
+    "DDR_A11",
+    "DDR_A4",
+    "DDR_A13",
+    "DDR_A6",
+    "DDR_BA1"
+  ],
+  "stockSelectedDataVictims": [
+    "DDR_D4",
+    "DDR_D3",
+    "DDR_D11",
+    "DDR_D13"
+  ],
+  "caseCount": 200,
+  "processExitCode": 0,
+  "resultText": "PASS",
+  "scope": "Full requested static analytical coverage only. Not all50net transients, DQSanalog, calibratedPVT/dynamicODT or physical qualification.",
+  "hardwareTested": false,
+  "DQSanalogWaveformCoverage": false,
+  "inputSha256": {
+    "/workspace/hdmi-ms4f-ddr-actual-config/solver.log": "13adb5ebbbfa7583507799579ee5f0ba922119e388e6fadf270c37decdf690f2",
+    "/workspace/hdmi-ms4f-ddr-analysis/solver.log": "679d0a292c83b78044fddb858763475c1c7da15d385b627dfce1abc135baaf75",
+    "/workspace/hdmi-ms4f-ddr-actual-config/case-contract.json": "bf0bd2cef369c0645b14179ee1d92e307804c43ac3f5d7041909d5e90d3be3f9"
+  }
+}

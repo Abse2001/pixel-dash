@@ -1,0 +1,31 @@
+{
+  "scope": "Static analytical actual-MS configuration/capacitance/Rext sensitivities only; unchanged stock math and thresholds. Not measured qualification.",
+  "command": [
+    "/workspace/hdmi-exact/venv/bin/python",
+    "/workspace/hdmi-ms4f-ddr-actual-config/si/ddr_actual_ms.py"
+  ],
+  "scriptSha256": "c47a5af8f8f39e5f529f2acac5cd632ee55a7b18106e0d212f94d29293545a4e",
+  "sourceCaseContractSha256": "bf0bd2cef369c0645b14179ee1d92e307804c43ac3f5d7041909d5e90d3be3f9",
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "DDR_STACKUP": "JLC06101H-3313",
+    "NB": "100",
+    "DQ_BITS": "120"
+  },
+  "guardBytes": 2147483648,
+  "memoryCapBytes": 8589934592,
+  "started": 1797378013.745169,
+  "state": "completed",
+  "hardwareTested": false,
+  "pid": 59563,
+  "exitCode": 0,
+  "elapsedSeconds": 240.14850640296936,
+  "maxChildRssKiB": 413664,
+  "minimumFreeBytes": 2294980608,
+  "logSha256": "13adb5ebbbfa7583507799579ee5f0ba922119e388e6fadf270c37decdf690f2",
+  "analyticalAllRequestedStaticCasesPass": true,
+  "evaluatedCases": 200,
+  "DQSanalogWaveformCoverage": false
+}

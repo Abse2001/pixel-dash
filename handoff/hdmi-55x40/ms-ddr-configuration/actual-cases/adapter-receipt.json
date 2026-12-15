@@ -1,0 +1,92 @@
+{
+  "stockSha256": "da98d729e865eba63b7d137c24b7fdaf2f91dcef81e764c2799ecbf61c4e7772",
+  "adapterSha256": "c47a5af8f8f39e5f529f2acac5cd632ee55a7b18106e0d212f94d29293545a4e",
+  "stockHelpersByteIdentical": true,
+  "helperSourceSha256": {
+    "gap_at": "1d9c9b7f7a13fefb811b13e43c36a97fecf798a8f9d6654aa25eda5cf68f345f",
+    "cells_of": "bddf286f87672e53920b7fa525b069cebc5cc47f6bd6b225689eaace553a7e11",
+    "pair_mats": "84670e4f0d6a09e4868bd951fdfb1ec0d3dc0563c7f69fb33d711fbb5d486585",
+    "line_mats": "de2b5802d521c5f4ba378240b2734b51f023a5e90f3f1a7aab3ed4f3ffd19441",
+    "single": "4326ccf07c52485100854bf77ce3c44c2a40d63225a18705fa8265e8377f61d5",
+    "flight": "f76b9764df2b0b579cc8aa2b3bb0fc299fd6590a0d3a6a36e08f41ddd90414ee",
+    "cells_of_cached": "8ad3119c81495f5be4884189b91de30e0543581deec2612922f81be2951b7015",
+    "prbs7": "96415f85a7fc85bab7e012f39c888e284a6c09ba75f2728a5b7ab600e28d8fc3",
+    "simulate": "eda0b707f5a1f0052afa080cb6d7eb0b5aafd804b436951839ada3bcb51617ba",
+    "judge": "e488e3e6d9594b0f485c86272dad25ada3684d50f9211021ec11817b23c572ba"
+  },
+  "stockThresholdMathUnchanged": true,
+  "summaryConjunctionStricterThanStockAnySettingElection": true,
+  "sourceChanges": [
+    {
+      "before": "(34, 40, 48, 60)",
+      "after": "ACTUAL_ADDR_RON",
+      "count": 4
+    },
+    {
+      "before": "(1.5e-12, 3.0e-12)",
+      "after": "ACTUAL_ADDR_CD",
+      "count": 1
+    },
+    {
+      "before": "ckc = [dict(outer=o, inner=i, Rs=rs, Cdie=1.5e-12, pat=None) for (o, i), rs in itertools.product(clock_builds, (34, 40, 48))]",
+      "after": "ckc = [dict(outer=o, inner=i, Rs=rs, Cdie=cd, pat=None) for (o, i), rs, cd in itertools.product(clock_builds, ACTUAL_CLOCK_RON, ACTUAL_CLOCK_CD)]",
+      "count": 1
+    },
+    {
+      "before": "drives = (34, 40, 48) if mode == \"write\" else (34, 40)",
+      "after": "drives = ACTUAL_ADDR_RON if mode == \"write\" else (40.0,)",
+      "count": 1
+    },
+    {
+      "before": "odts = (60, 120, None) if mode == \"write\" else (None,)",
+      "after": "odts = (120.0, 60.0) if mode == \"write\" else (None,)\n                caps = ACTUAL_WRITE_CD if mode == \"write\" else (2.5e-12,)",
+      "count": 1
+    },
+    {
+      "before": "Cdie=(1.5e-12 if mode == \"write\" else 2.5e-12)",
+      "after": "Cdie=cd",
+      "count": 1
+    },
+    {
+      "before": "for (o, i), rs, rtt, p in itertools.product(builds, drives, odts, (\"against\", \"random\"))",
+      "after": "for (o, i), rs, rtt, cd, p in itertools.product(builds, drives, odts, caps, (\"against\", \"random\"))",
+      "count": 1
+    },
+    {
+      "before": "{rs:3d}",
+      "after": "{rs:.9g}",
+      "count": 2
+    },
+    {
+      "before": "allok = any(all(verdict[(o, i, rs)] for o, i in combos) for rs in ACTUAL_ADDR_RON) and ckok and dqok",
+      "after": "allok = all(verdict.values()) and ckok and all(dq_settings.values())",
+      "count": 1
+    },
+    {
+      "before": "    NB = int(os.environ.get(\"NB\", 100))",
+      "after": "    NB = int(os.environ.get(\"NB\", 100))\n    actual_case_results = []\n    print(\"ACTUAL_MS_CASE_CONTRACT \" + json.dumps(ACTUAL_CASE_CONTRACT, sort_keys=True), flush=True)",
+      "count": 1
+    },
+    {
+      "before": "key = (c[\"outer\"], c[\"inner\"], c[\"Rs\"]); verdict[key] = verdict.get(key, True) and good",
+      "after": "actual_case_results.append(dict(phase=\"addr\", net=net, case=c, passed=bool(good), metrics=r))\n            key = (c[\"outer\"], c[\"inner\"], c[\"Rs\"]); verdict[key] = verdict.get(key, True) and good",
+      "count": 1
+    },
+    {
+      "before": "good = okall and ov <= 0.4 and un <= 0.4; ckok = ckok and good",
+      "after": "good = okall and ov <= 0.4 and un <= 0.4; ckok = ckok and good\n        actual_case_results.append(dict(phase=\"clock\", net=\"DDR_CK/DDR_CKn\", case=c, passed=bool(good), metrics=dict(late=lat*DT*1e12, ov=ov, un=un)))",
+      "count": 1
+    },
+    {
+      "before": "key = (mode, c[\"Rs\"], c[\"Rtt\"]); w = worst.setdefault(key, dict(late=0, hi=9, lo=-9, ov=0, un=0, ok=True)); w[\"ok\"] = w[\"ok\"] and good",
+      "after": "actual_case_results.append(dict(phase=mode, net=net, case=c, passed=bool(good), metrics=r))\n                    key = (mode, c[\"Rs\"], c[\"Rtt\"]); w = worst.setdefault(key, dict(late=0, hi=9, lo=-9, ov=0, un=0, ok=True)); w[\"ok\"] = w[\"ok\"] and good",
+      "count": 1
+    }
+  ],
+  "caseContractSha256": "bf0bd2cef369c0645b14179ee1d92e307804c43ac3f5d7041909d5e90d3be3f9",
+  "inputHashes": {
+    "ddr/ddr-cpu-ram.routed.json": "1feea06015cd320fe32955e70a5880e8a7c3ee425aae9f98678f7fb4932821b9",
+    "ddr/net-names.json": "e46fede84b1f6336853a26bd627549deb59e9cff75f44e2f4d25f431a7a0210d"
+  },
+  "solverExecuted": false
+}
