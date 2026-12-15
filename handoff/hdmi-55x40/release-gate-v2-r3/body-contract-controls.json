@@ -1,0 +1,76 @@
+{
+  "nativeSha256": "0a5db20fdaf9821f4acc230e22bb55caf72caba06767f4dcafec19f9b2293a1d",
+  "checkerSha256": "c5ccba604d81f0132a8ef9f626e3e19d38c6c3298cdd1aa1672b474faf0380fb",
+  "catalogueSha256": "24ef27ed4afacd580464f7a8e7dc16d62ea08fdc31bef3f78fc79703b0f8b39e",
+  "cases": [
+    {
+      "case": "actual-U_DDR",
+      "actualCheckerExitCode": 0,
+      "expectedResultVerified": true,
+      "reportSha256": "7738606037dfd008bc8fcf6f0807bda9a233ae8c5ff4611201cb0c4b82b91b7b"
+    },
+    {
+      "case": "actual-U_PMIC",
+      "actualCheckerExitCode": 0,
+      "expectedResultVerified": true,
+      "reportSha256": "85e665abe8b0b4c6e124537a3b1e1d53ffc5a39d849c597b97ce21ef04158fad"
+    },
+    {
+      "case": "actual-R_CM4_1V8_FB1",
+      "actualCheckerExitCode": 0,
+      "expectedResultVerified": true,
+      "reportSha256": "a6a4bfe16c34aa6da48e66b5d03bf34f4b5985f4ef86dfcbd9d9d4c37970a469"
+    },
+    {
+      "case": "actual-R_CM4_1V8_FB2",
+      "actualCheckerExitCode": 0,
+      "expectedResultVerified": true,
+      "reportSha256": "a094760d145d19c6e2a9b9197bb4f38360c0dfe6f17998fb4e6889bd14ecd52c"
+    },
+    {
+      "case": "actual-R_GPIO_3V3",
+      "actualCheckerExitCode": 0,
+      "expectedResultVerified": true,
+      "reportSha256": "746a9f0eb8f4955b35bc2782741c1c5a7edfb4ae7b971163f6130c279d1442c3"
+    },
+    {
+      "case": "DDR-wrong-ball-name",
+      "actualCheckerExitCode": 1,
+      "expectedResultVerified": true,
+      "reportSha256": "bd66e9e22882a0453e46961210672f192799dfb25671a28ad32c835b9649e07e"
+    },
+    {
+      "case": "DDR-duplicate-ball-number",
+      "actualCheckerExitCode": 1,
+      "expectedResultVerified": true,
+      "reportSha256": "f6627753311a401bc185dde00c915ba8c5a50f92dc450b4ad370161f2f1a29e9"
+    },
+    {
+      "case": "DDR-body-axes-contradict-lands",
+      "actualCheckerExitCode": 1,
+      "expectedResultVerified": true,
+      "reportSha256": "ff4d104ed3aa2fbbf62d3b391647a8cc673c5360a2866d7dc08f353e5402af6c"
+    },
+    {
+      "case": "actual-unqualified-C_LS_CT",
+      "actualCheckerExitCode": 1,
+      "expectedResultVerified": true,
+      "reportSha256": "ca1b849fab259baa7ccfc9be4a2bd1326b3c9ff602a6975fed05d5450e45dabf"
+    },
+    {
+      "case": "actual-unqualified-Q_CARRIER_DISCHARGE",
+      "actualCheckerExitCode": 1,
+      "expectedResultVerified": true,
+      "reportSha256": "681a818cdde9378796d6e2c2702e9d4199ad35afcfac8c1bc091bcd0715c135f"
+    },
+    {
+      "case": "similar-unreviewed-MPN",
+      "actualCheckerExitCode": 1,
+      "expectedResultVerified": true,
+      "reportSha256": "294fbb070482f9b3ead02bd6770e0d79befcfe1c86c01fe9836b480ff0044401"
+    }
+  ],
+  "allExpectedResultsVerified": true,
+  "scope": "Body/package/source binding only, not DDR electrical or global native pass",
+  "manufacturingApproval": false
+}

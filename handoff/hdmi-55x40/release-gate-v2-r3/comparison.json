@@ -1,0 +1,207 @@
+{
+  "onlyNewMpnProfiles": [
+    "MT41K512M16VRP-107 IT:P",
+    "PT0402-R-070RL",
+    "RT0402BRB071KL",
+    "RT0402BRB072KL",
+    "TPS65217DRSLR"
+  ],
+  "previousProfilesAndExclusionsUnchanged": true,
+  "revisions": {
+    "v35": {
+      "r2": {
+        "known": 202,
+        "unknown": 23,
+        "findings": 16,
+        "axisFailures": 0
+      },
+      "r3": {
+        "nativeSha256": "0a5db20fdaf9821f4acc230e22bb55caf72caba06767f4dcafec19f9b2293a1d",
+        "knownBodyCount": 207,
+        "unknownBodyCount": 18,
+        "bodyFindings": 18,
+        "axisFailures": 0,
+        "passed": false
+      },
+      "oldBodyFindingsPreserved": true,
+      "resolvedReferences": [
+        "R_CM4_1V8_FB1",
+        "R_CM4_1V8_FB2",
+        "R_GPIO_3V3",
+        "U_DDR",
+        "U_PMIC"
+      ],
+      "newBodyFindings": [
+        {
+          "parts": [
+            "U_CM4_1V8",
+            "R_CM4_1V8_FB1"
+          ],
+          "side": "top",
+          "gapMm": 0.0,
+          "overlapMm2": 0.008750000000000781,
+          "envelopes": [
+            {
+              "bodyMaxMm": [
+                2.25,
+                3.55
+              ],
+              "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+              "sourceComponentSha256": "f30487287601d190dee12959b1b6b8f85f99a7b456db23d2f449719647a5b8a7",
+              "binding": "exact reviewed MPN"
+            },
+            {
+              "bodyMaxMm": [
+                1.1,
+                0.55
+              ],
+              "bodyView": "Exact manufacturer product-sheet maximum length/width/thickness; not a land or lead-envelope fallback",
+              "sourceComponentSha256": "9961cb7bab5291e25ce2fa9f4b91b181ff3f2c57f060a97e7001770029c453f6",
+              "binding": "exact reviewed MPN"
+            }
+          ]
+        },
+        {
+          "parts": [
+            "R_CM4_1V8_FB2",
+            "C_PRECISE_IN_A"
+          ],
+          "side": "top",
+          "gapMm": 0.0,
+          "overlapMm2": 0.19250000000000494,
+          "envelopes": [
+            {
+              "bodyMaxMm": [
+                1.1,
+                0.55
+              ],
+              "bodyView": "Exact manufacturer product-sheet maximum length/width/thickness; not a land or lead-envelope fallback",
+              "sourceComponentSha256": "88c7088f7be57938a6382ebf44fc352bad769c5ec60edb9ec5ba3d00d37e62fb",
+              "binding": "exact reviewed MPN"
+            },
+            {
+              "bodyMaxMm": [
+                1.8,
+                1.0
+              ],
+              "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+              "sourceComponentSha256": "5ea7f9d52167d5ba901c41b898a7f45a287d80d311eb3a2b783306beadc88ad2",
+              "binding": "exact reviewed MPN"
+            }
+          ]
+        }
+      ]
+    },
+    "ms-1.8": {
+      "r2": {
+        "known": 247,
+        "unknown": 21,
+        "findings": 11,
+        "axisFailures": 0
+      },
+      "r3": {
+        "nativeSha256": "850e9f8cc33b0cdf3b561b5e075b5fe397d9cb824be2870e47b9d67b235aee33",
+        "knownBodyCount": 252,
+        "unknownBodyCount": 16,
+        "bodyFindings": 12,
+        "axisFailures": 0,
+        "passed": false
+      },
+      "oldBodyFindingsPreserved": true,
+      "resolvedReferences": [
+        "R_CM4_1V8_FB1",
+        "R_CM4_1V8_FB2",
+        "R_GPIO_1V8",
+        "U_DDR",
+        "U_PMIC"
+      ],
+      "newBodyFindings": [
+        {
+          "parts": [
+            "U_CM4_1V8",
+            "R_CM4_1V8_FB1"
+          ],
+          "side": "top",
+          "gapMm": 0.0,
+          "overlapMm2": 0.008750000000000781,
+          "envelopes": [
+            {
+              "bodyMaxMm": [
+                2.25,
+                3.55
+              ],
+              "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+              "sourceComponentSha256": "f30487287601d190dee12959b1b6b8f85f99a7b456db23d2f449719647a5b8a7",
+              "binding": "exact reviewed MPN"
+            },
+            {
+              "bodyMaxMm": [
+                1.1,
+                0.55
+              ],
+              "bodyView": "Exact manufacturer product-sheet maximum length/width/thickness; not a land or lead-envelope fallback",
+              "sourceComponentSha256": "9961cb7bab5291e25ce2fa9f4b91b181ff3f2c57f060a97e7001770029c453f6",
+              "binding": "exact reviewed MPN"
+            }
+          ]
+        }
+      ]
+    },
+    "ms-3.3": {
+      "r2": {
+        "known": 247,
+        "unknown": 22,
+        "findings": 11,
+        "axisFailures": 0
+      },
+      "r3": {
+        "nativeSha256": "5f0dbdccd268ae7019fff969cc395c500adc8f9d9bc7bdc8e57471a0b83cc53e",
+        "knownBodyCount": 252,
+        "unknownBodyCount": 17,
+        "bodyFindings": 12,
+        "axisFailures": 0,
+        "passed": false
+      },
+      "oldBodyFindingsPreserved": true,
+      "resolvedReferences": [
+        "R_CM4_1V8_FB1",
+        "R_CM4_1V8_FB2",
+        "R_GPIO_3V3",
+        "U_DDR",
+        "U_PMIC"
+      ],
+      "newBodyFindings": [
+        {
+          "parts": [
+            "U_CM4_1V8",
+            "R_CM4_1V8_FB1"
+          ],
+          "side": "top",
+          "gapMm": 0.0,
+          "overlapMm2": 0.008750000000000781,
+          "envelopes": [
+            {
+              "bodyMaxMm": [
+                2.25,
+                3.55
+              ],
+              "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+              "sourceComponentSha256": "f30487287601d190dee12959b1b6b8f85f99a7b456db23d2f449719647a5b8a7",
+              "binding": "exact reviewed MPN"
+            },
+            {
+              "bodyMaxMm": [
+                1.1,
+                0.55
+              ],
+              "bodyView": "Exact manufacturer product-sheet maximum length/width/thickness; not a land or lead-envelope fallback",
+              "sourceComponentSha256": "9961cb7bab5291e25ce2fa9f4b91b181ff3f2c57f060a97e7001770029c453f6",
+              "binding": "exact reviewed MPN"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "manufacturingApproval": false
+}
