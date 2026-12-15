@@ -1,14 +1,16 @@
 {
   "scope": "Source-bound header/pullup max-envelope screen and explicit unadopted move opportunity.",
   "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
-  "checkerSha256": "bd7ed328131799848483ce607c8e860209af8ee3e44f125c53e0443e06f5dd1b",
+  "checkerSha256": "c13c15cf774be7d4f64224279551a788f3d4d499df69c6f058aa92f53a969a6f",
   "factsSha256": "95caf85c14db26ef5e8bef315874def1bf654559428bb0544fe8d2b36c88e6d4",
+  "resistorFactsSha256": "7379fac9da6edc8017ed4d21b65c26f7576cdf43a6344c54f6c7f4dea3a470f5",
   "trials": [
     {
-      "resistorEngineeringSensitivityBodyMm": [
+      "resistorBodyMm": [
         1.05,
         0.55
       ],
+      "role": "Legacy or engineering sensitivity",
       "centerMm": [
         -13.5,
         -18.55
@@ -27,10 +29,11 @@
       "passesPoint1MmForBothBounds": false
     },
     {
-      "resistorEngineeringSensitivityBodyMm": [
+      "resistorBodyMm": [
         1.05,
         0.55
       ],
+      "role": "Legacy or engineering sensitivity",
       "centerMm": [
         -13.9,
         -18.55
@@ -49,10 +52,57 @@
       "passesPoint1MmForBothBounds": true
     },
     {
-      "resistorEngineeringSensitivityBodyMm": [
+      "resistorBodyMm": [
+        1.1,
+        0.55
+      ],
+      "role": "Manufacturer-authored mirrored primary maximum",
+      "centerMm": [
+        -13.5,
+        -18.55
+      ],
+      "adopted": false,
+      "envelopes": {
+        "resin": {
+          "gapMm": 0.015000000000000567,
+          "overlapMm2": 0.0
+        },
+        "overallConservativeOccupied": {
+          "gapMm": 0.0,
+          "overlapMm2": 0.07357500000000108
+        }
+      },
+      "passesPoint1MmForBothBounds": false
+    },
+    {
+      "resistorBodyMm": [
+        1.1,
+        0.55
+      ],
+      "role": "Manufacturer-authored mirrored primary maximum",
+      "centerMm": [
+        -13.9,
+        -18.55
+      ],
+      "adopted": false,
+      "envelopes": {
+        "resin": {
+          "gapMm": 0.2654241887997441,
+          "overlapMm2": 0.0
+        },
+        "overallConservativeOccupied": {
+          "gapMm": 0.2650000000000041,
+          "overlapMm2": 0.0
+        }
+      },
+      "passesPoint1MmForBothBounds": true
+    },
+    {
+      "resistorBodyMm": [
         1.1,
         0.6
       ],
+      "role": "Legacy or engineering sensitivity",
       "centerMm": [
         -13.5,
         -18.55
@@ -71,10 +121,11 @@
       "passesPoint1MmForBothBounds": false
     },
     {
-      "resistorEngineeringSensitivityBodyMm": [
+      "resistorBodyMm": [
         1.1,
         0.6
       ],
+      "role": "Legacy or engineering sensitivity",
       "centerMm": [
         -13.9,
         -18.55
@@ -95,7 +146,8 @@
   ],
   "existingPositionHasRequiredGap": false,
   "proposedMoveHasBothConservativeEnvelopeGaps": true,
-  "exactResistorPrimaryBodyVerified": false,
+  "resistorBodyVerifiedAgainstIdentifiedManufacturerAuthoredMirror": true,
+  "currentManufacturerHostedCopyVerified": false,
   "proposalCopperDrillRouteAndAllNeighborChecksPassed": false,
   "originalNativeModified": false,
   "physicalCollisionMeasured": false,

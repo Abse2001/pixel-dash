@@ -21,4 +21,6 @@ python audit-selected.py /path/to/v17/native-floorplan.circuit.json.gz result.js
   --reserve ../adv-pg-reference-review/ldo-trial.circuit.json
 ```
 
+The final search/audit require the primary package-facts file at the default relative path `../package-body-facts/reviewed-package-facts.json`, SHA256 `e3f800d3a55c4b27930d988bc27126ef08a99edb971efe037639e8669096b765` from independent power checkpoint `7fbc49f47f0530be231877f1e4d5a5044042e4a2`. `--body-facts` can locate those exact bytes elsewhere. The pre-binding final poses from root checkpoint `f90ff42` have identical coordinates and remain the provenance for SI v23; this follow-up adds only source-proof/script bindings.
+
 Python requires Shapely. The native is reconstructible from SI's separate v17 delta; it is not duplicated here.

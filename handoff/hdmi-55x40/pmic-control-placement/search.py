@@ -5,7 +5,8 @@ from shapely.geometry import Point, LineString, box
 from shapely.affinity import rotate, translate, scale
 from shapely.ops import unary_union
 from shapely import STRtree
-p=argparse.ArgumentParser(); p.add_argument('native',type=pathlib.Path);p.add_argument('output',type=pathlib.Path);p.add_argument('--reserve',type=pathlib.Path,action='append',default=[]);a=p.parse_args()
+p=argparse.ArgumentParser(); p.add_argument('native',type=pathlib.Path);p.add_argument('output',type=pathlib.Path);p.add_argument('--reserve',type=pathlib.Path,action='append',default=[]);p.add_argument('--body-facts',type=pathlib.Path,default=pathlib.Path(__file__).resolve().parent.parent/'package-body-facts/reviewed-package-facts.json');a=p.parse_args()
+factsraw=a.body_facts.read_bytes();facts_sha=hashlib.sha256(factsraw).hexdigest();assert facts_sha=='e3f800d3a55c4b27930d988bc27126ef08a99edb971efe037639e8669096b765';facts=json.loads(factsraw);assert facts['families']['DBV0006A']['conservativeBodyXYIncludingFlashMaxMm']==[2.25,3.55]
 b=gzip.decompress(a.native.read_bytes());sha=hashlib.sha256(b).hexdigest()
 assert sha=='3affd4be60dfaaf688ce864dfecb53839efc0b195a40b239ec826f3ed772ee73',sha
 r=json.loads(b);src={q['source_component_id']:q['name'] for q in r if q['type']=='source_component'}
@@ -90,7 +91,7 @@ out=dict(nativeSha256=sha,scriptSha256=hashlib.sha256(pathlib.Path(__file__).rea
  algorithm='Sequential nearest-preferred fullboard grid0.2mm/both sides/four rotations. C_LS_IN/C_LS_CT/C_CM4_PG3 same side as owner IC, ranked by VIN/CT pin distance. Earlier selected parts fixed; no guarantee of completeness/optimum.',
  extraReservation='Two hypothetical TOP1206 bodies1.8x3.4 at21/24,+.8 for separate LT3045 proposal',
  reservedSourceFragments=reserved,
- selectedDbv6BodyOverride=dict(refs=['U_LS','U_CM4_PG3'],canonicalXyMm=[2.25,3.55],bareXyMm=[1.75,3.05],flashEachSideMm=.25,heightMaxMm=1.45,basis='PrimaryTI DBV0006A conservative flash-inclusive body, canonicalpin1lefttop atrotation0; independent power-agent review'),
+ selectedDbv6BodyOverride=dict(refs=['U_LS','U_CM4_PG3'],canonicalXyMm=[2.25,3.55],bareXyMm=[1.75,3.05],flashEachSideMm=.25,heightMaxMm=1.45,factsSha256=facts_sha,factsRepoPath='handoff/hdmi-55x40/package-body-facts/reviewed-package-facts.json',basis='PrimaryTI DBV0006A conservative flash-inclusive body, canonicalpin1lefttop atrotation0; independent power-agent review'),
  screwHeadKeepout='Engineering4.5mm diameter plus.2mm radial assembly target, not a vendor requirement',
  scopeLimitations=['Native component envelopes only; no complete primary body/height proof','Retained non-DDR traces, vias outer copper and pours not treated as movable here or qualified','No control routes added or source/native records changed','Underlying v17 smallLDO2/body conflict and PMIC routing remain unresolved','Capacitor electrical loop and ULS/PG3 sequence not qualified'],
  allRequestedPacked=len(selected)==len(refs),inputNativeModified=False,wholeBoardConnectivityPassed=False,manufacturingHold=True)

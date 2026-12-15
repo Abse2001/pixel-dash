@@ -3,7 +3,8 @@
 import argparse,json,pathlib,gzip,hashlib,math
 from shapely.geometry import Point,LineString,box
 from shapely.affinity import rotate,scale,translate
-p=argparse.ArgumentParser();p.add_argument('native',type=pathlib.Path);p.add_argument('proposal',type=pathlib.Path);p.add_argument('output',type=pathlib.Path);p.add_argument('--reserve',type=pathlib.Path,action='append',default=[]);a=p.parse_args();b=gzip.decompress(a.native.read_bytes());r=json.loads(b);s=json.loads(a.proposal.read_bytes());assert hashlib.sha256(b).hexdigest()==s['nativeSha256']
+p=argparse.ArgumentParser();p.add_argument('native',type=pathlib.Path);p.add_argument('proposal',type=pathlib.Path);p.add_argument('output',type=pathlib.Path);p.add_argument('--reserve',type=pathlib.Path,action='append',default=[]);p.add_argument('--body-facts',type=pathlib.Path,default=pathlib.Path(__file__).resolve().parent.parent/'package-body-facts/reviewed-package-facts.json');a=p.parse_args();b=gzip.decompress(a.native.read_bytes());r=json.loads(b);s=json.loads(a.proposal.read_bytes());assert hashlib.sha256(b).hexdigest()==s['nativeSha256']
+factsraw=a.body_facts.read_bytes();assert hashlib.sha256(factsraw).hexdigest()==s['selectedDbv6BodyOverride']['factsSha256']=='e3f800d3a55c4b27930d988bc27126ef08a99edb971efe037639e8669096b765';assert json.loads(factsraw)['families']['DBV0006A']['conservativeBodyXYIncludingFlashMaxMm']==[2.25,3.55]
 src={q['source_component_id']:q['name'] for q in r if q['type']=='source_component'};pcs={q['pcb_component_id']:q for q in r if q['type']=='pcb_component'};names={k:src[v['source_component_id']] for k,v in pcs.items()};byname={v:k for k,v in names.items()};selected=s['selected'];refs=s['movingRefs'];find=[]
 assert len(selected)==len(refs) and sorted(q['ref'] for q in selected)==sorted(refs),'Incomplete/duplicate proposal'
 def geom(q):
