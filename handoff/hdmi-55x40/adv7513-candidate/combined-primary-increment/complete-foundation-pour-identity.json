@@ -1,0 +1,29 @@
+{
+  "foundationSha256": "8b769a29676e04ada4c50647b910f2a9e4d5044e3b29b114fc1e6b81a71138ac",
+  "candidateSha256": "0a5db20fdaf9821f4acc230e22bb55caf72caba06767f4dcafec19f9b2293a1d",
+  "allFoundationPoursByteEquivalentByRecordEncoding": true,
+  "pourCount": 1024,
+  "siblingPoursImported": 0,
+  "actualPositiveAreaCuts": 0,
+  "knownGenuineCutFailuresRejected": [
+    {
+      "test": "empty-genuine-cut",
+      "rejected": true
+    },
+    {
+      "test": "NaN-genuine-cut",
+      "rejected": true
+    },
+    {
+      "test": "sub-threshold-genuine-cut",
+      "rejected": true
+    },
+    {
+      "test": "zero-area-boundary-touch-retains-original-bytes",
+      "passed": true
+    }
+  ],
+  "minimumRelevantActualPourGapMm": 0.10087834107672032,
+  "protectedDdrPlaneRebaseline": false,
+  "wholeNativeSiQualified": false
+}

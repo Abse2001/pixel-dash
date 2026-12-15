@@ -1,0 +1,1078 @@
+{
+  "gateVersion": 2,
+  "nativeSha256": "0a5db20fdaf9821f4acc230e22bb55caf72caba06767f4dcafec19f9b2293a1d",
+  "checkerSha256": "0492a5118930d1abbc46ebd7531a2a211a8867962898061eac676f8590d20cbb",
+  "sharedContractCheckerSha256": "c54ca415ce60c3e0aed4f87dfc973fc65fdb4aa9ddfb310dc5b0decc6b46bb17",
+  "bodyCatalogSha256": "b87e7215a9ba8487231976458a021a2a68151a45e730fdc4a615a4b83e44ad9b",
+  "scope": "All cross-component same-side body pairs; unknown envelopes fail, no native-bound fallback.",
+  "componentCount": 235,
+  "knownBodyCount": 187,
+  "unknownBodies": [
+    {
+      "reference": "U_DDR",
+      "sourceComponentId": "source_component_1",
+      "exactMpn": "MT41K512M16VRP-107 IT:P",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "U_PMIC",
+      "sourceComponentId": "source_component_7",
+      "exactMpn": "TPS65217DRSLR",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "C_LS_CT",
+      "sourceComponentId": "source_component_25",
+      "exactMpn": "0402B102K500NT",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "R_CM4_1V8_FB1",
+      "sourceComponentId": "source_component_46",
+      "exactMpn": "RT0402BRB072KL",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "R_CM4_1V8_FB2",
+      "sourceComponentId": "source_component_47",
+      "exactMpn": "RT0402BRB071KL",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "Q_CARRIER_DISCHARGE",
+      "sourceComponentId": "source_component_166",
+      "exactMpn": "DMN2053UW-TP",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "U_CARRIER_LEVEL",
+      "sourceComponentId": "source_component_173",
+      "exactMpn": "TXU0104PWR",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "R_GPIO_3V3",
+      "sourceComponentId": "source_component_195",
+      "exactMpn": "PT0402-R-070RL",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "U_HDMI_ADV",
+      "sourceComponentId": "source_component_adv_U_HDMI_ADV",
+      "exactMpn": "ADV7513BSWZ",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "U_VIDEO_ISO",
+      "sourceComponentId": "source_component_adv_U_VIDEO_ISO",
+      "exactMpn": "SN74AVC24T245NMUR",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "U_ADV_1V8",
+      "sourceComponentId": "source_component_adv_power_U_ADV_1V8",
+      "exactMpn": "TLV75801PDRVR",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "C_ADV_1V8_IN",
+      "sourceComponentId": "source_component_adv_power_C_ADV_1V8_IN",
+      "exactMpn": "CL10K106MP8NRWC",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "C_ADV_1V8_OUT",
+      "sourceComponentId": "source_component_adv_power_C_ADV_1V8_OUT",
+      "exactMpn": "CL10K106MP8NRWC",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "R_ADV_FB_UP",
+      "sourceComponentId": "source_component_adv_power_R_ADV_FB_UP",
+      "exactMpn": "TNPW040224K9BEED",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "R_ADV_FB_DN",
+      "sourceComponentId": "source_component_adv_power_R_ADV_FB_DN",
+      "exactMpn": "TNPW040210K9BEED",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "U_AUX_EFUSE",
+      "sourceComponentId": "source_component_aux300_U_AUX_EFUSE",
+      "exactMpn": "TPS259470LRPWR",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "J_AUX_WIRE",
+      "sourceComponentId": "source_component_aux300_J_AUX_WIRE",
+      "exactMpn": "CUSTOM_2X20AWG_HAND_SOLDER_TERMINATION",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "C_AUX_IN",
+      "sourceComponentId": "source_component_aux300_C_AUX_IN",
+      "exactMpn": "CL10K106MP8NRWC",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "C_AUX_OUT",
+      "sourceComponentId": "source_component_aux300_C_AUX_OUT",
+      "exactMpn": "CL10K106MP8NRWC",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "R_AUX_UV_UP",
+      "sourceComponentId": "source_component_aux300_R_AUX_UV_UP",
+      "exactMpn": "TNPW0402402KBETP",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "R_AUX_UV_DN",
+      "sourceComponentId": "source_component_aux300_R_AUX_UV_DN",
+      "exactMpn": "TNPW0402140KBETP",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "R_AUX_OV_UP",
+      "sourceComponentId": "source_component_aux300_R_AUX_OV_UP",
+      "exactMpn": "TNPW0402402KBETP",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "R_AUX_OV_DN",
+      "sourceComponentId": "source_component_aux300_R_AUX_OV_DN",
+      "exactMpn": "TNPW0402118KBETP",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "R_AUX_ILM",
+      "sourceComponentId": "source_component_aux300_R_AUX_ILM",
+      "exactMpn": "TNPW04021K33BETP",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "C_AUX_DVDT",
+      "sourceComponentId": "source_component_aux300_C_AUX_DVDT",
+      "exactMpn": "CL05B103KB5NNNC",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "U_CARRIER_LIMIT",
+      "sourceComponentId": "source_component_aux300_U_CARRIER_LIMIT",
+      "exactMpn": "TPS2553DBVR",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "R_CARRIER_ILIM",
+      "sourceComponentId": "source_component_aux300_R_CARRIER_ILIM",
+      "exactMpn": "TNPW0402105KBETP",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "C_CARRIER_LIMIT_IN",
+      "sourceComponentId": "source_component_aux300_C_CARRIER_LIMIT_IN",
+      "exactMpn": "CL10K106MP8NRWC",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "U_CM4_3V3_PRECISE",
+      "sourceComponentId": "source_component_aux300_U_CM4_3V3_PRECISE",
+      "exactMpn": "TPS62824ADMQR",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "L_CM4_3V3_PRECISE",
+      "sourceComponentId": "source_component_aux300_L_CM4_3V3_PRECISE",
+      "exactMpn": "TFM201610ALM-R47MTAA",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "C_PRECISE_IN_A",
+      "sourceComponentId": "source_component_aux300_C_PRECISE_IN_A",
+      "exactMpn": "CL10K106MP8NRWC",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "C_PRECISE_IN_B",
+      "sourceComponentId": "source_component_aux300_C_PRECISE_IN_B",
+      "exactMpn": "CL10K106MP8NRWC",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "C_PRECISE_OUT_A",
+      "sourceComponentId": "source_component_aux300_C_PRECISE_OUT_A",
+      "exactMpn": "CL10K106MP8NRWC",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "C_PRECISE_OUT_B",
+      "sourceComponentId": "source_component_aux300_C_PRECISE_OUT_B",
+      "exactMpn": "CL10K106MP8NRWC",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "C_PRECISE_OUT_C",
+      "sourceComponentId": "source_component_aux300_C_PRECISE_OUT_C",
+      "exactMpn": "CL10K106MP8NRWC",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "C_PRECISE_FF",
+      "sourceComponentId": "source_component_aux300_C_PRECISE_FF",
+      "exactMpn": "GRM1555C1H332JA01D",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "R_PRECISE_FB_UP",
+      "sourceComponentId": "source_component_aux300_R_PRECISE_FB_UP",
+      "exactMpn": "TNPW040216K2BYTP",
+      "reason": "No independently reviewed source/MPN body envelope"
+    },
+    {
+      "reference": "R_PRECISE_FB_DN",
+      "sourceComponentId": "source_component_aux300_R_PRECISE_FB_DN",
+      "exactMpn": "TNPW04023K57BYTP",
+      "reason": "No independently reviewed source/MPN body envelope"
+    }
+  ],
+  "explicitlyExcluded": [
+    {
+      "reference": "C_CM4_EN1V8",
+      "kind": "hash-bound reviewed unpopulated assembly record"
+    },
+    {
+      "reference": "TP_WARM_RESET",
+      "kind": "hash-bound archived trace-anchor metadata"
+    },
+    {
+      "reference": "TP_RAW_PI_NLED_ACTIVITY",
+      "kind": "hash-bound archived trace-anchor metadata"
+    },
+    {
+      "reference": "TP_RAW_PI_LED_NPWR",
+      "kind": "hash-bound archived trace-anchor metadata"
+    },
+    {
+      "reference": "TP_RAW_CAMERA_GPIO",
+      "kind": "hash-bound archived trace-anchor metadata"
+    },
+    {
+      "reference": "TP_RAW_SD_PWR_ON",
+      "kind": "hash-bound archived trace-anchor metadata"
+    },
+    {
+      "reference": "TP_RAW_SCL0",
+      "kind": "hash-bound archived trace-anchor metadata"
+    },
+    {
+      "reference": "TP_RAW_SDA0",
+      "kind": "hash-bound archived trace-anchor metadata"
+    },
+    {
+      "reference": "TP_CPU_PORZ",
+      "kind": "hash-bound archived trace-anchor metadata"
+    },
+    {
+      "reference": "TP_CARRIER_PORZ",
+      "kind": "hash-bound archived trace-anchor metadata"
+    }
+  ],
+  "sameSidePairsChecked": 9641,
+  "minimumBodyGapMm": 0.0,
+  "minimumRequiredGapMm": 0.1,
+  "findings": [
+    {
+      "parts": [
+        "U_RUNPG",
+        "R_PU_RUN_PG"
+      ],
+      "side": "top",
+      "gapMm": 0.0,
+      "overlapMm2": 0.008749999999999538,
+      "envelopes": [
+        {
+          "bodyMaxMm": [
+            2.25,
+            3.55
+          ],
+          "bodyView": "Molded body plus documented permitted plan flash; lead span is separate",
+          "sourceComponentSha256": "84669ea614df6e7db01a6eb96906d690be932f3df2e3ef29270ee7c938e393d7",
+          "binding": "exact reviewed MPN"
+        },
+        {
+          "bodyMaxMm": [
+            1.1,
+            0.55
+          ],
+          "bodyView": "Manufacturer-authored archived resistor length/width maxima, bound to actual terminal axis",
+          "sourceComponentSha256": "ce41ce53e9330d11e516ff72d7405c495298791cddb8d30bc7d4259cc905aa8b",
+          "binding": "exact reviewed MPN"
+        }
+      ]
+    },
+    {
+      "parts": [
+        "U_CM4_1V8",
+        "C_CM4_1V8_IN"
+      ],
+      "side": "top",
+      "gapMm": 0.0,
+      "overlapMm2": 0.08999999999999829,
+      "envelopes": [
+        {
+          "bodyMaxMm": [
+            2.25,
+            3.55
+          ],
+          "bodyView": "Molded body plus documented permitted plan flash; lead span is separate",
+          "sourceComponentSha256": "f30487287601d190dee12959b1b6b8f85f99a7b456db23d2f449719647a5b8a7",
+          "binding": "exact reviewed MPN"
+        },
+        {
+          "bodyMaxMm": [
+            1.15,
+            0.65
+          ],
+          "bodyView": "Exact manufacturer reference-sheet maximum length/width, bound to actual terminal axis",
+          "sourceComponentSha256": "af554f0dd4ca76e4eb48a43b70b8b7d3582ad81135d912251dc9126fde743f39",
+          "binding": "exact reviewed MPN"
+        }
+      ]
+    },
+    {
+      "parts": [
+        "U_CM4_1V8",
+        "C_CM4_1V8_OUT"
+      ],
+      "side": "top",
+      "gapMm": 0.0,
+      "overlapMm2": 0.02999999999999801,
+      "envelopes": [
+        {
+          "bodyMaxMm": [
+            2.25,
+            3.55
+          ],
+          "bodyView": "Molded body plus documented permitted plan flash; lead span is separate",
+          "sourceComponentSha256": "f30487287601d190dee12959b1b6b8f85f99a7b456db23d2f449719647a5b8a7",
+          "binding": "exact reviewed MPN"
+        },
+        {
+          "bodyMaxMm": [
+            1.75,
+            0.95
+          ],
+          "bodyView": "Previously reviewed conservative envelope; not a new manufacturer body claim",
+          "sourceComponentSha256": "694461522111f273f967712221726d5fa8168d6a286b3ab2cadbde1332b41b29",
+          "binding": "exact reviewed MPN"
+        }
+      ]
+    },
+    {
+      "parts": [
+        "U_CPU_COLD",
+        "C_CPU_COLD"
+      ],
+      "side": "top",
+      "gapMm": 0.025000000000000355,
+      "overlapMm2": 0.0,
+      "envelopes": [
+        {
+          "bodyMaxMm": [
+            2.25,
+            3.55
+          ],
+          "bodyView": "Molded body plus documented permitted plan flash; lead span is separate",
+          "sourceComponentSha256": "dec9e9389e0a8b02fca89fa5fa0169988846df85d79f40e8d5dfc691028e0793",
+          "binding": "exact reviewed MPN"
+        },
+        {
+          "bodyMaxMm": [
+            1.1,
+            0.6
+          ],
+          "bodyView": "Previously reviewed conservative envelope; not a new manufacturer body claim",
+          "sourceComponentSha256": "04da5ee406011eebd3f1a32f85338dd57c347800ac08e5b52acde5413281a0ec",
+          "binding": "exact reviewed MPN"
+        }
+      ]
+    },
+    {
+      "parts": [
+        "U_CARRIER_DISCHARGE",
+        "C_CARRIER_DISCHARGE"
+      ],
+      "side": "top",
+      "gapMm": 0.07500000000000284,
+      "overlapMm2": 0.0,
+      "envelopes": [
+        {
+          "bodyMaxMm": [
+            1.9,
+            2.65
+          ],
+          "bodyView": "Molded body plus documented permitted plan flash; lead span is separate",
+          "sourceComponentSha256": "71699ebde19912c556d8a0de32c7c77156a753e281671977462a9ae46de9a86c",
+          "binding": "exact reviewed MPN"
+        },
+        {
+          "bodyMaxMm": [
+            1.1,
+            0.6
+          ],
+          "bodyView": "Previously reviewed conservative envelope; not a new manufacturer body claim",
+          "sourceComponentSha256": "c08754f0d7430ae7ed3231dee8ab247e780a65fc30d4e7d8666ec026afdd8782",
+          "binding": "exact reviewed MPN"
+        }
+      ]
+    }
+  ],
+  "axisChecks": [
+    {
+      "reference": "L_PMIC1",
+      "canonicalObservedPinRowDeltaMm": [
+        -2.335,
+        -4.289325414013604e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 2.335,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "L_PMIC2",
+      "canonicalObservedPinRowDeltaMm": [
+        -2.335000000000001,
+        -1.4297751380045353e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 2.335000000000001,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "L_PMIC3",
+      "canonicalObservedPinRowDeltaMm": [
+        -2.335000000000001,
+        -1.4297751380045353e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 2.335000000000001,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_LS",
+      "canonicalObservedPinRowDeltaMm": [
+        0.0,
+        -1.8999999999999995
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        0,
+        1
+      ],
+      "observedPinDistanceMm": 1.8999999999999995,
+      "nominalPinDistanceMm": 1.9,
+      "nominalPitchErrorMm": -4.440892098500626e-16,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_GLOBAL_EN",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.865631999999998,
+        -5.300467290197596e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.865631999999998,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_RUNPG",
+      "canonicalObservedPinRowDeltaMm": [
+        1.1634144591899847e-16,
+        -1.8999999999999986
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        0,
+        1
+      ],
+      "observedPinDistanceMm": 1.8999999999999986,
+      "nominalPinDistanceMm": 1.9,
+      "nominalPitchErrorMm": -1.3322676295501878e-15,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_CM4_1V8",
+      "canonicalObservedPinRowDeltaMm": [
+        0.0,
+        -1.8999999999999986
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        0,
+        1
+      ],
+      "observedPinDistanceMm": 1.8999999999999986,
+      "nominalPinDistanceMm": 1.9,
+      "nominalPitchErrorMm": -1.3322676295501878e-15,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "L_CM4_1V8",
+      "canonicalObservedPinRowDeltaMm": [
+        -2.335000000000001,
+        -1.4297751380045353e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 2.335000000000001,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_CM4_EN1V8",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8656320000000015,
+        -5.3004672901976174e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656320000000015,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_CM4_1V8_IN",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8402320000000003,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_PU_RUN_PG",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8656320000000015,
+        -1.5901401870592852e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656320000000015,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_PU_NMI",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8656319999999997,
+        -1.590140187059282e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656319999999997,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_PU_ID_SD",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8656319999999997,
+        -1.590140187059282e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656319999999997,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_PU_ID_SC",
+      "canonicalObservedPinRowDeltaMm": [
+        0.865631999999998,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.865631999999998,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_PU_WAKE",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8656319999999997,
+        -1.590140187059282e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656319999999997,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_PU_GPIO2",
+      "canonicalObservedPinRowDeltaMm": [
+        0.865631999999998,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.865631999999998,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_PU_GPIO3",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8656320000000033,
+        -5.3004672901976285e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656320000000033,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_PU_SDA0",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8656320000000015,
+        -5.3004672901976174e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656320000000015,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_PU_SCL0",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.865631999999998,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.865631999999998,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_VTP",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8656319999999997,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656319999999997,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_VREF_TOP",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8656320000000006,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656320000000006,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_VREF_BOT",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8656320000000006,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656320000000006,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_CARRIER_HOLD",
+      "canonicalObservedPinRowDeltaMm": [
+        -2.1000000000000014,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 2.1000000000000014,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_PU_SD_PWR_ON",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.865631999999998,
+        -5.300467290197596e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.865631999999998,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_EXTRST",
+      "canonicalObservedPinRowDeltaMm": [
+        1.1634144591899847e-16,
+        -1.8999999999999986
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        0,
+        1
+      ],
+      "observedPinDistanceMm": 1.8999999999999986,
+      "nominalPinDistanceMm": 1.9,
+      "nominalPitchErrorMm": -1.3322676295501878e-15,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_EXTRST_OUT",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.865631999999998,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.865631999999998,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_CARRIER_I2C",
+      "canonicalObservedPinRowDeltaMm": [
+        0.0,
+        1.950000000000001
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        0,
+        1
+      ],
+      "observedPinDistanceMm": 1.950000000000001,
+      "nominalPinDistanceMm": 1.95,
+      "nominalPitchErrorMm": 1.1102230246251565e-15,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_SDA0_OUT",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.865631999999998,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.865631999999998,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_SCL0_OUT",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8656320000000015,
+        -5.3004672901976174e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656320000000015,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_SD_PWR_OUT",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8656320000000015,
+        -5.3004672901976174e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656320000000015,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_CM4_PG3",
+      "canonicalObservedPinRowDeltaMm": [
+        0.0,
+        -1.8999999999999986
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        0,
+        1
+      ],
+      "observedPinDistanceMm": 1.8999999999999986,
+      "nominalPinDistanceMm": 1.9,
+      "nominalPitchErrorMm": -1.3322676295501878e-15,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_CM4_PG1",
+      "canonicalObservedPinRowDeltaMm": [
+        1.1634144591899847e-16,
+        -1.8999999999999986
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        0,
+        1
+      ],
+      "observedPinDistanceMm": 1.8999999999999986,
+      "nominalPinDistanceMm": 1.9,
+      "nominalPitchErrorMm": -1.3322676295501878e-15,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_CPU_COLD",
+      "canonicalObservedPinRowDeltaMm": [
+        1.1634144591899854e-16,
+        -1.9
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        0,
+        1
+      ],
+      "observedPinDistanceMm": 1.9,
+      "nominalPinDistanceMm": 1.9,
+      "nominalPitchErrorMm": 0.0,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_CPU_PORZ",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8656319999999997,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656319999999997,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_CPU_WARM",
+      "canonicalObservedPinRowDeltaMm": [
+        -7.9602041944578e-17,
+        1.3000000000000007
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        0,
+        1
+      ],
+      "observedPinDistanceMm": 1.3000000000000007,
+      "nominalPinDistanceMm": 1.3,
+      "nominalPitchErrorMm": 6.661338147750939e-16,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_WARM_RAW",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8656320000000015,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656320000000015,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_WARM_MR",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8656320000000015,
+        -5.3004672901976174e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656320000000015,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_CARRIER_DISCHARGE",
+      "canonicalObservedPinRowDeltaMm": [
+        -7.9602041944578e-17,
+        1.3000000000000007
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        0,
+        1
+      ],
+      "observedPinDistanceMm": 1.3000000000000007,
+      "nominalPinDistanceMm": 1.3,
+      "nominalPitchErrorMm": 6.661338147750939e-16,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_CARRIER_DUMP",
+      "canonicalObservedPinRowDeltaMm": [
+        -2.1000000000000014,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 2.1000000000000014,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_DUMP_GATE",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.865631999999998,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.865631999999998,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    }
+  ],
+  "axisFailures": [],
+  "passed": false,
+  "heightAndAssemblyProcessQualified": false,
+  "manufacturingApproval": false
+}
