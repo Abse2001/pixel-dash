@@ -1,0 +1,38 @@
+{
+  "scope": "Actual original MS clock-polarity patch rebuild, one compiler job; preserve previous MS103 image independently",
+  "guardBytes": 2147483648,
+  "steps": [
+    {
+      "step": "reconfigure",
+      "command": [
+        "make",
+        "-C",
+        "/workspace/hdmi-release-build/buildroot-2025.02.20",
+        "O=/workspace/hdmi-release-build/output",
+        "BR2_EXTERNAL=/workspace/hdmi-ms-clock-fix/software/am3354-cm4",
+        "-j1",
+        "linux"
+      ],
+      "started": 1797376574.278691,
+      "log": "/workspace/hdmi-ms-original-evidence/ms-clock-reconfigure.log",
+      "pid": 46325,
+      "exitCode": 0,
+      "finished": 1797376606.2858233,
+      "minimumFreeBytes": 2427027456
+    },
+    {
+      "step": "entrypoint",
+      "command": [
+        "/workspace/hdmi-ms-clock-fix/software/am3354-cm4/build.sh",
+        "/workspace/hdmi-release-build"
+      ],
+      "started": 1797376606.2862659,
+      "log": "/workspace/hdmi-ms-original-evidence/ms-clock-entrypoint.log",
+      "pid": 50207,
+      "exitCode": 0,
+      "finished": 1797376636.3045857,
+      "minimumFreeBytes": 2426449920
+    }
+  ],
+  "completed": true
+}

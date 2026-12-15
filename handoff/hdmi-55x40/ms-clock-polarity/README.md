@@ -35,11 +35,13 @@ CPU clock or MS7210 register sequence is changed.
 `verify-clock-polarity.py` compiles the actual resolver function extracted
 from the patched kernel source, with the actual kernel structure/constants.
 Eight primary-derived register vectors cover both edges, mixed edges and
-legacy fallbacks. The old ignored-flags decision fails the MS-DT vector.
+legacy fallbacks. Contradictory positive+negative flags retain the legacy per-field value; malformed combinations are not validated as an error. The current canonical negative-edge-only DT is covered. The old ignored-flags decision fails the MS-DT vector.
 The main verifier additionally requires the real kernel patch, actual
-compiled driver object and explicit DTB edge selection. The preliminary
-host test passes; a real new kernel/image build is still required before
-calling these candidate source changes a completed software artifact.
+compiled driver object and explicit DTB edge selection. The real ARM driver object now compiles and passes these checks. The actual
+`build.sh` entrypoint completed with107/107 checks PASS, then finished image
+compression; `bsp-validation.json` and `completed-image-receipt.json` bind the
+17 source-file hashes, artifacts and actual compiled object. This replaces
+the source-only status, while the old MS103 image remains separately preserved.
 
 This corrects deterministic configuration propagation. It does not establish
 receiver VIH/VIL, EP65/package bounds, actual pin51 setup/hold or the
@@ -47,3 +49,11 @@ undocumented MS initialization registers' internal sampling selection.
 Half-cycle phase intent is not a fabricated electrical timing margin. Board
 register/clock and mounted captures remain required. No manufacturing or
 hardware-boot approval is included.
+
+The retained new engineering image is `MS7210-74M25-FALLING-DRIVE-ENGINEERING-NOT-HARDWARE-BOOTED.img.xz` (6,305,696 bytes), SHA256 `7b9c315cdb1aeb5f2fa6b8fa3218053ae1d24833d0f48daeb34958d3db6b17eb`. Stream decompression matches tested raw202,375,168-byte image SHA256 `5b7a5f6e2d78c9d4b564302e6547ac0b02f9bb7d5f5586310fb37519a1cbcfa9`. KernelzImage is `3c61b33781524035cd3688228e1284129d5f18ccc97eed1eea43e8f86be0fda6`. MLO, SPL, U-Boot and DTB are byte-identical to the prior MS103 release. The actual Linux configuration remains exactly `9f0d11d28e064c8e8eed196808c0f57cd76287b8a43280f65119b8ee9e32fae7`; 600MHz OPP100, GPIO3.3V, RGB565 and74.25MHz/720p60 are unchanged.
+
+Hardware context is final4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6: its only differences from routed035 are200 approved connector paste aperture dimensions. No fitted four-part PCLK cohort or C24 component change is adopted. The image is compatible with that unchanged source/port/copper context; software validation is not a board power/timing/thermal pass. Original contact-current, mounted thermal, pin51 input/package-reference, DDR calibration and assembly process checks remain separate. The image retains original automatic S60ms7210 startup; it is not an OE-disabled first-power safety image.
+
+The build reused only a disposable common-source kernel compile cache to save disk. Before building, exact MS configuration/DTS and all four ADV-modified driver files were restored, and copied display-driver objects removed; no ADV image/configuration was adopted. Pinned-archive restoration recovered pruned Kconfig/Makefile/script/DT-binding inputs when needed. Actual Kbuild then rebuilt the ARM kernel, driver and linked System.map, and the full entrypoint generated and checked the on-card filesystems. Logs and restoration receipts are retained. Those staging helpers describe this workspace's disk-limited recovery, not prerequisites for a fresh build. In a complete repository checkout, use `JOBS=1 software/am3354-cm4/build.sh /absolute/build/work`; the canonical entrypoint downloads full pinned sources and applies the committed Linux patch. Do not use the old MS103 verifier with this new image.
+
+BR2_REPRODUCIBLE is unset. These are repeatable pinned-input build instructions; byte-for-byte reproducibility across independent full builds has not been established. The exact tested image is retained for that reason. Its built project target filesystem showed no host credential/personal-data injection; the receipt scopes that review. No raw202MB image, full buildtree or private primary-PDF dump is published in this packet.

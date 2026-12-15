@@ -1,0 +1,73 @@
+{
+  "scope": "Real original MS build.sh completed including whole-image107-check verifier and compression; no hardware boot or electrical/manufacturing approval.",
+  "softwareFixCommit": "02fd416",
+  "hardwareContextNativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "hardwareContextReason": "Final paste-only4f source/copper/pad/body byte-equivalent to routed035; software changes no hardware or DTS.",
+  "image": {
+    "file": "MS7210-74M25-FALLING-DRIVE-ENGINEERING-NOT-HARDWARE-BOOTED.img.xz",
+    "bytes": 6305696,
+    "sha256": "7b9c315cdb1aeb5f2fa6b8fa3218053ae1d24833d0f48daeb34958d3db6b17eb",
+    "uncompressedSha256": "5b7a5f6e2d78c9d4b564302e6547ac0b02f9bb7d5f5586310fb37519a1cbcfa9",
+    "uncompressedBytes": 202375168,
+    "streamDecompressionMatchesTestedRawImage": true
+  },
+  "checks": 107,
+  "allChecksPassed": true,
+  "sourceFileCount": 17,
+  "actualDriverObjectSha256": "594aecb526f402f19d10d9f2ab3bb25207c8829966442d89e5aa1478c6f79b00",
+  "actualDriverSourceSha256": "ac8b28d5f214e6a9730b89723270c28afce3956f21fc567e6cf294f385aa92d3",
+  "actualLinkedSystemMapSha256": "44ad10a4e2234e68dae1d70655a92d8aa1b622e04f93a12a55d8f0c5b90a91d6",
+  "linuxConfigSha256": "9f0d11d28e064c8e8eed196808c0f57cd76287b8a43280f65119b8ee9e32fae7",
+  "buildrootConfigSha256": "0685a5cbb2c0de1f9e70b142c580c7ea4d4ab69c083f6c9d3e8bc5cac1c00c86",
+  "sourcePlanVerifierReadSha256": "e77a7c4d527b84504dffebdf2b709a033d7c467969b6d4552fb52fcaf27f70ee",
+  "originalMS103ArtifactEquality": {
+    "MLO": true,
+    "am3354-cm4.dtb": true,
+    "rootfs.ext4": false,
+    "zImage": false,
+    "u-boot.img": true,
+    "sdcard.img": false,
+    "u-boot-spl.bin": true
+  },
+  "oldMS103ImageStillRetained": {
+    "path": "handoff/hdmi-55x40/ms7210-cap-replay/MS7210-74M25-ENGINEERING-NOT-HARDWARE-BOOTED.img.xz",
+    "sha256": "077e0f8126b84a47fd644d5b2b98fba18f6b387b2443bc7faab9b3f5fccb39e7"
+  },
+  "pinnedArchives": {
+    "Buildroot": "fa79fa606387b3d485a6cfd30eb2302b2cc30775ffb668f2a1269ff4c9674b6b",
+    "Linux": "74e99aa5e60e242e0a165fed8cb2ea0d054bf7a401f01861d403d75733456613"
+  },
+  "toolchain": {
+    "version": "arm-linux-gcc.br_real (Buildroot 2021.11-12449-g1bef613319) 13.3.0",
+    "wrapperSha256": "a961df5a6133beb2d021c000789ecb18ca918694d8892fa5cfb4d9024210dde6",
+    "cc1Sha256": "42abcb606d3d974213301ffaa94a77720143b382d420da4dc712d1503ae0f306",
+    "target": "arm-buildroot-linux-gnueabihf"
+  },
+  "repeatableFromPinnedInputs": true,
+  "byteForByteIndependentReproductionEstablished": false,
+  "BR2_REPRODUCIBLE": false,
+  "timestampInputs": {
+    "SOURCE_DATE_EPOCH": null,
+    "KBUILD_BUILD_TIMESTAMP": null,
+    "TZ": null,
+    "LC_ALL": "C.UTF-8"
+  },
+  "timestampScope": "Unspecified timestamp environment uses actual build time; logs/status record run timestamps. No reproducibility mode added.",
+  "privacyReview": {
+    "builtFromPinnedBuildrootAndProjectOverlay": true,
+    "targetForbiddenCredentialPathsFound": [],
+    "personalDataOrHostCredentialInjectionObserved": false,
+    "reviewScope": "Project-built target filesystem + source/hash binding and filename scan; not a forensic certification."
+  },
+  "profile": {
+    "video": "720p60/74.25MHz/RGB565 unchanged",
+    "GPIO": "3.3V default unchanged",
+    "CPU": "Existing600MHz OPP100 strong U-Boot selection unchanged; not CONFIG_SYS_MPUCLK500 or a new300MHz profile",
+    "CPU_FREQenabled": false
+  },
+  "hardwareBootTested": false,
+  "ddrPhyCalibrated": false,
+  "receiverElectricalQualification": false,
+  "productionQualified": false,
+  "manufacturingApproval": false
+}

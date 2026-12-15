@@ -1,0 +1,55 @@
+{
+  "scope": "Disposable common-source compiled-cache clone; exact MS config/DTS and all four modified driver files restored before MS-only patch/build. No ADV image or configuration adoption.",
+  "stage": "/workspace/hdmi-release-build/output/build/linux-6.12.117",
+  "cache": "/workspace/hdmi-adv-bsp-build/output/build/linux-6.12.117",
+  "sourceArchiveSha256": "74e99aa5e60e242e0a165fed8cb2ea0d054bf7a401f01861d403d75733456613",
+  "excludedFromDisposableClone": [
+    "Documentation",
+    "arch/* except arm"
+  ],
+  "restoredPrunedArchiveIdenticalFiles": 3735,
+  "restoredPrunedSourceLogicalBytes": 52280481,
+  "restoredModifiedFiles": {
+    "drivers/gpu/drm/tilcdc/tilcdc_crtc.c": {
+      "copiedCacheBeforeSha256": "93b52a2d522c21d2f9cc7038d6acd0e55e023c447ec64732ac5635c347a33d1b",
+      "exactRetainedMSAfterSha256": "5bb041c027cab3b40986b1b6122e66eb5b19e74e497ac9e3f8219f1e26dc6e78"
+    },
+    "drivers/gpu/drm/tilcdc/tilcdc_drv.c": {
+      "copiedCacheBeforeSha256": "0cb7049ad8b634fe47ec91741a8702209530429d6529c90e76e3015edcda340b",
+      "exactRetainedMSAfterSha256": "0cfbb9c20c13605b9d542a3c710e25b284b38ac692cbedbb431e3ea7dccbf175"
+    },
+    "drivers/gpu/drm/tilcdc/tilcdc_drv.h": {
+      "copiedCacheBeforeSha256": "005bfcc052afd353c8788d472cce093d13be53346b9a76ce09572c0caf8a516d",
+      "exactRetainedMSAfterSha256": "14d6fe8f64352dc39e3fe96fc39a8738f9bcfc2acc76eb209512f0e9536d4d5e"
+    },
+    "drivers/gpu/drm/tilcdc/tilcdc_external.c": {
+      "copiedCacheBeforeSha256": "e407a48074f327132bc6855587e82f5723d859b0604c1f7f125a5c048925bcef",
+      "exactRetainedMSAfterSha256": "8725d57e9796101cdc85e3a7e6b1d28df1e590b198eeb0a5974c4e14ba70622c"
+    },
+    ".config": {
+      "copiedCacheBeforeSha256": "1acd102c036efc81b04d333d85b6f8e46d92981358810a80146fb5a3fcef40e5",
+      "exactRetainedMSAfterSha256": "9f0d11d28e064c8e8eed196808c0f57cd76287b8a43280f65119b8ee9e32fae7"
+    },
+    "arch/arm/boot/dts/ti/omap/am3354-cm4.dts": {
+      "copiedCacheBeforeSha256": "8aa454a0bd5c0b27c473fec646a73e8d642e4fad17b84c1d66f6a25b7ba5e66a",
+      "exactRetainedMSAfterSha256": "4df728eea3974d10d9b40f024903f0952569b516cc9d137aa814ca531e391fe5"
+    }
+  },
+  "removedCopiedDriverObjectsToForceBuild": [
+    {
+      "path": "drivers/gpu/drm/tilcdc/tilcdc_crtc.o",
+      "sha256": "04d3de2f0664c24f7868cbc878fa7de396acdf6acf16dff9ce91289fcb955a03"
+    },
+    {
+      "path": "drivers/gpu/drm/tilcdc/tilcdc_drv.o",
+      "sha256": "cdf0e1639b22802f8b12fb9c3197e0c3e584840a2020adbec6916357c8188433"
+    },
+    {
+      "path": "drivers/gpu/drm/tilcdc/tilcdc_external.o",
+      "sha256": "a7460fadfe2ccc7b5cf2aadb459c31c9c8fcbefcac80c254257d1ddedc98170f"
+    }
+  ],
+  "oldMS103ImageAndOriginalADVCacheUntouched": true,
+  "freeBytes": 2447638528,
+  "realNewBuildCompleted": false
+}
