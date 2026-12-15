@@ -1,3 +1,5 @@
+**Historical status superseded:** exact delta transfer/replay is now complete and hash-verified; see [active recovery](../exact-recovery/README.md). No new original-task contact or approval is required for this recovered asset.
+
 # Original-task recovery transfer remains pending
 
 This amendment supersedes any interpretation that every recovery route was exhausted or that the original bytes are known missing.

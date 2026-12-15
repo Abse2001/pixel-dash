@@ -1,0 +1,88 @@
+Building 1 file(s)...
+Building index.circuit.json...
+Generating circuit JSON...
+Circuit JSON written to dist/index/circuit.json
+The "J" prefix is being used with a <chip />, try using it with a <connector /> or <jumper />
+The "J" prefix is being used with a <chip />, try using it with a <connector /> or <jumper />
+The "C" prefix is being used with a <chip />, try using it with a <capacitor />
+The "C" prefix is being used with a <chip />, try using it with a <capacitor />
+The "Q" prefix is being used with a <chip />, try using it with a <transistor />
+The "TP" prefix is being used with a <chip />, try using it with a <testpoint />
+The "TP" prefix is being used with a <chip />, try using it with a <testpoint />
+The "TP" prefix is being used with a <chip />, try using it with a <testpoint />
+The "TP" prefix is being used with a <chip />, try using it with a <testpoint />
+The "TP" prefix is being used with a <chip />, try using it with a <testpoint />
+<trace#1447(from:.U1 > .L3 to:.U_DDR > .A2) /> is missing a name. Add a name prop to make the trace easier to identify.
+<trace#1448(from:.U1 > .M1 to:.U_DDR > .A3) /> is missing a name. Add a name prop to make the trace easier to identify.
+<trace#1449(from:.U1 > .K4 to:.U_DDR > .A7) /> is missing a name. Add a name prop to make the trace easier to identify.
+<trace#1450(from:.U1 > .L2 to:.U_DDR > .B7) /> is missing a name. Add a name prop to make the trace easier to identify.
+<trace#1451(from:.U1 > .L4 to:.U_DDR > .B8) /> is missing a name. Add a name prop to make the trace easier to identify.
+<trace#1452(from:.U1 > .K3 to:.U_DDR > .C2) /> is missing a name. Add a name prop to make the trace easier to identify.
+<trace#1453(from:.U1 > .K1 to:.U_DDR > .C3) /> is missing a name. Add a name prop to make the trace easier to identify.
+<trace#1454(from:.U1 > .L1 to:.U_DDR > .C7) /> is missing a name. Add a name prop to make the trace easier to identify.
+<trace#1455(from:.U1 > .K2 to:.U_DDR > .C8) /> is missing a name. Add a name prop to make the trace easier to identify.
+<trace#1456(from:.U1 > .J2 to:.U_DDR > .D3) /> is missing a name. Add a name prop to make the trace easier to identify.
+U1 has no pin with requires_power=true
+U1 has no pin with requires_ground=true
+All pins on U1 are underspecified (no pinAttributes set)
+U_DDR has no pin with requires_power=true
+U_DDR has no pin with requires_ground=true
+All pins on U_DDR are underspecified (no pinAttributes set)
+J1 has no pin with requires_power=true
+J1 has no pin with requires_ground=true
+All pins on J1 are underspecified (no pinAttributes set)
+J2 has no pin with requires_power=true
+J2 has no pin with requires_ground=true
+All pins on J2 are underspecified (no pinAttributes set)
+U_PMIC has no pin with requires_power=true
+U_PMIC has no pin with requires_ground=true
+All pins on U_PMIC are underspecified (no pinAttributes set)
+U_LS has no pin with requires_power=true
+U_LS has no pin with requires_ground=true
+All pins on U_LS are underspecified (no pinAttributes set)
+U_RUNPG has no pin with requires_power=true
+U_RUNPG has no pin with requires_ground=true
+All pins on U_RUNPG are underspecified (no pinAttributes set)
+U_CM4_3V3 has no pin with requires_power=true
+U_CM4_3V3 has no pin with requires_ground=true
+All pins on U_CM4_3V3 are underspecified (no pinAttributes set)
+U_CM4_1V8 has no pin with requires_power=true
+U_CM4_1V8 has no pin with requires_ground=true
+All pins on U_CM4_1V8 are underspecified (no pinAttributes set)
+C_CM4_EN1V8 has no pin with requires_power=true
+C_CM4_EN1V8 has no pin with requires_ground=true
+All pins on C_CM4_EN1V8 are underspecified (no pinAttributes set)
+J1 is inferred to face y- from its cable insertion center because no explicit footprint insertionDirection is defined, but should face y+ so the connector is accessible from the board edge. Set insertionDirection on the <footprint> to specify the actual direction in the footprint's unrotated orientation; for example, <footprint insertionDirection="from_above"> for a connector accessed from above the PCB (+Z).
+J2 is inferred to face y+ from its cable insertion center because no explicit footprint insertionDirection is defined, but should face y- so the connector is accessible from the board edge. Set insertionDirection on the <footprint> to specify the actual direction in the footprint's unrotated orientation; for example, <footprint insertionDirection="from_above"> for a connector accessed from above the PCB (+Z).
+<chip#1112 name=".TP_WARM_RESET" /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace.
+<chip#1136 name=".TP_RAW_PI_NLED_ACTIVITY" /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace.
+<chip#1137 name=".TP_RAW_PI_LED_NPWR" /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace.
+<chip#1138 name=".TP_RAW_CAMERA_GPIO" /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace.
+<chip#1139 name=".TP_RAW_SD_PWR_ON" /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace.
+<chip#1140 name=".TP_RAW_SCL0" /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace.
+<chip#1141 name=".TP_RAW_SDA0" /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace.
+<chip#1181 name=".TP_CPU_PORZ" /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace.
+<chip#1182 name=".TP_CARRIER_PORZ" /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace.
+U_PMIC has no courtyard
+L_PMIC1 has no courtyard
+L_PMIC2 has no courtyard
+L_PMIC3 has no courtyard
+C_PMIC_LDO1 has no courtyard
+U_LS has no courtyard
+C_LS_CT has no courtyard
+R_GLOBAL_EN has no courtyard
+C_PMIC_LDO2 has no courtyard
+U_RUNPG has no courtyard
+… 8 more source_refdes_convention_warning not shown
+… 113 more source_unnamed_trace_warning not shown
+… 18 more source_no_power_pin_defined_warning not shown
+… 21 more source_no_ground_pin_defined_warning not shown
+… 24 more source_component_pins_underspecified_warning not shown
+… 93 more pcb_component_missing_courtyard_warning not shown
+
+Build complete
+  Circuits  1 passed
+  Output    dist
+
+✓ Done
+Build exiting with code 0: build finished successfully

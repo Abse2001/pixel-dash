@@ -1,0 +1,141 @@
+{
+  "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "inputSha256": {
+    "plan.json": "5f58d504e6ff0f0edff773d1f81487d8a3fec10a0c3733053cbba008a2cd4973",
+    "routes.json": "dbe09e31362e6e331e35af72d26c3cc95c31c0d8b437273761848e27da3da248"
+  },
+  "shapelyVersion": "2.1.2",
+  "toleranceMm": 1e-06,
+  "traceSegments": 21175,
+  "physicalPrimitives": 29692,
+  "omittedTpPads": [],
+  "wireViaHintPairsCovered": 408,
+  "uncoveredWireViaHints": [],
+  "maxBroadPhaseInwardErrorMm": 0.00022588597784681252,
+  "broadPhaseCollarMm": 0.201,
+  "minimumByRule": {
+    "foreignCopperSpacing": {
+      "minimumMm": 0.09005746227283169,
+      "requiredMm": 0.09,
+      "witness": {
+        "layer": "inner2",
+        "objects": [
+          "source_net_48_9:145",
+          "m_pour_2958"
+        ],
+        "kinds": [
+          "track",
+          "pour"
+        ],
+        "nets": [
+          "HDMI_I2C_SCL",
+          "VDDS_DDR"
+        ]
+      }
+    },
+    "bgaPadToTrack": {
+      "minimumMm": 0.09656642022100516,
+      "requiredMm": 0.09,
+      "witness": {
+        "layer": "top",
+        "objects": [
+          "pcb_smtpad_69",
+          "source_net_27_0:76"
+        ],
+        "kinds": [
+          "pad",
+          "track"
+        ],
+        "nets": [
+          "SYSBOOT7",
+          "SYSBOOT12"
+        ]
+      }
+    },
+    "smdPadToTrack": {
+      "minimumMm": 0.10000000000000014,
+      "requiredMm": 0.1,
+      "witness": {
+        "layer": "top",
+        "objects": [
+          "pcb_smtpad_1114",
+          "source_net_2_166:0"
+        ],
+        "kinds": [
+          "pad",
+          "track"
+        ],
+        "nets": [
+          "CPU_PORZ",
+          "GPIO_IO"
+        ]
+      }
+    },
+    "differentNetSmdPadSpacing": {
+      "minimumMm": 0.14999999999999147,
+      "requiredMm": 0.15,
+      "witness": {
+        "layer": "bottom",
+        "objects": [
+          "pcb_smtpad_516",
+          "pcb_smtpad_518"
+        ],
+        "kinds": [
+          "pad",
+          "pad"
+        ],
+        "nets": [
+          "CAMERA_GPIO_OUT",
+          "GLOBAL_EN"
+        ]
+      }
+    },
+    "copperToRoutedBoardEdge": {
+      "minimumMm": 0.20000000000000098,
+      "requiredMm": 0.2,
+      "witness": {
+        "layer": "inner4",
+        "object": "source_net_2_84:0",
+        "kind": "track",
+        "net": "GPIO_IO"
+      }
+    },
+    "traceWidth": {
+      "minimumMm": 0.09,
+      "requiredMm": 0.09,
+      "witness": {
+        "trace": "source_net_49_1",
+        "segment": 0
+      }
+    },
+    "npthToTrack": {
+      "minimumMm": 0.24397403796462447,
+      "requiredMm": 0.2,
+      "witness": {
+        "hole": "pcb_hole_0",
+        "layer": "inner1",
+        "track": "source_net_74_35:0"
+      }
+    }
+  },
+  "comparisonsByRule": {
+    "foreignCopperSpacing": 45858,
+    "bgaPadToTrack": 1035,
+    "smdPadToTrack": 1263,
+    "differentNetSmdPadSpacing": 324,
+    "copperToRoutedBoardEdge": 29692,
+    "traceWidth": 21175,
+    "npthToTrack": 84700
+  },
+  "findingCount": 0,
+  "findings": [],
+  "passed": true,
+  "scope": "Analytic native copper clearance screen. Circle/round-track distances use core distance minus radii.\nBroad-phase polygons only select candidates; they do not determine acceptance distances.\nDrill-specific, CAM, physical assembly/body and electrical checks remain separate.\n",
+  "manufacturingApproval": false,
+  "limitations": [
+    "Signed distances use native BREP polygons, analytic discs/capsules (including pill pads) and rotated rectangles; process tolerances are not modeled.",
+    "Rules checked are general multilayer1oz spacing, pad/track, pad/pad, trace width, routed edge and NPTH-to-track only.",
+    "Drill-specific classes, finished CAM mask/paste/artwork, bodies, supplier process acceptance and electrical qualification remain separate.",
+    "The existing production convention omitting TP_ pads is explicit; no native bytes are changed."
+  ]
+}

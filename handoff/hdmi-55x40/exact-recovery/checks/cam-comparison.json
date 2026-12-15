@@ -1,0 +1,61 @@
+{
+  "variantResults": {
+    "1.8": {
+      "auditPassed": true,
+      "archiveSha256": "4fad65be8405751c3193b5805b69f0002cdafd13bbe58e0c7cb9729b8a84bf6c",
+      "fittedNativeSha256": "850e9f8cc33b0cdf3b561b5e075b5fe397d9cb824be2870e47b9d67b235aee33",
+      "minimumActualPlatedDrillMm": 0.15,
+      "toolDiametersMm": [
+        0.15
+      ],
+      "auditedChecks": 9
+    },
+    "3.3": {
+      "auditPassed": true,
+      "archiveSha256": "e0435ca9f5e872eaa71b58c24fe39c3b942ecbce19f33b0533404a0c6590c5da",
+      "fittedNativeSha256": "5f0dbdccd268ae7019fff969cc395c500adc8f9d9bc7bdc8e57471a0b83cc53e",
+      "minimumActualPlatedDrillMm": 0.15,
+      "toolDiametersMm": [
+        0.15
+      ],
+      "auditedChecks": 9
+    }
+  },
+  "nonPasteArtworkEqualityIgnoringExportTimestamps": {
+    "In2_Cu.gbr": true,
+    "F_SilkScreen.gbr": false,
+    "drill_npth.drl": true,
+    "In3_Cu.gbr": true,
+    "B_Fab.gbr": true,
+    "F_Fab.gbr": true,
+    "In4_Cu.gbr": true,
+    "B_SilkScreen.gbr": true,
+    "In1_Cu.gbr": true,
+    "drill-L1-L6.drl": true,
+    "Edge_Cuts.gbr": true,
+    "B_Cu.gbr": true,
+    "F_Mask.gbr": false,
+    "F_Cu.gbr": false,
+    "B_Mask.gbr": true
+  },
+  "allNonPasteArtworkEqual": false,
+  "manufacturingApproval": false,
+  "parsedGeometryComparison": {
+    "F_SilkScreen.gbr": {
+      "differenceAreaMm2": 0.0,
+      "exactTopologicalEquality": true,
+      "equalWithin1eMinus10Mm2": true
+    },
+    "F_Mask.gbr": {
+      "differenceAreaMm2": 0.0,
+      "exactTopologicalEquality": true,
+      "equalWithin1eMinus10Mm2": true
+    },
+    "F_Cu.gbr": {
+      "differenceAreaMm2": 0.0,
+      "exactTopologicalEquality": true,
+      "equalWithin1eMinus10Mm2": true
+    }
+  },
+  "note": "Text differs in aperture definitions/numbering because variant-only paste adds a global aperture. Geometric comparisons test affected non-paste layers independently. Converter package0.0.125 emits generation header0.0.124; retained as observed."
+}
