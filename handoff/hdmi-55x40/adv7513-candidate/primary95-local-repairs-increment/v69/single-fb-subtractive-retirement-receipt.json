@@ -1,0 +1,2679 @@
+{
+  "inputSha256": "0e15b44a5d4612c15a0e364a9c9d9b533e610a5a74eebba301f133771c779557",
+  "candidateSha256": "faaeaf3ecc0fa4de28894d1eee87f3026771f627fe9049a07eb6141b5caae9dc",
+  "producerSha256": "b1980f2928c24b5b2ca8a3fee0b0d05e947ff69f003da3827235274e8c684b7a",
+  "exactRetiredFbRecord": {
+    "type": "pcb_trace",
+    "pcb_trace_id": "pcb_trace_adv_power_fb",
+    "net_name": "ADV_1V8_FB",
+    "route": [
+      {
+        "route_type": "wire",
+        "x": 25.45,
+        "y": 1.3000000000000007,
+        "width": 0.1,
+        "layer": "bottom"
+      },
+      {
+        "route_type": "wire",
+        "x": 25.45,
+        "y": -1.3000000000000007,
+        "width": 0.1,
+        "layer": "bottom"
+      }
+    ],
+    "subcircuit_id": "subcircuit_source_group_1",
+    "pcb_group_id": "pcb_group_0"
+  },
+  "retiredFbCanonicalSha256": "db58225e87d43ee6f1637b6b4ea73ffb08a1a49c76c26e36f84fee428634eb84",
+  "parentAuthorizationScope": "Separate single exact obsolete foreignFB trace subtraction only. No addition, actualDDR/reference/plane/hole or other-metal change; projected guard not relaxed for any other operation.",
+  "oldRoleAndEndpointsLedgerSha256": "facced1bb6980348303586ca33db416ddf573d2d8e562c0e4e02cbb07b067b4b",
+  "noFunctionalSameNetPadsBeforeRemoval": true,
+  "allOtherNativeRowsByteFieldEqual": true,
+  "zeroAddedCopper": true,
+  "allActualDdrPadTraceViaAndReturnGeometryPreserved": true,
+  "allReferencePoursAndPlanesByteFieldEqual": true,
+  "approved18RecordLedgerPassed": true,
+  "protectionInputSha256": {
+    "source/pipeline/module/ddr/frozen-layout.json": "4e6483b82ac82cc4fe8e79bbf7c23d141e0e8b2be22051818dc8ae8d647a531a",
+    "source/pipeline/module/frozen-inputs/protected-secondary.json": "c163bd03549d01f3cade256ff759aabb896a4378f2be4d9bf9aee64dd9a50ced",
+    "source/pipeline/module/ddr/reference-revision.json": "8f42ff896f4aada03fb0ecb74118dca1444a1a4f314eb11b6d5a89c061d24e29"
+  },
+  "strict438GuardRejectionStillExplicit": true,
+  "oldStrictRejectionReceipt": "/workspace/hdmi-primary95-stub-roi-rejection.json",
+  "removedSupportAll438Metrics": [
+    {
+      "name": "DDR historical box",
+      "layer": null,
+      "distanceMm": 21.150096234808437,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:0:USB0_DM",
+      "layer": "inner1",
+      "distanceMm": 12.560446497649622,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:1:USB0_DM",
+      "layer": "inner4",
+      "distanceMm": 12.928365786703479,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:2:USB0_DM",
+      "layer": "inner4",
+      "distanceMm": 13.299632436639728,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:3:USB0_DM",
+      "layer": "inner4",
+      "distanceMm": 15.396861631415495,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:4:USB0_DM",
+      "layer": "inner4",
+      "distanceMm": 21.941296139101215,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:5:USB0_DP",
+      "layer": "inner1",
+      "distanceMm": 13.33593670786936,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:6:USB0_DP",
+      "layer": "inner1",
+      "distanceMm": 13.578637730878896,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:7:USB0_DP",
+      "layer": "inner1",
+      "distanceMm": 13.603866086884175,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:8:USB0_DP",
+      "layer": "inner1",
+      "distanceMm": 13.726292110322063,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:9:USB0_DP",
+      "layer": "inner1",
+      "distanceMm": 13.752696323714863,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:10:USB0_DP",
+      "layer": "inner1",
+      "distanceMm": 13.87597127268332,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:11:USB0_DP",
+      "layer": "inner1",
+      "distanceMm": 14.214753480249122,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:12:USB0_DP",
+      "layer": "inner1",
+      "distanceMm": 14.343104949947524,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:13:USB0_DP",
+      "layer": "inner4",
+      "distanceMm": 14.413673368325485,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:14:USB0_DP",
+      "layer": "inner4",
+      "distanceMm": 14.524037213360868,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:15:USB0_DP",
+      "layer": "inner4",
+      "distanceMm": 14.6544470644375,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:16:USB0_DP",
+      "layer": "inner4",
+      "distanceMm": 16.07393437268924,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:17:USB0_DP",
+      "layer": "inner4",
+      "distanceMm": 20.917517658243344,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:18:USB0_DP",
+      "layer": "inner4",
+      "distanceMm": 20.974456632364966,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:19:USB0_DP",
+      "layer": "inner4",
+      "distanceMm": 21.113666455533874,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:20:USB0_DP",
+      "layer": "inner4",
+      "distanceMm": 21.17102258360642,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:21:USB0_DP",
+      "layer": "inner4",
+      "distanceMm": 21.310356107023424,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:22:USB0_DP",
+      "layer": "inner4",
+      "distanceMm": 21.368120260055335,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:23:USB0_DP",
+      "layer": "inner4",
+      "distanceMm": 21.507571774162813,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:24:USB0_DP",
+      "layer": "inner4",
+      "distanceMm": 21.565735082783554,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:25:USB0_DP",
+      "layer": "inner4",
+      "distanceMm": 22.26378736712323,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:26:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 12.749996234808444,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:27:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 12.649996234808443,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:28:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 12.349996234808447,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:29:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 11.849996234808447,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:30:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 11.649996234808443,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:31:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 11.649996234808443,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:32:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 11.449996234808442,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:33:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 11.449996234808442,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:34:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 11.277657671008829,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:35:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 11.277657671008829,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:36:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 11.500219011145743,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:37:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 11.619006815658794,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:38:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 11.963853240139608,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:39:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 12.090466479999591,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:40:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 12.122887036195916,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:41:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 13.279786495294617,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:42:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 13.316804608268251,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:43:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 13.447023713971205,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:44:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 13.836013333574682,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:45:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 20.601200265259354,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:46:SD_CLK",
+      "layer": "inner4",
+      "distanceMm": 21.136847399751954,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:47:SD_CLK",
+      "layer": "inner4",
+      "distanceMm": 22.246785558188744,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:48:SD_CLK",
+      "layer": "inner4",
+      "distanceMm": 22.30302571641112,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:49:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 22.998271189734222,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:50:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 23.41575790433211,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:51:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 23.763612245364385,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:52:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 23.903311318270188,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:53:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 23.96233250524812,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:54:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 25.641015569852307,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:55:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 25.701104384195936,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:56:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 25.84116467184571,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:57:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 25.901561318024324,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:58:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 26.04169510534622,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:59:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 26.102390230325092,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:60:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 26.24259427059265,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:61:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 26.303586178072756,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:62:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 26.44385796630423,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:63:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 26.566659701490263,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:64:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 27.128275303709838,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:65:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 27.190222741460403,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:66:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 32.19639619919264,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:67:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 32.22941851381675,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:68:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 32.31483885776156,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:69:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 32.34866766849083,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:70:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 32.43439058454477,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:71:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 32.469018804302884,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:72:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 32.64113918727193,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:73:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 32.676772438021274,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:74:SD_CLK",
+      "layer": "inner1",
+      "distanceMm": 32.76316224092399,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:75:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 11.949996234808442,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:76:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 11.849996234808447,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:77:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 11.449996234808442,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:78:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 11.449996234808442,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:79:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 11.249996234808444,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:80:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 11.249996234808444,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:81:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 11.056888496235047,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:82:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 11.056888496235047,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:83:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 10.971690426244306,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:84:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 10.971690426244306,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:85:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 11.037614617087682,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:86:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 11.149709193362172,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:87:SD_CMD",
+      "layer": "inner4",
+      "distanceMm": 11.420338543104322,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:88:SD_CMD",
+      "layer": "inner4",
+      "distanceMm": 11.542535980714527,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:89:SD_CMD",
+      "layer": "inner4",
+      "distanceMm": 11.806683670309518,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:90:SD_CMD",
+      "layer": "inner4",
+      "distanceMm": 12.061868242219491,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:91:SD_CMD",
+      "layer": "inner4",
+      "distanceMm": 12.23977429382614,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:92:SD_CMD",
+      "layer": "inner4",
+      "distanceMm": 14.070065975703958,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:93:SD_CMD",
+      "layer": "inner4",
+      "distanceMm": 14.110058412278677,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:94:SD_CMD",
+      "layer": "inner4",
+      "distanceMm": 14.904108686187048,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:95:SD_CMD",
+      "layer": "inner4",
+      "distanceMm": 15.121702500795498,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:96:SD_CMD",
+      "layer": "inner4",
+      "distanceMm": 18.78433169896706,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:97:SD_CMD",
+      "layer": "inner4",
+      "distanceMm": 19.36271601247156,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:98:SD_CMD",
+      "layer": "inner4",
+      "distanceMm": 19.50112599540285,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:99:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 19.611346000677717,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:100:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 20.305186788184674,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:101:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 21.868046935239153,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:102:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 22.00887132082243,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:103:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 22.07294989260639,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:104:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 23.059219661397357,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:105:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 23.85080415838545,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:106:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 24.133351134405427,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:107:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 24.473248537142307,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:108:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 24.614604814453685,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:109:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 24.68325178744861,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:110:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 24.824620742592902,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:111:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 25.559890277237493,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:112:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 26.124768839821744,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:113:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 26.34857165987376,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:114:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 26.489736078393232,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:115:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 27.169758565591405,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:116:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 27.181714041332253,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:117:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 34.47653373442756,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:118:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 34.51230024012438,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:119:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 35.379818592354404,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:120:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 35.41805637660922,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:121:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 38.779342770580456,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:122:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 38.8245272385278,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:123:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 38.914225586228596,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:124:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 38.9600234642104,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:125:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 39.04992136169419,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:126:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 39.096323608422814,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:127:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 39.18641919998808,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:128:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 39.23342466643988,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:129:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 39.95704007103901,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:130:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 39.839472669787774,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:131:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 39.70722557619909,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:132:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 38.43466428662048,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:133:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 38.30174565368905,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:134:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 38.21113437333695,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:135:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 38.07822332241724,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:136:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 37.98760536502933,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:137:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 37.721860558017816,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:138:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 37.54055012800411,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:139:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 37.40766238630607,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:140:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 37.226433419849755,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:141:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 37.09349870876532,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:142:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 37.00290145967609,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:143:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 36.86997447421366,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:144:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 36.77937040932717,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:145:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 36.6464512470329,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:146:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 36.55584028549314,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:147:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 36.422929045769386,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:148:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 36.332311105274826,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:149:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 36.19940788942747,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:150:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 36.01820749981587,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:151:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 35.88525564621855,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:152:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 35.79467338546038,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:153:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 35.661729403752325,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:154:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 35.57114018475902,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:155:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 35.43820417767307,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:156:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 35.34760791504525,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:157:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 35.214679987335366,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:158:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 35.12407659409372,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:159:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 34.991156852588205,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:160:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 34.809987041610334,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:161:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 34.67701687186698,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:162:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 34.58645065786705,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:163:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 34.45348850847675,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:164:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 34.362915190377315,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:165:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 34.22996116964978,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:166:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 34.13938065713929,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:167:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 34.00643487558971,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:168:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 33.91584707662553,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:169:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 33.78290964703479,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:170:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 33.60177263440674,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:171:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 33.46878285012817,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:172:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 32.92630931843077,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:173:SD_CMD",
+      "layer": "inner1",
+      "distanceMm": 32.26055411499188,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:174:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 13.549996234808443,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:175:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 13.549996234808443,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:176:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 13.44999623480844,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:177:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 13.44999623480844,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:178:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 13.349996234808447,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:179:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 13.349996234808446,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:180:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 13.349996234808447,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:181:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 13.44999623480844,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:182:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 13.44999623480844,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:183:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 15.649996234808443,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:184:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 15.649996234808443,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:185:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 15.749996234808444,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:186:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 15.749996234808444,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:187:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 15.849996234808447,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:188:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 15.849996234808447,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:189:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 18.049996234808443,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:190:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 18.149996234808444,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:191:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 18.049996234808443,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:192:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 18.049996234808443,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:193:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 18.049996234808443,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:194:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 18.15022507271804,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:195:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 18.154199062676476,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:196:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 18.256585903130127,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:197:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 18.259543033998803,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:198:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 18.759288981874068,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:199:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 18.8626325929481,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:200:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 18.86654865777041,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:201:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 18.970883143345805,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:202:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 18.987300015358976,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:203:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 19.093587429278543,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:204:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 19.100590923354204,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:205:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 19.699054081044927,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:206:SD_DAT0",
+      "layer": "inner4",
+      "distanceMm": 19.806066008528436,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:207:SD_DAT0",
+      "layer": "inner4",
+      "distanceMm": 21.91337280601526,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:208:SD_DAT0",
+      "layer": "inner4",
+      "distanceMm": 22.03228673555624,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:209:SD_DAT0",
+      "layer": "inner4",
+      "distanceMm": 22.149224084809706,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:210:SD_DAT0",
+      "layer": "inner4",
+      "distanceMm": 22.207813030941907,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:211:SD_DAT0",
+      "layer": "inner4",
+      "distanceMm": 22.444594364835048,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:212:SD_DAT0",
+      "layer": "inner4",
+      "distanceMm": 22.465659425608727,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:213:SD_DAT0",
+      "layer": "inner4",
+      "distanceMm": 22.943647733198507,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:214:SD_DAT0",
+      "layer": "inner4",
+      "distanceMm": 23.506752687741518,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:215:SD_DAT0",
+      "layer": "inner4",
+      "distanceMm": 24.393164754815942,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:216:SD_DAT0",
+      "layer": "inner4",
+      "distanceMm": 24.42603827898049,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:217:SD_DAT0",
+      "layer": "inner4",
+      "distanceMm": 27.785023142264844,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:218:SD_DAT0",
+      "layer": "inner4",
+      "distanceMm": 27.877411095515974,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:219:SD_DAT0",
+      "layer": "inner4",
+      "distanceMm": 28.008067392003614,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:220:SD_DAT0",
+      "layer": "inner4",
+      "distanceMm": 28.100455345254733,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:221:SD_DAT0",
+      "layer": "inner4",
+      "distanceMm": 28.231111641742373,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:222:SD_DAT0",
+      "layer": "inner4",
+      "distanceMm": 28.41588765568856,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:223:SD_DAT0",
+      "layer": "inner4",
+      "distanceMm": 28.546543844732273,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:224:SD_DAT0",
+      "layer": "inner4",
+      "distanceMm": 28.638931797983393,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:225:SD_DAT0",
+      "layer": "inner4",
+      "distanceMm": 28.76958809447104,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:226:SD_DAT0",
+      "layer": "inner4",
+      "distanceMm": 28.861976047722163,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:227:SD_DAT0",
+      "layer": "inner4",
+      "distanceMm": 28.992632344209802,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:228:SD_DAT0",
+      "layer": "inner4",
+      "distanceMm": 29.085020297460936,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:229:SD_DAT0",
+      "layer": "inner4",
+      "distanceMm": 29.21567659394857,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:230:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 29.492844580875904,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:231:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 29.761483920130523,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:232:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 29.89257221562823,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:233:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 29.971321335891183,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:234:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 30.10282249668381,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:235:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 30.14277548773681,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:236:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 30.274522849282274,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:237:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 30.314909295410544,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:238:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 30.446897136433726,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:239:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 30.48771124689143,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:240:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 30.619933976438254,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:241:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 30.661170045493893,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:242:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 30.793622200161824,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:243:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 30.877189165395507,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:244:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 31.010006602078455,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:245:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 31.052331283554317,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:246:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 31.185364786209227,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:247:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 31.22809224931288,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:248:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 31.36133677375579,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:249:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 31.40446167218257,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:250:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 31.537912290209007,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:251:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 31.58142935820944,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:252:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 31.715081255026057,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:253:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 31.803137426939006,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:254:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 31.937112204787002,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:255:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 31.9816460502714,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:256:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 32.11581027888331,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:257:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 32.16071855498431,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:258:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 32.295067793043856,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:259:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 32.340345574235656,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:260:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 32.47487548313882,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:261:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 32.520517919446725,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:262:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 32.65522426095773,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:263:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 32.74746538255733,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:264:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 32.882456871933705,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:265:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 32.92904948776669,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:266:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 33.06420694830859,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:267:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 33.11114784107893,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:268:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 33.24646736582063,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:269:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 33.2937520045396,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:270:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 33.429229777136264,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:271:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 33.47685370111388,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:272:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 33.612485993728164,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:273:SD_DAT0",
+      "layer": "inner1",
+      "distanceMm": 33.70863091961591,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:274:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 14.549996234808443,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:275:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 14.849996234808446,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:276:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 16.949996234808438,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:277:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 17.04999623480844,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:278:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 17.94999623480844,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:279:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 18.149996234808444,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:280:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 18.149996234808444,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:281:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 18.249996234808446,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:282:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 18.249996234808446,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:283:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 18.349996234808447,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:284:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 19.64999623480844,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:285:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 19.749996234808446,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:286:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 19.749996234808446,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:287:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 19.849996234808447,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:288:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 19.849996234808447,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:289:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 19.949996234808438,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:290:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 20.44999623480844,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:291:SD_DAT1",
+      "layer": "inner4",
+      "distanceMm": 20.549996234808443,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:292:SD_DAT1",
+      "layer": "inner4",
+      "distanceMm": 20.64999623480844,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:293:SD_DAT1",
+      "layer": "inner4",
+      "distanceMm": 20.749996234808442,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:294:SD_DAT1",
+      "layer": "inner4",
+      "distanceMm": 21.14999623480844,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:295:SD_DAT1",
+      "layer": "inner4",
+      "distanceMm": 21.350190774161636,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:296:SD_DAT1",
+      "layer": "inner4",
+      "distanceMm": 21.061314252310595,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:297:SD_DAT1",
+      "layer": "inner4",
+      "distanceMm": 20.761477578861697,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:298:SD_DAT1",
+      "layer": "inner4",
+      "distanceMm": 20.569263183969166,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:299:SD_DAT1",
+      "layer": "inner4",
+      "distanceMm": 20.569263183969166,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:300:SD_DAT1",
+      "layer": "inner4",
+      "distanceMm": 20.58440674391324,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:301:SD_DAT1",
+      "layer": "inner4",
+      "distanceMm": 20.69022722036828,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:302:SD_DAT1",
+      "layer": "inner4",
+      "distanceMm": 20.718964096637116,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:303:SD_DAT1",
+      "layer": "inner4",
+      "distanceMm": 22.040011690957044,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:304:SD_DAT1",
+      "layer": "inner4",
+      "distanceMm": 22.21070813761327,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:305:SD_DAT1",
+      "layer": "inner4",
+      "distanceMm": 22.327163301930817,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:306:SD_DAT1",
+      "layer": "inner4",
+      "distanceMm": 22.38394659307888,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:307:SD_DAT1",
+      "layer": "inner4",
+      "distanceMm": 22.619770171345706,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:308:SD_DAT1",
+      "layer": "inner4",
+      "distanceMm": 22.640235863550995,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:309:SD_DAT1",
+      "layer": "inner4",
+      "distanceMm": 25.181120228728126,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:310:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 25.499167556571937,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:311:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 26.13112172946476,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:312:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 26.195907461184603,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:313:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 26.32320289812587,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:314:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 26.356325048582313,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:315:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 26.48398219995403,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:316:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 27.292639168990068,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:317:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 28.081439617821637,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:318:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 28.121775243512218,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:319:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 28.38580423630501,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:320:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 28.426763339836732,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:321:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 28.823954151398233,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:322:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 28.865674289777967,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:323:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 29.530080354279594,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:324:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 29.835088186808914,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:325:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 29.969185389313658,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:326:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 30.05902807987015,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:327:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 30.19345549768705,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:328:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 30.23890379948476,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:329:SD_DAT1",
+      "layer": "inner1",
+      "distanceMm": 32.80642983789412,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:330:SD_DAT1",
+      "layer": "inner4",
+      "distanceMm": 32.89430025746483,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:331:SD_DAT1",
+      "layer": "inner4",
+      "distanceMm": 33.02990266986932,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:332:SD_DAT1",
+      "layer": "inner4",
+      "distanceMm": 33.558208752830176,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:333:SD_DAT1",
+      "layer": "inner4",
+      "distanceMm": 33.693513554559985,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:334:SD_DAT1",
+      "layer": "inner4",
+      "distanceMm": 34.31245999179287,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:335:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 11.849996234808447,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:336:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 11.849996234808447,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:337:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 11.75034971329681,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:338:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 11.75034971329681,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:339:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 11.721025463169227,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:340:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 11.721025463169227,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:341:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 11.645444919922099,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:342:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 11.645444919922099,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:343:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 12.123106079247716,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:344:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 12.248889597065027,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:345:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 12.28008093256391,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:346:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 13.430168983225927,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:347:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 13.466033866713461,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:348:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 13.595564226996114,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:349:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 13.978337839325135,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:350:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 20.85832280799083,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:351:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 21.38754973863725,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:352:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 21.5259477731327,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:353:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 22.56106521195555,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:354:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 22.701116459950214,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:355:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 22.76149765815399,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:356:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 26.40945350850636,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:357:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 26.471572042368706,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:358:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 27.03368342740964,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:359:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 27.09621370651097,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:360:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 27.2368085003293,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:361:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 34.01569418699791,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:362:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 34.0522334787621,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:363:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 34.13894951464311,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:364:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 34.17623483990174,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:365:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 34.26322076080033,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:366:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 34.30124561545982,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:367:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 34.38849691166113,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:368:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 34.427254809410655,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:369:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 34.51476702490275,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:370:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 34.554248242455856,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:371:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 34.72984844539962,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:372:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 34.770234303593625,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:373:SD_DAT2",
+      "layer": "inner1",
+      "distanceMm": 34.85831814999657,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:374:SD_DAT3",
+      "layer": "inner1",
+      "distanceMm": 12.94999623480844,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:375:SD_DAT3",
+      "layer": "inner1",
+      "distanceMm": 13.149996234808443,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:376:SD_DAT3",
+      "layer": "inner1",
+      "distanceMm": 13.149996234808443,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:377:SD_DAT3",
+      "layer": "inner1",
+      "distanceMm": 13.249996234808446,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:378:SD_DAT3",
+      "layer": "inner1",
+      "distanceMm": 13.249996234808446,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:379:SD_DAT3",
+      "layer": "inner1",
+      "distanceMm": 13.349996234808447,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:380:SD_DAT3",
+      "layer": "inner1",
+      "distanceMm": 13.249996234808446,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:381:SD_DAT3",
+      "layer": "inner1",
+      "distanceMm": 11.749996234808446,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:382:SD_DAT3",
+      "layer": "inner1",
+      "distanceMm": 11.649996234808443,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:383:SD_DAT3",
+      "layer": "inner1",
+      "distanceMm": 11.349996234808447,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:384:SD_DAT3",
+      "layer": "inner1",
+      "distanceMm": 11.049996234808443,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:385:SD_DAT3",
+      "layer": "inner1",
+      "distanceMm": 10.949996234808442,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:386:SD_DAT3",
+      "layer": "inner1",
+      "distanceMm": 9.849996234808447,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:387:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 9.849996234808447,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:388:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 9.849996234808447,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:389:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 10.251770539862548,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:390:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 10.254110501358866,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:391:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 10.357352343544168,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:392:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 10.858327644604842,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:393:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 11.110107032724724,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:394:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 11.348492254063359,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:395:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 11.47839480763951,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:396:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 11.554192873931985,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:397:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 11.684849170419625,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:398:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 11.799654200129146,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:399:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 13.648084873964692,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:400:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 13.691493322848334,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:401:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 14.496018909720942,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:402:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 14.72978188023606,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:403:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 18.426289507897156,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:404:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 19.26421871299341,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:405:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 19.403844333519945,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:406:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 21.30142307831029,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:407:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 21.86655393771209,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:408:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 22.38767329482742,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:409:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 23.51678544655739,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:410:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 23.742417559137323,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:411:SD_DAT3",
+      "layer": "inner1",
+      "distanceMm": 24.024575169985905,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:412:SD_DAT3",
+      "layer": "inner1",
+      "distanceMm": 24.175793843711716,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:413:SD_DAT3",
+      "layer": "inner1",
+      "distanceMm": 25.586287552183204,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:414:SD_DAT3",
+      "layer": "inner1",
+      "distanceMm": 25.737655421159698,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:415:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 26.01969882846883,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:416:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 26.400693893183313,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:417:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 26.8233750231285,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:418:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 32.3233230799364,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:419:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 32.3546757390327,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:420:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 32.43945997704704,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:421:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 32.47162439500738,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:422:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 32.641894938172754,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:423:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 32.675079107449385,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:424:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 33.10328923233746,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:425:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 33.13812377795636,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:426:SD_DAT3",
+      "layer": "inner4",
+      "distanceMm": 33.50238422476887,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:427:OSC0_IN",
+      "layer": "inner1",
+      "distanceMm": 19.848612674900203,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:428:OSC0_IN",
+      "layer": "inner1",
+      "distanceMm": 21.015350241940954,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:429:OSC0_OUT",
+      "layer": "inner1",
+      "distanceMm": 18.585086877183638,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:430:OSC0_OUT",
+      "layer": "inner1",
+      "distanceMm": 18.585086877183638,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:431:OSC0_OUT",
+      "layer": "inner1",
+      "distanceMm": 18.70009053384328,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:432:OSC0_OUT",
+      "layer": "inner1",
+      "distanceMm": 17.697136343280636,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:433:OSC0_OUT",
+      "layer": "inner1",
+      "distanceMm": 17.533728670464672,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:434:OSC0_OUT",
+      "layer": "inner1",
+      "distanceMm": 17.533728670464672,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "secondary:435:OSC0_OUT",
+      "layer": "inner1",
+      "distanceMm": 19.058615493901332,
+      "intersectionAreaMm2": 0.0
+    },
+    {
+      "name": "current all-layer DDR copper +.5mm",
+      "layer": null,
+      "distanceMm": 0.0,
+      "intersectionAreaMm2": 0.04460084536391054
+    }
+  ],
+  "historical437RoisUnchanged": true,
+  "sameLayerDdrMinimumCopperGapMm": 7.432500000657245,
+  "fullSameRevisionDdrCrosstalkAndReturnSimulationStillRequired": true,
+  "functionalGlobalShortDrillReplayPending": true,
+  "manufacturingHold": true
+}

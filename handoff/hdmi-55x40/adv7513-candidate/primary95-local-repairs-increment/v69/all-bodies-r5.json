@@ -1,0 +1,3945 @@
+{
+  "gateVersion": 2,
+  "catalogueRevision": 5,
+  "nativeSha256": "faaeaf3ecc0fa4de28894d1eee87f3026771f627fe9049a07eb6141b5caae9dc",
+  "checkerSha256": "c5ccba604d81f0132a8ef9f626e3e19d38c6c3298cdd1aa1672b474faf0380fb",
+  "sharedContractCheckerSha256": "f4bd08158025e050d631cdd475f5d30fc0eb8fea63002f54cd9bd022f949a2cd",
+  "bodyCatalogSha256": "c013f111b474866dafa31371aebc676e7d924693274f8b34271701afc0bc85cc",
+  "scope": "All cross-component same-side body pairs; unknown envelopes fail, no native-bound fallback.",
+  "componentCount": 287,
+  "knownBodyCount": 277,
+  "unknownBodies": [
+    {
+      "reference": "J_AUX_WIRE",
+      "sourceComponentId": "source_component_auxlt3041_J_AUX_WIRE",
+      "exactMpn": "CUSTOM_2X20AWG_HAND_SOLDER_TERMINATION",
+      "reason": "No independently reviewed source/MPN body envelope"
+    }
+  ],
+  "explicitlyExcluded": [
+    {
+      "reference": "TP_WARM_RESET",
+      "kind": "hash-bound archived trace-anchor metadata"
+    },
+    {
+      "reference": "TP_RAW_PI_NLED_ACTIVITY",
+      "kind": "hash-bound archived trace-anchor metadata"
+    },
+    {
+      "reference": "TP_RAW_PI_LED_NPWR",
+      "kind": "hash-bound archived trace-anchor metadata"
+    },
+    {
+      "reference": "TP_RAW_CAMERA_GPIO",
+      "kind": "hash-bound archived trace-anchor metadata"
+    },
+    {
+      "reference": "TP_RAW_SD_PWR_ON",
+      "kind": "hash-bound archived trace-anchor metadata"
+    },
+    {
+      "reference": "TP_RAW_SCL0",
+      "kind": "hash-bound archived trace-anchor metadata"
+    },
+    {
+      "reference": "TP_RAW_SDA0",
+      "kind": "hash-bound archived trace-anchor metadata"
+    },
+    {
+      "reference": "TP_CPU_PORZ",
+      "kind": "hash-bound archived trace-anchor metadata"
+    },
+    {
+      "reference": "TP_CARRIER_PORZ",
+      "kind": "hash-bound archived trace-anchor metadata"
+    }
+  ],
+  "sameSidePairsChecked": 21696,
+  "minimumBodyGapMm": 0.0,
+  "minimumRequiredGapMm": 0.1,
+  "findings": [
+    {
+      "parts": [
+        "U_RUNPG",
+        "R_PU_RUN_PG"
+      ],
+      "side": "top",
+      "gapMm": 0.0,
+      "overlapMm2": 0.008749999999999538,
+      "envelopes": [
+        {
+          "bodyMaxMm": [
+            2.25,
+            3.55
+          ],
+          "bodyView": "Molded body plus documented permitted plan flash; lead span is separate",
+          "sourceComponentSha256": "84669ea614df6e7db01a6eb96906d690be932f3df2e3ef29270ee7c938e393d7",
+          "binding": "exact reviewed MPN"
+        },
+        {
+          "bodyMaxMm": [
+            1.1,
+            0.55
+          ],
+          "bodyView": "Manufacturer-authored archived resistor length/width maxima, bound to actual terminal axis",
+          "sourceComponentSha256": "ce41ce53e9330d11e516ff72d7405c495298791cddb8d30bc7d4259cc905aa8b",
+          "binding": "exact reviewed MPN"
+        }
+      ]
+    },
+    {
+      "parts": [
+        "U_RUNPG",
+        "U_HDMI_ADV"
+      ],
+      "side": "top",
+      "gapMm": 0.0,
+      "overlapMm2": 7.987499999999994,
+      "envelopes": [
+        {
+          "bodyMaxMm": [
+            2.25,
+            3.55
+          ],
+          "bodyView": "Molded body plus documented permitted plan flash; lead span is separate",
+          "sourceComponentSha256": "84669ea614df6e7db01a6eb96906d690be932f3df2e3ef29270ee7c938e393d7",
+          "binding": "exact reviewed MPN"
+        },
+        {
+          "bodyMaxMm": [
+            10.2,
+            10.2
+          ],
+          "bodyView": "Manufacturer maximum body, no external flash exclusion printed on reviewed outline; lead span is separate",
+          "sourceComponentSha256": "c933c1f9f274e2cc8f7b9a93b930c290f0d225edc736dd36ac54c98dac1d04e8",
+          "binding": "exact reviewed MPN"
+        }
+      ]
+    },
+    {
+      "parts": [
+        "C_RUNPG",
+        "U_HDMI_ADV"
+      ],
+      "side": "top",
+      "gapMm": 0.0,
+      "overlapMm2": 0.5774999999999992,
+      "envelopes": [
+        {
+          "bodyMaxMm": [
+            1.05,
+            0.55
+          ],
+          "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+          "sourceComponentSha256": "c052337f1e2782f846b13d1752b830cedbc66146c8bf493be3b8c9e88e957cf7",
+          "binding": "exact reviewed MPN"
+        },
+        {
+          "bodyMaxMm": [
+            10.2,
+            10.2
+          ],
+          "bodyView": "Manufacturer maximum body, no external flash exclusion printed on reviewed outline; lead span is separate",
+          "sourceComponentSha256": "c933c1f9f274e2cc8f7b9a93b930c290f0d225edc736dd36ac54c98dac1d04e8",
+          "binding": "exact reviewed MPN"
+        }
+      ]
+    },
+    {
+      "parts": [
+        "R_PU_RUN_PG",
+        "U_HDMI_ADV"
+      ],
+      "side": "top",
+      "gapMm": 0.0,
+      "overlapMm2": 0.6049999999999996,
+      "envelopes": [
+        {
+          "bodyMaxMm": [
+            1.1,
+            0.55
+          ],
+          "bodyView": "Manufacturer-authored archived resistor length/width maxima, bound to actual terminal axis",
+          "sourceComponentSha256": "ce41ce53e9330d11e516ff72d7405c495298791cddb8d30bc7d4259cc905aa8b",
+          "binding": "exact reviewed MPN"
+        },
+        {
+          "bodyMaxMm": [
+            10.2,
+            10.2
+          ],
+          "bodyView": "Manufacturer maximum body, no external flash exclusion printed on reviewed outline; lead span is separate",
+          "sourceComponentSha256": "c933c1f9f274e2cc8f7b9a93b930c290f0d225edc736dd36ac54c98dac1d04e8",
+          "binding": "exact reviewed MPN"
+        }
+      ]
+    },
+    {
+      "parts": [
+        "R_PU_ID_SD",
+        "U_HDMI_ADV"
+      ],
+      "side": "top",
+      "gapMm": 0.0,
+      "overlapMm2": 0.6049999999999977,
+      "envelopes": [
+        {
+          "bodyMaxMm": [
+            1.1,
+            0.55
+          ],
+          "bodyView": "Manufacturer-authored archived resistor length/width maxima, bound to actual terminal axis",
+          "sourceComponentSha256": "54f1337cf02db9d2ec1566f2dc63dcdaffaa75fa01abc032081f577fe9338df7",
+          "binding": "exact reviewed MPN"
+        },
+        {
+          "bodyMaxMm": [
+            10.2,
+            10.2
+          ],
+          "bodyView": "Manufacturer maximum body, no external flash exclusion printed on reviewed outline; lead span is separate",
+          "sourceComponentSha256": "c933c1f9f274e2cc8f7b9a93b930c290f0d225edc736dd36ac54c98dac1d04e8",
+          "binding": "exact reviewed MPN"
+        }
+      ]
+    },
+    {
+      "parts": [
+        "R_SDA0_OUT",
+        "U_HDMI_ADV"
+      ],
+      "side": "top",
+      "gapMm": 0.0,
+      "overlapMm2": 0.6050000000000015,
+      "envelopes": [
+        {
+          "bodyMaxMm": [
+            1.1,
+            0.55
+          ],
+          "bodyView": "Manufacturer-authored archived resistor length/width maxima, bound to actual terminal axis",
+          "sourceComponentSha256": "20b9587bf416434db736ae2357dcdb8402eae674ac966abb8267dc3306ea5aa8",
+          "binding": "exact reviewed MPN"
+        },
+        {
+          "bodyMaxMm": [
+            10.2,
+            10.2
+          ],
+          "bodyView": "Manufacturer maximum body, no external flash exclusion printed on reviewed outline; lead span is separate",
+          "sourceComponentSha256": "c933c1f9f274e2cc8f7b9a93b930c290f0d225edc736dd36ac54c98dac1d04e8",
+          "binding": "exact reviewed MPN"
+        }
+      ]
+    },
+    {
+      "parts": [
+        "R_SCL0_OUT",
+        "U_HDMI_ADV"
+      ],
+      "side": "top",
+      "gapMm": 0.0,
+      "overlapMm2": 0.6049999999999977,
+      "envelopes": [
+        {
+          "bodyMaxMm": [
+            1.1,
+            0.55
+          ],
+          "bodyView": "Manufacturer-authored archived resistor length/width maxima, bound to actual terminal axis",
+          "sourceComponentSha256": "0453ffc3cba6c2e08620f1593f7ead391a1c86ae92103362154d85eeeb83f9e0",
+          "binding": "exact reviewed MPN"
+        },
+        {
+          "bodyMaxMm": [
+            10.2,
+            10.2
+          ],
+          "bodyView": "Manufacturer maximum body, no external flash exclusion printed on reviewed outline; lead span is separate",
+          "sourceComponentSha256": "c933c1f9f274e2cc8f7b9a93b930c290f0d225edc736dd36ac54c98dac1d04e8",
+          "binding": "exact reviewed MPN"
+        }
+      ]
+    },
+    {
+      "parts": [
+        "R_SD_PWR_OUT",
+        "U_HDMI_ADV"
+      ],
+      "side": "top",
+      "gapMm": 0.0,
+      "overlapMm2": 0.6050000000000015,
+      "envelopes": [
+        {
+          "bodyMaxMm": [
+            1.1,
+            0.55
+          ],
+          "bodyView": "Manufacturer-authored archived resistor length/width maxima, bound to actual terminal axis",
+          "sourceComponentSha256": "fe7607cc167f9df6a184be47f631630d22326d69c7af40459c3899525104772a",
+          "binding": "exact reviewed MPN"
+        },
+        {
+          "bodyMaxMm": [
+            10.2,
+            10.2
+          ],
+          "bodyView": "Manufacturer maximum body, no external flash exclusion printed on reviewed outline; lead span is separate",
+          "sourceComponentSha256": "c933c1f9f274e2cc8f7b9a93b930c290f0d225edc736dd36ac54c98dac1d04e8",
+          "binding": "exact reviewed MPN"
+        }
+      ]
+    },
+    {
+      "parts": [
+        "R_ADV_REXT",
+        "U_CARRIER_LDO"
+      ],
+      "side": "top",
+      "gapMm": 0.0,
+      "overlapMm2": 0.37125000000000086,
+      "envelopes": [
+        {
+          "bodyMaxMm": [
+            1.05,
+            0.55
+          ],
+          "bodyView": "Exact Vishay maximum resistor body; two-terminal long axis",
+          "sourceComponentSha256": "b88b1e8ea58ff11acb2e782f0d48c85e0dafe4371d5e6e4a1f43dcce166cc75f",
+          "binding": "exact reviewed MPN"
+        },
+        {
+          "bodyMaxMm": [
+            4.1,
+            3.1
+          ],
+          "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+          "sourceComponentSha256": "592f6a70308148f625d3ea8e3b4bfc5e2da0a1a1b416313cd93529f9d951598a",
+          "binding": "exact reviewed MPN"
+        }
+      ]
+    }
+  ],
+  "axisChecks": [
+    {
+      "reference": "U_DDR",
+      "canonicalObservedPinRowDeltaMm": [
+        -4.2800299033650845e-16,
+        11.999976
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        0,
+        1
+      ],
+      "observedPinDistanceMm": 11.999976,
+      "nominalPinDistanceMm": 12.0,
+      "nominalPitchErrorMm": -2.3999999999801958e-05,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_PMIC",
+      "canonicalObservedPinRowDeltaMm": [
+        6.187561238877076e-16,
+        4.399999999999999
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        0,
+        1
+      ],
+      "observedPinDistanceMm": 4.399999999999999,
+      "nominalPinDistanceMm": 4.4,
+      "nominalPitchErrorMm": -1.7763568394002505e-15,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_PMIC_IN1",
+      "canonicalObservedPinRowDeltaMm": [
+        -1.4000479999999982,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.4000479999999982,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_PMIC_IN2",
+      "canonicalObservedPinRowDeltaMm": [
+        1.4000479999999982,
+        1.7145643018526512e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.4000479999999982,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "L_PMIC1",
+      "canonicalObservedPinRowDeltaMm": [
+        -2.335,
+        -4.289325414013604e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 2.335,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_PMIC_OUT1",
+      "canonicalObservedPinRowDeltaMm": [
+        -1.400048,
+        -2.57184645277898e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.400048,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "L_PMIC2",
+      "canonicalObservedPinRowDeltaMm": [
+        -2.335000000000001,
+        -1.4297751380045353e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 2.335000000000001,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_PMIC_OUT2",
+      "canonicalObservedPinRowDeltaMm": [
+        -1.4000479999999982,
+        -8.572821509263256e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.4000479999999982,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_PMIC_IN3",
+      "canonicalObservedPinRowDeltaMm": [
+        -1.4000480000000017,
+        -8.572821509263278e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.4000480000000017,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "L_PMIC3",
+      "canonicalObservedPinRowDeltaMm": [
+        -2.335000000000001,
+        -1.4297751380045353e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 2.335000000000001,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_PMIC_OUT3",
+      "canonicalObservedPinRowDeltaMm": [
+        -1.4000479999999982,
+        -8.572821509263256e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.4000479999999982,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_PMIC_AC1",
+      "canonicalObservedPinRowDeltaMm": [
+        -1.400048,
+        -2.57184645277898e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.400048,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_PMIC_SYS1",
+      "canonicalObservedPinRowDeltaMm": [
+        -1.400048,
+        -2.57184645277898e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.400048,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_PMIC_SYS2",
+      "canonicalObservedPinRowDeltaMm": [
+        1.400048,
+        8.572821509263267e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.400048,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_PMIC_LDOIN",
+      "canonicalObservedPinRowDeltaMm": [
+        -1.400048,
+        -2.57184645277898e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.400048,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_LS",
+      "canonicalObservedPinRowDeltaMm": [
+        0.0,
+        -1.8999999999999995
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        0,
+        1
+      ],
+      "observedPinDistanceMm": 1.8999999999999995,
+      "nominalPinDistanceMm": 1.9,
+      "nominalPitchErrorMm": -4.440892098500626e-16,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_PMIC_AC2",
+      "canonicalObservedPinRowDeltaMm": [
+        -1.4000479999999982,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.4000479999999982,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_LS_IN",
+      "canonicalObservedPinRowDeltaMm": [
+        -1.400047999999999,
+        -8.572821509263262e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.400047999999999,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_LS_CT",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8402320000000003,
+        -5.1449371467058966e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_GLOBAL_EN",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.865631999999998,
+        -5.300467290197596e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.865631999999998,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_PMIC_LS1",
+      "canonicalObservedPinRowDeltaMm": [
+        -1.400047999999999,
+        -8.572821509263262e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.400047999999999,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_PMIC_LS2",
+      "canonicalObservedPinRowDeltaMm": [
+        -1.400048,
+        -2.57184645277898e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.400048,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_PMIC_BYP",
+      "canonicalObservedPinRowDeltaMm": [
+        -1.400048,
+        -2.57184645277898e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.400048,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_PMIC_INT",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8402320000000003,
+        -1.5434811440117687e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_RUNPG",
+      "canonicalObservedPinRowDeltaMm": [
+        1.1634144591899847e-16,
+        -1.8999999999999986
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        0,
+        1
+      ],
+      "observedPinDistanceMm": 1.8999999999999986,
+      "nominalPinDistanceMm": 1.9,
+      "nominalPitchErrorMm": -1.3322676295501878e-15,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_RUNPG",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8402320000000003,
+        -1.0289874293411793e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_PU_RUN_PG",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8656320000000015,
+        -1.5901401870592852e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656320000000015,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_PU_NMI",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8656319999999997,
+        -1.590140187059282e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656319999999997,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_PU_ID_SD",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8656319999999997,
+        -1.590140187059282e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656319999999997,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_PU_ID_SC",
+      "canonicalObservedPinRowDeltaMm": [
+        0.865631999999998,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.865631999999998,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_PU_WAKE",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8656319999999997,
+        -1.590140187059282e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656319999999997,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_PU_GPIO2",
+      "canonicalObservedPinRowDeltaMm": [
+        0.865631999999998,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.865631999999998,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_PU_GPIO3",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8656320000000033,
+        -5.3004672901976285e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656320000000033,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_PU_SDA0",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8656320000000015,
+        -5.3004672901976174e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656320000000015,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_PU_SCL0",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.865631999999998,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.865631999999998,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_VTP",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8656319999999997,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656319999999997,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_VDDS_RTC",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_VREF_CPU",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_N15",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_P7",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        1.5434811440117687e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_P10",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        1.5434811440117687e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_P11",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        1.5434811440117687e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_L14",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        5.1449371467058966e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_F7",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        1.0289874293411793e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_F9",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402319999999999,
+        5.1449371467058935e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402319999999999,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_F11",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402319999999999,
+        5.1449371467058935e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402319999999999,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_F12",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402319999999999,
+        5.1449371467058935e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402319999999999,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_N6",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        1.5434811440117687e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_N8",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        1.5434811440117687e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_N9",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        1.5434811440117687e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_N12",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        1.5434811440117687e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_G6",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402319999999999,
+        5.1449371467058935e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402319999999999,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_K6",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000001,
+        1.5434811440117685e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000001,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_H13",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_K13",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        5.1449371467058966e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_G7",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402319999999999,
+        5.1449371467058935e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402319999999999,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_L7",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        1.5434811440117687e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_G10",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402319999999999,
+        5.1449371467058935e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402319999999999,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_J12",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_B9",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        1.5434811440117687e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_R10",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        -3.885780586188048e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_R11",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000004,
+        -9.992007221626409e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000004,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_H15",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000006,
+        6.106226635438361e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000006,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_N16",
+      "canonicalObservedPinRowDeltaMm": [
+        0.840232,
+        1.3877787807814457e-15
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.840232,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_HS_RAM_K8",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        1.0289874293411793e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_HS_RAM_H2",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_HS_RAM_R1",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        1.0289874293411793e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_HS_RAM_R9",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_HS_RAM_G7",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        5.1449371467058966e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_HS_RAM_N1",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        1.0289874293411793e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_HS_RAM_D2",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_HS_RAM_N9",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_HS_RAM_D9",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000021,
+        1.4988010832439613e-15
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000021,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_HS_CPU_X4",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_BULK_DDR_CPU1",
+      "canonicalObservedPinRowDeltaMm": [
+        1.400048,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.400048,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_BULK_DDR_CPU2",
+      "canonicalObservedPinRowDeltaMm": [
+        1.400048,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.400048,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_BULK_DDR_RAM1",
+      "canonicalObservedPinRowDeltaMm": [
+        1.4000479999999982,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.4000479999999982,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_BULK_DDR_RAM2",
+      "canonicalObservedPinRowDeltaMm": [
+        1.400047999999999,
+        8.572821509263262e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.400047999999999,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_BULK_CORE1",
+      "canonicalObservedPinRowDeltaMm": [
+        1.4000479999999982,
+        1.7145643018526512e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.4000479999999982,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_BULK_CORE2",
+      "canonicalObservedPinRowDeltaMm": [
+        1.4000479999999982,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.4000479999999982,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_BULK_MPU",
+      "canonicalObservedPinRowDeltaMm": [
+        1.4000479999999982,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.4000479999999982,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_BULK_1V8",
+      "canonicalObservedPinRowDeltaMm": [
+        1.4000479999999982,
+        1.7145643018526512e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.4000479999999982,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_VREF_TOP",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8656320000000006,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656320000000006,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_VREF_BOT",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8656320000000006,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656320000000006,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_VREF_DIV",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_HS_CPU_T10",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_HS_CPU_T11",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_HS_CPU_T12",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_HS_CPU_T13",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000001,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000001,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_HS_CPU_T14",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_HS_CPU_T15",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000001,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000001,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_HS_CPU_T16",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_HS_CPU_T17",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_HS_CPU_T18",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402319999999999,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402319999999999,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_HS_CPU_T19",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000001,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000001,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_HS_CPU_T20",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_BULK_1V8_2",
+      "canonicalObservedPinRowDeltaMm": [
+        1.4000479999999982,
+        8.572821509263256e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.4000479999999982,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_X_MPU_1",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        5.1449371467058966e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_X_MPU_2",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402319999999999,
+        5.1449371467058935e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402319999999999,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_X_1V8_1",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        5.1449371467058966e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_X_1V8_2",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        5.1449371467058966e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_X_1V8_3",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        5.1449371467058966e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_X_3V3_1",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_X_3V3_2",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_X_3V3_3",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_CARRIER_HOLD",
+      "canonicalObservedPinRowDeltaMm": [
+        -2.1000000000000014,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 2.1000000000000014,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_PU_SD_PWR_ON",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.865631999999998,
+        -5.300467290197596e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.865631999999998,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_EXTRST",
+      "canonicalObservedPinRowDeltaMm": [
+        1.1634144591899847e-16,
+        -1.8999999999999986
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        0,
+        1
+      ],
+      "observedPinDistanceMm": 1.8999999999999986,
+      "nominalPinDistanceMm": 1.9,
+      "nominalPitchErrorMm": -1.3322676295501878e-15,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_EXTRST",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8402320000000003,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_EXTRST_OUT",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.865631999999998,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.865631999999998,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_CARRIER_LEVEL",
+      "canonicalObservedPinRowDeltaMm": [
+        0.0,
+        3.8999999999999986
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        0,
+        1
+      ],
+      "observedPinDistanceMm": 3.8999999999999986,
+      "nominalPinDistanceMm": 3.9,
+      "nominalPitchErrorMm": -1.3322676295501878e-15,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_CARRIER_I2C",
+      "canonicalObservedPinRowDeltaMm": [
+        0.0,
+        1.950000000000001
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        0,
+        1
+      ],
+      "observedPinDistanceMm": 1.950000000000001,
+      "nominalPinDistanceMm": 1.95,
+      "nominalPitchErrorMm": 1.1102230246251565e-15,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_TX_A",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8402320000000003,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_TX_B",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8402320000000003,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_I2C_A",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8402320000000003,
+        -5.1449371467058966e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_I2C_B",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_SDA0_OUT",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.865631999999998,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.865631999999998,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_SCL0_OUT",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8656320000000015,
+        -5.3004672901976174e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656320000000015,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_SD_PWR_OUT",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8656320000000015,
+        -5.3004672901976174e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656320000000015,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_CM4_PG3",
+      "canonicalObservedPinRowDeltaMm": [
+        0.0,
+        -1.8999999999999986
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        0,
+        1
+      ],
+      "observedPinDistanceMm": 1.8999999999999986,
+      "nominalPinDistanceMm": 1.9,
+      "nominalPitchErrorMm": -1.3322676295501878e-15,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_CM4_PG3",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_GPIO_3V3",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8656319999999997,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656319999999997,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_BANK2_BULK",
+      "canonicalObservedPinRowDeltaMm": [
+        1.400048,
+        1.7145643018526535e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.400048,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_CPU_COLD",
+      "canonicalObservedPinRowDeltaMm": [
+        1.1634144591899854e-16,
+        -1.9
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        0,
+        1
+      ],
+      "observedPinDistanceMm": 1.9,
+      "nominalPinDistanceMm": 1.9,
+      "nominalPitchErrorMm": 0.0,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_CPU_COLD",
+      "canonicalObservedPinRowDeltaMm": [
+        0.8402320000000003,
+        1.0289874293411793e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_CPU_PORZ",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8656319999999997,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656319999999997,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_CPU_WARM",
+      "canonicalObservedPinRowDeltaMm": [
+        -7.9602041944578e-17,
+        1.3000000000000007
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        0,
+        1
+      ],
+      "observedPinDistanceMm": 1.3000000000000007,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_CPU_WARM",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8402320000000003,
+        -5.1449371467058966e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8402320000000003,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_WARM_RAW",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8656320000000015,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656320000000015,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_WARM_MR",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.8656320000000015,
+        -5.3004672901976174e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.8656320000000015,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_HDMI_ADV",
+      "canonicalObservedPinRowDeltaMm": [
+        0.0,
+        7.5
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        0,
+        1
+      ],
+      "observedPinDistanceMm": 7.5,
+      "nominalPinDistanceMm": 7.5,
+      "nominalPitchErrorMm": 0.0,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_VIDEO_ISO",
+      "canonicalObservedPinRowDeltaMm": [
+        -5.174132726397569e-16,
+        8.450000000000003
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        0,
+        1
+      ],
+      "observedPinDistanceMm": 8.450000000000003,
+      "nominalPinDistanceMm": 8.45,
+      "nominalPitchErrorMm": 3.552713678800501e-15,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_ADV_REXT",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.9499999999999993,
+        -1.7451216887849768e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.9499999999999993,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_AUX_IN",
+      "canonicalObservedPinRowDeltaMm": [
+        1.3999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_AUX_OUT",
+      "canonicalObservedPinRowDeltaMm": [
+        1.3999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_AUX_UV_UP",
+      "canonicalObservedPinRowDeltaMm": [
+        -1.8999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.8999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_AUX_OV_UP",
+      "canonicalObservedPinRowDeltaMm": [
+        -1.8999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.8999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_AUX_UV_DN",
+      "canonicalObservedPinRowDeltaMm": [
+        -1.6000000000000014,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.6000000000000014,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_AUX_OV_DN",
+      "canonicalObservedPinRowDeltaMm": [
+        -1.6000000000000014,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.6000000000000014,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_AUX_ILM",
+      "canonicalObservedPinRowDeltaMm": [
+        0.9500000000000028,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.9500000000000028,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_AUX_DVDT",
+      "canonicalObservedPinRowDeltaMm": [
+        0.9500000000000028,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.9500000000000028,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_CARRIER_LIMIT",
+      "canonicalObservedPinRowDeltaMm": [
+        0.0,
+        1.8999999999999995
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        0,
+        1
+      ],
+      "observedPinDistanceMm": 1.8999999999999995,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_CARRIER_ILIM",
+      "canonicalObservedPinRowDeltaMm": [
+        1.6000000000000014,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.6000000000000014,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_CARRIER_LIMIT_IN",
+      "canonicalObservedPinRowDeltaMm": [
+        1.3999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_CARRIER_LDO",
+      "canonicalObservedPinRowDeltaMm": [
+        -3.0,
+        -3.6739403974420594e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 3.0,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_CARRIER_SET_A",
+      "canonicalObservedPinRowDeltaMm": [
+        1.5999999999999996,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.5999999999999996,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_CARRIER_SET_B",
+      "canonicalObservedPinRowDeltaMm": [
+        1.5999999999999996,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.5999999999999996,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_CARRIER_SET_TRIM",
+      "canonicalObservedPinRowDeltaMm": [
+        0.9500000000000002,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.9500000000000002,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_CARRIER_LDO_BLEED",
+      "canonicalObservedPinRowDeltaMm": [
+        0.9499999999999993,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.9499999999999993,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_CARRIER_SET",
+      "canonicalObservedPinRowDeltaMm": [
+        0.9499999999999993,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.9499999999999993,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_CARRIER_LDO_IN_A",
+      "canonicalObservedPinRowDeltaMm": [
+        1.3999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_CARRIER_LDO_IN_B",
+      "canonicalObservedPinRowDeltaMm": [
+        1.3999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_CARRIER_LDO_IN_C",
+      "canonicalObservedPinRowDeltaMm": [
+        1.3999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_CARRIER_LDO_IN_D",
+      "canonicalObservedPinRowDeltaMm": [
+        1.3999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_CARRIER_LDO_IN_E",
+      "canonicalObservedPinRowDeltaMm": [
+        1.3999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_CARRIER_LDO_IN_F",
+      "canonicalObservedPinRowDeltaMm": [
+        1.3999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_CARRIER_LDO_OUT_A",
+      "canonicalObservedPinRowDeltaMm": [
+        -3.0,
+        -5.51091059616309e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 3.0,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_CARRIER_LDO_OUT_B",
+      "canonicalObservedPinRowDeltaMm": [
+        -3.0,
+        -5.51091059616309e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 3.0,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_BULK_3V3",
+      "canonicalObservedPinRowDeltaMm": [
+        1.3999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_RAW_62913",
+      "canonicalObservedPinRowDeltaMm": [
+        0.0,
+        -0.9999999999999982
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        0,
+        1
+      ],
+      "observedPinDistanceMm": 0.9999999999999982,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "L_RAW_62913",
+      "canonicalObservedPinRowDeltaMm": [
+        -1.7999999999999972,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.7999999999999972,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_RAW_62913_IN",
+      "canonicalObservedPinRowDeltaMm": [
+        -3.0,
+        -5.51091059616309e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 3.0,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_RAW_62913_HF",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.9499999999999993,
+        -5.817072295949923e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.9499999999999993,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_RAW_62913_OUT_A",
+      "canonicalObservedPinRowDeltaMm": [
+        -3.0000000000000018,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 3.0000000000000018,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_RAW_62913_OUT_B",
+      "canonicalObservedPinRowDeltaMm": [
+        -3.0,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 3.0,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_RAW_62913_OUT_C",
+      "canonicalObservedPinRowDeltaMm": [
+        -3.0000000000000018,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 3.0000000000000018,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_RAW_62913_OUT_D",
+      "canonicalObservedPinRowDeltaMm": [
+        -3.0,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 3.0,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_RAW_62913_NR",
+      "canonicalObservedPinRowDeltaMm": [
+        -1.3999999999999986,
+        -1.7145055188062927e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_RAW_62913_UP",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.9500000000000028,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.9500000000000028,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_RAW_62913_DN",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.9500000000000028,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.9500000000000028,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_VIDEO_PG_A",
+      "canonicalObservedPinRowDeltaMm": [
+        0.0,
+        1.5
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        0,
+        1
+      ],
+      "observedPinDistanceMm": 1.5,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_VIDEO_PG_B",
+      "canonicalObservedPinRowDeltaMm": [
+        0.0,
+        1.5
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        0,
+        1
+      ],
+      "observedPinDistanceMm": 1.5,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_VIDEO_PG_SWITCH",
+      "canonicalObservedPinRowDeltaMm": [
+        0.0,
+        0.8000000000000007
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        0,
+        1
+      ],
+      "observedPinDistanceMm": 0.8000000000000007,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_VIDEO_SW",
+      "canonicalObservedPinRowDeltaMm": [
+        0.0,
+        1.3000000000000007
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        0,
+        1
+      ],
+      "observedPinDistanceMm": 1.3000000000000007,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_VIDEO_SW_DISABLE",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.9499999999999993,
+        -5.817072295949923e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.9499999999999993,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_VIDEO_PG_UP",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.9500000000000028,
+        -5.817072295949946e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.9500000000000028,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_VIDEO_PG_PD",
+      "canonicalObservedPinRowDeltaMm": [
+        0.9500000000000028,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.9500000000000028,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_VIDEO_CFG_GPIO_UP",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.9500000000000028,
+        -5.817072295949946e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.9500000000000028,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_VIDEO_CFG_GPIO_DN",
+      "canonicalObservedPinRowDeltaMm": [
+        1.6000000000000014,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.6000000000000014,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_VIDEO_CFG_RAW_UP",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.9500000000000028,
+        -5.817072295949946e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.9500000000000028,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_VIDEO_CFG_RAW_DN",
+      "canonicalObservedPinRowDeltaMm": [
+        -1.6000000000000014,
+        -9.797174393178835e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.6000000000000014,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_VIDEO_CFG_VIN_UP",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.9500000000000028,
+        -5.817072295949946e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.9500000000000028,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_VIDEO_CFG_VIN_DN",
+      "canonicalObservedPinRowDeltaMm": [
+        -1.6000000000000014,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.6000000000000014,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_VIDEO_SENSE_D_UP",
+      "canonicalObservedPinRowDeltaMm": [
+        -1.6000000000000014,
+        -9.797174393178835e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.6000000000000014,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_VIDEO_SENSE_D_DN",
+      "canonicalObservedPinRowDeltaMm": [
+        -1.6000000000000014,
+        -9.797174393178835e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.6000000000000014,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_VIDEO_SENSE_A_UP",
+      "canonicalObservedPinRowDeltaMm": [
+        1.6000000000000014,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.6000000000000014,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_VIDEO_SENSE_A_DN",
+      "canonicalObservedPinRowDeltaMm": [
+        -1.6000000000000014,
+        -9.797174393178835e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.6000000000000014,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_VIDEO_SENSE_P_UP",
+      "canonicalObservedPinRowDeltaMm": [
+        1.6000000000000014,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.6000000000000014,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_VIDEO_SENSE_P_DN",
+      "canonicalObservedPinRowDeltaMm": [
+        -1.6000000000000014,
+        -9.797174393178835e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.6000000000000014,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_VIDEO_SENSE_ADV3_UP",
+      "canonicalObservedPinRowDeltaMm": [
+        1.6000000000000014,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.6000000000000014,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_VIDEO_SENSE_ADV3_DN",
+      "canonicalObservedPinRowDeltaMm": [
+        1.6000000000000014,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.6000000000000014,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_VIDEO_SENSE_B_UP",
+      "canonicalObservedPinRowDeltaMm": [
+        1.6000000000000014,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.6000000000000014,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_VIDEO_SENSE_B_DN",
+      "canonicalObservedPinRowDeltaMm": [
+        1.6000000000000014,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.6000000000000014,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_VIDEO_PG_A",
+      "canonicalObservedPinRowDeltaMm": [
+        0.9500000000000028,
+        1.1634144591899891e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.9500000000000028,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_VIDEO_PG_B",
+      "canonicalObservedPinRowDeltaMm": [
+        0.9500000000000028,
+        1.1634144591899891e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.9500000000000028,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_VIDEO_PG_SWITCH",
+      "canonicalObservedPinRowDeltaMm": [
+        0.9500000000000028,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.9500000000000028,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_VIDEO_SW",
+      "canonicalObservedPinRowDeltaMm": [
+        -0.9499999999999993,
+        -5.817072295949923e-17
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.9499999999999993,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "U_ADV_1V8",
+      "canonicalObservedPinRowDeltaMm": [
+        -2.0,
+        -3.6739403974420594e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 2.0,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_ADV_1V8_IN_A",
+      "canonicalObservedPinRowDeltaMm": [
+        1.3999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_ADV_1V8_IN_B",
+      "canonicalObservedPinRowDeltaMm": [
+        1.3999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_ADV_SET_A",
+      "canonicalObservedPinRowDeltaMm": [
+        1.6000000000000014,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.6000000000000014,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_ADV_SET",
+      "canonicalObservedPinRowDeltaMm": [
+        1.3999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "R_ADV_BLEED",
+      "canonicalObservedPinRowDeltaMm": [
+        0.9500000000000028,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 0.9500000000000028,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_ADV_1V8_OUT_A",
+      "canonicalObservedPinRowDeltaMm": [
+        -3.0,
+        -3.6739403974420594e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 3.0,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_ADV_1V8_OUT_B",
+      "canonicalObservedPinRowDeltaMm": [
+        -3.0,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 3.0,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "FB_ADV_INPUT",
+      "canonicalObservedPinRowDeltaMm": [
+        1.3999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_ADV_STAR_D0",
+      "canonicalObservedPinRowDeltaMm": [
+        1.4000000000000004,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.4000000000000004,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_ADV_STAR_D1",
+      "canonicalObservedPinRowDeltaMm": [
+        1.4000000000000004,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.4000000000000004,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_ADV_STAR_D2",
+      "canonicalObservedPinRowDeltaMm": [
+        1.3999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_ADV_STAR_D3",
+      "canonicalObservedPinRowDeltaMm": [
+        1.3999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_ADV_STAR_D4",
+      "canonicalObservedPinRowDeltaMm": [
+        1.3999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_ADV_STAR_A0",
+      "canonicalObservedPinRowDeltaMm": [
+        1.4000000000000004,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.4000000000000004,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_ADV_STAR_A1",
+      "canonicalObservedPinRowDeltaMm": [
+        1.3999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_ADV_STAR_A2",
+      "canonicalObservedPinRowDeltaMm": [
+        1.3999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_ADV_STAR_A3",
+      "canonicalObservedPinRowDeltaMm": [
+        1.3999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_ADV_STAR_A4",
+      "canonicalObservedPinRowDeltaMm": [
+        1.3999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_ADV_STAR_P0",
+      "canonicalObservedPinRowDeltaMm": [
+        1.4000000000000004,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.4000000000000004,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_ADV_STAR_P1",
+      "canonicalObservedPinRowDeltaMm": [
+        1.3999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_ADV_STAR_P2",
+      "canonicalObservedPinRowDeltaMm": [
+        1.3999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_ADV_STAR_P3",
+      "canonicalObservedPinRowDeltaMm": [
+        1.3999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_ADV_STAR_P4",
+      "canonicalObservedPinRowDeltaMm": [
+        1.3999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_ADV_STAR_B0",
+      "canonicalObservedPinRowDeltaMm": [
+        -1.3999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_ADV_STAR_B1",
+      "canonicalObservedPinRowDeltaMm": [
+        -1.3999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_ADV_STAR_B2",
+      "canonicalObservedPinRowDeltaMm": [
+        1.3999999999999986,
+        1.7145055188062927e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_ADV_STAR_B3",
+      "canonicalObservedPinRowDeltaMm": [
+        -1.3999999999999986,
+        0.0
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    },
+    {
+      "reference": "C_ADV_STAR_B4",
+      "canonicalObservedPinRowDeltaMm": [
+        1.3999999999999986,
+        1.7145055188062927e-16
+      ],
+      "canonicalExpectedAxisMagnitude": [
+        1,
+        0
+      ],
+      "observedPinDistanceMm": 1.3999999999999986,
+      "nominalPinDistanceMm": null,
+      "nominalPitchErrorMm": null,
+      "passed": true,
+      "scope": "Body axis orientation only; pitch, polarity and CPL conformity remain separate"
+    }
+  ],
+  "axisFailures": [],
+  "passed": false,
+  "heightAndAssemblyProcessQualified": false,
+  "manufacturingApproval": false
+}

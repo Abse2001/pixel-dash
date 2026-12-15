@@ -1,0 +1,578 @@
+{
+  "scope": "Read-only, exact-record retirement proposal; never deletes copper.",
+  "basisNativeSha256": "0fa3a2baf4b42e91e3c89d20781a40e35b84653e8091c593e67bbf8781bd6609",
+  "currentNativeSha256": "e5fd693bcc4eb25474ea7d4dbd9e39af6e8c3f913732e18fb2d83b7d62ab25ce",
+  "ownershipSha256": "c81b8793352742dc8a83c05f1188b5e61a22c7cf506457a74c235ba23c8ad94f",
+  "proposedLocalStubRetirements": [
+    {
+      "id": "pcb_trace_adv_power_fb",
+      "sha256": "db58225e87d43ee6f1637b6b4ea73ffb08a1a49c76c26e36f84fee428634eb84",
+      "netName": "ADV_1V8_FB",
+      "endpointRetiredPadBindings": [
+        {
+          "retiredPads": [
+            {
+              "id": "pcb_smtpad_adv_power_R_ADV_FB_UP_2",
+              "sha256": "0b1d9115fda18a40abd0b8184ebc2e3f72b59b604adf6759d26c17937c4f5144",
+              "oldPcbComponentId": "pcb_component_adv_power_R_ADV_FB_UP"
+            }
+          ]
+        },
+        {
+          "retiredPads": [
+            {
+              "id": "pcb_smtpad_adv_power_R_ADV_FB_DN_1",
+              "sha256": "59ea9cb3085ad896629e8e150719a61742a9b559270860c40a9d3d3e846238bc",
+              "oldPcbComponentId": "pcb_component_adv_power_R_ADV_FB_DN"
+            }
+          ]
+        }
+      ],
+      "fullRecord": {
+        "type": "pcb_trace",
+        "pcb_trace_id": "pcb_trace_adv_power_fb",
+        "net_name": "ADV_1V8_FB",
+        "route": [
+          {
+            "route_type": "wire",
+            "x": 25.45,
+            "y": 1.3000000000000007,
+            "width": 0.1,
+            "layer": "bottom"
+          },
+          {
+            "route_type": "wire",
+            "x": 25.45,
+            "y": -1.3000000000000007,
+            "width": 0.1,
+            "layer": "bottom"
+          }
+        ],
+        "subcircuit_id": "subcircuit_source_group_1",
+        "pcb_group_id": "pcb_group_0"
+      },
+      "action": "PROPOSE_EXACT_LOCAL_STUB_RETIREMENT_AFTER_PARENT_REVIEW",
+      "sourceRequirementSupersededBy": "QUIET_STAR_PG_95"
+    },
+    {
+      "id": "pcb_trace_adv_power_fb_tap",
+      "sha256": "4fdab48aad2a65377976e7351bda1e003b9ecaa98d615b321485f90f4c99694f",
+      "netName": "ADV_1V8_FB",
+      "endpointRetiredPadBindings": [
+        {
+          "retiredPads": [
+            {
+              "id": "pcb_smtpad_adv_power_U_ADV_1V8_2",
+              "sha256": "8bd767c610d7c2158843dea33b13ca72d6cd20d63ed389f2139f04c29ba5dce5",
+              "oldPcbComponentId": "pcb_component_adv_power_U_ADV_1V8"
+            }
+          ]
+        },
+        {
+          "sameRetiredCohortJunctions": [
+            {
+              "id": "pcb_trace_adv_power_fb",
+              "sha256": "db58225e87d43ee6f1637b6b4ea73ffb08a1a49c76c26e36f84fee428634eb84"
+            }
+          ]
+        }
+      ],
+      "fullRecord": {
+        "type": "pcb_trace",
+        "pcb_trace_id": "pcb_trace_adv_power_fb_tap",
+        "net_name": "ADV_1V8_FB",
+        "route": [
+          {
+            "route_type": "wire",
+            "x": 23.975,
+            "y": 0.0,
+            "width": 0.1,
+            "layer": "bottom"
+          },
+          {
+            "route_type": "wire",
+            "x": 25.45,
+            "y": 0.0,
+            "width": 0.1,
+            "layer": "bottom"
+          }
+        ],
+        "subcircuit_id": "subcircuit_source_group_1",
+        "pcb_group_id": "pcb_group_0"
+      },
+      "action": "PROPOSE_EXACT_LOCAL_STUB_RETIREMENT_AFTER_PARENT_REVIEW",
+      "sourceRequirementSupersededBy": "QUIET_STAR_PG_95"
+    },
+    {
+      "id": "pcb_trace_adv_power_divider_out",
+      "sha256": "40ebff7f9df143e06b666ddf91967779771613d20f65cc03cb281270d408ae71",
+      "netName": "ADV_1V8_RAW",
+      "endpointRetiredPadBindings": [
+        {
+          "retiredPads": [
+            {
+              "id": "pcb_smtpad_adv_power_U_ADV_1V8_1",
+              "sha256": "613dcc67ae70dd396bc91ebaa79c664f8925bf2268d12ce5285b27108c716395",
+              "oldPcbComponentId": "pcb_component_adv_power_U_ADV_1V8"
+            }
+          ]
+        },
+        {
+          "retiredPads": [
+            {
+              "id": "pcb_smtpad_adv_power_R_ADV_FB_UP_1",
+              "sha256": "55e9a958bd2dcf2284b43289425c0ca6edadda96f3d2d81bde7bb9ef4d241e31",
+              "oldPcbComponentId": "pcb_component_adv_power_R_ADV_FB_UP"
+            }
+          ]
+        }
+      ],
+      "fullRecord": {
+        "type": "pcb_trace",
+        "pcb_trace_id": "pcb_trace_adv_power_divider_out",
+        "net_name": "ADV_1V8_RAW",
+        "route": [
+          {
+            "route_type": "wire",
+            "x": 23.975,
+            "y": 0.6500000000000004,
+            "width": 0.15,
+            "layer": "bottom"
+          },
+          {
+            "route_type": "wire",
+            "x": 24.45,
+            "y": 1.3000000000000007,
+            "width": 0.15,
+            "layer": "bottom"
+          }
+        ],
+        "subcircuit_id": "subcircuit_source_group_1",
+        "pcb_group_id": "pcb_group_0"
+      },
+      "action": "PROPOSE_EXACT_LOCAL_STUB_RETIREMENT_AFTER_PARENT_REVIEW",
+      "sourceRequirementSupersededBy": "QUIET_STAR_PG_95"
+    },
+    {
+      "id": "pcb_trace_adv_power_out_cap",
+      "sha256": "4fc17742c3519e661c001ea48292ea4c8ee5298571b590cc56a6535fba3eb270",
+      "netName": "ADV_1V8_RAW",
+      "endpointRetiredPadBindings": [
+        {
+          "retiredPads": [
+            {
+              "id": "pcb_smtpad_adv_power_U_ADV_1V8_1",
+              "sha256": "613dcc67ae70dd396bc91ebaa79c664f8925bf2268d12ce5285b27108c716395",
+              "oldPcbComponentId": "pcb_component_adv_power_U_ADV_1V8"
+            }
+          ]
+        },
+        {
+          "retiredPads": [
+            {
+              "id": "pcb_smtpad_adv_power_C_ADV_1V8_OUT_1",
+              "sha256": "6c38e7c5e74cc3044e7070e5bc333da258c01bb017fe2f3f2e63bc017d67ea80",
+              "oldPcbComponentId": "pcb_component_adv_power_C_ADV_1V8_OUT"
+            }
+          ]
+        }
+      ],
+      "fullRecord": {
+        "type": "pcb_trace",
+        "pcb_trace_id": "pcb_trace_adv_power_out_cap",
+        "net_name": "ADV_1V8_RAW",
+        "route": [
+          {
+            "route_type": "wire",
+            "x": 23.975,
+            "y": 0.6500000000000004,
+            "width": 0.3,
+            "layer": "bottom"
+          },
+          {
+            "route_type": "wire",
+            "x": 23.700024,
+            "y": 2.1999999999999993,
+            "width": 0.3,
+            "layer": "bottom"
+          }
+        ],
+        "subcircuit_id": "subcircuit_source_group_1",
+        "pcb_group_id": "pcb_group_0"
+      },
+      "action": "PROPOSE_EXACT_LOCAL_STUB_RETIREMENT_AFTER_PARENT_REVIEW",
+      "sourceRequirementSupersededBy": "QUIET_STAR_PG_95"
+    },
+    {
+      "id": "pcb_trace_adv_power_input_enable",
+      "sha256": "e94cf1b83e717d01c5e71ce8de88c4a7a432be47b6e2ccc6af1da8e277088523",
+      "netName": "CM4_3V3",
+      "endpointRetiredPadBindings": [
+        {
+          "retiredPads": [
+            {
+              "id": "pcb_smtpad_adv_power_U_ADV_1V8_6",
+              "sha256": "624fa1f974de01c8cd34339ed1e7ec407d31b2f28dc76ecba53f921ee2a4ce29",
+              "oldPcbComponentId": "pcb_component_adv_power_U_ADV_1V8"
+            }
+          ]
+        },
+        {
+          "retiredPads": [
+            {
+              "id": "pcb_smtpad_adv_power_U_ADV_1V8_4",
+              "sha256": "071edc5a87bc2b4ee9d41289c108bb4ba0ecaa85d7fc31edf4f3f149be43fdac",
+              "oldPcbComponentId": "pcb_component_adv_power_U_ADV_1V8"
+            }
+          ]
+        }
+      ],
+      "fullRecord": {
+        "type": "pcb_trace",
+        "pcb_trace_id": "pcb_trace_adv_power_input_enable",
+        "net_name": "CM4_3V3",
+        "route": [
+          {
+            "route_type": "wire",
+            "x": 22.025,
+            "y": 0.6500000000000004,
+            "width": 0.2,
+            "layer": "bottom"
+          },
+          {
+            "route_type": "wire",
+            "x": 21.575,
+            "y": 0.6500000000000004,
+            "width": 0.2,
+            "layer": "bottom"
+          },
+          {
+            "route_type": "wire",
+            "x": 21.575,
+            "y": -0.6500000000000004,
+            "width": 0.2,
+            "layer": "bottom"
+          },
+          {
+            "route_type": "wire",
+            "x": 22.025,
+            "y": -0.6500000000000004,
+            "width": 0.2,
+            "layer": "bottom"
+          }
+        ],
+        "subcircuit_id": "subcircuit_source_group_1",
+        "pcb_group_id": "pcb_group_0"
+      },
+      "action": "PROPOSE_EXACT_LOCAL_STUB_RETIREMENT_AFTER_PARENT_REVIEW",
+      "sourceRequirementSupersededBy": "QUIET_STAR_PG_95"
+    },
+    {
+      "id": "pcb_trace_adv_power_input_cap",
+      "sha256": "7608348c156edb0c0b4199c20d9456abdb42f7b3b874c24341d4b7b4512e97ba",
+      "netName": "CM4_3V3",
+      "endpointRetiredPadBindings": [
+        {
+          "retiredPads": [
+            {
+              "id": "pcb_smtpad_adv_power_U_ADV_1V8_4",
+              "sha256": "071edc5a87bc2b4ee9d41289c108bb4ba0ecaa85d7fc31edf4f3f149be43fdac",
+              "oldPcbComponentId": "pcb_component_adv_power_U_ADV_1V8"
+            }
+          ]
+        },
+        {
+          "retiredPads": [
+            {
+              "id": "pcb_smtpad_adv_power_C_ADV_1V8_IN_1",
+              "sha256": "aa303b20cf264c2f3ab8578ae7feb97452f44428104f50021b5b2af92e9d95bf",
+              "oldPcbComponentId": "pcb_component_adv_power_C_ADV_1V8_IN"
+            }
+          ]
+        }
+      ],
+      "fullRecord": {
+        "type": "pcb_trace",
+        "pcb_trace_id": "pcb_trace_adv_power_input_cap",
+        "net_name": "CM4_3V3",
+        "route": [
+          {
+            "route_type": "wire",
+            "x": 22.025,
+            "y": -0.6500000000000004,
+            "width": 0.3,
+            "layer": "bottom"
+          },
+          {
+            "route_type": "wire",
+            "x": 22.299976,
+            "y": -2.1999999999999993,
+            "width": 0.3,
+            "layer": "bottom"
+          }
+        ],
+        "subcircuit_id": "subcircuit_source_group_1",
+        "pcb_group_id": "pcb_group_0"
+      },
+      "action": "PROPOSE_EXACT_LOCAL_STUB_RETIREMENT_AFTER_PARENT_REVIEW",
+      "sourceRequirementSupersededBy": "QUIET_STAR_PG_95"
+    },
+    {
+      "id": "pcb_trace_adv_power_ground_C_ADV_1V8_IN_2",
+      "sha256": "bebaf9bcc0d04a1f2e0c634910a2fe381b5b703295d2c4d987b2d5efd8f0c9b7",
+      "netName": "GND",
+      "endpointRetiredPadBindings": [
+        {
+          "retiredPads": [
+            {
+              "id": "pcb_smtpad_adv_power_C_ADV_1V8_IN_2",
+              "sha256": "b672a7f54887713eb851da0d632a8b59f22238889c4054bc41963e6e49113112",
+              "oldPcbComponentId": "pcb_component_adv_power_C_ADV_1V8_IN"
+            }
+          ]
+        },
+        {
+          "retiredPads": [
+            {
+              "id": "pcb_smtpad_adv_power_U_ADV_1V8_7",
+              "sha256": "0a92e20dc3b0c608d1c6b626e178ed48e7322f9dc897cc6ea768d2025e071777",
+              "oldPcbComponentId": "pcb_component_adv_power_U_ADV_1V8"
+            }
+          ]
+        }
+      ],
+      "fullRecord": {
+        "type": "pcb_trace",
+        "pcb_trace_id": "pcb_trace_adv_power_ground_C_ADV_1V8_IN_2",
+        "net_name": "GND",
+        "route": [
+          {
+            "route_type": "wire",
+            "x": 23.700024,
+            "y": -2.1999999999999993,
+            "width": 0.2,
+            "layer": "bottom"
+          },
+          {
+            "route_type": "wire",
+            "x": 23.0,
+            "y": 0.0,
+            "width": 0.2,
+            "layer": "bottom"
+          }
+        ],
+        "subcircuit_id": "subcircuit_source_group_1",
+        "pcb_group_id": "pcb_group_0"
+      },
+      "action": "PROPOSE_EXACT_LOCAL_STUB_RETIREMENT_AFTER_PARENT_REVIEW",
+      "sourceRequirementSupersededBy": "QUIET_STAR_PG_95"
+    },
+    {
+      "id": "pcb_trace_adv_power_ground_C_ADV_1V8_OUT_2",
+      "sha256": "91942b8d93b1d7bffe5c1c1e116d90ff6f964a61fc05af271ff3149e3f2dab6c",
+      "netName": "GND",
+      "endpointRetiredPadBindings": [
+        {
+          "retiredPads": [
+            {
+              "id": "pcb_smtpad_adv_power_C_ADV_1V8_OUT_2",
+              "sha256": "7d79e5c689df7933fb396dcc4abe51d6f6636261a7213d07ba79714baed4acb9",
+              "oldPcbComponentId": "pcb_component_adv_power_C_ADV_1V8_OUT"
+            }
+          ]
+        },
+        {
+          "retiredPads": [
+            {
+              "id": "pcb_smtpad_adv_power_U_ADV_1V8_7",
+              "sha256": "0a92e20dc3b0c608d1c6b626e178ed48e7322f9dc897cc6ea768d2025e071777",
+              "oldPcbComponentId": "pcb_component_adv_power_U_ADV_1V8"
+            }
+          ]
+        }
+      ],
+      "fullRecord": {
+        "type": "pcb_trace",
+        "pcb_trace_id": "pcb_trace_adv_power_ground_C_ADV_1V8_OUT_2",
+        "net_name": "GND",
+        "route": [
+          {
+            "route_type": "wire",
+            "x": 22.299976,
+            "y": 2.1999999999999993,
+            "width": 0.2,
+            "layer": "bottom"
+          },
+          {
+            "route_type": "wire",
+            "x": 23.0,
+            "y": 0.0,
+            "width": 0.2,
+            "layer": "bottom"
+          }
+        ],
+        "subcircuit_id": "subcircuit_source_group_1",
+        "pcb_group_id": "pcb_group_0"
+      },
+      "action": "PROPOSE_EXACT_LOCAL_STUB_RETIREMENT_AFTER_PARENT_REVIEW",
+      "sourceRequirementSupersededBy": "QUIET_STAR_PG_95"
+    },
+    {
+      "id": "pcb_trace_adv_power_ground_R_ADV_FB_DN_2",
+      "sha256": "6061f874742247db7a288aa59b0360dc9d96dca440a23fae379db37f7bc89935",
+      "netName": "GND",
+      "endpointRetiredPadBindings": [
+        {
+          "retiredPads": [
+            {
+              "id": "pcb_smtpad_adv_power_R_ADV_FB_DN_2",
+              "sha256": "11fdd17f2b28dce75128ff5d2b32563f92980b599246c08e1329597e683d5e05",
+              "oldPcbComponentId": "pcb_component_adv_power_R_ADV_FB_DN"
+            }
+          ]
+        },
+        {
+          "retiredPads": [
+            {
+              "id": "pcb_smtpad_adv_power_U_ADV_1V8_7",
+              "sha256": "0a92e20dc3b0c608d1c6b626e178ed48e7322f9dc897cc6ea768d2025e071777",
+              "oldPcbComponentId": "pcb_component_adv_power_U_ADV_1V8"
+            }
+          ]
+        }
+      ],
+      "fullRecord": {
+        "type": "pcb_trace",
+        "pcb_trace_id": "pcb_trace_adv_power_ground_R_ADV_FB_DN_2",
+        "net_name": "GND",
+        "route": [
+          {
+            "route_type": "wire",
+            "x": 24.45,
+            "y": -1.3000000000000007,
+            "width": 0.2,
+            "layer": "bottom"
+          },
+          {
+            "route_type": "wire",
+            "x": 23.0,
+            "y": 0.0,
+            "width": 0.2,
+            "layer": "bottom"
+          }
+        ],
+        "subcircuit_id": "subcircuit_source_group_1",
+        "pcb_group_id": "pcb_group_0"
+      },
+      "action": "PROPOSE_EXACT_LOCAL_STUB_RETIREMENT_AFTER_PARENT_REVIEW",
+      "sourceRequirementSupersededBy": "QUIET_STAR_PG_95"
+    },
+    {
+      "id": "pcb_trace_adv_power_ground_U_ADV_1V8_3",
+      "sha256": "326d937299b63829bb4aab0ae9f3ff43c165096d57a95faa46d919dd94aa76db",
+      "netName": "GND",
+      "endpointRetiredPadBindings": [
+        {
+          "retiredPads": [
+            {
+              "id": "pcb_smtpad_adv_power_U_ADV_1V8_3",
+              "sha256": "324dbcd6616b2a03399b43c4a2d1e1d9396c6823ac0201fe6fd2585d6b98ca7e",
+              "oldPcbComponentId": "pcb_component_adv_power_U_ADV_1V8"
+            }
+          ]
+        },
+        {
+          "retiredPads": [
+            {
+              "id": "pcb_smtpad_adv_power_U_ADV_1V8_7",
+              "sha256": "0a92e20dc3b0c608d1c6b626e178ed48e7322f9dc897cc6ea768d2025e071777",
+              "oldPcbComponentId": "pcb_component_adv_power_U_ADV_1V8"
+            }
+          ]
+        }
+      ],
+      "fullRecord": {
+        "type": "pcb_trace",
+        "pcb_trace_id": "pcb_trace_adv_power_ground_U_ADV_1V8_3",
+        "net_name": "GND",
+        "route": [
+          {
+            "route_type": "wire",
+            "x": 23.975,
+            "y": -0.6500000000000004,
+            "width": 0.2,
+            "layer": "bottom"
+          },
+          {
+            "route_type": "wire",
+            "x": 23.0,
+            "y": 0.0,
+            "width": 0.2,
+            "layer": "bottom"
+          }
+        ],
+        "subcircuit_id": "subcircuit_source_group_1",
+        "pcb_group_id": "pcb_group_0"
+      },
+      "action": "PROPOSE_EXACT_LOCAL_STUB_RETIREMENT_AFTER_PARENT_REVIEW",
+      "sourceRequirementSupersededBy": "QUIET_STAR_PG_95"
+    }
+  ],
+  "requiredRetainedPmics": [
+    {
+      "id": "source_trace_857_0",
+      "sha256": "bfe0bd4b911a52bd1acf6a6fb36bc0789c17a9d02d4c475bb33b08b2d5338574",
+      "netName": "PMIC_SW1",
+      "action": "RETAIN_REQUIRED_SOURCE_CONNECTION_REROUTE_IF_CLEARANCE_FAILS",
+      "endpoints": [
+        {
+          "component": "U_PMIC",
+          "pin": "pin20",
+          "sourcePort": "source_port_647"
+        },
+        {
+          "component": "L_PMIC1",
+          "pin": "pin1",
+          "sourcePort": "source_port_681"
+        }
+      ]
+    },
+    {
+      "id": "source_trace_862_0",
+      "sha256": "706fc3172ec83608fd357ae8bb254d683698651bac18597548f248565baa97b7",
+      "netName": "PMIC_INTLDO",
+      "action": "RETAIN_REQUIRED_SOURCE_CONNECTION_REROUTE_IF_CLEARANCE_FAILS",
+      "endpoints": [
+        {
+          "component": "U_PMIC",
+          "pin": "pin48",
+          "sourcePort": "source_port_675"
+        },
+        {
+          "component": "C_PMIC_INT",
+          "pin": "pin1",
+          "sourcePort": "source_port_725"
+        }
+      ]
+    }
+  ],
+  "explicitlyPreserved": [
+    "ALL other pcb_trace records",
+    "ALL vias",
+    "ALL pours",
+    "ALL holes",
+    "ALL source records",
+    "ALL CPU/DDR physical records"
+  ],
+  "noNetWideDelete": [
+    "GND",
+    "VIN_5V",
+    "CM4_3V3",
+    "PMIC_SW1",
+    "PMIC_INTLDO"
+  ],
+  "sameNameNewOwnerIsNotOldLandEquivalence": true,
+  "noNativeMutated": true,
+  "requiresExplicitParentAndSiReview": true,
+  "noShortOrDrcPassClaim": true
+}
