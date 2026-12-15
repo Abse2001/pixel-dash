@@ -1,0 +1,41 @@
+{
+  "controls": [
+    {
+      "case": "expectedActive",
+      "exitCode": 0,
+      "expectedResultByteValuesMatched": true
+    },
+    {
+      "case": "oldIgnoredFlags",
+      "exitCode": 1,
+      "expectedResultByteValuesMatched": true
+    },
+    {
+      "case": "rasterOff",
+      "exitCode": 1,
+      "expectedResultByteValuesMatched": true
+    },
+    {
+      "case": "missing",
+      "exitCode": 1,
+      "expectedResultByteValuesMatched": true
+    },
+    {
+      "case": "duplicate",
+      "exitCode": 1,
+      "expectedResultByteValuesMatched": true
+    },
+    {
+      "case": "badHex",
+      "exitCode": 1,
+      "expectedResultByteValuesMatched": true
+    },
+    {
+      "case": "malformedDuplicate",
+      "exitCode": 1,
+      "expectedResultByteValuesMatched": true
+    }
+  ],
+  "scope": "Actual parser replay on preserved synthetic fixtures only; no sysfs/debugfs/hardware access",
+  "hardwareReadbackPerformed": false
+}
