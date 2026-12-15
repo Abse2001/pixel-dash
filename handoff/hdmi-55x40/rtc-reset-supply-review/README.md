@@ -1,0 +1,7 @@
+# RTC-powered CPU reset buffer — peer review of an unadopted idea
+
+Moving the G17 buffer, bypass and CPU_PORZ pullup to early VDDS_RTC could make the buffer defined before normal GPIO_IO ramp, but the simple three-port change is **not accepted** by this review. AM335x PWRONRSTn has a 1.35 V VIH independent of HV6 (pin-table note12 and page89); that threshold exception is not a powered-off input-voltage exception. Pages79–80 limit non-fail-safe I/O to its I/O supply +0.3 V, explicitly including supply=0. The listed fail-safe exception applies to USB VBUS, not B15 PWRONRSTn.
+
+TPS65217D's reset LDO1_SEQ1111 selects STROBE15 with SYS; the manufacturer says STROBE15 is first, before STROBE1…7. Thus an early RTC pullup or push-pull output could drive the CPU reset pin above an unpowered HV6+0.3 V while the buffer is below its 1.65 V operating minimum. Normal later 1.8 V output satisfies the CPU's 1.35 V threshold, but does not prove safety during this earlier interval. A proposed RTC source must also budget LDO1 sleep support, described as 1 mA typical, without turning it into a guaranteed minimum.
+
+The exact current v47 source rows and primary hashes are in `peer-review.json`. GPIO_IO remains the actual supply and pullup source; no source/geometry/firmware changes were made. Future study may use Schmitt conditioning plus a qualified open-drain reset sink with the pullup tracking HV6, or a qualified UV reset clamp, but no part/topology is adopted by this packet. Existing startup/shutdown/brownout/reset captures and manufacturing HOLD remain.

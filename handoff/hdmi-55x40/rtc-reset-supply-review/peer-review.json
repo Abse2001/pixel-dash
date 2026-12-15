@@ -1,0 +1,124 @@
+{
+  "kind": "PEER_REVIEW_HYPOTHETICAL_RTC_CPU_RESET_SUPPLY_ECO_NOT_ADOPTED",
+  "nativeSha256": "159e3e53524a98406107c306c79804f008a31b5db4138a5ced94250ebb0528d7",
+  "actualSourceRows": [
+    {
+      "component": "U_CPU_COLD",
+      "pin": 1,
+      "sourcePortId": "source_port_1099",
+      "nets": [],
+      "actualSourcePortSha256": "88ed015bce3cd8948dd9c4898d090932eca156b88b4e920107835e3400da2121"
+    },
+    {
+      "component": "U_CPU_COLD",
+      "pin": 2,
+      "sourcePortId": "source_port_1100",
+      "nets": [
+        "RUN_PG"
+      ],
+      "actualSourcePortSha256": "61ab264fa0ab7ea1bd1bb1d78e91e49a0d55924561c2d3b3eb8d9157d283ff32"
+    },
+    {
+      "component": "U_CPU_COLD",
+      "pin": 3,
+      "sourcePortId": "source_port_1101",
+      "nets": [
+        "GND"
+      ],
+      "actualSourcePortSha256": "a02cc391206ecb46270441d429c5763d9c17f2ea9731bcfdf459408bca32085e"
+    },
+    {
+      "component": "U_CPU_COLD",
+      "pin": 4,
+      "sourcePortId": "source_port_1102",
+      "nets": [
+        "CPU_PORZ"
+      ],
+      "actualSourcePortSha256": "08e40ff0aa770cc5d6fd67a0b7fa4ee0ddcb9ecaddb4818b2e1b9aa0458c2ce5"
+    },
+    {
+      "component": "U_CPU_COLD",
+      "pin": 5,
+      "sourcePortId": "source_port_1103",
+      "nets": [
+        "GPIO_IO"
+      ],
+      "actualSourcePortSha256": "efa6c0c33b975bda69012f865a62ebd1b6b7b4789e30b6a4889b198f20393db2"
+    },
+    {
+      "component": "C_CPU_COLD",
+      "pin": 1,
+      "sourcePortId": "source_port_1104",
+      "nets": [
+        "GPIO_IO"
+      ],
+      "actualSourcePortSha256": "0ce106a055a7ba724f27571713532d40f1d4e25e435d7e3c05e0d9c5bdec5a11"
+    },
+    {
+      "component": "C_CPU_COLD",
+      "pin": 2,
+      "sourcePortId": "source_port_1105",
+      "nets": [
+        "GND"
+      ],
+      "actualSourcePortSha256": "0bc3cbfa7d8074843addef94f5152256e06331afa6c97ea44b0fc104cabb76b0"
+    },
+    {
+      "component": "R_CPU_PORZ",
+      "pin": 1,
+      "sourcePortId": "source_port_1106",
+      "nets": [
+        "CPU_PORZ"
+      ],
+      "actualSourcePortSha256": "9a1ae51bc5df91be9f49811af1aacca91840e164140bd7e66b66855b64ae083b"
+    },
+    {
+      "component": "R_CPU_PORZ",
+      "pin": 2,
+      "sourcePortId": "source_port_1107",
+      "nets": [
+        "GPIO_IO"
+      ],
+      "actualSourcePortSha256": "7ff62bfd959b074d9619939661be265c3f4ac336a4b145701bec876b922c7f8b"
+    }
+  ],
+  "actualDriverMpn": "SN74LVC1G17DBVR",
+  "pmicPrimary": {
+    "url": "https://www.ti.com/lit/ds/symlink/tps65217.pdf",
+    "sha256": "2de40c068b123c9dd77bee69d41164725df89c13e2b3c15719412d98f531d5e3",
+    "registerTable27": "TPS65217D LDO1_SEQ1111=STROBE15 withSYS",
+    "strobe15IsFirstRailEnabled": true,
+    "ldo1SleepSource1mATypicalNotGuaranteed": true
+  },
+  "cpuPrimary": {
+    "url": "https://www.ti.com/lit/ds/symlink/am3354.pdf",
+    "sha256": "ec145b6b19a7ff35118bb0ec06b5ae9c51aa97ccdf4da935f2176d9168af0205",
+    "pages": [
+      41,
+      46,
+      79,
+      80,
+      89
+    ],
+    "pin": "B15PWRONRSTn",
+    "powerDomain": "VDDSHV6",
+    "highThreshold1p35VIndependentOfHv6DoesNotImplyPoweroffTolerance": true,
+    "absoluteNonFailsafeInputLimit": "IO supply+0.3V includingIOsupply0V, note8",
+    "noFailSafeExceptionFoundForPwronrst": true
+  },
+  "peerDecision": "DO_NOT_ADOPT_SIMPLE_THREE_PORT_RTC_SWAP",
+  "reason": "RTC pullup and pushpull output can source PWRONRST whileHV6off; buffer below1.65V unspecified, so positive inputinjection not excluded bythresholdrow",
+  "existingGpioPullupTracksHv6": true,
+  "rtcPowerCouldReduceNormalSequencingDependencyButDoesNotClosePoweroffSafety": true,
+  "requiredBeforeAnyRtcEco": [
+    "provePWRONRSTneverexceedsHV6+.3duringindependentRTC/HV6startupshutdownbrownout",
+    "keepresetasserteduntilallCPUrailsandclocksvalid",
+    "budgetPG3RUNPGfanoutandLDO1ACTIVE/SLEEPcurrentwithactualfixtureconditions",
+    "explicitlyreviewpullupsourceandpushpullversusopen-drainownership",
+    "actualwaveforms/calibrateduncertaintythroughallnonoperatingbufferintervals"
+  ],
+  "possibleFutureArchitectureStudy": "Schmitt conditioning plus open-drain reset sink referenced toHV6 pullup, or separately qualified UV reset clamp; no part selected/adopted bythisreceipt",
+  "sourceOrGeometryChanged": false,
+  "hardwarePass": false,
+  "manufacturingApproval": false
+}
