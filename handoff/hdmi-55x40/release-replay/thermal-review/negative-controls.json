@@ -1,0 +1,51 @@
+{
+  "scope": "Synthetic negative controls only; no measured records created.",
+  "checkerSha256": "40d02df002e9157efcc69e842e6affa53ffb57d7405898bb606ca35187a4d167",
+  "cases": {
+    "archivedOverLimit": {
+      "exitCode": 1,
+      "errors": [
+        "junction upper bound exceeds 125 C"
+      ],
+      "physicalEvidencePassed": false
+    },
+    "uncertaintyCrossesLimit": {
+      "exitCode": 1,
+      "errors": [
+        "junction upper bound exceeds 125 C"
+      ],
+      "physicalEvidencePassed": false
+    },
+    "belowCornerAmbient": {
+      "exitCode": 1,
+      "errors": [
+        "ambient below screened corner"
+      ],
+      "physicalEvidencePassed": false
+    },
+    "missingMeasurement": {
+      "exitCode": 1,
+      "errors": [
+        "estimatedJunctionC missing/nonfinite",
+        "uncertaintyC missing/nonfinite",
+        "ambientC missing/nonfinite",
+        "boardSerial missing",
+        "fittedPart missing",
+        "measurementMethod missing",
+        "uncertaintyBasis missing",
+        "powerCornerEvidence missing",
+        "cornerCoverage missing",
+        "different fitted part",
+        "capture missing"
+      ],
+      "physicalEvidencePassed": false
+    },
+    "captureHashMismatch": {
+      "exitCode": 1,
+      "errors": [
+        "capture hash mismatch"
+      ],
+      "physicalEvidencePassed": false
+    }
+  }
+}

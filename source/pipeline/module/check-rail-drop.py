@@ -138,7 +138,9 @@ if upper is not None:
     loads['GPIO_IO']['R_PCLK_TERM_UP.pin2'] = io_high / (upper['resistance'] * .995)
     loads['GPIO_IO']['U1@VDDSHV6'] += .006
 gpio_total=sum(loads['GPIO_IO'].values())
-loads['VDD_3V3']['V_R_GPIO_3V3_pin1' if mode=='3.3' else 'V_U_GPIO_1V8_pin6']=gpio_total
+loads['VDD_3V3']['V_R_GPIO_3V3_pin1' if mode=='3.3' else 'V_U_GPIO_1V8_pin6']=gpio_total + (.001 if mode=='1.8' else 0.)
+# Match the existing thermal screen's 1 mA TLV75518 ground-current allowance
+# at its input. This is an engineering allowance, not a guaranteed loaded-corner limit.
 if mode=='1.8':loads['GPIO_1V8']['V_R_GPIO_1V8_pin1']=gpio_total
 
 feedback={'VDD_CORE':'U_PMIC.pin29','VDD_MPU':'U_PMIC.pin24','VDDS_DDR':'U_PMIC.pin19','CM4_3V3':'R_CM4_3V3_FB1.pin1','CM4_1V8':'R_CM4_1V8_FB1.pin1'}
@@ -365,6 +367,7 @@ for _kind,_sha in _native['inputsSha256'].items():
 assumptions=f'{TEMP} C copper, nominal {inner_copper_um:g} um inner/35 um outer, 18 um via plating; DC only; 1.25 A PMIC input stress; 600 mA on one carrier output; approximate layer depths. Regulator feedback references included. Main LDO corners conservatively combine 2% accuracy, 1% line, 1% load; GPIO LDO uses 2%. Excludes connector contact resistance and transient ripple.'
 if 'HDMI_1V2' in loads:
  assumptions+=' HDMI uses the JLC06101H-3313 copper stackup and includes MS7210 table 9.2 1080p60 maximum domain currents apportioned across the corresponding pins, both DDC and host I2C pull-ups low, and a 1 mA TLV755P ground-current allowance. HDMI 1.2 V regulator accuracy and load regulation use a combined 2% DC estimate.'
+ if mode=='1.8': assumptions+=' GPIO 1.8 V TLV75518 input includes the thermal screen\'s separate 1 mA ground-current engineering allowance; this is not a guaranteed loaded-corner specification.'
 report = {'mode':mode,'carrierLoadRail':carrier_load,'scope':scope or 'all','pitchMm':P,'copperTemperatureC':TEMP,'selectorMpn':'PT0402-R-070RL','selectorMaxResistanceOhm':.011,'solverSha256':_solver_sha,'circuitSha256':_circuit_sha,'planSha256':_native['inputsSha256']['plan'],'assumptions':assumptions,'rails':res,'dcFailures':fails}
 if retained_digest is not None:
     if hashlib.sha256(retained_path.read_bytes()).hexdigest() != retained_digest:

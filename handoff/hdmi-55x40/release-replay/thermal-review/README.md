@@ -1,0 +1,15 @@
+# TLV75518 thermal screen and model consistency review
+
+The fitted device remains TLV75518PDRVR. No regulator substitution, copper change or relaxed temperature limit is included.
+
+The archived 129.140211707 C screen is exactly reproduced from the current load: input ceiling 3.432 V, regulator output floor 1.764 V, output current 0.262043809905 A and a separate 1 mA ground-current allowance. Pass-device loss is 0.437089074922 W; ground-current loss is 0.003432 W; total dissipation is 0.440521074922 W. Remote copper loss is not counted again as regulator heat. At 85 C ambient and 100.2 C/W, junction temperature is 129.140211707 C, leaving negative 4.140211707 C margin.
+
+[TI's TLV755P datasheet](https://www.ti.com/lit/ds/symlink/tlv755p.pdf), revision SBVS320D, specifies a 125 C recommended junction ceiling and lists 100.2 C/W for the DRV package on its JEDEC reference. It explains that the ambient thermal resistance depends on PCB heat spreading. The 1 mA ground-current assumption is an engineering allowance informed by typical curves, not a guaranteed loaded-corner maximum. The reference thermal resistance does not establish this board's thermal path. `source-reference.json` pins the downloaded document hash.
+
+There is no arithmetic or package-column error in that screen. One objective cross-model inconsistency was found: the power solver omitted this same 1 mA allowance at the 1.8 V LDO input while the thermal screen included it. The solver now adds 1 mA to VDD_3V3's V_U_GPIO_1V8_pin6 input load only in 1.8 V mode. The output load, selector path, all geometry and the 3.3 V branch are unchanged. Both full 1.8 V carrier-load cases are rerun under a new solver hash; original receipts remain in `../full-dc/` and new receipts live here.
+
+At the assumed 0.440521 W dissipation and 85 C ambient, the zero-margin effective junction-to-ambient bound is **90.801558 C/W**. This is conditional arithmetic, not a measured board rating. Qualification needs a defensible upper bound on junction temperature, including measurement/model uncertainty, at or below **125 C** under the actual worst power, ambient, enclosure, airflow and neighboring heat conditions. Capture actual input/output power and ground current; validate the junction-temperature estimation method and cover the production corners. If measured dissipation exceeds the assumed value, recalculate the thermal bound. Do not treat a package-top reading as junction temperature without a justified method.
+
+`review-tlv75518-thermal.py` preserves precise arithmetic and optionally checks a supplied measurement record's numeric bound and capture hash. It never grants physical or manufacturing approval. `check-negative-controls.py` rejects five synthetic cases, including the archived over-limit screen and a nominal reading whose uncertainty crosses 125 C. These are software controls, not hardware measurements. The existing mounted-evidence checklist remains incomplete.
+
+Mounted thermal/transient evidence, guaranteed MS7210 input limits, physical PCLK qualification and hardware boot remain open. Manufacturing HOLD remains.
