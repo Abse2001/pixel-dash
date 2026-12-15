@@ -1,0 +1,54 @@
+{
+  "scope": "Independent source-interface review; candidate is suitable for explicit held integration, not electrical or hardware release",
+  "inputsSha256": {
+    "primary-facts.json": "3c9627eedad9c1bc1824838453b09606d3b4d04c83d688761c22eee754f6485f",
+    "build-candidate.py": "136ac6e0914706c75f90bf7297e280c28c04464ef8dcc53d500df60db4e4d6cf",
+    "check-electrical.py": "ef3b15c64d61317d9f0e65c4811705cbc709d3cc8f83bee762351d12722b37a3",
+    "generated/rc.fragment.json": "2392721204d7a6a400ddda24aa8f9059d96b7e863c8c2ede81c63451e51a0576",
+    "generated/pg-source.proposed.json": "853878a2ba06a45f1d0ec03cdeecd634c565c932fc8b081421ff50e41bb78c4e",
+    "generated/electrical-contract.json": "9001200e2a46a2f5a40d86149f908fd77d55943d09a864f762fad0957f36ee77",
+    "retained-endpoint-binding.json": "c8f0a7a03b7af44b6661c490a5f3555009101356786c8af5c349c3a1d98cb3ab"
+  },
+  "independentDecimal": {
+    "outputV": [
+      "3.222580108124098107730351575099451671863",
+      "3.3728293492884997"
+    ],
+    "pgThresholdV": [
+      "3.155232667665193888039709633953441306327",
+      "3.204873827842893231572819474783296036573"
+    ],
+    "pgReleaseMarginV": "0.017706280281204876157532100316155635290",
+    "resistorFault70mAW": "0.049318500000",
+    "resistorGeneral100CAmbientAllowedW": "0.06363636363636363636363636363636363636364",
+    "switchFaultConservativeW": "0.2355380544501949790",
+    "thetaFor150CAt85CReferenceOnly": "275.9638995563852201753142041636467181568"
+  },
+  "negativeControls": {
+    "old40K7PgFails": true,
+    "unlimited10OhmFailsGeneralContinuousPower": true,
+    "20mAReceiverBreaks3V15Floor": true
+  },
+  "logicReview": {
+    "ONtiedToOwnInput": true,
+    "FAULTunused": true,
+    "twoSeriesIlimResistorsNotParallel": true,
+    "noSecondL_ADV_3PathAllowed": true,
+    "PG40K2T50RequiredExplicitECO": true,
+    "switch150CJunctionIsRecommendedOperatingNotAbsMaxOnly": true,
+    "tableTemperatureScopeMustNotBeExtendedBeyondPublishedFixtures": true
+  },
+  "conditions": [
+    "Add the separate 1mA PRE-filter reserve to carrier-source load and thermal ledgers; do not borrow the receiver 5mA allocation.",
+    "Retire L_ADV_3 source/ports once and bind actual input/output taps; maintain the four existing endpoint ports.",
+    "The 5mA receiver, 30..70mA current envelope, hot RON <=116mOhm, route resistance <=20mOhm, output Ceff 0.5..15uF, 8mV dynamic and 2mV DC reserves are requirements, not completed guarantees.",
+    "5us current response, 3us reverse response and reverse activation/release are typical; qualify short pulse/average resistor power and startup/collapse/backfeed.",
+    "38uA reverse leakage only covers ON low/VIN0/VOUT5 fixture; it is not all intermediate ramp states.",
+    "Reference theta135.8C/W is not actual mounted theta; require actual junction within150C and within the intended published electrical-characteristic temperature scope.",
+    "RC is an explicit ADI reference-filter deviation; measured RF noise/receiver and PG capture remain required.",
+    "No native/whole-board DC/DRC/CAM or physical pass follows from this source review."
+  ],
+  "conditionalSourceIntegrationPeerAck": true,
+  "nativeAdopted": false,
+  "manufacturingHold": true
+}
