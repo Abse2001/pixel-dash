@@ -1,0 +1,66 @@
+{
+  "sourceCommit": "918e5d87d34d73f25c0f28053ad1f00e8b7f4865",
+  "startedUtc": "2026-12-15T14:06:32.148542+00:00",
+  "status": "failed",
+  "steps": [
+    {
+      "name": "fresh-defconfig",
+      "command": [
+        "make",
+        "-C",
+        "/workspace/hdmi-adv-bsp-build/buildroot-2025.02.20",
+        "O=/workspace/hdmi-adv-bsp-build/output",
+        "BR2_EXTERNAL=/workspace/hdmi-adv-oe/software/am3354-cm4-adv7513-vga",
+        "am3354_cm4_defconfig"
+      ],
+      "exitCode": 0,
+      "elapsedSeconds": 0.9572845559996495,
+      "logBytes": 287,
+      "logSha256": "0cc96431cdc69536ec80eccc95b2ae0530fd5e26439aa90fe3c3754a9c66c99d"
+    },
+    {
+      "name": "repatch-linux",
+      "command": [
+        "make",
+        "-C",
+        "/workspace/hdmi-adv-bsp-build/buildroot-2025.02.20",
+        "O=/workspace/hdmi-adv-bsp-build/output",
+        "BR2_EXTERNAL=/workspace/hdmi-adv-oe/software/am3354-cm4-adv7513-vga",
+        "linux-dirclean"
+      ],
+      "exitCode": 0,
+      "elapsedSeconds": 12.310668592999718,
+      "logBytes": 220,
+      "logSha256": "5956fa3b81688c76ca77b168d28307f7f8e1dc7d0ff3363b8b9b584e15001412"
+    },
+    {
+      "name": "repatch-uboot",
+      "command": [
+        "make",
+        "-C",
+        "/workspace/hdmi-adv-bsp-build/buildroot-2025.02.20",
+        "O=/workspace/hdmi-adv-bsp-build/output",
+        "BR2_EXTERNAL=/workspace/hdmi-adv-oe/software/am3354-cm4-adv7513-vga",
+        "uboot-dirclean"
+      ],
+      "exitCode": 0,
+      "elapsedSeconds": 10.279890803998569,
+      "logBytes": 219,
+      "logSha256": "7720d2633b9de532588429412ebdcfc1de358e35a456f4414eaeab2c5d062612"
+    },
+    {
+      "name": "real-build-entrypoint",
+      "command": [
+        "/workspace/hdmi-adv-oe/software/am3354-cm4-adv7513-vga/build.sh",
+        "/workspace/hdmi-adv-bsp-build"
+      ],
+      "exitCode": 2,
+      "elapsedSeconds": 10.814686985002481,
+      "logBytes": 969,
+      "logSha256": "5954edd2559e73f026b72a1371dea0e2874252ba9638ea35917da9f8e3aba6e5"
+    }
+  ],
+  "hardwareBootTested": false,
+  "manufacturingApproval": false,
+  "finishedUtc": "2026-12-15T14:07:06.514097+00:00"
+}

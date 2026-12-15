@@ -1,0 +1,19 @@
+{
+  "testScriptSha256": "3d4b930fb86245dd35b29de30f27b4af106e1cea8b8063112532911c575ba881",
+  "checkerSha256": "7378fb08d7268cdc842bed14c86a21dd61445d0a80aa2db2e3d2b5184043eb95",
+  "originalDtbSha256": "bfbd4b3e11e22634b1a42248bf11fe6e25328e928175e92170550a2b16aa0e62",
+  "mutantDtbSha256": "7c53331395bf7f3a6e55c8857fbd685e344f87f85978a480185c4781f15dbf2a",
+  "injectedProperty": "video-enable-gpios",
+  "gpioLine": 27,
+  "activeLow": true,
+  "exitCode": 1,
+  "failedChecks": [
+    "Diagnostic DTB has no video-enable opt-in am3354-cm4.dtb",
+    "FAT contains exact am3354-cm4.dtb"
+  ],
+  "expectedRejectionVerified": true,
+  "originalDtbUnchanged": true,
+  "scope": "Inject an opt-in only in an isolated copied DTB; run the real image verifier.",
+  "hardwareBootTested": false,
+  "manufacturingApproval": false
+}

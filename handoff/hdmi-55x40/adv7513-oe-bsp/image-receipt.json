@@ -1,0 +1,58 @@
+{
+  "sourceCommit": "918e5d87d34d73f25c0f28053ad1f00e8b7f4865",
+  "sourceFilesMatchExactly": true,
+  "staticBspChecksPassed": 124,
+  "lifecycleCasesPassed": 20,
+  "semanticNegativeControlsRejected": 3,
+  "actualUnexpectedOptInDtbRejected": true,
+  "image": {
+    "name": "ADV7513-VGA-OE-OPTIN-ABSENT-DIAGNOSTIC.img.xz",
+    "bytes": 6317708,
+    "sha256": "b66c6cedc33df0daddad980354c936bd73c9b4c00e0e3cad5690c616261ef12f",
+    "decompressedBytes": 202375168,
+    "decompressedSha256": "a3401072d783fc9a2c4d88d1f582c6f09434653ef5928d377450f75128550be1"
+  },
+  "archives": [
+    {
+      "name": "buildroot-2025.02.20.tar.xz",
+      "bytes": 6340964,
+      "sha256": "fa79fa606387b3d485a6cfd30eb2302b2cc30775ffb668f2a1269ff4c9674b6b"
+    },
+    {
+      "name": "linux-6.12.117.tar.xz",
+      "bytes": 148959092,
+      "sha256": "74e99aa5e60e242e0a165fed8cb2ea0d054bf7a401f01861d403d75733456613"
+    },
+    {
+      "name": "u-boot-2025.01.tar.bz2",
+      "bytes": 32890299,
+      "sha256": "cdef7d507c93f1bbd9f015ea9bc21fa074268481405501945abc6f854d5b686f"
+    }
+  ],
+  "compilerVersion": "arm-linux-gcc.br_real (Buildroot 2021.11-12449-g1bef613319) 13.3.0",
+  "compiledSourcesSha256": {
+    "linux-6.12.117/drivers/gpu/drm/tilcdc/tilcdc_drv.c": "0cb7049ad8b634fe47ec91741a8702209530429d6529c90e76e3015edcda340b",
+    "linux-6.12.117/drivers/gpu/drm/tilcdc/tilcdc_crtc.c": "93b52a2d522c21d2f9cc7038d6acd0e55e023c447ec64732ac5635c347a33d1b",
+    "linux-6.12.117/drivers/gpu/drm/tilcdc/tilcdc_drv.h": "005bfcc052afd353c8788d472cce093d13be53346b9a76ce09572c0caf8a516d",
+    "uboot-2025.01/board/abse/am3354_cm4/board.c": "2c7934da9c276ec60fd4e433e850cbf0551e08f76160a37863dd77e5e99c721d"
+  },
+  "bitReproducibleBuildConfigured": false,
+  "bitForBitRebuildClaimed": false,
+  "hardwareBootTested": false,
+  "physicalGpioStateMeasured": false,
+  "hardwareInterlockImplemented": false,
+  "productionQualified": false,
+  "manufacturingApproval": false,
+  "engineeringAccountAudit": {
+    "privateKeyPaths": [],
+    "rootConsoleAccount": "default-empty",
+    "otherAccounts": "locked",
+    "newCredentialsInjected": false
+  },
+  "knownLimitations": [
+    "Default DTBs omit optional GPIO property; no video-enable service",
+    "Early pad bias does not force GPIO bank direction or prove ROM/warm-reset behavior",
+    "GPIO write failures can be logged/unwound but cannot guarantee physical deassert",
+    "No physical PCLK, receiver, SDRAM, thermal or HDMI measurements"
+  ]
+}
