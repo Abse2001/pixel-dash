@@ -1,6 +1,6 @@
 # Verified exact HDMI layout restoration
 
-**Manufacturing HOLD.** The missing exact artwork has now been recovered from transfer commit `9a0770dafd6e6566cef6ca981601199b2ca7990f`. The transfer's old BSP-open statement is superseded by the preserved fresh 102-check software build. Physical/vendor/HDMI release gates remain open.
+**Manufacturing HOLD.** The missing exact artwork has now been recovered from transfer commit `9a0770dafd6e6566cef6ca981601199b2ca7990f`. The transfer's old BSP-open statement is superseded by the current cap-matched103-check MS7210 image and independent source/image revalidation; the102-check image is historical. Hardware boot remains unverified. Physical/vendor/HDMI release gates remain open.
 
 The 18 parts concatenate to the exact 5,059,617-byte compressed engineering delta SHA-256 `905ce8281af90c8b2f510eda5e6ef28961120197d4a6c3c56dcbfb783fbb0825`. The existing documented delta replay command completed successfully with archived 118 input, producing 50,290,609 native bytes / 13,387 records SHA-256 `957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8`. See restoration-receipt.json and per-part provenance. The delta is now retained beside the 118 base and replay utility, so the parent README command works; raw 50 MB native and duplicated 18 parts are omitted.
 

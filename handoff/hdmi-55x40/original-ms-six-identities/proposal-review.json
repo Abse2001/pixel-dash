@@ -1,0 +1,36 @@
+{
+  "sourceRecordsChanged": 2,
+  "sourcePortsAndAllPhysicalRowsUnchanged": true,
+  "activeCatalogueChanged": false,
+  "sourceCorrectionAdopted": false,
+  "manufacturingApproval": false,
+  "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "sourceOnlyProposalSha256": "fd678498c0baaa972bb2dbf171d530d618aefacdf74163e022b241e4fbbd2b44",
+  "producerSha256": "e7ac697b2234d18bcf676488e1a6fca2b45ad802d70341236d6a1999be3f3fed",
+  "factsSha256": "f5a75c78aa4bd8250f0e861ff4c94ce314ef692226b1ff34b0a051ca3559a7d7",
+  "operationsSha256": "a5217de9385bf17c072c5db9042acf4db8215655fe6604e02301ffad458bc4c7",
+  "sourceRecordCount": 2960,
+  "negativeControls": [
+    {
+      "control": "wrong_source_order",
+      "rejected": true,
+      "reason": "Authored source projection changed"
+    },
+    {
+      "control": "changed_nominal",
+      "rejected": true,
+      "reason": "Authored source projection changed"
+    },
+    {
+      "control": "swapped_functional_source_pin",
+      "rejected": true,
+      "reason": "Owned source functions/physical footprint changed: U_EXTRST"
+    },
+    {
+      "control": "shifted_owned_land",
+      "rejected": true,
+      "reason": "Owned source functions/physical footprint changed: Q_CARRIER_DISCHARGE"
+    }
+  ],
+  "nativeOutputPermitted": false
+}

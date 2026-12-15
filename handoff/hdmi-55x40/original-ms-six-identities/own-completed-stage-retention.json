@@ -1,0 +1,67 @@
+{
+  "scope": "Only own completed CLI/CAM staged raw duplicates retained losslessly; restored957 original/source/images/patches untouched",
+  "files": [
+    {
+      "ownCompletedStageRaw": "/workspace/hdmi-exact/local-project/index.circuit.json",
+      "retainedGzip": "/workspace/hdmi-exact/local-project/index.circuit.json.retained.gz",
+      "rawBytes": 50242723,
+      "rawSha256": "adf8b047a71575ecef441d9bd849bf33b49a91a98b8930837403c4ec9e71fc25",
+      "gzipBytes": 11564060,
+      "gzipSha256": "017a138f1f80a2b441e74a1447c3217e17c15210ac5f835fc89b5cf6dec40219",
+      "fullDecompressedByteHashVerified": true,
+      "restoration": "gzip -dc RETAINED_GZIP > ORIGINAL_STAGE_PATH"
+    },
+    {
+      "ownCompletedStageRaw": "/workspace/hdmi-exact/local-project/dist/index/circuit.json",
+      "retainedGzip": "/workspace/hdmi-exact/local-project/dist/index/circuit.json.retained.gz",
+      "rawBytes": 103072131,
+      "rawSha256": "c05f267c92ca673a453b1da0e224b627d64f8941e0868264caf8094ef148f5a1",
+      "gzipBytes": 13322660,
+      "gzipSha256": "188ff8dfbf9fe29f5e67ab9b31c0d784950aab721fb5b95de204c97272547316",
+      "fullDecompressedByteHashVerified": true,
+      "restoration": "gzip -dc RETAINED_GZIP > ORIGINAL_STAGE_PATH"
+    },
+    {
+      "ownCompletedStageRaw": "/workspace/hdmi-exact/project/index.circuit.json",
+      "retainedGzip": "/workspace/hdmi-exact/project/index.circuit.json.retained.gz",
+      "rawBytes": 53351206,
+      "rawSha256": "ed5f2f43af5fe26c745ce20b486d08c6a231de53e1bb79003b3b713b5e629844",
+      "gzipBytes": 11842613,
+      "gzipSha256": "070b0b962aca410784d742209c89a0684c998a09c8851b1ca2a60ce0f1f791bb",
+      "fullDecompressedByteHashVerified": true,
+      "restoration": "gzip -dc RETAINED_GZIP > ORIGINAL_STAGE_PATH"
+    },
+    {
+      "ownCompletedStageRaw": "/workspace/hdmi-exact/project/source/pipeline/module/dist/module.circuit.json",
+      "retainedGzip": "/workspace/hdmi-exact/project/source/pipeline/module/dist/module.circuit.json.retained.gz",
+      "rawBytes": 50309113,
+      "rawSha256": "850e9f8cc33b0cdf3b561b5e075b5fe397d9cb824be2870e47b9d67b235aee33",
+      "gzipBytes": 11570674,
+      "gzipSha256": "7a8468d931978e0720a4fc849249db2211e3b426a5aede392084e90d5bf2cfbc",
+      "fullDecompressedByteHashVerified": true,
+      "restoration": "gzip -dc RETAINED_GZIP > ORIGINAL_STAGE_PATH"
+    },
+    {
+      "ownCompletedStageRaw": "/workspace/hdmi-exact/project/source/pipeline/module/pours.json",
+      "retainedGzip": "/workspace/hdmi-exact/project/source/pipeline/module/pours.json.retained.gz",
+      "rawBytes": 44996753,
+      "rawSha256": "7fd17688cc5536569b9fb9bedc571fb2b0e2c21e36e12bbd068c92fede84a4fb",
+      "gzipBytes": 10474579,
+      "gzipSha256": "dcac26f34c5e2579f2d51505ebac8740b67cef76a4ee0ecf9e8dfa780ed70e8f",
+      "fullDecompressedByteHashVerified": true,
+      "restoration": "gzip -dc RETAINED_GZIP > ORIGINAL_STAGE_PATH"
+    },
+    {
+      "ownCompletedStageRaw": "/workspace/hdmi-exact/cam3-project/module/dist/module.circuit.json",
+      "retainedGzip": "/workspace/hdmi-exact/cam3-project/module/dist/module.circuit.json.retained.gz",
+      "rawBytes": 50309799,
+      "rawSha256": "5f0dbdccd268ae7019fff969cc395c500adc8f9d9bc7bdc8e57471a0b83cc53e",
+      "gzipBytes": 11570706,
+      "gzipSha256": "e947bbc8fbd739368e72335522400b70371c8ca28cb59a9ca4ecbabd87a7a04e",
+      "fullDecompressedByteHashVerified": true,
+      "restoration": "gzip -dc RETAINED_GZIP > ORIGINAL_STAGE_PATH"
+    }
+  ],
+  "netFreeBytesIncrease": 281948160,
+  "availableBytesAfter": 2481319936
+}
