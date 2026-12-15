@@ -1,0 +1,401 @@
+{
+  "scope": "Same retained complete native AIRcoupon traces; NO new solve. Finite impulse Fourier evaluations at74.25/371.25/742.5MHz through10GHz. Not full720pboard spectrum/compliance, receiver/cable or fullDUT calibration.",
+  "commonWindowSeconds": [
+    6.09114209603e-15,
+    8.49933603511e-10
+  ],
+  "reciprocalWindowHz": 1176570925.6931999,
+  "nativeExcitationBytesIdenticalAllFourCases": true,
+  "etSha256": "e8f2e74c3ddfa200887f9e54977e44ec13aa7c7c5cb10825209cb1c6a4568c91",
+  "DCPoint": {
+    "method": "Static actual-native resistor network and allPEC bypass contractions, not Fourier extrapolation atDC",
+    "loads": [
+      {
+        "loadOhm": 25,
+        "nativeDCNetworkVerifiedNoBypass": true,
+        "realizedResistancesOhm": [
+          100.000001478404,
+          25.000000273066654
+        ],
+        "idealDCReflectionAgainst100Ohm": -0.6
+      },
+      {
+        "loadOhm": 100,
+        "nativeDCNetworkVerifiedNoBypass": true,
+        "realizedResistancesOhm": [
+          100.000001478404,
+          100.00000145791414
+        ],
+        "idealDCReflectionAgainst100Ohm": 0.0
+      },
+      {
+        "loadOhm": 400,
+        "nativeDCNetworkVerifiedNoBypass": true,
+        "realizedResistancesOhm": [
+          100.000001478404,
+          400.00001173945276
+        ],
+        "idealDCReflectionAgainst100Ohm": 0.6
+      },
+      {
+        "loadOhm": 200,
+        "nativeDCNetworkVerifiedNoBypass": true,
+        "realizedResistancesOhm": [
+          100.000001478404,
+          199.99999671668627
+        ],
+        "idealDCReflectionAgainst100Ohm": 0.3333333333333333
+      }
+    ]
+  },
+  "rows": [
+    {
+      "frequencyHz": 74250000.0,
+      "capturedCycles": 0.06310711779339112,
+      "nativeExcitationSpectrumRelativeToSampledPeakDb": -13.506674657406993,
+      "perLoadWindowDiagnostics": [
+        {
+          "loadOhm": 25,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 0.0007092336020323254,
+          "capturedLast10PctIntegralRelativeToFull": 0.0007092337530044317,
+          "fullToCapturedTailRatioDb": 62.98421208311568,
+          "quadratureCancellationRatio": 8.13454939859445
+        },
+        {
+          "loadOhm": 100,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 0.0005694366261265727,
+          "capturedLast10PctIntegralRelativeToFull": 0.0005694367419311045,
+          "fullToCapturedTailRatioDb": 64.89109028353789,
+          "quadratureCancellationRatio": 6.173775157024593
+        },
+        {
+          "loadOhm": 400,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 0.0005499607809536005,
+          "capturedLast10PctIntegralRelativeToFull": 0.0005499608918998919,
+          "fullToCapturedTailRatioDb": 65.19336384778595,
+          "quadratureCancellationRatio": 5.987721138282936
+        },
+        {
+          "loadOhm": 200,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 0.0005541822771078954,
+          "capturedLast10PctIntegralRelativeToFull": 0.0005541823890927668,
+          "fullToCapturedTailRatioDb": 65.12694558844696,
+          "quadratureCancellationRatio": 6.033324647786313
+        }
+      ],
+      "independent200FullHoldoutGammaError": 3.1968590270366646e-07,
+      "independent200Prefix90ToFullCalibratedGammaDifference": 3.639708918879705e-08,
+      "absoluteImpulseTransformWithin1PercentCapturedWindowStability": true
+    },
+    {
+      "frequencyHz": 371250000.0,
+      "capturedCycles": 0.3155355889669556,
+      "nativeExcitationSpectrumRelativeToSampledPeakDb": -13.153827235361348,
+      "perLoadWindowDiagnostics": [
+        {
+          "loadOhm": 25,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 0.0006776160489564719,
+          "capturedLast10PctIntegralRelativeToFull": 0.0006776196464195353,
+          "fullToCapturedTailRatioDb": 63.38028021742238,
+          "quadratureCancellationRatio": 7.784692603999041
+        },
+        {
+          "loadOhm": 100,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 0.0005453340937042509,
+          "capturedLast10PctIntegralRelativeToFull": 0.0005453368593170614,
+          "fullToCapturedTailRatioDb": 65.26670294716176,
+          "quadratureCancellationRatio": 5.922179465000739
+        },
+        {
+          "loadOhm": 400,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 0.0005267638205350976,
+          "capturedLast10PctIntegralRelativeToFull": 0.00052676647047283,
+          "fullToCapturedTailRatioDb": 65.56763752735839,
+          "quadratureCancellationRatio": 5.744593088905514
+        },
+        {
+          "loadOhm": 200,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 0.0005307924785360141,
+          "capturedLast10PctIntegralRelativeToFull": 0.0005307951532246813,
+          "fullToCapturedTailRatioDb": 65.50146102803546,
+          "quadratureCancellationRatio": 5.788183729696339
+        }
+      ],
+      "independent200FullHoldoutGammaError": 5.353017407944022e-07,
+      "independent200Prefix90ToFullCalibratedGammaDifference": 5.5011194469723965e-08,
+      "absoluteImpulseTransformWithin1PercentCapturedWindowStability": true
+    },
+    {
+      "frequencyHz": 742500000.0,
+      "capturedCycles": 0.6310711779339112,
+      "nativeExcitationSpectrumRelativeToSampledPeakDb": -12.143925239668912,
+      "perLoadWindowDiagnostics": [
+        {
+          "loadOhm": 25,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 0.0005950171120038335,
+          "capturedLast10PctIntegralRelativeToFull": 0.000595029653256084,
+          "fullToCapturedTailRatioDb": 64.50922781401425,
+          "quadratureCancellationRatio": 6.871000179085591
+        },
+        {
+          "loadOhm": 100,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 0.00048207305996206734,
+          "capturedLast10PctIntegralRelativeToFull": 0.00048208276197241485,
+          "fullToCapturedTailRatioDb": 66.33756794964309,
+          "quadratureCancellationRatio": 5.262162203391349
+        },
+        {
+          "loadOhm": 400,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 0.0004658449214029567,
+          "capturedLast10PctIntegralRelativeToFull": 0.0004658542206761365,
+          "fullToCapturedTailRatioDb": 66.63499930829641,
+          "quadratureCancellationRatio": 5.106426699410048
+        },
+        {
+          "loadOhm": 200,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 0.00046937528548356795,
+          "capturedLast10PctIntegralRelativeToFull": 0.0004693846711117156,
+          "fullToCapturedTailRatioDb": 66.56942194878768,
+          "quadratureCancellationRatio": 5.144819810838095
+        }
+      ],
+      "independent200FullHoldoutGammaError": 4.4416744788905594e-07,
+      "independent200Prefix90ToFullCalibratedGammaDifference": 8.15667589285109e-08,
+      "absoluteImpulseTransformWithin1PercentCapturedWindowStability": true
+    },
+    {
+      "frequencyHz": 1485000000.0,
+      "capturedCycles": 1.2621423558678224,
+      "nativeExcitationSpectrumRelativeToSampledPeakDb": -9.080203519273537,
+      "perLoadWindowDiagnostics": [
+        {
+          "loadOhm": 25,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 0.0003998380345187287,
+          "capturedLast10PctIntegralRelativeToFull": 0.0003998707149024432,
+          "fullToCapturedTailRatioDb": 67.96160801745374,
+          "quadratureCancellationRatio": 4.713545587020746
+        },
+        {
+          "loadOhm": 100,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 0.0003314707345481396,
+          "capturedLast10PctIntegralRelativeToFull": 0.00033149655909659825,
+          "fullToCapturedTailRatioDb": 69.59041950344152,
+          "quadratureCancellationRatio": 3.6937594101111775
+        },
+        {
+          "loadOhm": 400,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 0.0003207032858076218,
+          "capturedLast10PctIntegralRelativeToFull": 0.0003207280608027051,
+          "fullToCapturedTailRatioDb": 69.87726083145014,
+          "quadratureCancellationRatio": 3.588814320950449
+        },
+        {
+          "loadOhm": 200,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 0.0003230729042979632,
+          "capturedLast10PctIntegralRelativeToFull": 0.0003230979062978672,
+          "fullToCapturedTailRatioDb": 69.81331712477427,
+          "quadratureCancellationRatio": 3.6151166931854055
+        }
+      ],
+      "independent200FullHoldoutGammaError": 1.0010276240268053e-06,
+      "independent200Prefix90ToFullCalibratedGammaDifference": 1.0528340577514562e-07,
+      "absoluteImpulseTransformWithin1PercentCapturedWindowStability": true
+    },
+    {
+      "frequencyHz": 2970000000.0,
+      "capturedCycles": 2.524284711735645,
+      "nativeExcitationSpectrumRelativeToSampledPeakDb": -3.1804826279552048,
+      "perLoadWindowDiagnostics": [
+        {
+          "loadOhm": 25,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 0.0001712173967842332,
+          "capturedLast10PctIntegralRelativeToFull": 0.00017126594221515378,
+          "fullToCapturedTailRatioDb": 75.32657983684858,
+          "quadratureCancellationRatio": 2.195873143838841
+        },
+        {
+          "loadOhm": 100,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 0.00015383963917528224,
+          "capturedLast10PctIntegralRelativeToFull": 0.00015388085438977444,
+          "fullToCapturedTailRatioDb": 76.25630822066884,
+          "quadratureCancellationRatio": 1.8650187236504392
+        },
+        {
+          "loadOhm": 400,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 0.00014955392755605182,
+          "capturedLast10PctIntegralRelativeToFull": 0.00014959359363812623,
+          "fullToCapturedTailRatioDb": 76.50174009563236,
+          "quadratureCancellationRatio": 1.8206904102910626
+        },
+        {
+          "loadOhm": 200,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 0.00015054618486197327,
+          "capturedLast10PctIntegralRelativeToFull": 0.00015058619778119932,
+          "fullToCapturedTailRatioDb": 76.44429664533054,
+          "quadratureCancellationRatio": 1.8326612610321367
+        }
+      ],
+      "independent200FullHoldoutGammaError": 2.238828638702804e-06,
+      "independent200Prefix90ToFullCalibratedGammaDifference": 9.934728182081884e-08,
+      "absoluteImpulseTransformWithin1PercentCapturedWindowStability": true
+    },
+    {
+      "frequencyHz": 4000000000.0,
+      "capturedCycles": 3.399710049475616,
+      "nativeExcitationSpectrumRelativeToSampledPeakDb": -0.7758604782910252,
+      "perLoadWindowDiagnostics": [
+        {
+          "loadOhm": 25,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 0.00010931445768516825,
+          "capturedLast10PctIntegralRelativeToFull": 0.00010936044956945298,
+          "fullToCapturedTailRatioDb": 79.22279426194086,
+          "quadratureCancellationRatio": 1.5410623308359825
+        },
+        {
+          "loadOhm": 100,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 0.00010559086260045927,
+          "capturedLast10PctIntegralRelativeToFull": 0.00010563222257794149,
+          "fullToCapturedTailRatioDb": 79.52407164491486,
+          "quadratureCancellationRatio": 1.407083942901766
+        },
+        {
+          "loadOhm": 400,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 0.00010317122059568222,
+          "capturedLast10PctIntegralRelativeToFull": 0.00010321111919635188,
+          "fullToCapturedTailRatioDb": 79.72547025078681,
+          "quadratureCancellationRatio": 1.380621540612444
+        },
+        {
+          "loadOhm": 200,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 0.00010377252626488269,
+          "capturedLast10PctIntegralRelativeToFull": 0.00010381276462142599,
+          "fullToCapturedTailRatioDb": 79.67498486350472,
+          "quadratureCancellationRatio": 1.3885853184225285
+        }
+      ],
+      "independent200FullHoldoutGammaError": 4.0984571782359776e-06,
+      "independent200Prefix90ToFullCalibratedGammaDifference": 9.480310178971191e-08,
+      "absoluteImpulseTransformWithin1PercentCapturedWindowStability": true
+    },
+    {
+      "frequencyHz": 5000000000.0,
+      "capturedCycles": 4.24963756184452,
+      "nativeExcitationSpectrumRelativeToSampledPeakDb": 0.0,
+      "perLoadWindowDiagnostics": [
+        {
+          "loadOhm": 25,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 8.144096524536062e-05,
+          "capturedLast10PctIntegralRelativeToFull": 8.147777373915991e-05,
+          "fullToCapturedTailRatioDb": 81.77921691940874,
+          "quadratureCancellationRatio": 1.2994185419042514
+        },
+        {
+          "loadOhm": 100,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 8.4804104590833e-05,
+          "capturedLast10PctIntegralRelativeToFull": 8.483845491507316e-05,
+          "fullToCapturedTailRatioDb": 81.42814498980638,
+          "quadratureCancellationRatio": 1.2789943716776027
+        },
+        {
+          "loadOhm": 400,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 8.33797703677949e-05,
+          "capturedLast10PctIntegralRelativeToFull": 8.341287390302183e-05,
+          "fullToCapturedTailRatioDb": 81.57533830773453,
+          "quadratureCancellationRatio": 1.2627972951648812
+        },
+        {
+          "loadOhm": 200,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 8.378189196227565e-05,
+          "capturedLast10PctIntegralRelativeToFull": 8.381529510518349e-05,
+          "fullToCapturedTailRatioDb": 81.53353443081785,
+          "quadratureCancellationRatio": 1.2688115113461014
+        }
+      ],
+      "independent200FullHoldoutGammaError": 6.705076690361035e-06,
+      "independent200Prefix90ToFullCalibratedGammaDifference": 9.891606419635479e-08,
+      "absoluteImpulseTransformWithin1PercentCapturedWindowStability": true
+    },
+    {
+      "frequencyHz": 8000000000.0,
+      "capturedCycles": 6.799420098951232,
+      "nativeExcitationSpectrumRelativeToSampledPeakDb": -7.036830315507623,
+      "perLoadWindowDiagnostics": [
+        {
+          "loadOhm": 25,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 7.664505771265926e-05,
+          "capturedLast10PctIntegralRelativeToFull": 7.6464554995618e-05,
+          "fullToCapturedTailRatioDb": 82.33079669224622,
+          "quadratureCancellationRatio": 2.296969550402792
+        },
+        {
+          "loadOhm": 100,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 9.900206393771836e-05,
+          "capturedLast10PctIntegralRelativeToFull": 9.875401697129127e-05,
+          "fullToCapturedTailRatioDb": 80.10890459494463,
+          "quadratureCancellationRatio": 2.8044643697056952
+        },
+        {
+          "loadOhm": 400,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 9.988033142334124e-05,
+          "capturedLast10PctIntegralRelativeToFull": 9.962754609433212e-05,
+          "fullToCapturedTailRatioDb": 80.03241133137172,
+          "quadratureCancellationRatio": 2.8411942213651264
+        },
+        {
+          "loadOhm": 200,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 9.993157953368018e-05,
+          "capturedLast10PctIntegralRelativeToFull": 9.967920012955707e-05,
+          "fullToCapturedTailRatioDb": 80.02790911287816,
+          "quadratureCancellationRatio": 2.8424740985009533
+        }
+      ],
+      "independent200FullHoldoutGammaError": 1.6675327870173508e-05,
+      "independent200Prefix90ToFullCalibratedGammaDifference": 2.1076853405989182e-07,
+      "absoluteImpulseTransformWithin1PercentCapturedWindowStability": true
+    },
+    {
+      "frequencyHz": 10000000000.0,
+      "capturedCycles": 8.49927512368904,
+      "nativeExcitationSpectrumRelativeToSampledPeakDb": -19.541308174190732,
+      "perLoadWindowDiagnostics": [
+        {
+          "loadOhm": 25,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 0.00011934953796864776,
+          "capturedLast10PctIntegralRelativeToFull": 0.00011729778621008728,
+          "fullToCapturedTailRatioDb": 78.61420368706978,
+          "quadratureCancellationRatio": 8.417875405367369
+        },
+        {
+          "loadOhm": 100,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 0.00017368113449087473,
+          "capturedLast10PctIntegralRelativeToFull": 0.00017061921640734598,
+          "fullToCapturedTailRatioDb": 75.35944113867073,
+          "quadratureCancellationRatio": 11.583103772699268
+        },
+        {
+          "loadOhm": 400,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 0.00017912256369759325,
+          "capturedLast10PctIntegralRelativeToFull": 0.00017595229934150568,
+          "fullToCapturedTailRatioDb": 75.09210106878345,
+          "quadratureCancellationRatio": 11.995990345612444
+        },
+        {
+          "loadOhm": 200,
+          "sourceVoltage90PercentVsFullComplexIntegralDifference": 0.00017851873069636362,
+          "capturedLast10PctIntegralRelativeToFull": 0.00017536185363339226,
+          "fullToCapturedTailRatioDb": 75.12129745067328,
+          "quadratureCancellationRatio": 11.954651867117894
+        }
+      ],
+      "independent200FullHoldoutGammaError": 2.548600232370265e-05,
+      "independent200Prefix90ToFullCalibratedGammaDifference": 4.818626795711571e-07,
+      "absoluteImpulseTransformWithin1PercentCapturedWindowStability": true
+    }
+  ],
+  "interpretation": [
+    "Short impulse records can evaluate below1/T when excitation and response tails are controlled; less thanonecycle does NOT byitself invalidate Fourier samples.",
+    "Reported full-to-tail ratio is a deterministic captured-tail diagnostic, NOT measured stochastic SNR or a bound on unseen futuretail.",
+    "1percent is an explicit numerical window-stability screen, not an HDMI electricalspec waiver.",
+    "Observed holdout accuracy and weakwindow sensitivity do not certify an unobserved longtail; lowfrequency physical/DUT claims require missing-tail/crop/material/receiver controls."
+  ]
+}

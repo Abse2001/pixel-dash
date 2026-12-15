@@ -1,0 +1,5 @@
+# Corrected035 native operator and graph
+
+Deck36343a… uses outwardcontacts and pinnedsource/cap mesh coordinates; exact serialized265layer/net Cu projection and actualfourtab contacts pass. Native3thread no-march completes66.7s, peakRSS861MB; operator6.7MB. ActualnativePECgraph contracts1,386,087edges/3,603,456nodes: Psource→Preceiver andNsource→Nreceiver connected; PNisolated; no crossedconnections; noP/Naliases to sampledinteriorforeignnativeCu. Report includes all per-net samplecounts; unsampledfeatures are NOTvalidated bythis test. Native source100.00000021Ω/receiver100.00000074Ω, zeroresistorbypass/unresistedselectededges. No AC/receiver/meshaccuracy qualification inferred.
+
+ONE035 TX2nominal3thread≤72kstep transient launched separately, allraw/profiles guarded; runningresult not represented as complete here. Native−44.76energyearlystop retained; actualhorizon must be read from completedcapture, not inferred fromcap. Materialloss/debugPEC, nominalstack and25µmviawall assumptions explicit; AIRerrorboxes nottransferred. Alllanes/refinement/corners/physicalMSreceiver evidence remainopen.

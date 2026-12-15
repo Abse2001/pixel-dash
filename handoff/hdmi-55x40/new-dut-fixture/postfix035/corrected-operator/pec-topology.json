@@ -1,0 +1,1382 @@
+{
+  "nativeSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+  "deckSha256": "36343a7304d8a1b06e98c170337c11003b1c4962a0821f9e76e292a472d39639",
+  "operatorSha256": "8e3923733202ef022de220fbeac021857243ebb2b168c7516472d2e409813b5a",
+  "nodes": 3603456,
+  "pecEdges": 1386087,
+  "pecComponents": 2955800,
+  "terminals": {
+    "source": {
+      "P": {
+        "requestedMm": [
+          -21.024971999999998,
+          -16.550058,
+          0.8
+        ],
+        "indexXYZ": [
+          43,
+          93,
+          57
+        ],
+        "actualGridNodeMm": [
+          -21.024971999999998,
+          -16.550058,
+          0.7999999999999999
+        ],
+        "pecComponent": 471620
+      },
+      "N": {
+        "requestedMm": [
+          -21.024971999999998,
+          -16.049932,
+          0.8
+        ],
+        "indexXYZ": [
+          43,
+          124,
+          57
+        ],
+        "actualGridNodeMm": [
+          -21.024971999999998,
+          -16.049932,
+          0.7999999999999999
+        ],
+        "pecComponent": 471608
+      }
+    },
+    "receiver": {
+      "P": {
+        "requestedMm": [
+          -6.300000000000001,
+          -18.315,
+          -0.8
+        ],
+        "indexXYZ": [
+          196,
+          40,
+          11
+        ],
+        "actualGridNodeMm": [
+          -6.300000000000001,
+          -18.315,
+          -0.8
+        ],
+        "pecComponent": 471620
+      },
+      "N": {
+        "requestedMm": [
+          -6.699999999999999,
+          -18.315,
+          -0.8
+        ],
+        "indexXYZ": [
+          184,
+          40,
+          11
+        ],
+        "actualGridNodeMm": [
+          -6.699999999999999,
+          -18.315,
+          -0.8
+        ],
+        "pecComponent": 471608
+      }
+    }
+  },
+  "topology": {
+    "sourcePToReceiverP": true,
+    "sourceNToReceiverN": true,
+    "sourcePNIsolated": true,
+    "receiverPNIsolated": true,
+    "noCrossedSourceToReceiver": true,
+    "noPNSignalComponentAliasesForeignNativeCopper": true
+  },
+  "resistors": [
+    {
+      "name": "source_R",
+      "xmlOhm": 100.0,
+      "actualOperatorPecNetworkEquivalentOhm": 100.00000020959835,
+      "bypassedResistorEdges": 0,
+      "invalidOrUnresistedSelectedEdges": 0,
+      "otherLumpedResistorRemovedForReadback": true
+    },
+    {
+      "name": "receiver_R",
+      "xmlOhm": 100.0,
+      "actualOperatorPecNetworkEquivalentOhm": 100.00000074103285,
+      "bypassedResistorEdges": 0,
+      "invalidOrUnresistedSelectedEdges": 0,
+      "otherLumpedResistorRemovedForReadback": true
+    }
+  ],
+  "foreignCopperAliases": [],
+  "foreignCuInteriorSamples": [
+    {
+      "layer": "top",
+      "net": "RUN_PG",
+      "interiorPecEdgeSamples": 99
+    },
+    {
+      "layer": "top",
+      "net": "GND",
+      "interiorPecEdgeSamples": 22655
+    },
+    {
+      "layer": "top",
+      "net": "VDDS_RTC",
+      "interiorPecEdgeSamples": 1032
+    },
+    {
+      "layer": "top",
+      "net": "UNRESOLVED:source_port_1077",
+      "interiorPecEdgeSamples": 360
+    },
+    {
+      "layer": "top",
+      "net": "CM4_1V8",
+      "interiorPecEdgeSamples": 360
+    },
+    {
+      "layer": "top",
+      "net": "GPIO_1V8",
+      "interiorPecEdgeSamples": 581
+    },
+    {
+      "layer": "top",
+      "net": "UNRESOLVED:source_port_1083",
+      "interiorPecEdgeSamples": 209
+    },
+    {
+      "layer": "top",
+      "net": "VDD_3V3",
+      "interiorPecEdgeSamples": 3269
+    },
+    {
+      "layer": "top",
+      "net": "UNRESOLVED:source_port_1086",
+      "interiorPecEdgeSamples": 133
+    },
+    {
+      "layer": "top",
+      "net": "UNRESOLVED:source_port_1162",
+      "interiorPecEdgeSamples": 290
+    },
+    {
+      "layer": "top",
+      "net": "HDMI_AVDD12",
+      "interiorPecEdgeSamples": 600
+    },
+    {
+      "layer": "top",
+      "net": "HDMI0_TX1_P",
+      "interiorPecEdgeSamples": 271
+    },
+    {
+      "layer": "top",
+      "net": "HDMI0_TX1_N",
+      "interiorPecEdgeSamples": 160
+    },
+    {
+      "layer": "top",
+      "net": "HDMI0_TX0_P",
+      "interiorPecEdgeSamples": 97
+    },
+    {
+      "layer": "top",
+      "net": "SYSBOOT6",
+      "interiorPecEdgeSamples": 85
+    },
+    {
+      "layer": "top",
+      "net": "SYSBOOT7",
+      "interiorPecEdgeSamples": 651
+    },
+    {
+      "layer": "top",
+      "net": "SYSBOOT8_HDMI",
+      "interiorPecEdgeSamples": 74
+    },
+    {
+      "layer": "top",
+      "net": "SYSBOOT9",
+      "interiorPecEdgeSamples": 64
+    },
+    {
+      "layer": "top",
+      "net": "SYSBOOT10_HDMI",
+      "interiorPecEdgeSamples": 113
+    },
+    {
+      "layer": "top",
+      "net": "SYSBOOT11",
+      "interiorPecEdgeSamples": 102
+    },
+    {
+      "layer": "top",
+      "net": "SYSBOOT12_HDMI",
+      "interiorPecEdgeSamples": 121
+    },
+    {
+      "layer": "top",
+      "net": "SYSBOOT13",
+      "interiorPecEdgeSamples": 58
+    },
+    {
+      "layer": "top",
+      "net": "SYSBOOT14",
+      "interiorPecEdgeSamples": 95
+    },
+    {
+      "layer": "top",
+      "net": "SYSBOOT15",
+      "interiorPecEdgeSamples": 59
+    },
+    {
+      "layer": "top",
+      "net": "HDMI_1V2",
+      "interiorPecEdgeSamples": 509
+    },
+    {
+      "layer": "top",
+      "net": "GPIO_IO",
+      "interiorPecEdgeSamples": 136
+    },
+    {
+      "layer": "top",
+      "net": "HDMI_RST_N",
+      "interiorPecEdgeSamples": 1590
+    },
+    {
+      "layer": "top",
+      "net": "UNRESOLVED:source_port_1187",
+      "interiorPecEdgeSamples": 23
+    },
+    {
+      "layer": "top",
+      "net": "SYSBOOT2",
+      "interiorPecEdgeSamples": 85
+    },
+    {
+      "layer": "top",
+      "net": "SYSBOOT3",
+      "interiorPecEdgeSamples": 107
+    },
+    {
+      "layer": "top",
+      "net": "SYSBOOT4",
+      "interiorPecEdgeSamples": 243
+    },
+    {
+      "layer": "top",
+      "net": "LCD_PCLK_HDMI",
+      "interiorPecEdgeSamples": 316
+    },
+    {
+      "layer": "top",
+      "net": "SYSBOOT5",
+      "interiorPecEdgeSamples": 340
+    },
+    {
+      "layer": "top",
+      "net": "SYSBOOT12",
+      "interiorPecEdgeSamples": 23
+    },
+    {
+      "layer": "top",
+      "net": "SYSBOOT10",
+      "interiorPecEdgeSamples": 107
+    },
+    {
+      "layer": "top",
+      "net": "UNRESOLVED:source_port_1322",
+      "interiorPecEdgeSamples": 228
+    },
+    {
+      "layer": "top",
+      "net": "UNRESOLVED:source_port_1323",
+      "interiorPecEdgeSamples": 702
+    },
+    {
+      "layer": "top",
+      "net": "HDMI0_CLK_P",
+      "interiorPecEdgeSamples": 14
+    },
+    {
+      "layer": "top",
+      "net": "HDMI0_CLK_N",
+      "interiorPecEdgeSamples": 10
+    },
+    {
+      "layer": "top",
+      "net": "HDMI0_TX0_N",
+      "interiorPecEdgeSamples": 15
+    },
+    {
+      "layer": "top",
+      "net": "HDMI0_CEC",
+      "interiorPecEdgeSamples": 145
+    },
+    {
+      "layer": "top",
+      "net": "HDMI0_HOTPLUG",
+      "interiorPecEdgeSamples": 129
+    },
+    {
+      "layer": "top",
+      "net": "SYSBOOT8",
+      "interiorPecEdgeSamples": 130
+    },
+    {
+      "layer": "top",
+      "net": "SYSBOOT5_DAMP_RC",
+      "interiorPecEdgeSamples": 99
+    },
+    {
+      "layer": "inner1",
+      "net": "GND",
+      "interiorPecEdgeSamples": 42224
+    },
+    {
+      "layer": "inner1",
+      "net": "RUN_PG",
+      "interiorPecEdgeSamples": 4
+    },
+    {
+      "layer": "inner1",
+      "net": "VDDS_RTC",
+      "interiorPecEdgeSamples": 19
+    },
+    {
+      "layer": "inner1",
+      "net": "CM4_1V8",
+      "interiorPecEdgeSamples": 11
+    },
+    {
+      "layer": "inner1",
+      "net": "GPIO_1V8",
+      "interiorPecEdgeSamples": 115
+    },
+    {
+      "layer": "inner1",
+      "net": "VDD_3V3",
+      "interiorPecEdgeSamples": 6194
+    },
+    {
+      "layer": "inner1",
+      "net": "GPIO_IO",
+      "interiorPecEdgeSamples": 31
+    },
+    {
+      "layer": "inner1",
+      "net": "HDMI_RST_N",
+      "interiorPecEdgeSamples": 31
+    },
+    {
+      "layer": "inner1",
+      "net": "HDMI0_TX0_P",
+      "interiorPecEdgeSamples": 32
+    },
+    {
+      "layer": "inner1",
+      "net": "HDMI0_TX1_N",
+      "interiorPecEdgeSamples": 1065
+    },
+    {
+      "layer": "inner1",
+      "net": "HDMI0_TX1_P",
+      "interiorPecEdgeSamples": 1121
+    },
+    {
+      "layer": "inner1",
+      "net": "SYSBOOT15",
+      "interiorPecEdgeSamples": 13
+    },
+    {
+      "layer": "inner1",
+      "net": "SYSBOOT14",
+      "interiorPecEdgeSamples": 50
+    },
+    {
+      "layer": "inner1",
+      "net": "SYSBOOT13",
+      "interiorPecEdgeSamples": 11
+    },
+    {
+      "layer": "inner1",
+      "net": "SYSBOOT12_HDMI",
+      "interiorPecEdgeSamples": 11
+    },
+    {
+      "layer": "inner1",
+      "net": "SYSBOOT11",
+      "interiorPecEdgeSamples": 478
+    },
+    {
+      "layer": "inner1",
+      "net": "SYSBOOT10_HDMI",
+      "interiorPecEdgeSamples": 11
+    },
+    {
+      "layer": "inner1",
+      "net": "SYSBOOT9",
+      "interiorPecEdgeSamples": 17
+    },
+    {
+      "layer": "inner1",
+      "net": "SYSBOOT8_HDMI",
+      "interiorPecEdgeSamples": 9
+    },
+    {
+      "layer": "inner1",
+      "net": "SYSBOOT4",
+      "interiorPecEdgeSamples": 24
+    },
+    {
+      "layer": "inner1",
+      "net": "SYSBOOT3",
+      "interiorPecEdgeSamples": 168
+    },
+    {
+      "layer": "inner1",
+      "net": "SYSBOOT2",
+      "interiorPecEdgeSamples": 44
+    },
+    {
+      "layer": "inner1",
+      "net": "LCD_PCLK_HDMI",
+      "interiorPecEdgeSamples": 20
+    },
+    {
+      "layer": "inner1",
+      "net": "HDMI0_CLK_P",
+      "interiorPecEdgeSamples": 14
+    },
+    {
+      "layer": "inner1",
+      "net": "HDMI0_CLK_N",
+      "interiorPecEdgeSamples": 10
+    },
+    {
+      "layer": "inner1",
+      "net": "HDMI0_TX0_N",
+      "interiorPecEdgeSamples": 15
+    },
+    {
+      "layer": "inner1",
+      "net": "SYSBOOT5",
+      "interiorPecEdgeSamples": 181
+    },
+    {
+      "layer": "inner1",
+      "net": "HDMI0_CEC",
+      "interiorPecEdgeSamples": 542
+    },
+    {
+      "layer": "inner1",
+      "net": "HDMI_1V2",
+      "interiorPecEdgeSamples": 11
+    },
+    {
+      "layer": "inner1",
+      "net": "SYSBOOT6",
+      "interiorPecEdgeSamples": 8
+    },
+    {
+      "layer": "inner1",
+      "net": "HDMI0_HOTPLUG",
+      "interiorPecEdgeSamples": 37
+    },
+    {
+      "layer": "inner1",
+      "net": "SYSBOOT10",
+      "interiorPecEdgeSamples": 39
+    },
+    {
+      "layer": "inner1",
+      "net": "SYSBOOT12",
+      "interiorPecEdgeSamples": 9
+    },
+    {
+      "layer": "inner1",
+      "net": "HDMI_AVDD12",
+      "interiorPecEdgeSamples": 94
+    },
+    {
+      "layer": "inner1",
+      "net": "CPU_PORZ",
+      "interiorPecEdgeSamples": 1410
+    },
+    {
+      "layer": "inner1",
+      "net": "HDMI_3V3",
+      "interiorPecEdgeSamples": 3010
+    },
+    {
+      "layer": "inner1",
+      "net": "PMIC_LDO2",
+      "interiorPecEdgeSamples": 505
+    },
+    {
+      "layer": "inner2",
+      "net": "GND",
+      "interiorPecEdgeSamples": 1164
+    },
+    {
+      "layer": "inner2",
+      "net": "RUN_PG",
+      "interiorPecEdgeSamples": 4
+    },
+    {
+      "layer": "inner2",
+      "net": "VDDS_RTC",
+      "interiorPecEdgeSamples": 19
+    },
+    {
+      "layer": "inner2",
+      "net": "CM4_1V8",
+      "interiorPecEdgeSamples": 39
+    },
+    {
+      "layer": "inner2",
+      "net": "GPIO_1V8",
+      "interiorPecEdgeSamples": 115
+    },
+    {
+      "layer": "inner2",
+      "net": "VDD_3V3",
+      "interiorPecEdgeSamples": 207
+    },
+    {
+      "layer": "inner2",
+      "net": "GPIO_IO",
+      "interiorPecEdgeSamples": 31
+    },
+    {
+      "layer": "inner2",
+      "net": "HDMI_RST_N",
+      "interiorPecEdgeSamples": 31
+    },
+    {
+      "layer": "inner2",
+      "net": "HDMI0_TX0_P",
+      "interiorPecEdgeSamples": 32
+    },
+    {
+      "layer": "inner2",
+      "net": "HDMI0_TX1_N",
+      "interiorPecEdgeSamples": 59
+    },
+    {
+      "layer": "inner2",
+      "net": "HDMI0_TX1_P",
+      "interiorPecEdgeSamples": 83
+    },
+    {
+      "layer": "inner2",
+      "net": "SYSBOOT15",
+      "interiorPecEdgeSamples": 13
+    },
+    {
+      "layer": "inner2",
+      "net": "SYSBOOT14",
+      "interiorPecEdgeSamples": 50
+    },
+    {
+      "layer": "inner2",
+      "net": "SYSBOOT13",
+      "interiorPecEdgeSamples": 11
+    },
+    {
+      "layer": "inner2",
+      "net": "SYSBOOT12_HDMI",
+      "interiorPecEdgeSamples": 11
+    },
+    {
+      "layer": "inner2",
+      "net": "SYSBOOT11",
+      "interiorPecEdgeSamples": 55
+    },
+    {
+      "layer": "inner2",
+      "net": "SYSBOOT10_HDMI",
+      "interiorPecEdgeSamples": 11
+    },
+    {
+      "layer": "inner2",
+      "net": "SYSBOOT9",
+      "interiorPecEdgeSamples": 17
+    },
+    {
+      "layer": "inner2",
+      "net": "SYSBOOT8_HDMI",
+      "interiorPecEdgeSamples": 9
+    },
+    {
+      "layer": "inner2",
+      "net": "SYSBOOT4",
+      "interiorPecEdgeSamples": 24
+    },
+    {
+      "layer": "inner2",
+      "net": "SYSBOOT3",
+      "interiorPecEdgeSamples": 31
+    },
+    {
+      "layer": "inner2",
+      "net": "SYSBOOT2",
+      "interiorPecEdgeSamples": 44
+    },
+    {
+      "layer": "inner2",
+      "net": "LCD_PCLK_HDMI",
+      "interiorPecEdgeSamples": 20
+    },
+    {
+      "layer": "inner2",
+      "net": "HDMI0_CLK_P",
+      "interiorPecEdgeSamples": 14
+    },
+    {
+      "layer": "inner2",
+      "net": "HDMI0_CLK_N",
+      "interiorPecEdgeSamples": 10
+    },
+    {
+      "layer": "inner2",
+      "net": "HDMI0_TX0_N",
+      "interiorPecEdgeSamples": 15
+    },
+    {
+      "layer": "inner2",
+      "net": "SYSBOOT5",
+      "interiorPecEdgeSamples": 72
+    },
+    {
+      "layer": "inner2",
+      "net": "HDMI0_CEC",
+      "interiorPecEdgeSamples": 991
+    },
+    {
+      "layer": "inner2",
+      "net": "HDMI_1V2",
+      "interiorPecEdgeSamples": 11
+    },
+    {
+      "layer": "inner2",
+      "net": "SYSBOOT6",
+      "interiorPecEdgeSamples": 8
+    },
+    {
+      "layer": "inner2",
+      "net": "HDMI0_HOTPLUG",
+      "interiorPecEdgeSamples": 175
+    },
+    {
+      "layer": "inner2",
+      "net": "SYSBOOT10",
+      "interiorPecEdgeSamples": 1679
+    },
+    {
+      "layer": "inner2",
+      "net": "SYSBOOT12",
+      "interiorPecEdgeSamples": 5537
+    },
+    {
+      "layer": "inner2",
+      "net": "HDMI_AVDD12",
+      "interiorPecEdgeSamples": 94
+    },
+    {
+      "layer": "inner2",
+      "net": "HDMI_I2C_SCL",
+      "interiorPecEdgeSamples": 591
+    },
+    {
+      "layer": "inner2",
+      "net": "VDDS_DDR",
+      "interiorPecEdgeSamples": 44222
+    },
+    {
+      "layer": "inner3",
+      "net": "GND",
+      "interiorPecEdgeSamples": 1164
+    },
+    {
+      "layer": "inner3",
+      "net": "RUN_PG",
+      "interiorPecEdgeSamples": 4
+    },
+    {
+      "layer": "inner3",
+      "net": "VDDS_RTC",
+      "interiorPecEdgeSamples": 19
+    },
+    {
+      "layer": "inner3",
+      "net": "CM4_1V8",
+      "interiorPecEdgeSamples": 1967
+    },
+    {
+      "layer": "inner3",
+      "net": "GPIO_1V8",
+      "interiorPecEdgeSamples": 115
+    },
+    {
+      "layer": "inner3",
+      "net": "VDD_3V3",
+      "interiorPecEdgeSamples": 3719
+    },
+    {
+      "layer": "inner3",
+      "net": "GPIO_IO",
+      "interiorPecEdgeSamples": 31
+    },
+    {
+      "layer": "inner3",
+      "net": "HDMI_RST_N",
+      "interiorPecEdgeSamples": 31
+    },
+    {
+      "layer": "inner3",
+      "net": "HDMI0_TX0_P",
+      "interiorPecEdgeSamples": 726
+    },
+    {
+      "layer": "inner3",
+      "net": "HDMI0_TX1_N",
+      "interiorPecEdgeSamples": 59
+    },
+    {
+      "layer": "inner3",
+      "net": "HDMI0_TX1_P",
+      "interiorPecEdgeSamples": 83
+    },
+    {
+      "layer": "inner3",
+      "net": "SYSBOOT15",
+      "interiorPecEdgeSamples": 991
+    },
+    {
+      "layer": "inner3",
+      "net": "SYSBOOT14",
+      "interiorPecEdgeSamples": 172
+    },
+    {
+      "layer": "inner3",
+      "net": "SYSBOOT13",
+      "interiorPecEdgeSamples": 11
+    },
+    {
+      "layer": "inner3",
+      "net": "SYSBOOT12_HDMI",
+      "interiorPecEdgeSamples": 11
+    },
+    {
+      "layer": "inner3",
+      "net": "SYSBOOT11",
+      "interiorPecEdgeSamples": 683
+    },
+    {
+      "layer": "inner3",
+      "net": "SYSBOOT10_HDMI",
+      "interiorPecEdgeSamples": 11
+    },
+    {
+      "layer": "inner3",
+      "net": "SYSBOOT9",
+      "interiorPecEdgeSamples": 17
+    },
+    {
+      "layer": "inner3",
+      "net": "SYSBOOT8_HDMI",
+      "interiorPecEdgeSamples": 9
+    },
+    {
+      "layer": "inner3",
+      "net": "SYSBOOT4",
+      "interiorPecEdgeSamples": 211
+    },
+    {
+      "layer": "inner3",
+      "net": "SYSBOOT3",
+      "interiorPecEdgeSamples": 230
+    },
+    {
+      "layer": "inner3",
+      "net": "SYSBOOT2",
+      "interiorPecEdgeSamples": 397
+    },
+    {
+      "layer": "inner3",
+      "net": "LCD_PCLK_HDMI",
+      "interiorPecEdgeSamples": 20
+    },
+    {
+      "layer": "inner3",
+      "net": "HDMI0_CLK_P",
+      "interiorPecEdgeSamples": 658
+    },
+    {
+      "layer": "inner3",
+      "net": "HDMI0_CLK_N",
+      "interiorPecEdgeSamples": 610
+    },
+    {
+      "layer": "inner3",
+      "net": "HDMI0_TX0_N",
+      "interiorPecEdgeSamples": 667
+    },
+    {
+      "layer": "inner3",
+      "net": "SYSBOOT5",
+      "interiorPecEdgeSamples": 337
+    },
+    {
+      "layer": "inner3",
+      "net": "HDMI0_CEC",
+      "interiorPecEdgeSamples": 48
+    },
+    {
+      "layer": "inner3",
+      "net": "HDMI_1V2",
+      "interiorPecEdgeSamples": 11
+    },
+    {
+      "layer": "inner3",
+      "net": "SYSBOOT6",
+      "interiorPecEdgeSamples": 220
+    },
+    {
+      "layer": "inner3",
+      "net": "HDMI0_HOTPLUG",
+      "interiorPecEdgeSamples": 37
+    },
+    {
+      "layer": "inner3",
+      "net": "SYSBOOT10",
+      "interiorPecEdgeSamples": 39
+    },
+    {
+      "layer": "inner3",
+      "net": "SYSBOOT12",
+      "interiorPecEdgeSamples": 9
+    },
+    {
+      "layer": "inner3",
+      "net": "HDMI_AVDD12",
+      "interiorPecEdgeSamples": 94
+    },
+    {
+      "layer": "inner3",
+      "net": "HDMI_I2C_SDA",
+      "interiorPecEdgeSamples": 1945
+    },
+    {
+      "layer": "inner4",
+      "net": "GND",
+      "interiorPecEdgeSamples": 43495
+    },
+    {
+      "layer": "inner4",
+      "net": "RUN_PG",
+      "interiorPecEdgeSamples": 179
+    },
+    {
+      "layer": "inner4",
+      "net": "VDDS_RTC",
+      "interiorPecEdgeSamples": 1382
+    },
+    {
+      "layer": "inner4",
+      "net": "CM4_1V8",
+      "interiorPecEdgeSamples": 11
+    },
+    {
+      "layer": "inner4",
+      "net": "GPIO_1V8",
+      "interiorPecEdgeSamples": 1425
+    },
+    {
+      "layer": "inner4",
+      "net": "VDD_3V3",
+      "interiorPecEdgeSamples": 3596
+    },
+    {
+      "layer": "inner4",
+      "net": "GPIO_IO",
+      "interiorPecEdgeSamples": 1395
+    },
+    {
+      "layer": "inner4",
+      "net": "HDMI_RST_N",
+      "interiorPecEdgeSamples": 31
+    },
+    {
+      "layer": "inner4",
+      "net": "HDMI0_TX0_P",
+      "interiorPecEdgeSamples": 32
+    },
+    {
+      "layer": "inner4",
+      "net": "HDMI0_TX1_N",
+      "interiorPecEdgeSamples": 59
+    },
+    {
+      "layer": "inner4",
+      "net": "HDMI0_TX1_P",
+      "interiorPecEdgeSamples": 83
+    },
+    {
+      "layer": "inner4",
+      "net": "SYSBOOT15",
+      "interiorPecEdgeSamples": 13
+    },
+    {
+      "layer": "inner4",
+      "net": "SYSBOOT14",
+      "interiorPecEdgeSamples": 736
+    },
+    {
+      "layer": "inner4",
+      "net": "SYSBOOT13",
+      "interiorPecEdgeSamples": 331
+    },
+    {
+      "layer": "inner4",
+      "net": "SYSBOOT12_HDMI",
+      "interiorPecEdgeSamples": 11
+    },
+    {
+      "layer": "inner4",
+      "net": "SYSBOOT11",
+      "interiorPecEdgeSamples": 55
+    },
+    {
+      "layer": "inner4",
+      "net": "SYSBOOT10_HDMI",
+      "interiorPecEdgeSamples": 11
+    },
+    {
+      "layer": "inner4",
+      "net": "SYSBOOT9",
+      "interiorPecEdgeSamples": 901
+    },
+    {
+      "layer": "inner4",
+      "net": "SYSBOOT8_HDMI",
+      "interiorPecEdgeSamples": 9
+    },
+    {
+      "layer": "inner4",
+      "net": "SYSBOOT4",
+      "interiorPecEdgeSamples": 24
+    },
+    {
+      "layer": "inner4",
+      "net": "SYSBOOT3",
+      "interiorPecEdgeSamples": 60
+    },
+    {
+      "layer": "inner4",
+      "net": "SYSBOOT2",
+      "interiorPecEdgeSamples": 425
+    },
+    {
+      "layer": "inner4",
+      "net": "LCD_PCLK_HDMI",
+      "interiorPecEdgeSamples": 20
+    },
+    {
+      "layer": "inner4",
+      "net": "HDMI0_CLK_P",
+      "interiorPecEdgeSamples": 14
+    },
+    {
+      "layer": "inner4",
+      "net": "HDMI0_CLK_N",
+      "interiorPecEdgeSamples": 10
+    },
+    {
+      "layer": "inner4",
+      "net": "HDMI0_TX0_N",
+      "interiorPecEdgeSamples": 15
+    },
+    {
+      "layer": "inner4",
+      "net": "SYSBOOT5",
+      "interiorPecEdgeSamples": 26
+    },
+    {
+      "layer": "inner4",
+      "net": "HDMI0_CEC",
+      "interiorPecEdgeSamples": 48
+    },
+    {
+      "layer": "inner4",
+      "net": "HDMI_1V2",
+      "interiorPecEdgeSamples": 11
+    },
+    {
+      "layer": "inner4",
+      "net": "SYSBOOT6",
+      "interiorPecEdgeSamples": 8
+    },
+    {
+      "layer": "inner4",
+      "net": "HDMI0_HOTPLUG",
+      "interiorPecEdgeSamples": 37
+    },
+    {
+      "layer": "inner4",
+      "net": "SYSBOOT10",
+      "interiorPecEdgeSamples": 4031
+    },
+    {
+      "layer": "inner4",
+      "net": "SYSBOOT12",
+      "interiorPecEdgeSamples": 9
+    },
+    {
+      "layer": "inner4",
+      "net": "HDMI_AVDD12",
+      "interiorPecEdgeSamples": 94
+    },
+    {
+      "layer": "inner4",
+      "net": "PI_LED_NPWR",
+      "interiorPecEdgeSamples": 401
+    },
+    {
+      "layer": "bottom",
+      "net": "UNRESOLVED:source_port_578",
+      "interiorPecEdgeSamples": 144
+    },
+    {
+      "layer": "bottom",
+      "net": "UNRESOLVED:source_port_579",
+      "interiorPecEdgeSamples": 70
+    },
+    {
+      "layer": "bottom",
+      "net": "GND",
+      "interiorPecEdgeSamples": 5918
+    },
+    {
+      "layer": "bottom",
+      "net": "UNRESOLVED:source_port_582",
+      "interiorPecEdgeSamples": 324
+    },
+    {
+      "layer": "bottom",
+      "net": "UNRESOLVED:source_port_583",
+      "interiorPecEdgeSamples": 157
+    },
+    {
+      "layer": "bottom",
+      "net": "UNRESOLVED:source_port_584",
+      "interiorPecEdgeSamples": 684
+    },
+    {
+      "layer": "bottom",
+      "net": "UNRESOLVED:source_port_585",
+      "interiorPecEdgeSamples": 332
+    },
+    {
+      "layer": "bottom",
+      "net": "UNRESOLVED:source_port_588",
+      "interiorPecEdgeSamples": 396
+    },
+    {
+      "layer": "bottom",
+      "net": "UNRESOLVED:source_port_590",
+      "interiorPecEdgeSamples": 540
+    },
+    {
+      "layer": "bottom",
+      "net": "UNRESOLVED:source_port_594",
+      "interiorPecEdgeSamples": 288
+    },
+    {
+      "layer": "bottom",
+      "net": "HDMI0_TX1_P",
+      "interiorPecEdgeSamples": 191
+    },
+    {
+      "layer": "bottom",
+      "net": "UNRESOLVED:source_port_596",
+      "interiorPecEdgeSamples": 288
+    },
+    {
+      "layer": "bottom",
+      "net": "HDMI0_TX1_N",
+      "interiorPecEdgeSamples": 169
+    },
+    {
+      "layer": "bottom",
+      "net": "UNRESOLVED:source_port_600",
+      "interiorPecEdgeSamples": 144
+    },
+    {
+      "layer": "bottom",
+      "net": "HDMI0_TX0_P",
+      "interiorPecEdgeSamples": 88
+    },
+    {
+      "layer": "bottom",
+      "net": "UNRESOLVED:source_port_602",
+      "interiorPecEdgeSamples": 144
+    },
+    {
+      "layer": "bottom",
+      "net": "HDMI0_TX0_N",
+      "interiorPecEdgeSamples": 70
+    },
+    {
+      "layer": "bottom",
+      "net": "UNRESOLVED:source_port_606",
+      "interiorPecEdgeSamples": 144
+    },
+    {
+      "layer": "bottom",
+      "net": "HDMI0_CLK_P",
+      "interiorPecEdgeSamples": 70
+    },
+    {
+      "layer": "bottom",
+      "net": "UNRESOLVED:source_port_608",
+      "interiorPecEdgeSamples": 108
+    },
+    {
+      "layer": "bottom",
+      "net": "HDMI0_CLK_N",
+      "interiorPecEdgeSamples": 52
+    },
+    {
+      "layer": "bottom",
+      "net": "UNRESOLVED:source_port_612",
+      "interiorPecEdgeSamples": 144
+    },
+    {
+      "layer": "bottom",
+      "net": "UNRESOLVED:source_port_613",
+      "interiorPecEdgeSamples": 70
+    },
+    {
+      "layer": "bottom",
+      "net": "UNRESOLVED:source_port_614",
+      "interiorPecEdgeSamples": 144
+    },
+    {
+      "layer": "bottom",
+      "net": "UNRESOLVED:source_port_615",
+      "interiorPecEdgeSamples": 70
+    },
+    {
+      "layer": "bottom",
+      "net": "HDMI0_SDA",
+      "interiorPecEdgeSamples": 219
+    },
+    {
+      "layer": "bottom",
+      "net": "HDMI0_SCL",
+      "interiorPecEdgeSamples": 610
+    },
+    {
+      "layer": "bottom",
+      "net": "UNBOUND:pcb_smtpad_625",
+      "interiorPecEdgeSamples": 216
+    },
+    {
+      "layer": "bottom",
+      "net": "UNBOUND:pcb_smtpad_627",
+      "interiorPecEdgeSamples": 105
+    },
+    {
+      "layer": "bottom",
+      "net": "SYSBOOT10_HDMI",
+      "interiorPecEdgeSamples": 103
+    },
+    {
+      "layer": "bottom",
+      "net": "SYSBOOT12",
+      "interiorPecEdgeSamples": 28
+    },
+    {
+      "layer": "bottom",
+      "net": "SYSBOOT15",
+      "interiorPecEdgeSamples": 65
+    },
+    {
+      "layer": "bottom",
+      "net": "GPIO_IO",
+      "interiorPecEdgeSamples": 173
+    },
+    {
+      "layer": "bottom",
+      "net": "HDMI_REXT",
+      "interiorPecEdgeSamples": 295
+    },
+    {
+      "layer": "bottom",
+      "net": "HDMI0_HOTPLUG",
+      "interiorPecEdgeSamples": 297
+    },
+    {
+      "layer": "bottom",
+      "net": "VIN_5V",
+      "interiorPecEdgeSamples": 1091
+    },
+    {
+      "layer": "bottom",
+      "net": "SYSBOOT8_HDMI",
+      "interiorPecEdgeSamples": 29
+    },
+    {
+      "layer": "bottom",
+      "net": "SYSBOOT8",
+      "interiorPecEdgeSamples": 1173
+    },
+    {
+      "layer": "bottom",
+      "net": "HDMI_AVDD12",
+      "interiorPecEdgeSamples": 364
+    },
+    {
+      "layer": "bottom",
+      "net": "UNRESOLVED:source_port_1287",
+      "interiorPecEdgeSamples": 8
+    },
+    {
+      "layer": "bottom",
+      "net": "SYSBOOT11",
+      "interiorPecEdgeSamples": 477
+    },
+    {
+      "layer": "bottom",
+      "net": "UNRESOLVED:source_port_1294",
+      "interiorPecEdgeSamples": 53
+    },
+    {
+      "layer": "bottom",
+      "net": "UNRESOLVED:source_port_1295",
+      "interiorPecEdgeSamples": 85
+    },
+    {
+      "layer": "bottom",
+      "net": "SYSBOOT3",
+      "interiorPecEdgeSamples": 87
+    },
+    {
+      "layer": "bottom",
+      "net": "UNRESOLVED:source_port_1318",
+      "interiorPecEdgeSamples": 30
+    },
+    {
+      "layer": "bottom",
+      "net": "UNRESOLVED:source_port_1319",
+      "interiorPecEdgeSamples": 17
+    },
+    {
+      "layer": "bottom",
+      "net": "RUN_PG",
+      "interiorPecEdgeSamples": 4
+    },
+    {
+      "layer": "bottom",
+      "net": "VDDS_RTC",
+      "interiorPecEdgeSamples": 19
+    },
+    {
+      "layer": "bottom",
+      "net": "CM4_1V8",
+      "interiorPecEdgeSamples": 1331
+    },
+    {
+      "layer": "bottom",
+      "net": "GPIO_1V8",
+      "interiorPecEdgeSamples": 115
+    },
+    {
+      "layer": "bottom",
+      "net": "VDD_3V3",
+      "interiorPecEdgeSamples": 2319
+    },
+    {
+      "layer": "bottom",
+      "net": "HDMI_RST_N",
+      "interiorPecEdgeSamples": 31
+    },
+    {
+      "layer": "bottom",
+      "net": "SYSBOOT14",
+      "interiorPecEdgeSamples": 50
+    },
+    {
+      "layer": "bottom",
+      "net": "SYSBOOT13",
+      "interiorPecEdgeSamples": 11
+    },
+    {
+      "layer": "bottom",
+      "net": "SYSBOOT12_HDMI",
+      "interiorPecEdgeSamples": 11
+    },
+    {
+      "layer": "bottom",
+      "net": "SYSBOOT9",
+      "interiorPecEdgeSamples": 17
+    },
+    {
+      "layer": "bottom",
+      "net": "SYSBOOT4",
+      "interiorPecEdgeSamples": 24
+    },
+    {
+      "layer": "bottom",
+      "net": "SYSBOOT2",
+      "interiorPecEdgeSamples": 44
+    },
+    {
+      "layer": "bottom",
+      "net": "LCD_PCLK_HDMI",
+      "interiorPecEdgeSamples": 20
+    },
+    {
+      "layer": "bottom",
+      "net": "SYSBOOT5",
+      "interiorPecEdgeSamples": 26
+    },
+    {
+      "layer": "bottom",
+      "net": "HDMI0_CEC",
+      "interiorPecEdgeSamples": 879
+    },
+    {
+      "layer": "bottom",
+      "net": "HDMI_1V2",
+      "interiorPecEdgeSamples": 34
+    },
+    {
+      "layer": "bottom",
+      "net": "SYSBOOT6",
+      "interiorPecEdgeSamples": 8
+    },
+    {
+      "layer": "bottom",
+      "net": "SYSBOOT10",
+      "interiorPecEdgeSamples": 39
+    },
+    {
+      "layer": "bottom",
+      "net": "SYSBOOT11_RC",
+      "interiorPecEdgeSamples": 16
+    },
+    {
+      "layer": "bottom",
+      "net": "SYSBOOT3_DAMP_RC",
+      "interiorPecEdgeSamples": 14
+    }
+  ],
+  "topologyPassed": true,
+  "scope": "Actual finite-grid PEC topology/DC resistor support, NOT continuous-nativeboard connectivity, ACcalibration or physicalreceiver qualification."
+}
