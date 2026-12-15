@@ -1,0 +1,23 @@
+{
+  "targetSource": "fresh Buildroot target with tracked overlay",
+  "suspiciousCredentialPaths": [],
+  "privateKeyMarkerPaths": [],
+  "rootPasswordFieldIsEmpty": true,
+  "accountNames": [
+    "root",
+    "daemon",
+    "bin",
+    "sys",
+    "sync",
+    "mail",
+    "www-data",
+    "operator",
+    "nobody"
+  ],
+  "overlayPaths": [
+    "etc/init.d/S40usbnet",
+    "etc/init.d/S60ms7210",
+    "usr/sbin/ms7210-init"
+  ],
+  "scope": "Checks built target used by verified ext4 image; no private host files were copied by this build. Empty prototype root password is the tracked public BSP default; image is an unbooted engineering artifact."
+}

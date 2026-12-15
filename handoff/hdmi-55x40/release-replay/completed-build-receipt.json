@@ -1,0 +1,227 @@
+{
+  "sourceBaseline": "8f68e73f381c631ee3cd705da96f59867f87c9e4",
+  "entrypoint": "JOBS=2 ./software/am3354-cm4/build.sh /workspace/hdmi-release-build",
+  "entrypointExitCode": 0,
+  "verifiedChecks": 102,
+  "allChecksPassed": true,
+  "compressedImageIntegrityPassed": true,
+  "decompressedImageSha256": "e7aa3d356439a20fb034695571f0811b7048fed93080807ba2284c93b4900567",
+  "manifest": {
+    "/workspace/hdmi-release-build/buildroot-2025.02.20.tar.xz": {
+      "bytes": 6340964,
+      "sha256": "fa79fa606387b3d485a6cfd30eb2302b2cc30775ffb668f2a1269ff4c9674b6b"
+    },
+    "/workspace/hdmi-release-build/output/.config": {
+      "bytes": 124005,
+      "sha256": "9cdd099617e61bb7aca6c1834db793d3b3a6ae3a6ade9ae1f80f821a4a82faea"
+    },
+    "/workspace/hdmi-release-build/output/build/linux-6.12.117/.config": {
+      "bytes": 91786,
+      "sha256": "9f0d11d28e064c8e8eed196808c0f57cd76287b8a43280f65119b8ee9e32fae7"
+    },
+    "/workspace/hdmi-release-build/output/build/uboot-2025.01/.config": {
+      "bytes": 48551,
+      "sha256": "58ef0d4ad2753be6ed0acbdcfbcec22b36906ec4351f0a22ae779a41c87aa105"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/acl/acl-2.3.2.tar.xz": {
+      "bytes": 371680,
+      "sha256": "97203a72cae99ab89a067fe2210c1cbf052bc492b479eca7d226d9830883b0bd"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/attr/attr-2.5.2.tar.xz": {
+      "bytes": 334180,
+      "sha256": "f2e97b0ab7ce293681ab701915766190d607a1dba7fae8a718138150b700a70b"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/autoconf/autoconf-2.72.tar.xz": {
+      "bytes": 1389680,
+      "sha256": "ba885c1319578d6c94d46e9b0dceb4014caafe2490e437a0dbca3f270a223f5a"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/autoconf-archive/autoconf-archive-2023.02.20.tar.xz": {
+      "bytes": 678184,
+      "sha256": "71d4048479ae28f1f5794619c3d72df9c01df49b1c628ef85fde37596dc31a33"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/automake/automake-1.16.5.tar.xz": {
+      "bytes": 1601740,
+      "sha256": "f01d58cd6d9d77fbdca9eb4bbd5ead1988228fdb73d6f7a201f5f8d6b118b469"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/bison/bison-3.8.2.tar.xz": {
+      "bytes": 2817324,
+      "sha256": "9bba0214ccf7f1079c5d59210045227bcf619519840ebfa80cd3849cff5a5bf2"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/busybox/busybox-1.37.0.tar.bz2": {
+      "bytes": 2565764,
+      "sha256": "3311dff32e746499f4df0d5df04d7eb396382d7e108bb9250e7b519b837043a4"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/dosfstools/dosfstools-4.2.tar.gz": {
+      "bytes": 320917,
+      "sha256": "64926eebf90092dca21b14259a5301b7b98e7b1943e8a201c7d726084809b527"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/dtc/dtc-1.7.2.tar.xz": {
+      "bytes": 169668,
+      "sha256": "92d8ca769805ae1f176204230438fe52808f4e1c7944053c9eec0e649b237539"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/e2fsprogs/e2fsprogs-1.47.2.tar.xz": {
+      "bytes": 7299932,
+      "sha256": "08242e64ca0e8194d9c1caad49762b19209a06318199b63ce74ae4ef2d74e63c"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/fakeroot/fakeroot_1.36.orig.tar.gz": {
+      "bytes": 573364,
+      "sha256": "7fe3cf3daf95ee93b47e568e85f4d341a1f9ae91766b4f9a9cdc29737dea4988"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/flex/flex-2.6.4.tar.gz": {
+      "bytes": 1419096,
+      "sha256": "e87aae032bf07c26f85ac0ed3250998c37621d95f8bd748b31f15b33c45ee995"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/genimage/genimage-18.tar.xz": {
+      "bytes": 319396,
+      "sha256": "ebc3f886c4d80064dd6c6d5e3c2e98e5a670078264108ce2f89ada8a2e13fedd"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/gettext-tiny/gettext-0.22.4.tar.xz": {
+      "bytes": 10255384,
+      "sha256": "29217f1816ee2e777fa9a01f9956a14139c0c23cc1b20368f06b2888e8a34116"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/gettext-tiny/gettext-tiny-0.3.2.tar.gz": {
+      "bytes": 295387,
+      "sha256": "29cc165e27e83d2bb3760118c2368eadab550830d962d758e51bd36eb860f383"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/kmod/kmod-33.tar.xz": {
+      "bytes": 514428,
+      "sha256": "dc768b3155172091f56dc69430b5481f2d76ecd9ccb54ead8c2540dbcf5ea9bc"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/libarchive/libarchive-3.8.10.tar.xz": {
+      "bytes": 6735604,
+      "sha256": "56cad765459d5ee25a3b761f90c47d99379d28297fbfb72d908880d6b875fb96"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/libconfuse/confuse-3.3.tar.xz": {
+      "bytes": 485140,
+      "sha256": "1dd50a0320e135a55025b23fcdbb3f0a81913b6d0b0a9df8cc2fdf3b3dc67010"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/libgpiod/libgpiod-1.6.5.tar.xz": {
+      "bytes": 335032,
+      "sha256": "ae280f697bf035a1fb780c9972e5c81d0d2712b7ab6124fb3fba24619daa72bc"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/libtool/libtool-2.4.6.tar.xz": {
+      "bytes": 973080,
+      "sha256": "7c87a8c2c8c0fc9cd5019e402bed4292462d00a718a7cd5f11218153bf28b26f"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/libzlib/zlib-1.4.tar.xz": {
+      "bytes": 1320316,
+      "sha256": "4f11c512053d7bab8d9e9b89bde3575add3e4c50a383b42ef6cb837035fc5a7c"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/linux/linux-6.12.117.tar.xz": {
+      "bytes": 148959092,
+      "sha256": "74e99aa5e60e242e0a165fed8cb2ea0d054bf7a401f01861d403d75733456613"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/lzip/lzip-1.25.tar.gz": {
+      "bytes": 115640,
+      "sha256": "09418a6d8fb83f5113f5bd856e09703df5d37bae0308c668d0f346e3d3f0a56f"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/m4/m4-1.4.21.tar.xz": {
+      "bytes": 2080016,
+      "sha256": "f25c6ab51548a73a75558742fb031e0625d6485fe5f9155949d6486a2408ab66"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/memtester/memtester-4.5.1.tar.gz": {
+      "bytes": 23655,
+      "sha256": "1c5fc2382576c084b314cfd334d127a66c20bd63892cac9f445bc1d8b4ca5a47"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/mtools/mtools-4.0.48.tar.lz": {
+      "bytes": 396333,
+      "sha256": "7d57f14a2482dc4658e4b386180793ef50f0de89ee3a9a28f0a371630baac7c4"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/patchelf/patchelf-0.13.tar.bz2": {
+      "bytes": 172499,
+      "sha256": "4c7ed4bcfc1a114d6286e4a0d3c1a90db147a4c3adda1814ee0eee0f9ee917ed"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/pkgconf/pkgconf-2.3.0.tar.xz": {
+      "bytes": 316160,
+      "sha256": "3a9080ac51d03615e7c1910a0a2a8df08424892b5f13b0628a204d3fcce0ea8b"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/toolchain-external-bootlin/armv7-eabihf--glibc--stable-2024.05-1.tar.xz": {
+      "bytes": 78809824,
+      "sha256": "608263bc9dc3eadf0962ddb1165f1c2291001190f9927dee47d464e26374462c"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/uboot/u-boot-2025.01.tar.bz2": {
+      "bytes": 32890299,
+      "sha256": "cdef7d507c93f1bbd9f015ea9bc21fa074268481405501945abc6f854d5b686f"
+    },
+    "/workspace/hdmi-release-build/buildroot-2025.02.20/dl/util-linux/util-linux-2.40.4.tar.xz": {
+      "bytes": 8848216,
+      "sha256": "5c1daf733b04e9859afdc3bd87cc481180ee0f88b5c0946b16fdec931975fb79"
+    },
+    "/workspace/hdmi-host-tools/bc_1.07.1-4_amd64.deb": {
+      "bytes": 103196,
+      "sha256": "d055a11f0f9c5f8fe78b31d502c01dfe46ddf9c24f753aaddadaaff95fcc75ad"
+    },
+    "/workspace/hdmi-host-tools/cpio_2.15+dfsg-2_amd64.deb": {
+      "bytes": 252116,
+      "sha256": "d8faece250bcf72e91ac15a5fef198be173af18c9f48bae257e7ee937fbc6cdc"
+    },
+    "/workspace/hdmi-host-tools/device-tree-compiler_1.7.2-2+b1_amd64.deb": {
+      "bytes": 230060,
+      "sha256": "1d2ee77671eb76db21ad455a0e0211ece67f57c6d12b7501b92876bbcea390d6"
+    },
+    "/workspace/hdmi-host-tools/libpopt0_1.19+dfsg-2_amd64.deb": {
+      "bytes": 43844,
+      "sha256": "07f649b706852af937654295697dcfc7858f3295718ec18681dce1704663e4f2"
+    },
+    "/workspace/hdmi-host-tools/rsync_3.5.0+ds1-0+deb13u1_amd64.deb": {
+      "bytes": 501964,
+      "sha256": "4e7c9ceffc110e23e91177811fb02c7033b161d327f696f1b8f2f57d2edb92c5"
+    }
+  },
+  "artifacts": {
+    "MLO": {
+      "bytes": 87562,
+      "sha256": "1c2e69afcf993271ee04a323d038b4f7f9553080576a81868160a1c23b87d51c"
+    },
+    "boot.vfat": {
+      "bytes": 67108864,
+      "sha256": "b5c2ffcc0aec197f93b4addc633512d3ff07542a1c345599b66bc5cd8088487e"
+    },
+    "am3354-cm4.dtb": {
+      "bytes": 65206,
+      "sha256": "6741a1cc184445b674fefd43226905fc2fb368e878002bba7953fbf52a1261ae"
+    },
+    "rootfs.ext2": {
+      "bytes": 134217728,
+      "sha256": "26a0671ad815dfa5c1006ab7c492db554d082e4dfa51956f06fcbe3989914473"
+    },
+    "zImage": {
+      "bytes": 4224144,
+      "sha256": "67285ecd451bff93ba10a36a441ba3733ec44208883115b8dce0ccceac4695df"
+    },
+    "u-boot.img": {
+      "bytes": 388188,
+      "sha256": "c89be9660cd0fa492a7c5bc7fd7a48d21c99b2471a3ae3f17f2cf2a0c374864f"
+    },
+    "sdcard.img.xz": {
+      "bytes": 6305060,
+      "sha256": "1549cb9ee9e2c000752ff459467c90b3dd7cb5f205f0d5ada21edfd0d924c470"
+    },
+    "sdcard.img": {
+      "bytes": 202375168,
+      "sha256": "e7aa3d356439a20fb034695571f0811b7048fed93080807ba2284c93b4900567"
+    },
+    "u-boot-spl.bin": {
+      "bytes": 87042,
+      "sha256": "712c4a8f8e0ad562d92cfaad626f9802f36d6b238d97e712babc86b5ac2e2946"
+    },
+    "bsp-validation.json": {
+      "bytes": 11747,
+      "sha256": "c9bba650c59c0ac2e35929e1137ffea74860dbeb63b94594c10d8b088b7d09b7"
+    }
+  },
+  "reproducibility": {
+    "BR2_REPRODUCIBLE": false,
+    "byteIdenticalAcrossIndependentBuildsEstablished": false,
+    "description": "Repeatable procedure from pinned inputs; independent byte-for-byte reproducibility not established.",
+    "SOURCE_DATE_EPOCH": null,
+    "ubootLegacyHeaderUnixTimestamp": 1797312366,
+    "kernelBuildVersionText": "#define UTS_VERSION \"#1 PREEMPT Tue Dec 15 05:31:43 UTC 2026\"\n",
+    "imageMtimeUtc": "2026-12-15T05:31:55Z"
+  },
+  "hardwareBootTested": false,
+  "mountedPclkQualified": false,
+  "mountedThermalQualified": false,
+  "productionQualified": false,
+  "manufacturingHold": true
+}
