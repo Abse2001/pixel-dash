@@ -4,7 +4,8 @@ import pathlib,json,hashlib
 root=pathlib.Path(__file__).parent
 refbytes=(root/'inputs/reference-contract.json').read_bytes();assert hashlib.sha256(refbytes).hexdigest()=='8e28010b76a4ba08888e401c2a7da4c20e99568afe3eb5d86d4e3978924ef22b'
 ref=json.loads(refbytes);assert ref['couponSha256']=='2bb9308a951bde7332ece0fa248e6805fd828ed423d12cc09172549a43bf3818'
-source=(root.parent/'carrier-ldo-closeout-candidate/build-fragment.py').read_text().split('# Existingaux')[0].replace('auxlt3041_','raw62913_');exec(compile(source,'component-primitives','exec'))
+primitiveBytes=(root/'component-primitives.py').read_bytes();assert hashlib.sha256(primitiveBytes).hexdigest()=='57a12928870bb977e6c7c13760e369210dd777bef18917df24eb2fcae131a40a'
+source=primitiveBytes.decode().replace('__PART_','raw62913_');exec(compile(source,'component-primitives','exec'))
 functions={1:('EN_SYNC','GPIO_IO'),2:('SW','RAW_62913_SW'),3:('VO','CM4_3V3'),4:('PGND','GND'),5:('PG',None),6:('VIN','VIN_5V'),7:('PSNS','GND'),8:('NR_SS','RAW_62913_NR'),9:('FB','RAW_62913_FB'),10:('S_CONF','VIN_5V')}
 pads=[]
 for pin,(func,netname) in functions.items():
