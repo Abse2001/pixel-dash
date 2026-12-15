@@ -1,0 +1,72 @@
+{
+  "profile": "AUX300-3V3_INCOMPLETE_CANDIDATE",
+  "manufacturingReady": false,
+  "physicalPass": false,
+  "commonNativePassed": false,
+  "carrier3v3NormalDcDesignBudgetA": 0.2,
+  "carrier3v3CurrentLimitMinA": 0.22202801822243098,
+  "carrier3v3CurrentLimitMaxA": 0.2905850685616075,
+  "carrier1v8OutputEnabled": false,
+  "postLimiterBufferAndPullupBudgetA": 0.016,
+  "carrierOtherReturnAndIoCurrentBudgetA": 0.005,
+  "carrierTotalReturnDcBoundA": 0.2955850685616075,
+  "assumesNoExternallyDrivenCarrierPowerOutputs": true,
+  "feedbackNominalV": 3.322689075630252,
+  "feedbackResistanceDeviationPerPart": 0.003,
+  "currentLimitResistanceDeviation": 0.0045000000000000005,
+  "outputCornerScreen": {
+    "sourceLowV": 3.272525354964435,
+    "sourceHighV": 3.3732775396145573,
+    "carrierLowAfterSwitchOneContactAnd2mVPcbV": 3.2215653549644347,
+    "carrierHighNoLoadIncludingRegSensitivityV": 3.3772375396145575,
+    "carrierLimitsV": [
+      3.2175,
+      3.3825
+    ],
+    "rippleAndTransientIncluded": false
+  },
+  "auxInputAtSolderPadsV": [
+    4.9,
+    5.1
+  ],
+  "auxContinuousHarnessAndSourceRatingA": 3,
+  "auxEfuzeIlmNominalA": 2.506766917293233,
+  "auxEfuzeIlmBoundsA": [
+    2.245983300710712,
+    2.769908195904125
+  ],
+  "auxUvRisingBoundsV": [
+    4.509083958138378,
+    4.806886726217981
+  ],
+  "auxOvRisingBoundsV": [
+    5.136729948638753,
+    5.4675403548348935
+  ],
+  "auxLoadEngineeringEstimateA": 1.7232511686063334,
+  "auxProtectedModuleInputLowAfterAllocatedLossV": 4.787988674040589,
+  "auxNominalRdsMaxOhm": 0.045,
+  "auxBranchAllocationOhm": 0.02,
+  "auxGroundContract": "Floating isolated5V source; AUX return is sole module-power return. Any additional shared source/earth/HDMI ground path requires separate return-current validation.",
+  "isolateCarrierInputPins": [
+    77,
+    79,
+    81,
+    83,
+    85,
+    87
+  ],
+  "disconnectCarrierOutputPins": [
+    88,
+    90
+  ],
+  "requiredAdditionalChecks": [
+    "actual routed native/source binding and source/return currents",
+    "input output and I/O no-backfeed in all power states",
+    "mounted waveform overshoot/short-current and trip response; TPS2553 response is typical2us, not guaranteed peak bound",
+    "ripple, startup, brownout, load transient, hot Ceff, buck loop/layout/EMI",
+    "actual contact/case temperature<=85C and measured per-pin/return currents",
+    "declared ambient and calibrated mounted thermal envelope"
+  ],
+  "forbiddenClaim": "200mA is conditional usable DC design allocation after selected corner screen, not already hardware-qualified delivery;300mA is profile ceiling, not guaranteed usable load."
+}

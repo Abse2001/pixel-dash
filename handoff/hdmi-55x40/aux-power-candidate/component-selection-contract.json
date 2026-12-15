@@ -1,0 +1,49 @@
+{
+  "tps25947": {
+    "url": "https://www.ti.com/lit/ds/symlink/tps25947.pdf",
+    "sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+    "bytes": 5316794
+  },
+  "tps2553": {
+    "url": "https://www.ti.com/lit/ds/symlink/tps2553.pdf",
+    "sha256": "b6a2d18ce02fb21eafcc7e1f1d8c4d69074cac38fad44d496682f3393f26445e",
+    "bytes": 2470936
+  },
+  "tps62824a": {
+    "url": "https://www.ti.com/lit/ds/symlink/tps62824a.pdf",
+    "sha256": "8a309f2a40486a380242d3f178eb4bda3ef4dca3deca647fa82f763d14866f63",
+    "bytes": 2138207
+  },
+  "tdkInductor": {
+    "url": "https://product.tdk.com/system/files/dam/doc/product/inductor/inductor/smd/catalog/inductor_commercial_power_tfm201610alm_en.pdf",
+    "sha256": "a3db8c72774e66d2f5cfd9ed97006471e9fe83e6d46f9dc9b46b2f65d512d953",
+    "bytes": 276172
+  },
+  "vishayTnpw": {
+    "url": "https://www.vishay.com/docs/31006/tnpw.pdf",
+    "sha256": "9f27b9bb2294704209016bfb94a600f921f58853994167e85c1f9f6f442b7026",
+    "bytes": 153918
+  },
+  "selectionNotes": [
+    "TPS259470LRPWR activeproductionexactorderable inprimaryappendix;45mOhmmax,125Cjunction,backtobacktrueRCB,latchoffcurrentlimiting",
+    "TPS2553DBVR exactorderable;135mOhmmaxDC,ILIMdatasheetboundingformula;reversecomparatorresponse andcurrenttransientnotguaranteedbyDCformula",
+    "TPS62824ADMQR exactforcedPWMorderable;594..606mVFB overVin2.4..5.5/Tj-40..125;minCeff10uFOUT/3uFIN;0.47uHrequiresfeedforwardC=12u/Rbottom",
+    "TFM201610ALM-R47MTAA exactTDKprimary0.47uH\u00b120%,Rdcmax34mOhm,bodymax2.2x1.8x1.0mm;ratingincludesIsat30%Ldrop andItemp40Krise,notguaranteedcurrentatanyambient",
+    "TNPW0402selectedBYTP feedbackparts aremanufacturerencoded0.1%,10ppm/K,TPpackaging perVishay31006;availabilityandprocurementnotverified. BETPcontrolpartsare0.1%,25ppm/K. NoLCSCcodesinvented",
+    "CL10K106MP8NRWC exactSamsung10u10VX7R(S)125Cselectionretained;hotbiasagingCeffnotyetqualified.3localoutputcaps requiretotalCeff>=10uF,2inputcaps>=3uF;postlimiterholdcapcouplingmustbereviewed",
+    "CL05B103KB5NNNC Samsungprimaryfamily+SamsungreferencePDFverifies10n50V\u00b110%X7R0402 bodymax1.05x.55;CdVdt10nnominal",
+    "GRM1555C1H332JA01D is3.3nF50V5%NP00402 fromTIprimaryEVM BOMsprr301;manufacturer-specificavailabilityandbodyverificationremainprocurementreview.3.3nFstandardvalue versus3.361nFtargetrequiresloopreview"
+  ],
+  "additionalSources": [
+    "https://product.samsungsem.com/mlcc/CL05B103KB5NNN.do",
+    "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL05B103KB5NNN_Spec.pdf",
+    "https://www.ti.com/lit/df/sprr301/sprr301.pdf",
+    "https://datasheets.raspberrypi.org/cm4/cm4-datasheet.pdf"
+  ],
+  "cm4PrimaryInterface": {
+    "url": "https://datasheets.raspberrypi.org/cm4/cm4-datasheet.pdf",
+    "sha256": "d6946f8bb3e0276defa95b99b9d402a01a4805d3de02d53f835e93044ea7af97",
+    "bytes": 11057926,
+    "verifiedText": "Pins84/86:3.3V\u00b12.5%,300mAperpin; pins88/90:1.8V\u00b12.5%,300mAperpin. This is original interface specification, not only project screen."
+  }
+}
