@@ -1,0 +1,41 @@
+{
+  "name": "LMR51420_FIXED_FREQUENCY_COMPARISON_NOT_SELECTED",
+  "exactMpn": "LMR51420YFDDCR",
+  "primarySha256": "8cc7e8bc4ef9adbaaebf47d6059a847796b004ad3cd82ce99102a0fa590693ea",
+  "primaryRevision": "SLUSEF6C November2022",
+  "not2p2MHz": true,
+  "guaranteedCcmFrequencyHz": [
+    950000.0,
+    1250000.0
+  ],
+  "inputRangeV": [
+    4.5,
+    36
+  ],
+  "vfbFullTemperatureV": [
+    0.591,
+    0.609
+  ],
+  "temperatureJunctionRangeC": [
+    -40,
+    150
+  ],
+  "bootstrapRequired": [
+    "CL05B104KO5NNNC",
+    1e-07
+  ],
+  "pinMap": {
+    "1": "GND",
+    "2": "SW",
+    "3": "VIN",
+    "4": "FB",
+    "5": "EN",
+    "6": "CB"
+  },
+  "primaryFigureCallsPackageDbvButOrderableUsesDdcNeedsExactDrawing": true,
+  "inductorSaturationMustExceedMaximumPeakCurrentLimitA": 5.1,
+  "compactTfm2R2Saturation2p4NotAdequateForThisCriterion": true,
+  "biggerQualifiedInductorRequiredBeforeSelection": true,
+  "reasonTps62913Preferred": "guaranteed higher fSW and lower VFB error with small actual-load-rated inductor; extra output caps tradeoff explicit",
+  "manufacturingApproval": false
+}

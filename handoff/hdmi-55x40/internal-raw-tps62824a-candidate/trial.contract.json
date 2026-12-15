@@ -1,0 +1,118 @@
+{
+  "name": "INTERNAL_RAW_TPS62824A_3V310",
+  "fragmentSha256": "68e2ef1dac0e09b6f128678e3ddd04a7a7d96937f316a0bba9ea9e548daf2610",
+  "parts": {
+    "U_RAW_INTERNAL": {
+      "centerMm": [
+        -19.0,
+        15.8
+      ],
+      "side": "top",
+      "bodyMaxMm": [
+        1.55,
+        1.55
+      ],
+      "mpn": "TPS62824ADMQR"
+    },
+    "L_RAW_INTERNAL": {
+      "centerMm": [
+        -14.5,
+        16.2
+      ],
+      "side": "top",
+      "bodyMaxMm": [
+        2.2,
+        1.8
+      ],
+      "mpn": "TFM201610ALM-R47MTAA"
+    },
+    "C_RAW_INTERNAL_IN": {
+      "centerMm": [
+        -16.8,
+        16.5
+      ],
+      "side": "top",
+      "bodyMaxMm": [
+        1.8,
+        3.4
+      ],
+      "mpn": "CL31B226KPHNNNE"
+    },
+    "C_RAW_INTERNAL_OUT": {
+      "centerMm": [
+        -8.0,
+        18.25
+      ],
+      "side": "top",
+      "bodyMaxMm": [
+        3.4,
+        1.8
+      ],
+      "mpn": "CL31B226KPHNNNE"
+    },
+    "R_RAW_INTERNAL_UP": {
+      "centerMm": [
+        -20.4,
+        15.6
+      ],
+      "side": "top",
+      "bodyMaxMm": [
+        0.55,
+        1.05
+      ],
+      "mpn": "TNPW040254K2BEED"
+    },
+    "R_RAW_INTERNAL_DN": {
+      "centerMm": [
+        -21.1,
+        14.2
+      ],
+      "side": "top",
+      "bodyMaxMm": [
+        0.55,
+        1.05
+      ],
+      "mpn": "TNPW040212K0BEED"
+    },
+    "C_RAW_INTERNAL_FF": {
+      "centerMm": [
+        -21.7,
+        15.6
+      ],
+      "side": "top",
+      "bodyMaxMm": [
+        0.55,
+        1.05
+      ],
+      "mpn": "CL05C102JB5NNNC"
+    }
+  },
+  "retireByNameBeforeInstall": [
+    "C_CM4_3V3_IN",
+    "C_CM4_3V3_OUT",
+    "L_CM4_3V3",
+    "R_CM4_3V3_FB1",
+    "R_CM4_3V3_FB2",
+    "U_CM4_3V3",
+    "U_CM4_3V3_PRECISE",
+    "L_CM4_3V3_PRECISE",
+    "C_PRECISE_IN_A",
+    "C_PRECISE_IN_B",
+    "C_PRECISE_OUT_A",
+    "C_PRECISE_OUT_B",
+    "C_PRECISE_OUT_C",
+    "C_PRECISE_FF",
+    "R_PRECISE_FB_UP",
+    "R_PRECISE_FB_DN"
+  ],
+  "globalNetBindingRequired": true,
+  "globalCopperCopied": false,
+  "allPasteOmitted": true,
+  "geometryIsPlacementProposalOnly": true,
+  "outputIsInternalCm4_3v3NotCarrierOutput": true,
+  "carrierRequiresSeparateLt3041AndLimiter": true,
+  "pin2PgDeliberatelyFloating": true,
+  "enableBoundToGpioSupplyNotSoftwareGpio": true,
+  "manufacturingApproval": false,
+  "physicalPass": false
+}
