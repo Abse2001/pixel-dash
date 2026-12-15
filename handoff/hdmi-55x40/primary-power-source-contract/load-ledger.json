@@ -1,0 +1,119 @@
+{
+  "kind": "COMBINED_PRIMARY_ENGINEERING_CURRENT_ALLOCATIONS_NOT_DC_PASS",
+  "sourceIntentSha256": "8512f2be1bc66e042f36cd8ab90dcc7367262af5990103ada9c00514289e5a07",
+  "rawSourceEndpoint": "L_RAW_62913.pin2",
+  "rawLoads": [
+    {
+      "role": "quietLdoInput",
+      "point": "FB_ADV_INPUT.pin1",
+      "amps": 0.29710200000000003,
+      "componentsIncluded": [
+        "270mA receiver+AVCVCCB envelope",
+        "bleeder1k5",
+        "four1v8senseDividers",
+        "25mAgroundAllowance",
+        "102uASETsource"
+      ],
+      "groundAllowanceNotGuaranteedAtThisLoad": true
+    },
+    {
+      "role": "AVC_VCCA_AllFiveSuppliesPlusA1DIR",
+      "pointCandidates": [
+        "U_VIDEO_ISO.B4",
+        "U_VIDEO_ISO.D4",
+        "U_VIDEO_ISO.H4",
+        "U_VIDEO_ISO.L4",
+        "U_VIDEO_ISO.N4"
+      ],
+      "amps": 0.04,
+      "includesDirA1LeakageAndInternalDynamic": true,
+      "allocationNotVendorGuaranteed": true,
+      "requiresFiveWorstSinglePinDistributionCases": true
+    },
+    {
+      "role": "hardwareOePullupWorstLow",
+      "point": "R_VIDEO_OE.pin1",
+      "amps": 0.0003444458716762723
+    },
+    {
+      "role": "pgPullupWorstAssertedLow",
+      "point": "R_VIDEO_PG_UP.pin1",
+      "amps": 0.0003444458716762723,
+      "pulldownCurrentNotDoubleCounted": true
+    },
+    {
+      "role": "rawFeedbackDivider",
+      "point": "R_RAW_62913_UP.pin1",
+      "amps": 8.367336691171658e-05
+    },
+    {
+      "role": "rawPgSenseAllowance",
+      "point": "U_VIDEO_PG_A.pin15",
+      "amps": 7e-06,
+      "notGuaranteedInputCurrent": true
+    },
+    {
+      "role": "converterVoAndOtherSenseAllowance",
+      "point": "U_RAW_62913.pin3",
+      "amps": 0.0001,
+      "thirtyMicroATableIsOnlyAtVo1v2": true
+    },
+    {
+      "role": "unallocatedRawEngineeringReserve",
+      "point": "FB_ADV_INPUT.pin1",
+      "amps": 0.002018434889735743,
+      "stressAtUpstreamRawPadNotExtraDownstreamLdoCurrent": true,
+      "notFictitiousComponentOrRetiredDischargeLoad": true
+    }
+  ],
+  "rawSteadyEngineeringA": 0.34,
+  "rawMeasuredEfficiencyRequiredMinimum": 0.85,
+  "efficiencyIncludesControllerInputQuiescentLosses": true,
+  "quietOutputCalculatedA": 0.2715337641961107,
+  "quietOutputRoundedBudgetA": 0.272,
+  "quietInputBudgetA": 0.29710200000000003,
+  "quietStartupCapChargeModelA": 0.07595744680851065,
+  "quietInputStartupA": 0.37305944680851066,
+  "quietInputRequiredLimitA": 0.375,
+  "rawOwnCapChargingModelA": 0.14562883377561525,
+  "extra10mASensitivityA": 0.01,
+  "rawWorstSimultaneousPlanningPeakA": 0.5715862805841259,
+  "requiredInductorSaturationAt20PercentA": 0.9503431746764762,
+  "referenceTfmSaturationCriterionA": 2.4,
+  "hotInductanceAndCurrentNotQualified": true,
+  "rawGpioFeedUnchangedAndNotIncluded": true,
+  "oldDischargeInverterAndEnablePullupLoadsRetiredNotCounted": true,
+  "oldLegacyRawFeedbackNotCounted": true,
+  "carrierPreLimiterAdv3AndMonitorAllocationA": 0.005071705833986653,
+  "adv3Device5mAIsEngineeringAllowanceNotVendorMaximum": true,
+  "carrierInputBudgetA": 0.27229565004912515,
+  "carrierGround50mAIsEngineeringAllowanceNotGuarantee": true,
+  "carrierExternalUsableA": 0.2,
+  "carrierPostLimiterInternalBudgetA": 0.016,
+  "carrierLoadSteadyTotalA": 0.216,
+  "carrierLimiterMinimumAndMaximumA": [
+    0.22202797544721972,
+    0.29058512082536875
+  ],
+  "carrierReturnBoundA": 0.29558512082536875,
+  "carrierOtherReturnBudgetA": 0.005,
+  "eachContactConservativelyBoundByAggregateNotEqualSharing": true,
+  "sourcePreLimiterVoltageV": [
+    3.2843241384115,
+    3.3648293492884997
+  ],
+  "loadedCarrierVoltageV": [
+    3.2351641384114997,
+    3.3648293492884997
+  ],
+  "carrierRippleTransientBudgetNotQualified": true,
+  "unchangedPmicVdd3v3PlanningEnvelopeA": 0.38371645656773046,
+  "bank250mAIncludesDriverStrapSubloads": true,
+  "additionalBootstrapDoubleCountNotApplied": true,
+  "pmicFullLoadVoltageAndThermalStillConditional": true,
+  "enableDependency": "PMICVDD3V3->R_GPIO_3V3->GPIO_IO->RAW_EN; noRAW->GPIOfeedback",
+  "rawCapLedgerSha256": "8a9d2cebb7bd73f76eb3f7312ae02a46fd9ba71b69acc8451f383ac62a567ec8",
+  "fullNativeDcPassed": false,
+  "physicalPass": false,
+  "manufacturingApproval": false
+}

@@ -1,0 +1,209 @@
+{
+  "name": "INTERNAL_RAW_TPS62913_SINGLE_LC_3V296",
+  "status": "SOURCE_DESIGN_CANDIDATE_NO_NATIVE_ADOPTION",
+  "exactMpn": "TPS62913RPUR",
+  "primaryUrl": "https://www.ti.com/lit/ds/symlink/tps62913.pdf",
+  "primaryPdfSha256": "6b27cbc00d3de5f5b838cbab15a37c5b136b835e43fdaf98bac290015b862bc5",
+  "primaryRevision": "SLVSFP4B March2021",
+  "electricalPageVisuallyReviewed": 6,
+  "landOutlinePagesVisuallyReviewed": [
+    38,
+    39
+  ],
+  "orderableAppendixActiveProduction": true,
+  "notFourteenPins": true,
+  "package": "RPU0010A 10-pin VQFN-HR",
+  "bodyMaxXYmm": [
+    2.1,
+    2.1
+  ],
+  "heightMaxMm": 1.0,
+  "inputRocV": [
+    3,
+    17
+  ],
+  "actualInputInterfaceRequiredV": [
+    4.5,
+    5.5
+  ],
+  "notDropInForEitherOldBuck": true,
+  "sourcePins": {
+    "1": [
+      "EN_SYNC",
+      "GPIO_IO"
+    ],
+    "2": [
+      "SW",
+      "RAW_62913_SW"
+    ],
+    "3": [
+      "VO",
+      "CM4_3V3"
+    ],
+    "4": [
+      "PGND",
+      "GND"
+    ],
+    "5": [
+      "PG",
+      null
+    ],
+    "6": [
+      "VIN",
+      "VIN_5V"
+    ],
+    "7": [
+      "PSNS",
+      "GND"
+    ],
+    "8": [
+      "NR_SS",
+      "RAW_62913_NR"
+    ],
+    "9": [
+      "FB",
+      "RAW_62913_FB"
+    ],
+    "10": [
+      "S_CONF",
+      "VIN_5V"
+    ]
+  },
+  "sConfVinMeans": {
+    "switchingMHz": 2.2,
+    "spreadSpectrum": false,
+    "outputDischarge": false,
+    "clockSync": false
+  },
+  "guaranteedSwitchingFrequencyHz": [
+    1980000.0,
+    2420000.0
+  ],
+  "fixedPwmDownToNoLoadSection": "7.4.1",
+  "frequencyDoesNotApplyDuringStartupProtectionOrDutySaturation": true,
+  "vfbFullTempMinus40To125V": [
+    0.792,
+    0.808
+  ],
+  "vfb125To150UpperV": 0.812,
+  "designJunctionUpperC": 125,
+  "upperResistor": [
+    "TNPW040231K2BEED",
+    31200.0
+  ],
+  "lowerResistor": [
+    "TNPW040210K0BEED",
+    10000.0
+  ],
+  "dividerGeneralMode8000hResistanceDeviation": [
+    0.004500641025641026,
+    0.004502000000000001
+  ],
+  "feedbackLeakMaxA": 7e-08,
+  "nominalVoltageV": 3.2960000000000003,
+  "dcRangeV": [
+    3.238699986640187,
+    3.3539517636198575
+  ],
+  "requiredMeasuredDynamicExcursionV": 0.075,
+  "conditionalInterfaceRangeV": [
+    3.1636999866401867,
+    3.4289517636198577
+  ],
+  "quietStarInterfaceV": [
+    3.135,
+    3.465
+  ],
+  "steadyAllowanceA": 0.3382414328053386,
+  "peakPlus10mASensitivityA": 0.4241988796138492,
+  "inductorCandidate": {
+    "mpn": "TFM201610ALM-2R2MTAA",
+    "nominalH": 2.2e-06,
+    "requiredEffectiveMinH": 1.54e-06,
+    "rdcReferenceMaximumOhm": 0.146,
+    "saturationReferenceA": 2.4,
+    "bodyMaxMm": [
+      2.2,
+      1.8,
+      1.0
+    ],
+    "primarySha256": "a3db8c72774e66d2f5cfd9ed97006471e9fe83e6d46f9dc9b46b2f65d512d953",
+    "hotBiasAndDcrNotGuaranteed": true,
+    "vendorTps62913Criterion": "actual static peak plus20% transient margin, section8.2.2.2.2; not LMR51420 max-fault-limit criterion",
+    "calculatedNormalPeakA": 0.6445652445934537,
+    "requiredSaturationWith20PercentMarginA": 0.7734782935121444,
+    "calculatedPeakIncludingRawOwnCapChargingA": 0.7901940783690689,
+    "requiredSaturationIncludingCharging20PercentA": 0.9482328940428826
+  },
+  "inputCapacitor": [
+    "CL31B226KPHNNNE",
+    2.2e-05
+  ],
+  "inputHighFrequencyCapacitor": [
+    "CL05B104KO5NNNC",
+    1e-07
+  ],
+  "outputCapacitors": [
+    [
+      "CL31B226KPHNNNE",
+      2.2e-05
+    ],
+    [
+      "CL31B226KPHNNNE",
+      2.2e-05
+    ],
+    [
+      "CL31B226KPHNNNE",
+      2.2e-05
+    ],
+    [
+      "CL31B226KPHNNNE",
+      2.2e-05
+    ]
+  ],
+  "singleLcEffectiveCapacitanceRequiredMicroF": [
+    40,
+    200
+  ],
+  "singleLcNotSecondStage80uFMaximum": true,
+  "fourCapUpperNominalToleranceMicroF": 96.80000000000001,
+  "prior25CTypicalBiasToleranceTemperatureAgingSensitivityMicroF": 46.33861492872002,
+  "totalAttachedRawCapacitanceMustStayBelow200uF": true,
+  "allRemoteLoadInputCapsAndAvcDecapsNeedLedger": true,
+  "cNrSs": [
+    "CL10B105KA8NNNC",
+    1e-06
+  ],
+  "requiredNrSsCeffFarad": [
+    4.7e-07,
+    1.3e-06
+  ],
+  "nrSsSourceCurrentGuaranteedA": [
+    6.75e-05,
+    8.25e-05
+  ],
+  "chargeModelSoftStartSeconds": [
+    0.004557575757575758,
+    0.015407407407407408
+  ],
+  "minimumStartupAndMaximumLoadInteractionRequiresCapture": true,
+  "feedforwardCapacitorOmitted": true,
+  "optionalSecondStageFilterOmitted": true,
+  "voMustSenseFirstInductorOutput": true,
+  "rdsOnMaximum95And39mOhmOnlyForVinAtLeast5V": true,
+  "inputBelow5CannotBorrowThoseThermalRows": true,
+  "efficiencyNoiseAndThermalNotGuaranteedByTypicalPlots": true,
+  "autonomousReverseBlockingNotEstablished": true,
+  "outputExternallyPoweredNotAuthorized": true,
+  "oldInternalRawAndPreciseBuckCohortsMustBeRetiredNotParalleled": true,
+  "oldTLVAndTPS62824LineagePreserved": true,
+  "physicalPass": false,
+  "manufacturingApproval": false,
+  "psnsMustConnectDirectlyToGroundPlaneVia": true,
+  "maximumRawCapacitorChargingCurrentA": 0.14562883377561525,
+  "peakIncludingRawOwnCapChargingA": 0.5698277133894645,
+  "rawOwnChargeModelNotFullControllerStartupGuarantee": true,
+  "noCarrierBuckRestorationRequiredInThisNewProfile": true,
+  "maximumDividerGainForChargingModel": 4.148215265123586,
+  "chargingModelCornerCorrectionA": 0.0009905359032748307
+}

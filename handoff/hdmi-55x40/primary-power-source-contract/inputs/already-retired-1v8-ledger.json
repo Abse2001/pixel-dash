@@ -1,0 +1,3868 @@
+{
+  "scope": "Source-bound PRIMARY AUX300-3V3 retirement ledger; no native writes.",
+  "nativeSha256": "0a5db20fdaf9821f4acc230e22bb55caf72caba06767f4dcafec19f9b2293a1d",
+  "scriptSha256": "e2d4e751eca27547a07e8fbe7f4eeea03b26661adc33b471df90c0792e7b5a2c",
+  "profile": "PRIMARY AUX300-3V3 only; 200mA external allocation,300mA ceiling; original600mA/1.8Vvariants separate",
+  "retireNames": [
+    "U_CM4_1V8",
+    "L_CM4_1V8",
+    "C_CM4_1V8_IN",
+    "C_CM4_1V8_OUT",
+    "R_CM4_1V8_FB1",
+    "R_CM4_1V8_FB2",
+    "R_CM4_EN1V8",
+    "C_CM4_EN1V8",
+    "U_CM4_PG1",
+    "C_CM4_PG1",
+    "Q_CARRIER_DISCHARGE",
+    "U_CARRIER_DISCHARGE",
+    "C_CARRIER_DISCHARGE",
+    "R_CARRIER_DUMP",
+    "R_DUMP_GATE"
+  ],
+  "sourceComponents": {
+    "U_CM4_1V8": {
+      "id": "source_component_40",
+      "sha256": "f30487287601d190dee12959b1b6b8f85f99a7b456db23d2f449719647a5b8a7",
+      "source": {
+        "type": "source_component",
+        "source_component_id": "source_component_40",
+        "ftype": "simple_chip",
+        "name": "U_CM4_1V8",
+        "manufacturer_part_number": "TLV62569DBVR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C141836"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "ports": [
+        {
+          "ref": "U_CM4_1V8",
+          "pin": 1,
+          "id": "source_port_751",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net156",
+          "net": "CM4_EN1V8",
+          "sha256": "4e19830dd05117c0769f2dfe11fd20d85394d58ae0a71f4e1bb9e6d5828750e5"
+        },
+        {
+          "ref": "U_CM4_1V8",
+          "pin": 2,
+          "id": "source_port_752",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND",
+          "sha256": "efcc51d7cb5249e48f61d5932f80a9adba9009c2677c6015caced31827ea5185"
+        },
+        {
+          "ref": "U_CM4_1V8",
+          "pin": 3,
+          "id": "source_port_753",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net157",
+          "net": null,
+          "sha256": "58fb35c36a17ca22995e82002be98fd78ca71a72167d0291bfc219915eaa7bb1"
+        },
+        {
+          "ref": "U_CM4_1V8",
+          "pin": 4,
+          "id": "source_port_754",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net133",
+          "net": "VIN_5V",
+          "sha256": "9b9ea878ca080c08dace77cac8633ad84a7d73e22aa6e6fb6586af9c2df6205c"
+        },
+        {
+          "ref": "U_CM4_1V8",
+          "pin": 5,
+          "id": "source_port_755",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net158",
+          "net": "CM4_FB1",
+          "sha256": "51577766e62675cec0fc0e7dca3c430b186938daa566efdf0caa62f051c6b426"
+        }
+      ]
+    },
+    "L_CM4_1V8": {
+      "id": "source_component_41",
+      "sha256": "02e26b7a246127e18d80ab658f620d41ad5838589d99a9322515d5980c855ba4",
+      "source": {
+        "type": "source_component",
+        "source_component_id": "source_component_41",
+        "name": "L_CM4_1V8",
+        "ftype": "simple_inductor",
+        "inductance": "2.2uH",
+        "display_inductance": "2.2\u00b5H",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C86092"
+          ]
+        },
+        "manufacturer_part_number": "LQM2HPN2R2MG0L",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "ports": [
+        {
+          "ref": "L_CM4_1V8",
+          "pin": 1,
+          "id": "source_port_756",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net157",
+          "net": null,
+          "sha256": "1ae1551bca91c74589b9ce2d99a179d9eb0ebfb35cb44ed353592b0720360c0e"
+        },
+        {
+          "ref": "L_CM4_1V8",
+          "pin": 2,
+          "id": "source_port_757",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net159",
+          "net": "CM4_1V8",
+          "sha256": "b3d2b33f7760b6ea16696d4e3ae226b23ec7449541ee421ebb586150e23af395"
+        }
+      ]
+    },
+    "C_CM4_1V8_IN": {
+      "id": "source_component_44",
+      "sha256": "af554f0dd4ca76e4eb48a43b70b8b7d3582ad81135d912251dc9126fde743f39",
+      "source": {
+        "type": "source_component",
+        "source_component_id": "source_component_44",
+        "ftype": "simple_capacitor",
+        "name": "C_CM4_1V8_IN",
+        "manufacturer_part_number": "CL05A475MP5NRNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C23733"
+          ]
+        },
+        "capacitance": 4.7e-06,
+        "display_capacitance": "4.7uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "ports": [
+        {
+          "ref": "C_CM4_1V8_IN",
+          "pin": 1,
+          "id": "source_port_762",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net133",
+          "net": "VIN_5V",
+          "sha256": "0bd4f45353b064c325559187b49b6f3567afad10858eb9bec29c2e82ecb1e7ec"
+        },
+        {
+          "ref": "C_CM4_1V8_IN",
+          "pin": 2,
+          "id": "source_port_763",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND",
+          "sha256": "9cc6d47cae8a9207485ab2857a454fafba34823e4741cc2329636f5e5521c417"
+        }
+      ]
+    },
+    "C_CM4_1V8_OUT": {
+      "id": "source_component_45",
+      "sha256": "694461522111f273f967712221726d5fa8168d6a286b3ab2cadbde1332b41b29",
+      "source": {
+        "type": "source_component",
+        "source_component_id": "source_component_45",
+        "ftype": "simple_capacitor",
+        "name": "C_CM4_1V8_OUT",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "ports": [
+        {
+          "ref": "C_CM4_1V8_OUT",
+          "pin": 1,
+          "id": "source_port_764",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net159",
+          "net": "CM4_1V8",
+          "sha256": "39f128fd3c454991dc3857f509b456ed02fdbd9479dbf5cb39760534b90f836e"
+        },
+        {
+          "ref": "C_CM4_1V8_OUT",
+          "pin": 2,
+          "id": "source_port_765",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND",
+          "sha256": "bb1908fd8a889e5db0a6f9de55273c9761c5c923c8547ea41222481ffce839f6"
+        }
+      ]
+    },
+    "R_CM4_1V8_FB1": {
+      "id": "source_component_46",
+      "sha256": "9961cb7bab5291e25ce2fa9f4b91b181ff3f2c57f060a97e7001770029c453f6",
+      "source": {
+        "type": "source_component",
+        "source_component_id": "source_component_46",
+        "ftype": "simple_resistor",
+        "name": "R_CM4_1V8_FB1",
+        "manufacturer_part_number": "RT0402BRB072KL",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C852373"
+          ]
+        },
+        "resistance": 2000,
+        "display_resistance": "2k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "ports": [
+        {
+          "ref": "R_CM4_1V8_FB1",
+          "pin": 1,
+          "id": "source_port_766",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net159",
+          "net": "CM4_1V8",
+          "sha256": "fe9f84924fed4a8a9c85e516173205c129df72e350ae71fdf995e75296f3235c"
+        },
+        {
+          "ref": "R_CM4_1V8_FB1",
+          "pin": 2,
+          "id": "source_port_767",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net158",
+          "net": "CM4_FB1",
+          "sha256": "5fb58b8e37ced225e6ebe1e83662564518c772c6027a35a8fb0932074b057196"
+        }
+      ]
+    },
+    "R_CM4_1V8_FB2": {
+      "id": "source_component_47",
+      "sha256": "88c7088f7be57938a6382ebf44fc352bad769c5ec60edb9ec5ba3d00d37e62fb",
+      "source": {
+        "type": "source_component",
+        "source_component_id": "source_component_47",
+        "ftype": "simple_resistor",
+        "name": "R_CM4_1V8_FB2",
+        "manufacturer_part_number": "RT0402BRB071KL",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C852354"
+          ]
+        },
+        "resistance": 1000,
+        "display_resistance": "1k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "ports": [
+        {
+          "ref": "R_CM4_1V8_FB2",
+          "pin": 1,
+          "id": "source_port_768",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net158",
+          "net": "CM4_FB1",
+          "sha256": "5e8fa0216eb8e9abcbd071036e2d2247b27b7283343eebd9dc92eafc69ee493b"
+        },
+        {
+          "ref": "R_CM4_1V8_FB2",
+          "pin": 2,
+          "id": "source_port_769",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND",
+          "sha256": "30e73b8b665005ee48b44e3b8df0929cd2af517f5b5f68a1809eb5fcdbd06739"
+        }
+      ]
+    },
+    "R_CM4_EN1V8": {
+      "id": "source_component_42",
+      "sha256": "9df8f11a1335be5b2edd6588a99a232c9a7e97fb81f40037084f723986eb78fb",
+      "source": {
+        "type": "source_component",
+        "source_component_id": "source_component_42",
+        "ftype": "simple_resistor",
+        "name": "R_CM4_EN1V8",
+        "manufacturer_part_number": "0402WGF1003TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25741"
+          ]
+        },
+        "resistance": 100000,
+        "display_resistance": "100k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "ports": [
+        {
+          "ref": "R_CM4_EN1V8",
+          "pin": 1,
+          "id": "source_port_758",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net155",
+          "net": "CM4_3V3",
+          "sha256": "9951e20ef3d70587e095a76cc5e05ff2480047266d6a652c502ac5cb79205914"
+        },
+        {
+          "ref": "R_CM4_EN1V8",
+          "pin": 2,
+          "id": "source_port_759",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net156",
+          "net": "CM4_EN1V8",
+          "sha256": "044e3553b6090bb8d90c3b56af21d644143380448c55feabd8995dadc969e44d"
+        }
+      ]
+    },
+    "C_CM4_EN1V8": {
+      "id": "source_component_43",
+      "sha256": "807c8b9485c3ed680e30769b3ee96eb1265f1981b10cd70fcef9198d5a993180",
+      "source": {
+        "type": "source_component",
+        "source_component_id": "source_component_43",
+        "ftype": "simple_chip",
+        "name": "C_CM4_EN1V8",
+        "manufacturer_part_number": "DNP",
+        "source_group_id": "source_group_0"
+      },
+      "ports": [
+        {
+          "ref": "C_CM4_EN1V8",
+          "pin": 1,
+          "id": "source_port_760",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net156",
+          "net": "CM4_EN1V8",
+          "sha256": "78071c17ca4ba595a721591e0d0614833e331c1e4a34fc8271810ac60ec08b9e"
+        },
+        {
+          "ref": "C_CM4_EN1V8",
+          "pin": 2,
+          "id": "source_port_761",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND",
+          "sha256": "ae74a173c49b84ac7e727d0f173ab52388bdc2e73d67ec743996801b47d060d1"
+        }
+      ]
+    },
+    "U_CM4_PG1": {
+      "id": "source_component_190",
+      "sha256": "07b7d00fb538abf7cbcfe83cea9d5865a15f4fe46af79bd700200e4dfa57b421",
+      "source": {
+        "type": "source_component",
+        "source_component_id": "source_component_190",
+        "ftype": "simple_chip",
+        "name": "U_CM4_PG1",
+        "manufacturer_part_number": "TPS3808G18DBVR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C129330"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "ports": [
+        {
+          "ref": "U_CM4_PG1",
+          "pin": 1,
+          "id": "source_port_1074",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net152",
+          "net": "RUN_PG",
+          "sha256": "bff5892e2089fba9084c4b1ba8577901d6d97dc6abecc5a160f1e1545c9affd4"
+        },
+        {
+          "ref": "U_CM4_PG1",
+          "pin": 2,
+          "id": "source_port_1075",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND",
+          "sha256": "f44bc0b29cac7a092b590c80ae04798622429bf70b6f4f9dd8d18e58cd020ef8"
+        },
+        {
+          "ref": "U_CM4_PG1",
+          "pin": 3,
+          "id": "source_port_1076",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net56",
+          "net": "VDDS_RTC",
+          "sha256": "ae98aa161b87f60b6566b08d08462dac039f73cde6cb3cd262130fae81fea8a6"
+        },
+        {
+          "ref": "U_CM4_PG1",
+          "pin": 4,
+          "id": "source_port_1077",
+          "key": null,
+          "net": null,
+          "sha256": "b7c2f05adf1fe24c82d212afeff0c999b7e2b517e24904c236c4715ff73321ac"
+        },
+        {
+          "ref": "U_CM4_PG1",
+          "pin": 5,
+          "id": "source_port_1078",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net159",
+          "net": "CM4_1V8",
+          "sha256": "e03f92dd0835285d75a5b4cc6a7b4af86282e02d61d0b75b76a0d581a5d1b991"
+        },
+        {
+          "ref": "U_CM4_PG1",
+          "pin": 6,
+          "id": "source_port_1079",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net56",
+          "net": "VDDS_RTC",
+          "sha256": "e6ad1a0643659f6e8a2f152e8227a3d161e9e699efe081cda3caf3ef719800d6"
+        }
+      ]
+    },
+    "C_CM4_PG1": {
+      "id": "source_component_191",
+      "sha256": "179c553790853c85d50a4688e98babb3bd9900de1cbd3909852412e2b31d4eff",
+      "source": {
+        "type": "source_component",
+        "source_component_id": "source_component_191",
+        "ftype": "simple_capacitor",
+        "name": "C_CM4_PG1",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "ports": [
+        {
+          "ref": "C_CM4_PG1",
+          "pin": 1,
+          "id": "source_port_1080",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net56",
+          "net": "VDDS_RTC",
+          "sha256": "69ffb52821ebf109484e9be45c829d8406e6f6a8d97c66d8d66ed81ca980b190"
+        },
+        {
+          "ref": "C_CM4_PG1",
+          "pin": 2,
+          "id": "source_port_1081",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND",
+          "sha256": "5e4e8feb91be6fd354522225a1e642aeacc5d9185fde410c8fd9d74d783bf19d"
+        }
+      ]
+    },
+    "Q_CARRIER_DISCHARGE": {
+      "id": "source_component_166",
+      "sha256": "94fc1f5c0eb2426a30d7c7765f872e02b74e154e54c2ef41f72c710708b3ba57",
+      "source": {
+        "type": "source_component",
+        "source_component_id": "source_component_166",
+        "ftype": "simple_chip",
+        "name": "Q_CARRIER_DISCHARGE",
+        "manufacturer_part_number": "DMN2053UW-TP",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C51939544"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "ports": [
+        {
+          "ref": "Q_CARRIER_DISCHARGE",
+          "pin": 1,
+          "id": "source_port_1006",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net161",
+          "net": "CM4_DUMP_GATE",
+          "sha256": "23b18ce26e70062f2d52df8ba88333d640af75406b937387ccbd70bf37e8e233"
+        },
+        {
+          "ref": "Q_CARRIER_DISCHARGE",
+          "pin": 2,
+          "id": "source_port_1007",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND",
+          "sha256": "298b7b6b51d22434454b9802df1fe46a597960e51197c862d88098b3d5778d69"
+        },
+        {
+          "ref": "Q_CARRIER_DISCHARGE",
+          "pin": 3,
+          "id": "source_port_1008",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net162",
+          "net": "CM4_DUMP_DRAIN",
+          "sha256": "90629c7aa6aed1be95de318aa3808ce481403eb96af71211194a9fbed4f6c4dc"
+        }
+      ]
+    },
+    "U_CARRIER_DISCHARGE": {
+      "id": "source_component_207",
+      "sha256": "71699ebde19912c556d8a0de32c7c77156a753e281671977462a9ae46de9a86c",
+      "source": {
+        "type": "source_component",
+        "source_component_id": "source_component_207",
+        "ftype": "simple_chip",
+        "name": "U_CARRIER_DISCHARGE",
+        "manufacturer_part_number": "SN74LVC1G04DCKR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C8207"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "ports": [
+        {
+          "ref": "U_CARRIER_DISCHARGE",
+          "pin": 1,
+          "id": "source_port_1121",
+          "key": null,
+          "net": null,
+          "sha256": "2eedf17e9ee246415eafd8559844c494d02ec11c653f48cb49c197b4710ac24a"
+        },
+        {
+          "ref": "U_CARRIER_DISCHARGE",
+          "pin": 2,
+          "id": "source_port_1122",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net156",
+          "net": "CM4_EN1V8",
+          "sha256": "4df3cec5e00078e458c8b6217cc97acba489ed1cfe5adfbd618f96235618b080"
+        },
+        {
+          "ref": "U_CARRIER_DISCHARGE",
+          "pin": 3,
+          "id": "source_port_1123",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND",
+          "sha256": "ab95224b6c69744c25a003f1dc580260d698f3491106578ee5f2ad5f7af8624d"
+        },
+        {
+          "ref": "U_CARRIER_DISCHARGE",
+          "pin": 4,
+          "id": "source_port_1124",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net161",
+          "net": "CM4_DUMP_GATE",
+          "sha256": "cce405bd0e4a9464198458c578b5c2be5c3b0ad7e97adf5fc073e29e5819786a"
+        },
+        {
+          "ref": "U_CARRIER_DISCHARGE",
+          "pin": 5,
+          "id": "source_port_1125",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net155",
+          "net": "CM4_3V3",
+          "sha256": "4ce7d17ca946ee443ece986079583af229353d7dd4666199cc02951b738a57d5"
+        }
+      ]
+    },
+    "C_CARRIER_DISCHARGE": {
+      "id": "source_component_208",
+      "sha256": "c08754f0d7430ae7ed3231dee8ab247e780a65fc30d4e7d8666ec026afdd8782",
+      "source": {
+        "type": "source_component",
+        "source_component_id": "source_component_208",
+        "ftype": "simple_capacitor",
+        "name": "C_CARRIER_DISCHARGE",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "ports": [
+        {
+          "ref": "C_CARRIER_DISCHARGE",
+          "pin": 1,
+          "id": "source_port_1126",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net155",
+          "net": "CM4_3V3",
+          "sha256": "c9562a5d0df35268d5eb8273aad6f1688d66eff0eba5723fe973ea7281e31313"
+        },
+        {
+          "ref": "C_CARRIER_DISCHARGE",
+          "pin": 2,
+          "id": "source_port_1127",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND",
+          "sha256": "8de08ee14517bfaf1a9d234555d419791ddf8d3a7a668b61b8621868d400e3e7"
+        }
+      ]
+    },
+    "R_CARRIER_DUMP": {
+      "id": "source_component_209",
+      "sha256": "72ec8a168bd1976179b0ffe81aed5b9083bf71d649fcf48a409e1a40284d667a",
+      "source": {
+        "type": "source_component",
+        "source_component_id": "source_component_209",
+        "ftype": "simple_chip",
+        "name": "R_CARRIER_DUMP",
+        "manufacturer_part_number": "0805W8F100KT5E",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25271"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "ports": [
+        {
+          "ref": "R_CARRIER_DUMP",
+          "pin": 1,
+          "id": "source_port_1128",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net159",
+          "net": "CM4_1V8",
+          "sha256": "05ed6c750a8e3b863d42143eefd436a8329977cd1b936d65bb0d833e43b5f921"
+        },
+        {
+          "ref": "R_CARRIER_DUMP",
+          "pin": 2,
+          "id": "source_port_1129",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net162",
+          "net": "CM4_DUMP_DRAIN",
+          "sha256": "97e47f2eff7e81d83716551ae8aaebe173c21fdaed1c875a03edae7f1ea938ff"
+        }
+      ]
+    },
+    "R_DUMP_GATE": {
+      "id": "source_component_210",
+      "sha256": "5dc386dd75f90bc9808d51b65c87916a56d796522c51fd86e028e5d284ca2f70",
+      "source": {
+        "type": "source_component",
+        "source_component_id": "source_component_210",
+        "ftype": "simple_resistor",
+        "name": "R_DUMP_GATE",
+        "manufacturer_part_number": "0402WGF1003TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25741"
+          ]
+        },
+        "resistance": 100000,
+        "display_resistance": "100k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "ports": [
+        {
+          "ref": "R_DUMP_GATE",
+          "pin": 1,
+          "id": "source_port_1130",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net161",
+          "net": "CM4_DUMP_GATE",
+          "sha256": "631f86050a0f37ea538e0f5dcf93c2072e6e1e18e2df918958d5714cea213245"
+        },
+        {
+          "ref": "R_DUMP_GATE",
+          "pin": 2,
+          "id": "source_port_1131",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "net": "GND",
+          "sha256": "4500074ea9002ff1d0810e74c35f8aecb05a0421ded865098f3030c95ce5bcfc"
+        }
+      ]
+    }
+  },
+  "isolatedHeaderPorts": [
+    {
+      "ref": "J1",
+      "pin": 77,
+      "id": "source_port_496",
+      "key": "aux300_AUX300_ISOLATED_J1_77",
+      "net": "AUX300_ISOLATED_J1_77",
+      "sha256": "ec10b490fc43dc2fa1240706273e76102d5d68fa3dcceb049d0ec2d04d0fec82"
+    },
+    {
+      "ref": "J1",
+      "pin": 79,
+      "id": "source_port_498",
+      "key": "aux300_AUX300_ISOLATED_J1_79",
+      "net": "AUX300_ISOLATED_J1_79",
+      "sha256": "f14845f3f06625baa3324c599aa4007576fd83b717c584db223fb4141f291bb4"
+    },
+    {
+      "ref": "J1",
+      "pin": 81,
+      "id": "source_port_500",
+      "key": "aux300_AUX300_ISOLATED_J1_81",
+      "net": "AUX300_ISOLATED_J1_81",
+      "sha256": "5b5f16da0dd603b3fbd1a6ea1858034a2268f6cb8c97d9f909101a9892da17c7"
+    },
+    {
+      "ref": "J1",
+      "pin": 83,
+      "id": "source_port_502",
+      "key": "aux300_AUX300_ISOLATED_J1_83",
+      "net": "AUX300_ISOLATED_J1_83",
+      "sha256": "ba86e113a73de06a7230b9ffd36a77a34ded47419c42d7f9ba29e111c4441981"
+    },
+    {
+      "ref": "J1",
+      "pin": 85,
+      "id": "source_port_504",
+      "key": "aux300_AUX300_ISOLATED_J1_85",
+      "net": "AUX300_ISOLATED_J1_85",
+      "sha256": "1064a882a04c1e1357abe711368c7dc30c5f86ac85d876fccf4582f418b47cba"
+    },
+    {
+      "ref": "J1",
+      "pin": 87,
+      "id": "source_port_506",
+      "key": "aux300_AUX300_ISOLATED_J1_87",
+      "net": "AUX300_ISOLATED_J1_87",
+      "sha256": "fb7c107f955c591d60ec3cf74ff6b8f4411a7c5e84df1fa40c6aa8b3a2450850"
+    },
+    {
+      "ref": "J1",
+      "pin": 88,
+      "id": "source_port_507",
+      "key": "aux300_AUX300_ISOLATED_J1_88",
+      "net": "AUX300_ISOLATED_J1_88",
+      "sha256": "397b23adee21cfc97f51a3f3e65e3a99c986ef7727a8bdd4b1d8d31be167cd10"
+    },
+    {
+      "ref": "J1",
+      "pin": 90,
+      "id": "source_port_509",
+      "key": "aux300_AUX300_ISOLATED_J1_90",
+      "net": "AUX300_ISOLATED_J1_90",
+      "sha256": "042439f69e2fbb9ac754dd1e6c51385c3ed6e7e17b35e57b7069ce606f7ec3fe"
+    }
+  ],
+  "privateNets": {
+    "CM4_1V8": {
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net159",
+      "endpoints": [
+        {
+          "ref": "L_CM4_1V8",
+          "pin": 2,
+          "id": "source_port_757",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net159",
+          "net": "CM4_1V8",
+          "sha256": "b3d2b33f7760b6ea16696d4e3ae226b23ec7449541ee421ebb586150e23af395"
+        },
+        {
+          "ref": "C_CM4_1V8_OUT",
+          "pin": 1,
+          "id": "source_port_764",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net159",
+          "net": "CM4_1V8",
+          "sha256": "39f128fd3c454991dc3857f509b456ed02fdbd9479dbf5cb39760534b90f836e"
+        },
+        {
+          "ref": "R_CM4_1V8_FB1",
+          "pin": 1,
+          "id": "source_port_766",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net159",
+          "net": "CM4_1V8",
+          "sha256": "fe9f84924fed4a8a9c85e516173205c129df72e350ae71fdf995e75296f3235c"
+        },
+        {
+          "ref": "U_CM4_PG1",
+          "pin": 5,
+          "id": "source_port_1078",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net159",
+          "net": "CM4_1V8",
+          "sha256": "e03f92dd0835285d75a5b4cc6a7b4af86282e02d61d0b75b76a0d581a5d1b991"
+        },
+        {
+          "ref": "R_CARRIER_DUMP",
+          "pin": 1,
+          "id": "source_port_1128",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net159",
+          "net": "CM4_1V8",
+          "sha256": "05ed6c750a8e3b863d42143eefd436a8329977cd1b936d65bb0d833e43b5f921"
+        }
+      ],
+      "survivorsBeforeRebind": []
+    },
+    "CM4_FB1": {
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net158",
+      "endpoints": [
+        {
+          "ref": "U_CM4_1V8",
+          "pin": 5,
+          "id": "source_port_755",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net158",
+          "net": "CM4_FB1",
+          "sha256": "51577766e62675cec0fc0e7dca3c430b186938daa566efdf0caa62f051c6b426"
+        },
+        {
+          "ref": "R_CM4_1V8_FB1",
+          "pin": 2,
+          "id": "source_port_767",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net158",
+          "net": "CM4_FB1",
+          "sha256": "5fb58b8e37ced225e6ebe1e83662564518c772c6027a35a8fb0932074b057196"
+        },
+        {
+          "ref": "R_CM4_1V8_FB2",
+          "pin": 1,
+          "id": "source_port_768",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net158",
+          "net": "CM4_FB1",
+          "sha256": "5e8fa0216eb8e9abcbd071036e2d2247b27b7283343eebd9dc92eafc69ee493b"
+        }
+      ],
+      "survivorsBeforeRebind": []
+    },
+    "CM4_EN1V8": {
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net156",
+      "endpoints": [
+        {
+          "ref": "U_CM4_1V8",
+          "pin": 1,
+          "id": "source_port_751",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net156",
+          "net": "CM4_EN1V8",
+          "sha256": "4e19830dd05117c0769f2dfe11fd20d85394d58ae0a71f4e1bb9e6d5828750e5"
+        },
+        {
+          "ref": "R_CM4_EN1V8",
+          "pin": 2,
+          "id": "source_port_759",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net156",
+          "net": "CM4_EN1V8",
+          "sha256": "044e3553b6090bb8d90c3b56af21d644143380448c55feabd8995dadc969e44d"
+        },
+        {
+          "ref": "C_CM4_EN1V8",
+          "pin": 1,
+          "id": "source_port_760",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net156",
+          "net": "CM4_EN1V8",
+          "sha256": "78071c17ca4ba595a721591e0d0614833e331c1e4a34fc8271810ac60ec08b9e"
+        },
+        {
+          "ref": "U_CM4_PG3",
+          "pin": 1,
+          "id": "source_port_1066",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net156",
+          "net": "CM4_EN1V8",
+          "sha256": "8fc35ef6a6c1c5e8a588afb8f0fad211929fb78364dc80db1dd3baef7077fd33"
+        },
+        {
+          "ref": "U_CARRIER_DISCHARGE",
+          "pin": 2,
+          "id": "source_port_1122",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net156",
+          "net": "CM4_EN1V8",
+          "sha256": "4df3cec5e00078e458c8b6217cc97acba489ed1cfe5adfbd618f96235618b080"
+        }
+      ],
+      "survivorsBeforeRebind": [
+        {
+          "ref": "U_CM4_PG3",
+          "pin": 1,
+          "id": "source_port_1066",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net156",
+          "net": "CM4_EN1V8",
+          "sha256": "8fc35ef6a6c1c5e8a588afb8f0fad211929fb78364dc80db1dd3baef7077fd33"
+        }
+      ]
+    },
+    "CM4_DUMP_GATE": {
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net161",
+      "endpoints": [
+        {
+          "ref": "Q_CARRIER_DISCHARGE",
+          "pin": 1,
+          "id": "source_port_1006",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net161",
+          "net": "CM4_DUMP_GATE",
+          "sha256": "23b18ce26e70062f2d52df8ba88333d640af75406b937387ccbd70bf37e8e233"
+        },
+        {
+          "ref": "U_CARRIER_DISCHARGE",
+          "pin": 4,
+          "id": "source_port_1124",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net161",
+          "net": "CM4_DUMP_GATE",
+          "sha256": "cce405bd0e4a9464198458c578b5c2be5c3b0ad7e97adf5fc073e29e5819786a"
+        },
+        {
+          "ref": "R_DUMP_GATE",
+          "pin": 1,
+          "id": "source_port_1130",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net161",
+          "net": "CM4_DUMP_GATE",
+          "sha256": "631f86050a0f37ea538e0f5dcf93c2072e6e1e18e2df918958d5714cea213245"
+        }
+      ],
+      "survivorsBeforeRebind": []
+    },
+    "CM4_DUMP_DRAIN": {
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net162",
+      "endpoints": [
+        {
+          "ref": "Q_CARRIER_DISCHARGE",
+          "pin": 3,
+          "id": "source_port_1008",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net162",
+          "net": "CM4_DUMP_DRAIN",
+          "sha256": "90629c7aa6aed1be95de318aa3808ce481403eb96af71211194a9fbed4f6c4dc"
+        },
+        {
+          "ref": "R_CARRIER_DUMP",
+          "pin": 2,
+          "id": "source_port_1129",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net162",
+          "net": "CM4_DUMP_DRAIN",
+          "sha256": "97e47f2eff7e81d83716551ae8aaebe173c21fdaed1c875a03edae7f1ea938ff"
+        }
+      ],
+      "survivorsBeforeRebind": []
+    },
+    "CM4_SW1": {
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net157",
+      "endpoints": [
+        {
+          "ref": "U_CM4_1V8",
+          "pin": 3,
+          "id": "source_port_753",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net157",
+          "net": null,
+          "sha256": "58fb35c36a17ca22995e82002be98fd78ca71a72167d0291bfc219915eaa7bb1"
+        },
+        {
+          "ref": "L_CM4_1V8",
+          "pin": 1,
+          "id": "source_port_756",
+          "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net157",
+          "net": null,
+          "sha256": "1ae1551bca91c74589b9ce2d99a179d9eb0ebfb35cb44ed353592b0720360c0e"
+        }
+      ],
+      "sourceNetLabelAbsent": true,
+      "survivorsBeforeRebind": []
+    }
+  },
+  "portRebind": {
+    "old": {
+      "type": "source_port",
+      "source_port_id": "source_port_1066",
+      "name": "pin1",
+      "pin_number": 1,
+      "port_hints": [
+        "pin1",
+        "1"
+      ],
+      "source_component_id": "source_component_188",
+      "subcircuit_id": "subcircuit_source_group_1",
+      "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net156"
+    },
+    "new": {
+      "type": "source_port",
+      "source_port_id": "source_port_1066",
+      "name": "pin1",
+      "pin_number": 1,
+      "port_hints": [
+        "pin1",
+        "1"
+      ],
+      "source_component_id": "source_component_188",
+      "subcircuit_id": "subcircuit_source_group_1",
+      "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net152"
+    }
+  },
+  "unchangedPg3Sense": {
+    "ref": "U_CM4_PG3",
+    "pin": 5,
+    "id": "source_port_1070",
+    "key": "aux300_CARRIER_3V3_LIMITED",
+    "net": "CARRIER_3V3_LIMITED",
+    "sha256": "1983328f582cf336b77f5d4cd738563ffca1c166f924e9d552ab9c14c4bdc96c"
+  },
+  "unchangedPg3Vdd": {
+    "ref": "U_CM4_PG3",
+    "pin": 6,
+    "id": "source_port_1071",
+    "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net56",
+    "net": "VDDS_RTC",
+    "sha256": "7fcf014404b5f97b7d6ba0fafe6421813c4d4170c85909757d22b8c82cf8d96f"
+  },
+  "beforeContracts": {
+    "RUN_PG": [
+      {
+        "ref": "J1",
+        "pin": 92,
+        "id": "source_port_511",
+        "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net152",
+        "net": "RUN_PG",
+        "sha256": "c63f0565af39aef43aa3003fed25720df9d66faea13852a42bf3f3a8ceb01998"
+      },
+      {
+        "ref": "U_RUNPG",
+        "pin": 4,
+        "id": "source_port_732",
+        "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net152",
+        "net": "RUN_PG",
+        "sha256": "811285f748f2ca905ee2865ef5bf68665ca840ee67745d464e6f64abe9535945"
+      },
+      {
+        "ref": "R_PU_RUN_PG",
+        "pin": 1,
+        "id": "source_port_770",
+        "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net152",
+        "net": "RUN_PG",
+        "sha256": "06369c88ee5e1a3d515d2b927ed49f583c5e73bb34615251f261b8a8bac6c07f"
+      },
+      {
+        "ref": "U_EXTRST",
+        "pin": 5,
+        "id": "source_port_1015",
+        "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net152",
+        "net": "RUN_PG",
+        "sha256": "93aff3e7ea58f5e3915217c571ee0c5f2bc50778f8122054f64355f767a81453"
+      },
+      {
+        "ref": "U_CARRIER_LEVEL",
+        "pin": 8,
+        "id": "source_port_1031",
+        "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net152",
+        "net": "RUN_PG",
+        "sha256": "e9e37cd5887b76d6f0692c3e51cebfcb0aa554f9bc89da114ff26919fad7255e"
+      },
+      {
+        "ref": "U_CARRIER_I2C",
+        "pin": 5,
+        "id": "source_port_1042",
+        "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net152",
+        "net": "RUN_PG",
+        "sha256": "5091d0205c7c49edb736339d9dc30dd5d62bc60f8efce2dfd9f925e56691c00b"
+      },
+      {
+        "ref": "U_CM4_PG1",
+        "pin": 1,
+        "id": "source_port_1074",
+        "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net152",
+        "net": "RUN_PG",
+        "sha256": "bff5892e2089fba9084c4b1ba8577901d6d97dc6abecc5a160f1e1545c9affd4"
+      },
+      {
+        "ref": "U_CPU_COLD",
+        "pin": 2,
+        "id": "source_port_1100",
+        "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net152",
+        "net": "RUN_PG",
+        "sha256": "61ab264fa0ab7ea1bd1bb1d78e91e49a0d55924561c2d3b3eb8d9157d283ff32"
+      },
+      {
+        "ref": "TP_CARRIER_PORZ",
+        "pin": 1,
+        "id": "source_port_1120",
+        "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net152",
+        "net": "RUN_PG",
+        "sha256": "97dab0754f9792c75739bdfc622bf7510c978402f6ca5cbf569613b6989e49e3"
+      }
+    ],
+    "CM4_1V8": [
+      {
+        "ref": "L_CM4_1V8",
+        "pin": 2,
+        "id": "source_port_757",
+        "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net159",
+        "net": "CM4_1V8",
+        "sha256": "b3d2b33f7760b6ea16696d4e3ae226b23ec7449541ee421ebb586150e23af395"
+      },
+      {
+        "ref": "C_CM4_1V8_OUT",
+        "pin": 1,
+        "id": "source_port_764",
+        "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net159",
+        "net": "CM4_1V8",
+        "sha256": "39f128fd3c454991dc3857f509b456ed02fdbd9479dbf5cb39760534b90f836e"
+      },
+      {
+        "ref": "R_CM4_1V8_FB1",
+        "pin": 1,
+        "id": "source_port_766",
+        "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net159",
+        "net": "CM4_1V8",
+        "sha256": "fe9f84924fed4a8a9c85e516173205c129df72e350ae71fdf995e75296f3235c"
+      },
+      {
+        "ref": "U_CM4_PG1",
+        "pin": 5,
+        "id": "source_port_1078",
+        "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net159",
+        "net": "CM4_1V8",
+        "sha256": "e03f92dd0835285d75a5b4cc6a7b4af86282e02d61d0b75b76a0d581a5d1b991"
+      },
+      {
+        "ref": "R_CARRIER_DUMP",
+        "pin": 1,
+        "id": "source_port_1128",
+        "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net159",
+        "net": "CM4_1V8",
+        "sha256": "05ed6c750a8e3b863d42143eefd436a8329977cd1b936d65bb0d833e43b5f921"
+      }
+    ],
+    "CM4_EN1V8": [
+      {
+        "ref": "U_CM4_1V8",
+        "pin": 1,
+        "id": "source_port_751",
+        "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net156",
+        "net": "CM4_EN1V8",
+        "sha256": "4e19830dd05117c0769f2dfe11fd20d85394d58ae0a71f4e1bb9e6d5828750e5"
+      },
+      {
+        "ref": "R_CM4_EN1V8",
+        "pin": 2,
+        "id": "source_port_759",
+        "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net156",
+        "net": "CM4_EN1V8",
+        "sha256": "044e3553b6090bb8d90c3b56af21d644143380448c55feabd8995dadc969e44d"
+      },
+      {
+        "ref": "C_CM4_EN1V8",
+        "pin": 1,
+        "id": "source_port_760",
+        "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net156",
+        "net": "CM4_EN1V8",
+        "sha256": "78071c17ca4ba595a721591e0d0614833e331c1e4a34fc8271810ac60ec08b9e"
+      },
+      {
+        "ref": "U_CM4_PG3",
+        "pin": 1,
+        "id": "source_port_1066",
+        "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net156",
+        "net": "CM4_EN1V8",
+        "sha256": "8fc35ef6a6c1c5e8a588afb8f0fad211929fb78364dc80db1dd3baef7077fd33"
+      },
+      {
+        "ref": "U_CARRIER_DISCHARGE",
+        "pin": 2,
+        "id": "source_port_1122",
+        "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net156",
+        "net": "CM4_EN1V8",
+        "sha256": "4df3cec5e00078e458c8b6217cc97acba489ed1cfe5adfbd618f96235618b080"
+      }
+    ]
+  },
+  "proposedRunPgEndpoints": [
+    {
+      "ref": "J1",
+      "pin": 92,
+      "id": "source_port_511",
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net152",
+      "net": "RUN_PG",
+      "sha256": "c63f0565af39aef43aa3003fed25720df9d66faea13852a42bf3f3a8ceb01998"
+    },
+    {
+      "ref": "U_RUNPG",
+      "pin": 4,
+      "id": "source_port_732",
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net152",
+      "net": "RUN_PG",
+      "sha256": "811285f748f2ca905ee2865ef5bf68665ca840ee67745d464e6f64abe9535945"
+    },
+    {
+      "ref": "R_PU_RUN_PG",
+      "pin": 1,
+      "id": "source_port_770",
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net152",
+      "net": "RUN_PG",
+      "sha256": "06369c88ee5e1a3d515d2b927ed49f583c5e73bb34615251f261b8a8bac6c07f"
+    },
+    {
+      "ref": "U_EXTRST",
+      "pin": 5,
+      "id": "source_port_1015",
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net152",
+      "net": "RUN_PG",
+      "sha256": "93aff3e7ea58f5e3915217c571ee0c5f2bc50778f8122054f64355f767a81453"
+    },
+    {
+      "ref": "U_CARRIER_LEVEL",
+      "pin": 8,
+      "id": "source_port_1031",
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net152",
+      "net": "RUN_PG",
+      "sha256": "e9e37cd5887b76d6f0692c3e51cebfcb0aa554f9bc89da114ff26919fad7255e"
+    },
+    {
+      "ref": "U_CARRIER_I2C",
+      "pin": 5,
+      "id": "source_port_1042",
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net152",
+      "net": "RUN_PG",
+      "sha256": "5091d0205c7c49edb736339d9dc30dd5d62bc60f8efce2dfd9f925e56691c00b"
+    },
+    {
+      "ref": "U_CPU_COLD",
+      "pin": 2,
+      "id": "source_port_1100",
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net152",
+      "net": "RUN_PG",
+      "sha256": "61ab264fa0ab7ea1bd1bb1d78e91e49a0d55924561c2d3b3eb8d9157d283ff32"
+    },
+    {
+      "ref": "TP_CARRIER_PORZ",
+      "pin": 1,
+      "id": "source_port_1120",
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net152",
+      "net": "RUN_PG",
+      "sha256": "97dab0754f9792c75739bdfc622bf7510c978402f6ca5cbf569613b6989e49e3"
+    },
+    {
+      "ref": "U_CM4_PG3",
+      "pin": 1,
+      "id": "source_port_1066",
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net152",
+      "net": "RUN_PG",
+      "sha256": "224c1795e03129d78b94a36e08029110838fbfb1cd12a12f49048b735135ab75"
+    }
+  ],
+  "ownedNativeRecords": [
+    {
+      "type": "source_port",
+      "id": "source_port_751",
+      "sha256": "4e19830dd05117c0769f2dfe11fd20d85394d58ae0a71f4e1bb9e6d5828750e5"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_752",
+      "sha256": "efcc51d7cb5249e48f61d5932f80a9adba9009c2677c6015caced31827ea5185"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_753",
+      "sha256": "58fb35c36a17ca22995e82002be98fd78ca71a72167d0291bfc219915eaa7bb1"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_754",
+      "sha256": "9b9ea878ca080c08dace77cac8633ad84a7d73e22aa6e6fb6586af9c2df6205c"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_755",
+      "sha256": "51577766e62675cec0fc0e7dca3c430b186938daa566efdf0caa62f051c6b426"
+    },
+    {
+      "type": "source_component",
+      "id": "source_component_40",
+      "sha256": "f30487287601d190dee12959b1b6b8f85f99a7b456db23d2f449719647a5b8a7"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_756",
+      "sha256": "1ae1551bca91c74589b9ce2d99a179d9eb0ebfb35cb44ed353592b0720360c0e"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_757",
+      "sha256": "b3d2b33f7760b6ea16696d4e3ae226b23ec7449541ee421ebb586150e23af395"
+    },
+    {
+      "type": "source_component",
+      "id": "source_component_41",
+      "sha256": "02e26b7a246127e18d80ab658f620d41ad5838589d99a9322515d5980c855ba4"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_758",
+      "sha256": "9951e20ef3d70587e095a76cc5e05ff2480047266d6a652c502ac5cb79205914"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_759",
+      "sha256": "044e3553b6090bb8d90c3b56af21d644143380448c55feabd8995dadc969e44d"
+    },
+    {
+      "type": "source_component",
+      "id": "source_component_42",
+      "sha256": "9df8f11a1335be5b2edd6588a99a232c9a7e97fb81f40037084f723986eb78fb"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_760",
+      "sha256": "78071c17ca4ba595a721591e0d0614833e331c1e4a34fc8271810ac60ec08b9e"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_761",
+      "sha256": "ae74a173c49b84ac7e727d0f173ab52388bdc2e73d67ec743996801b47d060d1"
+    },
+    {
+      "type": "source_component",
+      "id": "source_component_43",
+      "sha256": "807c8b9485c3ed680e30769b3ee96eb1265f1981b10cd70fcef9198d5a993180"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_762",
+      "sha256": "0bd4f45353b064c325559187b49b6f3567afad10858eb9bec29c2e82ecb1e7ec"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_763",
+      "sha256": "9cc6d47cae8a9207485ab2857a454fafba34823e4741cc2329636f5e5521c417"
+    },
+    {
+      "type": "source_component",
+      "id": "source_component_44",
+      "sha256": "af554f0dd4ca76e4eb48a43b70b8b7d3582ad81135d912251dc9126fde743f39"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_764",
+      "sha256": "39f128fd3c454991dc3857f509b456ed02fdbd9479dbf5cb39760534b90f836e"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_765",
+      "sha256": "bb1908fd8a889e5db0a6f9de55273c9761c5c923c8547ea41222481ffce839f6"
+    },
+    {
+      "type": "source_component",
+      "id": "source_component_45",
+      "sha256": "694461522111f273f967712221726d5fa8168d6a286b3ab2cadbde1332b41b29"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_766",
+      "sha256": "fe9f84924fed4a8a9c85e516173205c129df72e350ae71fdf995e75296f3235c"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_767",
+      "sha256": "5fb58b8e37ced225e6ebe1e83662564518c772c6027a35a8fb0932074b057196"
+    },
+    {
+      "type": "source_component",
+      "id": "source_component_46",
+      "sha256": "9961cb7bab5291e25ce2fa9f4b91b181ff3f2c57f060a97e7001770029c453f6"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_768",
+      "sha256": "5e8fa0216eb8e9abcbd071036e2d2247b27b7283343eebd9dc92eafc69ee493b"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_769",
+      "sha256": "30e73b8b665005ee48b44e3b8df0929cd2af517f5b5f68a1809eb5fcdbd06739"
+    },
+    {
+      "type": "source_component",
+      "id": "source_component_47",
+      "sha256": "88c7088f7be57938a6382ebf44fc352bad769c5ec60edb9ec5ba3d00d37e62fb"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_1006",
+      "sha256": "23b18ce26e70062f2d52df8ba88333d640af75406b937387ccbd70bf37e8e233"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_1007",
+      "sha256": "298b7b6b51d22434454b9802df1fe46a597960e51197c862d88098b3d5778d69"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_1008",
+      "sha256": "90629c7aa6aed1be95de318aa3808ce481403eb96af71211194a9fbed4f6c4dc"
+    },
+    {
+      "type": "source_component",
+      "id": "source_component_166",
+      "sha256": "94fc1f5c0eb2426a30d7c7765f872e02b74e154e54c2ef41f72c710708b3ba57"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_1074",
+      "sha256": "bff5892e2089fba9084c4b1ba8577901d6d97dc6abecc5a160f1e1545c9affd4"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_1075",
+      "sha256": "f44bc0b29cac7a092b590c80ae04798622429bf70b6f4f9dd8d18e58cd020ef8"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_1076",
+      "sha256": "ae98aa161b87f60b6566b08d08462dac039f73cde6cb3cd262130fae81fea8a6"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_1077",
+      "sha256": "b7c2f05adf1fe24c82d212afeff0c999b7e2b517e24904c236c4715ff73321ac"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_1078",
+      "sha256": "e03f92dd0835285d75a5b4cc6a7b4af86282e02d61d0b75b76a0d581a5d1b991"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_1079",
+      "sha256": "e6ad1a0643659f6e8a2f152e8227a3d161e9e699efe081cda3caf3ef719800d6"
+    },
+    {
+      "type": "source_component",
+      "id": "source_component_190",
+      "sha256": "07b7d00fb538abf7cbcfe83cea9d5865a15f4fe46af79bd700200e4dfa57b421"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_1080",
+      "sha256": "69ffb52821ebf109484e9be45c829d8406e6f6a8d97c66d8d66ed81ca980b190"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_1081",
+      "sha256": "5e4e8feb91be6fd354522225a1e642aeacc5d9185fde410c8fd9d74d783bf19d"
+    },
+    {
+      "type": "source_component",
+      "id": "source_component_191",
+      "sha256": "179c553790853c85d50a4688e98babb3bd9900de1cbd3909852412e2b31d4eff"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_1121",
+      "sha256": "2eedf17e9ee246415eafd8559844c494d02ec11c653f48cb49c197b4710ac24a"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_1122",
+      "sha256": "4df3cec5e00078e458c8b6217cc97acba489ed1cfe5adfbd618f96235618b080"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_1123",
+      "sha256": "ab95224b6c69744c25a003f1dc580260d698f3491106578ee5f2ad5f7af8624d"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_1124",
+      "sha256": "cce405bd0e4a9464198458c578b5c2be5c3b0ad7e97adf5fc073e29e5819786a"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_1125",
+      "sha256": "4ce7d17ca946ee443ece986079583af229353d7dd4666199cc02951b738a57d5"
+    },
+    {
+      "type": "source_component",
+      "id": "source_component_207",
+      "sha256": "71699ebde19912c556d8a0de32c7c77156a753e281671977462a9ae46de9a86c"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_1126",
+      "sha256": "c9562a5d0df35268d5eb8273aad6f1688d66eff0eba5723fe973ea7281e31313"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_1127",
+      "sha256": "8de08ee14517bfaf1a9d234555d419791ddf8d3a7a668b61b8621868d400e3e7"
+    },
+    {
+      "type": "source_component",
+      "id": "source_component_208",
+      "sha256": "c08754f0d7430ae7ed3231dee8ab247e780a65fc30d4e7d8666ec026afdd8782"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_1128",
+      "sha256": "05ed6c750a8e3b863d42143eefd436a8329977cd1b936d65bb0d833e43b5f921"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_1129",
+      "sha256": "97e47f2eff7e81d83716551ae8aaebe173c21fdaed1c875a03edae7f1ea938ff"
+    },
+    {
+      "type": "source_component",
+      "id": "source_component_209",
+      "sha256": "72ec8a168bd1976179b0ffe81aed5b9083bf71d649fcf48a409e1a40284d667a"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_1130",
+      "sha256": "631f86050a0f37ea538e0f5dcf93c2072e6e1e18e2df918958d5714cea213245"
+    },
+    {
+      "type": "source_port",
+      "id": "source_port_1131",
+      "sha256": "4500074ea9002ff1d0810e74c35f8aecb05a0421ded865098f3030c95ce5bcfc"
+    },
+    {
+      "type": "source_component",
+      "id": "source_component_210",
+      "sha256": "5dc386dd75f90bc9808d51b65c87916a56d796522c51fd86e028e5d284ca2f70"
+    },
+    {
+      "type": "pcb_component",
+      "id": "pcb_component_40",
+      "sha256": "7fe371550f55721cec70d700fd6764c9c33dfcbd2b599a763dbfd2160bf0058c"
+    },
+    {
+      "type": "pcb_component",
+      "id": "pcb_component_41",
+      "sha256": "34dd12c9c5feed139c147986296a24e018efd475e9bf6bb503f42f8af5883a77"
+    },
+    {
+      "type": "pcb_component",
+      "id": "pcb_component_42",
+      "sha256": "2e27c766e1193d4cb61a792b192c23b37087d22a428df167e2070bee15da1c27"
+    },
+    {
+      "type": "pcb_component",
+      "id": "pcb_component_43",
+      "sha256": "fad673d725a3e3e4fd6de6a8dc432aea09ee84b2789d9ec7b0302ecf067c0390"
+    },
+    {
+      "type": "pcb_component",
+      "id": "pcb_component_44",
+      "sha256": "7a464fce4ffd97d8b15e17b297861fa65e6c0648883b918e421dbc565c1427b7"
+    },
+    {
+      "type": "pcb_component",
+      "id": "pcb_component_45",
+      "sha256": "469187bd36d3d438dda9ec5111baea0e72db6ec129f28c1a032d8d25dff151a4"
+    },
+    {
+      "type": "pcb_component",
+      "id": "pcb_component_46",
+      "sha256": "559abfa8bf01c15b4a3fe5d485e5897e0c23c9a63071f6b131b3708704808565"
+    },
+    {
+      "type": "pcb_component",
+      "id": "pcb_component_47",
+      "sha256": "9161e6622a4c2275c676fc15f9411bdd49438e884e6d092f6060f30044a163fb"
+    },
+    {
+      "type": "pcb_component",
+      "id": "pcb_component_166",
+      "sha256": "30b2d14d88ac64dd681b48d64654d1f19fe57783c0e48eb7a2f1dd1b5cce6d13"
+    },
+    {
+      "type": "pcb_component",
+      "id": "pcb_component_190",
+      "sha256": "966fa84963247dd1e63a5baf948b1411b6eb5ab0fb64053a826907ff9281e7a0"
+    },
+    {
+      "type": "pcb_component",
+      "id": "pcb_component_191",
+      "sha256": "2335509be43293d8aa556477b3686f517f8a30430bd2be79eac80013c1e78abf"
+    },
+    {
+      "type": "pcb_component",
+      "id": "pcb_component_207",
+      "sha256": "062034cc0a954e1e54e4545cccee91200fab30c215c44de4f3054245d1094e8d"
+    },
+    {
+      "type": "pcb_component",
+      "id": "pcb_component_208",
+      "sha256": "b4519778a520d4a16c3f4ac9da1808d8ba83e5a2c7c2e6f0992db2aa4f385700"
+    },
+    {
+      "type": "pcb_component",
+      "id": "pcb_component_209",
+      "sha256": "6805582c9ae92900efb6f6e412ec347d690a5acbcdc0b13f6c160b80e1484eca"
+    },
+    {
+      "type": "pcb_component",
+      "id": "pcb_component_210",
+      "sha256": "b3165aa9f0d075d2c533817a374c47c8263b3dae783469adc9f6cffcaf7fc3a8"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_759",
+      "sha256": "7334565610356380c98025cb45558aaf06853fcea5fa1fbd3b0114b39592b904"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_759",
+      "sha256": "75e5da0968c187d3d8e6cc9f01d9a1f9a290046e00b04b52160ff17d9e374a5f"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_760",
+      "sha256": "61d88af40e9e3082186a928463759561f1202717ad67333bb799d2abdaba9925"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_760",
+      "sha256": "1ea7daaa5afbda4916ad4196ebff2fc85fb07695dbe2b6eeffbcb5b24a19eb6f"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_761",
+      "sha256": "bbe2e62704f44ebad9546686939595503d47aa95ed3b2b63e3813e3db0b790ca"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_761",
+      "sha256": "33f0e96ecbe41a7dd3ce87539cd1ac943bae022a21c2639f87e8602a194f8a02"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_762",
+      "sha256": "0f4bfcc38c41820b239aafa3dcb9329820dfe80c29328aae39418fe62bc956ea"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_762",
+      "sha256": "0e2ca69deae0015bd55ea40142f4647ebf15f62c1fd58814548e1d06bbb4b43e"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_763",
+      "sha256": "028b051dbb1cf2701a9840d56142f8119004243409d71529b212fcef559d33eb"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_763",
+      "sha256": "7caf08a82f9c420d6b15b61a80ce8d6c192b6d580352f8c3e0a3c261b420a9c2"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_764",
+      "sha256": "1140b9139a51a0eef2999c5eaebbb1291e6b5a0082ed4e6d18eb2386f90eb46c"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_764",
+      "sha256": "0fce181f8dcd423154b97d3a6fd35803db72f760f1470e8bc113e1985c5c38f8"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_765",
+      "sha256": "a3e153e0b424f1046d8f7e7c29f8673869cf4310efb47233d0b43aaf62614c74"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_765",
+      "sha256": "47c51827c428c96c8442e4f1964a9442ca1e715556d7e024f61db1a9a0116046"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_766",
+      "sha256": "4fc277d77c77f174d40006ffce41901e0edfd1ca2541587ce72365422936c599"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_766",
+      "sha256": "b02ad21a92808d3e39ffc58042b54203b7268905d36a61049127248c11918fa9"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_767",
+      "sha256": "08822aa74514894fffbfefdaf4a1255706faafeec5125af7d630333e0540a642"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_767",
+      "sha256": "ff9ef2193deeb7ba637023a356b384cf183c159ae306093d0aae905760e300c1"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_768",
+      "sha256": "2b9a401912ec199a9380dd1f5d8363dc4f3ac2af518373fb2ed851dc297ec1fe"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_768",
+      "sha256": "1f54174da846d2ee3b759ebe615194c68d71b15a65161c0fe1f91d5d112ab722"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_769",
+      "sha256": "e5c8a117771c77e6c972c8e574524d4fdf133e1bf980e03d4f6bc2b7c663ae87"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_769",
+      "sha256": "928e0f7efe6d0b37c97f711ff1292335c792334fb04ef6be790345e9afd2b148"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_770",
+      "sha256": "ca68614c812dcf415b2d82e4746f1c06a9518d75242994c2f1560adcfd0c731e"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_770",
+      "sha256": "ede94045cb917840a33388f91288ec5296ad39e797bfe9c491246ebe8783e3df"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_771",
+      "sha256": "98202fd7a01b7cfb9eadf1740ffc77b307a75a0130a07730fdb0c8a02815fc5d"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_771",
+      "sha256": "93ca7c2f5d431c678cf0ec3b26d710e2261fd9e30f91b2c9f3c5cfc17db29737"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_772",
+      "sha256": "056670b219f918e834410f5ae59ad4ceacba3296f8003eadf061bee1b44b796c"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_772",
+      "sha256": "95afd4780f152a9cd07869b5570c8df9c2372e24a36a737d8cae042866e79f9c"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_773",
+      "sha256": "d3d44dac58d103aa55f15ce6ae2b9fa48c8198a1dbe6e436f8d89fdb4cebfe45"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_773",
+      "sha256": "d7a8e689307d939053cec92949f72bb3c09192cf04d8927b40a6d05cfe990f5d"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_206",
+      "sha256": "50ee142fed35c30b73ab58802f214a15842e101b6d9bfbc2d51493ce1ed05ed0"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_207",
+      "sha256": "bdc8eb09f04c1b34889c827e9e2014902414fd77d663fd5c98d98e84d002649d"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_208",
+      "sha256": "af80e7908080422b05e8b72ee735bfc96f4d7dacb786c19f945de2445c6f56c6"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_209",
+      "sha256": "b9e09cb45fa478dae116f5a177db49097b46ef0b4a44ac49628774842665b765"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_210",
+      "sha256": "219b81b9bd484907d29d69dbaec0c52626eae6f3fac03bd9132076f4328bc671"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_211",
+      "sha256": "d65a713fc898f1fe6d45882e0ce1ca735d8d7a1bb802a98bdb63a2c38e5979fc"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_212",
+      "sha256": "813569427c9d86a785b31db4be86cef678d40f84588b509361c3e82f5f38b146"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_213",
+      "sha256": "81d48b0e4d5340f107d8e808680b17d650592f7cf3563597afa3041397a4ff09"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_214",
+      "sha256": "fabca5ce9473d18c4059ca04a1df8054e7b177b2cf4625127e399d9713c2c9e7"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_215",
+      "sha256": "51278ca07c9c84e72c9d1cd0f373a0dd5e4476cb4363bf68a4070e4303e147e2"
+    },
+    {
+      "type": "pcb_courtyard_outline",
+      "id": "pcb_courtyard_outline_25",
+      "sha256": "7cb397d215c1faf0429a15be7627afafd56a0e94d47ab09af3055167eeae66b1"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_774",
+      "sha256": "8edb7c650b968089f6b19e2d872ce91d2d632764e34f55c07ee6a90162f1a532"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_774",
+      "sha256": "1bfaf2c9e741c1c43acb31a8400bf616d67416de10ccfc3199158cdd21fe81ce"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_775",
+      "sha256": "bc518187c4a90f820d739c89eb9a80de838d7f148eaa9031e80d504a6c54dfb7"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_775",
+      "sha256": "38246efcdb4e35123dadb51c9ed7f40e0436f5f37255ccdc1ac384b8b648907e"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_776",
+      "sha256": "9a2e79c02811096e7a0199141b531a69bebb3c7d9ce05654ed5970c2fcdb3adb"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_776",
+      "sha256": "ce79e6fa1b4282d5b2291c3558ffd29a36a5b15e26f0209e9cd0fba9acf47055"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_777",
+      "sha256": "686ed112624dbc89994aa801c5e4c0b36144fda0ed6d6ee5fac3a88e561d3e9a"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_777",
+      "sha256": "035909246a777fb2d5e2957e25cba28ba2688d5145409bcbf90e81383c71697c"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_1014",
+      "sha256": "8f1fa0f08a6a7db9ebf8073bfcec236bfc47b2b92b6f8be5042d027fe011c514"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_1014",
+      "sha256": "d2a2b7b0af678105280b3c636f3f018b8637852968686209f93dd68aa935aaa7"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_1015",
+      "sha256": "3cf5ac35f2ef975447d7ccbebc5043d96d0ad2da0273f68075cba9b77229653b"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_1015",
+      "sha256": "d5443c72659efdf34202f6f0c806d97efcd663ed88d6c7ef6a368a5ff9373e32"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_1016",
+      "sha256": "be1cb89879ed42ff9d277a2e5d96c07708589be378fc3061cf5b9d89e3bd4071"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_1016",
+      "sha256": "ae7fcee8c562ad7adeafc10002747d4b18fce5a24f1ec17b710cd73cc698efe3"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_1082",
+      "sha256": "23c251e1ebd621730fffe1dd8eb47059e0730eece6ba5101f5f2de201cfb77e4"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_1082",
+      "sha256": "4fc69a352284ff6d437ec60d2596001c93c8bcd47ec4cfda3b39fdea38bc3fae"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_1083",
+      "sha256": "118a549845d26924006748d270290ca883b148c85b7aa2727721d39d3ed2ec0d"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_1083",
+      "sha256": "a616b36a6aa52433538801367e0137a6151b819de0a62618eb59746acb8e120d"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_1084",
+      "sha256": "ece26c073605d0c8aca680bac7b20cb6bdb0588437356d48b884b3e99db3110b"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_1084",
+      "sha256": "e5be723d04255d951e1b5e3dfca72f654daaf2a5ccb7fed354af20343040cb47"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_1085",
+      "sha256": "78b9bc24fe99742298b0d2786be83d2d85e07c7299630fed0a135365f5807d5a"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_1085",
+      "sha256": "9a5b1eaf355fe3b8db7e4ddebb066a74490d5c804dbc43595fa899a5c00116d2"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_1086",
+      "sha256": "8e9b870fe926ac6aea8ce4112dede90376e7e7f6db4f90c3fcccd0bd9cf2562d"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_1086",
+      "sha256": "18c2970d5c59a322f052a861fef4555ae4e0f8766a82810241c6bdc0f0d3bcde"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_1087",
+      "sha256": "7987abaf786e9e6f82b06107b3f1799d07a48b6b9eb87df9647c7f92d5803116"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_1087",
+      "sha256": "b277276916ee414c84714cf50451076c9038289380390d30d4f6e45ad211a59b"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_1088",
+      "sha256": "6eb1034b1f1629f69031608bda79561e46983295fe54ac2f18578f9892012ac6"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_1088",
+      "sha256": "9a8bf6627403992604bf3124d4e2475ff924716239843c9c82ddb7005178713b"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_1089",
+      "sha256": "dd5d37b4eda7f482f2424458b16e413d2c729c28d9eb1ab652e4894cb6a3e215"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_1089",
+      "sha256": "e3036d9c9c42893d06a50a1be3b15403bd131599386e04be8ef3ad51b28ade9a"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1174",
+      "sha256": "be17ca380192710c69315c3b301fcf5a3d346b4bb789e0f6d75cf5b227185f62"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1175",
+      "sha256": "064024fc345249b5de934181f7d19f08094649ea7a1b527814b9eecc7dee6886"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1176",
+      "sha256": "007e19f3760cda6675b706a8eec8cc15968046ee7307757d75df9b33fc529e92"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1177",
+      "sha256": "ef7a4809b77b42f592409d85272f47e01010be8d515e6469e139703a8640efe0"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1178",
+      "sha256": "0ce1d71f62d2f14ffb98c0b6113446db13444bda87d4926bf9bc0731fa01f8cd"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1179",
+      "sha256": "3bef0f5054b3a3b9882a06871423904d6d71e407d9275bba24702187d7e1f815"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1180",
+      "sha256": "9ac9be584c1d67e97072dad67eafa65710756a0da27cdd9ed62414040187b82e"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1181",
+      "sha256": "21b77f380b7d973755b31fddc2707038089e1146b91c3d5879983e3dd80d929e"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1182",
+      "sha256": "7453c9091ca91f8b6354445b4813bd246fac592738b56f9529cfbd48a854f51a"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1183",
+      "sha256": "1aeea5dbacc19890dbefa38df9ab388d9e6a751a26d21caa35e350a778107a0d"
+    },
+    {
+      "type": "pcb_courtyard_outline",
+      "id": "pcb_courtyard_outline_125",
+      "sha256": "727d5a22e646b6388e3ce502f34d2c31a69791d626783051aef0ebe648a1b4e4"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_1129",
+      "sha256": "2b15537dbc387abe076f07c3f6e5794083a1cf31f5ea11c49d6b2b8c7dd3f771"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_1129",
+      "sha256": "debb0d293277a0d017352c36ecbcc1030098a1badcc626c69cf5258e608f49a7"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_1130",
+      "sha256": "75de299be323bf9ed1b1626f6e75cf6d71a8a7a85efa8a378cf333f2232c51f2"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_1130",
+      "sha256": "137424f3d98b3c02c800a6b0f033781ed6d88a192bb0a4bf4d3383d750f0794b"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_1131",
+      "sha256": "bed4a7ef8bc53481d634aa8e7718c5306e84fdc0fcf5e9cde983ec67d728df71"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_1131",
+      "sha256": "ec565bcdd220d19d696a4cd333a144995c10e2f63841228610ff064c352a2069"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_1132",
+      "sha256": "2fc6d1098aefa2af3043f2d06ba858bdb68f5daf9be62bc25ffb39fd81dddc96"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_1132",
+      "sha256": "a15cdc84dd4d42db71585ad491d80cdf886c3444a0a3dbf9a04e6c65c47e62a2"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_1133",
+      "sha256": "fd19d0809b19fe787d167d78ce0400105a4fea4dd661ced6f0050c78835366da"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_1133",
+      "sha256": "4841cda598150b2ff4f4dd42471607ba0ee2bec9e084ce85a4b7bd0e4461d651"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_1134",
+      "sha256": "5bdef370641df8db965da7818795fe26c14cc8421092e5c6b7a14b4bda95973d"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_1134",
+      "sha256": "b4ab1b6fdd90809c46313f478eb003b34f210ca232b8cc3454e34c960cb374b7"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_1135",
+      "sha256": "5bfe0830136dc433ad330983a06bb80bdbe339116323fa6e025b3b5ea2d4a1cf"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_1135",
+      "sha256": "74849c0cfe2e64379aa336f1fdf9d02469f244e889446a57e3882791c8a75d86"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1224",
+      "sha256": "c7d8db23aaa150b39b98f661e702a27a6422079dcad8964cd84a91e628e67b7c"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1225",
+      "sha256": "8a3669f23846262313e67d3a68febe4006dbccbde75e113ea5c14bbe818d03da"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1226",
+      "sha256": "2273710fc72383ae3fec9e32fe8389fe8c0da2a4e4c1ad7484114c8753f947f1"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1227",
+      "sha256": "b887147c9ca2fc4544657ed5c8e84865ae8be1f575d8f46df8c5ed96f4b78dce"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1228",
+      "sha256": "740aa6dea37a33f78b537ddee5c7dff2b25fdeae9c4b50203fa2dae01117ac92"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1229",
+      "sha256": "26c606c730bb16aeb4409135f52bb8dbc5ae36fedf4776346a1a6b5225bbc036"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1230",
+      "sha256": "b7e015dca8cf9924b6ce6dab7faf70b2726784db8cd880d89f92241a86f21367"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1231",
+      "sha256": "ea26e8b2650450ac6b07efee773a0ab1cccaadbf4e7c853ff794c8ab64fc4f86"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1232",
+      "sha256": "a023e4ad29080d92e5e1a541252e4fadf643c6d3d55d03caee4cfacc9bf96d26"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1233",
+      "sha256": "481bcefa415bc86a0353c23cbda09530f4a28ef141d357dd3f07fad4484ed104"
+    },
+    {
+      "type": "pcb_courtyard_outline",
+      "id": "pcb_courtyard_outline_130",
+      "sha256": "4dfe024125cb4fdff2f997062730ef850cd6beefda6ce811dafb843f5cdd54a1"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_1136",
+      "sha256": "6d344ddb2a5b8682f08ddfb14033cb4aac4c8f2a43a76c21e6eb53db88a5b0bc"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_1136",
+      "sha256": "0c7c5d247b8469820be794be824127351bc9b6709f0e5124bb72f6e0a34c5bc7"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_1137",
+      "sha256": "7827d3f144f2c49dd98f45374a389f8c421b020362b419f4cd9d217b7c912dd6"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_1137",
+      "sha256": "4b009d563f4393ac33d748b9b7d25d1d57ef93b7ba4cc90ae44c39887d5c18fb"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_1138",
+      "sha256": "a1e0e80aa20e45605fe8cab0e35818aaa31085acf3f1a5c2a60f007347875ca1"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_1138",
+      "sha256": "a9273347d871dc3cb9f7b700c4825f0828a286911f3e91cc77306c2a6c815dc7"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_1139",
+      "sha256": "c61bd7bf20389a1caae88d7570a0fbb26d0f32ac36f5776b9b7f75e42b3264bc"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_1139",
+      "sha256": "1655d4ed3565c161cea636be6bbf3251e713bc3844a55b81c21127861ef8cc19"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_751",
+      "sha256": "aa2c933e2d7920d6af915f393070d3e7a131cb338005252d55e71c11bca64599"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_752",
+      "sha256": "1f51715849b4e5b3ba97507ce0c088fe5af41e82972960ddda0037413c24885a"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_753",
+      "sha256": "59725527d844796e62566b010788217d96ad786829e9e7d720f9a8c295cfe560"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_754",
+      "sha256": "ee51231461511cd881efeb716d0bee300a1ff05e2e1b5f15ff8fe95d92959e7f"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_755",
+      "sha256": "33e83b5ec85751a0c7e6310d407a8646e747e18c8b540bd52d90452daa45b7cc"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_756",
+      "sha256": "8570752e5ca8083d220bd5bbbbd58745a2a76faff7277f92c5976efbbaff6f60"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_757",
+      "sha256": "684818d8d326e96f281ba28dbee8e0f5e897a3ccc108aea04b0fca4746f0c1fa"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_758",
+      "sha256": "7617f5485cb61de5228ba39062ef02acf379dfdecd91060cefbc27207476e9f1"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_759",
+      "sha256": "bdd9df36bca8fc9dd8ef63caed751aaa40efdb55871629f046a5ea5aabe1d2ae"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_760",
+      "sha256": "08abba6067ef05480530cc6300b7156712bfa7bfe26daf61c509bbb208c18113"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_761",
+      "sha256": "e3b4a6a81a4cb1e0ab000bead892565d1a70eb1026ca721b77bc636978685220"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_762",
+      "sha256": "2946e99ceda7adef25568d4612669367d3c51272dee6382e92c6e8687729b7d8"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_763",
+      "sha256": "a94bccdb82d804a0816ed44ae4edff92ceaa4d10c990529edcfff79a4b95ce3c"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_764",
+      "sha256": "d06413c8c688cc0995198c2459e5d87194728acad60b6fa85632b8a08cdc91e6"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_765",
+      "sha256": "2384749b94b437cea6a88a136557dff655d63f625ed08a818bd59652bb1d6132"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_766",
+      "sha256": "2cf58d969ef6029fe867827767c141965cfe509c691c65917b634a429f2d7c30"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_767",
+      "sha256": "ebde55136eb55bfe88167021be792fc9344883e8cc46fb53553ab87ec07a4ec5"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_768",
+      "sha256": "4b3044570d425eb83b457780c5df96c2a017f706deb9b558074935448c8fa15c"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_769",
+      "sha256": "7101c71024413c6ce99545334d2207a60d6340b150c7478a5177e6f7186eaaf0"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_1006",
+      "sha256": "0f9d1cf1dc7ff1ff55a3132ce1de8653753ea4e698ee5938704728826b0be96b"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_1007",
+      "sha256": "28c26ca75c734b9c13a2de60a6bc9ccb963f2a446a0a5175a5a94f6e95be063a"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_1008",
+      "sha256": "e481ca6abc791e8828ebc8001682251d330fd72de31c839ebe29a237ff13d58b"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_1074",
+      "sha256": "7dd563aba9b0188a4a14d36f2b02cc04581a88169c5c20d5975858d0b18f1099"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_1075",
+      "sha256": "6ad0e22c21a998c415e7003fe39a27a526b4974e514a05ca71153d51fd629b01"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_1076",
+      "sha256": "b7d1fd5a7daf4d09e011829a498e7df6469a0ccfd02ebfb446d60a5608e04f1d"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_1077",
+      "sha256": "1493b9f406d954827758ac74c80ce48d6d757aa91d64e210a6c17fa0ac71b5a9"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_1078",
+      "sha256": "4dfa7f5bd0bbef069cc1d9d03d4c1c48d508d67f272d250fa3b4cf6aa59ba74b"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_1079",
+      "sha256": "c1c094191315da160f912c6287934e750cef6dd6035e7cd53615b261b960fc29"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_1080",
+      "sha256": "82978ad5552beb5b545eda2a66272e686d8da811e74dd4f31a2c0e3bad6fa4d2"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_1081",
+      "sha256": "a67836e40233cbb9617c24c72d8f51a878b546fb52fba88cc6a65b9af897b14a"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_1121",
+      "sha256": "7d7ea0db5af2f166cae5e340a1f69c08b3202e67a872aafa36b776c1868d484f"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_1122",
+      "sha256": "27fc020e1f408f2dbccfb9870a99d30095046dfbf41c2a8a833ba4f08fc35e36"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_1123",
+      "sha256": "9095706698de1d06116368eed3ddfb0dd36f818f8f4aaeb085a9b926b5f11b22"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_1124",
+      "sha256": "154c61147a9ced88c7a88ba765f568ce1369428eec5db0d0fa0c81cde0e15417"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_1125",
+      "sha256": "c65c44d17966130fc85b55aa15bad151d0cf6a05a80d0cd818cd4f49357959e9"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_1126",
+      "sha256": "a088876f38a389f0909c8b7ab69a195e154bbdd8ea55c1d9c60f0667cd290039"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_1127",
+      "sha256": "3a9162ac475667d0b861d55d233341c4b975a08680c20bacf5a272a16b539282"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_1128",
+      "sha256": "c791aaa66ffe566e2c562960d81818bbd0f5c08c29c4b80b8b5f73cb3eef8501"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_1129",
+      "sha256": "652f1bb9bc5349d9f6b7417ff1fc358406bcdc00ba2bf847886255d2fcc6f772"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_1130",
+      "sha256": "b715ed370c490cf59adc7e50e9ab40c205c73708b3ecbee0744ac58f13529cf0"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_1131",
+      "sha256": "89199a7dd7c4f268b1421c4ad652e12eb9161f9d7be8acee78554178960abecf"
+    },
+    {
+      "type": "cad_component",
+      "id": "cad_component_40",
+      "sha256": "9dccd25aab6858dd961fa89eaaa582f1819eccc79cbaf41ee46577e1fa489639"
+    },
+    {
+      "type": "cad_component",
+      "id": "cad_component_41",
+      "sha256": "1c746d73525b3437ae16288260d921a4fe084fcaa55780dd604c96e769525ed9"
+    },
+    {
+      "type": "cad_component",
+      "id": "cad_component_42",
+      "sha256": "153e853e36391b172b0622faba9c85f305e406278f01f3e9b812a1e5acdbfeb3"
+    },
+    {
+      "type": "cad_component",
+      "id": "cad_component_43",
+      "sha256": "02c7466bcbd47c85f0248a76ac677353e00c582f8673091f0ef85cf0982fee65"
+    },
+    {
+      "type": "cad_component",
+      "id": "cad_component_44",
+      "sha256": "85b0ddf469804de1b1e682c6c0e54ab1f695a3c847e61498b9381f6b4cc82322"
+    },
+    {
+      "type": "cad_component",
+      "id": "cad_component_45",
+      "sha256": "a2b25830d215bfc50fc05d2b27da60a455f04afe489d13b912e65770784b57bf"
+    },
+    {
+      "type": "cad_component",
+      "id": "cad_component_46",
+      "sha256": "762c85019eeee1170b30a7a0090d88e4658c694cfe34c439c5667a7bce801712"
+    },
+    {
+      "type": "cad_component",
+      "id": "cad_component_47",
+      "sha256": "8a174a14fa7a841ba14b1181cf1841aa31d4676eead3bac3eee45514fb14962c"
+    },
+    {
+      "type": "cad_component",
+      "id": "cad_component_166",
+      "sha256": "2e3b279528001642cf4faf306e26ea9a4fff3b9b703340e13fc3c7b7023105c6"
+    },
+    {
+      "type": "cad_component",
+      "id": "cad_component_190",
+      "sha256": "d9ea53dd505fc897e126b0c96de5fc85d1b8294a791ecfc82b449d61243f718a"
+    },
+    {
+      "type": "cad_component",
+      "id": "cad_component_191",
+      "sha256": "801de42201d27326a7cd00c0b08541d0943a6aaa856f0e5275c6484984944ef9"
+    },
+    {
+      "type": "cad_component",
+      "id": "cad_component_207",
+      "sha256": "fe6125db4e457346b01f987bffe50bb5f0318378c246af0a0ec5ef282742ce54"
+    },
+    {
+      "type": "cad_component",
+      "id": "cad_component_208",
+      "sha256": "65bc594ae0fe5d9bcc42bf9809ff4c2e4a1da08160a2fa88a91e3ff7e1e92da8"
+    },
+    {
+      "type": "cad_component",
+      "id": "cad_component_209",
+      "sha256": "dcb1ece5a3c70586387693a1918661ec7a950248c3742f34b1b014aef762f17b"
+    },
+    {
+      "type": "cad_component",
+      "id": "cad_component_210",
+      "sha256": "bafa4b82a824c03706ebd52446352fda5a6b8104efef39f84c4ea31dc4daef0e"
+    }
+  ],
+  "ownedNativeTypes": {
+    "source_port": 41,
+    "source_component": 15,
+    "pcb_component": 15,
+    "pcb_smtpad": 41,
+    "pcb_solder_paste": 41,
+    "pcb_silkscreen_path": 30,
+    "pcb_courtyard_outline": 3,
+    "pcb_port": 41,
+    "cad_component": 15
+  },
+  "affectedSourceTraces": [
+    {
+      "id": "source_trace_149",
+      "sha256": "1f382f87704970c327aa5c8c8b69b875b6583740b0dc5f81ec52fb6796827855",
+      "oldPortIds": [
+        "source_port_752"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "net": "GND",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_150",
+      "sha256": "9aa4eb75d1f9c3d710d8074378a142f33110ea511df89490c36c5aab9621059e",
+      "oldPortIds": [
+        "source_port_761"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "net": "GND",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_151",
+      "sha256": "31e0343ba42b874b52f9915f96fedf44c7aca94124831a7ed60d1a08670fff5c",
+      "oldPortIds": [
+        "source_port_763"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "net": "GND",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_152",
+      "sha256": "9a48755fa3dd3164e51b7d27e4a9378510a0e7dbb59187a25867e2ca2c577a65",
+      "oldPortIds": [
+        "source_port_765"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "net": "GND",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_153",
+      "sha256": "ae5618bad6e56d37e32c4fc70612ff23c8e24007efc43826a61eb5fe8c589680",
+      "oldPortIds": [
+        "source_port_769"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "net": "GND",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_257",
+      "sha256": "edc282bfe547a838da9064d47de988c8da4c8acc6a2e25fed4631cb5c3fb8927",
+      "oldPortIds": [
+        "source_port_1007"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "net": "GND",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_269",
+      "sha256": "a98ed4ad967349336c7c107914912f4b108f7a70d97490ca9d5c86dffcfe86d4",
+      "oldPortIds": [
+        "source_port_1075"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "net": "GND",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_270",
+      "sha256": "b2a4ae38a66a14fe2a23eba82567ab80a32ac4c4ed3100dc700ad362e7ecadea",
+      "oldPortIds": [
+        "source_port_1081"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "net": "GND",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_280",
+      "sha256": "b48e3cfc35f6ea431a8ff09ab21e0d80443381b18138b3d50247ad83a29ce853",
+      "oldPortIds": [
+        "source_port_1123"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "net": "GND",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_281",
+      "sha256": "6058d17dcf6780c3ad29c3b9e105288b2e486ce500b25e5a4b85087eedd48d9f",
+      "oldPortIds": [
+        "source_port_1127"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "net": "GND",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_282",
+      "sha256": "f5d84c383a2243f7523e4004ca4e72d5453c3851f5dbd7ef069f801ef90a2a4c",
+      "oldPortIds": [
+        "source_port_1131"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "net": "GND",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_592",
+      "sha256": "914076470e12ef40b6170de2f5c6e537052b80137c25bf1e6e0bd721ccabeedf",
+      "oldPortIds": [
+        "source_port_1076"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net56",
+      "net": "VDDS_RTC",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_593",
+      "sha256": "2d7dc5bd0dcbe3aeab41a87f3af39d0c8e2bfba15f6d347f9c047a5b25ea7a68",
+      "oldPortIds": [
+        "source_port_1079"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net56",
+      "net": "VDDS_RTC",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_594",
+      "sha256": "dce8926e5b6804dbf868e24e51a0d1972a31ed63ffbbefa765a7c3166088af34",
+      "oldPortIds": [
+        "source_port_1080"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net56",
+      "net": "VDDS_RTC",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_803",
+      "sha256": "8253b0c192bf931e1eed03397bdf6702f65d96767f66c77b5c8cbf54818865cf",
+      "oldPortIds": [
+        "source_port_754"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net133",
+      "net": "VIN_5V",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_804",
+      "sha256": "349fb5a02525d33961ebe6bed9edbff370df6827239dd59d172be9e1c73ec043",
+      "oldPortIds": [
+        "source_port_762"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net133",
+      "net": "VIN_5V",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_872",
+      "sha256": "e5c96d06d9d9ae2cd42e100c7abcd7c9f1d8adaeed93acc43cd6bc16c9d476d7",
+      "oldPortIds": [
+        "source_port_1074"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net152",
+      "net": "RUN_PG",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_883",
+      "sha256": "901c01166ef8b3df9fbed66e34ee6c740bdbcbec766461d9f090e0c6bfa61362",
+      "oldPortIds": [
+        "source_port_758"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net155",
+      "net": "CM4_3V3",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_897",
+      "sha256": "9f16209f4d21cfdb94879e7a0a0940b188be97f5fee9253d3248caa899ec5b14",
+      "oldPortIds": [
+        "source_port_1125"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net155",
+      "net": "CM4_3V3",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_898",
+      "sha256": "1744d16bb5305d0f22b4495a03b7ef876e0029b0ed6052615d122a01f9fa1db3",
+      "oldPortIds": [
+        "source_port_1126"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net155",
+      "net": "CM4_3V3",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_901",
+      "sha256": "9c75e84c7b085a5f2454d45079c68c84837013fa66b4eb5fbf8241e9280b63b4",
+      "oldPortIds": [
+        "source_port_751"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net156",
+      "net": "CM4_EN1V8",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_902",
+      "sha256": "22a46432458b2fa8bddc9efcbcf308e65f20d315722279fba63cc89ed6c1ecfd",
+      "oldPortIds": [
+        "source_port_759"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net156",
+      "net": "CM4_EN1V8",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_903",
+      "sha256": "6fdf70b5dbe638d2e6959d0711948faf9a46deb31ebbd55e6bb25c18a12a64ba",
+      "oldPortIds": [
+        "source_port_760"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net156",
+      "net": "CM4_EN1V8",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_905",
+      "sha256": "92133c9e078724c073d091f650ba97e667f8d6b6133b6346fcd3b9acceade2c5",
+      "oldPortIds": [
+        "source_port_1122"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net156",
+      "net": "CM4_EN1V8",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_906",
+      "sha256": "6109cfe73f105b90d670be547767c6f8606f2984251d84ff63628c217d090341",
+      "oldPortIds": [
+        "source_port_753",
+        "source_port_756"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net157",
+      "net": null,
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_907",
+      "sha256": "db7bdcabd2db32d3adeb9fdf7fccb7aea271b759679557ee3abeb7638d0784da",
+      "oldPortIds": [
+        "source_port_755"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net158",
+      "net": "CM4_FB1",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_908",
+      "sha256": "0a2c24d453ed6d26680e440fdef35e5eb4c609592075cf1a10647fa004f044f1",
+      "oldPortIds": [
+        "source_port_767"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net158",
+      "net": "CM4_FB1",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_909",
+      "sha256": "81ae946efb8c0fbad4f079fa7027ba5bb4be033c17ee4b589475cadf2364ccf8",
+      "oldPortIds": [
+        "source_port_768"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net158",
+      "net": "CM4_FB1",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_910",
+      "sha256": "29a72ea2e4470c45703611768e6b0ac73463f527ef664a03b4ac6280d0a915e4",
+      "oldPortIds": [
+        "source_port_757"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net159",
+      "net": "CM4_1V8",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_911",
+      "sha256": "a5ecd79804e1a05031dde5ef39819e9c46ae4728d94d74b64ff7ca2cf247bc20",
+      "oldPortIds": [
+        "source_port_764"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net159",
+      "net": "CM4_1V8",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_912",
+      "sha256": "060e0c5306888093ee9992a4521d93f456d80b7a9052ff5447072a4ee689bef6",
+      "oldPortIds": [
+        "source_port_766"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net159",
+      "net": "CM4_1V8",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_913",
+      "sha256": "e1a401ad535fdf08ca065591a17799a5d2211db733d598d4446b5f09f757686d",
+      "oldPortIds": [
+        "source_port_1078"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net159",
+      "net": "CM4_1V8",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_914",
+      "sha256": "756489867ba26fd1ecceaff50d7ea9204da66a980a2f32e73a0e9e7e29cc3403",
+      "oldPortIds": [
+        "source_port_1128"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net159",
+      "net": "CM4_1V8",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_920",
+      "sha256": "3f7264eba4a69c52410f57e22c8947f9966b17fc4507007c0fa05a185214ca4f",
+      "oldPortIds": [
+        "source_port_1006"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net161",
+      "net": "CM4_DUMP_GATE",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_921",
+      "sha256": "9f7ceccd9f7f83d7b96abd127aa142d67b68a946f6c8d623432228a37e938c02",
+      "oldPortIds": [
+        "source_port_1124"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net161",
+      "net": "CM4_DUMP_GATE",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_922",
+      "sha256": "bc64d3ed24c9ab890c7d31429604543a11d031c9e61e4b530919589aa7148a37",
+      "oldPortIds": [
+        "source_port_1130"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net161",
+      "net": "CM4_DUMP_GATE",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_923",
+      "sha256": "af177c95a122c11673581f004948bee69c95caac637c0244d104ff3650cbf51a",
+      "oldPortIds": [
+        "source_port_1008"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net162",
+      "net": "CM4_DUMP_DRAIN",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_924",
+      "sha256": "23608b9294b96663274f4ae6510f2137e222502bac2a7386a81414ce769a350e",
+      "oldPortIds": [
+        "source_port_1129"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net162",
+      "net": "CM4_DUMP_DRAIN",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_adv_GND",
+      "sha256": "bfb8599f65bfa0a80f9eed13c46d33b9ed04bdb6363d44d8a8172908bcaa5790",
+      "oldPortIds": [
+        "source_port_0",
+        "source_port_17",
+        "source_port_55",
+        "source_port_72",
+        "source_port_97",
+        "source_port_98",
+        "source_port_101",
+        "source_port_115",
+        "source_port_116",
+        "source_port_117",
+        "source_port_119",
+        "source_port_120",
+        "source_port_130",
+        "source_port_131",
+        "source_port_132",
+        "source_port_133",
+        "source_port_134",
+        "source_port_137",
+        "source_port_144",
+        "source_port_150",
+        "source_port_151",
+        "source_port_152",
+        "source_port_153",
+        "source_port_155",
+        "source_port_169",
+        "source_port_170",
+        "source_port_171",
+        "source_port_172",
+        "source_port_173",
+        "source_port_174",
+        "source_port_186",
+        "source_port_188",
+        "source_port_189",
+        "source_port_190",
+        "source_port_192",
+        "source_port_197",
+        "source_port_204",
+        "source_port_205",
+        "source_port_208",
+        "source_port_209",
+        "source_port_226",
+        "source_port_245",
+        "source_port_246",
+        "source_port_306",
+        "source_port_323",
+        "source_port_325",
+        "source_port_327",
+        "source_port_328",
+        "source_port_330",
+        "source_port_335",
+        "source_port_337",
+        "source_port_339",
+        "source_port_344",
+        "source_port_348",
+        "source_port_357",
+        "source_port_391",
+        "source_port_392",
+        "source_port_394",
+        "source_port_396",
+        "source_port_404",
+        "source_port_405",
+        "source_port_409",
+        "source_port_410",
+        "source_port_415",
+        "source_port_417",
+        "source_port_419",
+        "source_port_420",
+        "source_port_421",
+        "source_port_426",
+        "source_port_427",
+        "source_port_432",
+        "source_port_433",
+        "source_port_441",
+        "source_port_442",
+        "source_port_451",
+        "source_port_452",
+        "source_port_461",
+        "source_port_462",
+        "source_port_471",
+        "source_port_472",
+        "source_port_478",
+        "source_port_479",
+        "source_port_484",
+        "source_port_485",
+        "source_port_490",
+        "source_port_493",
+        "source_port_517",
+        "source_port_526",
+        "source_port_527",
+        "source_port_532",
+        "source_port_533",
+        "source_port_538",
+        "source_port_539",
+        "source_port_544",
+        "source_port_545",
+        "source_port_550",
+        "source_port_551",
+        "source_port_556",
+        "source_port_557",
+        "source_port_563",
+        "source_port_569",
+        "source_port_574",
+        "source_port_575",
+        "source_port_580",
+        "source_port_581",
+        "source_port_586",
+        "source_port_587",
+        "source_port_592",
+        "source_port_593",
+        "source_port_598",
+        "source_port_599",
+        "source_port_604",
+        "source_port_605",
+        "source_port_610",
+        "source_port_611",
+        "source_port_616",
+        "source_port_617",
+        "source_port_621",
+        "source_port_622",
+        "source_port_624",
+        "source_port_626",
+        "source_port_657",
+        "source_port_668",
+        "source_port_676",
+        "source_port_678",
+        "source_port_680",
+        "source_port_684",
+        "source_port_688",
+        "source_port_690",
+        "source_port_694",
+        "source_port_696",
+        "source_port_698",
+        "source_port_700",
+        "source_port_702",
+        "source_port_704",
+        "source_port_706",
+        "source_port_712",
+        "source_port_714",
+        "source_port_716",
+        "source_port_720",
+        "source_port_722",
+        "source_port_724",
+        "source_port_726",
+        "source_port_728",
+        "source_port_731",
+        "source_port_735",
+        "source_port_752",
+        "source_port_761",
+        "source_port_763",
+        "source_port_765",
+        "source_port_769",
+        "source_port_789",
+        "source_port_791",
+        "source_port_793",
+        "source_port_795",
+        "source_port_797",
+        "source_port_799",
+        "source_port_801",
+        "source_port_803",
+        "source_port_805",
+        "source_port_807",
+        "source_port_809",
+        "source_port_811",
+        "source_port_813",
+        "source_port_815",
+        "source_port_817",
+        "source_port_819",
+        "source_port_821",
+        "source_port_823",
+        "source_port_825",
+        "source_port_827",
+        "source_port_829",
+        "source_port_831",
+        "source_port_833",
+        "source_port_835",
+        "source_port_837",
+        "source_port_839",
+        "source_port_841",
+        "source_port_843",
+        "source_port_845",
+        "source_port_847",
+        "source_port_849",
+        "source_port_851",
+        "source_port_853",
+        "source_port_855",
+        "source_port_857",
+        "source_port_859",
+        "source_port_861",
+        "source_port_863",
+        "source_port_865",
+        "source_port_867",
+        "source_port_869",
+        "source_port_871",
+        "source_port_873",
+        "source_port_875",
+        "source_port_877",
+        "source_port_879",
+        "source_port_881",
+        "source_port_883",
+        "source_port_884",
+        "source_port_886",
+        "source_port_888",
+        "source_port_891",
+        "source_port_893",
+        "source_port_895",
+        "source_port_897",
+        "source_port_899",
+        "source_port_901",
+        "source_port_903",
+        "source_port_905",
+        "source_port_907",
+        "source_port_909",
+        "source_port_913",
+        "source_port_915",
+        "source_port_916",
+        "source_port_918",
+        "source_port_920",
+        "source_port_922",
+        "source_port_924",
+        "source_port_927",
+        "source_port_929",
+        "source_port_931",
+        "source_port_933",
+        "source_port_935",
+        "source_port_937",
+        "source_port_939",
+        "source_port_941",
+        "source_port_943",
+        "source_port_945",
+        "source_port_947",
+        "source_port_949",
+        "source_port_951",
+        "source_port_953",
+        "source_port_955",
+        "source_port_957",
+        "source_port_959",
+        "source_port_961",
+        "source_port_963",
+        "source_port_965",
+        "source_port_967",
+        "source_port_969",
+        "source_port_971",
+        "source_port_979",
+        "source_port_983",
+        "source_port_985",
+        "source_port_987",
+        "source_port_989",
+        "source_port_991",
+        "source_port_993",
+        "source_port_995",
+        "source_port_997",
+        "source_port_999",
+        "source_port_1003",
+        "source_port_1005",
+        "source_port_1007",
+        "source_port_1012",
+        "source_port_1018",
+        "source_port_1020",
+        "source_port_1030",
+        "source_port_1041",
+        "source_port_1047",
+        "source_port_1049",
+        "source_port_1051",
+        "source_port_1053",
+        "source_port_1067",
+        "source_port_1073",
+        "source_port_1075",
+        "source_port_1081",
+        "source_port_1098",
+        "source_port_1101",
+        "source_port_1105",
+        "source_port_1110",
+        "source_port_1114",
+        "source_port_1123",
+        "source_port_1127",
+        "source_port_1131",
+        "source_port_1227",
+        "source_port_1229",
+        "source_port_1231",
+        "source_port_1233",
+        "source_port_adv_U_HDMI_ADV_3",
+        "source_port_adv_U_HDMI_ADV_4",
+        "source_port_adv_U_HDMI_ADV_5",
+        "source_port_adv_U_HDMI_ADV_6",
+        "source_port_adv_U_HDMI_ADV_7",
+        "source_port_adv_U_HDMI_ADV_8",
+        "source_port_adv_U_HDMI_ADV_9",
+        "source_port_adv_U_HDMI_ADV_10",
+        "source_port_adv_U_HDMI_ADV_22",
+        "source_port_adv_U_HDMI_ADV_30",
+        "source_port_adv_U_HDMI_ADV_32",
+        "source_port_adv_U_HDMI_ADV_42",
+        "source_port_adv_U_HDMI_ADV_43",
+        "source_port_adv_U_HDMI_ADV_44",
+        "source_port_adv_U_HDMI_ADV_52",
+        "source_port_adv_U_HDMI_ADV_54",
+        "source_port_adv_U_HDMI_ADV_60",
+        "source_port_adv_U_HDMI_ADV_61",
+        "source_port_adv_U_HDMI_ADV_62",
+        "source_port_adv_U_HDMI_ADV_65",
+        "source_port_adv_R_ADV_REXT_2",
+        "source_port_adv_C_ADV_D_2",
+        "source_port_adv_C_ADV_A_2",
+        "source_port_adv_C_ADV_P_2",
+        "source_port_adv_C_ADV_3_2",
+        "source_port_adv_C_ADV_PIN1_2",
+        "source_port_adv_C_ADV_PIN11_2",
+        "source_port_adv_C_ADV_PIN31_2",
+        "source_port_adv_C_ADV_PIN51_2",
+        "source_port_adv_C_ADV_PIN12_2",
+        "source_port_adv_C_ADV_PIN13_2",
+        "source_port_adv_C_ADV_PIN15_2",
+        "source_port_adv_C_ADV_PIN19_2",
+        "source_port_adv_C_ADV_PIN25_2",
+        "source_port_adv_C_ADV_PIN29_2",
+        "source_port_adv_R_ADV_HPD_2",
+        "source_port_adv_U_VIDEO_ISO_C3",
+        "source_port_adv_U_VIDEO_ISO_C4",
+        "source_port_adv_U_VIDEO_ISO_E3",
+        "source_port_adv_U_VIDEO_ISO_E4",
+        "source_port_adv_U_VIDEO_ISO_F3",
+        "source_port_adv_U_VIDEO_ISO_F4",
+        "source_port_adv_U_VIDEO_ISO_G4",
+        "source_port_adv_U_VIDEO_ISO_J3",
+        "source_port_adv_U_VIDEO_ISO_J4",
+        "source_port_adv_U_VIDEO_ISO_K3",
+        "source_port_adv_U_VIDEO_ISO_K4",
+        "source_port_adv_U_VIDEO_ISO_M3",
+        "source_port_adv_U_VIDEO_ISO_M4",
+        "source_port_adv_U_VIDEO_ISO_M5",
+        "source_port_adv_U_VIDEO_ISO_M6",
+        "source_port_adv_U_VIDEO_ISO_N5",
+        "source_port_adv_U_VIDEO_ISO_N6",
+        "source_port_adv_R_ISO_OFF_0_2",
+        "source_port_adv_R_ISO_OFF_1_2",
+        "source_port_adv_R_ISO_OFF_2_2",
+        "source_port_adv_R_ISO_OFF_3_2",
+        "source_port_adv_R_ISO_OFF_4_2",
+        "source_port_adv_R_ISO_OFF_5_2",
+        "source_port_adv_R_ISO_OFF_6_2",
+        "source_port_adv_R_ISO_OFF_7_2",
+        "source_port_adv_R_ISO_OFF_8_2",
+        "source_port_adv_R_ISO_OFF_9_2",
+        "source_port_adv_R_ISO_OFF_10_2",
+        "source_port_adv_R_ISO_OFF_11_2",
+        "source_port_adv_R_ISO_OFF_12_2",
+        "source_port_adv_R_ISO_OFF_13_2",
+        "source_port_adv_R_ISO_OFF_14_2",
+        "source_port_adv_R_ISO_OFF_15_2",
+        "source_port_adv_R_ISO_OFF_16_2",
+        "source_port_adv_R_ISO_OFF_17_2",
+        "source_port_adv_R_ISO_OFF_18_2",
+        "source_port_adv_R_ISO_OFF_19_2",
+        "source_port_adv_C_ISO_A0_2",
+        "source_port_adv_C_ISO_B0_2",
+        "source_port_adv_C_ISO_A1_2",
+        "source_port_adv_C_ISO_B1_2",
+        "source_port_adv_C_ISO_A2_2",
+        "source_port_adv_C_ISO_B2_2",
+        "source_port_adv_C_ISO_A3_2",
+        "source_port_adv_C_ISO_B3_2",
+        "source_port_adv_C_ISO_A4_2",
+        "source_port_adv_C_ISO_B4_2"
+      ],
+      "survivingPortIds": [
+        "source_port_0",
+        "source_port_17",
+        "source_port_55",
+        "source_port_72",
+        "source_port_97",
+        "source_port_98",
+        "source_port_101",
+        "source_port_115",
+        "source_port_116",
+        "source_port_117",
+        "source_port_119",
+        "source_port_120",
+        "source_port_130",
+        "source_port_131",
+        "source_port_132",
+        "source_port_133",
+        "source_port_134",
+        "source_port_137",
+        "source_port_144",
+        "source_port_150",
+        "source_port_151",
+        "source_port_152",
+        "source_port_153",
+        "source_port_155",
+        "source_port_169",
+        "source_port_170",
+        "source_port_171",
+        "source_port_172",
+        "source_port_173",
+        "source_port_174",
+        "source_port_186",
+        "source_port_188",
+        "source_port_189",
+        "source_port_190",
+        "source_port_192",
+        "source_port_197",
+        "source_port_204",
+        "source_port_205",
+        "source_port_208",
+        "source_port_209",
+        "source_port_226",
+        "source_port_245",
+        "source_port_246",
+        "source_port_306",
+        "source_port_323",
+        "source_port_325",
+        "source_port_327",
+        "source_port_328",
+        "source_port_330",
+        "source_port_335",
+        "source_port_337",
+        "source_port_339",
+        "source_port_344",
+        "source_port_348",
+        "source_port_357",
+        "source_port_391",
+        "source_port_392",
+        "source_port_394",
+        "source_port_396",
+        "source_port_404",
+        "source_port_405",
+        "source_port_409",
+        "source_port_410",
+        "source_port_415",
+        "source_port_417",
+        "source_port_419",
+        "source_port_420",
+        "source_port_421",
+        "source_port_426",
+        "source_port_427",
+        "source_port_432",
+        "source_port_433",
+        "source_port_441",
+        "source_port_442",
+        "source_port_451",
+        "source_port_452",
+        "source_port_461",
+        "source_port_462",
+        "source_port_471",
+        "source_port_472",
+        "source_port_478",
+        "source_port_479",
+        "source_port_484",
+        "source_port_485",
+        "source_port_490",
+        "source_port_493",
+        "source_port_517",
+        "source_port_526",
+        "source_port_527",
+        "source_port_532",
+        "source_port_533",
+        "source_port_538",
+        "source_port_539",
+        "source_port_544",
+        "source_port_545",
+        "source_port_550",
+        "source_port_551",
+        "source_port_556",
+        "source_port_557",
+        "source_port_563",
+        "source_port_569",
+        "source_port_574",
+        "source_port_575",
+        "source_port_580",
+        "source_port_581",
+        "source_port_586",
+        "source_port_587",
+        "source_port_592",
+        "source_port_593",
+        "source_port_598",
+        "source_port_599",
+        "source_port_604",
+        "source_port_605",
+        "source_port_610",
+        "source_port_611",
+        "source_port_616",
+        "source_port_617",
+        "source_port_621",
+        "source_port_622",
+        "source_port_624",
+        "source_port_626",
+        "source_port_657",
+        "source_port_668",
+        "source_port_676",
+        "source_port_678",
+        "source_port_680",
+        "source_port_684",
+        "source_port_688",
+        "source_port_690",
+        "source_port_694",
+        "source_port_696",
+        "source_port_698",
+        "source_port_700",
+        "source_port_702",
+        "source_port_704",
+        "source_port_706",
+        "source_port_712",
+        "source_port_714",
+        "source_port_716",
+        "source_port_720",
+        "source_port_722",
+        "source_port_724",
+        "source_port_726",
+        "source_port_728",
+        "source_port_731",
+        "source_port_735",
+        "source_port_789",
+        "source_port_791",
+        "source_port_793",
+        "source_port_795",
+        "source_port_797",
+        "source_port_799",
+        "source_port_801",
+        "source_port_803",
+        "source_port_805",
+        "source_port_807",
+        "source_port_809",
+        "source_port_811",
+        "source_port_813",
+        "source_port_815",
+        "source_port_817",
+        "source_port_819",
+        "source_port_821",
+        "source_port_823",
+        "source_port_825",
+        "source_port_827",
+        "source_port_829",
+        "source_port_831",
+        "source_port_833",
+        "source_port_835",
+        "source_port_837",
+        "source_port_839",
+        "source_port_841",
+        "source_port_843",
+        "source_port_845",
+        "source_port_847",
+        "source_port_849",
+        "source_port_851",
+        "source_port_853",
+        "source_port_855",
+        "source_port_857",
+        "source_port_859",
+        "source_port_861",
+        "source_port_863",
+        "source_port_865",
+        "source_port_867",
+        "source_port_869",
+        "source_port_871",
+        "source_port_873",
+        "source_port_875",
+        "source_port_877",
+        "source_port_879",
+        "source_port_881",
+        "source_port_883",
+        "source_port_884",
+        "source_port_886",
+        "source_port_888",
+        "source_port_891",
+        "source_port_893",
+        "source_port_895",
+        "source_port_897",
+        "source_port_899",
+        "source_port_901",
+        "source_port_903",
+        "source_port_905",
+        "source_port_907",
+        "source_port_909",
+        "source_port_913",
+        "source_port_915",
+        "source_port_916",
+        "source_port_918",
+        "source_port_920",
+        "source_port_922",
+        "source_port_924",
+        "source_port_927",
+        "source_port_929",
+        "source_port_931",
+        "source_port_933",
+        "source_port_935",
+        "source_port_937",
+        "source_port_939",
+        "source_port_941",
+        "source_port_943",
+        "source_port_945",
+        "source_port_947",
+        "source_port_949",
+        "source_port_951",
+        "source_port_953",
+        "source_port_955",
+        "source_port_957",
+        "source_port_959",
+        "source_port_961",
+        "source_port_963",
+        "source_port_965",
+        "source_port_967",
+        "source_port_969",
+        "source_port_971",
+        "source_port_979",
+        "source_port_983",
+        "source_port_985",
+        "source_port_987",
+        "source_port_989",
+        "source_port_991",
+        "source_port_993",
+        "source_port_995",
+        "source_port_997",
+        "source_port_999",
+        "source_port_1003",
+        "source_port_1005",
+        "source_port_1012",
+        "source_port_1018",
+        "source_port_1020",
+        "source_port_1030",
+        "source_port_1041",
+        "source_port_1047",
+        "source_port_1049",
+        "source_port_1051",
+        "source_port_1053",
+        "source_port_1067",
+        "source_port_1073",
+        "source_port_1098",
+        "source_port_1101",
+        "source_port_1105",
+        "source_port_1110",
+        "source_port_1114",
+        "source_port_1227",
+        "source_port_1229",
+        "source_port_1231",
+        "source_port_1233",
+        "source_port_adv_U_HDMI_ADV_3",
+        "source_port_adv_U_HDMI_ADV_4",
+        "source_port_adv_U_HDMI_ADV_5",
+        "source_port_adv_U_HDMI_ADV_6",
+        "source_port_adv_U_HDMI_ADV_7",
+        "source_port_adv_U_HDMI_ADV_8",
+        "source_port_adv_U_HDMI_ADV_9",
+        "source_port_adv_U_HDMI_ADV_10",
+        "source_port_adv_U_HDMI_ADV_22",
+        "source_port_adv_U_HDMI_ADV_30",
+        "source_port_adv_U_HDMI_ADV_32",
+        "source_port_adv_U_HDMI_ADV_42",
+        "source_port_adv_U_HDMI_ADV_43",
+        "source_port_adv_U_HDMI_ADV_44",
+        "source_port_adv_U_HDMI_ADV_52",
+        "source_port_adv_U_HDMI_ADV_54",
+        "source_port_adv_U_HDMI_ADV_60",
+        "source_port_adv_U_HDMI_ADV_61",
+        "source_port_adv_U_HDMI_ADV_62",
+        "source_port_adv_U_HDMI_ADV_65",
+        "source_port_adv_R_ADV_REXT_2",
+        "source_port_adv_C_ADV_D_2",
+        "source_port_adv_C_ADV_A_2",
+        "source_port_adv_C_ADV_P_2",
+        "source_port_adv_C_ADV_3_2",
+        "source_port_adv_C_ADV_PIN1_2",
+        "source_port_adv_C_ADV_PIN11_2",
+        "source_port_adv_C_ADV_PIN31_2",
+        "source_port_adv_C_ADV_PIN51_2",
+        "source_port_adv_C_ADV_PIN12_2",
+        "source_port_adv_C_ADV_PIN13_2",
+        "source_port_adv_C_ADV_PIN15_2",
+        "source_port_adv_C_ADV_PIN19_2",
+        "source_port_adv_C_ADV_PIN25_2",
+        "source_port_adv_C_ADV_PIN29_2",
+        "source_port_adv_R_ADV_HPD_2",
+        "source_port_adv_U_VIDEO_ISO_C3",
+        "source_port_adv_U_VIDEO_ISO_C4",
+        "source_port_adv_U_VIDEO_ISO_E3",
+        "source_port_adv_U_VIDEO_ISO_E4",
+        "source_port_adv_U_VIDEO_ISO_F3",
+        "source_port_adv_U_VIDEO_ISO_F4",
+        "source_port_adv_U_VIDEO_ISO_G4",
+        "source_port_adv_U_VIDEO_ISO_J3",
+        "source_port_adv_U_VIDEO_ISO_J4",
+        "source_port_adv_U_VIDEO_ISO_K3",
+        "source_port_adv_U_VIDEO_ISO_K4",
+        "source_port_adv_U_VIDEO_ISO_M3",
+        "source_port_adv_U_VIDEO_ISO_M4",
+        "source_port_adv_U_VIDEO_ISO_M5",
+        "source_port_adv_U_VIDEO_ISO_M6",
+        "source_port_adv_U_VIDEO_ISO_N5",
+        "source_port_adv_U_VIDEO_ISO_N6",
+        "source_port_adv_R_ISO_OFF_0_2",
+        "source_port_adv_R_ISO_OFF_1_2",
+        "source_port_adv_R_ISO_OFF_2_2",
+        "source_port_adv_R_ISO_OFF_3_2",
+        "source_port_adv_R_ISO_OFF_4_2",
+        "source_port_adv_R_ISO_OFF_5_2",
+        "source_port_adv_R_ISO_OFF_6_2",
+        "source_port_adv_R_ISO_OFF_7_2",
+        "source_port_adv_R_ISO_OFF_8_2",
+        "source_port_adv_R_ISO_OFF_9_2",
+        "source_port_adv_R_ISO_OFF_10_2",
+        "source_port_adv_R_ISO_OFF_11_2",
+        "source_port_adv_R_ISO_OFF_12_2",
+        "source_port_adv_R_ISO_OFF_13_2",
+        "source_port_adv_R_ISO_OFF_14_2",
+        "source_port_adv_R_ISO_OFF_15_2",
+        "source_port_adv_R_ISO_OFF_16_2",
+        "source_port_adv_R_ISO_OFF_17_2",
+        "source_port_adv_R_ISO_OFF_18_2",
+        "source_port_adv_R_ISO_OFF_19_2",
+        "source_port_adv_C_ISO_A0_2",
+        "source_port_adv_C_ISO_B0_2",
+        "source_port_adv_C_ISO_A1_2",
+        "source_port_adv_C_ISO_B1_2",
+        "source_port_adv_C_ISO_A2_2",
+        "source_port_adv_C_ISO_B2_2",
+        "source_port_adv_C_ISO_A3_2",
+        "source_port_adv_C_ISO_B3_2",
+        "source_port_adv_C_ISO_A4_2",
+        "source_port_adv_C_ISO_B4_2"
+      ],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "net": "GND",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    },
+    {
+      "id": "source_trace_adv_CM4_3V3",
+      "sha256": "0bd4fb35b2850a40bba0f3c076318ad22886b71159b79c0e1f8067ede21a5032",
+      "oldPortIds": [
+        "source_port_758",
+        "source_port_1125",
+        "source_port_1126"
+      ],
+      "survivingPortIds": [],
+      "key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net155",
+      "net": "CM4_3V3",
+      "action": "Rebuild remaining intent from reviewed port netkeys; never retain dangling sourceport references"
+    }
+  ],
+  "privateNetCopperRecords": [
+    {
+      "type": "pcb_via",
+      "id": "m_via_434",
+      "net": "CM4_1V8",
+      "sha256": "ec24f26e64c07921b8569b5365ba69bb19ac9c9a78bc349c84d3b9519f334b88"
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_436",
+      "net": "CM4_1V8",
+      "sha256": "896dc928a780e15fc8a81247ce4e490c4827fad531e3865371d7bf756471dea6"
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_635",
+      "net": "CM4_DUMP_GATE",
+      "sha256": "2d6424b235c71d0b33dfba2693999b7fd96d3e012e1aa0773b0d962f357e990b"
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_637",
+      "net": "CM4_DUMP_DRAIN",
+      "sha256": "500c398383ad7c0917f0c1dd96439bd0994022e749508357c80832c9e298e1e7"
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_689",
+      "net": "CM4_EN1V8",
+      "sha256": "fbf3ed12d0f4cc5484e01b523c694daedd3824730a6c37347108a6ff16c8f494"
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_690",
+      "net": "CM4_EN1V8",
+      "sha256": "6482a8d1b60cfb3aba206d86f6e0f1e415b0adc8b3d9c74fa3158e3df4476ce1"
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_700",
+      "net": "CM4_1V8",
+      "sha256": "951759ac6c3469dc3c8521cda3c2a49344a5e3963e7d77b2fcc3767883523a79"
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_737",
+      "net": "CM4_EN1V8",
+      "sha256": "8b578ba095fc58b9d6a351eaa6f51da01018e64923d1eb27873970bea206cfc0"
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_739",
+      "net": "CM4_DUMP_GATE",
+      "sha256": "a94ba9c9a46d8c8f6bbe23a97df11ee2ac423f2d3b71863c043f23b3b7014e58"
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_743",
+      "net": "CM4_1V8",
+      "sha256": "3276f17537a4cc320da3019cc327f2cd99e0bf59ad2cee6fdda3689ab2745d42"
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_744",
+      "net": "CM4_DUMP_DRAIN",
+      "sha256": "8bad33e34e86dd0918b719f0ca6722092113b00d0d198165abe8292747b97552"
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_745",
+      "net": "CM4_DUMP_GATE",
+      "sha256": "338befcb596e43539838fdfccf6cae891ff424d2a97997a0e4b9eee5b2a848c8"
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_916",
+      "net": "CM4_1V8",
+      "sha256": "25d5d77e4ad62717a8dace569a4b38a51088664691b54e6375d470b5c90da24c"
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_917",
+      "net": "CM4_1V8",
+      "sha256": "442ab02755778d36601c4966ee89b0bd4f0f14ff0b941bba71c4cf204cb27e2b"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_trace_906_0",
+      "net": "CM4_SW1",
+      "sha256": "2228cbb8bccff4a26c8688eb24a2161f93343d577c4c7bd20365abe464e15e54"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_58_0",
+      "net": "CM4_EN1V8",
+      "sha256": "622c99441a6927b8a5eeb2a5aec847fc32084853e213ce0f1a97dd1df512c7ff"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_58_1",
+      "net": "CM4_EN1V8",
+      "sha256": "cfdcd40ce837d06b757207188fa706dd0a789133570d013f54a7acbb73f3f2e5"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_60_0",
+      "net": "CM4_1V8",
+      "sha256": "b9701a9c5f151a4bfff69bcbf0c544d2161a627ac7fd65000128132f9385e5c0"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_59_0",
+      "net": "CM4_FB1",
+      "sha256": "866c9fa9eccae7f4069b84df72f99144dd4093d13e3c48d487254e9504ab9d11"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_59_1",
+      "net": "CM4_FB1",
+      "sha256": "4a4a7f5db5a74cc8e8ce22439cc629bc22ada242f7d8be8bda39c92d695540fb"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_60_1",
+      "net": "CM4_1V8",
+      "sha256": "71e6291fc03cd60490182cdacf1fb0d66481d87b1a428109781751fc1e360dad"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_60_2",
+      "net": "CM4_1V8",
+      "sha256": "3aa8c4acdcb68762890f7542eb5edf6ee71f2af7b3e91014039f94e37c743a27"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_60_3",
+      "net": "CM4_1V8",
+      "sha256": "874de0cde2886056c424bb4a93c135e70bf14288647da808edb1fa6877631c3f"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_60_4",
+      "net": "CM4_1V8",
+      "sha256": "2b58cc1d5cfd8500e17b40508e497af946e98eb776b7176c819258edc6a9b6fc"
+    },
+    {
+      "type": "pcb_copper_pour",
+      "id": "m_pour_2938",
+      "net": "CM4_1V8",
+      "sha256": "ee58d96bf66b82734cb782e750457ce5f966d24f91fe33e62233ae8de4f296be"
+    },
+    {
+      "type": "pcb_copper_pour",
+      "id": "m_pour_2996",
+      "net": "CM4_1V8",
+      "sha256": "aa48d358844aedc2079a3171b117dccf1c5377f3a963bdef64e39eb6c23b3e5d"
+    },
+    {
+      "type": "pcb_copper_pour",
+      "id": "m_pour_3006",
+      "net": "CM4_DUMP_DRAIN",
+      "sha256": "04ed9d591e8f5b2349b470c9b64e304d86699ef305ebea103409015c506c213f"
+    },
+    {
+      "type": "pcb_copper_pour",
+      "id": "m_pour_3037",
+      "net": "CM4_EN1V8",
+      "sha256": "82335ac0f34c5527a75150799bb4373bbf54c05567fc11f199a3ad0bb488fdab"
+    },
+    {
+      "type": "pcb_copper_pour",
+      "id": "m_pour_3052",
+      "net": "CM4_DUMP_GATE",
+      "sha256": "20b348992fd173e62e49fedec55e1b5b5f3b68edfae0c19c5a539ca0d0c12bbf"
+    },
+    {
+      "type": "pcb_copper_pour",
+      "id": "m_pour_3084",
+      "net": "CM4_1V8",
+      "sha256": "2de432194521b380bc2adb1d12fd7b592991c436452e2bc0cd3287573850814b"
+    },
+    {
+      "type": "pcb_copper_pour",
+      "id": "m_pour_3086",
+      "net": "CM4_1V8",
+      "sha256": "4036e467b04f9982f211070ed342186001a3908e188ebb484857a9e717adfcd2"
+    },
+    {
+      "type": "pcb_copper_pour",
+      "id": "m_pour_3086_auxsplit1",
+      "net": "CM4_1V8",
+      "sha256": "f64342c229ae7d669b7a6f86913939062bafefe6cde138054c7b56b9439e33a8"
+    },
+    {
+      "type": "pcb_copper_pour",
+      "id": "m_pour_3091",
+      "net": "CM4_1V8",
+      "sha256": "d3af199fcb49aecb793fc423856438d7ed04ea41033501516a41bf5951f429c8"
+    },
+    {
+      "type": "pcb_copper_pour",
+      "id": "m_pour_3118",
+      "net": "CM4_EN1V8",
+      "sha256": "f70c2d56eb5b6dc5d9b07ce7e01b0f68710e813f4894a4b1897c5b4934a74f21"
+    },
+    {
+      "type": "pcb_copper_pour",
+      "id": "m_pour_3125",
+      "net": "CM4_1V8",
+      "sha256": "197976b5283cf8677dca7e939bfb206364b5a9ae88f1e519ef25ece864e1b59b"
+    },
+    {
+      "type": "pcb_copper_pour",
+      "id": "m_pour_3147",
+      "net": "CM4_1V8",
+      "sha256": "e587db5df5022ae054da4ad6121d6f8fe3753a8cd7548280f6f7697ba37993e6"
+    },
+    {
+      "type": "pcb_copper_pour",
+      "id": "m_pour_3213",
+      "net": "CM4_1V8",
+      "sha256": "58e5252c893521f70b2885b037736ebff65cd6940c636713bdcf61ff630bbd6c"
+    },
+    {
+      "type": "pcb_copper_pour",
+      "id": "m_pour_3225",
+      "net": "CM4_DUMP_GATE",
+      "sha256": "88cce457b109c9409fa5ee201c326a8badf451651209750aca2e53bf5bb94e8a"
+    },
+    {
+      "type": "pcb_copper_pour",
+      "id": "m_pour_3425",
+      "net": "CM4_1V8",
+      "sha256": "4f4d333c45bfedd8cd47cd419e3a92f8eb6f13aa87cf73d01f2aeea0a416001c"
+    },
+    {
+      "type": "pcb_copper_pour",
+      "id": "m_pour_3580",
+      "net": "CM4_1V8",
+      "sha256": "ebeff423424b5d298b2d5e743775b824ad8114081008198104a1a9e5226eac2b"
+    },
+    {
+      "type": "pcb_copper_pour",
+      "id": "m_pour_3592",
+      "net": "CM4_1V8",
+      "sha256": "5d865e69b78eb8ea6dc6183df5623a3bf525d3854e751aecb974e482a07559cd"
+    },
+    {
+      "type": "pcb_copper_pour",
+      "id": "m_pour_3741",
+      "net": "CM4_1V8",
+      "sha256": "65a6cc81eb20b9dc711977d762353b0c025edc3120df5c25aa35cb2132d2bdf6"
+    }
+  ],
+  "privateNetCopperTypes": {
+    "pcb_via": 14,
+    "pcb_trace": 10,
+    "pcb_copper_pour": 18
+  },
+  "cautions": [
+    "Ledger only: no source/native/copper deletion or fabrication approval",
+    "All15component owners must retire atomically with PG3RSTrebind",
+    "No global VIN5/GND/VDDS_RTC/CM4_3V3 copper is owned by this ledger",
+    "Affected source_trace rows require sourceintent rebuild, never dangling references",
+    "PG3RESET activeLOW now directly joins RUN_PG, removing old unusedPG1 intermediate delay; currentlimiter/brownout/boot sequencing requires fresh review/capture",
+    "U_CM4_PG3 SENSE already LIMITED3.3; not a new raw-rail sense assumption",
+    "Old integration keepRaw R_CM4_EN1V8/U_CARRIER_DISCHARGE and PG3\u2192PG1sequence contracts must be explicitly superseded",
+    "All retained source/net/drill/copper/height/CAM gates must rerun on actual common revision",
+    "Eight header source singleton keys do not prove physical copper isolation; actual connectivity and injection tests remain required"
+  ],
+  "nativeModified": false,
+  "retirementApprovedForProfileOnly": false,
+  "manufacturingHold": true
+}

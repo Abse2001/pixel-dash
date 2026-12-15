@@ -1,0 +1,67 @@
+{
+  "screens": [
+    {
+      "hours": 1000,
+      "currentLimitMinA": 0.22214033813062306,
+      "currentLimitMaxA": 0.2904479691264345,
+      "returnBoundA": 0.2954479691264345,
+      "auxUvRisingV": [
+        4.512471942822371,
+        4.803325170116779
+      ],
+      "auxOvRisingV": [
+        5.140745791181562,
+        5.463318583227026
+      ],
+      "auxInputLimitA": [
+        2.247084990227135,
+        2.76853857941978
+      ],
+      "passConditionalDcArithmetic": true
+    },
+    {
+      "hours": 8000,
+      "currentLimitMinA": 0.22202797544721972,
+      "currentLimitMaxA": 0.29058512082536875,
+      "returnBoundA": 0.29558512082536875,
+      "auxUvRisingV": [
+        4.509083309126472,
+        4.806887412225516
+      ],
+      "auxOvRisingV": [
+        5.13672907309344,
+        5.4675412808506545
+      ],
+      "auxInputLimitA": [
+        2.245949678332043,
+        2.769950037575671
+      ],
+      "passConditionalDcArithmetic": true
+    }
+  ],
+  "negativeControls": {
+    "lt3045TwoPercentSetCurrentRejected": true,
+    "microampSetLeakageRejected": true,
+    "threeHundredMilliampExternalRejectedByLimiter": true,
+    "missingMinimumLoadBleederRejected": true,
+    "alteredFragmentDigestRejected": true
+  },
+  "componentFamilyRangesOhm": {
+    "TNPW0402": [
+      10,
+      100000
+    ],
+    "TNPW0603": [
+      1,
+      332000
+    ],
+    "TNPW0805": [
+      1,
+      1000000
+    ]
+  },
+  "supplierAvailabilityVerified": false,
+  "commonNativePass": false,
+  "physicalPass": false,
+  "manufacturingReady": false
+}

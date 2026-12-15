@@ -1,0 +1,118 @@
+{
+  "candidate": "LT3041_CARRIER_AUX300_INCOMPLETE",
+  "manufacturingReady": false,
+  "physicalPass": false,
+  "commonNativePass": false,
+  "mpn": "LT3041ADE#TRPBF",
+  "nominalSetResistanceOhm": 33245.3,
+  "nominalOutputV": 3.3245300000000007,
+  "setCurrentFullRangeMicroA": [
+    99,
+    101
+  ],
+  "offsetFullRangeV": [
+    -0.002,
+    0.002
+  ],
+  "sourceTableIncludesLineLoadTemperature": true,
+  "extraTypicalRegulationAdded": false,
+  "setNodeExternalLeakageBudgetA": 1e-08,
+  "setNodeLeakageQualified": false,
+  "externalCarrierBudgetA": 0.2,
+  "postLimiterInternalBudgetA": 0.016,
+  "limiterResistanceMaxOhm": 0.135,
+  "singleCarrierContactResistanceMaxOhm": 0.09,
+  "pcbLossAllocatedV": 0.002,
+  "bleederResistanceOhm": 3010.0,
+  "bleederBeforeLimiter": true,
+  "minimumBleederA": 0.0010862422796968148,
+  "maximumBleederA": 0.0011229442151384896,
+  "bleederPartCandidate": "TNPW04023K01BEED",
+  "caseScreens": [
+    {
+      "enduranceHours": 1000,
+      "resistorEnduranceTemperatureC": 125,
+      "resistorTemperatureOffsetK": 100,
+      "resistanceLowOhm": 33215.2088,
+      "resistanceHighOhm": 33275.39119999999,
+      "sourceLowV": 3.285972917288,
+      "sourceHighV": 3.363147265111999,
+      "loadedCarrierLowV": 3.236812917288,
+      "noLoadCarrierHighV": 3.363147265111999,
+      "remainingLowMarginMv": 19.312917287999998,
+      "remainingHighMarginMv": 19.35273488800071,
+      "allocatedLossV": 0.04916,
+      "dcCornerPass": true,
+      "rippleAndTransientQualified": false
+    },
+    {
+      "enduranceHours": 8000,
+      "resistorEnduranceTemperatureC": 125,
+      "resistorTemperatureOffsetK": 100,
+      "resistanceLowOhm": 33198.55615,
+      "resistanceHighOhm": 33292.04385,
+      "sourceLowV": 3.2843241384115,
+      "sourceHighV": 3.3648293492884997,
+      "loadedCarrierLowV": 3.2351641384114997,
+      "noLoadCarrierHighV": 3.3648293492884997,
+      "remainingLowMarginMv": 17.66413841149994,
+      "remainingHighMarginMv": 17.67065071150009,
+      "allocatedLossV": 0.04916,
+      "dcCornerPass": true,
+      "rippleAndTransientQualified": false
+    }
+  ],
+  "thermal": {
+    "inputHighV": 5.1,
+    "outputCurrentA": 0.2171229442151385,
+    "groundCurrentEngineeringAllowanceA": 0.05,
+    "groundCurrentAllowanceIsNotGuaranteedAtThisLoad": true,
+    "dissipationEngineeringW": 0.6492248888084533,
+    "referenceVendorBoardThetaCPerW": [
+      34,
+      37
+    ],
+    "junctionAtHypothetical85CAmbientForReferenceThetaC": [
+      107.07364621948742,
+      109.02132088591277
+    ],
+    "requiredEffectiveThetaFor125CAt85CAmbientBeforeMarginCPerW": 61.611932459048965,
+    "actualMountedThetaKnown": false
+  },
+  "resistorSources": [
+    {
+      "description": "TNPU0603 16K5 0.02% T-20 ET1 e3",
+      "ohm": 16500,
+      "tolerance": 0.0002,
+      "tcrPerK": 2e-06
+    },
+    {
+      "description": "TNPU0603 16K7 0.02% T-20 ET1 e3",
+      "ohm": 16700,
+      "tolerance": 0.0002,
+      "tcrPerK": 2e-06
+    },
+    {
+      "mpn": "TNPW040245R3BEED",
+      "ohm": 45.3,
+      "tolerance": 0.001,
+      "tcrPerK": 2.5e-05
+    }
+  ],
+  "procurementAvailabilityVerified": false,
+  "manufacturerResistorOrderDescriptionAllowed": true,
+  "reverseProtection": "LT3041 functionaldescription explicitly protectsOUTaboveIN forINopen/ground/intermediate; fulltemp/SETloadedreverseleakage maximum NOT established by25C SETopen row.",
+  "stabilityRequirements": {
+    "inputEffectiveCapacitanceMicroF": 10,
+    "outputEffectiveCapacitanceMicroF": 20,
+    "outputEsrMaxOhm": 0.02,
+    "outputEslMaxHenry": 2e-09,
+    "setCapacitanceMaxMicroF": 22,
+    "hotBiasAgingCeffQualified": false
+  },
+  "sourceUrls": [
+    "https://www.analog.com/media/en/technical-documentation/data-sheets/lt3041.pdf",
+    "https://www.vishay.com/docs/28779/tnpu_e3.pdf",
+    "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
+  ]
+}
