@@ -1,0 +1,27 @@
+{
+  "results": [
+    {
+      "name": "wrong bottom pin mirroring rejected",
+      "exitCode": 1,
+      "expectedExitCode": 1,
+      "checkerSha256": "0f8d146028306305018fc1d013ae078831e6f14e2a2bbc6a4cabc9a58533a691",
+      "stdout": "{\"passed\": false, \"checks\": 193, \"errorCount\": 12}"
+    },
+    {
+      "name": "actual solid EP negative export",
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "checkerSha256": "9324f97655203c9edd25c02b2509468b21d8e7d2486d7701a4894f33f5295808",
+      "stdout": "[\"F_Cu.gbr\",\"F_SilkScreen.gbr\",\"F_Mask.gbr\",\"F_Paste.gbr\",\"B_Cu.gbr\",\"B_SilkScreen.gbr\",\"B_Mask.gbr\",\"B_Paste.gbr\",\"Edge_Cuts.gbr\"]"
+    },
+    {
+      "name": "solid EP artwork rejected",
+      "exitCode": 1,
+      "expectedExitCode": 1,
+      "checkerSha256": "b18d053df2175733b9518b3ace929bd658e735c9d9bb0febdbec0457f77fd5f2",
+      "stdout": "{\"passed\": false, \"errorCount\": 3, \"examples\": [\"F_Paste.gbr object count\", \"F EP/lead/paste aperture pattern\", \"F EP window registration\"]}"
+    }
+  ],
+  "passed": true,
+  "manufacturingApproval": false
+}
