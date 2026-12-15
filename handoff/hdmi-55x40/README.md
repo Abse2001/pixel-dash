@@ -4,7 +4,7 @@ Start with the [main handoff](../../HANDOFF-HDMI-55x40.md). This folder captures
 
 ## Latest local engineering layout
 
-**Recovery status:** the exact engineering delta linked below is absent from this GitHub checkpoint. The command cannot currently replay the latest layout. See the [fresh-cloud recovery evidence and missing-asset runbook](cloud-recovery/README.md). The 118-site snapshot must not inherit latest-layout results.
+**Recovery status:** exact delta and native layout recovered and hash-verified from final-transfer commit `9a0770dafd6e6566cef6ca981601199b2ca7990f`. The replay below now works. See [exact restoration and fresh checks](exact-recovery/README.md). Manufacturing hold remains; current checks and physical qualification must retain their stated scope.
 
 The combined 55 × 40 mm artwork passes the native and writer-rounded clearance checks, retains all 206 functional connections and passes the independent Gerber audit at both fitted voltages. Physical pixel-clock and full-path TMDS qualification remain open. The [engineering delta](layout-zero-clearance.engineering-delta.json.gz) recreates the exact candidate from the archived 118-site layout without running the router.
 

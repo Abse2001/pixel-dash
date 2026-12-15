@@ -1,3 +1,5 @@
+**Status amendment:** exact layout transfer and hash-checked replay completed from commit `9a0770d`; do not request that transfer again. See [current exact recovery](../exact-recovery/README.md). The102-check BSP build and compressed engineering image are preserved. Physical/vendor and missing calibrated TEM/deck inputs remain open. The original transfer steps below are historical.
+
 # Remaining evidence and exact resume order
 
 **Decision: manufacturing HOLD.** The fresh BSP completed its build and 102 software artifact checks, but this is not a physical boot or board qualification. No exact latest layout or new reconstruction was produced in this environment. The original bundle is visible through the original task's file viewer; its final transfer is pending approval/export. No approval button was clicked here.

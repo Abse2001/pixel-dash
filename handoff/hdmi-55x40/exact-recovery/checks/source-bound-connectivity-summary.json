@@ -1,0 +1,3211 @@
+{
+  "kind": "exact rendered copper connectivity",
+  "circuitSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "inputsSha256": {
+    "plan": "5f58d504e6ff0f0edff773d1f81487d8a3fec10a0c3733053cbba008a2cd4973",
+    "routes": "dbe09e31362e6e331e35af72d26c3cc95c31c0d8b437273761848e27da3da248",
+    "pours": "7fd17688cc5536569b9fb9bedc571fb2b0e2c21e36e12bbd068c92fede84a4fb"
+  },
+  "netCount": 206,
+  "disconnectedNets": {},
+  "shorts": [],
+  "components": [
+    {
+      "net": "CAMERA_GPIO",
+      "groups": [
+        {
+          "pads": [
+            "U1.H18",
+            "U_CARRIER_LEVEL.pin4"
+          ],
+          "viaCount": 5
+        }
+      ]
+    },
+    {
+      "net": "CAMERA_GPIO_OUT",
+      "groups": [
+        {
+          "pads": [
+            "J1.pin97",
+            "U_CARRIER_LEVEL.pin11"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "CAP_VBB_MPU",
+      "groups": [
+        {
+          "pads": [
+            "U1.C10",
+            "C_VBB_MPU.pin1"
+          ],
+          "viaCount": 1
+        }
+      ]
+    },
+    {
+      "net": "CAP_VDD_RTC",
+      "groups": [
+        {
+          "pads": [
+            "U1.D6",
+            "C_CAP_RTC.pin1"
+          ],
+          "viaCount": 1
+        }
+      ]
+    },
+    {
+      "net": "CAP_VDD_SRAM_CORE",
+      "groups": [
+        {
+          "pads": [
+            "U1.D9",
+            "C_SRAM_CORE.pin1"
+          ],
+          "viaCount": 1
+        }
+      ]
+    },
+    {
+      "net": "CAP_VDD_SRAM_MPU",
+      "groups": [
+        {
+          "pads": [
+            "U1.D11",
+            "C_SRAM_MPU.pin1"
+          ],
+          "viaCount": 1
+        }
+      ]
+    },
+    {
+      "net": "CM4_1V8",
+      "groups": [
+        {
+          "pads": [
+            "J1.pin88",
+            "J1.pin90",
+            "L_CM4_1V8.pin2",
+            "C_CM4_1V8_OUT.pin1",
+            "R_CM4_1V8_FB1.pin1",
+            "U_CM4_PG1.pin5",
+            "R_CARRIER_DUMP.pin1"
+          ],
+          "viaCount": 8
+        }
+      ]
+    },
+    {
+      "net": "CM4_3V3",
+      "groups": [
+        {
+          "pads": [
+            "J1.pin84",
+            "J1.pin86",
+            "L_CM4_3V3.pin2",
+            "C_CM4_3V3_OUT.pin1",
+            "R_CM4_3V3_FB1.pin1",
+            "R_CM4_EN1V8.pin1",
+            "C_CARRIER_HOLD.pin1",
+            "U_EXTRST.pin6",
+            "C_EXTRST.pin1",
+            "R_EXTRST_OUT.pin2",
+            "U_CARRIER_LEVEL.pin14",
+            "U_CARRIER_I2C.pin8",
+            "C_TX_B.pin1",
+            "C_I2C_B.pin1",
+            "R_SDA0_OUT.pin2",
+            "R_SCL0_OUT.pin2",
+            "R_SD_PWR_OUT.pin2",
+            "U_CM4_PG3.pin5",
+            "R_WARM_MR.pin2",
+            "U_CARRIER_DISCHARGE.pin5",
+            "C_CARRIER_DISCHARGE.pin1"
+          ],
+          "viaCount": 20
+        }
+      ]
+    },
+    {
+      "net": "CM4_DUMP_DRAIN",
+      "groups": [
+        {
+          "pads": [
+            "Q_CARRIER_DISCHARGE.pin3",
+            "R_CARRIER_DUMP.pin2"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "CM4_DUMP_GATE",
+      "groups": [
+        {
+          "pads": [
+            "Q_CARRIER_DISCHARGE.pin1",
+            "U_CARRIER_DISCHARGE.pin4",
+            "R_DUMP_GATE.pin1"
+          ],
+          "viaCount": 3
+        }
+      ]
+    },
+    {
+      "net": "CM4_EN1V8",
+      "groups": [
+        {
+          "pads": [
+            "U_CM4_1V8.pin1",
+            "R_CM4_EN1V8.pin2",
+            "C_CM4_EN1V8.pin1",
+            "U_CM4_PG3.pin1",
+            "U_CARRIER_DISCHARGE.pin2"
+          ],
+          "viaCount": 3
+        }
+      ]
+    },
+    {
+      "net": "CM4_FB1",
+      "groups": [
+        {
+          "pads": [
+            "U_CM4_1V8.pin5",
+            "R_CM4_1V8_FB1.pin2",
+            "R_CM4_1V8_FB2.pin1"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "CM4_FB3",
+      "groups": [
+        {
+          "pads": [
+            "U_CM4_3V3.pin5",
+            "R_CM4_3V3_FB1.pin2",
+            "R_CM4_3V3_FB2.pin1"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "CM4_SW1",
+      "groups": [
+        {
+          "pads": [
+            "U_CM4_1V8.pin3",
+            "L_CM4_1V8.pin1"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "CM4_SW3",
+      "groups": [
+        {
+          "pads": [
+            "U_CM4_3V3.pin3",
+            "L_CM4_3V3.pin1"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "CPU_PORZ",
+      "groups": [
+        {
+          "pads": [
+            "U1.B15",
+            "U_CPU_COLD.pin4",
+            "R_CPU_PORZ.pin1"
+          ],
+          "viaCount": 4
+        }
+      ]
+    },
+    {
+      "net": "DDR_A0",
+      "groups": [
+        {
+          "pads": [
+            "U1.F3",
+            "U_DDR.N3"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_A1",
+      "groups": [
+        {
+          "pads": [
+            "U1.H1",
+            "U_DDR.P7"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_A10",
+      "groups": [
+        {
+          "pads": [
+            "U1.F4",
+            "U_DDR.L7"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_A11",
+      "groups": [
+        {
+          "pads": [
+            "U1.F2",
+            "U_DDR.R7"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_A12",
+      "groups": [
+        {
+          "pads": [
+            "U1.E3",
+            "U_DDR.N7"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_A13",
+      "groups": [
+        {
+          "pads": [
+            "U1.H3",
+            "U_DDR.T3"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_A14",
+      "groups": [
+        {
+          "pads": [
+            "U1.H4",
+            "U_DDR.T7"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "DDR_A15",
+      "groups": [
+        {
+          "pads": [
+            "U1.D3",
+            "U_DDR.M7"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_A2",
+      "groups": [
+        {
+          "pads": [
+            "U1.E4",
+            "U_DDR.P3"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_A3",
+      "groups": [
+        {
+          "pads": [
+            "U1.C3",
+            "U_DDR.N2"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_A4",
+      "groups": [
+        {
+          "pads": [
+            "U1.C2",
+            "U_DDR.P8"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_A5",
+      "groups": [
+        {
+          "pads": [
+            "U1.B1",
+            "U_DDR.P2"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_A6",
+      "groups": [
+        {
+          "pads": [
+            "U1.D5",
+            "U_DDR.R8"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_A7",
+      "groups": [
+        {
+          "pads": [
+            "U1.E2",
+            "U_DDR.R2"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_A8",
+      "groups": [
+        {
+          "pads": [
+            "U1.D4",
+            "U_DDR.T8"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_A9",
+      "groups": [
+        {
+          "pads": [
+            "U1.C1",
+            "U_DDR.R3"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_BA0",
+      "groups": [
+        {
+          "pads": [
+            "U1.C4",
+            "U_DDR.M2"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_BA1",
+      "groups": [
+        {
+          "pads": [
+            "U1.E1",
+            "U_DDR.N8"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_BA2",
+      "groups": [
+        {
+          "pads": [
+            "U1.B3",
+            "U_DDR.M3"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_CASn",
+      "groups": [
+        {
+          "pads": [
+            "U1.F1",
+            "U_DDR.K3"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_CK",
+      "groups": [
+        {
+          "pads": [
+            "U1.D2",
+            "U_DDR.J7"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "DDR_CKE",
+      "groups": [
+        {
+          "pads": [
+            "U1.G3",
+            "U_DDR.K9"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_CKn",
+      "groups": [
+        {
+          "pads": [
+            "U1.D1",
+            "U_DDR.K7"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "DDR_CSn0",
+      "groups": [
+        {
+          "pads": [
+            "U1.H2",
+            "U_DDR.L2"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_D0",
+      "groups": [
+        {
+          "pads": [
+            "U1.M3",
+            "U_DDR.E3"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_D1",
+      "groups": [
+        {
+          "pads": [
+            "U1.M4",
+            "U_DDR.F7"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_D10",
+      "groups": [
+        {
+          "pads": [
+            "U1.K2",
+            "U_DDR.C8"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_D11",
+      "groups": [
+        {
+          "pads": [
+            "U1.K3",
+            "U_DDR.C2"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_D12",
+      "groups": [
+        {
+          "pads": [
+            "U1.K4",
+            "U_DDR.A7"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_D13",
+      "groups": [
+        {
+          "pads": [
+            "U1.L3",
+            "U_DDR.A2"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_D14",
+      "groups": [
+        {
+          "pads": [
+            "U1.L4",
+            "U_DDR.B8"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "DDR_D15",
+      "groups": [
+        {
+          "pads": [
+            "U1.M1",
+            "U_DDR.A3"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_D2",
+      "groups": [
+        {
+          "pads": [
+            "U1.N1",
+            "U_DDR.F2"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_D3",
+      "groups": [
+        {
+          "pads": [
+            "U1.N2",
+            "U_DDR.H7"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_D4",
+      "groups": [
+        {
+          "pads": [
+            "U1.N3",
+            "U_DDR.H3"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_D5",
+      "groups": [
+        {
+          "pads": [
+            "U1.N4",
+            "U_DDR.H8"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_D6",
+      "groups": [
+        {
+          "pads": [
+            "U1.P3",
+            "U_DDR.G2"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_D7",
+      "groups": [
+        {
+          "pads": [
+            "U1.P4",
+            "U_DDR.F8"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_D8",
+      "groups": [
+        {
+          "pads": [
+            "U1.J1",
+            "U_DDR.D7"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_D9",
+      "groups": [
+        {
+          "pads": [
+            "U1.K1",
+            "U_DDR.C3"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_DQM0",
+      "groups": [
+        {
+          "pads": [
+            "U1.M2",
+            "U_DDR.E7"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_DQM1",
+      "groups": [
+        {
+          "pads": [
+            "U1.J2",
+            "U_DDR.D3"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_DQS0",
+      "groups": [
+        {
+          "pads": [
+            "U1.P1",
+            "U_DDR.F3"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_DQS1",
+      "groups": [
+        {
+          "pads": [
+            "U1.L1",
+            "U_DDR.C7"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "DDR_DQSn0",
+      "groups": [
+        {
+          "pads": [
+            "U1.P2",
+            "U_DDR.G3"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_DQSn1",
+      "groups": [
+        {
+          "pads": [
+            "U1.L2",
+            "U_DDR.B7"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "DDR_ODT",
+      "groups": [
+        {
+          "pads": [
+            "U1.G1",
+            "U_DDR.K1"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_RASn",
+      "groups": [
+        {
+          "pads": [
+            "U1.G4",
+            "U_DDR.J3"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_RESETn",
+      "groups": [
+        {
+          "pads": [
+            "U1.G2",
+            "U_DDR.T2"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_VREF",
+      "groups": [
+        {
+          "pads": [
+            "U1.J4",
+            "U_DDR.H1",
+            "U_DDR.M8",
+            "C_VREF_CPU.pin1",
+            "C_VREF_DQ.pin1",
+            "C_VREF_CA.pin1",
+            "R_VREF_TOP.pin2",
+            "R_VREF_BOT.pin1",
+            "C_VREF_DIV.pin1"
+          ],
+          "viaCount": 7
+        }
+      ]
+    },
+    {
+      "net": "DDR_VTP",
+      "groups": [
+        {
+          "pads": [
+            "U1.J3",
+            "R_VTP.pin1"
+          ],
+          "viaCount": 1
+        }
+      ]
+    },
+    {
+      "net": "DDR_WEn",
+      "groups": [
+        {
+          "pads": [
+            "U1.B2",
+            "U_DDR.L3"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "DDR_ZQ",
+      "groups": [
+        {
+          "pads": [
+            "U_DDR.L8",
+            "R_ZQ.pin1"
+          ],
+          "viaCount": 1
+        }
+      ]
+    },
+    {
+      "net": "EXTRST_CT",
+      "groups": [
+        {
+          "pads": [
+            "U_EXTRST.pin4",
+            "C_EXTRST_CT.pin1"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "EXT_WAKEUP",
+      "groups": [
+        {
+          "pads": [
+            "U1.C5",
+            "U_PMIC.pin13",
+            "R_PU_WAKE.pin1"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "GLOBAL_EN",
+      "groups": [
+        {
+          "pads": [
+            "J1.pin99",
+            "U_LS.pin3",
+            "R_GLOBAL_EN.pin1"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "groups": [
+        {
+          "pads": [
+            "U1.A1",
+            "U1.V1",
+            "U1.B4",
+            "U1.A5",
+            "U1.H6",
+            "U1.J6",
+            "U1.M6",
+            "U1.H7",
+            "U1.J7",
+            "U1.K7",
+            "U1.M7",
+            "U1.N7",
+            "U1.E8",
+            "U1.F8",
+            "U1.G8",
+            "U1.H8",
+            "U1.J8",
+            "U1.M8",
+            "U1.A9",
+            "U1.G9",
+            "U1.H9",
+            "U1.J9",
+            "U1.K9",
+            "U1.M9",
+            "U1.H10",
+            "U1.J10",
+            "U1.K10",
+            "U1.L10",
+            "U1.M10",
+            "U1.N10",
+            "U1.G11",
+            "U1.J11",
+            "U1.K11",
+            "U1.L11",
+            "U1.N11",
+            "U1.V11",
+            "U1.G12",
+            "U1.H12",
+            "U1.L12",
+            "U1.M12",
+            "U1.L13",
+            "U1.M14",
+            "U1.N14",
+            "U1.A18",
+            "U1.V18",
+            "U_DDR.B1",
+            "U_DDR.D1",
+            "U_DDR.E1",
+            "U_DDR.G1",
+            "U_DDR.M1",
+            "U_DDR.P1",
+            "U_DDR.T1",
+            "U_DDR.E2",
+            "U_DDR.J2",
+            "U_DDR.B3",
+            "U_DDR.D8",
+            "U_DDR.E8",
+            "U_DDR.G8",
+            "U_DDR.J8",
+            "U_DDR.A9",
+            "U_DDR.B9",
+            "U_DDR.F9",
+            "U_DDR.G9",
+            "U_DDR.M9",
+            "U_DDR.P9",
+            "U_DDR.T9",
+            "J1.pin1",
+            "J1.pin2",
+            "J1.pin7",
+            "J1.pin8",
+            "J1.pin13",
+            "J1.pin14",
+            "J1.pin22",
+            "J1.pin23",
+            "J1.pin32",
+            "J1.pin33",
+            "J1.pin42",
+            "J1.pin43",
+            "J1.pin52",
+            "J1.pin53",
+            "J1.pin59",
+            "J1.pin60",
+            "J1.pin65",
+            "J1.pin66",
+            "J1.pin71",
+            "J1.pin74",
+            "J1.pin98",
+            "J2.pin7",
+            "J2.pin8",
+            "J2.pin13",
+            "J2.pin14",
+            "J2.pin19",
+            "J2.pin20",
+            "J2.pin25",
+            "J2.pin26",
+            "J2.pin31",
+            "J2.pin32",
+            "J2.pin37",
+            "J2.pin38",
+            "J2.pin44",
+            "J2.pin50",
+            "J2.pin55",
+            "J2.pin56",
+            "J2.pin61",
+            "J2.pin62",
+            "J2.pin67",
+            "J2.pin68",
+            "J2.pin73",
+            "J2.pin74",
+            "J2.pin79",
+            "J2.pin80",
+            "J2.pin85",
+            "J2.pin86",
+            "J2.pin91",
+            "J2.pin92",
+            "J2.pin97",
+            "J2.pin98",
+            "Y_OSC0.pin2",
+            "Y_OSC0.pin4",
+            "C_OSC0_IN.pin1",
+            "C_OSC0_OUT.pin1",
+            "U_PMIC.pin30",
+            "U_PMIC.pin41",
+            "U_PMIC.pin49",
+            "C_PMIC_IN1.pin2",
+            "C_PMIC_IN2.pin2",
+            "C_PMIC_OUT1.pin2",
+            "C_PMIC_OUT2.pin2",
+            "C_PMIC_IN3.pin2",
+            "C_PMIC_OUT3.pin2",
+            "C_PMIC_AC1.pin2",
+            "C_PMIC_SYS1.pin2",
+            "C_PMIC_SYS2.pin2",
+            "C_PMIC_LDO1.pin2",
+            "C_PMIC_LDOIN.pin2",
+            "U_LS.pin2",
+            "C_PMIC_AC2.pin2",
+            "C_LS_IN.pin2",
+            "C_LS_CT.pin2",
+            "C_PMIC_LS1.pin2",
+            "C_PMIC_LS2.pin2",
+            "C_PMIC_BYP.pin2",
+            "C_PMIC_INT.pin2",
+            "C_PMIC_LDO2.pin2",
+            "U_RUNPG.pin3",
+            "C_RUNPG.pin2",
+            "U_CM4_3V3.pin2",
+            "C_CM4_3V3_OUT.pin2",
+            "C_CM4_3V3_IN.pin2",
+            "R_CM4_3V3_FB2.pin2",
+            "U_CM4_1V8.pin2",
+            "C_CM4_EN1V8.pin2",
+            "C_CM4_1V8_IN.pin2",
+            "C_CM4_1V8_OUT.pin2",
+            "R_CM4_1V8_FB2.pin2",
+            "C_SRAM_CORE.pin2",
+            "C_CAP_RTC.pin2",
+            "C_VBB_MPU.pin2",
+            "C_SRAM_MPU.pin2",
+            "R_ZQ.pin2",
+            "R_VTP.pin2",
+            "C_VDDS_RTC.pin2",
+            "C_VREF_CPU.pin2",
+            "C_VREF_DQ.pin2",
+            "C_VREF_CA.pin2",
+            "C_N15.pin2",
+            "C_P7.pin2",
+            "C_P10.pin2",
+            "C_P11.pin2",
+            "C_L14.pin2",
+            "C_F7.pin2",
+            "C_F9.pin2",
+            "C_F11.pin2",
+            "C_F12.pin2",
+            "C_N6.pin2",
+            "C_N8.pin2",
+            "C_N9.pin2",
+            "C_N12.pin2",
+            "C_G6.pin2",
+            "C_K6.pin2",
+            "C_H13.pin2",
+            "C_K13.pin2",
+            "C_G7.pin2",
+            "C_L7.pin2",
+            "C_G10.pin2",
+            "C_J12.pin2",
+            "C_B9.pin2",
+            "C_R10.pin2",
+            "C_R11.pin2",
+            "C_H15.pin2",
+            "C_N16.pin2",
+            "C_HS_RAM_K8.pin2",
+            "C_HS_RAM_H2.pin2",
+            "C_HS_RAM_R1.pin2",
+            "C_HS_RAM_R9.pin2",
+            "C_HS_RAM_G7.pin2",
+            "C_HS_RAM_N1.pin2",
+            "C_HS_RAM_D2.pin2",
+            "C_HS_RAM_N9.pin2",
+            "C_HS_RAM_D9.pin2",
+            "C_HS_RAM_A8.pin2",
+            "C_HS_RAM_F1.pin2",
+            "C_HS_RAM_H9.pin2",
+            "C_HS_CPU_U1.pin1",
+            "C_HS_CPU_U2.pin1",
+            "C_HS_CPU_U3.pin1",
+            "C_HS_CPU_X4.pin2",
+            "C_BULK_DDR_CPU1.pin2",
+            "C_BULK_DDR_CPU2.pin2",
+            "C_BULK_DDR_RAM1.pin2",
+            "C_BULK_DDR_RAM2.pin2",
+            "C_BULK_CORE1.pin2",
+            "C_BULK_CORE2.pin2",
+            "C_BULK_MPU.pin2",
+            "C_BULK_3V3.pin2",
+            "C_BULK_1V8.pin2",
+            "R_VREF_BOT.pin2",
+            "C_VREF_DIV.pin2",
+            "C_HS_CPU_U4.pin1",
+            "C_HS_CPU_U5.pin1",
+            "C_HS_CPU_U6.pin1",
+            "C_HS_CPU_U7.pin1",
+            "C_HS_CPU_U8.pin1",
+            "C_HS_CPU_T10.pin2",
+            "C_HS_CPU_T11.pin2",
+            "C_HS_CPU_T12.pin2",
+            "C_HS_CPU_T13.pin2",
+            "C_HS_CPU_T14.pin2",
+            "C_HS_CPU_T15.pin2",
+            "C_HS_CPU_T16.pin2",
+            "C_HS_CPU_T17.pin2",
+            "C_HS_CPU_T18.pin2",
+            "C_HS_CPU_T19.pin2",
+            "C_HS_CPU_T20.pin2",
+            "C_BULK_1V8_2.pin2",
+            "C_X_MPU_1.pin2",
+            "C_X_MPU_2.pin2",
+            "C_X_1V8_1.pin2",
+            "C_X_1V8_2.pin2",
+            "C_X_1V8_3.pin2",
+            "C_X_3V3_1.pin2",
+            "C_X_3V3_2.pin2",
+            "C_X_3V3_3.pin2",
+            "C_RETURN_DDR_1.pin2",
+            "C_RETURN_DDR_2.pin2",
+            "C_RETURN_DDR_3.pin2",
+            "R_SYSBOOT3.pin2",
+            "R_SYSBOOT5.pin2",
+            "R_SYSBOOT6.pin2",
+            "R_SYSBOOT7.pin2",
+            "R_SYSBOOT8.pin2",
+            "R_SYSBOOT9.pin2",
+            "R_SYSBOOT10.pin2",
+            "R_SYSBOOT11.pin2",
+            "R_SYSBOOT12.pin2",
+            "R_SYSBOOT13.pin2",
+            "R_SYSBOOT15.pin2",
+            "C_CARRIER_HOLD.pin2",
+            "Q_CARRIER_DISCHARGE.pin2",
+            "U_EXTRST.pin2",
+            "C_EXTRST_CT.pin2",
+            "C_EXTRST.pin2",
+            "U_CARRIER_LEVEL.pin7",
+            "U_CARRIER_I2C.pin4",
+            "C_TX_A.pin2",
+            "C_TX_B.pin2",
+            "C_I2C_A.pin2",
+            "C_I2C_B.pin2",
+            "U_CM4_PG3.pin2",
+            "C_CM4_PG3.pin2",
+            "U_CM4_PG1.pin2",
+            "C_CM4_PG1.pin2",
+            "U_GPIO_1V8.pin3",
+            "U_GPIO_1V8.pin7",
+            "C_GPIO_LDO_IN.pin2",
+            "C_GPIO_LDO_OUT.pin2",
+            "C_BANK2_BULK.pin2",
+            "U_CPU_COLD.pin3",
+            "C_CPU_COLD.pin2",
+            "U_CPU_WARM.pin3",
+            "C_CPU_WARM.pin2",
+            "U_CARRIER_DISCHARGE.pin3",
+            "C_CARRIER_DISCHARGE.pin2",
+            "R_DUMP_GATE.pin2",
+            "U_HDMI.pin2",
+            "U_HDMI.pin3",
+            "U_HDMI.pin4",
+            "U_HDMI.pin5",
+            "U_HDMI.pin6",
+            "U_HDMI.pin7",
+            "U_HDMI.pin65",
+            "U_HDMI.pin43",
+            "U_HDMI.pin42",
+            "U_HDMI.pin41",
+            "U_HDMI.pin32",
+            "U_HDMI.pin61",
+            "U_HDMI.pin60",
+            "U_HDMI.pin59",
+            "U_HDMI.pin52",
+            "U_HDMI.pin50",
+            "U_HDMI_1V2.pin2",
+            "C_HDMI_1V2_IN.pin2",
+            "C_HDMI_1V2_OUT.pin2",
+            "C_HDMI_P1.pin2",
+            "C_HDMI_P8.pin2",
+            "C_HDMI_P13.pin2",
+            "C_HDMI_P18.pin2",
+            "C_HDMI_P19.pin2",
+            "C_HDMI_P23.pin2",
+            "C_HDMI_P28.pin2",
+            "C_HDMI_P34.pin2",
+            "C_HDMI_P35.pin2",
+            "R_HDMI_REXT.pin2",
+            "D_HDMI_SCL.pin2",
+            "D_HDMI_SDA.pin2",
+            "D_HDMI_HPD.pin2",
+            "D_HDMI_CEC.pin2",
+            "R_HDMI_HPD_PD.pin2",
+            "R_HDMI_RST_PD.pin2",
+            "C_HDMI_AVDD12_28.pin2",
+            "C_HDMI_AVDD12_23.pin2",
+            "C_HDMI_AVDD33.pin2",
+            "U_HDMI_3V3.pin3",
+            "U_HDMI_3V3.pin7",
+            "C_HDMI_3V3_OUT.pin2",
+            "C_HDMI_3V3_IN.pin2",
+            "C_LCD_RC6.pin2",
+            "C_LCD_RC9.pin2",
+            "C_LCD_RC15.pin2",
+            "C_LCD_RC2.pin2",
+            "C_LCD_RC11.pin2",
+            "C_LCD_HSYNC_RC.pin2",
+            "C_LCD_VSYNC_DAMP.pin2",
+            "C_SYSBOOT1_DAMP.pin2",
+            "C_SYSBOOT0_DAMP.pin2",
+            "C_SYSBOOT4_DAMP.pin2",
+            "C_SYSBOOT13_DAMP.pin2",
+            "R_LCD_DE_DAMP.pin2",
+            "C_SYSBOOT3_DAMP.pin2",
+            "C_SYSBOOT5_DAMP.pin2",
+            "C_SYSBOOT14_DAMP.pin2",
+            "C_SYSBOOT7_DAMP.pin2"
+          ],
+          "viaCount": 300
+        }
+      ]
+    },
+    {
+      "net": "GPIO10",
+      "groups": [
+        {
+          "pads": [
+            "U1.B16",
+            "J1.pin44"
+          ],
+          "viaCount": 1
+        }
+      ]
+    },
+    {
+      "net": "GPIO11",
+      "groups": [
+        {
+          "pads": [
+            "U1.A17",
+            "J1.pin38"
+          ],
+          "viaCount": 3
+        }
+      ]
+    },
+    {
+      "net": "GPIO12",
+      "groups": [
+        {
+          "pads": [
+            "U1.U14",
+            "J1.pin31"
+          ],
+          "viaCount": 3
+        }
+      ]
+    },
+    {
+      "net": "GPIO13",
+      "groups": [
+        {
+          "pads": [
+            "U1.T14",
+            "J1.pin28"
+          ],
+          "viaCount": 1
+        }
+      ]
+    },
+    {
+      "net": "GPIO14",
+      "groups": [
+        {
+          "pads": [
+            "U1.E16",
+            "J1.pin55"
+          ],
+          "viaCount": 3
+        }
+      ]
+    },
+    {
+      "net": "GPIO15",
+      "groups": [
+        {
+          "pads": [
+            "U1.E15",
+            "J1.pin51"
+          ],
+          "viaCount": 3
+        }
+      ]
+    },
+    {
+      "net": "GPIO16",
+      "groups": [
+        {
+          "pads": [
+            "U1.L18",
+            "J1.pin29"
+          ],
+          "viaCount": 7
+        }
+      ]
+    },
+    {
+      "net": "GPIO17",
+      "groups": [
+        {
+          "pads": [
+            "U1.B12",
+            "J1.pin50"
+          ],
+          "viaCount": 1
+        }
+      ]
+    },
+    {
+      "net": "GPIO18",
+      "groups": [
+        {
+          "pads": [
+            "U1.A13",
+            "J1.pin49"
+          ],
+          "viaCount": 1
+        }
+      ]
+    },
+    {
+      "net": "GPIO19",
+      "groups": [
+        {
+          "pads": [
+            "U1.B13",
+            "J1.pin26"
+          ],
+          "viaCount": 1
+        }
+      ]
+    },
+    {
+      "net": "GPIO2",
+      "groups": [
+        {
+          "pads": [
+            "U1.E18",
+            "J1.pin58",
+            "R_PU_GPIO2.pin1"
+          ],
+          "viaCount": 7
+        }
+      ]
+    },
+    {
+      "net": "GPIO20",
+      "groups": [
+        {
+          "pads": [
+            "U1.D13",
+            "J1.pin27"
+          ],
+          "viaCount": 5
+        }
+      ]
+    },
+    {
+      "net": "GPIO21",
+      "groups": [
+        {
+          "pads": [
+            "U1.D12",
+            "J1.pin25"
+          ],
+          "viaCount": 3
+        }
+      ]
+    },
+    {
+      "net": "GPIO22",
+      "groups": [
+        {
+          "pads": [
+            "U1.M17",
+            "J1.pin46"
+          ],
+          "viaCount": 3
+        }
+      ]
+    },
+    {
+      "net": "GPIO23",
+      "groups": [
+        {
+          "pads": [
+            "U1.A14",
+            "J1.pin47"
+          ],
+          "viaCount": 1
+        }
+      ]
+    },
+    {
+      "net": "GPIO24",
+      "groups": [
+        {
+          "pads": [
+            "U1.A15",
+            "J1.pin45"
+          ],
+          "viaCount": 3
+        }
+      ]
+    },
+    {
+      "net": "GPIO25",
+      "groups": [
+        {
+          "pads": [
+            "U1.C18",
+            "J1.pin41"
+          ],
+          "viaCount": 5
+        }
+      ]
+    },
+    {
+      "net": "GPIO26",
+      "groups": [
+        {
+          "pads": [
+            "U1.L17",
+            "J1.pin24"
+          ],
+          "viaCount": 3
+        }
+      ]
+    },
+    {
+      "net": "GPIO27",
+      "groups": [
+        {
+          "pads": [
+            "U1.M18",
+            "J1.pin48"
+          ],
+          "viaCount": 5
+        }
+      ]
+    },
+    {
+      "net": "GPIO3",
+      "groups": [
+        {
+          "pads": [
+            "U1.E17",
+            "J1.pin56",
+            "R_PU_GPIO3.pin1"
+          ],
+          "viaCount": 7
+        }
+      ]
+    },
+    {
+      "net": "GPIO4",
+      "groups": [
+        {
+          "pads": [
+            "U1.D14",
+            "J1.pin54"
+          ],
+          "viaCount": 3
+        }
+      ]
+    },
+    {
+      "net": "GPIO5",
+      "groups": [
+        {
+          "pads": [
+            "U1.K18",
+            "J1.pin34"
+          ],
+          "viaCount": 3
+        }
+      ]
+    },
+    {
+      "net": "GPIO6",
+      "groups": [
+        {
+          "pads": [
+            "U1.K17",
+            "J1.pin30"
+          ],
+          "viaCount": 3
+        }
+      ]
+    },
+    {
+      "net": "GPIO7",
+      "groups": [
+        {
+          "pads": [
+            "U1.C15",
+            "J1.pin37"
+          ],
+          "viaCount": 5
+        }
+      ]
+    },
+    {
+      "net": "GPIO8",
+      "groups": [
+        {
+          "pads": [
+            "U1.A16",
+            "J1.pin39"
+          ],
+          "viaCount": 3
+        }
+      ]
+    },
+    {
+      "net": "GPIO9",
+      "groups": [
+        {
+          "pads": [
+            "U1.B17",
+            "J1.pin40"
+          ],
+          "viaCount": 1
+        }
+      ]
+    },
+    {
+      "net": "GPIO_1V8",
+      "groups": [
+        {
+          "pads": [
+            "U_GPIO_1V8.pin1",
+            "C_GPIO_LDO_OUT.pin1",
+            "R_GPIO_1V8.pin1"
+          ],
+          "viaCount": 4
+        }
+      ]
+    },
+    {
+      "net": "GPIO_IO",
+      "groups": [
+        {
+          "pads": [
+            "U1.N5",
+            "U1.P5",
+            "U1.P6",
+            "U1.P7",
+            "U1.P8",
+            "U1.E10",
+            "U1.E11",
+            "U1.E12",
+            "U1.P12",
+            "U1.E13",
+            "U1.P13",
+            "U1.F14",
+            "U1.G14",
+            "U1.K14",
+            "U1.L14",
+            "U_CM4_3V3.pin1",
+            "R_PU_NMI.pin2",
+            "R_PU_ID_SD.pin2",
+            "R_PU_ID_SC.pin2",
+            "R_PU_GPIO2.pin2",
+            "R_PU_GPIO3.pin2",
+            "R_PU_SDA0.pin2",
+            "R_PU_SCL0.pin2",
+            "C_P7.pin1",
+            "C_L14.pin1",
+            "C_BULK_3V3.pin1",
+            "C_X_3V3_1.pin1",
+            "C_X_3V3_2.pin1",
+            "R_SYSBOOT0.pin2",
+            "R_SYSBOOT1.pin2",
+            "R_SYSBOOT2.pin2",
+            "R_SYSBOOT4.pin2",
+            "R_SYSBOOT14.pin2",
+            "R_PU_SD_PWR_ON.pin2",
+            "U_CARRIER_LEVEL.pin1",
+            "U_CARRIER_I2C.pin1",
+            "C_TX_A.pin1",
+            "C_I2C_A.pin1",
+            "R_GPIO_3V3.pin2",
+            "R_GPIO_1V8.pin2",
+            "U_CPU_COLD.pin5",
+            "C_CPU_COLD.pin1",
+            "R_CPU_PORZ.pin2",
+            "U_CPU_WARM.pin5",
+            "C_CPU_WARM.pin1",
+            "R_WARM_RAW.pin2",
+            "U_HDMI.pin1",
+            "U_HDMI.pin34",
+            "C_HDMI_P1.pin1",
+            "C_HDMI_P34.pin1",
+            "R_HDMI_I2C_SDA_PU.pin2",
+            "R_HDMI_I2C_SCL_PU.pin2",
+            "U_HDMI_3V3.pin4"
+          ],
+          "viaCount": 51
+        }
+      ]
+    },
+    {
+      "net": "HDMI0_CEC",
+      "groups": [
+        {
+          "pads": [
+            "J2.pin51",
+            "U_HDMI.pin17",
+            "D_HDMI_CEC.pin1",
+            "R_HDMI_CEC_PU.pin1"
+          ],
+          "viaCount": 6
+        }
+      ]
+    },
+    {
+      "net": "HDMI0_CLK_N",
+      "groups": [
+        {
+          "pads": [
+            "J2.pin90",
+            "U_HDMI.pin21"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "HDMI0_CLK_P",
+      "groups": [
+        {
+          "pads": [
+            "J2.pin88",
+            "U_HDMI.pin22"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "HDMI0_HOTPLUG",
+      "groups": [
+        {
+          "pads": [
+            "J2.pin53",
+            "U_HDMI.pin14",
+            "D_HDMI_HPD.pin1",
+            "R_HDMI_HPD_PD.pin1"
+          ],
+          "viaCount": 3
+        }
+      ]
+    },
+    {
+      "net": "HDMI0_SCL",
+      "groups": [
+        {
+          "pads": [
+            "J2.pin100",
+            "U_HDMI.pin16",
+            "D_HDMI_SCL.pin1",
+            "R_HDMI_SCL_PU.pin1"
+          ],
+          "viaCount": 1
+        }
+      ]
+    },
+    {
+      "net": "HDMI0_SDA",
+      "groups": [
+        {
+          "pads": [
+            "J2.pin99",
+            "U_HDMI.pin15",
+            "D_HDMI_SDA.pin1",
+            "R_HDMI_SDA_PU.pin1"
+          ],
+          "viaCount": 3
+        }
+      ]
+    },
+    {
+      "net": "HDMI0_TX0_N",
+      "groups": [
+        {
+          "pads": [
+            "J2.pin84",
+            "U_HDMI.pin24"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "HDMI0_TX0_P",
+      "groups": [
+        {
+          "pads": [
+            "J2.pin82",
+            "U_HDMI.pin25"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "HDMI0_TX1_N",
+      "groups": [
+        {
+          "pads": [
+            "J2.pin78",
+            "U_HDMI.pin26"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "HDMI0_TX1_P",
+      "groups": [
+        {
+          "pads": [
+            "J2.pin76",
+            "U_HDMI.pin27"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "HDMI0_TX2_N",
+      "groups": [
+        {
+          "pads": [
+            "J2.pin72",
+            "U_HDMI.pin29"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "HDMI0_TX2_P",
+      "groups": [
+        {
+          "pads": [
+            "J2.pin70",
+            "U_HDMI.pin30"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "HDMI_1V2",
+      "groups": [
+        {
+          "pads": [
+            "U_HDMI.pin8",
+            "U_HDMI.pin18",
+            "U_HDMI.pin35",
+            "U_HDMI_1V2.pin5",
+            "C_HDMI_1V2_OUT.pin1",
+            "C_HDMI_P8.pin1",
+            "C_HDMI_P18.pin1",
+            "C_HDMI_P23.pin1",
+            "C_HDMI_P28.pin1",
+            "C_HDMI_P35.pin1",
+            "FB_HDMI_AVDD12.pin1"
+          ],
+          "viaCount": 4
+        }
+      ]
+    },
+    {
+      "net": "HDMI_3V3",
+      "groups": [
+        {
+          "pads": [
+            "U_HDMI.pin13",
+            "U_HDMI_1V2.pin3",
+            "U_HDMI_1V2.pin1",
+            "C_HDMI_1V2_IN.pin1",
+            "C_HDMI_P13.pin1",
+            "C_HDMI_P19.pin1",
+            "FB_HDMI_AVDD33.pin1",
+            "U_HDMI_3V3.pin1",
+            "C_HDMI_3V3_OUT.pin1"
+          ],
+          "viaCount": 3
+        }
+      ]
+    },
+    {
+      "net": "HDMI_AVDD12",
+      "groups": [
+        {
+          "pads": [
+            "U_HDMI.pin28",
+            "U_HDMI.pin23",
+            "C_HDMI_AVDD12_28.pin1",
+            "C_HDMI_AVDD12_23.pin1",
+            "FB_HDMI_AVDD12.pin2"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "HDMI_AVDD33",
+      "groups": [
+        {
+          "pads": [
+            "U_HDMI.pin19",
+            "C_HDMI_AVDD33.pin1",
+            "FB_HDMI_AVDD33.pin2"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "HDMI_CEC_BIAS",
+      "groups": [
+        {
+          "pads": [
+            "R_HDMI_CEC_PU.pin2",
+            "D_HDMI_CEC_BIAS.pin1"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "HDMI_I2C_SCL",
+      "groups": [
+        {
+          "pads": [
+            "U1.V7",
+            "U_HDMI.pin12",
+            "R_HDMI_I2C_SCL_PU.pin1"
+          ],
+          "viaCount": 4
+        }
+      ]
+    },
+    {
+      "net": "HDMI_I2C_SDA",
+      "groups": [
+        {
+          "pads": [
+            "U1.V8",
+            "U_HDMI.pin11",
+            "R_HDMI_I2C_SDA_PU.pin1"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "HDMI_REXT",
+      "groups": [
+        {
+          "pads": [
+            "U_HDMI.pin20",
+            "R_HDMI_REXT.pin1"
+          ],
+          "viaCount": 1
+        }
+      ]
+    },
+    {
+      "net": "HDMI_RST_N",
+      "groups": [
+        {
+          "pads": [
+            "U1.V17",
+            "U_HDMI.pin33",
+            "R_HDMI_RST_PD.pin1"
+          ],
+          "viaCount": 1
+        }
+      ]
+    },
+    {
+      "net": "ID_SC",
+      "groups": [
+        {
+          "pads": [
+            "U1.C16",
+            "J1.pin35",
+            "U_PMIC.pin28",
+            "R_PU_ID_SC.pin1"
+          ],
+          "viaCount": 6
+        }
+      ]
+    },
+    {
+      "net": "ID_SD",
+      "groups": [
+        {
+          "pads": [
+            "U1.C17",
+            "J1.pin36",
+            "U_PMIC.pin27",
+            "R_PU_ID_SD.pin1"
+          ],
+          "viaCount": 5
+        }
+      ]
+    },
+    {
+      "net": "LCD_DE",
+      "groups": [
+        {
+          "pads": [
+            "U1.R6",
+            "U_HDMI.pin62",
+            "C_LCD_DE_DAMP.pin1"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "LCD_DE_DAMP_RC",
+      "groups": [
+        {
+          "pads": [
+            "C_LCD_DE_DAMP.pin2",
+            "R_LCD_DE_DAMP.pin1"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "LCD_HSYNC",
+      "groups": [
+        {
+          "pads": [
+            "U1.R5",
+            "U_HDMI.pin63",
+            "R_LCD_HSYNC_RC.pin1"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "LCD_HSYNC_RC",
+      "groups": [
+        {
+          "pads": [
+            "R_LCD_HSYNC_RC.pin2",
+            "C_LCD_HSYNC_RC.pin1"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "LCD_PCLK",
+      "groups": [
+        {
+          "pads": [
+            "U1.V5",
+            "R_LCD_PCLK_SRC.pin1"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "LCD_PCLK_HDMI",
+      "groups": [
+        {
+          "pads": [
+            "U_HDMI.pin51",
+            "R_LCD_PCLK_SRC.pin2"
+          ],
+          "viaCount": 1
+        }
+      ]
+    },
+    {
+      "net": "LCD_VSYNC",
+      "groups": [
+        {
+          "pads": [
+            "U1.U5",
+            "U_HDMI.pin64",
+            "C_LCD_VSYNC_DAMP.pin1"
+          ],
+          "viaCount": 4
+        }
+      ]
+    },
+    {
+      "net": "NEXTRST",
+      "groups": [
+        {
+          "pads": [
+            "U1.A10",
+            "U_CPU_WARM.pin2",
+            "R_WARM_RAW.pin1"
+          ],
+          "viaCount": 7
+        }
+      ]
+    },
+    {
+      "net": "NEXTRST_MR",
+      "groups": [
+        {
+          "pads": [
+            "U_EXTRST.pin3",
+            "U_CPU_WARM.pin4",
+            "R_WARM_MR.pin1"
+          ],
+          "viaCount": 3
+        }
+      ]
+    },
+    {
+      "net": "NEXTRST_OUT",
+      "groups": [
+        {
+          "pads": [
+            "J1.pin100",
+            "U_EXTRST.pin1",
+            "R_EXTRST_OUT.pin1"
+          ],
+          "viaCount": 6
+        }
+      ]
+    },
+    {
+      "net": "NMI_N",
+      "groups": [
+        {
+          "pads": [
+            "U1.B18",
+            "U_PMIC.pin45",
+            "R_PU_NMI.pin1"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "OSC0_IN",
+      "groups": [
+        {
+          "pads": [
+            "U1.V10",
+            "Y_OSC0.pin3",
+            "C_OSC0_IN.pin2"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "OSC0_OUT",
+      "groups": [
+        {
+          "pads": [
+            "U1.U11",
+            "Y_OSC0.pin1",
+            "C_OSC0_OUT.pin2"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "PI_LED_NPWR",
+      "groups": [
+        {
+          "pads": [
+            "U1.J17",
+            "U_CARRIER_LEVEL.pin3"
+          ],
+          "viaCount": 7
+        }
+      ]
+    },
+    {
+      "net": "PI_LED_NPWR_OUT",
+      "groups": [
+        {
+          "pads": [
+            "J1.pin95",
+            "U_CARRIER_LEVEL.pin12"
+          ],
+          "viaCount": 5
+        }
+      ]
+    },
+    {
+      "net": "PI_NLED_ACTIVITY",
+      "groups": [
+        {
+          "pads": [
+            "U1.H17",
+            "U_CARRIER_LEVEL.pin2"
+          ],
+          "viaCount": 3
+        }
+      ]
+    },
+    {
+      "net": "PI_NLED_ACTIVITY_OUT",
+      "groups": [
+        {
+          "pads": [
+            "J1.pin21",
+            "U_CARRIER_LEVEL.pin13"
+          ],
+          "viaCount": 5
+        }
+      ]
+    },
+    {
+      "net": "PMIC_AC",
+      "groups": [
+        {
+          "pads": [
+            "U_PMIC.pin10",
+            "U_PMIC.pin12",
+            "C_PMIC_AC1.pin1",
+            "U_LS.pin5",
+            "U_LS.pin6",
+            "C_PMIC_AC2.pin1"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "PMIC_BAT",
+      "groups": [
+        {
+          "pads": [
+            "U_PMIC.pin4",
+            "U_PMIC.pin5",
+            "U_PMIC.pin6"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "PMIC_BYPASS",
+      "groups": [
+        {
+          "pads": [
+            "U_PMIC.pin47",
+            "C_PMIC_BYP.pin1"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "PMIC_INTLDO",
+      "groups": [
+        {
+          "pads": [
+            "U_PMIC.pin48",
+            "C_PMIC_INT.pin1"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "PMIC_LDO2",
+      "groups": [
+        {
+          "pads": [
+            "U1.P10",
+            "U1.P11",
+            "U_PMIC.pin1",
+            "C_PMIC_LDO2.pin1",
+            "C_P10.pin1",
+            "C_P11.pin1",
+            "C_BANK2_BULK.pin1"
+          ],
+          "viaCount": 5
+        }
+      ]
+    },
+    {
+      "net": "PMIC_LSCT",
+      "groups": [
+        {
+          "pads": [
+            "U_LS.pin4",
+            "C_LS_CT.pin1"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "PMIC_PGOOD",
+      "groups": [
+        {
+          "pads": [
+            "U_PMIC.pin26",
+            "U_RUNPG.pin2"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "PMIC_POWER_EN",
+      "groups": [
+        {
+          "pads": [
+            "U1.C6",
+            "U_PMIC.pin9"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "PMIC_SW1",
+      "groups": [
+        {
+          "pads": [
+            "U_PMIC.pin20",
+            "L_PMIC1.pin1"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "PMIC_SW2",
+      "groups": [
+        {
+          "pads": [
+            "U_PMIC.pin23",
+            "L_PMIC2.pin1"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "PMIC_SW3",
+      "groups": [
+        {
+          "pads": [
+            "U_PMIC.pin31",
+            "L_PMIC3.pin1"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "RTC_PWRONRST_N",
+      "groups": [
+        {
+          "pads": [
+            "U1.B5",
+            "U_PMIC.pin46"
+          ],
+          "viaCount": 2
+        }
+      ]
+    },
+    {
+      "net": "RUN_PG",
+      "groups": [
+        {
+          "pads": [
+            "J1.pin92",
+            "U_RUNPG.pin4",
+            "R_PU_RUN_PG.pin1",
+            "U_EXTRST.pin5",
+            "U_CARRIER_LEVEL.pin8",
+            "U_CARRIER_I2C.pin5",
+            "U_CM4_PG1.pin1",
+            "U_CPU_COLD.pin2"
+          ],
+          "viaCount": 10
+        }
+      ]
+    },
+    {
+      "net": "SCL0",
+      "groups": [
+        {
+          "pads": [
+            "U1.D17",
+            "R_PU_SCL0.pin1",
+            "U_CARRIER_I2C.pin2"
+          ],
+          "viaCount": 7
+        }
+      ]
+    },
+    {
+      "net": "SCL0_OUT",
+      "groups": [
+        {
+          "pads": [
+            "J1.pin80",
+            "U_CARRIER_I2C.pin7",
+            "R_SCL0_OUT.pin1"
+          ],
+          "viaCount": 3
+        }
+      ]
+    },
+    {
+      "net": "SDA0",
+      "groups": [
+        {
+          "pads": [
+            "U1.D18",
+            "R_PU_SDA0.pin1",
+            "U_CARRIER_I2C.pin3"
+          ],
+          "viaCount": 6
+        }
+      ]
+    },
+    {
+      "net": "SDA0_OUT",
+      "groups": [
+        {
+          "pads": [
+            "J1.pin82",
+            "U_CARRIER_I2C.pin6",
+            "R_SDA0_OUT.pin1"
+          ],
+          "viaCount": 3
+        }
+      ]
+    },
+    {
+      "net": "SD_CLK",
+      "groups": [
+        {
+          "pads": [
+            "U1.G17",
+            "J1.pin57"
+          ],
+          "viaCount": 3
+        }
+      ]
+    },
+    {
+      "net": "SD_CMD",
+      "groups": [
+        {
+          "pads": [
+            "U1.G18",
+            "J1.pin62"
+          ],
+          "viaCount": 3
+        }
+      ]
+    },
+    {
+      "net": "SD_DAT0",
+      "groups": [
+        {
+          "pads": [
+            "U1.G16",
+            "J1.pin63"
+          ],
+          "viaCount": 3
+        }
+      ]
+    },
+    {
+      "net": "SD_DAT1",
+      "groups": [
+        {
+          "pads": [
+            "U1.G15",
+            "J1.pin67"
+          ],
+          "viaCount": 3
+        }
+      ]
+    },
+    {
+      "net": "SD_DAT2",
+      "groups": [
+        {
+          "pads": [
+            "U1.F18",
+            "J1.pin69"
+          ],
+          "viaCount": 1
+        }
+      ]
+    },
+    {
+      "net": "SD_DAT3",
+      "groups": [
+        {
+          "pads": [
+            "U1.F17",
+            "J1.pin61"
+          ],
+          "viaCount": 3
+        }
+      ]
+    },
+    {
+      "net": "SD_PWR_ON",
+      "groups": [
+        {
+          "pads": [
+            "U1.J18",
+            "R_PU_SD_PWR_ON.pin1",
+            "U_CARRIER_LEVEL.pin5"
+          ],
+          "viaCount": 5
+        }
+      ]
+    },
+    {
+      "net": "SD_PWR_ON_OUT",
+      "groups": [
+        {
+          "pads": [
+            "J1.pin75",
+            "U_CARRIER_LEVEL.pin10",
+            "R_SD_PWR_OUT.pin1"
+          ],
+          "viaCount": 4
+        }
+      ]
+    },
+    {
+      "net": "SYSBOOT0",
+      "groups": [
+        {
+          "pads": [
+            "U1.R1",
+            "R_SYSBOOT0.pin1",
+            "U_HDMI.pin58",
+            "C_SYSBOOT0_DAMP.pin1"
+          ],
+          "viaCount": 3
+        }
+      ]
+    },
+    {
+      "net": "SYSBOOT1",
+      "groups": [
+        {
+          "pads": [
+            "U1.R2",
+            "R_SYSBOOT1.pin1",
+            "U_HDMI.pin57",
+            "C_SYSBOOT1_DAMP.pin1"
+          ],
+          "viaCount": 4
+        }
+      ]
+    },
+    {
+      "net": "SYSBOOT10",
+      "groups": [
+        {
+          "pads": [
+            "U1.U3",
+            "R_LCD_TERM10.pin1"
+          ],
+          "viaCount": 6
+        }
+      ]
+    },
+    {
+      "net": "SYSBOOT10_HDMI",
+      "groups": [
+        {
+          "pads": [
+            "R_SYSBOOT10.pin1",
+            "U_HDMI.pin44",
+            "R_LCD_TERM10.pin2"
+          ],
+          "viaCount": 1
+        }
+      ]
+    },
+    {
+      "net": "SYSBOOT11",
+      "groups": [
+        {
+          "pads": [
+            "U1.U4",
+            "R_SYSBOOT11.pin1",
+            "U_HDMI.pin40",
+            "R_LCD_RC11.pin1"
+          ],
+          "viaCount": 5
+        }
+      ]
+    },
+    {
+      "net": "SYSBOOT11_RC",
+      "groups": [
+        {
+          "pads": [
+            "R_LCD_RC11.pin2",
+            "C_LCD_RC11.pin1"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "SYSBOOT12",
+      "groups": [
+        {
+          "pads": [
+            "U1.V2",
+            "R_SYSBOOT12.pin1",
+            "R_LCD_TERM12_TRIAL.pin1"
+          ],
+          "viaCount": 5
+        }
+      ]
+    },
+    {
+      "net": "SYSBOOT12_HDMI",
+      "groups": [
+        {
+          "pads": [
+            "U_HDMI.pin39",
+            "R_LCD_TERM12_TRIAL.pin2"
+          ],
+          "viaCount": 1
+        }
+      ]
+    },
+    {
+      "net": "SYSBOOT13",
+      "groups": [
+        {
+          "pads": [
+            "U1.V3",
+            "R_SYSBOOT13.pin1",
+            "U_HDMI.pin38",
+            "C_SYSBOOT13_DAMP.pin1"
+          ],
+          "viaCount": 4
+        }
+      ]
+    },
+    {
+      "net": "SYSBOOT14",
+      "groups": [
+        {
+          "pads": [
+            "U1.V4",
+            "R_SYSBOOT14.pin1",
+            "U_HDMI.pin37",
+            "R_SYSBOOT14_DAMP.pin1"
+          ],
+          "viaCount": 6
+        }
+      ]
+    },
+    {
+      "net": "SYSBOOT14_DAMP_RC",
+      "groups": [
+        {
+          "pads": [
+            "R_SYSBOOT14_DAMP.pin2",
+            "C_SYSBOOT14_DAMP.pin1"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "SYSBOOT15",
+      "groups": [
+        {
+          "pads": [
+            "U1.T5",
+            "R_SYSBOOT15.pin1",
+            "U_HDMI.pin36",
+            "R_LCD_RC15.pin1"
+          ],
+          "viaCount": 3
+        }
+      ]
+    },
+    {
+      "net": "SYSBOOT15_RC",
+      "groups": [
+        {
+          "pads": [
+            "R_LCD_RC15.pin2",
+            "C_LCD_RC15.pin1"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "SYSBOOT2",
+      "groups": [
+        {
+          "pads": [
+            "U1.R3",
+            "R_SYSBOOT2.pin1",
+            "U_HDMI.pin55",
+            "R_LCD_RC2.pin1"
+          ],
+          "viaCount": 7
+        }
+      ]
+    },
+    {
+      "net": "SYSBOOT2_RC",
+      "groups": [
+        {
+          "pads": [
+            "R_LCD_RC2.pin2",
+            "C_LCD_RC2.pin1"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "SYSBOOT3",
+      "groups": [
+        {
+          "pads": [
+            "U1.R4",
+            "R_SYSBOOT3.pin1",
+            "U_HDMI.pin54",
+            "R_SYSBOOT3_DAMP.pin1"
+          ],
+          "viaCount": 8
+        }
+      ]
+    },
+    {
+      "net": "SYSBOOT3_DAMP_RC",
+      "groups": [
+        {
+          "pads": [
+            "R_SYSBOOT3_DAMP.pin2",
+            "C_SYSBOOT3_DAMP.pin1"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "SYSBOOT4",
+      "groups": [
+        {
+          "pads": [
+            "U1.T1",
+            "R_SYSBOOT4.pin1",
+            "U_HDMI.pin53",
+            "C_SYSBOOT4_DAMP.pin1"
+          ],
+          "viaCount": 5
+        }
+      ]
+    },
+    {
+      "net": "SYSBOOT5",
+      "groups": [
+        {
+          "pads": [
+            "U1.T2",
+            "R_SYSBOOT5.pin1",
+            "U_HDMI.pin49",
+            "R_SYSBOOT5_DAMP.pin1"
+          ],
+          "viaCount": 7
+        }
+      ]
+    },
+    {
+      "net": "SYSBOOT5_DAMP_RC",
+      "groups": [
+        {
+          "pads": [
+            "R_SYSBOOT5_DAMP.pin2",
+            "C_SYSBOOT5_DAMP.pin1"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "SYSBOOT6",
+      "groups": [
+        {
+          "pads": [
+            "U1.T3",
+            "R_SYSBOOT6.pin1",
+            "U_HDMI.pin48",
+            "R_LCD_RC6.pin1"
+          ],
+          "viaCount": 7
+        }
+      ]
+    },
+    {
+      "net": "SYSBOOT6_RC",
+      "groups": [
+        {
+          "pads": [
+            "R_LCD_RC6.pin2",
+            "C_LCD_RC6.pin1"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "SYSBOOT7",
+      "groups": [
+        {
+          "pads": [
+            "U1.T4",
+            "R_SYSBOOT7.pin1",
+            "U_HDMI.pin47",
+            "R_SYSBOOT7_DAMP.pin1"
+          ],
+          "viaCount": 4
+        }
+      ]
+    },
+    {
+      "net": "SYSBOOT7_DAMP_RC",
+      "groups": [
+        {
+          "pads": [
+            "R_SYSBOOT7_DAMP.pin2",
+            "C_SYSBOOT7_DAMP.pin1"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "SYSBOOT8",
+      "groups": [
+        {
+          "pads": [
+            "U1.U1",
+            "R_SYSBOOT8.pin1",
+            "R_LCD_TERM8.pin1"
+          ],
+          "viaCount": 6
+        }
+      ]
+    },
+    {
+      "net": "SYSBOOT8_HDMI",
+      "groups": [
+        {
+          "pads": [
+            "U_HDMI.pin46",
+            "R_LCD_TERM8.pin2"
+          ],
+          "viaCount": 1
+        }
+      ]
+    },
+    {
+      "net": "SYSBOOT9",
+      "groups": [
+        {
+          "pads": [
+            "U1.U2",
+            "R_SYSBOOT9.pin1",
+            "U_HDMI.pin45",
+            "R_LCD_RC9.pin1"
+          ],
+          "viaCount": 8
+        }
+      ]
+    },
+    {
+      "net": "SYSBOOT9_RC",
+      "groups": [
+        {
+          "pads": [
+            "R_LCD_RC9.pin2",
+            "C_LCD_RC9.pin1"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "USB0_DM",
+      "groups": [
+        {
+          "pads": [
+            "U1.N18",
+            "J2.pin3"
+          ],
+          "viaCount": 1
+        }
+      ]
+    },
+    {
+      "net": "USB0_DP",
+      "groups": [
+        {
+          "pads": [
+            "U1.N17",
+            "J2.pin5"
+          ],
+          "viaCount": 1
+        }
+      ]
+    },
+    {
+      "net": "USB0_ID",
+      "groups": [
+        {
+          "pads": [
+            "U1.P16"
+          ],
+          "viaCount": 0
+        }
+      ]
+    },
+    {
+      "net": "USB_ID_CARRIER",
+      "groups": [
+        {
+          "pads": [
+            "J2.pin1"
+          ],
+          "viaCount": 1
+        }
+      ]
+    },
+    {
+      "net": "VDDS_DDR",
+      "groups": [
+        {
+          "pads": [
+            "U1.E5",
+            "U1.F5",
+            "U1.G5",
+            "U1.H5",
+            "U1.J5",
+            "U1.K5",
+            "U1.L5",
+            "U_DDR.A1",
+            "U_DDR.C1",
+            "U_DDR.F1",
+            "U_DDR.N1",
+            "U_DDR.R1",
+            "U_DDR.B2",
+            "U_DDR.D2",
+            "U_DDR.H2",
+            "U_DDR.K2",
+            "U_DDR.G7",
+            "U_DDR.A8",
+            "U_DDR.K8",
+            "U_DDR.C9",
+            "U_DDR.D9",
+            "U_DDR.E9",
+            "U_DDR.H9",
+            "U_DDR.N9",
+            "U_DDR.R9",
+            "U_PMIC.pin19",
+            "L_PMIC1.pin2",
+            "C_PMIC_OUT1.pin1",
+            "C_HS_RAM_K8.pin1",
+            "C_HS_RAM_H2.pin1",
+            "C_HS_RAM_R1.pin1",
+            "C_HS_RAM_R9.pin1",
+            "C_HS_RAM_G7.pin1",
+            "C_HS_RAM_N1.pin1",
+            "C_HS_RAM_D2.pin1",
+            "C_HS_RAM_N9.pin1",
+            "C_HS_RAM_D9.pin1",
+            "C_HS_RAM_A8.pin1",
+            "C_HS_RAM_F1.pin1",
+            "C_HS_RAM_H9.pin1",
+            "C_HS_CPU_U1.pin2",
+            "C_HS_CPU_U2.pin2",
+            "C_HS_CPU_U3.pin2",
+            "C_HS_CPU_X4.pin1",
+            "C_BULK_DDR_CPU1.pin1",
+            "C_BULK_DDR_CPU2.pin1",
+            "C_BULK_DDR_RAM1.pin1",
+            "C_BULK_DDR_RAM2.pin1",
+            "R_VREF_TOP.pin1",
+            "C_HS_CPU_U4.pin2",
+            "C_HS_CPU_U5.pin2",
+            "C_HS_CPU_U6.pin2",
+            "C_HS_CPU_U7.pin2",
+            "C_HS_CPU_U8.pin2",
+            "C_HS_CPU_T10.pin1",
+            "C_HS_CPU_T11.pin1",
+            "C_HS_CPU_T12.pin1",
+            "C_HS_CPU_T13.pin1",
+            "C_HS_CPU_T14.pin1",
+            "C_HS_CPU_T15.pin1",
+            "C_HS_CPU_T16.pin1",
+            "C_HS_CPU_T17.pin1",
+            "C_HS_CPU_T18.pin1",
+            "C_HS_CPU_T19.pin1",
+            "C_HS_CPU_T20.pin1",
+            "C_RETURN_DDR_1.pin1",
+            "C_RETURN_DDR_2.pin1",
+            "C_RETURN_DDR_3.pin1"
+          ],
+          "viaCount": 59
+        }
+      ]
+    },
+    {
+      "net": "VDDS_RTC",
+      "groups": [
+        {
+          "pads": [
+            "U1.D7",
+            "U_PMIC.pin3",
+            "U_PMIC.pin18",
+            "C_PMIC_LDO1.pin1",
+            "U_RUNPG.pin5",
+            "C_RUNPG.pin1",
+            "R_PU_WAKE.pin2",
+            "C_VDDS_RTC.pin1",
+            "U_CM4_PG3.pin3",
+            "U_CM4_PG3.pin6",
+            "C_CM4_PG3.pin1",
+            "U_CM4_PG1.pin3",
+            "U_CM4_PG1.pin6",
+            "C_CM4_PG1.pin1"
+          ],
+          "viaCount": 10
+        }
+      ]
+    },
+    {
+      "net": "VDD_1V8",
+      "groups": [
+        {
+          "pads": [
+            "U1.E6",
+            "U1.N6",
+            "U1.E7",
+            "U1.D8",
+            "U1.B9",
+            "U1.E9",
+            "U1.F9",
+            "U1.P9",
+            "U1.D10",
+            "U1.R10",
+            "U1.R11",
+            "U1.K13",
+            "U1.E14",
+            "U1.P14",
+            "U1.H15",
+            "U1.N16",
+            "U1.R16",
+            "U_PMIC.pin40",
+            "C_PMIC_LS1.pin1",
+            "C_F9.pin1",
+            "C_N6.pin1",
+            "C_K13.pin1",
+            "C_B9.pin1",
+            "C_R10.pin1",
+            "C_R11.pin1",
+            "C_H15.pin1",
+            "C_N16.pin1",
+            "C_BULK_1V8.pin1",
+            "C_BULK_1V8_2.pin1",
+            "C_X_1V8_1.pin1",
+            "C_X_1V8_2.pin1",
+            "C_X_1V8_3.pin1"
+          ],
+          "viaCount": 25
+        }
+      ]
+    },
+    {
+      "net": "VDD_3V3",
+      "groups": [
+        {
+          "pads": [
+            "U1.H14",
+            "U1.J14",
+            "U1.N15",
+            "U1.R15",
+            "U_PMIC.pin43",
+            "C_PMIC_LS2.pin1",
+            "R_PU_RUN_PG.pin2",
+            "C_N15.pin1",
+            "C_X_3V3_3.pin1",
+            "U_GPIO_1V8.pin4",
+            "U_GPIO_1V8.pin6",
+            "C_GPIO_LDO_IN.pin1",
+            "R_GPIO_3V3.pin1",
+            "D_HDMI_CEC_BIAS.pin2"
+          ],
+          "viaCount": 12
+        }
+      ]
+    },
+    {
+      "net": "VDD_CORE",
+      "groups": [
+        {
+          "pads": [
+            "U1.F6",
+            "U1.G6",
+            "U1.K6",
+            "U1.L6",
+            "U1.F7",
+            "U1.G7",
+            "U1.L7",
+            "U1.K8",
+            "U1.L8",
+            "U1.N8",
+            "U1.L9",
+            "U1.N9",
+            "U1.G10",
+            "U1.H11",
+            "U1.M11",
+            "U1.J12",
+            "U1.K12",
+            "U1.N12",
+            "U1.M13",
+            "U1.N13",
+            "U_PMIC.pin29",
+            "L_PMIC3.pin2",
+            "C_PMIC_OUT3.pin1",
+            "C_F7.pin1",
+            "C_N8.pin1",
+            "C_N9.pin1",
+            "C_N12.pin1",
+            "C_G6.pin1",
+            "C_K6.pin1",
+            "C_G7.pin1",
+            "C_L7.pin1",
+            "C_G10.pin1",
+            "C_J12.pin1",
+            "C_BULK_CORE1.pin1",
+            "C_BULK_CORE2.pin1"
+          ],
+          "viaCount": 26
+        }
+      ]
+    },
+    {
+      "net": "VDD_MPU",
+      "groups": [
+        {
+          "pads": [
+            "U1.F10",
+            "U1.F11",
+            "U1.F12",
+            "U1.F13",
+            "U1.G13",
+            "U1.H13",
+            "U1.J13",
+            "U_PMIC.pin24",
+            "L_PMIC2.pin2",
+            "C_PMIC_OUT2.pin1",
+            "C_F11.pin1",
+            "C_F12.pin1",
+            "C_H13.pin1",
+            "C_BULK_MPU.pin1",
+            "C_X_MPU_1.pin1",
+            "C_X_MPU_2.pin1"
+          ],
+          "viaCount": 12
+        }
+      ]
+    },
+    {
+      "net": "VIN_5V",
+      "groups": [
+        {
+          "pads": [
+            "U1.P15",
+            "J1.pin77",
+            "J1.pin79",
+            "J1.pin81",
+            "J1.pin83",
+            "J1.pin85",
+            "J1.pin87",
+            "U_LS.pin1",
+            "C_LS_IN.pin1",
+            "R_GLOBAL_EN.pin2",
+            "U_CM4_3V3.pin4",
+            "C_CM4_3V3_IN.pin1",
+            "U_CM4_1V8.pin4",
+            "C_CM4_1V8_IN.pin1",
+            "R_HDMI_SCL_PU.pin2",
+            "R_HDMI_SDA_PU.pin2",
+            "U_HDMI_3V3.pin6",
+            "C_HDMI_3V3_IN.pin1"
+          ],
+          "viaCount": 23
+        }
+      ]
+    },
+    {
+      "net": "VSYS",
+      "groups": [
+        {
+          "pads": [
+            "U_PMIC.pin2",
+            "U_PMIC.pin7",
+            "U_PMIC.pin8",
+            "U_PMIC.pin21",
+            "U_PMIC.pin22",
+            "U_PMIC.pin32",
+            "U_PMIC.pin39",
+            "U_PMIC.pin42",
+            "C_PMIC_IN1.pin1",
+            "C_PMIC_IN2.pin1",
+            "C_PMIC_IN3.pin1",
+            "C_PMIC_SYS1.pin1",
+            "C_PMIC_SYS2.pin1",
+            "C_PMIC_LDOIN.pin1"
+          ],
+          "viaCount": 6
+        }
+      ]
+    }
+  ],
+  "pass_": true,
+  "fullOutputSha256": "7154986a4c72363c2ff291b55c9f7d28b8096beca3043a832a1be77246ef0f09",
+  "compactionNote": "Full repetitive copper polygons omitted; regenerate with pinned checker. Net topology and original output hash retained."
+}

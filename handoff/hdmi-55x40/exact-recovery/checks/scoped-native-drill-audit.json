@@ -1,0 +1,2694 @@
+{
+  "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "ruleMm": 0.2,
+  "toleranceMm": 1e-06,
+  "allPrimitiveFindingCount": 297,
+  "historicalScopeFindingCount": 0,
+  "historicalScope": "foreign-net traces all layers, inner-layer pours and inner-layer via lands only; excludes outer pads/pours/vialands",
+  "categoryMinimumMm": {
+    "pcb_trace inner": 0.1999999999999994,
+    "pcb_via inner": 0.19999999999999857,
+    "pcb_via outer": 0.19999999999999857,
+    "pcb_trace outer": 0.19999999999999857,
+    "pcb_copper_pour inner": 0.19999999999999502,
+    "pcb_smtpad outer": 0.16999999999999743,
+    "pcb_copper_pour outer": 0.15188514977491513
+  },
+  "historicalScopeFindings": [],
+  "broaderFindings": [
+    {
+      "viaId": "m_via_145",
+      "foreignRecord": "m_pour_3178",
+      "foreignNet": "VDD_3V3",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.19287959751029332,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_148",
+      "foreignRecord": "pcb_smtpad_798",
+      "foreignNet": "GND",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.1856490391201342,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_150",
+      "foreignRecord": "m_pour_3303",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442693,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_163",
+      "foreignRecord": "m_pour_3669",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595438865190855,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_164",
+      "foreignRecord": "m_pour_3303",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442693,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_165",
+      "foreignRecord": "m_pour_3669",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595438865190855,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_165",
+      "foreignRecord": "m_pour_3221",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595438865190855,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_167",
+      "foreignRecord": "m_pour_3018",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.19792014724207985,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_170",
+      "foreignRecord": "m_pour_3053",
+      "foreignNet": "VDD_MPU",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1799343316517859,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_171",
+      "foreignRecord": "m_pour_3068",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595438865190855,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_175",
+      "foreignRecord": "m_pour_3376",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18160126996573905,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_184",
+      "foreignRecord": "m_pour_3053",
+      "foreignNet": "VDD_MPU",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442693,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_185",
+      "foreignRecord": "m_pour_3053",
+      "foreignNet": "VDD_MPU",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1790555668787469,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_186",
+      "foreignRecord": "m_pour_3053",
+      "foreignNet": "VDD_MPU",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442643,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_187",
+      "foreignRecord": "m_pour_3203",
+      "foreignNet": "VDD_1V8",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18625833480387455,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_190",
+      "foreignRecord": "m_pour_3107",
+      "foreignNet": "VDD_3V3",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1901094101127756,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_195",
+      "foreignRecord": "m_pour_3044",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442693,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_215",
+      "foreignRecord": "m_pour_3044",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442643,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_217",
+      "foreignRecord": "m_pour_3015",
+      "foreignNet": "VDD_CORE",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18338497509387963,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_225",
+      "foreignRecord": "m_pour_3254",
+      "foreignNet": "VDD_1V8",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442693,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_233",
+      "foreignRecord": "m_pour_3068",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1859544061505648,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_233",
+      "foreignRecord": "m_pour_3044",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1859548228044252,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_237",
+      "foreignRecord": "m_pour_3068",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.19794882859239477,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_237",
+      "foreignRecord": "m_pour_3171",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.19805332711080897,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_243",
+      "foreignRecord": "m_pour_3044",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442693,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_243",
+      "foreignRecord": "pcb_smtpad_892",
+      "foreignNet": "VDDS_DDR",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18459148178516327,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_246",
+      "foreignRecord": "m_pour_3171",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.19805192316706682,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_249",
+      "foreignRecord": "m_pour_3044",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.19795163106317798,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_250",
+      "foreignRecord": "m_pour_3068",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595440615057163,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_251",
+      "foreignRecord": "pcb_smtpad_894",
+      "foreignNet": "VDDS_DDR",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.184523240782908,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_252",
+      "foreignRecord": "m_pour_3171",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.19799848468192427,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_253",
+      "foreignRecord": "m_pour_3044",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442643,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_254",
+      "foreignRecord": "m_pour_3171",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1859545267586467,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_255",
+      "foreignRecord": "pcb_smtpad_976",
+      "foreignNet": "GND",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.1794151735940545,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_318",
+      "foreignRecord": "m_pour_3086",
+      "foreignNet": "CM4_1V8",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18602271454147518,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_320",
+      "foreignRecord": "m_pour_3086",
+      "foreignNet": "CM4_1V8",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442732,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_325",
+      "foreignRecord": "pcb_smtpad_516",
+      "foreignNet": "CAMERA_GPIO_OUT",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.19886399999999615,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_327",
+      "foreignRecord": "m_pour_2950",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595446214641542,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_328",
+      "foreignRecord": "pcb_smtpad_1336",
+      "foreignNet": "SYSBOOT14_DAMP_RC",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.1883903820268525,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_331",
+      "foreignRecord": "m_pour_2950",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595446214641764,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_332",
+      "foreignRecord": "m_pour_2950",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595429319394086,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_334",
+      "foreignRecord": "m_pour_2950",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595438675827608,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_336",
+      "foreignRecord": "m_pour_3265",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.186000000000001,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_336",
+      "foreignRecord": "m_pour_2950",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1859543189114115,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_340",
+      "foreignRecord": "m_pour_3127",
+      "foreignNet": "VDD_3V3",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18778976754051868,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_340",
+      "foreignRecord": "m_pour_3790",
+      "foreignNet": "VDD_3V3",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595446214641315,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_340",
+      "foreignRecord": "m_pour_3029",
+      "foreignNet": "VDD_3V3",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595437169312695,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_340",
+      "foreignRecord": "pcb_smtpad_1271",
+      "foreignNet": "VDD_3V3",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.17500000000000715,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_341",
+      "foreignRecord": "m_pour_3236",
+      "foreignNet": "VDD_3V3",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1859542931939414,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_342",
+      "foreignRecord": "m_pour_3029",
+      "foreignNet": "VDD_3V3",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595440864188018,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_343",
+      "foreignRecord": "m_pour_3236",
+      "foreignNet": "VDD_3V3",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595439426268007,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_344",
+      "foreignRecord": "m_pour_3029",
+      "foreignNet": "VDD_3V3",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595438675827602,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_345",
+      "foreignRecord": "m_pour_3672",
+      "foreignNet": "VDD_3V3",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595461583299866,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_351",
+      "foreignRecord": "pcb_smtpad_607",
+      "foreignNet": "HDMI0_TX0_N",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.19770000000000038,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_364",
+      "foreignRecord": "m_pour_2962",
+      "foreignNet": "VDD_1V8",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442882,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_365",
+      "foreignRecord": "m_pour_2967",
+      "foreignNet": "VDD_3V3",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442882,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_366",
+      "foreignRecord": "m_pour_2967",
+      "foreignNet": "VDD_3V3",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442882,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_367",
+      "foreignRecord": "m_pour_2962",
+      "foreignNet": "VDD_1V8",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442882,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_368",
+      "foreignRecord": "m_pour_2967",
+      "foreignNet": "VDD_3V3",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442882,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_369",
+      "foreignRecord": "m_pour_2967",
+      "foreignNet": "VDD_3V3",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1859548228044292,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_370",
+      "foreignRecord": "m_pour_2962",
+      "foreignNet": "VDD_1V8",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442882,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_371",
+      "foreignRecord": "m_pour_2967",
+      "foreignNet": "VDD_3V3",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442882,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_372",
+      "foreignRecord": "m_pour_2967",
+      "foreignNet": "VDD_3V3",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442943,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_373",
+      "foreignRecord": "m_pour_2962",
+      "foreignNet": "VDD_1V8",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442882,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_373",
+      "foreignRecord": "m_pour_3072",
+      "foreignNet": "VDD_1V8",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482276450975,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_374",
+      "foreignRecord": "m_pour_2967",
+      "foreignNet": "VDD_3V3",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442882,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_374",
+      "foreignRecord": "m_pour_3057",
+      "foreignNet": "VDD_3V3",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482276451053,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_377",
+      "foreignRecord": "m_pour_3235",
+      "foreignNet": "VDD_MPU",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482276451186,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_377",
+      "foreignRecord": "m_pour_3039",
+      "foreignNet": "VDD_MPU",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442693,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_378",
+      "foreignRecord": "m_pour_2967",
+      "foreignNet": "VDD_3V3",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442943,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_378",
+      "foreignRecord": "m_pour_3057",
+      "foreignNet": "VDD_3V3",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482276451436,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_379",
+      "foreignRecord": "m_pour_3117",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442882,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_380",
+      "foreignRecord": "m_pour_3117",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1859548228044285,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_380",
+      "foreignRecord": "m_pour_3170",
+      "foreignNet": "VDD_CORE",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482276451353,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_381",
+      "foreignRecord": "m_pour_2967",
+      "foreignNet": "VDD_3V3",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442693,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_382",
+      "foreignRecord": "m_pour_2967",
+      "foreignNet": "VDD_3V3",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442693,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_383",
+      "foreignRecord": "pcb_smtpad_699",
+      "foreignNet": "PMIC_SW3",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.19318325823958465,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_386",
+      "foreignRecord": "m_pour_3056",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442693,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_387",
+      "foreignRecord": "m_pour_3680",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442827,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_387",
+      "foreignRecord": "m_pour_3483",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442827,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_387",
+      "foreignRecord": "m_pour_3060",
+      "foreignNet": "SD_PWR_ON_OUT",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.19472869676216514,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_390",
+      "foreignRecord": "m_pour_2980",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1859548228044285,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_391",
+      "foreignRecord": "m_pour_2980",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1859548228044285,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_404",
+      "foreignRecord": "m_pour_3056",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442693,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_445",
+      "foreignRecord": "m_pour_2999",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442882,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_449",
+      "foreignRecord": "m_pour_2999",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442882,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_452",
+      "foreignRecord": "m_pour_2999",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442882,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_455",
+      "foreignRecord": "m_pour_3094",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442532,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_458",
+      "foreignRecord": "m_pour_2999",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442693,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_474",
+      "foreignRecord": "pcb_smtpad_940",
+      "foreignNet": "GND",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.1952697497255808,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_477",
+      "foreignRecord": "pcb_smtpad_944",
+      "foreignNet": "GND",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.19591489391366318,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_477",
+      "foreignRecord": "pcb_smtpad_940",
+      "foreignNet": "GND",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.19982148195556154,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_478",
+      "foreignRecord": "pcb_smtpad_936",
+      "foreignNet": "GND",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18940916123358748,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_480",
+      "foreignRecord": "m_pour_3242",
+      "foreignNet": "VDD_1V8",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442815,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_485",
+      "foreignRecord": "pcb_smtpad_163",
+      "foreignNet": "NC:U1.B10",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18786648647123827,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_486",
+      "foreignRecord": "pcb_smtpad_201",
+      "foreignNet": "GPIO21",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.1956001069563687,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_486",
+      "foreignRecord": "pcb_smtpad_200",
+      "foreignNet": "NC:U1.C12",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.19531653219239747,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_487",
+      "foreignRecord": "pcb_smtpad_414",
+      "foreignNet": "NC:U_DDR.L9",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18094161750546572,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_493",
+      "foreignRecord": "m_pour_3018",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595442765777503,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_493",
+      "foreignRecord": "pcb_smtpad_177",
+      "foreignNet": "NC:U1.T10",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18792568094126938,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_494",
+      "foreignRecord": "pcb_smtpad_195",
+      "foreignNet": "NC:U1.T11",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18797312665226534,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_494",
+      "foreignRecord": "m_pour_3018",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595442765777476,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_495",
+      "foreignRecord": "pcb_smtpad_260",
+      "foreignNet": "NC:U1.J15",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.178471207968387,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_495",
+      "foreignRecord": "pcb_smtpad_278",
+      "foreignNet": "NC:U1.J16",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.19683177188002793,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_495",
+      "foreignRecord": "m_pour_3293",
+      "foreignNet": "VDD_1V8",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1859548227645112,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_496",
+      "foreignRecord": "pcb_smtpad_281",
+      "foreignNet": "NC:U1.M16",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.17854002937987712,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_496",
+      "foreignRecord": "pcb_smtpad_299",
+      "foreignNet": "GPIO22",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.1970328490103413,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_497",
+      "foreignRecord": "pcb_smtpad_151",
+      "foreignNet": "GND",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18772194311227897,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_498",
+      "foreignRecord": "m_pour_3171",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1979970589695751,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_498",
+      "foreignRecord": "m_pour_3229",
+      "foreignNet": "VDD_CORE",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482276451236,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_498",
+      "foreignRecord": "pcb_smtpad_152",
+      "foreignNet": "GND",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18769189716150136,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_516",
+      "foreignRecord": "pcb_smtpad_1154",
+      "foreignNet": "HDMI0_SDA",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.1762755451391373,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_517",
+      "foreignRecord": "pcb_smtpad_1153",
+      "foreignNet": "HDMI0_HOTPLUG",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.17626280984373943,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_523",
+      "foreignRecord": "m_pour_2976",
+      "foreignNet": "VDD_1V8",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18752709869865763,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_528",
+      "foreignRecord": "m_pour_2976",
+      "foreignNet": "VDD_1V8",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1859548228181015,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_529",
+      "foreignRecord": "m_pour_2976",
+      "foreignNet": "VDD_1V8",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482276451192,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_532",
+      "foreignRecord": "m_pour_3009",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442555,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_570",
+      "foreignRecord": "m_pour_3068",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.19794850101019834,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_570",
+      "foreignRecord": "m_pour_3229",
+      "foreignNet": "VDD_CORE",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482276451059,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_570",
+      "foreignRecord": "m_pour_3015",
+      "foreignNet": "VDD_CORE",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482276451475,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_571",
+      "foreignRecord": "m_pour_3739",
+      "foreignNet": "VDD_CORE",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482276451508,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_571",
+      "foreignRecord": "m_pour_3015",
+      "foreignNet": "VDD_CORE",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482276450997,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_571",
+      "foreignRecord": "m_pour_3044",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.19795132860979558,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_578",
+      "foreignRecord": "m_pour_3018",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595439082358756,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_586",
+      "foreignRecord": "m_pour_3018",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595423498635788,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_597",
+      "foreignRecord": "m_pour_2976",
+      "foreignNet": "VDD_1V8",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1859548227645107,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_599",
+      "foreignRecord": "m_pour_2974",
+      "foreignNet": "VDD_MPU",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.16010348709506106,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_601",
+      "foreignRecord": "m_pour_3142",
+      "foreignNet": "VDD_MPU",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1859548227645086,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_603",
+      "foreignRecord": "m_pour_2965",
+      "foreignNet": "VDD_1V8",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1859548227645112,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_605",
+      "foreignRecord": "m_pour_2965",
+      "foreignNet": "VDD_1V8",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482276451092,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_606",
+      "foreignRecord": "m_pour_3018",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18747549056054424,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_607",
+      "foreignRecord": "m_pour_3018",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595449452469348,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_609",
+      "foreignRecord": "pcb_smtpad_214",
+      "foreignNet": "NC:U1.U12",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.19085507395769513,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_609",
+      "foreignRecord": "m_pour_3018",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1859542518355884,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_610",
+      "foreignRecord": "pcb_smtpad_159",
+      "foreignNet": "NC:U1.T9",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18361269384939832,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_610",
+      "foreignRecord": "pcb_smtpad_158",
+      "foreignNet": "NC:U1.R9",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18349384658115808,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_613",
+      "foreignRecord": "m_pour_3299",
+      "foreignNet": "VDD_3V3",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1859548227645083,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_624",
+      "foreignRecord": "pcb_smtpad_85",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.17514060824364625,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_632",
+      "foreignRecord": "pcb_smtpad_1305",
+      "foreignNet": "LCD_PCLK",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18359565892721152,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_634",
+      "foreignRecord": "m_pour_2990",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442693,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_638",
+      "foreignRecord": "m_pour_3099",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.16750016826902886,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_654",
+      "foreignRecord": "m_pour_3009",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442543,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_674",
+      "foreignRecord": "m_pour_3009",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1859548228044261,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_678",
+      "foreignRecord": "m_pour_3115",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1859548228044272,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_681",
+      "foreignRecord": "m_pour_3115",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442832,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_682",
+      "foreignRecord": "m_pour_3115",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1859548228044272,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_685",
+      "foreignRecord": "m_pour_3090",
+      "foreignNet": "VDD_3V3",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442516,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_698",
+      "foreignRecord": "pcb_smtpad_1296",
+      "foreignNet": "SYSBOOT15_RC",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.1844215268173603,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_701",
+      "foreignRecord": "m_pour_3125",
+      "foreignNet": "CM4_1V8",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595439718522816,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_706",
+      "foreignRecord": "m_pour_3127",
+      "foreignNet": "VDD_3V3",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.197029384465094,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_709",
+      "foreignRecord": "m_pour_3127",
+      "foreignNet": "VDD_3V3",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595444346664747,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_710",
+      "foreignRecord": "m_pour_3127",
+      "foreignNet": "VDD_3V3",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595446214641764,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_716",
+      "foreignRecord": "m_pour_3234",
+      "foreignNet": "VDD_3V3",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.16461088922876588,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_717",
+      "foreignRecord": "m_pour_3265",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.15188514977491513,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_717",
+      "foreignRecord": "m_pour_3308",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1691222481155693,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_718",
+      "foreignRecord": "pcb_smtpad_1292",
+      "foreignNet": "SYSBOOT9_RC",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18433286167443635,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_720",
+      "foreignRecord": "m_pour_3204",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.19609117272017218,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_724",
+      "foreignRecord": "m_pour_3204",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595437466276987,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_725",
+      "foreignRecord": "pcb_smtpad_1290",
+      "foreignNet": "SYSBOOT9_RC",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18799999999999895,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_728",
+      "foreignRecord": "m_pour_3092",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442766,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_732",
+      "foreignRecord": "m_pour_2990",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442693,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_733",
+      "foreignRecord": "m_pour_2990",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442527,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_735",
+      "foreignRecord": "m_pour_2990",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442693,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_736",
+      "foreignRecord": "m_pour_2990",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442815,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_739",
+      "foreignRecord": "m_pour_3060",
+      "foreignNet": "SD_PWR_ON_OUT",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18697438299043895,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_749",
+      "foreignRecord": "m_pour_2962",
+      "foreignNet": "VDD_1V8",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442643,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_749",
+      "foreignRecord": "m_pour_2974",
+      "foreignNet": "VDD_MPU",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482276451092,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_752",
+      "foreignRecord": "m_pour_2962",
+      "foreignNet": "VDD_1V8",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442643,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_752",
+      "foreignRecord": "m_pour_2974",
+      "foreignNet": "VDD_MPU",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482276451258,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_754",
+      "foreignRecord": "m_pour_3136",
+      "foreignNet": "VDD_MPU",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442693,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_755",
+      "foreignRecord": "m_pour_2967",
+      "foreignNet": "VDD_3V3",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442693,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_755",
+      "foreignRecord": "m_pour_3299",
+      "foreignNet": "VDD_3V3",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482276451875,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_755",
+      "foreignRecord": "pcb_smtpad_690",
+      "foreignNet": "VDDS_DDR",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.175,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_756",
+      "foreignRecord": "pcb_smtpad_1129",
+      "foreignNet": "NC:U_CARRIER_DISCHARGE.pin1",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.16999999999999743,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_757",
+      "foreignRecord": "m_pour_3056",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442693,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_758",
+      "foreignRecord": "m_pour_2974",
+      "foreignNet": "VDD_MPU",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.17244343429710918,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_758",
+      "foreignRecord": "m_pour_3164",
+      "foreignNet": "VDD_MPU",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.17079241563467118,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_759",
+      "foreignRecord": "m_pour_2962",
+      "foreignNet": "VDD_1V8",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442643,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_759",
+      "foreignRecord": "m_pour_2974",
+      "foreignNet": "VDD_MPU",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1859548227645122,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_760",
+      "foreignRecord": "m_pour_2965",
+      "foreignNet": "VDD_1V8",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1859548227645122,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_760",
+      "foreignRecord": "m_pour_2974",
+      "foreignNet": "VDD_MPU",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482276451059,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_761",
+      "foreignRecord": "m_pour_2965",
+      "foreignNet": "VDD_1V8",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482276451186,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_763",
+      "foreignRecord": "m_pour_2962",
+      "foreignNet": "VDD_1V8",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18492169286101118,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_763",
+      "foreignRecord": "m_pour_3806",
+      "foreignNet": "VDD_1V8",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18492169286101284,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_766",
+      "foreignRecord": "pcb_smtpad_1227",
+      "foreignNet": "HDMI_1V2",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18896420996840574,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_767",
+      "foreignRecord": "pcb_smtpad_1227",
+      "foreignNet": "HDMI_1V2",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18931250924663162,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_777",
+      "foreignRecord": "pcb_smtpad_1255",
+      "foreignNet": "GND",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18000000000000965,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_790",
+      "foreignRecord": "pcb_smtpad_1243",
+      "foreignNet": "VIN_5V",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.17989999999999923,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_790",
+      "foreignRecord": "pcb_smtpad_1175",
+      "foreignNet": "SYSBOOT9",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.19552481718572395,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_791",
+      "foreignRecord": "pcb_smtpad_1202",
+      "foreignNet": "LCD_PCLK_HDMI",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.17882952398214308,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_791",
+      "foreignRecord": "pcb_smtpad_1201",
+      "foreignNet": "GND",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.17893297088995974,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_800",
+      "foreignRecord": "pcb_smtpad_140",
+      "foreignNet": "NC:U1.R8",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.19225985401275303,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_800",
+      "foreignRecord": "pcb_smtpad_139",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.19227414560157102,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_825",
+      "foreignRecord": "pcb_smtpad_1310",
+      "foreignNet": "LCD_HSYNC_RC",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.1951165000000003,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_826",
+      "foreignRecord": "pcb_smtpad_622",
+      "foreignNet": "HDMI0_SDA",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18421421643112385,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_834",
+      "foreignRecord": "pcb_smtpad_1298",
+      "foreignNet": "SYSBOOT2_RC",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.1935895657243611,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_836",
+      "foreignRecord": "pcb_smtpad_1328",
+      "foreignNet": "SYSBOOT3_DAMP_RC",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.19784982036021398,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_838",
+      "foreignRecord": "pcb_smtpad_1319",
+      "foreignNet": "GND",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.19599799999999873,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_840",
+      "foreignRecord": "pcb_smtpad_987",
+      "foreignNet": "GND",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18520908397826663,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_841",
+      "foreignRecord": "pcb_smtpad_1203",
+      "foreignNet": "GND",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18230518529753786,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_841",
+      "foreignRecord": "pcb_smtpad_1202",
+      "foreignNet": "LCD_PCLK_HDMI",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.1823110118999976,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_854",
+      "foreignRecord": "pcb_smtpad_1156",
+      "foreignNet": "GND",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.188248499999996,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_854",
+      "foreignRecord": "pcb_smtpad_1189",
+      "foreignNet": "LCD_VSYNC",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18625344134958377,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_855",
+      "foreignRecord": "pcb_smtpad_626",
+      "foreignNet": "NC:J2.",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.19505991927718708,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_858",
+      "foreignRecord": "pcb_smtpad_1008",
+      "foreignNet": "SYSBOOT14",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18616817999999852,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_864",
+      "foreignRecord": "pcb_smtpad_1189",
+      "foreignNet": "LCD_VSYNC",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.1999440000000014,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_864",
+      "foreignRecord": "pcb_smtpad_1215",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.19417660266763465,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_866",
+      "foreignRecord": "pcb_smtpad_1082",
+      "foreignNet": "RUN_PG",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18239075352467665,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_868",
+      "foreignRecord": "pcb_smtpad_1252",
+      "foreignNet": "HDMI_I2C_SCL",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18779999999999858,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_871",
+      "foreignRecord": "pcb_smtpad_1148",
+      "foreignNet": "NC:U_HDMI.NC1",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.1952561841345568,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_874",
+      "foreignRecord": "pcb_smtpad_139",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.19004937737951566,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_874",
+      "foreignRecord": "pcb_smtpad_837",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.1921138310613109,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_877",
+      "foreignRecord": "pcb_smtpad_1299",
+      "foreignNet": "GND",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.19789799999999785,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_878",
+      "foreignRecord": "pcb_smtpad_1204",
+      "foreignNet": "SYSBOOT5",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18384100000000386,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_878",
+      "foreignRecord": "pcb_smtpad_1156",
+      "foreignNet": "GND",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18900174522623214,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_880",
+      "foreignRecord": "pcb_smtpad_994",
+      "foreignNet": "SYSBOOT7",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18799999999999895,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_881",
+      "foreignRecord": "pcb_smtpad_990",
+      "foreignNet": "SYSBOOT5",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18024647855749165,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_885",
+      "foreignRecord": "pcb_smtpad_1296",
+      "foreignNet": "SYSBOOT15_RC",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.1998845000000002,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_888",
+      "foreignRecord": "pcb_smtpad_1009",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.1867959999999968,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_891",
+      "foreignRecord": "pcb_smtpad_1097",
+      "foreignNet": "GND",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18752479999999422,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_893",
+      "foreignRecord": "pcb_smtpad_1251",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18435499999999932,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_894",
+      "foreignRecord": "pcb_smtpad_1114",
+      "foreignNet": "CPU_PORZ",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.187814128282701,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_900",
+      "foreignRecord": "pcb_smtpad_1299",
+      "foreignNet": "GND",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18436725572872742,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_901",
+      "foreignRecord": "pcb_smtpad_548",
+      "foreignNet": "GND",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.1908006772000418,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_901",
+      "foreignRecord": "pcb_smtpad_546",
+      "foreignNet": "NC:J2.pin23",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.1908006772000398,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_902",
+      "foreignRecord": "pcb_smtpad_1087",
+      "foreignNet": "VDDS_RTC",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.19500000000000312,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_907",
+      "foreignRecord": "pcb_smtpad_582",
+      "foreignNet": "NC:J2.pin59",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18999999999999878,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_908",
+      "foreignRecord": "pcb_smtpad_546",
+      "foreignNet": "NC:J2.pin23",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.17609759058979513,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_908",
+      "foreignRecord": "pcb_smtpad_544",
+      "foreignNet": "NC:J2.pin21",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18777366686941455,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_908",
+      "foreignRecord": "pcb_smtpad_1335",
+      "foreignNet": "GND",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.19141094824396276,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_909",
+      "foreignRecord": "pcb_smtpad_1292",
+      "foreignNet": "SYSBOOT9_RC",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18999800000000033,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_909",
+      "foreignRecord": "pcb_smtpad_1113",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.19499800000000106,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_911",
+      "foreignRecord": "pcb_smtpad_69",
+      "foreignNet": "SYSBOOT7",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.17420488561192277,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_913",
+      "foreignRecord": "pcb_smtpad_104",
+      "foreignNet": "LCD_DE",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18173554396942637,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_913",
+      "foreignRecord": "pcb_smtpad_103",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.1817501713255164,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_915",
+      "foreignRecord": "pcb_smtpad_580",
+      "foreignNet": "NC:J2.pin57",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.1794209110902621,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_915",
+      "foreignRecord": "pcb_smtpad_1098",
+      "foreignNet": "VDD_3V3",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.19300089999999998,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_915",
+      "foreignRecord": "pcb_smtpad_578",
+      "foreignNet": "GND",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.1875452341978403,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_916",
+      "foreignRecord": "pcb_smtpad_574",
+      "foreignNet": "HDMI0_CEC",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.19149999999999884,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_917",
+      "foreignRecord": "pcb_smtpad_564",
+      "foreignNet": "NC:J2.pin41",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18999999999999878,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_918",
+      "foreignRecord": "pcb_smtpad_1209",
+      "foreignNet": "HDMI_1V2",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.1902270877756626,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_921",
+      "foreignRecord": "pcb_smtpad_1156",
+      "foreignNet": "GND",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.1877484999999936,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_921",
+      "foreignRecord": "pcb_smtpad_1196",
+      "foreignNet": "SYSBOOT1",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.17807248482796778,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_940",
+      "foreignRecord": "pcb_smtpad_1275",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18301029999999513,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2734",
+      "foreignRecord": "pcb_smtpad_422",
+      "foreignNet": "NC:J1.pin3",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18000000000000255,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2740",
+      "foreignRecord": "pcb_smtpad_459",
+      "foreignNet": "GPIO9",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.19843099999999508,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2742",
+      "foreignRecord": "m_pour_3018",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595442657290817,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2746",
+      "foreignRecord": "m_pour_3326",
+      "foreignNet": "VDD_3V3",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1694671837631922,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2746",
+      "foreignRecord": "m_pour_3107",
+      "foreignNet": "VDD_3V3",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1694671837569135,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2762",
+      "foreignRecord": "pcb_smtpad_446",
+      "foreignNet": "GPIO20",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.19999499999999698,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2800",
+      "foreignRecord": "pcb_smtpad_438",
+      "foreignNet": "NC:J1.pin19",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18000000000000255,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2802",
+      "foreignRecord": "m_pour_2974",
+      "foreignNet": "VDD_MPU",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482276451475,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2808",
+      "foreignRecord": "m_pour_3501",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482276451752,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2808",
+      "foreignRecord": "m_pour_3522",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442693,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2808",
+      "foreignRecord": "m_pour_3382",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482276451564,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2808",
+      "foreignRecord": "m_pour_3436",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595966953125276,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2809",
+      "foreignRecord": "m_pour_3486",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280443487,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2809",
+      "foreignRecord": "m_pour_3471",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280443,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2809",
+      "foreignRecord": "m_pour_3273",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1859548227645107,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2809",
+      "foreignRecord": "m_pour_3344",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1859548228044286,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2818",
+      "foreignRecord": "m_pour_3053",
+      "foreignNet": "VDD_MPU",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1763686886417043,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2818",
+      "foreignRecord": "m_pour_3231",
+      "foreignNet": "VDD_MPU",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.17636235543131473,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2818",
+      "foreignRecord": "m_pour_3486",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.193534974690183,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2818",
+      "foreignRecord": "m_pour_3471",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18620337386895824,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2818",
+      "foreignRecord": "m_pour_3273",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1869766461436344,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2819",
+      "foreignRecord": "m_pour_3347",
+      "foreignNet": "VDD_MPU",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1859548227645083,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2819",
+      "foreignRecord": "m_pour_3254",
+      "foreignNet": "VDD_1V8",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280443015,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2819",
+      "foreignRecord": "m_pour_3312",
+      "foreignNet": "VDD_1V8",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1859548227922348,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2819",
+      "foreignRecord": "m_pour_3473",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482279223569,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2819",
+      "foreignRecord": "m_pour_3303",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442815,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2822",
+      "foreignRecord": "pcb_smtpad_297",
+      "foreignNet": "GPIO6",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18613147663190727,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2850",
+      "foreignRecord": "pcb_smtpad_859",
+      "foreignNet": "VDD_1V8",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.184474572118831,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2850",
+      "foreignRecord": "m_pour_3309",
+      "foreignNet": "VDD_1V8",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1859548227645083,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2850",
+      "foreignRecord": "m_pour_3271",
+      "foreignNet": "VDD_1V8",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442693,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2854",
+      "foreignRecord": "m_pour_3018",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1841123131037974,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2856",
+      "foreignRecord": "m_pour_2965",
+      "foreignNet": "VDD_1V8",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482276575015,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2856",
+      "foreignRecord": "m_pour_2962",
+      "foreignNet": "VDD_1V8",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442643,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2863",
+      "foreignRecord": "m_pour_3086",
+      "foreignNet": "CM4_1V8",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442732,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2880",
+      "foreignRecord": "m_pour_3482",
+      "foreignNet": "VDD_1V8",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482276451225,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2880",
+      "foreignRecord": "m_pour_3242",
+      "foreignNet": "VDD_1V8",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442766,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2890",
+      "foreignRecord": "m_pour_3136",
+      "foreignNet": "VDD_MPU",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442693,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2890",
+      "foreignRecord": "m_pour_3142",
+      "foreignNet": "VDD_MPU",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1859548227645157,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2892",
+      "foreignRecord": "m_pour_3060",
+      "foreignNet": "SD_PWR_ON_OUT",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18596668792953341,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2892",
+      "foreignRecord": "pcb_smtpad_432",
+      "foreignNet": "GND",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18000000000000255,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2894",
+      "foreignRecord": "m_pour_3142",
+      "foreignNet": "VDD_MPU",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1859548227645108,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2897",
+      "foreignRecord": "m_pour_2965",
+      "foreignNet": "VDD_1V8",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482276575026,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2899",
+      "foreignRecord": "m_pour_3249",
+      "foreignNet": "VDD_1V8",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.18595482280442643,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2902",
+      "foreignRecord": "m_pour_3107",
+      "foreignNet": "VDD_3V3",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.1703177114979686,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2902",
+      "foreignRecord": "m_pour_3538",
+      "foreignNet": "VDD_1V8",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.19962332010523892,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2902",
+      "foreignRecord": "m_pour_3488",
+      "foreignNet": "VDD_1V8",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.19831797712495464,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2902",
+      "foreignRecord": "m_pour_3178",
+      "foreignNet": "VDD_3V3",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.17344777501012104,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2903",
+      "foreignRecord": "m_pour_3018",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.17787777027554175,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2903",
+      "foreignRecord": "m_pour_3376",
+      "foreignNet": "GPIO_IO",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.17819380654755834,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2903",
+      "foreignRecord": "pcb_smtpad_229",
+      "foreignNet": "GPIO_IO",
+      "layer": "top",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.1996499202829532,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2903",
+      "foreignRecord": "m_pour_3068",
+      "foreignNet": "VDD_CORE",
+      "layer": "bottom",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.17269923807916865,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2903",
+      "foreignRecord": "m_pour_3015",
+      "foreignNet": "VDD_CORE",
+      "layer": "top",
+      "kind": "pcb_copper_pour",
+      "drillClearanceMm": 0.17082540692911752,
+      "historicalScope": false
+    },
+    {
+      "viaId": "m_via_2910",
+      "foreignRecord": "pcb_smtpad_442",
+      "foreignNet": "GND",
+      "layer": "bottom",
+      "kind": "pcb_smtpad",
+      "drillClearanceMm": 0.18590600000000562,
+      "historicalScope": false
+    }
+  ],
+  "scope": "Record-classified exact/native polygon and segmented round-trace extraction. Foreign pad/via circles use existing32-segment extractor; broader results are category diagnostics pending applicable supplier rule interpretation, not manufacturing approval."
+}

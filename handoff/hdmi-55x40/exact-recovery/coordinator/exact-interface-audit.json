@@ -1,0 +1,56 @@
+{
+  "scope": "Bind exact HDMI native bytes and check the unchanged mechanical/interface projection.\nThis is not a connectivity, clearance, CAM or electrical qualification.",
+  "checks": {
+    "authoredConnectivityAndFootprintsUnchanged": true,
+    "mechanicalInterfaceRecords": true,
+    "boardOutline": true,
+    "mountingBores": true,
+    "actualViaDimensions": true
+  },
+  "passed": true,
+  "mechanicalInterfaceRecords": 631,
+  "frozenRecordTypes": {
+    "source_component": {
+      "records": 276,
+      "unchanged": true
+    },
+    "source_port": {
+      "records": 1333,
+      "unchanged": true
+    },
+    "source_trace": {
+      "records": 1020,
+      "unchanged": true
+    },
+    "pcb_component": {
+      "records": 276,
+      "unchanged": true
+    },
+    "pcb_smtpad": {
+      "records": 1332,
+      "unchanged": true
+    },
+    "pcb_port": {
+      "records": 1333,
+      "unchanged": true
+    },
+    "pcb_solder_paste": {
+      "records": 1332,
+      "unchanged": true
+    },
+    "pcb_courtyard_outline": {
+      "records": 173,
+      "unchanged": true
+    }
+  },
+  "projectionSha256": "ca6431a1a44633a82a427002fbffc273c45d008dff145597157d65ffdc0a20c3",
+  "platedVias": 1027,
+  "minimumActualViaDrillMm": 0.15,
+  "minimumActualViaLandMm": 0.25,
+  "legacyBoardMetadataMinimumViaDrillMm": 0.1,
+  "manufacturingApproval": false,
+  "baselineSha256": "7a6b0ad2826a9003a0c292847b4cc77396616909fc3547a544e917f00fbb568b",
+  "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "nativeBytes": 50290609,
+  "nativeRecords": 13387
+}

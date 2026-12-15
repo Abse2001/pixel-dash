@@ -1,3 +1,5 @@
+**Status amendment:** exact layout transfer and hash-checked replay completed from commit `9a0770d`; do not request that transfer again. See [current exact recovery](../exact-recovery/README.md). The102-check BSP build and compressed engineering image are preserved. Physical/vendor and missing calibrated TEM/deck inputs remain open. The original transfer steps below are historical.
+
 # HDMI continuation decision and next actions
 
 **Manufacturing HOLD.** No ordering, ready marking, merge or tscircuit publication. The cloud software build is engineering evidence, not a current-board release.

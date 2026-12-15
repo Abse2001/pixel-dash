@@ -1,3 +1,7 @@
+# Historical fresh-cloud recovery checkpoint
+
+**Superseded recovery blocker:** the exact delta/native geometry is now recovered and verified. See [active exact-recovery status](../exact-recovery/README.md). Earlier absent/pending statements below document the pre-transfer search phase; they are not current blockers. Software build completed with102passing static checks, not hardware qualification.
+
 # Fresh-cloud HDMI recovery checkpoint
 
 **New original-task route:** the bundle is visible in the original task file viewer, with a pending final-transfer approval and no verified download. See [transfer status](ORIGINAL-TASK-TRANSFER-STATUS.md). Prior missing/unavailable statements apply to this fresh environment.
