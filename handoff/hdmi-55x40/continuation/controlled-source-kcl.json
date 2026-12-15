@@ -1,0 +1,98 @@
+{
+  "scope": "Native source balance reproducibility diagnostic for sealed historical collocated deck; no calibrated incident/transmission wave or current-board conclusion",
+  "native": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "controlledDeckSha256": "f4f6f464c14089a246ad051f05382180ea5d724d2e14ae3dfaee5a66f2bc5343",
+  "parentCollocatedDeckSha256": "e8dd78e1349e6cd1ed97b13eec3870f47ed3c6e900f22adcaaa0c26970a8deca",
+  "sourceReadbackSha256": "883c043a2e64a9e7f14df853fd76ac03e0f90ab0c6608699d312d5b735114acb",
+  "rawEtSha256": "2e3d52b98edc641289700f358bb87d02e4839a2c57179edfa0bf32f2d01ddd1b",
+  "signedSourceAperNativeWaveformUnit": 5.234666145268889e-07,
+  "resistanceOhm": 100.0000068554406,
+  "method": "Interpolate source and resistor voltage onto native magnetic timestamps; explicit \u00b1half-step source timing sensitivity, no extrapolation; 1%-peak union active mask fixed across timing variants",
+  "windows": {
+    "prefix80": {
+      "timeSeconds": [
+        1.24994896177e-11,
+        6.36882698523e-10
+      ],
+      "samples": 51,
+      "activeSamples": 45,
+      "sourcePeakA": 3.1161899263417714e-07,
+      "shuntPeakA": 1.4776196666307275e-07,
+      "magneticPeakA": 1.73632685119e-07,
+      "sourceTimestampVariants": {
+        "nativeTimestamp": {
+          "normalizedKclRms": 0.009791327542152206,
+          "peakKclA": 1.9404464150873884e-09,
+          "netSignedKclChargeC": -1.8364364513252844e-21
+        },
+        "previousEHalfStep": {
+          "normalizedKclRms": 0.008771797910862687,
+          "peakKclA": 1.733795895958639e-09,
+          "netSignedKclChargeC": -1.8347238416956176e-21
+        },
+        "nextEHalfStep": {
+          "normalizedKclRms": 0.01081483105888138,
+          "peakKclA": 2.147096869059811e-09,
+          "netSignedKclChargeC": -1.8382537542068458e-21
+        }
+      }
+    },
+    "prefix90": {
+      "timeSeconds": [
+        1.24994896177e-11,
+        7.2429634777e-10
+      ],
+      "samples": 58,
+      "activeSamples": 50,
+      "sourcePeakA": 3.1161899263417714e-07,
+      "shuntPeakA": 1.4776196666307275e-07,
+      "magneticPeakA": 1.73632685119e-07,
+      "sourceTimestampVariants": {
+        "nativeTimestamp": {
+          "normalizedKclRms": 0.009792744548845177,
+          "peakKclA": 1.9404464150873884e-09,
+          "netSignedKclChargeC": 8.21768247567824e-22
+        },
+        "previousEHalfStep": {
+          "normalizedKclRms": 0.008773829593818392,
+          "peakKclA": 1.733795895958639e-09,
+          "netSignedKclChargeC": 8.234808571974908e-22
+        },
+        "nextEHalfStep": {
+          "normalizedKclRms": 0.010815707187704483,
+          "peakKclA": 2.147096869059811e-09,
+          "netSignedKclChargeC": 8.199509446862626e-22
+        }
+      }
+    },
+    "full": {
+      "timeSeconds": [
+        1.24994896177e-11,
+        7.99222332838e-10
+      ],
+      "samples": 64,
+      "activeSamples": 54,
+      "sourcePeakA": 3.1161899263417714e-07,
+      "shuntPeakA": 1.4776196666307275e-07,
+      "magneticPeakA": 1.73632685119e-07,
+      "sourceTimestampVariants": {
+        "nativeTimestamp": {
+          "normalizedKclRms": 0.00979178515883446,
+          "peakKclA": 1.9404464150873884e-09,
+          "netSignedKclChargeC": -3.547274474541518e-24
+        },
+        "previousEHalfStep": {
+          "normalizedKclRms": 0.00877328752800958,
+          "peakKclA": 1.733795895958639e-09,
+          "netSignedKclChargeC": -1.8346648448746785e-24
+        },
+        "nextEHalfStep": {
+          "normalizedKclRms": 0.010814360547258671,
+          "peakKclA": 2.147096869059811e-09,
+          "netSignedKclChargeC": -5.364577356102909e-24
+        }
+      }
+    }
+  },
+  "complianceEstablished": false
+}
