@@ -1,0 +1,497 @@
+{
+  "inputSha256": "136a9374bee67311f02f71611fd019f8b0cee349496c8da599ed05ed4b7a6e25",
+  "candidateSha256": "d694cab87771b13afd352ea96aaf8dea63be4d822c45636059f0a2670da01df8",
+  "sourceTerminals": {
+    "HDMI_AVDD33": [],
+    "HDMI_1V2": [],
+    "GPIO_1V8": [],
+    "HDMI_AVDD12": [],
+    "HDMI_3V3": []
+  },
+  "removed": [
+    {
+      "type": "pcb_via",
+      "id": "m_via_702",
+      "net": "GPIO_1V8",
+      "sha256": "161b0fcd356af235689946a319ca20f79e6f48ba0646120acb56a6d8a325a0db"
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_713",
+      "net": "GPIO_1V8",
+      "sha256": "a0fd7f0bc09da994ee28a4b1ab000b7f55daf29be9d76991aabdcc5d30be9643"
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_717",
+      "net": "GPIO_1V8",
+      "sha256": "3167726f2db748f8e9343e23a76bf9ac1d304bad625fc6cb364a4d4beba903c1"
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_766",
+      "net": "HDMI_3V3",
+      "sha256": "042f18b4cd55e108c9c0aa65d023e04fba69e9416c370d81b8d81f11772c5df1"
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_854",
+      "net": "HDMI_3V3",
+      "sha256": "3514edb90111fbe78f8b854e247e6cc473bb3882edb4835305be810f679a8c10"
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_873",
+      "net": "HDMI_1V2",
+      "sha256": "d14b417ff790dc5a38d861a17659634c1b1f70a8527efb2f397d0c1310f5de3a"
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_907",
+      "net": "GPIO_1V8",
+      "sha256": "98f9a635d52b88c49dc6961305ad3ddcab7fd6666f62f584af9456d7809f2fc4"
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_921",
+      "net": "HDMI_1V2",
+      "sha256": "df4a3054c308a408cb858508686b3ef714a86e86734ec24ef9066b4f23bf13f8"
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_931",
+      "net": "HDMI_3V3",
+      "sha256": "441ff79ba3ce583caefc485c1193d07954e9e03f03f82da521eda11eb0721525"
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_933",
+      "net": "HDMI_AVDD12",
+      "sha256": "434d506bc5472ec3b1fe389affc9bf9c85f977ab0995ff6ac7774cc2bde15dbc"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_0",
+      "net": "HDMI_3V3",
+      "sha256": "e67956531b20b2359162d1543389de5195a9ba61cb69eea027fe83f4ab266ae6"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_1",
+      "net": "HDMI_3V3",
+      "sha256": "16d3b1f0eb5831c395a813f95af34eeb0216d872526d4e09b4ccb0f6b57ff329"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_76_2",
+      "net": "HDMI_1V2",
+      "sha256": "a4f98e9753913ee8a6c83d167791f928609838f799b0f5cdae42df35e212f55c"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_76_3",
+      "net": "HDMI_1V2",
+      "sha256": "5d6c07dbfff2af8afa169523f19def63af84ca5b894ea72df56c7b1e7223d0db"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_76_4",
+      "net": "HDMI_1V2",
+      "sha256": "9714587ebc76b28c15390419753e4e44367bfc5078c3172f2f4b67d74b38cf4d"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_76_8",
+      "net": "HDMI_1V2",
+      "sha256": "97b62cfac025fcb7fb22a7014f47196e3c3ee95b86698014c1b8f812274ae4ae"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_76_9",
+      "net": "HDMI_1V2",
+      "sha256": "dc180fca39c0ab1fd912ea79dccef3b4ad77f1bb55399e23f559f8e5ce710b78"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_73_0",
+      "net": "GPIO_1V8",
+      "sha256": "265e86f98a8d81f81f9bc83966df9efc9c2c8e9e617754e7b959d097496b0b70"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_73_1",
+      "net": "GPIO_1V8",
+      "sha256": "b96fd68d5413e9100e6d3a2f46731d174818069aa27403e191ed8cf55ea971dd"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_76_12",
+      "net": "HDMI_1V2",
+      "sha256": "49a9bc5d8547593f43df8468a9e7816185fc1db9f2dd9f8a38ace778b204c6f0"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_76_13",
+      "net": "HDMI_1V2",
+      "sha256": "dd934978aba2795bd48c416f51aa924bddb18244a7c4ba8ef8a78c9192e8de0d"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_76_14",
+      "net": "HDMI_1V2",
+      "sha256": "3de92bd7063477aef3fc3a5724c2a13c7ab01e63ab8c1e9cc9a83b89d978862b"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_76_15",
+      "net": "HDMI_1V2",
+      "sha256": "ed075d548f3fe88446524ed63fc44d4af3bcdf9a83f9a9c09df42c4847dea746"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_5",
+      "net": "HDMI_3V3",
+      "sha256": "e6f56127fb4f18e10d60bbd114ed71576041eed8cb7f66bc5d0aaee13c8aa398"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_6",
+      "net": "HDMI_3V3",
+      "sha256": "6e5f263c3d05513858afca98d055b24c58f394d3b13a2192585045e2c49f82e5"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_7",
+      "net": "HDMI_3V3",
+      "sha256": "79d8e0d836366ddf7a3a04e6b6c8c633ab73fca9b784af5757811eb796d278c6"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_8",
+      "net": "HDMI_3V3",
+      "sha256": "a0502fc0ba0e7c83d51da979a8625e172d6e365c8d2e7bb38826476100087578"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_9",
+      "net": "HDMI_3V3",
+      "sha256": "3bf2361bc43708b1685670cea4063885183da17b5a8aafc3eae92546b81b6a86"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_10",
+      "net": "HDMI_3V3",
+      "sha256": "b462c4a696628a8dd5823b0708763a154838d76582d14d176473755191603a1d"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_11",
+      "net": "HDMI_3V3",
+      "sha256": "edfa63e19d57521725c4b488ca55153ba3d709abaa3b7787b1decedf0c96438b"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_12",
+      "net": "HDMI_3V3",
+      "sha256": "44617a0bf7744cfcfb22fc0f2f99f36db8d542045bb1b1c54cd11230b15ff64f"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_13",
+      "net": "HDMI_3V3",
+      "sha256": "a997aad2890aed049a9b4df369e3ce1c76d5724c653d5bb9006201eaf9914725"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_14",
+      "net": "HDMI_3V3",
+      "sha256": "c3ec16c7ffe288dfec142e1e56ad687cc6ae510e62b13c3c8589214fee089b14"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_15",
+      "net": "HDMI_3V3",
+      "sha256": "680ab7a5c0ea1b49f26ade7185b77b9108b6deb5b0eadf9cf7029b73959ff6e1"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_16",
+      "net": "HDMI_3V3",
+      "sha256": "439ff9ad5666e77bd2acd9204059546ca7f0bf9b01839d11a4492b5dc23143df"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_17",
+      "net": "HDMI_3V3",
+      "sha256": "c5ea2ec12df67ef4dd0699865e33c270621f257fcbd353dd0160a0ebc09bd2e5"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_18",
+      "net": "HDMI_3V3",
+      "sha256": "9398a1a85397821f9164d2ec71a919334f606610ae2933345a1bd614df9fb0cc"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_19",
+      "net": "HDMI_3V3",
+      "sha256": "83734d2c74bb26bef96da43f353f58675ab1176d5f2f49055c363cacf858e5d1"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_20",
+      "net": "HDMI_3V3",
+      "sha256": "1139513bc8bf80e1c620d2b95297802e7381a75f002571c778961d1c406753b4"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_21",
+      "net": "HDMI_3V3",
+      "sha256": "568542323e1207917380d566c4b19d17eec2901980d63747ffc47bf68dd165e2"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_22",
+      "net": "HDMI_3V3",
+      "sha256": "15614892940efddbf24a808c2ed79263858fabbdd83894724bdc26822d31ebf7"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_23",
+      "net": "HDMI_3V3",
+      "sha256": "9558561339af2f2de91277f0fdbb1da2530060830985c5d3f76e872551ba9c9f"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_24",
+      "net": "HDMI_3V3",
+      "sha256": "a62a2c37120010b68b5041fe26d8ca6cf25c624897644bfb50d6860d03e55d85"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_25",
+      "net": "HDMI_3V3",
+      "sha256": "10b2073821496f8391f46a87510b2a07a0fcca94bae9288d4d41efa9c833dbf0"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_26",
+      "net": "HDMI_3V3",
+      "sha256": "5e388180b5c5f8e05a50a39b4830e5420cabdd29cfffef9fdac9d87e56a009b4"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_27",
+      "net": "HDMI_3V3",
+      "sha256": "af7ecaaf8a1147a8cb6bc21719618ae6be932acb8657ce3c78f9c3e2f7e4f828"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_28",
+      "net": "HDMI_3V3",
+      "sha256": "b559a14a37b3f3dd854c70f866365aab29de805e90f0a75bcf782737b21c969f"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_29",
+      "net": "HDMI_3V3",
+      "sha256": "e8ba2a6ed1922f68451a9e0a4041f5eee5dd7131b3f4a057428789e8eef4b19c"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_30",
+      "net": "HDMI_3V3",
+      "sha256": "088f5ccd223d5dbf6d36507a87f1884b34920d99e7be601281eae159cda439b5"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_31",
+      "net": "HDMI_3V3",
+      "sha256": "393f4e2fbf5a47996aa1ddc644123ebde907ccea6fd3787df8d938e809bdf944"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_32",
+      "net": "HDMI_3V3",
+      "sha256": "22fe37cd8667b92806b45a4dd9222942ebb920463fd362154671dec37ded4c2b"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_33",
+      "net": "HDMI_3V3",
+      "sha256": "f0c9972d19294578ae874abc6900455afd86d6f48ecb064ab4cd0cf24f25c345"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_34",
+      "net": "HDMI_3V3",
+      "sha256": "88ec874ea690b3d1b413b1c82d03116d35b646bdd4e0d256f2716fdaf70d780d"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_35",
+      "net": "HDMI_3V3",
+      "sha256": "8e3ae28c6ae689feeb6051ca7c7ef9aceae1f8376352d950747ebf0e6ca23a8b"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_43",
+      "net": "HDMI_3V3",
+      "sha256": "564ed9d5412674ecd4f5344f6d2e0f8f46c5bb17bb7037a182e1fa86a2819d1d"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_44",
+      "net": "HDMI_3V3",
+      "sha256": "fab9418da02f7321dba371d0de153ffea116697f94f12ac2b3324087bc8bcf0e"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_45",
+      "net": "HDMI_3V3",
+      "sha256": "362d808f4f668e690f4496a68db701560035eecb5c60cd3e21b982b3e4a247b4"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_46",
+      "net": "HDMI_3V3",
+      "sha256": "a83d6157172afe294eca2478f6562897642b607fc140d36a9a7b85165033b3ca"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_47",
+      "net": "HDMI_3V3",
+      "sha256": "43290b521d45d85f306796370eef31dc1d9070bd124cd31a05c77b0c56300111"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_48",
+      "net": "HDMI_3V3",
+      "sha256": "e0338c686a1370637d913d1052780c1614785d6ea886a04c4e390c8803c39547"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_49",
+      "net": "HDMI_3V3",
+      "sha256": "2604fe6395eae6e82ddb04b699124f692fa09360af1dcc2c1daa23f9254b614d"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_50",
+      "net": "HDMI_3V3",
+      "sha256": "009a7a8c7ae0e7b0bb6c8c2c1c400584de80048c0079cc04dc162d5eda5dfd93"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_51",
+      "net": "HDMI_3V3",
+      "sha256": "b3ab794bf66f2ab4755d8b9d38e256028db19da2fc561d23735c3e8ccf122c0b"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_52",
+      "net": "HDMI_3V3",
+      "sha256": "7874f5f56225b3e60b76a592bcc912bfeef6c6f2e0a03bc29c5a1fa528652363"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_53",
+      "net": "HDMI_3V3",
+      "sha256": "60c56cee6778becb517dd01c2ce75e502a50a892d1cedb34282a32fe6c2e0335"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_54",
+      "net": "HDMI_3V3",
+      "sha256": "eefdaf9eabd06e38af8e8780d019a05effbb04f1f7db7b32f85e94267791f963"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_55",
+      "net": "HDMI_3V3",
+      "sha256": "b6754fc76120181445919054b3e62f784ddf5fbefdc6a0931970e911bd82e34f"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_76_16",
+      "net": "HDMI_1V2",
+      "sha256": "2379e5ec58383b73608f99aa4b2cf2fbacaf0448c461e1334526b033ccbcb564"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_57",
+      "net": "HDMI_3V3",
+      "sha256": "539c9e052f1a837ae6b1cf2eae582fffc2deae925312be8e2342a6da0a4051ed"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_58",
+      "net": "HDMI_3V3",
+      "sha256": "cb28dc454c303f24ce41e2acbfb3676038267d9739c80e13bda32caff1f62cba"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_59",
+      "net": "HDMI_3V3",
+      "sha256": "3a3ffa72bf2c8b3d776448062a706143f9f1a39daba43188641cc7d4f85bd153"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_77_1",
+      "net": "HDMI_AVDD12",
+      "sha256": "25e691109c8dd395d6ea014e152d13b4c2667b35a47c50bcfb94a56ed4dae449"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_76_17",
+      "net": "HDMI_1V2",
+      "sha256": "8d6865aaed16c2b152135afaac20fcae82e9f48c48c86ebcd819f116856c992c"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_77_3",
+      "net": "HDMI_AVDD12",
+      "sha256": "884bcfeded63d329f44a53a2bfd5851506901b0b6c5c4b7430f4540b308d8ae9"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_77_4",
+      "net": "HDMI_AVDD12",
+      "sha256": "2f7115bbd532ae671a133e5a128973136108c702f0149f3fce03b76795a385aa"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_60",
+      "net": "HDMI_3V3",
+      "sha256": "c781f700ed8c9ede45a84558a385d6cb41e7c7a2bcd155ebf10ff709cef802df"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_75_2",
+      "net": "HDMI_AVDD33",
+      "sha256": "8084619c724a80541459f663f35a3ced23b5630745f5b701aa27967936c65244"
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_net_74_61",
+      "net": "HDMI_3V3",
+      "sha256": "888c150327a78ce084b8cc07adbce900b2bc0aea89658e00e90aaf8ff15857d1"
+    },
+    {
+      "type": "pcb_copper_pour",
+      "id": "m_pour_3334",
+      "net": "GPIO_1V8",
+      "sha256": "9de5b95d33915d3c293b7413f7dd1791359d6f4b526b237c1f76409ab1693cfd"
+    },
+    {
+      "type": "pcb_copper_pour",
+      "id": "m_pour_3679",
+      "net": "GPIO_1V8",
+      "sha256": "63431583efc59263b49b930f7adcc5e35ffce7e04d9ec36d4dbe3a3781e71cb3"
+    }
+  ],
+  "remainingOtherRecordsUnchanged": true,
+  "approvedDdrLedgerPassed": true,
+  "fullDrcPassed": false,
+  "manufacturingHold": true
+}

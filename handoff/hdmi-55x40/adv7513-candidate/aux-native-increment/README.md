@@ -1,0 +1,11 @@
+# Incomplete VGA / AUX300 native integration
+
+The local reversible candidate integrates the exact revised power fragment `ab2f9558` and its `3d8f06c3` source-binding contract. It retires the six original CM4 3.3 V buck components, places all 23 new power parts, binds the carrier-side loads to the limited output, and assigns eight carrier input/output pads unique isolated source keys. Original connector lands are retained; old attached route/via objects are removed and pours cut with 0.101 mm clearance. The protected module input remains VIN_5V, fed through the new AUX eFuse. New power routes remain open.
+
+Candidate `136a9374` passes schema validation on 1367 new records and the power worker's source-only endpoint audit. Actual copper fails: 235 metal nets, 76 disconnected nets, 131 short contacts and 423 foreign spacing findings. There are zero internal new-pad spacing findings. All 1402 selected original CPU, DRAM and connector lands/ports plus DDR/mechanical objects are unchanged; the eighteen-record DDR reference ledger also passes.
+
+The separately reconstructible cleanup `d694cab8` removes 80 remaining old frontend rail metal objects. Each of HDMI_1V2, HDMI_3V3, HDMI_AVDD12, HDMI_AVDD33 and GPIO_1V8 has zero remaining source terminals before removal. Every removed object is hash-listed. Other records remain identical. This reduces failures to 230 metal nets, 72 disconnected nets, 117 short contacts and 375 foreign spacing findings. Schema and frozen DDR ledger still pass. It does not fix the unrouted additions or inherited video collisions.
+
+The connectivity producer now also rebinds connector roles and removes their legacy route-label overrides from checker metadata. Its unchanged-copper baseline replay reproduces the prior 220 nets / 66 disconnected / 97 contacts. Geometry always comes from the actual native bytes.
+
+These are editable, incomplete engineering trials, separate from original 957df71c and the MS7210 candidate. No DC, DRC, body, CAM, thermal, hardware sequencing or manufacturing pass is claimed. The source-isolated AUX5 input and AUX300 output limit are explicit feature changes; prior 600 mA stress remains a separate future harness profile. Manufacturing HOLD remains.

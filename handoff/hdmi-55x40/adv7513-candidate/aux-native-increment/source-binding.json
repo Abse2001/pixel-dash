@@ -1,0 +1,97 @@
+{
+  "profile": "AUX300-3V3",
+  "fragmentSha256": "ab2f95589d03a1c434fe0c12e4a6d6a906aa052db41d6bc9fcf61492e9d3b356",
+  "existingNativeModified": false,
+  "retireComponents": [
+    "U_CM4_3V3",
+    "L_CM4_3V3",
+    "C_CM4_3V3_IN",
+    "C_CM4_3V3_OUT",
+    "R_CM4_3V3_FB1",
+    "R_CM4_3V3_FB2"
+  ],
+  "protectedModuleInputNet": "VIN_5V",
+  "externalAuxInputNet": "AUX5V_IN",
+  "externalAux5vConnection": "J_AUX_WIRE.pin1 -> U_AUX_EFUSE.pin5; U_AUX_EFUSE.pin6 -> VIN_5V. No carrier5VpowerOR.",
+  "isolatedCarrierPads": {
+    "77": "AUX300_ISOLATED_J1_77",
+    "79": "AUX300_ISOLATED_J1_79",
+    "81": "AUX300_ISOLATED_J1_81",
+    "83": "AUX300_ISOLATED_J1_83",
+    "85": "AUX300_ISOLATED_J1_85",
+    "87": "AUX300_ISOLATED_J1_87",
+    "88": "AUX300_ISOLATED_J1_88",
+    "90": "AUX300_ISOLATED_J1_90"
+  },
+  "moveFromCM4_3V3ToLimited": {
+    "J1": [
+      "pin84",
+      "pin86"
+    ],
+    "U_CARRIER_LEVEL": [
+      "pin14"
+    ],
+    "U_CARRIER_I2C": [
+      "pin8"
+    ],
+    "C_TX_B": [
+      "pin1"
+    ],
+    "C_I2C_B": [
+      "pin1"
+    ],
+    "C_CARRIER_HOLD": [
+      "pin1"
+    ],
+    "U_EXTRST": [
+      "pin6"
+    ],
+    "C_EXTRST": [
+      "pin1"
+    ],
+    "R_EXTRST_OUT": [
+      "pin2"
+    ],
+    "R_SDA0_OUT": [
+      "pin2"
+    ],
+    "R_SCL0_OUT": [
+      "pin2"
+    ],
+    "R_SD_PWR_OUT": [
+      "pin2"
+    ],
+    "R_WARM_MR": [
+      "pin2"
+    ],
+    "U_CM4_PG3": [
+      "pin5"
+    ]
+  },
+  "keepRawCM4_3V3": [
+    "U_ADV_1V8.pin6",
+    "U_ADV_1V8.pin4",
+    "R_CM4_EN1V8.pin1",
+    "U_CARRIER_DISCHARGE.pin5",
+    "C_CARRIER_DISCHARGE.pin1",
+    "newprecisionbuckfeedbackandoutputcaps",
+    "U_CARRIER_LIMIT.pin1",
+    "C_CARRIER_LIMIT_IN.pin1"
+  ],
+  "limiterEnable": "U_CARRIER_LIMIT.pin3 -> GPIO_IO",
+  "sequence": [
+    "GPIO_IO high enablesprecisionbuckandcarrierlimiter",
+    "Limited3.3 rises; existingU_CM4_PG3sense isLIMITED3.3",
+    "PG3/CM4_EN1V8 enablesinternalCM4_1V8",
+    "PG1/RUN_PG enablescarrierlevel/I2Cbuffers",
+    "loss oflimited3.3 resetsPG3, disablesinternal1.8, assertsRUN_PG low; timings/capacitivehold-up requirephysicalcapture"
+  ],
+  "noBackfeedChecks": [
+    "Each disconnectedJ1input/outputpad must have uniqueisolatedsourceportkey AND no electricalcopper path toanypowernet",
+    "CarrieroutputBsidebuffers andpullups poweredfromLIMITED3.3; no raw3.3 bypass",
+    "Only intentionalLIMITED3.3carrierpoweroutputisallowed; externaldriveofthatoutputnotpermittedinprofile",
+    "AUXeFuse trueRCB; validateauxOFF/carrierON,auxON/carrierOFF,allpowersequences,I/O injection andgroundreturn",
+    "No manufacturingpass untilactualnative206orchangednetcount connectivity,DRC,DC,perpin/groundcurrentandmountedtests"
+  ],
+  "full600PreservedAsSeparateFutureHarness": true
+}

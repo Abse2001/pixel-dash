@@ -24,6 +24,16 @@ for r in cj:
   for hint in hints:
    if hint:part['nets'][hint]=net
  assigned+=1
+# Connector labels are authored native identities too. Rebind role/route overrides,
+# rather than leaving legacy connector power labels after an explicit power split.
+connector_labels={}
+for r in cj:
+ if r['type']=='source_port' and sc.get(r['source_component_id']) in ['J1','J2']:
+  key=r.get('subcircuit_connectivity_map_key')
+  if key in labels:connector_labels[(sc[r['source_component_id']],r['name'])]=next(iter(labels[key]))
+for q in plan['pins']:
+ if (q['conn'],q['pin']) in connector_labels:q['role']=connector_labels[(q['conn'],q['pin'])]
+route_meta=json.loads((a.output/'routes.json').read_bytes());route_meta['nets']={k:v for k,v in route_meta['nets'].items() if (v.get('conn'),v.get('pin')) not in connector_labels};(a.output/'routes.json').write_text(json.dumps(route_meta)+'\n')
 plan['parts']=list(parts.values());(a.output/'plan.json').write_text(json.dumps(plan,indent=1)+'\n');env=dict(os.environ,FEASIBILITY_CIRCUIT=str(native),EXACT_REPORT=str(a.output/'exact-report.json'),OPENBLAS_NUM_THREADS='1',OMP_NUM_THREADS='1');start=time.monotonic();command=[sys.executable,str(a.output/'check-rendered-connectivity.py')]
 with (a.output/'checker.log').open('xb') as log:proc=subprocess.run(command,cwd=a.output,env=env,stdout=log,stderr=subprocess.STDOUT,timeout=300)
 report=json.loads((a.output/'exact-report.json').read_bytes());summary=dict(scope='Existing exact rendered-copper entrypoint on INCOMPLETE native candidate; pad labels rebound from actual authored native keys; old routes/pours files retained only as checker compatibility metadata, not substituted geometry',candidateSha256=sha(raw),checkerSha256=sha((a.output/'check-rendered-connectivity.py').read_bytes()),extractorSha256=sha((a.output/'check-locked-routing-feasibility.py').read_bytes()),boundPlanSha256=sha((a.output/'plan.json').read_bytes()),sourcePortsBound=assigned,exitCode=proc.returncode,elapsedSeconds=time.monotonic()-start,netCount=report['netCount'],disconnectedNets=report['disconnectedNets'],shortContactCount=len(report['shorts']),shortContacts=report['shorts'],geometricCopperPass=report['pass_'],sourceOnlyUnplacedPartsNotCovered=True,manufacturingHold=True);(a.output/'connectivity-summary.json').write_text(json.dumps(summary,indent=2)+'\n');print(json.dumps({k:v for k,v in summary.items() if k!='shortContacts'},indent=2));raise SystemExit(0 if proc.returncode in [0,1] else proc.returncode)
