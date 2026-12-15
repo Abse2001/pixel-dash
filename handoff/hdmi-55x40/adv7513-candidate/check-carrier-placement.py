@@ -3,9 +3,9 @@
 import argparse,gzip,hashlib,json,math,importlib.util
 from pathlib import Path
 from shapely.geometry import Point,box
-p=argparse.ArgumentParser();p.add_argument('before',type=Path);p.add_argument('directory',type=Path);a=p.parse_args();load=lambda p:json.loads(gzip.decompress(p.read_bytes()));old=load(a.before);r=load(a.directory/'native-floorplan.circuit.json.gz');cid='pcb_component_174';c=next(q for q in r if q['type']=='pcb_component' and q['pcb_component_id']==cid);center=c['center'];layer=c['layer'];beforepads={q['pcb_smtpad_id']:q for q in old if q['type']=='pcb_smtpad' and q['pcb_component_id']==cid};pads=[q for q in r if q['type']=='pcb_smtpad' and q['pcb_component_id']==cid];assert len(pads)==8
+p=argparse.ArgumentParser();p.add_argument('before',type=Path);p.add_argument('directory',type=Path);a=p.parse_args();load=lambda p:json.loads(gzip.decompress(p.read_bytes()));old=load(a.before);r=load(a.directory/'native-floorplan.circuit.json.gz');cid='pcb_component_174';c=next(q for q in r if q['type']=='pcb_component' and q['pcb_component_id']==cid);center=c['center'];layer=c['layer'];oldc=next(q for q in old if q['type']=='pcb_component' and q['pcb_component_id']==cid);beforepads={q['pcb_smtpad_id']:q for q in old if q['type']=='pcb_smtpad' and q['pcb_component_id']==cid};pads=[q for q in r if q['type']=='pcb_smtpad' and q['pcb_component_id']==cid];assert len(pads)==8
 for q in pads:
- o=beforepads[q['pcb_smtpad_id']];wantx=center['x']+(o['x']-23.6)*(-1 if layer=='bottom' else 1);wanty=center['y']+o['y']+11;assert math.isclose(q['x'],wantx,abs_tol=1e-10) and math.isclose(q['y'],wanty,abs_tol=1e-10);assert q['pcb_port_id']==o['pcb_port_id'] and q['width']==o['width'] and q['height']==o['height']
+ o=beforepads[q['pcb_smtpad_id']];wantx=center['x']+(o['x']-oldc['center']['x'])*(-1 if layer!=oldc['layer'] else 1);wanty=center['y']+o['y']-oldc['center']['y'];assert math.isclose(q['x'],wantx,abs_tol=1e-10) and math.isclose(q['y'],wanty,abs_tol=1e-10);assert q['pcb_port_id']==o['pcb_port_id'] and q['width']==o['width'] and q['height']==o['height']
 # Keep body and maximum leads/land envelope distinct. Existing package fields are
 # only bounding boxes, so this is intentionally not the full package-body gate.
 envelope=box(center['x']-6.95/2,center['y']-5/2,center['x']+6.95/2,center['y']+5/2);near=[]

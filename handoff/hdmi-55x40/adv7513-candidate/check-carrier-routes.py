@@ -4,7 +4,7 @@ import argparse,gzip,hashlib,json,sys
 from pathlib import Path
 from shapely.geometry import Point,LineString
 from shapely.ops import unary_union
-p=argparse.ArgumentParser();p.add_argument('directory',type=Path);a=p.parse_args();here=Path(__file__).resolve().parent;source=(here/'audit-native-floorplan.py').read_text().split('tree=STRtree')[0];saved=sys.argv;sys.argv=['extract',str(a.directory)];ns={'__name__':'extract'};exec(compile(source,'audit-native-floorplan.py','exec'),ns);sys.argv=saved;geoms,meta=ns['geom'],ns['meta'];r=ns['r'];traces=[q for q in r if q['type']=='pcb_trace' and q['pcb_trace_id'].startswith('pcb_trace_adv_carrier_i2c_')];results=[];errors=[]
+p=argparse.ArgumentParser();p.add_argument('directory',type=Path);a=p.parse_args();here=Path(__file__).resolve().parent;source=(here/'audit-native-floorplan.py').read_text().split('tree=STRtree')[0];saved=sys.argv;sys.argv=['extract',str(a.directory)];ns={'__name__':'extract'};exec(compile(source,'audit-native-floorplan.py','exec'),ns);sys.argv=saved;geoms,meta=ns['geom'],ns['meta'];r=ns['r'];traces=[q for q in r if q['type']=='pcb_trace' and q['pcb_trace_id'].startswith(('pcb_trace_adv_carrier_i2c_','pcb_trace_adv_local_'))];results=[];errors=[]
 for q in traces:
  parts=[]
  for u,v in zip(q['route'],q['route'][1:]):

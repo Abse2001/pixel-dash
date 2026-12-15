@@ -1,0 +1,81 @@
+{
+  "inputSha256": "3c7a1e27915f8de8891da74e3b1491ff0861decf653d9a263b6d44ecff2fd00b",
+  "candidateSha256": "c4c22f2827a112b03dad1b67f8ec9d6d649074cca064594c41b906f4b9d06af6",
+  "scriptSha256": "065ae2de864c50fa4acde8cda66b5ac617dda25a999cd1f09b8bf831e9f47a79",
+  "allSourceViasPoursUnchanged": true,
+  "coreBulkPadPortXyPreserved": true,
+  "pmicCohortParts": 21,
+  "conservedSwitchLoops": [
+    {
+      "id": "source_trace_857_0",
+      "net": "PMIC_SW1",
+      "beforeLengthMm": 3.279898987322335,
+      "afterLengthMm": 3.279898987322335
+    },
+    {
+      "id": "source_trace_858_0",
+      "net": "PMIC_SW2",
+      "beforeLengthMm": 3.280609594546356,
+      "afterLengthMm": 3.2806095945463563
+    },
+    {
+      "id": "source_trace_860_0",
+      "net": "PMIC_SW3",
+      "beforeLengthMm": 1.8035533905932748,
+      "afterLengthMm": 1.8035533905932748
+    }
+  ],
+  "localRepairs": {
+    "C_PMIC_LDO2": {
+      "center": {
+        "x": 18.4,
+        "y": 2.2
+      },
+      "layer": "bottom",
+      "findings": [
+        {
+          "kind": "allDrillToPad",
+          "pad": "pcb_smtpad_735",
+          "via": "m_via_381",
+          "distanceMm": 0.06249999999999929
+        }
+      ],
+      "bodyAllDrillAndProposedHeadPassed": false,
+      "nearestHoleCenterToBodyMm": 14.63497994031615
+    },
+    "C_PMIC_OUT2": {
+      "center": {
+        "x": 23.5,
+        "y": 12.8
+      },
+      "layer": "top",
+      "findings": [
+        {
+          "kind": "body",
+          "ref": "U_CM4_PG3",
+          "distanceMm": 0.0
+        }
+      ],
+      "bodyAllDrillAndProposedHeadPassed": false,
+      "nearestHoleCenterToBodyMm": 2.60045754638276
+    }
+  },
+  "findings": [
+    {
+      "owner": "C_PMIC_LDO2",
+      "kind": "allDrillToPad",
+      "pad": "pcb_smtpad_735",
+      "via": "m_via_381",
+      "distanceMm": 0.06249999999999929
+    },
+    {
+      "owner": "C_PMIC_OUT2",
+      "kind": "body",
+      "ref": "U_CM4_PG3",
+      "distanceMm": 0.0
+    }
+  ],
+  "scope": "Actual two local capacitor repair bodies, every via drill-to-pad, proposed screw-head radius; other cohort placement/global copper still independently failing",
+  "fullNativeElectricalPassed": false,
+  "manufacturingHold": true
+}
