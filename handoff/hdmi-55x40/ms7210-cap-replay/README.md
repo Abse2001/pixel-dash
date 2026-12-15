@@ -1,0 +1,13 @@
+# Canonical MS7210 image replay after the 74.25 MHz source cap
+
+The actual current `software/am3354-cm4/build.sh` completed with exit0 and all103static verifier checks passed. All reported software-source hashes match the unchanged canonical tree at source baseline b08eecc. This is separate from the ADV diagnostic image: it retains the MS7210 panel/startup program and the current74.25MHz Linux cap. No native board geometry was changed.
+
+The cached build was explicitly refreshed using the current defconfig, U-Boot source dirclean/repatch (the embedded DTS changed), Linux reconfigure/DTS refresh and then the real build entry point. `run-replay.py BUILD_DIRECTORY --host-tools PREFIX` reproduces that sequence when reusing the prior build tree. Host tools in this Cloud prefix are the already preserved cpio/rsync/bc/libpopt prerequisites, not new credential or system configuration. A clean build can instead use the normal canonical build.sh entry point and standard Buildroot host prerequisites.
+
+The retained6,305,204-byte engineering image has compressed SHA-256`077e0f8126b84a47fd644d5b2b98fba18f6b387b2443bc7faab9b3f5fccb39e7`. Decompression was independently checked against202,375,168raw bytes / SHA-256`a360c72213d919424d637fb5ad19bd1764590e74531e31605632725d6a65b500`. Raw image and build tree are excluded. BR2_REPRODUCIBLE remains disabled; these exact bytes and source receipts are retained without a byte-identical independent rebuild claim.
+
+The actual verifier rejects an isolated compiled-DTB cap change74.25→148.5MHz, reporting both the cap failure and the mismatch with the DTB actually inside the FAT boot image. Reproduce with `check-clock-negative.py BUILD_OUTPUT REPORT.json`. The negative test uses copies/symlinks and leaves the original compiled image and DTB unchanged.
+
+The Linux cap is consumed by the real tilcdc mode-validation path. The matching U-Boot DTS property is source consistency, not a tested U-Boot display cap. CPU600MHz alone does not prove all LCDC/L3/core OPP100 operating conditions; physical clock/supply/readback requirements remain open. The copied public MS7210 initialization table is not promoted to manufacturer-guaranteed register semantics by an image build.
+
+The prior102-check image remains preserved in release-replay for its earlier source revision. This103-check receipt supersedes the specific current-cap image mismatch. It is not a hardware boot, DDR PHY calibration, measured LCD/HDMI timing, regulator thermal test or manufacturing approval. The canonical image and the separately named ADV disabled-video diagnostic image must never be interchanged.

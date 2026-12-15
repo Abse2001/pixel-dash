@@ -1,0 +1,53 @@
+{
+  "state": "completed",
+  "steps": [
+    {
+      "command": [
+        "make",
+        "-C",
+        "/workspace/hdmi-release-build/buildroot-2025.02.20",
+        "O=/workspace/hdmi-release-build/output",
+        "BR2_EXTERNAL=/workspace/hdmi-ms-bsp/software/am3354-cm4",
+        "am3354_cm4_defconfig"
+      ],
+      "exitCode": 0
+    },
+    {
+      "command": [
+        "make",
+        "-C",
+        "/workspace/hdmi-release-build/buildroot-2025.02.20",
+        "O=/workspace/hdmi-release-build/output",
+        "BR2_EXTERNAL=/workspace/hdmi-ms-bsp/software/am3354-cm4",
+        "uboot-dirclean"
+      ],
+      "exitCode": 0
+    },
+    {
+      "command": [
+        "make",
+        "-C",
+        "/workspace/hdmi-release-build/buildroot-2025.02.20",
+        "O=/workspace/hdmi-release-build/output",
+        "BR2_EXTERNAL=/workspace/hdmi-ms-bsp/software/am3354-cm4",
+        "-j2",
+        "linux-reconfigure"
+      ],
+      "exitCode": 0
+    },
+    {
+      "command": [
+        "/workspace/hdmi-ms-bsp/software/am3354-cm4/build.sh",
+        "/workspace/hdmi-release-build"
+      ],
+      "exitCode": 0
+    }
+  ],
+  "passedEntryPoint": true,
+  "elapsedSeconds": 130.19,
+  "abortReason": null,
+  "maxChildRssKiB": 356868,
+  "logSha256": "271cedfd74e394a54cd90bd78aa4d27d39cb9de9984f3aaefa56e5bb1eadb477",
+  "hardwareBootTested": false,
+  "manufacturingApproval": false
+}
