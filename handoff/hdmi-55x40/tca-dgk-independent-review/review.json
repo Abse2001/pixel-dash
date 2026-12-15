@@ -1,0 +1,117 @@
+{
+  "scope": "Independent primary DGK pin/land + old source identity audit; extract actual placed coupon.",
+  "nativeSha256": "af69660668ab29c606663e2b066518b88aa431822fc5386820a5816ea79c0efe",
+  "baselineSha256": "8e7deae0f92fe9152d22b1a14088e6738e155ceba486d223dd8f4ff8834b87d3",
+  "checkerSha256": "90e67c435dda4ab9bfe51c84331657adaf7f83d8294761d83f3ec397887c1484",
+  "couponSha256": "57d8de4249f1f0a9efe47acd8cc40b60529473e99a7eef43b6af6623166e64ca",
+  "checks": 63,
+  "passed": true,
+  "errors": [],
+  "pinFunctions": [
+    {
+      "pin": 1,
+      "function": "VCCA",
+      "net": "GPIO_IO",
+      "sourcePort": "source_port_1038"
+    },
+    {
+      "pin": 2,
+      "function": "SCLA",
+      "net": "SCL0",
+      "sourcePort": "source_port_1039"
+    },
+    {
+      "pin": 3,
+      "function": "SDAA",
+      "net": "SDA0",
+      "sourcePort": "source_port_1040"
+    },
+    {
+      "pin": 4,
+      "function": "GND",
+      "net": "GND",
+      "sourcePort": "source_port_1041"
+    },
+    {
+      "pin": 5,
+      "function": "EN",
+      "net": "RUN_PG",
+      "sourcePort": "source_port_1042"
+    },
+    {
+      "pin": 6,
+      "function": "SDAB",
+      "net": "SDA0_OUT",
+      "sourcePort": "source_port_1043"
+    },
+    {
+      "pin": 7,
+      "function": "SCLB",
+      "net": "SCL0_OUT",
+      "sourcePort": "source_port_1044"
+    },
+    {
+      "pin": 8,
+      "function": "VCCB",
+      "net": "CARRIER_3V3_LIMITED",
+      "sourcePort": "source_port_1045"
+    }
+  ],
+  "negativeControls": [
+    {
+      "case": "wrong-bottom-mirror",
+      "rejected": true,
+      "examples": [
+        "pin1 primary bottom position",
+        "pin1 PCB port binding/registration",
+        "pin1 explicit nominal paste"
+      ]
+    },
+    {
+      "case": "source-port-swapped",
+      "rejected": true,
+      "examples": [
+        "pin2 primary bottom position",
+        "pin1 primary bottom position"
+      ]
+    },
+    {
+      "case": "wrong-package",
+      "rejected": true,
+      "examples": [
+        "exact new package and retired supplier code"
+      ]
+    }
+  ],
+  "primary": {
+    "url": "https://www.ti.com/lit/ds/symlink/tca9517.pdf",
+    "sha256": "3affd28ba6c0ba3abf3bc58481efcd6518738b2d3d3547e1267508747b1681cd",
+    "revision": "SCPS242D",
+    "functionPdfPage": 4,
+    "orderTablePdfPage": 18,
+    "drawing": "DGK0008A4214862/A04/2023",
+    "outlinePdfPage": 25,
+    "landPdfPage": 26,
+    "packagePagesRenderedAndVisuallyInspected": true
+  },
+  "package": {
+    "bareBodyXYMaxMm": [
+      3.1,
+      3.1
+    ],
+    "moldFlashYEachSideMaxMm": 0.15,
+    "interleadFlashXEachSideMaxMm": 0.25,
+    "conservativeBodyXYMaxMm": [
+      3.6,
+      3.4
+    ],
+    "heightMaxMm": 1.1,
+    "canonicalFrame": "Xacross leadrows/Yalongpins atrotation0"
+  },
+  "rawVccaSourceEcoAdopted": false,
+  "rectangularCuDoesNotImplementPrimaryR05Corners": true,
+  "rectangularPasteNominalOnly": true,
+  "maskPasteStencilAndSolderQualified": false,
+  "fullNativeAndPhysicalMatingFitPassed": false,
+  "manufacturingHold": true
+}
