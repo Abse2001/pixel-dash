@@ -20,7 +20,7 @@ Reproduce with Shapely Python and the pinned inputs:
 
 ```sh
 python3 build-body-catalog.py /path/to/repository /tmp/body-catalog.json
-PYTHON audit-native-all-bodies.py NATIVE_RAW_JSON REPORT --expected-native-sha256 SHA256
+VENV_PYTHON REPO/source/pipeline/module/audit-native-all-bodies.py NATIVE_RAW_JSON REPORT --expected-native-sha256 SHA256
 python3 test-actual-entrypoint.py REPO FITTED_3V3_RAW V11_GZIP V11_BOUND_PLAN NODE_MODULES VENV_PYTHON FRESH_WORK RECEIPT
 ```
 

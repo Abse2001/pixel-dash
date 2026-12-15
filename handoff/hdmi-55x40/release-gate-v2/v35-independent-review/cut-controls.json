@@ -1,0 +1,25 @@
+{
+  "producerSha256": "85fd9dc16dd810044f3b3d09b1f534ca9f5ffbd5b0bfefdb55e9e4579eb0adb7",
+  "checkerSha256": "a2497021b476d7d3440d4240ac5ebdd5392a631ef55b37e67773a75495821c86",
+  "genuineRectangleIntersectionAreaMm2": 0.25,
+  "actualEmptyGeometryDistanceWasNonfinite": true,
+  "tests": [
+    {
+      "test": "actual-empty-genuine-cut",
+      "rejected": true
+    },
+    {
+      "test": "nonfinite-distance-with-positive-genuine-removed-area",
+      "rejected": true
+    },
+    {
+      "test": "actual-positive-cut-below-ddr-guard",
+      "rejected": true
+    },
+    {
+      "test": "actual-zero-area-boundary-touch-record-identity",
+      "passed": true
+    }
+  ],
+  "guardRelaxed": false
+}

@@ -1,0 +1,30 @@
+{
+  "runs": [
+    {
+      "script": "audit-pg-local.py",
+      "exitCode": 0,
+      "reportByteEqual": true,
+      "reportSha256": "e78482d7be7d1750f8e3610bfed8c5b912c84d8ba0c4b855a189e01a40cf4280"
+    },
+    {
+      "script": "check-placement-controls.py",
+      "exitCode": 0,
+      "reportByteEqual": true,
+      "reportSha256": "0f1bb385468a6bb28414b9187cd8c50e6b2e176bdf2b4f7c8745e9682e032712"
+    },
+    {
+      "script": "check-cap-envelope.py",
+      "exitCode": 0,
+      "reportByteEqual": true,
+      "reportSha256": "f75d0df166dcacdf1d1f17f6562772edfbc0f38c62efa3b7c8b7c6288faa82f6"
+    },
+    {
+      "script": "screen.py",
+      "exitCode": 0,
+      "reportByteEqual": true,
+      "reportSha256": "581f7c5cf5d2e3e1280d29d374063fbe7de969e693bf4bf381d67cedf36b9685"
+    }
+  ],
+  "manufacturingApproval": false,
+  "tnpu0603MaxBodyCorrectionPending": "1.60 to 1.70 mm; local candidate metadata is not body approval"
+}
