@@ -1,0 +1,3 @@
+Completed isolated-pair diagnostic, NOT HDMI qualification.
+
+Actual035 native,72000 timesteps,1.2002184ns nominal horizon, three threads, exit0/no guard. Final4f paste-only revision has identical modeled physics; actual run SHA remains035. PEC/lossless cropped Cu, floating100ohm references, neighboring lanes unterminated. Global energy -7.77dB is not insertion loss. Receiver final amplitude0.949%peak and last20% V²/R proxy0.233%, but90%-window to full spectral ratio varies7.09% at74.25MHz and16.75% at10GHz: not window-converged. All4lanes/common-ground load/mesh/material/calibration convergence remain open. Historical accepted-44.76dB energy residual is separately preserved and not a channel score.

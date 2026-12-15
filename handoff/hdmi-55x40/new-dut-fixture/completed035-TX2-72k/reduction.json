@@ -1,0 +1,453 @@
+{
+  "actualRunNativeSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+  "finalAssemblyNativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "finalAssemblyModeledPhysicsIdentityProof": "/workspace/hdmi-ms-final-rebind/modeled-physics-identity.json",
+  "inputDeckSha256": "c6c48688bfd9daf9580d2780b505742567425189f149d1ff32adc69c1d03d84c",
+  "scope": "COMPLETED isolatedTX2/croppedbareCu nominal diagnostic. Neighborsnotterminated, no loss/actualdriver/receiver/cable model; AIRcalnotapplied, no completeSparameters/qualification.",
+  "nativeSteps": 72000,
+  "nativeDtSecondsPrintedPrecision": 1.66697e-14,
+  "nativeHorizonSecondsApprox": 1.2002184e-09,
+  "terminalCommonWindowSeconds": [
+    8.33485223087e-15,
+    1.19861842962e-09
+  ],
+  "fullPlannedStepCapReached": true,
+  "fullSourceWaveformIncluded": true,
+  "lastReportedGlobalEnergyResidualDb": -7.77,
+  "historicalPilotAcceptedResidualDb": -44.76,
+  "globalEnergyIsNotHDMILoss": true,
+  "ports": {
+    "source": {
+      "capturedPeakAbsVoltage": 0.000409916527133,
+      "peakTimeSeconds": 2.87168998762e-10,
+      "endVoltageOverPeak": 0.015950994159814682,
+      "last20PctDissipationProxyFraction": 0.0038351860413707983,
+      "signedWorkProxyJ": 1.1694622535948522e-19,
+      "resistorDissipationProxyJ": 1.04975670565314e-19,
+      "loadHVsVOver100RmsDiagnostic": null
+    },
+    "receiver": {
+      "capturedPeakAbsVoltage": 0.000412699806475,
+      "peakTimeSeconds": 4.61967519748e-10,
+      "endVoltageOverPeak": 0.00949479960678724,
+      "last20PctDissipationProxyFraction": 0.002328816913650709,
+      "signedWorkProxyJ": 1.0506768163091122e-19,
+      "resistorDissipationProxyJ": 1.0507062989839716e-19,
+      "loadHVsVOver100RmsDiagnostic": 0.004023089339469554
+    }
+  },
+  "frequencyDiagnostics": [
+    {
+      "frequencyHz": 74250000.0,
+      "windows": [
+        {
+          "windowFraction": 0.8,
+          "loadedReflectedRatioRealImag": [
+            0.02143515173670004,
+            -0.018392770453204657
+          ],
+          "loadedReceivedRatioRealImag": [
+            1.0406347510801377,
+            -0.09662380696308895
+          ],
+          "unexcitedReceiverIncidentOverOutgoing": 8.082626833056824e-05,
+          "sourceVoltageIntegralAbsVs": 8.096959194337028e-15
+        },
+        {
+          "windowFraction": 0.9,
+          "loadedReflectedRatioRealImag": [
+            0.05755368643963794,
+            -0.034543658658869374
+          ],
+          "loadedReceivedRatioRealImag": [
+            1.0254245042506616,
+            -0.09398829899417901
+          ],
+          "unexcitedReceiverIncidentOverOutgoing": 9.07048006309081e-05,
+          "sourceVoltageIntegralAbsVs": 8.378731827895088e-15
+        },
+        {
+          "windowFraction": 1.0,
+          "loadedReflectedRatioRealImag": [
+            -0.028068689604956086,
+            6.188798654094182e-05
+          ],
+          "loadedReceivedRatioRealImag": [
+            0.9625149141163216,
+            -0.06707442547612058
+          ],
+          "unexcitedReceiverIncidentOverOutgoing": 3.831889640665726e-05,
+          "sourceVoltageIntegralAbsVs": 7.690607859657078e-15
+        }
+      ],
+      "receivedLoadedRatio90ToFullRelativeComplexDifference": 0.07091776272347818
+    },
+    {
+      "frequencyHz": 371250000.0,
+      "windows": [
+        {
+          "windowFraction": 0.8,
+          "loadedReflectedRatioRealImag": [
+            -0.01927913491570833,
+            -0.07557540915235389
+          ],
+          "loadedReceivedRatioRealImag": [
+            0.9150513275850439,
+            -0.4442002958956233
+          ],
+          "unexcitedReceiverIncidentOverOutgoing": 0.00021127448787381137,
+          "sourceVoltageIntegralAbsVs": 8.128751266052575e-15
+        },
+        {
+          "windowFraction": 0.9,
+          "loadedReflectedRatioRealImag": [
+            -0.03917672127920559,
+            -0.11108484280287473
+          ],
+          "loadedReceivedRatioRealImag": [
+            0.904708715484775,
+            -0.4278790812901491
+          ],
+          "unexcitedReceiverIncidentOverOutgoing": 5.922727582843975e-05,
+          "sourceVoltageIntegralAbsVs": 7.993966701316512e-15
+        },
+        {
+          "windowFraction": 1.0,
+          "loadedReflectedRatioRealImag": [
+            -0.00892387934602639,
+            -0.027780218570607543
+          ],
+          "loadedReceivedRatioRealImag": [
+            0.9332214936387332,
+            -0.36866382791643265
+          ],
+          "unexcitedReceiverIncidentOverOutgoing": 0.00011514556857717718,
+          "sourceVoltageIntegralAbsVs": 8.19706760119695e-15
+        }
+      ],
+      "receivedLoadedRatio90ToFullRelativeComplexDifference": 0.06549950786364073
+    },
+    {
+      "frequencyHz": 742500000.0,
+      "windows": [
+        {
+          "windowFraction": 0.8,
+          "loadedReflectedRatioRealImag": [
+            -0.09603474662453688,
+            -0.0789566838585589
+          ],
+          "loadedReceivedRatioRealImag": [
+            0.6370950252793679,
+            -0.7280324971396424
+          ],
+          "unexcitedReceiverIncidentOverOutgoing": 0.0003457402551108531,
+          "sourceVoltageIntegralAbsVs": 8.439399164936853e-15
+        },
+        {
+          "windowFraction": 0.9,
+          "loadedReflectedRatioRealImag": [
+            -0.12179539590343565,
+            -0.04464423538877805
+          ],
+          "loadedReceivedRatioRealImag": [
+            0.6559587100557566,
+            -0.7105049605033602
+          ],
+          "unexcitedReceiverIncidentOverOutgoing": 0.00028134619444743924,
+          "sourceVoltageIntegralAbsVs": 8.184898518901486e-15
+        },
+        {
+          "windowFraction": 1.0,
+          "loadedReflectedRatioRealImag": [
+            -0.060896285090302316,
+            -0.09523851469534414
+          ],
+          "loadedReceivedRatioRealImag": [
+            0.6929331428233271,
+            -0.7563655068716125
+          ],
+          "unexcitedReceiverIncidentOverOutgoing": 0.00030440841135211653,
+          "sourceVoltageIntegralAbsVs": 8.789711694302848e-15
+        }
+      ],
+      "receivedLoadedRatio90ToFullRelativeComplexDifference": 0.05742816628836983
+    },
+    {
+      "frequencyHz": 1485000000.0,
+      "windows": [
+        {
+          "windowFraction": 0.8,
+          "loadedReflectedRatioRealImag": [
+            -0.12323543560674095,
+            0.012527906213278091
+          ],
+          "loadedReceivedRatioRealImag": [
+            -0.030031775083196408,
+            -0.9869352030184546
+          ],
+          "unexcitedReceiverIncidentOverOutgoing": 0.0005403735333108008,
+          "sourceVoltageIntegralAbsVs": 1.1596968434199989e-14
+        },
+        {
+          "windowFraction": 0.9,
+          "loadedReflectedRatioRealImag": [
+            -0.12022132289374522,
+            -0.03125269776884063
+          ],
+          "loadedReceivedRatioRealImag": [
+            -0.05431695375242234,
+            -1.0074121921229755
+          ],
+          "unexcitedReceiverIncidentOverOutgoing": 0.0006173444113546727,
+          "sourceVoltageIntegralAbsVs": 1.163695889073133e-14
+        },
+        {
+          "windowFraction": 1.0,
+          "loadedReflectedRatioRealImag": [
+            -0.13027699992632338,
+            0.024747331921866126
+          ],
+          "loadedReceivedRatioRealImag": [
+            -0.045339721464973066,
+            -0.9654955895913955
+          ],
+          "unexcitedReceiverIncidentOverOutgoing": 0.0005712805696620821,
+          "sourceVoltageIntegralAbsVs": 1.1502574140887952e-14
+        }
+      ],
+      "receivedLoadedRatio90ToFullRelativeComplexDifference": 0.044350237223212505
+    },
+    {
+      "frequencyHz": 2970000000.0,
+      "windows": [
+        {
+          "windowFraction": 0.8,
+          "loadedReflectedRatioRealImag": [
+            0.0008193512124219156,
+            -0.03175917699624371
+          ],
+          "loadedReceivedRatioRealImag": [
+            -0.9501670256811426,
+            0.13250599199973706
+          ],
+          "unexcitedReceiverIncidentOverOutgoing": 0.0011739688384645834,
+          "sourceVoltageIntegralAbsVs": 2.611140604939856e-14
+        },
+        {
+          "windowFraction": 0.9,
+          "loadedReflectedRatioRealImag": [
+            -0.021907061299198713,
+            -0.06074039162515135
+          ],
+          "loadedReceivedRatioRealImag": [
+            -0.9774416931174189,
+            0.12517748952189625
+          ],
+          "unexcitedReceiverIncidentOverOutgoing": 0.001196612033635166,
+          "sourceVoltageIntegralAbsVs": 2.5550164278627768e-14
+        },
+        {
+          "windowFraction": 1.0,
+          "loadedReflectedRatioRealImag": [
+            0.007201265303922211,
+            -0.05156307389187016
+          ],
+          "loadedReceivedRatioRealImag": [
+            -0.9556879339487364,
+            0.11591352627901952
+          ],
+          "unexcitedReceiverIncidentOverOutgoing": 0.0011572775456517885,
+          "sourceVoltageIntegralAbsVs": 2.6299473545282104e-14
+        }
+      ],
+      "receivedLoadedRatio90ToFullRelativeComplexDifference": 0.024560485011629166
+    },
+    {
+      "frequencyHz": 4000000000.0,
+      "windows": [
+        {
+          "windowFraction": 0.8,
+          "loadedReflectedRatioRealImag": [
+            -0.19086956400487115,
+            -0.02867858378339391
+          ],
+          "loadedReceivedRatioRealImag": [
+            -0.3163715132238786,
+            0.9475531937698617
+          ],
+          "unexcitedReceiverIncidentOverOutgoing": 0.0015750577844566883,
+          "sourceVoltageIntegralAbsVs": 2.7850022156493023e-14
+        },
+        {
+          "windowFraction": 0.9,
+          "loadedReflectedRatioRealImag": [
+            -0.16530800269678342,
+            -0.05100733368643975
+          ],
+          "loadedReceivedRatioRealImag": [
+            -0.30962587681191883,
+            0.9224834050701478
+          ],
+          "unexcitedReceiverIncidentOverOutgoing": 0.0015688536972568658,
+          "sourceVoltageIntegralAbsVs": 2.876160965999297e-14
+        },
+        {
+          "windowFraction": 1.0,
+          "loadedReflectedRatioRealImag": [
+            -0.15644402372183935,
+            -0.028808558586972084
+          ],
+          "loadedReceivedRatioRealImag": [
+            -0.29187947320978164,
+            0.9286574728312611
+          ],
+          "unexcitedReceiverIncidentOverOutgoing": 0.0015774783612680884,
+          "sourceVoltageIntegralAbsVs": 2.903409715647058e-14
+        }
+      ],
+      "receivedLoadedRatio90ToFullRelativeComplexDifference": 0.01930227045699943
+    },
+    {
+      "frequencyHz": 5000000000.0,
+      "windows": [
+        {
+          "windowFraction": 0.8,
+          "loadedReflectedRatioRealImag": [
+            0.029770906609116465,
+            0.0469380371049286
+          ],
+          "loadedReceivedRatioRealImag": [
+            0.7168709270539443,
+            0.6133363051596606
+          ],
+          "unexcitedReceiverIncidentOverOutgoing": 0.0019838581249889613,
+          "sourceVoltageIntegralAbsVs": 3.877357365444012e-14
+        },
+        {
+          "windowFraction": 0.9,
+          "loadedReflectedRatioRealImag": [
+            0.049281093659994765,
+            0.07549073225094936
+          ],
+          "loadedReceivedRatioRealImag": [
+            0.7411987143343789,
+            0.6232901829417014
+          ],
+          "unexcitedReceiverIncidentOverOutgoing": 0.0019765413251350995,
+          "sourceVoltageIntegralAbsVs": 3.9574432511188215e-14
+        },
+        {
+          "windowFraction": 1.0,
+          "loadedReflectedRatioRealImag": [
+            0.03609748337414511,
+            0.09320162971223955
+          ],
+          "loadedReceivedRatioRealImag": [
+            0.7465140593695949,
+            0.6402335774899589
+          ],
+          "unexcitedReceiverIncidentOverOutgoing": 0.001993077460222101,
+          "sourceVoltageIntegralAbsVs": 3.913617826618587e-14
+        }
+      ],
+      "receivedLoadedRatio90ToFullRelativeComplexDifference": 0.01805633160818019
+    },
+    {
+      "frequencyHz": 8000000000.0,
+      "windows": [
+        {
+          "windowFraction": 0.8,
+          "loadedReflectedRatioRealImag": [
+            0.036368303942826925,
+            -0.037546617743035714
+          ],
+          "loadedReceivedRatioRealImag": [
+            -0.6726207777543681,
+            -0.4585172145894714
+          ],
+          "unexcitedReceiverIncidentOverOutgoing": 0.0031447412616519774,
+          "sourceVoltageIntegralAbsVs": 1.7347056208510436e-14
+        },
+        {
+          "windowFraction": 0.9,
+          "loadedReflectedRatioRealImag": [
+            0.11099577606243555,
+            -0.04979461651026888
+          ],
+          "loadedReceivedRatioRealImag": [
+            -0.6377139795912214,
+            -0.5002794731150604
+          ],
+          "unexcitedReceiverIncidentOverOutgoing": 0.003153935474408292,
+          "sourceVoltageIntegralAbsVs": 1.8602915959973336e-14
+        },
+        {
+          "windowFraction": 1.0,
+          "loadedReflectedRatioRealImag": [
+            0.13001669703547947,
+            -0.08810969749177543
+          ],
+          "loadedReceivedRatioRealImag": [
+            -0.6589781867781362,
+            -0.5333876378905993
+          ],
+          "unexcitedReceiverIncidentOverOutgoing": 0.003151616805576145,
+          "sourceVoltageIntegralAbsVs": 1.8957219116402177e-14
+        }
+      ],
+      "receivedLoadedRatio90ToFullRelativeComplexDifference": 0.04641299853293113
+    },
+    {
+      "frequencyHz": 10000000000.0,
+      "windows": [
+        {
+          "windowFraction": 0.8,
+          "loadedReflectedRatioRealImag": [
+            -0.1493066933587504,
+            -0.10145654069315536
+          ],
+          "loadedReceivedRatioRealImag": [
+            0.031142464526100914,
+            0.7404672355569788
+          ],
+          "unexcitedReceiverIncidentOverOutgoing": 0.003937896278324543,
+          "sourceVoltageIntegralAbsVs": 3.3958789066089284e-15
+        },
+        {
+          "windowFraction": 0.9,
+          "loadedReflectedRatioRealImag": [
+            -0.38411662904531274,
+            -0.14612331100971881
+          ],
+          "loadedReceivedRatioRealImag": [
+            -0.08617576202986078,
+            0.8407221875591192
+          ],
+          "unexcitedReceiverIncidentOverOutgoing": 0.0037382236515169534,
+          "sourceVoltageIntegralAbsVs": 2.5083144559516174e-15
+        },
+        {
+          "windowFraction": 1.0,
+          "loadedReflectedRatioRealImag": [
+            -0.2951002160597257,
+            -0.04824189324028403
+          ],
+          "loadedReceivedRatioRealImag": [
+            0.0487081292345146,
+            0.8165614376633588
+          ],
+          "unexcitedReceiverIncidentOverOutgoing": 0.0038888377128810307,
+          "sourceVoltageIntegralAbsVs": 2.800269287155513e-15
+        }
+      ],
+      "receivedLoadedRatio90ToFullRelativeComplexDifference": 0.16751652628853722
+    }
+  ],
+  "electricalQualified": false,
+  "remaining": [
+    "loadedCOMMONall4ports/source+receiver/return/CM controls",
+    "longerwindow/mesh/boundaryconvergence ifportmetricsunstable",
+    "material/copper/receiver/cable/driverbounds",
+    "allotherlanes+clock"
+  ]
+}
