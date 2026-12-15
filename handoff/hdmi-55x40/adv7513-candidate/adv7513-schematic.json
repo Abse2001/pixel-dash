@@ -1,0 +1,346 @@
+{
+  "kind": "electrical-schematic-candidate-not-routed-board",
+  "baseCommit": "2bb35dec5b6ddaae77169583e9e45b41fc5646dc",
+  "preservedNativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "components": [
+    {
+      "ref": "U_HDMI_ADV",
+      "value": "ADV7513BSWZ",
+      "footprint": "LQFP-64_EP_10x10mm_P0.5mm_VENDOR_LAND_REVIEW_REQUIRED",
+      "pins": {
+        "1": "ADV_DVDD_1V8",
+        "2": "LCD_VSYNC",
+        "3": "GND",
+        "4": "GND",
+        "5": "GND",
+        "6": "GND",
+        "7": "GND",
+        "8": "GND",
+        "9": "GND",
+        "10": "GND",
+        "11": "ADV_DVDD_1V8",
+        "12": "ADV_PLL_1V8",
+        "13": "ADV_PLL_1V8",
+        "14": "ADV_REXT",
+        "15": "ADV_AVDD_1V8",
+        "16": "HDMI0_HOTPLUG",
+        "17": "HDMI0_CLK_N",
+        "18": "HDMI0_CLK_P",
+        "19": "ADV_AVDD_1V8",
+        "20": "HDMI0_TX0_N",
+        "21": "HDMI0_TX0_P",
+        "22": "GND",
+        "23": "HDMI0_TX1_N",
+        "24": "HDMI0_TX1_P",
+        "25": "ADV_AVDD_1V8",
+        "26": "HDMI0_TX2_N",
+        "27": "HDMI0_TX2_P",
+        "28": "NC_ADV_INT",
+        "29": "ADV_3V3",
+        "30": "GND",
+        "31": "ADV_DVDD_1V8",
+        "32": "GND",
+        "33": "HDMI0_SCL",
+        "34": "HDMI0_SDA",
+        "35": "HDMI_I2C_SCL",
+        "36": "HDMI_I2C_SDA",
+        "37": "SYSBOOT15",
+        "38": "SYSBOOT14",
+        "39": "SYSBOOT13",
+        "40": "SYSBOOT12",
+        "41": "SYSBOOT11",
+        "42": "GND",
+        "43": "GND",
+        "44": "GND",
+        "45": "SYSBOOT10",
+        "46": "SYSBOOT9",
+        "47": "SYSBOOT8",
+        "48": "SYSBOOT7",
+        "49": "SYSBOOT6",
+        "50": "SYSBOOT5",
+        "51": "ADV_DVDD_1V8",
+        "52": "GND",
+        "53": "LCD_PCLK_DIRECT",
+        "54": "GND",
+        "55": "SYSBOOT4",
+        "56": "SYSBOOT3",
+        "57": "SYSBOOT2",
+        "58": "SYSBOOT1",
+        "59": "SYSBOOT0",
+        "60": "GND",
+        "61": "GND",
+        "62": "GND",
+        "63": "LCD_DE",
+        "64": "LCD_HSYNC",
+        "65": "GND"
+      }
+    },
+    {
+      "ref": "R_ADV_REXT",
+      "value": "887ohm1%",
+      "pins": {
+        "1": "ADV_REXT",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R_ADV_PCLK",
+      "value": "33ohm_initial_source_termination",
+      "pins": {
+        "1": "LCD_PCLK_UPSTREAM",
+        "2": "LCD_PCLK_DIRECT"
+      }
+    },
+    {
+      "ref": "U_ADV_1V8",
+      "value": "TPS7A2618DRVR",
+      "pins": {
+        "1": "ADV_1V8_RAW",
+        "2": "GND",
+        "3": "GND",
+        "4": "VDD_3V3",
+        "5": "GND",
+        "6": "VDD_3V3",
+        "7": "GND"
+      }
+    },
+    {
+      "ref": "L_ADV_D",
+      "value": "10uH_filter_ADI_reference_review_DCR_saturation",
+      "pins": {
+        "1": "ADV_1V8_RAW",
+        "2": "ADV_DVDD_1V8"
+      }
+    },
+    {
+      "ref": "L_ADV_A",
+      "value": "10uH_filter_ADI_reference_review_DCR_saturation",
+      "pins": {
+        "1": "ADV_1V8_RAW",
+        "2": "ADV_AVDD_1V8"
+      }
+    },
+    {
+      "ref": "L_ADV_P",
+      "value": "10uH_filter_ADI_reference_review_DCR_saturation",
+      "pins": {
+        "1": "ADV_1V8_RAW",
+        "2": "ADV_PLL_1V8"
+      }
+    },
+    {
+      "ref": "L_ADV_3",
+      "value": "10uH_filter_ADI_reference_review_DCR_saturation",
+      "pins": {
+        "1": "VDD_3V3",
+        "2": "ADV_3V3"
+      }
+    },
+    {
+      "ref": "C_ADV_IN",
+      "value": "10uF_effective_capacitance_review",
+      "pins": {
+        "1": "VDD_3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C_ADV_OUT",
+      "value": "10uF_effective_capacitance_review",
+      "pins": {
+        "1": "ADV_1V8_RAW",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C_ADV_D",
+      "value": "10uF_effective_capacitance_review",
+      "pins": {
+        "1": "ADV_DVDD_1V8",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C_ADV_A",
+      "value": "10uF_effective_capacitance_review",
+      "pins": {
+        "1": "ADV_AVDD_1V8",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C_ADV_P",
+      "value": "10uF_effective_capacitance_review",
+      "pins": {
+        "1": "ADV_PLL_1V8",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C_ADV_3",
+      "value": "10uF_effective_capacitance_review",
+      "pins": {
+        "1": "ADV_3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C_ADV_PIN1",
+      "value": "100nF",
+      "pins": {
+        "1": "ADV_DVDD_1V8",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C_ADV_PIN11",
+      "value": "100nF",
+      "pins": {
+        "1": "ADV_DVDD_1V8",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C_ADV_PIN31",
+      "value": "100nF",
+      "pins": {
+        "1": "ADV_DVDD_1V8",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C_ADV_PIN51",
+      "value": "100nF",
+      "pins": {
+        "1": "ADV_DVDD_1V8",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C_ADV_PIN12",
+      "value": "100nF",
+      "pins": {
+        "1": "ADV_PLL_1V8",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C_ADV_PIN13",
+      "value": "100nF",
+      "pins": {
+        "1": "ADV_PLL_1V8",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C_ADV_PIN15",
+      "value": "100nF",
+      "pins": {
+        "1": "ADV_AVDD_1V8",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C_ADV_PIN19",
+      "value": "100nF",
+      "pins": {
+        "1": "ADV_AVDD_1V8",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C_ADV_PIN25",
+      "value": "100nF",
+      "pins": {
+        "1": "ADV_AVDD_1V8",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C_ADV_PIN29",
+      "value": "100nF",
+      "pins": {
+        "1": "ADV_3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R_ADV_SDA",
+      "value": "2kohm",
+      "pins": {
+        "1": "GPIO_IO",
+        "2": "HDMI_I2C_SDA"
+      }
+    },
+    {
+      "ref": "R_ADV_SCL",
+      "value": "2kohm",
+      "pins": {
+        "1": "GPIO_IO",
+        "2": "HDMI_I2C_SCL"
+      }
+    },
+    {
+      "ref": "R_ADV_DDCSDA",
+      "value": "1.8kohm",
+      "pins": {
+        "1": "HDMI_5V_DDC",
+        "2": "HDMI0_SDA"
+      }
+    },
+    {
+      "ref": "R_ADV_DDCSCL",
+      "value": "1.8kohm",
+      "pins": {
+        "1": "HDMI_5V_DDC",
+        "2": "HDMI0_SCL"
+      }
+    },
+    {
+      "ref": "R_ADV_HPD",
+      "value": "10kohm",
+      "pins": {
+        "1": "HDMI0_HOTPLUG",
+        "2": "GND"
+      }
+    }
+  ],
+  "ports": {
+    "rgb565": [
+      "SYSBOOT0",
+      "SYSBOOT1",
+      "SYSBOOT2",
+      "SYSBOOT3",
+      "SYSBOOT4",
+      "SYSBOOT5",
+      "SYSBOOT6",
+      "SYSBOOT7",
+      "SYSBOOT8",
+      "SYSBOOT9",
+      "SYSBOOT10",
+      "SYSBOOT11",
+      "SYSBOOT12",
+      "SYSBOOT13",
+      "SYSBOOT14",
+      "SYSBOOT15"
+    ],
+    "clock": "LCD_PCLK_UPSTREAM",
+    "sync": [
+      "LCD_DE",
+      "LCD_HSYNC",
+      "LCD_VSYNC"
+    ]
+  },
+  "removeFromMs7210Assembly": [
+    "U_HDMI",
+    "HDMI1V2_regulator_and_bypass",
+    "MS7210_REXT_value",
+    "PCLK_split_divider_and_clamps",
+    "old_MS7210_init_service",
+    "CEC_route_to_transmitter"
+  ],
+  "gpioIoAssemblyVoltage": 3.3,
+  "populateIndependent": true,
+  "routed": false,
+  "manufacturingHold": true
+}

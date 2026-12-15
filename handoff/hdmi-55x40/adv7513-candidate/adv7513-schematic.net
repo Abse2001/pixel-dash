@@ -1,0 +1,308 @@
+<?xml version='1.0' encoding='utf-8'?>
+<export version="E">
+  <components>
+    <comp ref="U_HDMI_ADV">
+      <value>ADV7513BSWZ</value>
+      <footprint>LQFP-64_EP_10x10mm_P0.5mm_VENDOR_LAND_REVIEW_REQUIRED</footprint>
+    </comp>
+    <comp ref="R_ADV_REXT">
+      <value>887ohm1%</value>
+    </comp>
+    <comp ref="R_ADV_PCLK">
+      <value>33ohm_initial_source_termination</value>
+    </comp>
+    <comp ref="U_ADV_1V8">
+      <value>TPS7A2618DRVR</value>
+    </comp>
+    <comp ref="L_ADV_D">
+      <value>10uH_filter_ADI_reference_review_DCR_saturation</value>
+    </comp>
+    <comp ref="L_ADV_A">
+      <value>10uH_filter_ADI_reference_review_DCR_saturation</value>
+    </comp>
+    <comp ref="L_ADV_P">
+      <value>10uH_filter_ADI_reference_review_DCR_saturation</value>
+    </comp>
+    <comp ref="L_ADV_3">
+      <value>10uH_filter_ADI_reference_review_DCR_saturation</value>
+    </comp>
+    <comp ref="C_ADV_IN">
+      <value>10uF_effective_capacitance_review</value>
+    </comp>
+    <comp ref="C_ADV_OUT">
+      <value>10uF_effective_capacitance_review</value>
+    </comp>
+    <comp ref="C_ADV_D">
+      <value>10uF_effective_capacitance_review</value>
+    </comp>
+    <comp ref="C_ADV_A">
+      <value>10uF_effective_capacitance_review</value>
+    </comp>
+    <comp ref="C_ADV_P">
+      <value>10uF_effective_capacitance_review</value>
+    </comp>
+    <comp ref="C_ADV_3">
+      <value>10uF_effective_capacitance_review</value>
+    </comp>
+    <comp ref="C_ADV_PIN1">
+      <value>100nF</value>
+    </comp>
+    <comp ref="C_ADV_PIN11">
+      <value>100nF</value>
+    </comp>
+    <comp ref="C_ADV_PIN31">
+      <value>100nF</value>
+    </comp>
+    <comp ref="C_ADV_PIN51">
+      <value>100nF</value>
+    </comp>
+    <comp ref="C_ADV_PIN12">
+      <value>100nF</value>
+    </comp>
+    <comp ref="C_ADV_PIN13">
+      <value>100nF</value>
+    </comp>
+    <comp ref="C_ADV_PIN15">
+      <value>100nF</value>
+    </comp>
+    <comp ref="C_ADV_PIN19">
+      <value>100nF</value>
+    </comp>
+    <comp ref="C_ADV_PIN25">
+      <value>100nF</value>
+    </comp>
+    <comp ref="C_ADV_PIN29">
+      <value>100nF</value>
+    </comp>
+    <comp ref="R_ADV_SDA">
+      <value>2kohm</value>
+    </comp>
+    <comp ref="R_ADV_SCL">
+      <value>2kohm</value>
+    </comp>
+    <comp ref="R_ADV_DDCSDA">
+      <value>1.8kohm</value>
+    </comp>
+    <comp ref="R_ADV_DDCSCL">
+      <value>1.8kohm</value>
+    </comp>
+    <comp ref="R_ADV_HPD">
+      <value>10kohm</value>
+    </comp>
+  </components>
+  <nets>
+    <net code="1" name="ADV_1V8_RAW">
+      <node ref="U_ADV_1V8" pin="1" />
+      <node ref="L_ADV_D" pin="1" />
+      <node ref="L_ADV_A" pin="1" />
+      <node ref="L_ADV_P" pin="1" />
+      <node ref="C_ADV_OUT" pin="1" />
+    </net>
+    <net code="2" name="ADV_3V3">
+      <node ref="U_HDMI_ADV" pin="29" />
+      <node ref="L_ADV_3" pin="2" />
+      <node ref="C_ADV_3" pin="1" />
+      <node ref="C_ADV_PIN29" pin="1" />
+    </net>
+    <net code="3" name="ADV_AVDD_1V8">
+      <node ref="U_HDMI_ADV" pin="15" />
+      <node ref="U_HDMI_ADV" pin="19" />
+      <node ref="U_HDMI_ADV" pin="25" />
+      <node ref="L_ADV_A" pin="2" />
+      <node ref="C_ADV_A" pin="1" />
+      <node ref="C_ADV_PIN15" pin="1" />
+      <node ref="C_ADV_PIN19" pin="1" />
+      <node ref="C_ADV_PIN25" pin="1" />
+    </net>
+    <net code="4" name="ADV_DVDD_1V8">
+      <node ref="U_HDMI_ADV" pin="1" />
+      <node ref="U_HDMI_ADV" pin="11" />
+      <node ref="U_HDMI_ADV" pin="31" />
+      <node ref="U_HDMI_ADV" pin="51" />
+      <node ref="L_ADV_D" pin="2" />
+      <node ref="C_ADV_D" pin="1" />
+      <node ref="C_ADV_PIN1" pin="1" />
+      <node ref="C_ADV_PIN11" pin="1" />
+      <node ref="C_ADV_PIN31" pin="1" />
+      <node ref="C_ADV_PIN51" pin="1" />
+    </net>
+    <net code="5" name="ADV_PLL_1V8">
+      <node ref="U_HDMI_ADV" pin="12" />
+      <node ref="U_HDMI_ADV" pin="13" />
+      <node ref="L_ADV_P" pin="2" />
+      <node ref="C_ADV_P" pin="1" />
+      <node ref="C_ADV_PIN12" pin="1" />
+      <node ref="C_ADV_PIN13" pin="1" />
+    </net>
+    <net code="6" name="ADV_REXT">
+      <node ref="U_HDMI_ADV" pin="14" />
+      <node ref="R_ADV_REXT" pin="1" />
+    </net>
+    <net code="7" name="GND">
+      <node ref="U_HDMI_ADV" pin="3" />
+      <node ref="U_HDMI_ADV" pin="4" />
+      <node ref="U_HDMI_ADV" pin="5" />
+      <node ref="U_HDMI_ADV" pin="6" />
+      <node ref="U_HDMI_ADV" pin="7" />
+      <node ref="U_HDMI_ADV" pin="8" />
+      <node ref="U_HDMI_ADV" pin="9" />
+      <node ref="U_HDMI_ADV" pin="10" />
+      <node ref="U_HDMI_ADV" pin="22" />
+      <node ref="U_HDMI_ADV" pin="30" />
+      <node ref="U_HDMI_ADV" pin="32" />
+      <node ref="U_HDMI_ADV" pin="42" />
+      <node ref="U_HDMI_ADV" pin="43" />
+      <node ref="U_HDMI_ADV" pin="44" />
+      <node ref="U_HDMI_ADV" pin="52" />
+      <node ref="U_HDMI_ADV" pin="54" />
+      <node ref="U_HDMI_ADV" pin="60" />
+      <node ref="U_HDMI_ADV" pin="61" />
+      <node ref="U_HDMI_ADV" pin="62" />
+      <node ref="U_HDMI_ADV" pin="65" />
+      <node ref="R_ADV_REXT" pin="2" />
+      <node ref="U_ADV_1V8" pin="2" />
+      <node ref="U_ADV_1V8" pin="3" />
+      <node ref="U_ADV_1V8" pin="5" />
+      <node ref="U_ADV_1V8" pin="7" />
+      <node ref="C_ADV_IN" pin="2" />
+      <node ref="C_ADV_OUT" pin="2" />
+      <node ref="C_ADV_D" pin="2" />
+      <node ref="C_ADV_A" pin="2" />
+      <node ref="C_ADV_P" pin="2" />
+      <node ref="C_ADV_3" pin="2" />
+      <node ref="C_ADV_PIN1" pin="2" />
+      <node ref="C_ADV_PIN11" pin="2" />
+      <node ref="C_ADV_PIN31" pin="2" />
+      <node ref="C_ADV_PIN51" pin="2" />
+      <node ref="C_ADV_PIN12" pin="2" />
+      <node ref="C_ADV_PIN13" pin="2" />
+      <node ref="C_ADV_PIN15" pin="2" />
+      <node ref="C_ADV_PIN19" pin="2" />
+      <node ref="C_ADV_PIN25" pin="2" />
+      <node ref="C_ADV_PIN29" pin="2" />
+      <node ref="R_ADV_HPD" pin="2" />
+    </net>
+    <net code="8" name="GPIO_IO">
+      <node ref="R_ADV_SDA" pin="1" />
+      <node ref="R_ADV_SCL" pin="1" />
+    </net>
+    <net code="9" name="HDMI0_CLK_N">
+      <node ref="U_HDMI_ADV" pin="17" />
+    </net>
+    <net code="10" name="HDMI0_CLK_P">
+      <node ref="U_HDMI_ADV" pin="18" />
+    </net>
+    <net code="11" name="HDMI0_HOTPLUG">
+      <node ref="U_HDMI_ADV" pin="16" />
+      <node ref="R_ADV_HPD" pin="1" />
+    </net>
+    <net code="12" name="HDMI0_SCL">
+      <node ref="U_HDMI_ADV" pin="33" />
+      <node ref="R_ADV_DDCSCL" pin="2" />
+    </net>
+    <net code="13" name="HDMI0_SDA">
+      <node ref="U_HDMI_ADV" pin="34" />
+      <node ref="R_ADV_DDCSDA" pin="2" />
+    </net>
+    <net code="14" name="HDMI0_TX0_N">
+      <node ref="U_HDMI_ADV" pin="20" />
+    </net>
+    <net code="15" name="HDMI0_TX0_P">
+      <node ref="U_HDMI_ADV" pin="21" />
+    </net>
+    <net code="16" name="HDMI0_TX1_N">
+      <node ref="U_HDMI_ADV" pin="23" />
+    </net>
+    <net code="17" name="HDMI0_TX1_P">
+      <node ref="U_HDMI_ADV" pin="24" />
+    </net>
+    <net code="18" name="HDMI0_TX2_N">
+      <node ref="U_HDMI_ADV" pin="26" />
+    </net>
+    <net code="19" name="HDMI0_TX2_P">
+      <node ref="U_HDMI_ADV" pin="27" />
+    </net>
+    <net code="20" name="HDMI_5V_DDC">
+      <node ref="R_ADV_DDCSDA" pin="1" />
+      <node ref="R_ADV_DDCSCL" pin="1" />
+    </net>
+    <net code="21" name="HDMI_I2C_SCL">
+      <node ref="U_HDMI_ADV" pin="35" />
+      <node ref="R_ADV_SCL" pin="2" />
+    </net>
+    <net code="22" name="HDMI_I2C_SDA">
+      <node ref="U_HDMI_ADV" pin="36" />
+      <node ref="R_ADV_SDA" pin="2" />
+    </net>
+    <net code="23" name="LCD_DE">
+      <node ref="U_HDMI_ADV" pin="63" />
+    </net>
+    <net code="24" name="LCD_HSYNC">
+      <node ref="U_HDMI_ADV" pin="64" />
+    </net>
+    <net code="25" name="LCD_PCLK_DIRECT">
+      <node ref="U_HDMI_ADV" pin="53" />
+      <node ref="R_ADV_PCLK" pin="2" />
+    </net>
+    <net code="26" name="LCD_PCLK_UPSTREAM">
+      <node ref="R_ADV_PCLK" pin="1" />
+    </net>
+    <net code="27" name="LCD_VSYNC">
+      <node ref="U_HDMI_ADV" pin="2" />
+    </net>
+    <net code="28" name="SYSBOOT0">
+      <node ref="U_HDMI_ADV" pin="59" />
+    </net>
+    <net code="29" name="SYSBOOT1">
+      <node ref="U_HDMI_ADV" pin="58" />
+    </net>
+    <net code="30" name="SYSBOOT10">
+      <node ref="U_HDMI_ADV" pin="45" />
+    </net>
+    <net code="31" name="SYSBOOT11">
+      <node ref="U_HDMI_ADV" pin="41" />
+    </net>
+    <net code="32" name="SYSBOOT12">
+      <node ref="U_HDMI_ADV" pin="40" />
+    </net>
+    <net code="33" name="SYSBOOT13">
+      <node ref="U_HDMI_ADV" pin="39" />
+    </net>
+    <net code="34" name="SYSBOOT14">
+      <node ref="U_HDMI_ADV" pin="38" />
+    </net>
+    <net code="35" name="SYSBOOT15">
+      <node ref="U_HDMI_ADV" pin="37" />
+    </net>
+    <net code="36" name="SYSBOOT2">
+      <node ref="U_HDMI_ADV" pin="57" />
+    </net>
+    <net code="37" name="SYSBOOT3">
+      <node ref="U_HDMI_ADV" pin="56" />
+    </net>
+    <net code="38" name="SYSBOOT4">
+      <node ref="U_HDMI_ADV" pin="55" />
+    </net>
+    <net code="39" name="SYSBOOT5">
+      <node ref="U_HDMI_ADV" pin="50" />
+    </net>
+    <net code="40" name="SYSBOOT6">
+      <node ref="U_HDMI_ADV" pin="49" />
+    </net>
+    <net code="41" name="SYSBOOT7">
+      <node ref="U_HDMI_ADV" pin="48" />
+    </net>
+    <net code="42" name="SYSBOOT8">
+      <node ref="U_HDMI_ADV" pin="47" />
+    </net>
+    <net code="43" name="SYSBOOT9">
+      <node ref="U_HDMI_ADV" pin="46" />
+    </net>
+    <net code="44" name="VDD_3V3">
+      <node ref="U_ADV_1V8" pin="4" />
+      <node ref="U_ADV_1V8" pin="6" />
+      <node ref="L_ADV_3" pin="1" />
+      <node ref="C_ADV_IN" pin="1" />
+    </net>
+  </nets>
+</export>

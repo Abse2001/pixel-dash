@@ -72,6 +72,7 @@ try:
    need(len(regulators)==7 and all('regulator-always-on' in props for props in regulators),'All seven PMIC rails remain enabled')
    lcdc=compat(nodes,'ti,am33xx-tilcdc');need(len(lcdc)==1 and val(lcdc[0][1],'status')=='okay' and val(lcdc[0][1],'blue-and-red-wiring')=='straight','LCD controller enabled for RGB565 to the MS7210')
    if len(lcdc)==1:
+    need(lcdc[0][1].get('max-pixelclock')==struct.pack('>I',74250),'LCD pixel clock capped at 74.25 MHz for fixed OPP100 720p path')
     pins=next(props for props in nodes.values() if props.get('phandle')==lcdc[0][1]['pinctrl-0'])
     entries=list(struct.iter_unpack('>3I',pins['pinctrl-single,pins']))
     fast_lcd_data_offsets={0xc4,0xc8,0xd4}  # LCD_DATA9, LCD_DATA10, LCD_DATA13

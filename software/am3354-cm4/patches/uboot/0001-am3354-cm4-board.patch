@@ -169,7 +169,7 @@ Subject: [PATCH] AM3354 CM4: explicit PMIC, DDR, SD, UART and USB device support
 +&usb1 { status = "disabled"; };
 +&cppi41dma { status = "okay"; };
 +&mac { status = "disabled"; };
-+&lcdc { status = "okay"; pinctrl-names = "default"; pinctrl-0 = <&lcdc_pins>;
++&lcdc { status = "okay"; max-pixelclock = <74250>; /* kHz; 720p cap, OPP100 required */ pinctrl-names = "default"; pinctrl-0 = <&lcdc_pins>;
 + blue-and-red-wiring = "straight";  /* RGB565 on LCD_DATA[15:0]; fbdev uses 16 bpp */
 + port { lcdc_ep: endpoint { remote-endpoint = <&hdmi_tx_ep>; }; };
 +};
