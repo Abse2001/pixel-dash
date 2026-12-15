@@ -1,0 +1,19 @@
+# Historical freeze disagreement: inherited, incompletely reconciled
+
+Read-only review of recovered native957df71c against the existing immutable model. No baseline, guard, native, approval or tolerance was changed. Manufacturing HOLD.
+
+`trace-history.py REPO OUTPUT` directly reads the three Git blobs at dbfda3aaafb15c3a81eec5155486564b805d5aa0. Embedded plan/routes/pours each equal those actual Git JSON objects. The old model's provenance is recoverable; its differing geometry cannot be dismissed as a mislabeled model.
+
+`review.py REPO RECOVERED_NATIVE OUTPUT` reuses the existing contour normalization, regional windows, GPIO_IO→VDD_3V3 selection alias, SD_PWR_ON_OUT→SD_PWR_ON reference alias and exact area/distance tolerances. It first checks all immutable baseline signatures. It then inventories all failures rather than the original guard's unordered first12. The source native hash and seven actual dependencies are bound. One-side-empty distance is JSON null, not nonstandard Infinity.
+
+Actual result:602 nonempty net/layer/window comparisons, **87 failures:15 DDR-box and72 secondary-window comparisons**. Repeated overlapping windows count separately; their areas must not be summed as unique copper area. All72 secondary differences concern SD reference windows: GND on inner1, GLOBAL_EN on inner4 and one inner4 GND comparison; maximum individual area0.0008519497684mm². These still exceed the unchanged guard criteria. No USB or oscillator window failed this measured pour-only comparison.
+
+The DDR differences cover15 net/layer pairs. Largest are inner1 GND28.3494454466mm², inner4 GND26.9880037930mm² and inner2 VDDS_DDR23.7233283833mm²; the full inventory retains the other12, including non-DDR rails/boot/control copper. This is changed area inside the broad DDR rectangle, not a derived electrical return-path failure or approval.
+
+Documented later lineage is narrower. `reference-revision.json` names native138766153574ef7a36b52b12600556353b05233cfd8835d6f6ee6189cccff4ae; all18 named post-record hashes independently match recovered957:three planes, eight traces, seven vias. Handoff lines161–163 describe combined clearance repairs and a local three-plane reference revision; lines171 onward describe bounded outside-corridor revisions. Both records and these statements are preserved in Git baseline8f68e73. Available Git history exposes that engineering checkpoint, not a separate commit containing every intermediate native/audit report.
+
+What is not recovered by that ledger: full native13876615, its pre-revision native record bytes, and the original linked old-workspace staging/aperture/static-gate reports. Pre/post hashes identify records, but do not reconstruct the missing preimage or establish that every one of87 broad-window differences was independently approved. This review does not infer that the three named planes explain all differences. The original baseline has67 pours without native IDs; recovered native has1023 authored pour records, so a record-number alignment would also be invented.
+
+The sibling `protected-lineage-review` measures all39 changed pour records from recovered957 to held50 across437 regions and finds zero incremental intrusions. That establishes a later preservation boundary; it does not resolve the inherited baseline-to957 disagreement. Existing actual guard exits1 on both recovered957 and held50 remain authoritative failure evidence. A future current-revision preservation contract would require an explicit reviewed attribution/revision record while retaining this historical failure, not silently replacing its baseline. No such contract is adopted here.
+
+This inventory is pours only. It does not cover historical source/placement/drill/route/stackup signatures, return-current/full-wave qualification, hardware, CAM or release approval.

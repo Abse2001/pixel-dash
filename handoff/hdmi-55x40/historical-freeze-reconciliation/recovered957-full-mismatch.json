@@ -1,0 +1,904 @@
+{
+  "scope": "Read-only full inherited pour-mismatch inventory; no baseline or guard changes.",
+  "producerSha256": "c32a90ccd01808e623438a12d194bfa057c2363d8f0479db4256ac0084d7b7e9",
+  "inputsSha256": {
+    "source/pipeline/module/check-package-copper-freeze.py": "31e324e3898a0c29c31030d23c0675f2c6f1d7b208a17a1a36b214d3bdd4d94d",
+    "source/pipeline/module/check-ddr-freeze.py": "a2473212af02326f4cb9be2d81835b6e3464156c52bc8459b30aea70f8ae9eb1",
+    "source/pipeline/module/frozen-inputs/baseline-model.json.gz": "32918d9e2886ea40660901934c0de7ebab07a7ad99af5afab3e9391a5af7c294",
+    "source/pipeline/module/frozen-inputs/protected-secondary.json": "c163bd03549d01f3cade256ff759aabb896a4378f2be4d9bf9aee64dd9a50ced",
+    "source/pipeline/module/ddr/frozen-layout.json": "4e6483b82ac82cc4fe8e79bbf7c23d141e0e8b2be22051818dc8ae8d647a531a",
+    "source/pipeline/module/ddr/reference-revision.json": "8f42ff896f4aada03fb0ecb74118dca1444a1a4f314eb11b6d5a89c061d24e29",
+    "source/pipeline/checks/ddr_cam.py": "c8f7fc940d64e0132347d92f69d9577dc183f5bb668a3e6249bf11efd2929c38"
+  },
+  "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "baselineCommit": "dbfda3aaafb15c3a81eec5155486564b805d5aa0",
+  "ledgerValidatedNativeSha256": "138766153574ef7a36b52b12600556353b05233cfd8835d6f6ee6189cccff4ae",
+  "oldPourCount": 67,
+  "nativePourCount": 1023,
+  "windows": 437,
+  "checks": 602,
+  "failures": [
+    {
+      "windowIndex": 0,
+      "window": "DDR",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 28.349445446566502,
+      "hausdorffMm": 2.1028710000000004,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 0,
+      "window": "DDR",
+      "layer": "inner2",
+      "net": "CM4_3V3",
+      "changedAreaMm2": 0.04305313957450063,
+      "hausdorffMm": 0.17537999999999698,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 0,
+      "window": "DDR",
+      "layer": "inner2",
+      "net": "SYSBOOT9",
+      "changedAreaMm2": 0.03204442318649997,
+      "hausdorffMm": 0.0742889999999985,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 0,
+      "window": "DDR",
+      "layer": "inner2",
+      "net": "VDDS_DDR",
+      "changedAreaMm2": 23.7233283832887,
+      "hausdorffMm": 2.508476999999999,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 0,
+      "window": "DDR",
+      "layer": "inner2",
+      "net": "VDD_3V3",
+      "changedAreaMm2": 0.05502726956936689,
+      "hausdorffMm": 0.12984299999999926,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 0,
+      "window": "DDR",
+      "layer": "inner3",
+      "net": "SYSBOOT12",
+      "changedAreaMm2": 0.21732469831388157,
+      "hausdorffMm": null,
+      "oneSideEmpty": true
+    },
+    {
+      "windowIndex": 0,
+      "window": "DDR",
+      "layer": "inner3",
+      "net": "VDDS_RTC",
+      "changedAreaMm2": 0.0016289421840001528,
+      "hausdorffMm": 0.01804676426677002,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 0,
+      "window": "DDR",
+      "layer": "inner3",
+      "net": "VDD_1V8",
+      "changedAreaMm2": 0.04312248079136743,
+      "hausdorffMm": 0.12777100000000274,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 0,
+      "window": "DDR",
+      "layer": "inner3",
+      "net": "VDD_3V3",
+      "changedAreaMm2": 0.836933927015003,
+      "hausdorffMm": 0.6049107184403336,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 0,
+      "window": "DDR",
+      "layer": "inner3",
+      "net": "VDD_MPU",
+      "changedAreaMm2": 0.003067295958811527,
+      "hausdorffMm": 0.029326702129387556,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 0,
+      "window": "DDR",
+      "layer": "inner4",
+      "net": "GLOBAL_EN",
+      "changedAreaMm2": 5.5741689945926265e-05,
+      "hausdorffMm": 0.005448389520204864,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 0,
+      "window": "DDR",
+      "layer": "inner4",
+      "net": "GND",
+      "changedAreaMm2": 26.98800379295346,
+      "hausdorffMm": 2.5549999999999997,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 0,
+      "window": "DDR",
+      "layer": "inner4",
+      "net": "SCL0",
+      "changedAreaMm2": 0.00027653498322328934,
+      "hausdorffMm": 0.011666944274625267,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 0,
+      "window": "DDR",
+      "layer": "inner4",
+      "net": "SYSBOOT11",
+      "changedAreaMm2": 0.004149999330396187,
+      "hausdorffMm": 0.02210000000000001,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 0,
+      "window": "DDR",
+      "layer": "inner4",
+      "net": "SYSBOOT3",
+      "changedAreaMm2": 0.18279682554450077,
+      "hausdorffMm": 0.3787786363616615,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 50,
+      "window": "SD_CLK",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 0.0003675108261388889,
+      "hausdorffMm": 0.011568162096133849,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 51,
+      "window": "SD_CLK",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 0.00018927994504911464,
+      "hausdorffMm": 0.011568162096133849,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 54,
+      "window": "SD_CLK",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 1.635282194820526e-05,
+      "hausdorffMm": 0.0033852395304730253,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 55,
+      "window": "SD_CLK",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 1.635282194820526e-05,
+      "hausdorffMm": 0.0033852395304730253,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 56,
+      "window": "SD_CLK",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 1.635282194820526e-05,
+      "hausdorffMm": 0.0033852395304730253,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 57,
+      "window": "SD_CLK",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 1.635282194820526e-05,
+      "hausdorffMm": 0.0033852395304730253,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 58,
+      "window": "SD_CLK",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 2.1530349495932797e-05,
+      "hausdorffMm": 0.0033852395304730253,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 59,
+      "window": "SD_CLK",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 1.661932429426051e-05,
+      "hausdorffMm": 0.0033852395304730253,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 60,
+      "window": "SD_CLK",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 1.661932429426051e-05,
+      "hausdorffMm": 0.0033852395304730253,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 61,
+      "window": "SD_CLK",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 1.661932429426051e-05,
+      "hausdorffMm": 0.0033852395304730253,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 62,
+      "window": "SD_CLK",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 1.661932429426051e-05,
+      "hausdorffMm": 0.0033852395304730253,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 63,
+      "window": "SD_CLK",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 5.177527547727537e-06,
+      "hausdorffMm": 0.0022748878003645287,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 64,
+      "window": "SD_CLK",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 5.177527547727537e-06,
+      "hausdorffMm": 0.0022748878003645287,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 65,
+      "window": "SD_CLK",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 5.177527547727537e-06,
+      "hausdorffMm": 0.0022748878003645287,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 66,
+      "window": "SD_CLK",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 5.8325200527471264e-05,
+      "hausdorffMm": 0.005164106643702332,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 101,
+      "window": "SD_CMD",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 0.0005418149987126996,
+      "hausdorffMm": 0.011568162096152631,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 102,
+      "window": "SD_CMD",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 0.00023116748591063863,
+      "hausdorffMm": 0.011568162096152631,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 103,
+      "window": "SD_CMD",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 0.000189279945049852,
+      "hausdorffMm": 0.011568162096152631,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 104,
+      "window": "SD_CMD",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 3.34695829544596e-06,
+      "hausdorffMm": 0.0006880520927479634,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 183,
+      "window": "SD_DAT0",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 6.303874779654927e-06,
+      "hausdorffMm": 0.002117366882636966,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 184,
+      "window": "SD_DAT0",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 6.303874779654927e-06,
+      "hausdorffMm": 0.002117366882636966,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 185,
+      "window": "SD_DAT0",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 6.303874779654927e-06,
+      "hausdorffMm": 0.002117366882636966,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 186,
+      "window": "SD_DAT0",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 6.303874779654927e-06,
+      "hausdorffMm": 0.002117366882636966,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 192,
+      "window": "SD_DAT0",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 2.2878972926593467e-05,
+      "hausdorffMm": 0.004794286628238314,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 193,
+      "window": "SD_DAT0",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 2.2878972926593467e-05,
+      "hausdorffMm": 0.004794286628238314,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 194,
+      "window": "SD_DAT0",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 2.2878972926593467e-05,
+      "hausdorffMm": 0.004794286628238314,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 195,
+      "window": "SD_DAT0",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 2.2878972926593467e-05,
+      "hausdorffMm": 0.004794286628238314,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 196,
+      "window": "SD_DAT0",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 2.2878972926593467e-05,
+      "hausdorffMm": 0.004794286628238314,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 197,
+      "window": "SD_DAT0",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 2.2878972926593467e-05,
+      "hausdorffMm": 0.004794286628238314,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 198,
+      "window": "SD_DAT0",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 2.2878972926593467e-05,
+      "hausdorffMm": 0.004794286628238314,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 199,
+      "window": "SD_DAT0",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 2.2878972926593467e-05,
+      "hausdorffMm": 0.004794286628238314,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 200,
+      "window": "SD_DAT0",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 2.2878972926593467e-05,
+      "hausdorffMm": 0.004794286628238314,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 201,
+      "window": "SD_DAT0",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 2.2878972926593467e-05,
+      "hausdorffMm": 0.004794286628238314,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 202,
+      "window": "SD_DAT0",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 2.2878972926593467e-05,
+      "hausdorffMm": 0.004794286628238314,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 222,
+      "window": "SD_DAT0",
+      "layer": "inner4",
+      "net": "GLOBAL_EN",
+      "changedAreaMm2": 2.9561723160245435e-05,
+      "hausdorffMm": 0.005448389520204864,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 223,
+      "window": "SD_DAT0",
+      "layer": "inner4",
+      "net": "GLOBAL_EN",
+      "changedAreaMm2": 2.9561723160245435e-05,
+      "hausdorffMm": 0.005448389520204864,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 224,
+      "window": "SD_DAT0",
+      "layer": "inner4",
+      "net": "GLOBAL_EN",
+      "changedAreaMm2": 2.9561723160245435e-05,
+      "hausdorffMm": 0.005448389520204864,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 225,
+      "window": "SD_DAT0",
+      "layer": "inner4",
+      "net": "GLOBAL_EN",
+      "changedAreaMm2": 2.9561723160245435e-05,
+      "hausdorffMm": 0.005448389520204864,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 226,
+      "window": "SD_DAT0",
+      "layer": "inner4",
+      "net": "GLOBAL_EN",
+      "changedAreaMm2": 2.9561723160245435e-05,
+      "hausdorffMm": 0.005448389520204864,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 227,
+      "window": "SD_DAT0",
+      "layer": "inner4",
+      "net": "GLOBAL_EN",
+      "changedAreaMm2": 2.9561723160245435e-05,
+      "hausdorffMm": 0.005448389520204864,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 228,
+      "window": "SD_DAT0",
+      "layer": "inner4",
+      "net": "GLOBAL_EN",
+      "changedAreaMm2": 2.9561723160245435e-05,
+      "hausdorffMm": 0.005448389520204864,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 229,
+      "window": "SD_DAT0",
+      "layer": "inner4",
+      "net": "GLOBAL_EN",
+      "changedAreaMm2": 2.9561723160245435e-05,
+      "hausdorffMm": 0.005448389520204864,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 230,
+      "window": "SD_DAT0",
+      "layer": "inner4",
+      "net": "GLOBAL_EN",
+      "changedAreaMm2": 2.9561723160245435e-05,
+      "hausdorffMm": 0.005448389520204864,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 231,
+      "window": "SD_DAT0",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 3.389385667062317e-05,
+      "hausdorffMm": 0.005448389520204864,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 232,
+      "window": "SD_DAT0",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 3.389385667062317e-05,
+      "hausdorffMm": 0.005448389520204864,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 233,
+      "window": "SD_DAT0",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 2.9561723160245435e-05,
+      "hausdorffMm": 0.005448389520204864,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 234,
+      "window": "SD_DAT0",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 2.9561723160245435e-05,
+      "hausdorffMm": 0.005448389520204864,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 235,
+      "window": "SD_DAT0",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 2.9561723160245435e-05,
+      "hausdorffMm": 0.005448389520204864,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 316,
+      "window": "SD_DAT1",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 5.0801545083917846e-05,
+      "hausdorffMm": 0.005128746774002103,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 317,
+      "window": "SD_DAT1",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 5.513367859429558e-05,
+      "hausdorffMm": 0.005128746774002103,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 318,
+      "window": "SD_DAT1",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 5.513367859429557e-05,
+      "hausdorffMm": 0.005128746774002103,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 319,
+      "window": "SD_DAT1",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 8.469540175454101e-05,
+      "hausdorffMm": 0.005448389520204864,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 320,
+      "window": "SD_DAT1",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 8.469540175454101e-05,
+      "hausdorffMm": 0.005448389520204864,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 321,
+      "window": "SD_DAT1",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 8.469540175454101e-05,
+      "hausdorffMm": 0.005448389520204864,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 322,
+      "window": "SD_DAT1",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 6.013797903055137e-05,
+      "hausdorffMm": 0.005448389520204864,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 323,
+      "window": "SD_DAT1",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 3.057625587030593e-05,
+      "hausdorffMm": 0.005128746774002103,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 351,
+      "window": "SD_DAT2",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 3.6568718551182134e-06,
+      "hausdorffMm": 0.0006657123709561815,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 352,
+      "window": "SD_DAT2",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 0.00012085482466753778,
+      "hausdorffMm": 0.0020100000000056184,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 353,
+      "window": "SD_DAT2",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 0.000851949768429352,
+      "hausdorffMm": 0.011568162096152631,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 354,
+      "window": "SD_DAT2",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 0.0007310949437618144,
+      "hausdorffMm": 0.011568162096152631,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 355,
+      "window": "SD_DAT2",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 0.0007310949437618144,
+      "hausdorffMm": 0.011568162096152631,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 356,
+      "window": "SD_DAT2",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 0.000357728742156537,
+      "hausdorffMm": 0.4001157072391166,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 357,
+      "window": "SD_DAT2",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 5.177527547727537e-06,
+      "hausdorffMm": 0.0022748878003645287,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 358,
+      "window": "SD_DAT2",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 5.177527547727537e-06,
+      "hausdorffMm": 0.0022748878003645287,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 359,
+      "window": "SD_DAT2",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 5.177527547727537e-06,
+      "hausdorffMm": 0.0022748878003645287,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 360,
+      "window": "SD_DAT2",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 5.177527547727537e-06,
+      "hausdorffMm": 0.0022748878003645287,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 361,
+      "window": "SD_DAT2",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 5.832520052747126e-05,
+      "hausdorffMm": 0.005164106643702332,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 381,
+      "window": "SD_DAT3",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 8.848279087585496e-07,
+      "hausdorffMm": 0.0009400464499621755,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 382,
+      "window": "SD_DAT3",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 9.673094405482469e-05,
+      "hausdorffMm": 0.0077912979467669174,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 383,
+      "window": "SD_DAT3",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 2.0601082007712363e-05,
+      "hausdorffMm": 0.0016952202422934627,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 384,
+      "window": "SD_DAT3",
+      "layer": "inner1",
+      "net": "GND",
+      "changedAreaMm2": 8.848279087585496e-07,
+      "hausdorffMm": 0.0009400464499621755,
+      "oneSideEmpty": false
+    },
+    {
+      "windowIndex": 418,
+      "window": "SD_DAT3",
+      "layer": "inner4",
+      "net": "GND",
+      "changedAreaMm2": 5.177527547727537e-06,
+      "hausdorffMm": 0.0022748878003645287,
+      "oneSideEmpty": false
+    }
+  ],
+  "failureCount": 87,
+  "ddrFailureCount": 15,
+  "secondaryFailureCount": 72,
+  "approvedLedgerMatches": [
+    {
+      "type": "pcb_copper_pour",
+      "id": "m_pour_2923",
+      "matchesApprovedPost": true
+    },
+    {
+      "type": "pcb_copper_pour",
+      "id": "m_pour_2924",
+      "matchesApprovedPost": true
+    },
+    {
+      "type": "pcb_copper_pour",
+      "id": "m_pour_2925",
+      "matchesApprovedPost": true
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_trace_12_0",
+      "matchesApprovedPost": true
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_trace_27_0",
+      "matchesApprovedPost": true
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_trace_30_0",
+      "matchesApprovedPost": true
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_trace_33_0",
+      "matchesApprovedPost": true
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_trace_35_0",
+      "matchesApprovedPost": true
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_trace_44_0",
+      "matchesApprovedPost": true
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_trace_45_0",
+      "matchesApprovedPost": true
+    },
+    {
+      "type": "pcb_trace",
+      "id": "source_trace_650_0",
+      "matchesApprovedPost": true
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_144",
+      "matchesApprovedPost": true
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_256",
+      "matchesApprovedPost": true
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_263",
+      "matchesApprovedPost": true
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_270",
+      "matchesApprovedPost": true
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_276",
+      "matchesApprovedPost": true
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_287",
+      "matchesApprovedPost": true
+    },
+    {
+      "type": "pcb_via",
+      "id": "m_via_468",
+      "matchesApprovedPost": true
+    }
+  ],
+  "physicalBaselineSelfChecksPassed": true,
+  "uncoveredAttribution": "18 post-record digests authenticate only their named records; pre-record bytes/full native13876615 and intermediate audit artifacts are not supplied by this ledger. Remaining baseline-to-native metal differences cannot be authorized from its hashes alone.",
+  "guardFailureWaived": false,
+  "manufacturingApproval": false
+}
