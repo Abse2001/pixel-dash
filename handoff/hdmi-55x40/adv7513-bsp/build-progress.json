@@ -1,14 +1,16 @@
 {
-  "state": "running",
-  "pid": 207072,
-  "elapsedSeconds": 405.27,
-  "freeBytes": 16012468224,
+  "state": "completed",
+  "exitCode": 0,
+  "abortReason": null,
+  "elapsedSeconds": 895.6,
   "command": [
     "/workspace/hdmi-adv-bsp/software/am3354-cm4-adv7513-vga/build.sh",
     "/workspace/hdmi-adv-bsp-build"
   ],
   "jobs": 2,
-  "log": "/workspace/hdmi-adv-bsp-build/build-attempt-02.log",
-  "scope": "In-progress real fresh diagnostic BSP build; no pass or image claim",
-  "manufacturingApproval": false
+  "maxChildRssKiB": 356880,
+  "hardwareBooted": false,
+  "videoAutoEnable": false,
+  "logSha256": "2ce364ef50d7b5848e184a6ac293913a6935c7499cbe8267b4b30828b8475a2b",
+  "scope": "Completed actual fresh diagnostic BSP entrypoint; 112 static checks pass. No hardware qualification."
 }

@@ -1,0 +1,506 @@
+{
+  "passed": true,
+  "sourceFilesSha256": {
+    "Config.in": "41ef613dfc47cfb3aeda603d685efbd5b0fe77999ad6773bd5876b4c5ada1b8f",
+    "external.mk": "d2bb20afa97561b3445446b8d9e8318f8ea9ceec34981086ee47a78347938b67",
+    "verify.py": "5bbc3c1291131186d9b6d9ce695bc9848804d0a67b36b8f47406dcfe31620135",
+    "external.desc": "c115291dd9c0c0c9810a2c3ee8c2c8bc783cea4a797e422a12b9a7a2a55898cc",
+    "build.sh": "38d14a51a9cb3f74f40041790e1295dea5ce5e7eb0e342773897101758566f90",
+    "README.md": "a7a62af0860b5028d1cacdd186f2b1ac0569fdd14f2a84c700de0df8b056c3b6",
+    "board/linux.config": "566ef231b6007a61a1dc1d957c3e8d08ad9e78048b9775d61a5bf29f00bb6798",
+    "board/genimage.cfg": "e65ff2796cbfce4d7077ce9d26305112790647764b5fdc88f224d062670cc661",
+    "configs/am3354_cm4_defconfig": "a6a09ab4ef767a1d953dcf0a993a0a19312664baf04c366780060768e261f16e",
+    "board/dts/ti/omap/am3354-cm4.dts": "8aa454a0bd5c0b27c473fec646a73e8d642e4fad17b84c1d66f6a25b7ba5e66a",
+    "patches/uboot/0002-ti-musb-peripheral-ops.patch": "14fa2b5c774d93b297b19854591cafb153a1847c320d269c951b4d535bd1c5ae",
+    "patches/uboot/0001-am3354-cm4-board.patch": "2098d3d1c61d23245aa8332beb99fcd2ccc9efa57e527e1ce8907f4a018a18f6",
+    "patches/linux/0002-tilcdc-board-opposite-capture-edge.patch": "b104a25598c9c6b66d437da7c83897404980a57e20d0825f7c9542c3c6ed9537",
+    "patches/linux/0001-tilcdc-board-rgb565-bus-contract.patch": "a349b40897788f2dfa7a9c3b686c80480172d5badc145761b6c0e6e34745f2b9",
+    "overlay/etc/adv7513-qualification-hold": "72afea75bac76d3172b82693be83059f86a24e4de485b65b72b1ac791e6e56f9",
+    "overlay/etc/init.d/S40usbnet": "994a051f1f0e4b5bfb76fd894f44331dbd04f1df24f668f6973ff8b464c7d1b1"
+  },
+  "scope": "ADV7513 isolated-VGA diagnostic BSP, outputs disabled; cross-build/static validation only; not a hardware boot",
+  "hardwareBootTested": false,
+  "ddrPhyCalibrated": false,
+  "productionQualified": false,
+  "checks": [
+    {
+      "passed": true,
+      "check": "Compiled U-Boot source contains exact 0001-am3354-cm4-board.patch"
+    },
+    {
+      "passed": true,
+      "check": "Compiled U-Boot source contains exact 0002-ti-musb-peripheral-ops.patch"
+    },
+    {
+      "passed": true,
+      "check": "Compiled Linux source contains exact 0001-tilcdc-board-rgb565-bus-contract.patch"
+    },
+    {
+      "passed": true,
+      "check": "Compiled Linux source contains exact 0002-tilcdc-board-opposite-capture-edge.patch"
+    },
+    {
+      "passed": true,
+      "check": "Both firmware stages use the canonical board DTS"
+    },
+    {
+      "passed": true,
+      "check": "All sixteen physical SYSBOOT resistors present"
+    },
+    {
+      "passed": true,
+      "check": "Physical SYSBOOT 0x4017: 24 MHz, MMC0/SPI0/UART0/USB0"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux SOC_AM33XX"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux HIGHMEM"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux DEVTMPFS"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux SERIAL_8250_OMAP"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux I2C_OMAP"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux MFD_TPS65217"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux REGULATOR_TPS65217"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux MMC_SDHCI"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux MMC_SDHCI_PLTFM"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux MMC_SDHCI_OMAP"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux EXT4_FS"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux NOP_USB_XCEIV"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux AM335X_PHY_USB"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux USB_MUSB_DSPS"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux USB_MUSB_GADGET"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux I2C_GPIO"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux DRM"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux DRM_TILCDC"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux DRM_PANEL_SIMPLE"
+    },
+    {
+      "passed": true,
+      "check": "Built-in Linux DRM_FBDEV_EMULATION"
+    },
+    {
+      "passed": true,
+      "check": "USB Ethernet/RNDIS module included"
+    },
+    {
+      "passed": true,
+      "check": "Initial CPU clock remains 600 MHz; suspend disabled"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot TARGET_AM3354_CM4"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot SPL_SYS_DCACHE_OFF"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot SPL_OF_CONTROL"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot SPL_MMC"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot OMAP_SERIAL"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot SPL_DM_SERIAL"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot SPL_FS_FAT"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot SPL_USB_ETHER"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot SPL_YMODEM_SUPPORT"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot CMD_BOOTZ"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot CMD_USB_MASS_STORAGE"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot USB_FUNCTION_MASS_STORAGE"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot CMD_DFU"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot DFU_OVER_USB"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot USB_GADGET_DOWNLOAD"
+    },
+    {
+      "passed": true,
+      "check": "No board EEPROM or NAND fallback"
+    },
+    {
+      "passed": true,
+      "check": "Only USB0 peripheral enabled"
+    },
+    {
+      "passed": true,
+      "check": "Bare SPL recovery image installed"
+    },
+    {
+      "passed": true,
+      "check": "SPL fits AM335x ROM SRAM download area"
+    },
+    {
+      "passed": true,
+      "check": "MLO load address/size and bare recovery SPL match exactly"
+    },
+    {
+      "passed": true,
+      "check": "U-Boot legacy image header and payload CRCs"
+    },
+    {
+      "passed": true,
+      "check": "Linux compiled DTS source matches canonical board description"
+    },
+    {
+      "passed": true,
+      "check": "Linked Linux kernel contains TI SDHCI driver"
+    },
+    {
+      "passed": true,
+      "check": "Installed zImage matches compiled kernel"
+    },
+    {
+      "passed": true,
+      "check": "ARM Linux zImage header"
+    },
+    {
+      "passed": true,
+      "check": "Valid DTB am3354-cm4.dtb"
+    },
+    {
+      "passed": true,
+      "check": "Board identity am3354-cm4.dtb"
+    },
+    {
+      "passed": true,
+      "check": "UART0 retained am3354-cm4.dtb"
+    },
+    {
+      "passed": true,
+      "check": "Exactly one enabled SD controller am3354-cm4.dtb"
+    },
+    {
+      "passed": true,
+      "check": "SD fixed 3.3 V / 4-bit / 25 MHz; no unwired CD/WP am3354-cm4.dtb"
+    },
+    {
+      "passed": true,
+      "check": "Only USB0 device mode am3354-cm4.dtb"
+    },
+    {
+      "passed": true,
+      "check": "PMIC at I2C0 0x24 am3354-cm4.dtb"
+    },
+    {
+      "passed": true,
+      "check": "Linux memory geometry 1 GiB at 0x80000000"
+    },
+    {
+      "passed": true,
+      "check": "All seven PMIC rails remain enabled"
+    },
+    {
+      "passed": true,
+      "check": "LCD controller enabled for isolated ADV7513 VGA RGB565"
+    },
+    {
+      "passed": true,
+      "check": "LCD pinmux uses fast slew on DATA9/10/13 and slow slew on the remaining RGB565 and timing pins"
+    },
+    {
+      "passed": true,
+      "check": "Old MS7210 panel removed"
+    },
+    {
+      "passed": true,
+      "check": "Actual ADV7513 bridge at I2C address 0x39"
+    },
+    {
+      "passed": true,
+      "check": "Compiled DTB constrains physical RGB565-only bus"
+    },
+    {
+      "passed": true,
+      "check": "Linux tilcdc pixel clock capped at 25.175 MHz"
+    },
+    {
+      "passed": true,
+      "check": "One GPIO HDMI control bus"
+    },
+    {
+      "passed": true,
+      "check": "HDMI open-drain I2C wiring unchanged"
+    },
+    {
+      "passed": true,
+      "check": "Isolated video enable line accurately named"
+    },
+    {
+      "passed": true,
+      "check": "Video OE is input with pull-up, not old reset pull-down"
+    },
+    {
+      "passed": true,
+      "check": "No early GPIO hog can enable video"
+    },
+    {
+      "passed": true,
+      "check": "TPS65217D DDR rail remains 1.35 V"
+    },
+    {
+      "passed": true,
+      "check": "Valid DTB u-boot.dtb"
+    },
+    {
+      "passed": true,
+      "check": "Board identity u-boot.dtb"
+    },
+    {
+      "passed": true,
+      "check": "UART0 retained u-boot.dtb"
+    },
+    {
+      "passed": true,
+      "check": "Exactly one enabled SD controller u-boot.dtb"
+    },
+    {
+      "passed": true,
+      "check": "SD fixed 3.3 V / 4-bit / 25 MHz; no unwired CD/WP u-boot.dtb"
+    },
+    {
+      "passed": true,
+      "check": "Only USB0 device mode u-boot.dtb"
+    },
+    {
+      "passed": true,
+      "check": "PMIC at I2C0 0x24 u-boot.dtb"
+    },
+    {
+      "passed": true,
+      "check": "Valid DTB u-boot-spl.dtb"
+    },
+    {
+      "passed": true,
+      "check": "Board identity u-boot-spl.dtb"
+    },
+    {
+      "passed": true,
+      "check": "UART0 retained u-boot-spl.dtb"
+    },
+    {
+      "passed": true,
+      "check": "Exactly one enabled SD controller u-boot-spl.dtb"
+    },
+    {
+      "passed": true,
+      "check": "SD fixed 3.3 V / 4-bit / 25 MHz; no unwired CD/WP u-boot-spl.dtb"
+    },
+    {
+      "passed": true,
+      "check": "Only USB0 device mode u-boot-spl.dtb"
+    },
+    {
+      "passed": true,
+      "check": "PMIC at I2C0 0x24 u-boot-spl.dtb"
+    },
+    {
+      "passed": true,
+      "check": "MBR signature"
+    },
+    {
+      "passed": true,
+      "check": "Boot filesystem is explicit FAT32, matching MBR type"
+    },
+    {
+      "passed": true,
+      "check": "FAT32 has a valid cluster count for ROM"
+    },
+    {
+      "passed": true,
+      "check": "Bootable FAT partition1, ext4 partition2, 1 MiB alignment"
+    },
+    {
+      "passed": true,
+      "check": "Whole on-card boot.vfat matches built filesystem"
+    },
+    {
+      "passed": true,
+      "check": "Whole on-card rootfs.ext4 matches built filesystem"
+    },
+    {
+      "passed": true,
+      "check": "FAT contains exact MLO"
+    },
+    {
+      "passed": true,
+      "check": "FAT contains exact u-boot.img"
+    },
+    {
+      "passed": true,
+      "check": "FAT contains exact zImage"
+    },
+    {
+      "passed": true,
+      "check": "FAT contains exact am3354-cm4.dtb"
+    },
+    {
+      "passed": true,
+      "check": "Active rootfs UART0 login"
+    },
+    {
+      "passed": true,
+      "check": "On-image etc/inittab matches finalized rootfs"
+    },
+    {
+      "passed": true,
+      "check": "On-image etc/init.d/S40usbnet matches finalized rootfs"
+    },
+    {
+      "passed": true,
+      "check": "USB gadget startup installed"
+    },
+    {
+      "passed": true,
+      "check": "USB Ethernet module installed in rootfs"
+    },
+    {
+      "passed": true,
+      "check": "GPIO/I2C/memory diagnostics installed"
+    },
+    {
+      "passed": true,
+      "check": "ADV7513 upstream DRM bridge and output connector built in"
+    },
+    {
+      "passed": true,
+      "check": "Linked kernel contains actual ADV7511/13 driver"
+    },
+    {
+      "passed": true,
+      "check": "Old MS7210 init absent from variant rootfs"
+    },
+    {
+      "passed": true,
+      "check": "Explicit disabled-output qualification hold installed"
+    },
+    {
+      "passed": true,
+      "check": "On-image ADV hold file matches source"
+    },
+    {
+      "passed": true,
+      "check": "Old MS7210 init absent on image: usr/sbin/ms7210-init"
+    },
+    {
+      "passed": true,
+      "check": "Old MS7210 init absent on image: etc/init.d/S60ms7210"
+    }
+  ],
+  "artifacts": {
+    "MLO": {
+      "bytes": 87562,
+      "sha256": "9376aed9ff081b8823a4e0c23b0c21b33ec761c2f3bbc6b6a4c88906f68a95ef"
+    },
+    "am3354-cm4.dtb": {
+      "bytes": 65692,
+      "sha256": "bfbd4b3e11e22634b1a42248bf11fe6e25328e928175e92170550a2b16aa0e62"
+    },
+    "rootfs.ext4": {
+      "bytes": 134217728,
+      "sha256": "ecbf8e81128aa2921bd9be718458cf7b15920ea13e0e0d990fe37bbccc5b4701"
+    },
+    "zImage": {
+      "bytes": 4237376,
+      "sha256": "3d586829b2d9afa82e6c6c7c200db95e7c6e1aeb98b11ea5804d342b0d2d38e4"
+    },
+    "u-boot.img": {
+      "bytes": 388980,
+      "sha256": "75cbf2d6a5012b80f038b96ba9b694c7cc93511482d8440913f588e1269da335"
+    },
+    "sdcard.img": {
+      "bytes": 202375168,
+      "sha256": "ab479d05f3787be934e1bd383376e6c8d2ed81debc680500715fd3c9e35a2505"
+    },
+    "u-boot-spl.bin": {
+      "bytes": 87042,
+      "sha256": "cb80fa06d582e8e67020efca2696d73e35b7425b3faf83b52e5863fe9dee9860"
+    }
+  },
+  "checkerSha256": "5bbc3c1291131186d9b6d9ce695bc9848804d0a67b36b8f47406dcfe31620135"
+}
