@@ -1,0 +1,22 @@
+{
+  "scope": "Unmodified approved-source default supplier stock suite; known49of50 wire-net binding gap; no exact native physical acceptance",
+  "entrypoint": "source/pipeline/module/si/ddr_si3.py",
+  "environment": {
+    "DDR_STACKUP": "JLC06101H-3313",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "defaultNb": 100,
+  "defaultDataBits": 120,
+  "netsOverride": false,
+  "observedProcessExitCode": 0,
+  "logSha256": "42fff2e0219ddad0614e53cbf93683905fed7e6dedeef1ece3d70add794f8363",
+  "logBytes": 10074,
+  "pythonVersion": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "numpyVersion": "2.3.5",
+  "scipyVersion": "1.17.0",
+  "result": "RESULT: PASS - drive settings that pass on every build: 40 ohm, 48 ohm, 60 ohm; worst flight-time skew to clock/strobe: ADDR/CTRL + CK 47.5 ps, byte 0 18.9 ps, byte 1 41.3 ps",
+  "approvedSourceSha256": "09fd4ae8e3576e8f91df137a2935ea65a7adbab35bd43a0753491e4327753866",
+  "fullNativeElectricalPassed": false
+}
