@@ -30,6 +30,10 @@ from ddr_cam import artwork, NORMALIZED_REGIONS  # noqa: E402
 FAB = Path(os.environ.get("FAB_OUT", str(HERE / "fab")))
 CIRCUIT = Path(os.environ.get("CAM_CIRCUIT", str(HERE / "dist/module.circuit.json")))
 PLAN = Path(os.environ.get("CAM_PLAN", str(HERE / "plan.json")))
+if os.environ.get("CAM_PLAN") or os.environ.get("CAM_CIRCUIT"):
+ for label,path in [("PLAN",PLAN),("CIRCUIT",CIRCUIT)]:
+  expected=os.environ.get("CAM_EXPECTED_"+label+"_SHA256")
+  if not expected or hashlib.sha256(path.read_bytes()).hexdigest()!=expected:raise ValueError("Explicit CAM input digest mismatch: "+label)
 ZIP = FAB / "module-gerbers.zip"
 LAYERS = ["top", "inner1", "inner2", "inner3", "inner4", "bottom"]
 COPPER = ["F_Cu.gbr", "In1_Cu.gbr", "In2_Cu.gbr", "In3_Cu.gbr", "In4_Cu.gbr", "B_Cu.gbr"]
@@ -187,6 +191,6 @@ for x, y, d in plated:
 say(not open_vias, f"every via outside a pad is tented on both sides: {len(open_vias)} exposed" + (f", e.g. {open_vias[:4]}" if open_vias else ""))
 
 say(True, f"self-touching contour normalizations preserve filled area: {len(NORMALIZED_REGIONS)} regions; proper crossings remain rejected")
-(FAB/'audit.json').write_text(json.dumps(dict(passed=not fails,archiveSha256=hashlib.sha256(ZIP.read_bytes()).hexdigest(),circuitSha256=hashlib.sha256(CIRCUIT.read_bytes()).hexdigest(),checks=checks,openPadGroups=open_pad_groups,normalizedRegions=NORMALIZED_REGIONS),indent=2)+'\n')
+(FAB/'audit.json').write_text(json.dumps(dict(passed=not fails,checkerSha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),planSha256=hashlib.sha256(PLAN.read_bytes()).hexdigest(),routesSha256=hashlib.sha256((HERE/"routes.json").read_bytes()).hexdigest(),adapterSha256=os.environ.get("CAM_ADAPTER_SHA256"),archiveSha256=hashlib.sha256(ZIP.read_bytes()).hexdigest(),circuitSha256=hashlib.sha256(CIRCUIT.read_bytes()).hexdigest(),checks=checks,openPadGroups=open_pad_groups,normalizedRegions=NORMALIZED_REGIONS),indent=2)+'\n')
 print("GERBER AUDIT: " + ("PASS" if not fails else f"FAIL ({len(fails)})"))
 sys.exit(1 if fails else 0)

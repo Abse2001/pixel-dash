@@ -2,6 +2,8 @@
 
 ## Resume here
 
+**Active redesign/toolchain update:** real native-input exports now generate and independently audit both original fitted voltage variants; factory sourcing/orientation and physical qualification remain separate. See [toolchain repair](handoff/hdmi-55x40/toolchain-repair/README.md) and [candidate lineage](handoff/hdmi-55x40/candidate-index/README.md). The canonical MS7210 BSP source now has a Linux 74.25 MHz cap and needs a new matching image; the preserved 102-check image predates it. The separate ADV7513 VGA BSP build is in progress, not a completed board/firmware release.
+
 **Fresh exact-recovery update:** the missing native layout delta is now recovered and verified at the expected hashes, with fresh source-bound connectivity and scoped checks. Use [the active exact-recovery handoff](handoff/hdmi-55x40/exact-recovery/README.md); historical unavailable-workspace links below remain archival. The BSP build is complete with 102 static checks. Manufacturing remains on hold for the stated electrical, physical, model and validation limits.
 
 **Manufacturing hold.** The latest local 55 × 40 mm layout has all 206 nets connected, zero shorts and zero drill clearance findings in the native and writer-rounded audits. The DDR simulation passed and its scoped reference was re-baselined. Both fitted assemblies preserve the downstream PCLK route, use 80% connector paste coverage and pass the independent Gerber audits. The installed MS7210 receiver model and guaranteed pin 51 limits remain unavailable, and the full-path TMDS check remains open. [Combined board evidence](/workspace/scratch/rail64-independent/isolated0-cam-precision-verified/static-gate.json) · [Engineering layout and replay](handoff/hdmi-55x40/README.md)

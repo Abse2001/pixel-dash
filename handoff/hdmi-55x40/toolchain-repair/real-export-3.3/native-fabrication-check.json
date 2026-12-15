@@ -1,0 +1,75 @@
+{
+  "checkerSha256": "4e99b36efddcc86fc28c2d9b6a40a779b7257efb1598452d9b43059de4364cd2",
+  "nativeSha256": "5f0dbdccd268ae7019fff969cc395c500adc8f9d9bc7bdc8e57471a0b83cc53e",
+  "fabricationArtworkChecksPassed": true,
+  "factoryAssemblyFileReadiness": false,
+  "physicalElectricalQualificationPassed": false,
+  "manufacturingApproval": false,
+  "checks": [
+    {
+      "passed": true,
+      "check": "Explicit native digest matches actual bytes"
+    },
+    {
+      "passed": true,
+      "check": "Explicit staged plan digest matches"
+    },
+    {
+      "passed": true,
+      "check": "Actual analytic native DFM has matching producer and revision"
+    },
+    {
+      "passed": true,
+      "check": "All authored copper nets connected without shorts"
+    },
+    {
+      "passed": true,
+      "check": "Connectivity is bound to actual staged planner/source label inputs"
+    },
+    {
+      "passed": true,
+      "check": "Independent retained-land baseline identity preserved"
+    },
+    {
+      "passed": true,
+      "check": "Independent baseline bytes match"
+    },
+    {
+      "passed": true,
+      "check": "Protected mechanical references cannot be exempted"
+    },
+    {
+      "passed": true,
+      "check": "Actual retained lands, board and bores equal independent baseline outside explicitly named changes"
+    },
+    {
+      "passed": true,
+      "check": "All reported native courtyard pairs have matching actual body review"
+    },
+    {
+      "passed": true,
+      "check": "Body review covers every native diagnostic pair"
+    },
+    {
+      "passed": true,
+      "check": "Independent actual CAM audit matches archive and native"
+    },
+    {
+      "passed": true,
+      "check": "CAM producer and all actual source-label inputs are bound"
+    }
+  ],
+  "artifactsSha256": {
+    "native-dfm.json": "fc0f59b028776c185d0e79ecf2f56a7830d700e827cde5debcce5a80054e76c1",
+    "native-connectivity.json": "0c5d9290d011e5531e090d4112f3a36b1583e5032310fce8f85387f559d7f280",
+    "protected-lands.json": "29ff7e9983e3eb0af39ea941dd0c4408d1809e05bb265c6f4bdcf9d7de72e8b1",
+    "native-body.json": "f877b6260141a739fa7e8769325919e842936574d6e383707cef9db047fffc91",
+    "audit.json": "218f1bbf2c1bd2995ed7a01e279ff57e578e9a56ba23aebb65e909ba576cede5"
+  },
+  "remaining": [
+    "Exact source and factory sourcing acceptance",
+    "Factory component library orientation and CPL zero-angle review",
+    "Physical/receiver/thermal/electrical qualification"
+  ],
+  "scope": "Composite actual native/CAM artwork checks; body scope is reported diagnostic pairs. Replaces missing planner-item position assumptions with independently archived retained lands; never bypasses an electrical/order gate."
+}
