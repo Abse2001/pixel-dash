@@ -1,0 +1,77 @@
+{
+  "kind": "MANUFACTURER_DERIVED_REFERENCE_LANDS_NOT_BOARD_ADOPTED",
+  "sha256": "1db51f79ab8d04c4983863321fc5b00800b2c966ab856262c80999b69fb31766",
+  "componentCount": 4,
+  "padCount": 49,
+  "parts": {
+    "REF_LTC2962": {
+      "centerMm": [
+        -5,
+        5
+      ],
+      "side": "top",
+      "bodyMaxMm": [
+        3.1,
+        3.1
+      ],
+      "mpn": "LTC2962HUD#TRPBF"
+    },
+    "REF_TMUX1511": {
+      "centerMm": [
+        5,
+        5
+      ],
+      "side": "top",
+      "bodyMaxMm": [
+        1.9,
+        2.7
+      ],
+      "mpn": "TMUX1511RSVR"
+    },
+    "REF_LVC1G07": {
+      "centerMm": [
+        -5,
+        -5
+      ],
+      "side": "top",
+      "bodyMaxMm": [
+        1.4,
+        2.15
+      ],
+      "mpn": "SN74LVC1G07DCKR"
+    },
+    "REF_LT3045": {
+      "centerMm": [
+        5,
+        -5
+      ],
+      "side": "top",
+      "bodyMaxMm": [
+        3.1,
+        3.1
+      ],
+      "mpn": "LT3045IDD#TRPBF"
+    }
+  },
+  "allTopReference": true,
+  "notApplicationPlacement": true,
+  "independentlyVisuallyReadPages": {
+    "LTC2962": "RevApage18 UD16",
+    "TMUX1511": "RevBPDFpage37 RSV0016A",
+    "LT3045": "RevDPDFpage29 DD10",
+    "LVC1G07": "AGPDFpage31 DCK0005A visuallyreviewed"
+  },
+  "tmuxPin1InwardExtension": {
+    "xMm": -0.75,
+    "yMm": 0.6,
+    "widthMm": 0.7,
+    "heightMm": 0.2
+  },
+  "noPasteProvided": true,
+  "exposedPadStencilsRequireSeparateProcessReview": true,
+  "lvcDckMaximumHeightMm": 1.1,
+  "lvcDckBottomMechanicalFitNotAssumed": true,
+  "sourceFunctionsVerifiedFromPrimary": true,
+  "physicalPass": false,
+  "manufacturingReady": false
+}

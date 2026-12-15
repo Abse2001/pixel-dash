@@ -34,4 +34,13 @@ result=dict(kind='REVIEW_ONLY_SOURCE_ECO_NO_NATIVE_MODIFIED',basisNativeSha256=s
  standaloneSourceRenameIsForbidden=True,mandatoryNewPartsContract='source-netlist-contract.json',
  mandatoryNewAdvLdoFragmentSha256=json.loads((p/'adv-ldo.fragment-contract.json').read_text())['fragmentSha256'],
  mandatoryCarrierLdoPreLimiterSource=True,physicalPass=False,manufacturingReady=False)
+straps=[]
+for i in range(16):
+ name='R_SYSBOOT'+str(i);q=ports[(name,'pin2')]
+ c=next(t for t in n if t['type']=='source_component' and t['name']==name)
+ assert c['resistance']==1800
+ rail=nets[q['subcircuit_connectivity_map_key']];assert rail in ['GPIO_IO','GND']
+ straps.append(dict(component=name,resistanceOhm=c['resistance'],pin2Rail=rail,sourcePortId=q['source_port_id']))
+assert sum(q['pin2Rail']=='GPIO_IO' for q in straps)==5
+result['actualBootstrapSourceTapInventory']=straps
 (p/'source-port-eco.json').write_text(json.dumps(result,indent=2)+'\n');print('Verifiedsourceoperations',len(ops),'receiverdomains',len(receivers))
