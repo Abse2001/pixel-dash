@@ -1,0 +1,56 @@
+{
+  "name": "RAW_BUCK_X7R22_REPAIR",
+  "fragmentSha256": "ea4bd3a671a034da0d999e1e27938a7086e19132ec97feba55ab8687f0e3d62b",
+  "curveSha256": "58f4b3e7f16ec102e9849e2a96a977be393dafca5c0168890d167493cc207519",
+  "curveOnly25CTypical": true,
+  "engineeringToleranceTemperatureAgingFactors": [
+    0.9,
+    0.85,
+    0.8
+  ],
+  "inputAt5V1EffectiveMicroFSensitivity": 9.482854541490738,
+  "outputAt3V465EffectiveMicroFSensitivity": 11.584653732180005,
+  "inputRequiredMicroF": 4.7,
+  "outputRequiredMicroF": 11,
+  "screenMeetsSelectedCapTargets": true,
+  "inductorRequiredEffectiveMicroH": 1.54,
+  "inductorNominalMicroH": 2.2,
+  "inductorEffectiveAtBiasTemperatureGuaranteed": false,
+  "currentRows": [
+    {
+      "frequencyHz": 1500000.0,
+      "frequencyScope": "1.5MHz typical only; other values arbitrary sensitivity, no guaranteed minimum in primary table",
+      "inductorRippleA": 0.4808823529411764,
+      "peakA": 0.5786223764705882,
+      "minimumRecommendedSaturationA130Percent": 0.7522090894117647,
+      "idealCapRippleV": 0.0034591909553971325,
+      "esrRippleAt20mOhmV": 0.00961764705882353
+    },
+    {
+      "frequencyHz": 1200000.0,
+      "frequencyScope": "1.5MHz typical only; other values arbitrary sensitivity, no guaranteed minimum in primary table",
+      "inductorRippleA": 0.6011029411764705,
+      "peakA": 0.6387326705882352,
+      "minimumRecommendedSaturationA130Percent": 0.8303524717647058,
+      "idealCapRippleV": 0.005404985867808018,
+      "esrRippleAt20mOhmV": 0.01202205882352941
+    },
+    {
+      "frequencyHz": 750000.0,
+      "frequencyScope": "1.5MHz typical only; other values arbitrary sensitivity, no guaranteed minimum in primary table",
+      "inductorRippleA": 0.9617647058823529,
+      "peakA": 0.8190635529411765,
+      "minimumRecommendedSaturationA130Percent": 1.0647826188235294,
+      "idealCapRippleV": 0.01383676382158853,
+      "esrRippleAt20mOhmV": 0.01923529411764706
+    }
+  ],
+  "guaranteedSwitchingFrequencyMinimumAvailable": false,
+  "guaranteedHotBiasedCeffAvailable": false,
+  "physicalStabilityRipplePass": false,
+  "manufacturingReady": false,
+  "negativeControls": {
+    "old4u7AtHalfCapFailsInputTarget": true,
+    "old10uAtHalfCapFailsOutputTarget": true
+  }
+}
