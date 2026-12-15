@@ -74,7 +74,12 @@ try:
    if len(lcdc)==1:
     pins=next(props for props in nodes.values() if props.get('phandle')==lcdc[0][1]['pinctrl-0'])
     entries=list(struct.iter_unpack('>3I',pins['pinctrl-single,pins']))
-    need(len(entries)==20 and all(config & 0x40 and mux==0 for _,config,mux in entries),'LCD pins use slow slew for RGB565 and timing signals')
+    fast_lcd_data_offsets={0xc4,0xc8,0xd4}  # LCD_DATA9, LCD_DATA10, LCD_DATA13
+    expected_offsets=set(range(0xa0,0xf0,4))
+    need(len(entries)==20 and {offset for offset,_,_ in entries}==expected_offsets
+         and all(mux==0 and bool(config & 0x40)==(offset not in fast_lcd_data_offsets)
+                 for offset,config,mux in entries),
+         'LCD pinmux uses fast slew on DATA9/10/13 and slow slew on the remaining RGB565 and timing pins')
    panel=compat(nodes,'panel-dpi');need(len(panel)==1 and panel[0][1].get('label')==b'ms7210-rgb-input\0' and nodes[panel[0][0]+'/panel-timing']['clock-frequency']==struct.pack('>I',74250000),'MS7210 RGB input described at 1280x720p60')
    buses=compat(nodes,'i2c-gpio')
    need(len(buses)==1,'One HDMI GPIO I2C bus present')
