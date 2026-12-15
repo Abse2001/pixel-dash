@@ -1,0 +1,46 @@
+{
+  "jsImplementationSha256": {
+    "circuit-json-to-gerber/dist/index.js": "dabd0fa247ad9ec90313c8d27994b4c7074022c237d3812c86aef1d4d092b3c2",
+    "circuit-json-to-gerber/dist/chunk-GC3SJLDJ.js": "87ece7907a3ae96b0383b98e8e1296662c37a3c1e576274f93ddfd112496f46b",
+    "circuit-json/dist/index.mjs": "546bb1db00b059ad9245990414e6403c47a0f9d9f9aa88ec30e5dc0094a48716",
+    "tscircuit/node_modules/circuit-json/dist/index.mjs": "4319678c899a0165ebdf9b374310426c7c13b590f3977c68a5b76e125522b1b1"
+  },
+  "nativeSha256": "e5fd693bcc4eb25474ea7d4dbd9e39af6e8c3f913732e18fb2d83b7d62ab25ce",
+  "entrypointGateFamily": "source-completeness-and-all-component-body-v2-r5-radius-aware",
+  "entrypointAndContractHashes": {
+    "native_pad_geometry.py": "ab0420bd220a04041d5684c25c743d108a51a6606f5f919f66fe449e71c5257c",
+    "export.ts": "cea4f24b7766c7f73659e2d954c23e71e343f483a26bb53110e81722cb284e11",
+    "export-native.ts": "1e71a7b99f563531147b14c765c4dd012abb5f1f17ec69a9c27cbf1a4c7c72ac",
+    "audit-native-dfm.py": "7fb0d568639dacf2f7be9f384036ef384d619674810b50d7b4f6397fdca0a970",
+    "check-native-source-completeness.py": "fee729cf8ccddcb0654297eb57875368a341aaf292c645cc627156ac7a1b8ed5",
+    "audit-native-all-bodies.py": "c5ccba604d81f0132a8ef9f626e3e19d38c6c3298cdd1aa1672b474faf0380fb",
+    "native-body-catalog.json": "c013f111b474866dafa31371aebc676e7d924693274f8b34271701afc0bc85cc",
+    "native_gate_common.py": "f4bd08158025e050d631cdd475f5d30fc0eb8fea63002f54cd9bd022f949a2cd",
+    "native-review-registry.json": "ae69e0074aa73867a5e88a86bcf6117eb89c2c6eb1bebdcc0806987c6f844755",
+    "check-native-fabrication-files.py": "d63df92bcbf08c07a1c8134b83fbcc9e11f3841622b5a0bf30e024443e37aefd",
+    "export-native-assembly.py": "5c7f735bbc0d62d1ea2e0676e6386d398e30080b2fb6cb2d9a87366eca0865b9",
+    "check-locked-routing-feasibility.py": "2634c0443c9ada182496f4e1ad63feb27fbf17612c300b247447c0956122b02f",
+    "check-rendered-connectivity.py": "aae8b14531fd8ea00869059be09e879d9e88eb18ac55def3c4064cefddf83ee8",
+    "audit-npth-all-copper.py": "d3513d55e06ad0936609daa75d01981bcf36efa3634904f9202111bba3ecdb18",
+    "check-rail-drop.py": "c951b00b37210bb6f7155f341dc458cc76a6d91ff24816aeeec37c514b50947e"
+  },
+  "exitCode": 1,
+  "elapsedSeconds": 1.680119651000041,
+  "observedGateReports": [
+    {
+      "file": "native-source-completeness.json",
+      "gateVersion": 2,
+      "passed": false,
+      "checkerSha256": "fee729cf8ccddcb0654297eb57875368a341aaf292c645cc627156ac7a1b8ed5",
+      "bodyCatalogSha256": null,
+      "failureCount": 147,
+      "unknownBodyCount": 0,
+      "axisFailureCount": 0,
+      "unplacedCount": 49
+    }
+  ],
+  "firstFailedGate": "native-source-completeness.json",
+  "artworkArchivesGenerated": 0,
+  "fullNativeElectricalPassed": false,
+  "manufacturingHold": true
+}
