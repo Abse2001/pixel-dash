@@ -1,0 +1,23 @@
+{
+  "scope": "Default DDRsuite uses strobeflight rounded to1ps sample indices; no fullnative inference",
+  "modelTimestepSeconds": 1e-12,
+  "strobeTiming": {
+    "DDR_DQS0": {
+      "approvedFlightPs": 191.30173976461043,
+      "exactWireFlightPs": 191.30173976461043,
+      "approvedDefaultDelaySteps": 191,
+      "exactWireDefaultDelaySteps": 191
+    },
+    "DDR_DQS1": {
+      "approvedFlightPs": 104.62885050132266,
+      "exactWireFlightPs": 104.64767474808488,
+      "approvedDefaultDelaySteps": 105,
+      "exactWireDefaultDelaySteps": 105
+    }
+  },
+  "changedWireCellSequenceNets": [
+    "DDR_DQS1"
+  ],
+  "defaultDataVictimsExcludeStrobeWaveform": true,
+  "defaultWaveformTableMayRemainIdentical": true
+}

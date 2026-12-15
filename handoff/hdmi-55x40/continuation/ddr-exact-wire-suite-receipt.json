@@ -1,0 +1,26 @@
+{
+  "state": "completed",
+  "exitCode": 0,
+  "abortReason": null,
+  "elapsedSeconds": 280.329,
+  "stockDefaultSuiteModelPassed": true,
+  "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "analysisRouteSha256": "1feea06015cd320fe32955e70a5880e8a7c3ee425aae9f98678f7fb4932821b9",
+  "solverLogSha256": "679d0a292c83b78044fddb858763475c1c7da15d385b627dfce1abc135baaf75",
+  "solverLogBytes": 10075,
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "/workspace/hdmi-si-analysis/ddr-exact-model/si/ddr_si3.py"
+  ],
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "DDR_STACKUP": "JLC06101H-3313"
+  },
+  "defaultNb": 100,
+  "defaultDataBits": 120,
+  "netsOverride": false,
+  "fullNativeElectricalPassed": false,
+  "scope": "Unmodified stock suite on exact native wire projection; ideal reference and nominal physical-via limitations remain"
+}
