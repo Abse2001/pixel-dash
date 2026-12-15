@@ -16,3 +16,5 @@ node ../adv-pg-reference-review/validate-coupon.mjs actual-placed-coupon.circuit
 node ../adv-pg-reference-review/export-coupon.mjs actual-placed-coupon.circuit.json cam /path/to/converter/dist/index.js
 python check-cam.py actual-placed-coupon.circuit.json cam cam-review.json
 ```
+
+`rebind-v29.py` additionally checks the exact later v29 SHA`734c4aa3f21031611d355817072e93c581fa23136a2d31c2a01cc57daba302d0`: all35 source/component/port/land/paste/CAD package records are byte-equivalent to reviewed v25. It does not carry over route or full-board qualification. The result is in `v29-rebinding.json`.
