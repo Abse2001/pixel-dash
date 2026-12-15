@@ -1,8 +1,12 @@
 # Current release matrix
 
-**No common revision is released. Manufacturing HOLD.** Latest reviewed engineering native is PRIMARY69 `faaeaf3e`: 241 metal nets, 110 disconnected nets, 222 short contacts; actual r5 export stops at 147 source failures / 49 unplaced sources and produces no artwork. Its r5 body screen has 277 known components, one unsupported custom wire, nine conflicts and zero axis failures. Standalone analytic DFM has 1,384 findings and scoped drill screen has nine. These downstream standalone results are not production-export passes.
+**Active engineering baseline: original routed MS7210 `957df71c`. Manufacturing HOLD.** Original connectivity is206nets/zero disconnected/zero shorts, and fresh source-completeness passes276/276 placed. Archived original analytic DFM has zero findings, and the historical scoped drill screen has zero findings. Broader297all-primitive0.2mm drill witnesses are a separately scoped diagnostic, not297 proven factory violations. Both fitted variants have real scoped CAM evidence, while factory sourcing/orientation acceptance remains false.
 
-Current exact native and direct62→69 functional/tap checks are indexed in `../primary69-independent-review/` and `release-matrix.json`. The ADV46 source/placement contracts are unadopted proposals bound to62; they do not change69. A final same-revision simulation/spec matrix and physical qualification remain open. Scoped passes cannot be combined across hashes.
+Fresh r5 all-body checking of exact957 finds259known bodies, six unsupported identities,12maximum-envelope clearance findings and zero axis failures. These are explicit assembly design/evidence gaps; the old135diagnostic-pair bodypass did not cover them. The [original release audit](../original-ms-release-audit/README.md) pins exact evidence, and its [minimal ECO preparation](../original-ms-release-audit/minimal-ms-eco-preparation.json) lists actual MPNs/poses/envelopes without native changes.
+
+The canonical MS7210 cap-matched image has103static checks passed; a software rebuild is complete, while hardware boot/DDR, receiver/PCLK, full HDMI and thermal/physical qualification remain open. Historical TX2−44.76dB pilot acceptance is preserved separately. No manufacturing release follows from routing alone.
+
+**ADV69 and failed70–72 are PARKED archives, not the active original board.** Their110disconnected/49unplaced counts describe the unfinished redesign only. No proposed architecture, supplier identity or copper change is adopted into957.
 
 ## Archived revision history
 

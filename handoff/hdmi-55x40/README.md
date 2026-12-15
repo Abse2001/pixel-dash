@@ -1,8 +1,10 @@
 # HDMI 55 × 40 mm engineering checkpoint
 
-**Current status:** no common revision is released. See the [current release matrix](release-gate-v2/CURRENT-RELEASE-MATRIX.md) and [repaired v2 export gates](release-gate-v2/README.md). Current v2 export rejects56 unplaced ADV sources before artwork. Archived v1 copper/CAM results below do not establish v2 completion. The corrected2.2k software-OE pull-up is an unadopted source proposal; the unchanged native shared-OE default remains unqualified.
+**Active board: original routed MS7210 native `957df71c`.** Its preserved source-bound and fresh radius-aware connectivity results show206 connected nets, zero opens and zero shorts; the current source check passes276/276 placed components. See the [original release audit](original-ms-release-audit/README.md) and [current release matrix](release-gate-v2/CURRENT-RELEASE-MATRIX.md). Manufacturing remains on hold for the specifically recorded original assembly/body, sourcing/orientation/process and electrical/physical evidence. The matching canonical MS7210 image already passed103static checks; a missing software rebuild is not an active blocker. Hardware boot remains unverified.
 
-## Current independent reviews and candidate repair
+**ADV redesign parked.** ADV69 and rejected70–72 are retained as separate incomplete archives and are not the active board or replacements for the routed original. Their unplaced-source/open-net counts must not be attributed to957. No new receiver/regulator architecture is adopted.
+
+## Parked alternative reviews and candidate repair
 
 The [bounded PMIC relocation search](pmic-floorplan-search/README.md) is a read-only21-part/89-land proposal on v11. Its explicit core-capacitor sideflip preserves global pin coordinates/nets and passes the scoped neighbor screen, but the selected PMIC transform still has39 pad and13 native-body conflicts. Three negative controls replay successfully. It is not a pass for a subsequent SI native trial, screw-head clearance or full placement.
 

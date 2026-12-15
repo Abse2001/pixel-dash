@@ -1,0 +1,579 @@
+{
+  "basisNativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "catalogueSha256": "c013f111b474866dafa31371aebc676e7d924693274f8b34271701afc0bc85cc",
+  "sourceAndCopperUnchanged": true,
+  "unsupportedIdentities": [
+    {
+      "reference": "C_LS_CT",
+      "exactMpn": "0402B102K500NT",
+      "sourceComponentId": "source_component_25",
+      "centerMm": {
+        "x": 19.300000000000004,
+        "y": 10.8
+      },
+      "rotationDeg": 90,
+      "side": "top",
+      "disposition": "Primary exact identity/body/package evidence review first; no automatic alias or native change.",
+      "geometryChangeAuthorizedByThisPacket": false
+    },
+    {
+      "reference": "R_CM4_3V3_FB1",
+      "exactMpn": "PTFR0402B16K2N9",
+      "sourceComponentId": "source_component_38",
+      "centerMm": {
+        "x": -19.700000000000003,
+        "y": 11.100000000000001
+      },
+      "rotationDeg": 270,
+      "side": "top",
+      "disposition": "Primary exact identity/body/package evidence review first; no automatic alias or native change.",
+      "geometryChangeAuthorizedByThisPacket": false
+    },
+    {
+      "reference": "R_CM4_3V3_FB2",
+      "exactMpn": "ARG02BTC3601",
+      "sourceComponentId": "source_component_39",
+      "centerMm": {
+        "x": -20.599999999999994,
+        "y": 11.100000000000001
+      },
+      "rotationDeg": 90,
+      "side": "top",
+      "disposition": "Primary exact identity/body/package evidence review first; no automatic alias or native change.",
+      "geometryChangeAuthorizedByThisPacket": false
+    },
+    {
+      "reference": "Q_CARRIER_DISCHARGE",
+      "exactMpn": "DMN2053UW-TP",
+      "sourceComponentId": "source_component_166",
+      "centerMm": {
+        "x": 25.300000000000004,
+        "y": -6.1
+      },
+      "rotationDeg": 90,
+      "side": "top",
+      "disposition": "Primary exact identity/body/package evidence review first; no automatic alias or native change.",
+      "geometryChangeAuthorizedByThisPacket": false
+    },
+    {
+      "reference": "U_EXTRST",
+      "exactMpn": "TPS3808G01DBVR-TP",
+      "sourceComponentId": "source_component_168",
+      "centerMm": {
+        "x": 14.200000000000003,
+        "y": 15.799999999999997
+      },
+      "rotationDeg": 90,
+      "side": "top",
+      "disposition": "Primary exact identity/body/package evidence review first; no automatic alias or native change.",
+      "geometryChangeAuthorizedByThisPacket": false
+    },
+    {
+      "reference": "U_CARRIER_I2C",
+      "exactMpn": "TCA9517DR",
+      "sourceComponentId": "source_component_174",
+      "centerMm": {
+        "x": 23.6,
+        "y": -11
+      },
+      "rotationDeg": 0,
+      "side": "top",
+      "disposition": "Primary exact identity/body/package evidence review first; no automatic alias or native change.",
+      "geometryChangeAuthorizedByThisPacket": false
+    }
+  ],
+  "bodyClearanceFindings": [
+    {
+      "parts": [
+        {
+          "reference": "J2",
+          "exactMpn": "DF40C-100DP-0.4V(51)",
+          "sourceComponentId": "source_component_3",
+          "centerMm": {
+            "x": -2.5000000000000004,
+            "y": -16.96
+          },
+          "rotationDeg": 0,
+          "side": "bottom",
+          "reviewedBodyMaxMm": [
+            21.72,
+            2.05
+          ],
+          "bodyView": "Resin rectangle; separate occupied lead rectangle is not treated as resin body"
+        },
+        {
+          "reference": "R_HDMI_SCL_PU",
+          "exactMpn": "0402WGF1801TCE",
+          "sourceComponentId": "source_component_229",
+          "centerMm": {
+            "x": -13.5,
+            "y": -18.55
+          },
+          "rotationDeg": 90,
+          "side": "bottom",
+          "reviewedBodyMaxMm": [
+            1.1,
+            0.55
+          ],
+          "bodyView": "Manufacturer-authored archived resistor length/width maxima, bound to actual terminal axis"
+        }
+      ],
+      "gapMm": 0.015000000000000567,
+      "requiredProjectGapMm": 0.1,
+      "maxEnvelopeOverlapMm2": 0.0,
+      "disposition": "Evidence-backed max-envelope clearance failure. Resolve by reviewed body/model evidence or a separately guarded minimal relocation; no physical collision or relocation success inferred."
+    },
+    {
+      "parts": [
+        {
+          "reference": "C_PMIC_OUT3",
+          "exactMpn": "CL10A106KP8NNNC",
+          "sourceComponentId": "source_component_16",
+          "centerMm": {
+            "x": 20.300000000000004,
+            "y": -7.300000000000001
+          },
+          "rotationDeg": 270,
+          "side": "top",
+          "reviewedBodyMaxMm": [
+            1.7,
+            0.9
+          ],
+          "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback"
+        },
+        {
+          "reference": "U_RUNPG",
+          "exactMpn": "SN74LVC1G07DBVR",
+          "sourceComponentId": "source_component_32",
+          "centerMm": {
+            "x": 18.1,
+            "y": -7.5
+          },
+          "rotationDeg": 90,
+          "side": "top",
+          "reviewedBodyMaxMm": [
+            2.25,
+            3.55
+          ],
+          "bodyView": "Molded body plus documented permitted plan flash; lead span is separate"
+        }
+      ],
+      "gapMm": 0.0,
+      "requiredProjectGapMm": 0.1,
+      "maxEnvelopeOverlapMm2": 0.042499999999991614,
+      "disposition": "Evidence-backed max-envelope clearance failure. Resolve by reviewed body/model evidence or a separately guarded minimal relocation; no physical collision or relocation success inferred."
+    },
+    {
+      "parts": [
+        {
+          "reference": "U_LS",
+          "exactMpn": "TPS22918DBVR",
+          "sourceComponentId": "source_component_22",
+          "centerMm": {
+            "x": 20.800000000000004,
+            "y": 8.399999999999999
+          },
+          "rotationDeg": 0,
+          "side": "top",
+          "reviewedBodyMaxMm": [
+            2.25,
+            3.55
+          ],
+          "bodyView": "Molded body plus documented permitted plan flash; lead span is separate"
+        },
+        {
+          "reference": "R_GLOBAL_EN",
+          "exactMpn": "0402WGF1003TCE",
+          "sourceComponentId": "source_component_26",
+          "centerMm": {
+            "x": 21.400000000000002,
+            "y": 10.399999999999999
+          },
+          "rotationDeg": 180,
+          "side": "top",
+          "reviewedBodyMaxMm": [
+            1.1,
+            0.55
+          ],
+          "bodyView": "Manufacturer-authored archived resistor length/width maxima, bound to actual terminal axis"
+        }
+      ],
+      "gapMm": 0.0,
+      "requiredProjectGapMm": 0.1,
+      "maxEnvelopeOverlapMm2": 0.05375000000000091,
+      "disposition": "Evidence-backed max-envelope clearance failure. Resolve by reviewed body/model evidence or a separately guarded minimal relocation; no physical collision or relocation success inferred."
+    },
+    {
+      "parts": [
+        {
+          "reference": "U_RUNPG",
+          "exactMpn": "SN74LVC1G07DBVR",
+          "sourceComponentId": "source_component_32",
+          "centerMm": {
+            "x": 18.1,
+            "y": -7.5
+          },
+          "rotationDeg": 90,
+          "side": "top",
+          "reviewedBodyMaxMm": [
+            2.25,
+            3.55
+          ],
+          "bodyView": "Molded body plus documented permitted plan flash; lead span is separate"
+        },
+        {
+          "reference": "R_PU_RUN_PG",
+          "exactMpn": "0402WGF1002TCE",
+          "sourceComponentId": "source_component_48",
+          "centerMm": {
+            "x": 16.1,
+            "y": -9
+          },
+          "rotationDeg": 270,
+          "side": "top",
+          "reviewedBodyMaxMm": [
+            1.1,
+            0.55
+          ],
+          "bodyView": "Manufacturer-authored archived resistor length/width maxima, bound to actual terminal axis"
+        }
+      ],
+      "gapMm": 0.0,
+      "requiredProjectGapMm": 0.1,
+      "maxEnvelopeOverlapMm2": 0.008749999999999538,
+      "disposition": "Evidence-backed max-envelope clearance failure. Resolve by reviewed body/model evidence or a separately guarded minimal relocation; no physical collision or relocation success inferred."
+    },
+    {
+      "parts": [
+        {
+          "reference": "U_CM4_3V3",
+          "exactMpn": "TLV62569DBVR",
+          "sourceComponentId": "source_component_34",
+          "centerMm": {
+            "x": -17.299999999999997,
+            "y": 11.600000000000001
+          },
+          "rotationDeg": 0,
+          "side": "top",
+          "reviewedBodyMaxMm": [
+            2.25,
+            3.55
+          ],
+          "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback"
+        },
+        {
+          "reference": "C_CM4_3V3_IN",
+          "exactMpn": "CL05A475MP5NRNC",
+          "sourceComponentId": "source_component_37",
+          "centerMm": {
+            "x": -18.099999999999994,
+            "y": 13.600000000000001
+          },
+          "rotationDeg": 0,
+          "side": "top",
+          "reviewedBodyMaxMm": [
+            1.15,
+            0.65
+          ],
+          "bodyView": "Exact manufacturer reference-sheet maximum length/width, bound to actual terminal axis"
+        }
+      ],
+      "gapMm": 0.0,
+      "requiredProjectGapMm": 0.1,
+      "maxEnvelopeOverlapMm2": 0.0899999999999999,
+      "disposition": "Evidence-backed max-envelope clearance failure. Resolve by reviewed body/model evidence or a separately guarded minimal relocation; no physical collision or relocation success inferred."
+    },
+    {
+      "parts": [
+        {
+          "reference": "U_CM4_1V8",
+          "exactMpn": "TLV62569DBVR",
+          "sourceComponentId": "source_component_40",
+          "centerMm": {
+            "x": -18.5,
+            "y": 16.799999999999997
+          },
+          "rotationDeg": 0,
+          "side": "top",
+          "reviewedBodyMaxMm": [
+            2.25,
+            3.55
+          ],
+          "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback"
+        },
+        {
+          "reference": "C_CM4_1V8_IN",
+          "exactMpn": "CL05A475MP5NRNC",
+          "sourceComponentId": "source_component_44",
+          "centerMm": {
+            "x": -19.299999999999997,
+            "y": 18.799999999999997
+          },
+          "rotationDeg": 0,
+          "side": "top",
+          "reviewedBodyMaxMm": [
+            1.15,
+            0.65
+          ],
+          "bodyView": "Exact manufacturer reference-sheet maximum length/width, bound to actual terminal axis"
+        }
+      ],
+      "gapMm": 0.0,
+      "requiredProjectGapMm": 0.1,
+      "maxEnvelopeOverlapMm2": 0.08999999999999829,
+      "disposition": "Evidence-backed max-envelope clearance failure. Resolve by reviewed body/model evidence or a separately guarded minimal relocation; no physical collision or relocation success inferred."
+    },
+    {
+      "parts": [
+        {
+          "reference": "U_CM4_1V8",
+          "exactMpn": "TLV62569DBVR",
+          "sourceComponentId": "source_component_40",
+          "centerMm": {
+            "x": -18.5,
+            "y": 16.799999999999997
+          },
+          "rotationDeg": 0,
+          "side": "top",
+          "reviewedBodyMaxMm": [
+            2.25,
+            3.55
+          ],
+          "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback"
+        },
+        {
+          "reference": "C_CM4_1V8_OUT",
+          "exactMpn": "CL10A106KP8NNNC",
+          "sourceComponentId": "source_component_45",
+          "centerMm": {
+            "x": -17.099999999999994,
+            "y": 19
+          },
+          "rotationDeg": 180,
+          "side": "top",
+          "reviewedBodyMaxMm": [
+            1.7,
+            0.9
+          ],
+          "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback"
+        }
+      ],
+      "gapMm": 0.0,
+      "requiredProjectGapMm": 0.1,
+      "maxEnvelopeOverlapMm2": 0.014374999999997034,
+      "disposition": "Evidence-backed max-envelope clearance failure. Resolve by reviewed body/model evidence or a separately guarded minimal relocation; no physical collision or relocation success inferred."
+    },
+    {
+      "parts": [
+        {
+          "reference": "U_CM4_1V8",
+          "exactMpn": "TLV62569DBVR",
+          "sourceComponentId": "source_component_40",
+          "centerMm": {
+            "x": -18.5,
+            "y": 16.799999999999997
+          },
+          "rotationDeg": 0,
+          "side": "top",
+          "reviewedBodyMaxMm": [
+            2.25,
+            3.55
+          ],
+          "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback"
+        },
+        {
+          "reference": "R_CM4_1V8_FB1",
+          "exactMpn": "RT0402BRB072KL",
+          "sourceComponentId": "source_component_46",
+          "centerMm": {
+            "x": -20,
+            "y": 14.8
+          },
+          "rotationDeg": 0,
+          "side": "top",
+          "reviewedBodyMaxMm": [
+            1.1,
+            0.55
+          ],
+          "bodyView": "Exact manufacturer product-sheet maximum length/width/thickness; not a land or lead-envelope fallback"
+        }
+      ],
+      "gapMm": 0.0,
+      "requiredProjectGapMm": 0.1,
+      "maxEnvelopeOverlapMm2": 0.008750000000000781,
+      "disposition": "Evidence-backed max-envelope clearance failure. Resolve by reviewed body/model evidence or a separately guarded minimal relocation; no physical collision or relocation success inferred."
+    },
+    {
+      "parts": [
+        {
+          "reference": "U_CPU_COLD",
+          "exactMpn": "SN74LVC1G07DBVR",
+          "sourceComponentId": "source_component_198",
+          "centerMm": {
+            "x": 1.4000000000000057,
+            "y": -15.099999999999998
+          },
+          "rotationDeg": 90,
+          "side": "top",
+          "reviewedBodyMaxMm": [
+            2.25,
+            3.55
+          ],
+          "bodyView": "Molded body plus documented permitted plan flash; lead span is separate"
+        },
+        {
+          "reference": "C_CPU_COLD",
+          "exactMpn": "CL05B104KO5NNNC",
+          "sourceComponentId": "source_component_199",
+          "centerMm": {
+            "x": -0.6999999999999957,
+            "y": -13.6
+          },
+          "rotationDeg": 90,
+          "side": "top",
+          "reviewedBodyMaxMm": [
+            1.05,
+            0.55
+          ],
+          "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback"
+        }
+      ],
+      "gapMm": 0.05000000000000071,
+      "requiredProjectGapMm": 0.1,
+      "maxEnvelopeOverlapMm2": 0.0,
+      "disposition": "Evidence-backed max-envelope clearance failure. Resolve by reviewed body/model evidence or a separately guarded minimal relocation; no physical collision or relocation success inferred."
+    },
+    {
+      "parts": [
+        {
+          "reference": "U_HDMI_1V2",
+          "exactMpn": "TLV75512PDBVR",
+          "sourceComponentId": "source_component_212",
+          "centerMm": {
+            "x": -23.14999999999999,
+            "y": -9.1
+          },
+          "rotationDeg": 90,
+          "side": "top",
+          "reviewedBodyMaxMm": [
+            2.25,
+            3.55
+          ],
+          "bodyView": "Molded body plus documented permitted plan flash; lead span is separate"
+        },
+        {
+          "reference": "C_HDMI_1V2_IN",
+          "exactMpn": "CL05A105KA5NQNC",
+          "sourceComponentId": "source_component_213",
+          "centerMm": {
+            "x": -25.17,
+            "y": -8.48
+          },
+          "rotationDeg": 90,
+          "side": "top",
+          "reviewedBodyMaxMm": [
+            1.1,
+            0.6
+          ],
+          "bodyView": "Previously reviewed conservative envelope; not a new manufacturer body claim"
+        }
+      ],
+      "gapMm": 0.0,
+      "requiredProjectGapMm": 0.1,
+      "maxEnvelopeOverlapMm2": 0.05802499999998854,
+      "disposition": "Evidence-backed max-envelope clearance failure. Resolve by reviewed body/model evidence or a separately guarded minimal relocation; no physical collision or relocation success inferred."
+    },
+    {
+      "parts": [
+        {
+          "reference": "U_HDMI_1V2",
+          "exactMpn": "TLV75512PDBVR",
+          "sourceComponentId": "source_component_212",
+          "centerMm": {
+            "x": -23.14999999999999,
+            "y": -9.1
+          },
+          "rotationDeg": 90,
+          "side": "top",
+          "reviewedBodyMaxMm": [
+            2.25,
+            3.55
+          ],
+          "bodyView": "Molded body plus documented permitted plan flash; lead span is separate"
+        },
+        {
+          "reference": "C_HDMI_3V3_OUT",
+          "exactMpn": "CL05A225MQ5NSNC",
+          "sourceComponentId": "source_component_245",
+          "centerMm": {
+            "x": -25.269999999999996,
+            "y": -9.822
+          },
+          "rotationDeg": 180,
+          "side": "top",
+          "reviewedBodyMaxMm": [
+            1.1,
+            0.6
+          ],
+          "bodyView": "Previously reviewed conservative envelope; not a new manufacturer body claim"
+        }
+      ],
+      "gapMm": 0.0,
+      "requiredProjectGapMm": 0.1,
+      "maxEnvelopeOverlapMm2": 0.12299999999999926,
+      "disposition": "Evidence-backed max-envelope clearance failure. Resolve by reviewed body/model evidence or a separately guarded minimal relocation; no physical collision or relocation success inferred."
+    },
+    {
+      "parts": [
+        {
+          "reference": "U_HDMI_3V3",
+          "exactMpn": "TLV75533PDRVR",
+          "sourceComponentId": "source_component_244",
+          "centerMm": {
+            "x": -25.060000000000002,
+            "y": -12.405000000000001
+          },
+          "rotationDeg": 270,
+          "side": "top",
+          "reviewedBodyMaxMm": [
+            2.1,
+            2.1
+          ],
+          "bodyView": "Molded body plus documented permitted plan flash; lead span is separate"
+        },
+        {
+          "reference": "C_HDMI_3V3_IN",
+          "exactMpn": "CL05A225MQ5NSNC",
+          "sourceComponentId": "source_component_246",
+          "centerMm": {
+            "x": -26.349999999999994,
+            "y": -12.733
+          },
+          "rotationDeg": 90,
+          "side": "top",
+          "reviewedBodyMaxMm": [
+            1.1,
+            0.6
+          ],
+          "bodyView": "Previously reviewed conservative envelope; not a new manufacturer body claim"
+        }
+      ],
+      "gapMm": 0.0,
+      "requiredProjectGapMm": 0.1,
+      "maxEnvelopeOverlapMm2": 0.0660000000000065,
+      "disposition": "Evidence-backed max-envelope clearance failure. Resolve by reviewed body/model evidence or a separately guarded minimal relocation; no physical collision or relocation success inferred."
+    }
+  ],
+  "knownBoundedOpportunity": {
+    "reference": "R_HDMI_SCL_PU",
+    "currentCenterMm": {
+      "x": -13.5,
+      "y": -18.55
+    },
+    "proposedXmm": -13.9,
+    "status": "Prior independent connector-body proposal only; needs actual original-native route/land/body/DRC validation before adoption.",
+    "proof": "handoff/hdmi-55x40/connector-body-review/"
+  },
+  "newArchitectureProposed": false,
+  "manufacturingApproval": false
+}
