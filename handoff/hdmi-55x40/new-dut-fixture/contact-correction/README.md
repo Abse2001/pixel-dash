@@ -1,0 +1,9 @@
+# Native contact-bypass mechanism and explicit fixture repair
+
+The earlier rectangular series/parallel selection giving100Ω was INCOMPLETE: it ignored transversePEC bypass paths. Contracting ALLnativePEC edges and solving the remaining resistor network gives source93.203885Ω (30R-edges bypassed), load90.000001Ω (10edges bypassed), despite XML100Ω. This quantitatively explains loadH11.1% and fitted.9gain; no gain is used to conceal it.
+
+An explicit **EMfixture-only** change moves contact boxes OUTWARD from resistor endpoint planes. OriginalPCB remains byte-identical. Actual native operator then gives source100.00000148Ω/load100.00000146Ω, ZERO bypassededges. Corrected100Ω waveform finishes79.8s naturally, receiver tail.011%peak; Hcurrent-versusV/100 RMS mismatch.468%, bestscalar.99987. Widerloops.735%/1.184% retain displacement-current sensitivity. Known25/400 and independent200 matching-interface cases are running separately; no completed-calibration claim here.
+
+The fullDUT generator now includes outward contacts and pins source/contact/cap mesh coordinates explicitly (the earlier general mesh merging could discard a critical coordinate). These are staged source-code corrections, not a rerun of old results: corrected full035decks/operator realization still require new receipts before longDUT. `audit-actual-tabs.py` reads the actual serialized tab rectangles rather than assuming centered squares. Saved oldgenerators preserve prior035performance lineage. AIRreference omits substrate/neighbors and does not automatically characterize fullDUT errorboxes.
+
+709,137,358B were reclaimed solely from own parkedADV62/68/69 derivedduplicates: canonicalgzip identity checked before rawcandidatecopies removed; oldreport/pourJSONs losslesslycompressed andverified. Fullrestoration/checksumreceipt retained. No original/MS/native/source/gate data removed.
