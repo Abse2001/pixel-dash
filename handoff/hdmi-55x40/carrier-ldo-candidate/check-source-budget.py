@@ -2,7 +2,7 @@
 """Source budget diagnostic; explicitly not a routed current/thermal solution."""
 import pathlib,json,hashlib
 p=pathlib.Path(__file__).parent
-oldpath=p.parent/'adv-load-hypothesis/rail-drop.json';old=json.loads(oldpath.read_text())
+oldpath=p/'archived-adv-load-hypothesis.json';oldrawbytes=oldpath.read_bytes();assert hashlib.sha256(oldrawbytes).hexdigest()=='1e5a67170a765d57dc19ecc315934f2b76be07b55e906709b5c2e1ec72814b1a';old=json.loads(oldrawbytes)
 ldo=json.loads((p/'voltage-thermal-contract.json').read_text())
 controls=json.loads((p/'control-replay.json').read_text())['screens'][-1]
 oldraw=old['rails']['CM4_3V3']['currentA']*3.3/(4.75*.85)
