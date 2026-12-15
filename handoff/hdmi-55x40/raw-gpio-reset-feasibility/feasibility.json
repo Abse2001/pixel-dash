@@ -1,0 +1,86 @@
+{
+  "name": "RAW_GPIO_HV_3V312_WITH_TRACKING_RESET_FEASIBILITY",
+  "status": "UNADOPTED_ALTERNATIVE_TO_INTERNAL_ONLY_RAW_NOT_NATIVE_DC",
+  "dependencies": {
+    "archivedDiagnosticSha256": "1e5a67170a765d57dc19ecc315934f2b76be07b55e906709b5c2e1ec72814b1a",
+    "revisedBudgetSha256": "388af66fd211fcb2c5fb23f30f59b64b45a74890a79ff5b9f87aaa01982e27d4",
+    "quietBudgetSha256": "b7dad431734d60e379333dd131eea909d093168031b86bef0c56e0420041a621"
+  },
+  "oldVdd3v3TotalA": 0.38161999133175734,
+  "oldGpioOnlyA": 0.2514903617021277,
+  "fixedPmicLoadNotMigratedA": 0.13012962962962965,
+  "conditionalMigratedGpioCurrentA": 0.2535868269381008,
+  "bank250mAEnvelopePreserved": true,
+  "rawSteadyAllowanceA": 0.5918782597434394,
+  "rawPeakIncludingOwnAndQuietChargeAnd10mASensitivityA": 0.8241730171241461,
+  "inductorRequiredSaturationAt20PercentA": 1.2529741836566206,
+  "newUpperResistor": [
+    "TNPW040231K4BEED",
+    31400.0
+  ],
+  "sameBottomResistor": [
+    "TNPW040210K0BEED",
+    10000.0
+  ],
+  "nominalRawV": 3.3120000000000007,
+  "rawDcV": [
+    3.254383971030834,
+    3.3702719568180104
+  ],
+  "requiredDynamicBoundV": 0.075,
+  "requiredFeedHotROhm": 0.05,
+  "requiredSelectorHotROhm": 0.02,
+  "selector20mOhmIsEngineeringAcceptanceNotPublishedHotGuarantee": true,
+  "requiredExistingLocalGpioDropMaxV": 0.008,
+  "maximumPathDropV": 0.025751077885667058,
+  "conditionalWorstGpioFloorV": 3.153632893145167,
+  "conditionalWorstGpioCeilingV": 3.4452719568180106,
+  "am335x3v3RequiredV": [
+    3.135,
+    3.465
+  ],
+  "gpioResetSupervisor": "TPS3808G33DBVR",
+  "resetSupervisorSenseAndVddBoth": "GPIO_IO",
+  "resetSupervisorMr": "RUN_PG",
+  "resetSupervisorReset": "CPU_PORZ",
+  "resetSupervisorCt": "OPEN",
+  "resetSupervisorGnd": "GND",
+  "notDropInForFivePinG17": true,
+  "existingCpuPorzPullupStaysOnGpioIo": true,
+  "rtcPullupSwapRejected": true,
+  "requiredSteadyRipplePeakV": 0.02,
+  "g33RisingThresholdMaximumV": 3.193951249999999,
+  "conditionalSteadyRisingMarginV": 0.014681643145168177,
+  "old3v296CannotGuaranteeG33ReleaseWithTheseDeclaredMargins": true,
+  "bareG33FallingThresholdDoesNotGuaranteeResetBeforeGpio3v135Floor": true,
+  "orderedShutdownMustAssertResetBeforeSuppliesAndClocksFall": true,
+  "hardShortInstantaneousFunctionalGuaranteeNotClaimed": true,
+  "requiredSourceChanges": [
+    {
+      "component": "U_RAW_62913",
+      "pin": "1EN_SYNC",
+      "old": "GPIO_IO",
+      "new": "VDD_3V3",
+      "reason": "avoid self-enable cycle onceGPIOsuppliedRAW"
+    },
+    {
+      "component": "R_GPIO_3V3",
+      "pin": "1",
+      "old": "VDD_3V3",
+      "new": "CM4_3V3",
+      "reason": "feedONLYGPIO_IOthroughretainedselector;explicitoldtracecut/newroute"
+    },
+    {
+      "component": "R_PU_RUN_PG",
+      "old": "0402WGF1002TCE10k",
+      "new": "TNPW040222K0BEED22k",
+      "reason": "makeLOWsinkbudgetroomfornewMRinternalpullup;newpadsneedreview"
+    }
+  ],
+  "oldInternalOnlyArchitecturePreserved": true,
+  "pmicRemaining130mA3v3AccuracyNotGuaranteedBy10mAFixture": true,
+  "pmicSequenceAndConsumerPoweroffAbsmaxNeedFullReview": true,
+  "sourceAndGeometryChanged": false,
+  "physicalPass": false,
+  "manufacturingApproval": false
+}

@@ -1,0 +1,20 @@
+#!/usr/bin/env python3
+"""Named architecture feasibility ONLY; no source/netlist/physical modifications."""
+import pathlib,json,hashlib
+p=pathlib.Path(__file__).parent
+sha=lambda q:hashlib.sha256(q.read_bytes()).hexdigest()
+base=p.parent/'adv-load-hypothesis/rail-drop.json';old=json.loads(base.read_text());budgetpath=p.parent/'adv-pg-candidate/revised-source-budget.json';budget=json.loads(budgetpath.read_text());rawpath=p.parent/'adv-quiet-star-candidate/source-budget-delta.json';raw=json.loads(rawpath.read_text())
+fixed=old['rails']['VDD_3V3']['currentA']-old['rails']['GPIO_IO']['currentA'] if 'rails'in old else old['results']['VDD_3V3']['currentA']-old['results']['GPIO_IO']['currentA']
+gpio=budget['pmicVdd3v3BankTotalEnvelopeA']-fixed
+ru,rd=31400.,10000.;du=.001+.0025+.001+.02/ru;dd=.001+.0025+.001+.02/rd
+voltage=lambda upper:(.792*(1+upper*(1-du)/(rd*(1+dd)))-70e-9*upper*(1+du),.808*(1+upper*(1+du)/(rd*(1-dd)))+70e-9*upper*(1+du))
+lo,hi=voltage(ru);pathdrop=gpio*(.05+.02)+.008;floor=lo-.075-pathdrop;ceil=hi+.075
+pgmax=3.07*1.015*1.025;pgmargin=lo-pathdrop-.020-pgmax
+assert floor>3.135 and ceil<3.465 and pgmargin>0
+oldlo,_=voltage(31200.);assert oldlo-pathdrop-.020<pgmax
+steady=raw['rawBuckOutputEngineeringA']+gpio+.00005
+maxgain=1+ru*(1+du)/(rd*(1-dd));charging=200e-6*maxgain*82.5e-6/.47e-6
+peak=steady+raw['maximumCapChargingEngineeringA']+.010+charging
+ripple=(lo-.075)*(1-(lo-.075)/5.5)/(1.54e-6*1.98e6);sat=(peak+ripple/2)*1.2;assert sat<2.4
+out=dict(name='RAW_GPIO_HV_3V312_WITH_TRACKING_RESET_FEASIBILITY',status='UNADOPTED_ALTERNATIVE_TO_INTERNAL_ONLY_RAW_NOT_NATIVE_DC',dependencies={'archivedDiagnosticSha256':sha(base),'revisedBudgetSha256':sha(budgetpath),'quietBudgetSha256':sha(rawpath)},oldVdd3v3TotalA=old['rails']['VDD_3V3']['currentA'] if 'rails'in old else old['results']['VDD_3V3']['currentA'],oldGpioOnlyA=old['rails']['GPIO_IO']['currentA'] if 'rails'in old else old['results']['GPIO_IO']['currentA'],fixedPmicLoadNotMigratedA=fixed,conditionalMigratedGpioCurrentA=gpio,bank250mAEnvelopePreserved=True,rawSteadyAllowanceA=steady,rawPeakIncludingOwnAndQuietChargeAnd10mASensitivityA=peak,inductorRequiredSaturationAt20PercentA=sat,newUpperResistor=['TNPW040231K4BEED',ru],sameBottomResistor=['TNPW040210K0BEED',rd],nominalRawV=.8*(1+ru/rd),rawDcV=[lo,hi],requiredDynamicBoundV=.075,requiredFeedHotROhm=.05,requiredSelectorHotROhm=.02,selector20mOhmIsEngineeringAcceptanceNotPublishedHotGuarantee=True,requiredExistingLocalGpioDropMaxV=.008,maximumPathDropV=pathdrop,conditionalWorstGpioFloorV=floor,conditionalWorstGpioCeilingV=ceil,am335x3v3RequiredV=[3.135,3.465],gpioResetSupervisor='TPS3808G33DBVR',resetSupervisorSenseAndVddBoth='GPIO_IO',resetSupervisorMr='RUN_PG',resetSupervisorReset='CPU_PORZ',resetSupervisorCt='OPEN',resetSupervisorGnd='GND',notDropInForFivePinG17=True,existingCpuPorzPullupStaysOnGpioIo=True,rtcPullupSwapRejected=True,requiredSteadyRipplePeakV=.020,g33RisingThresholdMaximumV=pgmax,conditionalSteadyRisingMarginV=pgmargin,old3v296CannotGuaranteeG33ReleaseWithTheseDeclaredMargins=True,bareG33FallingThresholdDoesNotGuaranteeResetBeforeGpio3v135Floor=True,orderedShutdownMustAssertResetBeforeSuppliesAndClocksFall=True,hardShortInstantaneousFunctionalGuaranteeNotClaimed=True,requiredSourceChanges=[{'component':'U_RAW_62913','pin':'1EN_SYNC','old':'GPIO_IO','new':'VDD_3V3','reason':'avoid self-enable cycle onceGPIOsuppliedRAW'},{'component':'R_GPIO_3V3','pin':'1','old':'VDD_3V3','new':'CM4_3V3','reason':'feedONLYGPIO_IOthroughretainedselector;explicitoldtracecut/newroute'},{'component':'R_PU_RUN_PG','old':'0402WGF1002TCE10k','new':'TNPW040222K0BEED22k','reason':'makeLOWsinkbudgetroomfornewMRinternalpullup;newpadsneedreview'}],oldInternalOnlyArchitecturePreserved=True,pmicRemaining130mA3v3AccuracyNotGuaranteedBy10mAFixture=True,pmicSequenceAndConsumerPoweroffAbsmaxNeedFullReview=True,sourceAndGeometryChanged=False,physicalPass=False,manufacturingApproval=False)
+(p/'feasibility.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(out))
