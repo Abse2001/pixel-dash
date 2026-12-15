@@ -1,0 +1,239 @@
+{
+  "scope": "Select mutually spaced sites from the finite, read-only four-via search.",
+  "searchResultSha256": "23c973fc060e62cba37c5b3be4011d37506e84c12374aac08e00f5f03653c906",
+  "scriptSha256": "01399a9c9a79369eb0c9167d49b534e16ca4ad0cd7f5d17452fd2ee8c70dbf06",
+  "inputScriptSha256": "a3b368316e40f3160a8cc3e1d3db77cad1e49bb5d7d07a0365fb6283a2aa6941",
+  "virtualAvc": {
+    "layer": "top",
+    "rotation": 90,
+    "centerMm": [
+      -15.95,
+      -15.45
+    ],
+    "method": "actualv46padshape+50umX/Y"
+  },
+  "sites": {
+    "m_via_813": {
+      "centerMm": [
+        -13.325,
+        -18.4999
+      ],
+      "distanceMm": 1.9474342094150445,
+      "foreignPourObjects": 1,
+      "foreignPourWitnesses": [
+        {
+          "id": "m_pour_2930",
+          "kind": "pour",
+          "net": "VDDS_DDR",
+          "layer": "inner2",
+          "segment": null,
+          "gapMm": -0.075,
+          "rule": "ForeignCuHole0.2AndLand0.1",
+          "protectedPowerOrDdrPour": true
+        }
+      ],
+      "sameNetAttachmentWitnesses": [
+        {
+          "id": "m_pour_2968",
+          "kind": "pour",
+          "net": "GND",
+          "layer": "inner4",
+          "segment": null,
+          "gapMm": -0.125
+        },
+        {
+          "id": "m_pour_2986",
+          "kind": "pour",
+          "net": "GND",
+          "layer": "inner1",
+          "segment": null,
+          "gapMm": -0.125
+        }
+      ],
+      "allFixedMetalAndDdrAndHoleWallsClear": true,
+      "requiresNewAntipads": true,
+      "routeAndReturnPathQualified": false
+    },
+    "m_via_870": {
+      "centerMm": [
+        -13.75,
+        -18.45
+      ],
+      "distanceMm": 1.761391495380856,
+      "foreignPourObjects": 3,
+      "foreignPourWitnesses": [
+        {
+          "id": "m_pour_2968",
+          "kind": "pour",
+          "net": "GND",
+          "layer": "inner4",
+          "segment": null,
+          "gapMm": -0.075,
+          "rule": "ForeignCuHole0.2AndLand0.1",
+          "protectedPowerOrDdrPour": false
+        },
+        {
+          "id": "m_pour_2986",
+          "kind": "pour",
+          "net": "GND",
+          "layer": "inner1",
+          "segment": null,
+          "gapMm": -0.075,
+          "rule": "ForeignCuHole0.2AndLand0.1",
+          "protectedPowerOrDdrPour": false
+        },
+        {
+          "id": "m_pour_2930",
+          "kind": "pour",
+          "net": "VDDS_DDR",
+          "layer": "inner2",
+          "segment": null,
+          "gapMm": -0.075,
+          "rule": "ForeignCuHole0.2AndLand0.1",
+          "protectedPowerOrDdrPour": true
+        }
+      ],
+      "sameNetAttachmentWitnesses": [],
+      "allFixedMetalAndDdrAndHoleWallsClear": true,
+      "requiresNewAntipads": true,
+      "routeAndReturnPathQualified": false
+    },
+    "m_via_817": {
+      "centerMm": [
+        -18.55,
+        -12.75
+      ],
+      "distanceMm": 1.202081528017124,
+      "foreignPourObjects": 1,
+      "foreignPourWitnesses": [
+        {
+          "id": "m_pour_2930",
+          "kind": "pour",
+          "net": "VDDS_DDR",
+          "layer": "inner2",
+          "segment": null,
+          "gapMm": -0.075,
+          "rule": "ForeignCuHole0.2AndLand0.1",
+          "protectedPowerOrDdrPour": true
+        }
+      ],
+      "sameNetAttachmentWitnesses": [
+        {
+          "id": "m_pour_2942",
+          "kind": "pour",
+          "net": "GND",
+          "layer": "inner4",
+          "segment": null,
+          "gapMm": -0.125
+        },
+        {
+          "id": "m_pour_2982",
+          "kind": "pour",
+          "net": "GND",
+          "layer": "inner1",
+          "segment": null,
+          "gapMm": -0.125
+        }
+      ],
+      "allFixedMetalAndDdrAndHoleWallsClear": true,
+      "requiresNewAntipads": true,
+      "routeAndReturnPathQualified": false
+    },
+    "m_via_935": {
+      "centerMm": [
+        -19.85,
+        -16.05
+      ],
+      "distanceMm": 0.2549509756796401,
+      "foreignPourObjects": 1,
+      "foreignPourWitnesses": [
+        {
+          "id": "m_pour_2930",
+          "kind": "pour",
+          "net": "VDDS_DDR",
+          "layer": "inner2",
+          "segment": null,
+          "gapMm": -0.05010718118113844,
+          "rule": "ForeignCuHole0.2AndLand0.1",
+          "protectedPowerOrDdrPour": true
+        }
+      ],
+      "sameNetAttachmentWitnesses": [
+        {
+          "id": "m_pour_2986",
+          "kind": "pour",
+          "net": "GND",
+          "layer": "inner1",
+          "segment": null,
+          "gapMm": -0.125
+        },
+        {
+          "id": "pcb_trace_adv_return_U_VIDEO_ISO_N6",
+          "kind": "track",
+          "net": "GND",
+          "layer": "bottom",
+          "segment": 0,
+          "gapMm": -0.05164372387884035
+        },
+        {
+          "id": "m_pour_2942",
+          "kind": "pour",
+          "net": "GND",
+          "layer": "inner4",
+          "segment": null,
+          "gapMm": -0.125
+        }
+      ],
+      "allFixedMetalAndDdrAndHoleWallsClear": true,
+      "requiresNewAntipads": true,
+      "routeAndReturnPathQualified": false
+    }
+  },
+  "allPairGapsMm": [
+    {
+      "a": "m_via_813",
+      "b": "m_via_870",
+      "landGapMm": 0.17791939661576534,
+      "holeWallGapMm": 0.27791939661576537
+    },
+    {
+      "a": "m_via_813",
+      "b": "m_via_817",
+      "landGapMm": 7.519296944383064,
+      "holeWallGapMm": 7.619296944383064
+    },
+    {
+      "a": "m_via_813",
+      "b": "m_via_935",
+      "landGapMm": 6.719765778704477,
+      "holeWallGapMm": 6.819765778704476
+    },
+    {
+      "a": "m_via_870",
+      "b": "m_via_817",
+      "landGapMm": 7.201845409024532,
+      "holeWallGapMm": 7.301845409024532
+    },
+    {
+      "a": "m_via_870",
+      "b": "m_via_935",
+      "landGapMm": 6.305150646628955,
+      "holeWallGapMm": 6.405150646628955
+    },
+    {
+      "a": "m_via_817",
+      "b": "m_via_935",
+      "landGapMm": 3.296829570193641,
+      "holeWallGapMm": 3.396829570193641
+    }
+  ],
+  "retainedVia826Unchanged": true,
+  "limits": [
+    "Opportunity only; no native edit, reconnection or return-path proof",
+    "Per-via search retains other original holes; this additionally checks all selected new pairs",
+    "No assertion that a shortest centreline is a legal route",
+    "All prospective copper removal must pass unchanged protected-region guards",
+    "Body, source, CAM, mounted and HDMI qualification remain open"
+  ],
+  "manufacturingHold": true
+}

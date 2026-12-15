@@ -1,0 +1,1881 @@
+{
+  "scope": "Read-only fine TOP AVC translations/quarterturns; prioritize fewer retained drill conflicts before expensive copper tests.",
+  "nativeSha256": "9f4cbaf9c92c8c3ee85f7e16fa26d9869d01c21a3f542b0f31513f80625af1a7",
+  "scriptSha256": "13ccdccd7f0e8739fc55408791eb0a2a9f7a0817ccc9cfd21b69b623a3c2c418",
+  "padHelperSha256": "ab0420bd220a04041d5684c25c743d108a51a6606f5f919f66fe449e71c5257c",
+  "catalogueSha256": "24ef27ed4afacd580464f7a8e7dc16d62ea08fdc31bef3f78fc79703b0f8b39e",
+  "bodyMountRejectCounts": {},
+  "engineeringMountHeadRadiusMm": 2.45,
+  "centerWindowMm": {
+    "x": [
+      -19.25,
+      -17
+    ],
+    "y": [
+      -14.7,
+      -12
+    ]
+  },
+  "gridMm": 0.05,
+  "rotations": [
+    0,
+    180
+  ],
+  "poses": 5060,
+  "allRetainedDrills": 951,
+  "drillConflictsHistogram": {
+    "17": 95,
+    "18": 41,
+    "16": 119,
+    "13": 149,
+    "14": 57,
+    "15": 86,
+    "12": 482,
+    "11": 361,
+    "10": 293,
+    "9": 538,
+    "8": 856,
+    "6": 381,
+    "7": 440,
+    "5": 363,
+    "4": 418,
+    "3": 362,
+    "2": 16,
+    "19": 3
+  },
+  "copperAndDdrTestedTopRanked": 160,
+  "best": [
+    {
+      "centerMm": [
+        -17.2,
+        -13.2
+      ],
+      "rotation": 0,
+      "mirrorX": true,
+      "distanceMm": 2.154065922853802,
+      "drillConflictObjects": 2,
+      "drillConflictPairs": 2,
+      "drillWitnesses": [
+        {
+          "id": "m_via_818",
+          "minimumPadGapMm": 0.03885983337513467
+        },
+        {
+          "id": "m_via_923",
+          "minimumPadGapMm": 0.11942330847951184
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.03885983337513467,
+      "foreignTopCopperFindings": 2,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_D2",
+          "foreign": "m_via_818",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": -0.011140166624865333
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_D4",
+          "foreign": "m_via_923",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.06942330847951184
+        }
+      ],
+      "ddrPadTrackViaFindings": 0,
+      "ddrWitnesses": [],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -17.2,
+        -13.2
+      ],
+      "rotation": 180,
+      "mirrorX": true,
+      "distanceMm": 2.154065922853802,
+      "drillConflictObjects": 2,
+      "drillConflictPairs": 2,
+      "drillWitnesses": [
+        {
+          "id": "m_via_818",
+          "minimumPadGapMm": 0.03885983337513467
+        },
+        {
+          "id": "m_via_923",
+          "minimumPadGapMm": 0.11942330847951184
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.03885983337513467,
+      "foreignTopCopperFindings": 2,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_L3",
+          "foreign": "m_via_923",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.06942330847951184
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_L5",
+          "foreign": "m_via_818",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": -0.011140166624865333
+        }
+      ],
+      "ddrPadTrackViaFindings": 0,
+      "ddrWitnesses": [],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -17.2,
+        -12.549999999999999
+      ],
+      "rotation": 0,
+      "mirrorX": true,
+      "distanceMm": 2.4703238654071256,
+      "drillConflictObjects": 2,
+      "drillConflictPairs": 2,
+      "drillWitnesses": [
+        {
+          "id": "m_via_818",
+          "minimumPadGapMm": 0.03885983337513467
+        },
+        {
+          "id": "m_via_923",
+          "minimumPadGapMm": 0.11942330847951184
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.03885983337513467,
+      "foreignTopCopperFindings": 7,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 35,
+          "gapMm": 0.07141666273717195
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A2",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.10100000000000248
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A3",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.10100000000000248
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A4",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.10100000000000248
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A5",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.10100000000000248
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A6",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.10100000000000248
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_E2",
+          "foreign": "m_via_818",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": -0.011140166624865333
+        }
+      ],
+      "ddrPadTrackViaFindings": 13,
+      "ddrWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.10894738110745811
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.07141666273717195
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.3151975264595661
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.3302459975150415
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.3952223822645583
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A2",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.10100000000000248
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A2",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.20652452208976024
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A3",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.10100000000000248
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A4",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.10100000000000248
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A5",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.10100000000000248
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A6",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.10100000000000248
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A6",
+          "foreign": "source_trace_33_0",
+          "net": "DDR_A15",
+          "layer": "top",
+          "gapMm": 0.35896262486270475
+        }
+      ],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -17.2,
+        -12.549999999999999
+      ],
+      "rotation": 180,
+      "mirrorX": true,
+      "distanceMm": 2.4703238654071256,
+      "drillConflictObjects": 2,
+      "drillConflictPairs": 2,
+      "drillWitnesses": [
+        {
+          "id": "m_via_818",
+          "minimumPadGapMm": 0.03885983337513467
+        },
+        {
+          "id": "m_via_923",
+          "minimumPadGapMm": 0.11942330847951184
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.03885983337513467,
+      "foreignTopCopperFindings": 7,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_K5",
+          "foreign": "m_via_818",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": -0.011140166624865333
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P1",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.10100000000000248
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P2",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.10100000000000248
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P3",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.10100000000000248
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P4",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.10100000000000248
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P5",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.10100000000000248
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P6",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 35,
+          "gapMm": 0.07141666273717195
+        }
+      ],
+      "ddrPadTrackViaFindings": 13,
+      "ddrWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P1",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.10100000000000248
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P1",
+          "foreign": "source_trace_33_0",
+          "net": "DDR_A15",
+          "layer": "top",
+          "gapMm": 0.35896262486270475
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P1",
+          "foreign": "source_trace_33_0",
+          "net": "DDR_A15",
+          "layer": "top",
+          "gapMm": 0.35896262486270475
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P2",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.10100000000000248
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P3",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.10100000000000248
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P4",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.10100000000000248
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P5",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.10100000000000248
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P5",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.20652452208976024
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P6",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.10894738110745811
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P6",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.07141666273717195
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P6",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.3151975264595661
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P6",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.3302459975150415
+        }
+      ],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -17.2,
+        -13.25
+      ],
+      "rotation": 0,
+      "mirrorX": true,
+      "distanceMm": 2.1360009363293826,
+      "drillConflictObjects": 2,
+      "drillConflictPairs": 3,
+      "drillWitnesses": [
+        {
+          "id": "m_via_818",
+          "minimumPadGapMm": 0.05989232385739508
+        },
+        {
+          "id": "m_via_923",
+          "minimumPadGapMm": 0.16336104634371262
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.05989232385739508,
+      "foreignTopCopperFindings": 1,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_D2",
+          "foreign": "m_via_818",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.00989232385739508
+        }
+      ],
+      "ddrPadTrackViaFindings": 0,
+      "ddrWitnesses": [],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -17.2,
+        -13.25
+      ],
+      "rotation": 180,
+      "mirrorX": true,
+      "distanceMm": 2.1360009363293826,
+      "drillConflictObjects": 2,
+      "drillConflictPairs": 3,
+      "drillWitnesses": [
+        {
+          "id": "m_via_818",
+          "minimumPadGapMm": 0.05989232385739508
+        },
+        {
+          "id": "m_via_923",
+          "minimumPadGapMm": 0.16336104634371262
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.05989232385739508,
+      "foreignTopCopperFindings": 1,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_L5",
+          "foreign": "m_via_818",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.00989232385739508
+        }
+      ],
+      "ddrPadTrackViaFindings": 0,
+      "ddrWitnesses": [],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -17.15,
+        -13.149999999999999
+      ],
+      "rotation": 0,
+      "mirrorX": true,
+      "distanceMm": 2.2192341021172157,
+      "drillConflictObjects": 2,
+      "drillConflictPairs": 3,
+      "drillWitnesses": [
+        {
+          "id": "m_via_818",
+          "minimumPadGapMm": 0.07672011130381724
+        },
+        {
+          "id": "m_via_923",
+          "minimumPadGapMm": 0.1094854600784937
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.07672011130381724,
+      "foreignTopCopperFindings": 2,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_D2",
+          "foreign": "m_via_818",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.02672011130381724
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_D4",
+          "foreign": "m_via_923",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.0594854600784937
+        }
+      ],
+      "ddrPadTrackViaFindings": 5,
+      "ddrWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A2",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.4989999999999971
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A3",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.4989999999999971
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A4",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.4989999999999971
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A5",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.4989999999999971
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A6",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.4989999999999971
+        }
+      ],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -17.15,
+        -13.149999999999999
+      ],
+      "rotation": 180,
+      "mirrorX": true,
+      "distanceMm": 2.2192341021172157,
+      "drillConflictObjects": 2,
+      "drillConflictPairs": 3,
+      "drillWitnesses": [
+        {
+          "id": "m_via_818",
+          "minimumPadGapMm": 0.07672011130381724
+        },
+        {
+          "id": "m_via_923",
+          "minimumPadGapMm": 0.1094854600784937
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.07672011130381724,
+      "foreignTopCopperFindings": 2,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_L3",
+          "foreign": "m_via_923",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.0594854600784937
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_L5",
+          "foreign": "m_via_818",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.02672011130381724
+        }
+      ],
+      "ddrPadTrackViaFindings": 5,
+      "ddrWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P1",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.4989999999999971
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P2",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.4989999999999971
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P3",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.4989999999999971
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P4",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.4989999999999971
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P5",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.4989999999999971
+        }
+      ],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -17.1,
+        -13.25
+      ],
+      "rotation": 0,
+      "mirrorX": true,
+      "distanceMm": 2.2299103120977737,
+      "drillConflictObjects": 2,
+      "drillConflictPairs": 3,
+      "drillWitnesses": [
+        {
+          "id": "m_via_818",
+          "minimumPadGapMm": 0.1499057301617167
+        },
+        {
+          "id": "m_via_821",
+          "minimumPadGapMm": 0.11316131625730187
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.11316131625730187,
+      "foreignTopCopperFindings": 2,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A6",
+          "foreign": "m_via_821",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.06316131625730187
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_D1",
+          "foreign": "m_via_818",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.09990573016171672
+        }
+      ],
+      "ddrPadTrackViaFindings": 0,
+      "ddrWitnesses": [],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -17.1,
+        -13.25
+      ],
+      "rotation": 180,
+      "mirrorX": true,
+      "distanceMm": 2.2299103120977737,
+      "drillConflictObjects": 2,
+      "drillConflictPairs": 3,
+      "drillWitnesses": [
+        {
+          "id": "m_via_818",
+          "minimumPadGapMm": 0.1499057301617167
+        },
+        {
+          "id": "m_via_821",
+          "minimumPadGapMm": 0.11316131625730187
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.11316131625730187,
+      "foreignTopCopperFindings": 2,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_L6",
+          "foreign": "m_via_818",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.09990573016171672
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P1",
+          "foreign": "m_via_821",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.06316131625730187
+        }
+      ],
+      "ddrPadTrackViaFindings": 0,
+      "ddrWitnesses": [],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -17.2,
+        -12.6
+      ],
+      "rotation": 0,
+      "mirrorX": true,
+      "distanceMm": 2.4413111231467406,
+      "drillConflictObjects": 2,
+      "drillConflictPairs": 3,
+      "drillWitnesses": [
+        {
+          "id": "m_via_818",
+          "minimumPadGapMm": 0.05989232385739508
+        },
+        {
+          "id": "m_via_923",
+          "minimumPadGapMm": 0.16336104634371262
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.05989232385739508,
+      "foreignTopCopperFindings": 6,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A2",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A3",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A4",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A5",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A6",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_E2",
+          "foreign": "m_via_818",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.00989232385739508
+        }
+      ],
+      "ddrPadTrackViaFindings": 13,
+      "ddrWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.12598511552723735
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.10677200179649948
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.3636989994432051
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.3774302214371744
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.4414908987183517
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A2",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A2",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.21937957711545925
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A3",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A4",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A5",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A6",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A6",
+          "foreign": "source_trace_33_0",
+          "net": "DDR_A15",
+          "layer": "top",
+          "gapMm": 0.3994867591873815
+        }
+      ],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -17.2,
+        -12.6
+      ],
+      "rotation": 180,
+      "mirrorX": true,
+      "distanceMm": 2.4413111231467406,
+      "drillConflictObjects": 2,
+      "drillConflictPairs": 3,
+      "drillWitnesses": [
+        {
+          "id": "m_via_818",
+          "minimumPadGapMm": 0.05989232385739508
+        },
+        {
+          "id": "m_via_923",
+          "minimumPadGapMm": 0.16336104634371262
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.05989232385739508,
+      "foreignTopCopperFindings": 6,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_K5",
+          "foreign": "m_via_818",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.00989232385739508
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P1",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P2",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P3",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P4",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P5",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.051000000000001766
+        }
+      ],
+      "ddrPadTrackViaFindings": 13,
+      "ddrWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P1",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P1",
+          "foreign": "source_trace_33_0",
+          "net": "DDR_A15",
+          "layer": "top",
+          "gapMm": 0.3994867591873815
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P1",
+          "foreign": "source_trace_33_0",
+          "net": "DDR_A15",
+          "layer": "top",
+          "gapMm": 0.3994867591873815
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P2",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P3",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P4",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P5",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P5",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.21937957711545925
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P6",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.12598511552723735
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P6",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.10677200179649948
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P6",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.3636989994432051
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P6",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.3774302214371744
+        }
+      ],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -17.1,
+        -12.6
+      ],
+      "rotation": 0,
+      "mirrorX": true,
+      "distanceMm": 2.523885892824791,
+      "drillConflictObjects": 2,
+      "drillConflictPairs": 3,
+      "drillWitnesses": [
+        {
+          "id": "m_via_818",
+          "minimumPadGapMm": 0.1499057301617167
+        },
+        {
+          "id": "m_via_821",
+          "minimumPadGapMm": 0.11316131625730104
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.11316131625730104,
+      "foreignTopCopperFindings": 9,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 35,
+          "gapMm": 0.036061323677845425
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": 0.038976766186487904
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A2",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A3",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A4",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A5",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A6",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B6",
+          "foreign": "m_via_821",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.06316131625730104
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_E1",
+          "foreign": "m_via_818",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.09990573016171672
+        }
+      ],
+      "ddrPadTrackViaFindings": 13,
+      "ddrWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.038976766186487904
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.036061323677845425
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.39522238226455564
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.41670988687552657
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.48454145214361566
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A2",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A2",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.3152687757226153
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A3",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A4",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A5",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A6",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A6",
+          "foreign": "source_trace_33_0",
+          "net": "DDR_A15",
+          "layer": "top",
+          "gapMm": 0.34955210017656396
+        }
+      ],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -17.1,
+        -12.6
+      ],
+      "rotation": 180,
+      "mirrorX": true,
+      "distanceMm": 2.523885892824791,
+      "drillConflictObjects": 2,
+      "drillConflictPairs": 3,
+      "drillWitnesses": [
+        {
+          "id": "m_via_818",
+          "minimumPadGapMm": 0.1499057301617167
+        },
+        {
+          "id": "m_via_821",
+          "minimumPadGapMm": 0.11316131625730104
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.11316131625730104,
+      "foreignTopCopperFindings": 9,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_K6",
+          "foreign": "m_via_818",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.09990573016171672
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N1",
+          "foreign": "m_via_821",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.06316131625730104
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P1",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P2",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P3",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P4",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P5",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P6",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 35,
+          "gapMm": 0.036061323677845425
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P6",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": 0.038976766186487904
+        }
+      ],
+      "ddrPadTrackViaFindings": 13,
+      "ddrWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P1",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P1",
+          "foreign": "source_trace_33_0",
+          "net": "DDR_A15",
+          "layer": "top",
+          "gapMm": 0.34955210017656396
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P1",
+          "foreign": "source_trace_33_0",
+          "net": "DDR_A15",
+          "layer": "top",
+          "gapMm": 0.34955210017656396
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P2",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P3",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P4",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P5",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.051000000000001766
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P5",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.3152687757226153
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P6",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.038976766186487904
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P6",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.036061323677845425
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P6",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.39522238226455564
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P6",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.41670988687552657
+        }
+      ],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -17.15,
+        -12.5
+      ],
+      "rotation": 0,
+      "mirrorX": true,
+      "distanceMm": 2.540177159176108,
+      "drillConflictObjects": 2,
+      "drillConflictPairs": 3,
+      "drillWitnesses": [
+        {
+          "id": "m_via_818",
+          "minimumPadGapMm": 0.07672011130381741
+        },
+        {
+          "id": "m_via_923",
+          "minimumPadGapMm": 0.10948546007849498
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.07672011130381741,
+      "foreignTopCopperFindings": 8,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 35,
+          "gapMm": 0.0007059846185174801
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": 0.05028524034942952
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A2",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.1510000000000014
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A3",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.1510000000000014
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A4",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.1510000000000014
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A5",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.1510000000000014
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A6",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.1510000000000014
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_E2",
+          "foreign": "m_via_818",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.026720111303817407
+        }
+      ],
+      "ddrPadTrackViaFindings": 18,
+      "ddrWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.05028524034942952
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.0007059846185174801
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.2836574920525029
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.304931398434331
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.372912570451797
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A2",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.1510000000000014
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A2",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.24983448662596636
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A3",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.1510000000000014
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A4",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.1510000000000014
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A5",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.1510000000000014
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A6",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.1510000000000014
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A6",
+          "foreign": "source_trace_33_0",
+          "net": "DDR_A15",
+          "layer": "top",
+          "gapMm": 0.28896775156992993
+        }
+      ],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -17.15,
+        -12.5
+      ],
+      "rotation": 180,
+      "mirrorX": true,
+      "distanceMm": 2.540177159176108,
+      "drillConflictObjects": 2,
+      "drillConflictPairs": 3,
+      "drillWitnesses": [
+        {
+          "id": "m_via_818",
+          "minimumPadGapMm": 0.07672011130381741
+        },
+        {
+          "id": "m_via_923",
+          "minimumPadGapMm": 0.10948546007849498
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.07672011130381741,
+      "foreignTopCopperFindings": 8,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_K5",
+          "foreign": "m_via_818",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.026720111303817407
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P1",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.1510000000000014
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P2",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.1510000000000014
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P3",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.1510000000000014
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P4",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.1510000000000014
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P5",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": -0.1510000000000014
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P6",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 35,
+          "gapMm": 0.0007059846185174801
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P6",
+          "foreign": "source_trace_47_0",
+          "kind": "track",
+          "net": "DDR_A14",
+          "segment": 36,
+          "gapMm": 0.05028524034942952
+        }
+      ],
+      "ddrPadTrackViaFindings": 18,
+      "ddrWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N1",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.49900000000000067
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N2",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.49900000000000067
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N3",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.49900000000000067
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N4",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.49900000000000067
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N5",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": 0.49900000000000067
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P1",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.1510000000000014
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P1",
+          "foreign": "source_trace_33_0",
+          "net": "DDR_A15",
+          "layer": "top",
+          "gapMm": 0.28896775156992993
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P1",
+          "foreign": "source_trace_33_0",
+          "net": "DDR_A15",
+          "layer": "top",
+          "gapMm": 0.28896775156992993
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P2",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.1510000000000014
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P3",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.1510000000000014
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P4",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.1510000000000014
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P5",
+          "foreign": "source_trace_47_0",
+          "net": "DDR_A14",
+          "layer": "top",
+          "gapMm": -0.1510000000000014
+        }
+      ],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    }
+  ],
+  "limitations": [
+    "No nativeedit; finiteprojectiononly",
+    "All retaineddrills preserved atactualpositions",
+    "Only160drill-rankedposes getforeignTOPmetal andall-layerDDRpad/trace/via checks; not exhaustiveglobalsearch",
+    "Knownr3bodies/boardedge/engineering2.45mountheadscreen included; unknownbodies/paste/CPL/source-return notqualified",
+    "Not a jointlyrouteddesign ormanufacturingapproval"
+  ],
+  "manufacturingHold": true
+}

@@ -1,0 +1,416 @@
+{
+  "scope": "Read-only per-via relocation opportunities on actual TOP AVC projection; no route or plane edits.",
+  "baseV45Sha256": "9f4cbaf9c92c8c3ee85f7e16fa26d9869d01c21a3f542b0f31513f80625af1a7",
+  "projectionV46Sha256": "2313b69d38fb1d6b4c27abb1f7e63547a96b0afcb4192247eb0d480312783788",
+  "scriptSha256": "c31282a5e6a1e31f4350ca17ec42c6af697eee7cd26d6307f8def8557d549472",
+  "padHelperSha256": "ab0420bd220a04041d5684c25c743d108a51a6606f5f919f66fe449e71c5257c",
+  "projectionOnlyAvcOwnedRecordsChanged": 250,
+  "sourceTraceViaPourRowsIdenticalV45": true,
+  "physicalPrimitives": 27282,
+  "virtualAvc": {
+    "layer": "top",
+    "rotation": 0,
+    "centerMm": [
+      -17.2,
+      -13.2
+    ],
+    "method": "TOP0=unmirrorXoldBOTTOM;padsonlyvirtualforclearance"
+  },
+  "stepMm": 0.025,
+  "windowRadiusAxisMm": 0.8,
+  "drillToAllPadsConservativeMinimumMm": 0.2,
+  "drillToForeignMetalMinimumMm": 0.2,
+  "landToForeignMetalMinimumMm": 0.1,
+  "ddrPadTrackViaProjectedGuardMm": 0.5,
+  "ddrPowerPourCutsNeverPresumedAuthorized": true,
+  "results": {
+    "m_via_818": {
+      "beforeVia": {
+        "type": "pcb_via",
+        "pcb_via_id": "m_via_818",
+        "x": -18.400099999999995,
+        "y": -10.8451,
+        "hole_diameter": 0.15,
+        "outer_diameter": 0.25,
+        "layers": [
+          "top",
+          "inner1",
+          "inner2",
+          "inner3",
+          "inner4",
+          "bottom"
+        ],
+        "from_layer": "top",
+        "to_layer": "bottom",
+        "net_name": "GND",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+      },
+      "beforeViaSha256": "72affd5e14a0515a0e00cca0d851fa19ca5bac7685413546abc9853eb0c2a1ca",
+      "oldSameNetTraceAndPourContacts": [
+        {
+          "id": "m_pour_2942",
+          "kind": "pour",
+          "net": "GND",
+          "layer": "inner4",
+          "segment": null,
+          "gapMm": -0.125
+        },
+        {
+          "id": "pcb_trace_adv_return_U_VIDEO_ISO_C4",
+          "kind": "track",
+          "net": "GND",
+          "layer": "bottom",
+          "segment": 0,
+          "gapMm": -0.2
+        },
+        {
+          "id": "m_pour_3359",
+          "kind": "pour",
+          "net": "GND",
+          "layer": "inner1",
+          "segment": null,
+          "gapMm": -0.125
+        }
+      ],
+      "counters": {
+        "scanned": 3,
+        "fixedMetalRejected": 3
+      },
+      "nearestClear": [],
+      "nearestRequiringOnlyPourRework": [],
+      "nearestHardBlocked": [
+        {
+          "centerMm": [
+            -18.5001,
+            -10.5951
+          ],
+          "distanceMm": 0.2692582403567271,
+          "hardWitnesses": [
+            {
+              "id": "source_net_78_1",
+              "kind": "track",
+              "net": "HDMI0_HOTPLUG",
+              "layer": "inner1",
+              "segment": 5,
+              "gapMm": 0.19726630074527712,
+              "rule": "ForeignCuHole0.2AndLand0.1",
+              "protectedPowerOrDdrPour": false
+            },
+            {
+              "id": "source_net_78_1",
+              "kind": "track",
+              "net": "HDMI0_HOTPLUG",
+              "layer": "inner1",
+              "segment": 4,
+              "gapMm": 0.17824529201417688,
+              "rule": "ForeignCuHole0.2AndLand0.1",
+              "protectedPowerOrDdrPour": false
+            },
+            {
+              "id": "source_net_78_1",
+              "kind": "track",
+              "net": "HDMI0_HOTPLUG",
+              "layer": "inner1",
+              "segment": 3,
+              "gapMm": 0.1588447830177252,
+              "rule": "ForeignCuHole0.2AndLand0.1",
+              "protectedPowerOrDdrPour": false
+            },
+            {
+              "id": "source_net_78_1",
+              "kind": "track",
+              "net": "HDMI0_HOTPLUG",
+              "layer": "inner1",
+              "segment": 2,
+              "gapMm": 0.13910658372568535,
+              "rule": "ForeignCuHole0.2AndLand0.1",
+              "protectedPowerOrDdrPour": false
+            },
+            {
+              "id": "source_net_78_1",
+              "kind": "track",
+              "net": "HDMI0_HOTPLUG",
+              "layer": "inner1",
+              "segment": 1,
+              "gapMm": 0.1190776470262543,
+              "rule": "ForeignCuHole0.2AndLand0.1",
+              "protectedPowerOrDdrPour": false
+            },
+            {
+              "id": "source_net_78_1",
+              "kind": "track",
+              "net": "HDMI0_HOTPLUG",
+              "layer": "inner1",
+              "segment": 0,
+              "gapMm": 0.07666685399440305,
+              "rule": "ForeignCuHole0.2AndLand0.1",
+              "protectedPowerOrDdrPour": false
+            }
+          ]
+        },
+        {
+          "centerMm": [
+            -18.5001,
+            -11.2451
+          ],
+          "distanceMm": 0.4123105625617676,
+          "hardWitnesses": [
+            {
+              "id": "source_net_27_81",
+              "kind": "track",
+              "net": "SYSBOOT12",
+              "layer": "inner2",
+              "segment": 0,
+              "gapMm": 0.18035027683962884,
+              "rule": "ForeignCuHole0.2AndLand0.1",
+              "protectedPowerOrDdrPour": false
+            },
+            {
+              "id": "source_net_27_82",
+              "kind": "track",
+              "net": "SYSBOOT12",
+              "layer": "inner2",
+              "segment": 0,
+              "gapMm": 0.127048439758423,
+              "rule": "ForeignCuHole0.2AndLand0.1",
+              "protectedPowerOrDdrPour": false
+            },
+            {
+              "id": "source_net_27_83",
+              "kind": "track",
+              "net": "SYSBOOT12",
+              "layer": "inner2",
+              "segment": 0,
+              "gapMm": 0.1270478378465542,
+              "rule": "ForeignCuHole0.2AndLand0.1",
+              "protectedPowerOrDdrPour": false
+            },
+            {
+              "id": "source_net_79_6",
+              "kind": "track",
+              "net": "HDMI0_SDA",
+              "layer": "inner1",
+              "segment": 99,
+              "gapMm": -0.003104200413612479,
+              "rule": "ForeignCuHole0.2AndLand0.1",
+              "protectedPowerOrDdrPour": false
+            },
+            {
+              "id": "source_net_79_6",
+              "kind": "track",
+              "net": "HDMI0_SDA",
+              "layer": "inner1",
+              "segment": 100,
+              "gapMm": -0.020876778948059588,
+              "rule": "ForeignCuHole0.2AndLand0.1",
+              "protectedPowerOrDdrPour": false
+            },
+            {
+              "id": "source_net_79_6",
+              "kind": "track",
+              "net": "HDMI0_SDA",
+              "layer": "inner1",
+              "segment": 98,
+              "gapMm": 0.01767313017010802,
+              "rule": "ForeignCuHole0.2AndLand0.1",
+              "protectedPowerOrDdrPour": false
+            },
+            {
+              "id": "source_net_79_6",
+              "kind": "track",
+              "net": "HDMI0_SDA",
+              "layer": "inner1",
+              "segment": 101,
+              "gapMm": -0.033744885059647206,
+              "rule": "ForeignCuHole0.2AndLand0.1",
+              "protectedPowerOrDdrPour": false
+            },
+            {
+              "id": "source_net_79_6",
+              "kind": "track",
+              "net": "HDMI0_SDA",
+              "layer": "inner1",
+              "segment": 97,
+              "gapMm": 0.04023222574501975,
+              "rule": "ForeignCuHole0.2AndLand0.1",
+              "protectedPowerOrDdrPour": false
+            }
+          ]
+        }
+      ],
+      "sourceReturnRoleEstablished": false,
+      "traceEndpointsAndAllLayerConnectionsMustBeRerouted": true,
+      "individuallySearchedNotJointSolution": true
+    },
+    "m_via_923": {
+      "beforeVia": {
+        "type": "pcb_via",
+        "pcb_via_id": "m_via_923",
+        "x": -17.037499999999994,
+        "y": -10.65,
+        "hole_diameter": 0.15,
+        "outer_diameter": 0.25,
+        "layers": [
+          "top",
+          "inner1",
+          "inner2",
+          "inner3",
+          "inner4",
+          "bottom"
+        ],
+        "from_layer": "top",
+        "to_layer": "bottom",
+        "net_name": "GND",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+        "pcb_trace_id": "source_net_0_67"
+      },
+      "beforeViaSha256": "55f76056198cd441488124cdc74ffdbe8fd39d464b9c07eb3f808bf55319b2ce",
+      "oldSameNetTraceAndPourContacts": [
+        {
+          "id": "m_pour_2942",
+          "kind": "pour",
+          "net": "GND",
+          "layer": "inner4",
+          "segment": null,
+          "gapMm": -0.125
+        },
+        {
+          "id": "pcb_trace_adv_return_U_VIDEO_ISO_C3",
+          "kind": "track",
+          "net": "GND",
+          "layer": "bottom",
+          "segment": 0,
+          "gapMm": -0.2
+        },
+        {
+          "id": "source_net_0_67",
+          "kind": "track",
+          "net": "GND",
+          "layer": "bottom",
+          "segment": 0,
+          "gapMm": -0.16999999999999998
+        },
+        {
+          "id": "m_pour_2923",
+          "kind": "pour",
+          "net": "GND",
+          "layer": "inner1",
+          "segment": null,
+          "gapMm": -0.125
+        }
+      ],
+      "counters": {
+        "scanned": 2,
+        "foreignPourReworkRequired": 1,
+        "fixedMetalRejected": 1
+      },
+      "nearestClear": [],
+      "nearestRequiringOnlyPourRework": [
+        {
+          "centerMm": [
+            -17.1875,
+            -10.6
+          ],
+          "distanceMm": 0.15811388300842458,
+          "foreignPourObjects": 1,
+          "foreignPourWitnesses": [
+            {
+              "id": "m_pour_2958",
+              "kind": "pour",
+              "net": "VDDS_DDR",
+              "layer": "inner2",
+              "segment": null,
+              "gapMm": 0.046743342115770886,
+              "rule": "ForeignCuHole0.2AndLand0.1",
+              "protectedPowerOrDdrPour": true
+            }
+          ],
+          "sameNetAttachmentWitnesses": [
+            {
+              "id": "m_pour_2942",
+              "kind": "pour",
+              "net": "GND",
+              "layer": "inner4",
+              "segment": null,
+              "gapMm": -0.125
+            },
+            {
+              "id": "pcb_trace_adv_return_U_VIDEO_ISO_C3",
+              "kind": "track",
+              "net": "GND",
+              "layer": "bottom",
+              "segment": 0,
+              "gapMm": -0.19749057193385772
+            },
+            {
+              "id": "source_net_0_67",
+              "kind": "track",
+              "net": "GND",
+              "layer": "bottom",
+              "segment": 0,
+              "gapMm": -0.019999999999994314
+            },
+            {
+              "id": "m_pour_2923",
+              "kind": "pour",
+              "net": "GND",
+              "layer": "inner1",
+              "segment": null,
+              "gapMm": -0.125
+            }
+          ],
+          "allFixedMetalAndDdrAndHoleWallsClear": true,
+          "requiresNewAntipads": true,
+          "routeAndReturnPathQualified": false
+        }
+      ],
+      "nearestHardBlocked": [
+        {
+          "centerMm": [
+            -17.1875,
+            -11.25
+          ],
+          "distanceMm": 0.6184658438426501,
+          "hardWitnesses": [
+            {
+              "id": "source_net_79_6",
+              "kind": "track",
+              "net": "HDMI0_SDA",
+              "layer": "inner1",
+              "segment": 90,
+              "gapMm": -0.07499999999999929,
+              "rule": "ForeignCuHole0.2AndLand0.1",
+              "protectedPowerOrDdrPour": false
+            },
+            {
+              "id": "source_net_78_1",
+              "kind": "track",
+              "net": "HDMI0_HOTPLUG",
+              "layer": "inner1",
+              "segment": 11,
+              "gapMm": 0.03500000000000014,
+              "rule": "ForeignCuHole0.2AndLand0.1",
+              "protectedPowerOrDdrPour": false
+            }
+          ]
+        }
+      ],
+      "sourceReturnRoleEstablished": false,
+      "traceEndpointsAndAllLayerConnectionsMustBeRerouted": true,
+      "individuallySearchedNotJointSolution": true
+    }
+  },
+  "limits": [
+    "Nativeanalysis only, no source/native/drill/plane edit",
+    "Per-via finite searches are not a jointly routed or qualified layout",
+    "Same-netcontacts are intersectionwitnesses only; no extraction or return-path proof",
+    "Foreignpourrework opportunities are not legal until explicitantipads/copperconnectivity/protectedDDRchecks pass",
+    "All currentotherdrills retained, including allfour other targets",
+    "No via may be deleted or calledorphan fromthisresult",
+    "Actualmask/tenting/process/physicalplacement andsourcepower-return calibration remainopen"
+  ],
+  "wholeBoardPassed": false,
+  "manufacturingHold": true
+}

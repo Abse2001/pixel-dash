@@ -1,0 +1,1442 @@
+{
+  "scope": "Read-only fine TOP AVC translations/quarterturns; prioritize fewer retained drill conflicts before expensive copper tests.",
+  "nativeSha256": "9f4cbaf9c92c8c3ee85f7e16fa26d9869d01c21a3f542b0f31513f80625af1a7",
+  "scriptSha256": "ab5638e61fbb4fa68e1306f885f8a54f51561ee030732ddf7f2bd7aaeae4f2a7",
+  "padHelperSha256": "ab0420bd220a04041d5684c25c743d108a51a6606f5f919f66fe449e71c5257c",
+  "catalogueSha256": "24ef27ed4afacd580464f7a8e7dc16d62ea08fdc31bef3f78fc79703b0f8b39e",
+  "bodyMountRejectCounts": {
+    "boardOrMount": 424
+  },
+  "engineeringMountHeadRadiusMm": 2.45,
+  "centerWindowMm": {
+    "x": [
+      -16.6,
+      -15.6
+    ],
+    "y": [
+      -15.5,
+      -14.2
+    ]
+  },
+  "gridMm": 0.025,
+  "rotations": [
+    90,
+    270
+  ],
+  "poses": 3922,
+  "allRetainedDrills": 951,
+  "drillConflictsHistogram": {
+    "11": 72,
+    "10": 166,
+    "9": 630,
+    "12": 22,
+    "8": 906,
+    "7": 1560,
+    "6": 494,
+    "5": 60,
+    "4": 12
+  },
+  "copperAndDdrTestedTopRanked": 160,
+  "best": [
+    {
+      "centerMm": [
+        -16.0,
+        -14.85
+      ],
+      "rotation": 90,
+      "mirrorX": true,
+      "distanceMm": 0.65,
+      "drillConflictObjects": 4,
+      "drillConflictPairs": 5,
+      "drillWitnesses": [
+        {
+          "id": "m_via_795",
+          "minimumPadGapMm": 0.14736149757852818
+        },
+        {
+          "id": "m_via_817",
+          "minimumPadGapMm": 0.12596012026013542
+        },
+        {
+          "id": "m_via_826",
+          "minimumPadGapMm": 0.13995589419805415
+        },
+        {
+          "id": "m_via_935",
+          "minimumPadGapMm": 0.026384628453433326
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.026384628453433326,
+      "foreignTopCopperFindings": 4,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B2",
+          "foreign": "m_via_935",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": -0.023615371546566677
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B5",
+          "foreign": "m_via_817",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.07596012026013543
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P2",
+          "foreign": "m_via_826",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.08995589419805416
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P6",
+          "foreign": "m_via_795",
+          "kind": "via",
+          "net": "SYSBOOT0",
+          "segment": null,
+          "gapMm": 0.09736149757852819
+        }
+      ],
+      "ddrPadTrackViaFindings": 0,
+      "ddrWitnesses": [],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [
+        {
+          "ref": "R_AUX_UV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -13.5
+          },
+          "mpn": "TNPW0402140KBETP"
+        },
+        {
+          "ref": "R_AUX_OV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -12.3
+          },
+          "mpn": "TNPW0402118KBETP"
+        },
+        {
+          "ref": "R_AUX_ILM",
+          "center": {
+            "x": -22.2,
+            "y": -11.1
+          },
+          "mpn": "TNPW04021K33BETP"
+        }
+      ],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -16.0,
+        -14.85
+      ],
+      "rotation": 270,
+      "mirrorX": true,
+      "distanceMm": 0.65,
+      "drillConflictObjects": 4,
+      "drillConflictPairs": 5,
+      "drillWitnesses": [
+        {
+          "id": "m_via_795",
+          "minimumPadGapMm": 0.14736149757852818
+        },
+        {
+          "id": "m_via_817",
+          "minimumPadGapMm": 0.12596012026013542
+        },
+        {
+          "id": "m_via_826",
+          "minimumPadGapMm": 0.13995589419805415
+        },
+        {
+          "id": "m_via_935",
+          "minimumPadGapMm": 0.026384628453433326
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.026384628453433326,
+      "foreignTopCopperFindings": 3,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "m_via_795",
+          "kind": "via",
+          "net": "SYSBOOT0",
+          "segment": null,
+          "gapMm": 0.09736149757852819
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A5",
+          "foreign": "m_via_826",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.08995589419805416
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N2",
+          "foreign": "m_via_817",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.07596012026013543
+        }
+      ],
+      "ddrPadTrackViaFindings": 0,
+      "ddrWitnesses": [],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [
+        {
+          "ref": "R_AUX_UV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -13.5
+          },
+          "mpn": "TNPW0402140KBETP"
+        },
+        {
+          "ref": "R_AUX_OV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -12.3
+          },
+          "mpn": "TNPW0402118KBETP"
+        },
+        {
+          "ref": "R_AUX_ILM",
+          "center": {
+            "x": -22.2,
+            "y": -11.1
+          },
+          "mpn": "TNPW04021K33BETP"
+        }
+      ],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -16.0,
+        -14.825
+      ],
+      "rotation": 90,
+      "mirrorX": true,
+      "distanceMm": 0.675,
+      "drillConflictObjects": 4,
+      "drillConflictPairs": 5,
+      "drillWitnesses": [
+        {
+          "id": "m_via_795",
+          "minimumPadGapMm": 0.13545492990862096
+        },
+        {
+          "id": "m_via_817",
+          "minimumPadGapMm": 0.10516389039334557
+        },
+        {
+          "id": "m_via_826",
+          "minimumPadGapMm": 0.160471926784873
+        },
+        {
+          "id": "m_via_935",
+          "minimumPadGapMm": 0.02499999999999787
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.02499999999999787,
+      "foreignTopCopperFindings": 3,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B2",
+          "foreign": "m_via_935",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": -0.02500000000000213
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B5",
+          "foreign": "m_via_817",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.05516389039334557
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P6",
+          "foreign": "m_via_795",
+          "kind": "via",
+          "net": "SYSBOOT0",
+          "segment": null,
+          "gapMm": 0.08545492990862097
+        }
+      ],
+      "ddrPadTrackViaFindings": 0,
+      "ddrWitnesses": [],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [
+        {
+          "ref": "R_AUX_UV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -13.5
+          },
+          "mpn": "TNPW0402140KBETP"
+        },
+        {
+          "ref": "R_AUX_OV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -12.3
+          },
+          "mpn": "TNPW0402118KBETP"
+        },
+        {
+          "ref": "R_AUX_ILM",
+          "center": {
+            "x": -22.2,
+            "y": -11.1
+          },
+          "mpn": "TNPW04021K33BETP"
+        }
+      ],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -16.0,
+        -14.825
+      ],
+      "rotation": 270,
+      "mirrorX": true,
+      "distanceMm": 0.675,
+      "drillConflictObjects": 4,
+      "drillConflictPairs": 5,
+      "drillWitnesses": [
+        {
+          "id": "m_via_795",
+          "minimumPadGapMm": 0.13545492990862096
+        },
+        {
+          "id": "m_via_817",
+          "minimumPadGapMm": 0.10516389039334557
+        },
+        {
+          "id": "m_via_826",
+          "minimumPadGapMm": 0.160471926784873
+        },
+        {
+          "id": "m_via_935",
+          "minimumPadGapMm": 0.02499999999999787
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.02499999999999787,
+      "foreignTopCopperFindings": 2,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "m_via_795",
+          "kind": "via",
+          "net": "SYSBOOT0",
+          "segment": null,
+          "gapMm": 0.08545492990862097
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N2",
+          "foreign": "m_via_817",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.05516389039334557
+        }
+      ],
+      "ddrPadTrackViaFindings": 0,
+      "ddrWitnesses": [],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [
+        {
+          "ref": "R_AUX_UV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -13.5
+          },
+          "mpn": "TNPW0402140KBETP"
+        },
+        {
+          "ref": "R_AUX_OV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -12.3
+          },
+          "mpn": "TNPW0402118KBETP"
+        },
+        {
+          "ref": "R_AUX_ILM",
+          "center": {
+            "x": -22.2,
+            "y": -11.1
+          },
+          "mpn": "TNPW04021K33BETP"
+        }
+      ],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -16.025,
+        -14.825
+      ],
+      "rotation": 90,
+      "mirrorX": true,
+      "distanceMm": 0.6754628043053148,
+      "drillConflictObjects": 4,
+      "drillConflictPairs": 5,
+      "drillWitnesses": [
+        {
+          "id": "m_via_795",
+          "minimumPadGapMm": 0.11329699966644864
+        },
+        {
+          "id": "m_via_817",
+          "minimumPadGapMm": 0.12015621187164506
+        },
+        {
+          "id": "m_via_826",
+          "minimumPadGapMm": 0.14722472550208687
+        },
+        {
+          "id": "m_via_935",
+          "minimumPadGapMm": -7.077671781985373e-16
+        }
+      ],
+      "minimumAllDrillPadGapMm": -7.077671781985373e-16,
+      "foreignTopCopperFindings": 4,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B2",
+          "foreign": "m_via_935",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": -0.05000000000000071
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B5",
+          "foreign": "m_via_817",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.07015621187164506
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P2",
+          "foreign": "m_via_826",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.09722472550208688
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P6",
+          "foreign": "m_via_795",
+          "kind": "via",
+          "net": "SYSBOOT0",
+          "segment": null,
+          "gapMm": 0.06329699966644864
+        }
+      ],
+      "ddrPadTrackViaFindings": 0,
+      "ddrWitnesses": [],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [
+        {
+          "ref": "R_AUX_UV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -13.5
+          },
+          "mpn": "TNPW0402140KBETP"
+        },
+        {
+          "ref": "R_AUX_OV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -12.3
+          },
+          "mpn": "TNPW0402118KBETP"
+        },
+        {
+          "ref": "R_AUX_ILM",
+          "center": {
+            "x": -22.2,
+            "y": -11.1
+          },
+          "mpn": "TNPW04021K33BETP"
+        }
+      ],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -16.025,
+        -14.825
+      ],
+      "rotation": 270,
+      "mirrorX": true,
+      "distanceMm": 0.6754628043053148,
+      "drillConflictObjects": 4,
+      "drillConflictPairs": 5,
+      "drillWitnesses": [
+        {
+          "id": "m_via_795",
+          "minimumPadGapMm": 0.11329699966644864
+        },
+        {
+          "id": "m_via_817",
+          "minimumPadGapMm": 0.12015621187164506
+        },
+        {
+          "id": "m_via_826",
+          "minimumPadGapMm": 0.14722472550208687
+        },
+        {
+          "id": "m_via_935",
+          "minimumPadGapMm": -7.077671781985373e-16
+        }
+      ],
+      "minimumAllDrillPadGapMm": -7.077671781985373e-16,
+      "foreignTopCopperFindings": 3,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "m_via_795",
+          "kind": "via",
+          "net": "SYSBOOT0",
+          "segment": null,
+          "gapMm": 0.06329699966644864
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A5",
+          "foreign": "m_via_826",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.09722472550208688
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N2",
+          "foreign": "m_via_817",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.07015621187164506
+        }
+      ],
+      "ddrPadTrackViaFindings": 0,
+      "ddrWitnesses": [],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [
+        {
+          "ref": "R_AUX_UV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -13.5
+          },
+          "mpn": "TNPW0402140KBETP"
+        },
+        {
+          "ref": "R_AUX_OV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -12.3
+          },
+          "mpn": "TNPW0402118KBETP"
+        },
+        {
+          "ref": "R_AUX_ILM",
+          "center": {
+            "x": -22.2,
+            "y": -11.1
+          },
+          "mpn": "TNPW04021K33BETP"
+        }
+      ],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -15.95,
+        -15.45
+      ],
+      "rotation": 90,
+      "mirrorX": true,
+      "distanceMm": 0.07071067811865475,
+      "drillConflictObjects": 4,
+      "drillConflictPairs": 6,
+      "drillWitnesses": [
+        {
+          "id": "m_via_813",
+          "minimumPadGapMm": 0.10104818551188834
+        },
+        {
+          "id": "m_via_817",
+          "minimumPadGapMm": 0.057390753524678165
+        },
+        {
+          "id": "m_via_870",
+          "minimumPadGapMm": 0.1824264635194594
+        },
+        {
+          "id": "m_via_935",
+          "minimumPadGapMm": 0.0761340254296803
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.057390753524678165,
+      "foreignTopCopperFindings": 3,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B3",
+          "foreign": "m_via_935",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.026134025429680297
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B6",
+          "foreign": "m_via_817",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.007390753524678162
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P1",
+          "foreign": "m_via_813",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.05104818551188833
+        }
+      ],
+      "ddrPadTrackViaFindings": 0,
+      "ddrWitnesses": [],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [
+        {
+          "ref": "R_AUX_UV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -13.5
+          },
+          "mpn": "TNPW0402140KBETP"
+        },
+        {
+          "ref": "R_AUX_OV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -12.3
+          },
+          "mpn": "TNPW0402118KBETP"
+        }
+      ],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -15.95,
+        -15.45
+      ],
+      "rotation": 270,
+      "mirrorX": true,
+      "distanceMm": 0.07071067811865475,
+      "drillConflictObjects": 4,
+      "drillConflictPairs": 6,
+      "drillWitnesses": [
+        {
+          "id": "m_via_813",
+          "minimumPadGapMm": 0.10104818551188834
+        },
+        {
+          "id": "m_via_817",
+          "minimumPadGapMm": 0.057390753524678165
+        },
+        {
+          "id": "m_via_870",
+          "minimumPadGapMm": 0.1824264635194594
+        },
+        {
+          "id": "m_via_935",
+          "minimumPadGapMm": 0.0761340254296803
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.057390753524678165,
+      "foreignTopCopperFindings": 3,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A6",
+          "foreign": "m_via_813",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.05104818551188833
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N1",
+          "foreign": "m_via_817",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.007390753524678162
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N4",
+          "foreign": "m_via_935",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.026134025429680297
+        }
+      ],
+      "ddrPadTrackViaFindings": 0,
+      "ddrWitnesses": [],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [
+        {
+          "ref": "R_AUX_UV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -13.5
+          },
+          "mpn": "TNPW0402140KBETP"
+        },
+        {
+          "ref": "R_AUX_OV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -12.3
+          },
+          "mpn": "TNPW0402118KBETP"
+        }
+      ],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -16.0,
+        -14.8
+      ],
+      "rotation": 90,
+      "mirrorX": true,
+      "distanceMm": 0.7000000000000001,
+      "drillConflictObjects": 4,
+      "drillConflictPairs": 6,
+      "drillWitnesses": [
+        {
+          "id": "m_via_795",
+          "minimumPadGapMm": 0.12503847464569212
+        },
+        {
+          "id": "m_via_817",
+          "minimumPadGapMm": 0.08504385627478901
+        },
+        {
+          "id": "m_via_826",
+          "minimumPadGapMm": 0.18152327582992622
+        },
+        {
+          "id": "m_via_935",
+          "minimumPadGapMm": 0.02638462845343313
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.02638462845343313,
+      "foreignTopCopperFindings": 3,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B2",
+          "foreign": "m_via_935",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": -0.02361537154656687
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B5",
+          "foreign": "m_via_817",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.03504385627478901
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P6",
+          "foreign": "m_via_795",
+          "kind": "via",
+          "net": "SYSBOOT0",
+          "segment": null,
+          "gapMm": 0.07503847464569213
+        }
+      ],
+      "ddrPadTrackViaFindings": 0,
+      "ddrWitnesses": [],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [
+        {
+          "ref": "R_AUX_UV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -13.5
+          },
+          "mpn": "TNPW0402140KBETP"
+        },
+        {
+          "ref": "R_AUX_OV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -12.3
+          },
+          "mpn": "TNPW0402118KBETP"
+        },
+        {
+          "ref": "R_AUX_ILM",
+          "center": {
+            "x": -22.2,
+            "y": -11.1
+          },
+          "mpn": "TNPW04021K33BETP"
+        }
+      ],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -16.0,
+        -14.8
+      ],
+      "rotation": 270,
+      "mirrorX": true,
+      "distanceMm": 0.7000000000000001,
+      "drillConflictObjects": 4,
+      "drillConflictPairs": 6,
+      "drillWitnesses": [
+        {
+          "id": "m_via_795",
+          "minimumPadGapMm": 0.12503847464569212
+        },
+        {
+          "id": "m_via_817",
+          "minimumPadGapMm": 0.08504385627478901
+        },
+        {
+          "id": "m_via_826",
+          "minimumPadGapMm": 0.18152327582992622
+        },
+        {
+          "id": "m_via_935",
+          "minimumPadGapMm": 0.02638462845343313
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.02638462845343313,
+      "foreignTopCopperFindings": 2,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "m_via_795",
+          "kind": "via",
+          "net": "SYSBOOT0",
+          "segment": null,
+          "gapMm": 0.07503847464569213
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N2",
+          "foreign": "m_via_817",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.03504385627478901
+        }
+      ],
+      "ddrPadTrackViaFindings": 0,
+      "ddrWitnesses": [],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [
+        {
+          "ref": "R_AUX_UV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -13.5
+          },
+          "mpn": "TNPW0402140KBETP"
+        },
+        {
+          "ref": "R_AUX_OV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -12.3
+          },
+          "mpn": "TNPW0402118KBETP"
+        },
+        {
+          "ref": "R_AUX_ILM",
+          "center": {
+            "x": -22.2,
+            "y": -11.1
+          },
+          "mpn": "TNPW04021K33BETP"
+        }
+      ],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -15.95,
+        -14.8
+      ],
+      "rotation": 90,
+      "mirrorX": true,
+      "distanceMm": 0.7017834423809101,
+      "drillConflictObjects": 4,
+      "drillConflictPairs": 6,
+      "drillWitnesses": [
+        {
+          "id": "m_via_795",
+          "minimumPadGapMm": 0.12503847464569867
+        },
+        {
+          "id": "m_via_817",
+          "minimumPadGapMm": 0.057390753524678165
+        },
+        {
+          "id": "m_via_827",
+          "minimumPadGapMm": 0.1641707841109697
+        },
+        {
+          "id": "m_via_935",
+          "minimumPadGapMm": 0.07613402542967997
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.057390753524678165,
+      "foreignTopCopperFindings": 3,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B2",
+          "foreign": "m_via_935",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.026134025429679963
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B5",
+          "foreign": "m_via_817",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.007390753524678162
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N6",
+          "foreign": "m_via_795",
+          "kind": "via",
+          "net": "SYSBOOT0",
+          "segment": null,
+          "gapMm": 0.07503847464569868
+        }
+      ],
+      "ddrPadTrackViaFindings": 0,
+      "ddrWitnesses": [],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [
+        {
+          "ref": "R_AUX_UV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -13.5
+          },
+          "mpn": "TNPW0402140KBETP"
+        },
+        {
+          "ref": "R_AUX_OV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -12.3
+          },
+          "mpn": "TNPW0402118KBETP"
+        },
+        {
+          "ref": "R_AUX_ILM",
+          "center": {
+            "x": -22.2,
+            "y": -11.1
+          },
+          "mpn": "TNPW04021K33BETP"
+        }
+      ],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -15.95,
+        -14.8
+      ],
+      "rotation": 270,
+      "mirrorX": true,
+      "distanceMm": 0.7017834423809101,
+      "drillConflictObjects": 4,
+      "drillConflictPairs": 6,
+      "drillWitnesses": [
+        {
+          "id": "m_via_795",
+          "minimumPadGapMm": 0.12503847464569867
+        },
+        {
+          "id": "m_via_817",
+          "minimumPadGapMm": 0.057390753524678165
+        },
+        {
+          "id": "m_via_827",
+          "minimumPadGapMm": 0.1641707841109697
+        },
+        {
+          "id": "m_via_935",
+          "minimumPadGapMm": 0.07613402542967997
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.057390753524678165,
+      "foreignTopCopperFindings": 2,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B1",
+          "foreign": "m_via_795",
+          "kind": "via",
+          "net": "SYSBOOT0",
+          "segment": null,
+          "gapMm": 0.07503847464569868
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N2",
+          "foreign": "m_via_817",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.007390753524678162
+        }
+      ],
+      "ddrPadTrackViaFindings": 0,
+      "ddrWitnesses": [],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [
+        {
+          "ref": "R_AUX_UV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -13.5
+          },
+          "mpn": "TNPW0402140KBETP"
+        },
+        {
+          "ref": "R_AUX_OV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -12.3
+          },
+          "mpn": "TNPW0402118KBETP"
+        },
+        {
+          "ref": "R_AUX_ILM",
+          "center": {
+            "x": -22.2,
+            "y": -11.1
+          },
+          "mpn": "TNPW04021K33BETP"
+        }
+      ],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -16.0,
+        -15.5
+      ],
+      "rotation": 90,
+      "mirrorX": true,
+      "distanceMm": 0.0,
+      "drillConflictObjects": 5,
+      "drillConflictPairs": 5,
+      "drillWitnesses": [
+        {
+          "id": "m_via_813",
+          "minimumPadGapMm": 0.06103641508417913
+        },
+        {
+          "id": "m_via_817",
+          "minimumPadGapMm": 0.12596012026013692
+        },
+        {
+          "id": "m_via_826",
+          "minimumPadGapMm": 0.1399558941980556
+        },
+        {
+          "id": "m_via_870",
+          "minimumPadGapMm": 0.1482097069296036
+        },
+        {
+          "id": "m_via_935",
+          "minimumPadGapMm": 0.02638462845343313
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.02638462845343313,
+      "foreignTopCopperFindings": 5,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B3",
+          "foreign": "m_via_935",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": -0.02361537154656687
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B6",
+          "foreign": "m_via_817",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.07596012026013693
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N1",
+          "foreign": "m_via_870",
+          "kind": "via",
+          "net": "SYSBOOT5",
+          "segment": null,
+          "gapMm": 0.09820970692960362
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P1",
+          "foreign": "m_via_813",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.01103641508417913
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P3",
+          "foreign": "m_via_826",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.08995589419805561
+        }
+      ],
+      "ddrPadTrackViaFindings": 0,
+      "ddrWitnesses": [],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [
+        {
+          "ref": "R_AUX_UV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -13.5
+          },
+          "mpn": "TNPW0402140KBETP"
+        },
+        {
+          "ref": "R_AUX_OV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -12.3
+          },
+          "mpn": "TNPW0402118KBETP"
+        }
+      ],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -16.0,
+        -15.5
+      ],
+      "rotation": 270,
+      "mirrorX": true,
+      "distanceMm": 0.0,
+      "drillConflictObjects": 5,
+      "drillConflictPairs": 5,
+      "drillWitnesses": [
+        {
+          "id": "m_via_813",
+          "minimumPadGapMm": 0.06103641508417913
+        },
+        {
+          "id": "m_via_817",
+          "minimumPadGapMm": 0.12596012026013692
+        },
+        {
+          "id": "m_via_826",
+          "minimumPadGapMm": 0.1399558941980556
+        },
+        {
+          "id": "m_via_870",
+          "minimumPadGapMm": 0.1482097069296036
+        },
+        {
+          "id": "m_via_935",
+          "minimumPadGapMm": 0.02638462845343313
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.02638462845343313,
+      "foreignTopCopperFindings": 5,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A4",
+          "foreign": "m_via_826",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.08995589419805561
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A6",
+          "foreign": "m_via_813",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.01103641508417913
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B6",
+          "foreign": "m_via_870",
+          "kind": "via",
+          "net": "SYSBOOT5",
+          "segment": null,
+          "gapMm": 0.09820970692960362
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N1",
+          "foreign": "m_via_817",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.07596012026013693
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_N4",
+          "foreign": "m_via_935",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": -0.02361537154656687
+        }
+      ],
+      "ddrPadTrackViaFindings": 0,
+      "ddrWitnesses": [],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [
+        {
+          "ref": "R_AUX_UV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -13.5
+          },
+          "mpn": "TNPW0402140KBETP"
+        },
+        {
+          "ref": "R_AUX_OV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -12.3
+          },
+          "mpn": "TNPW0402118KBETP"
+        }
+      ],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -16.025,
+        -14.875
+      ],
+      "rotation": 90,
+      "mirrorX": true,
+      "distanceMm": 0.6254998001598402,
+      "drillConflictObjects": 5,
+      "drillConflictPairs": 5,
+      "drillWitnesses": [
+        {
+          "id": "m_via_795",
+          "minimumPadGapMm": 0.14009558950389056
+        },
+        {
+          "id": "m_via_817",
+          "minimumPadGapMm": 0.16055512754640155
+        },
+        {
+          "id": "m_via_826",
+          "minimumPadGapMm": 0.10508197259097286
+        },
+        {
+          "id": "m_via_841",
+          "minimumPadGapMm": 0.17499999999999927
+        },
+        {
+          "id": "m_via_935",
+          "minimumPadGapMm": 0.00615528128088251
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.00615528128088251,
+      "foreignTopCopperFindings": 3,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_B2",
+          "foreign": "m_via_935",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": -0.04384471871911749
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P2",
+          "foreign": "m_via_826",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.05508197259097286
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_P6",
+          "foreign": "m_via_795",
+          "kind": "via",
+          "net": "SYSBOOT0",
+          "segment": null,
+          "gapMm": 0.09009558950389057
+        }
+      ],
+      "ddrPadTrackViaFindings": 0,
+      "ddrWitnesses": [],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [
+        {
+          "ref": "R_AUX_UV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -13.5
+          },
+          "mpn": "TNPW0402140KBETP"
+        },
+        {
+          "ref": "R_AUX_OV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -12.3
+          },
+          "mpn": "TNPW0402118KBETP"
+        },
+        {
+          "ref": "R_AUX_ILM",
+          "center": {
+            "x": -22.2,
+            "y": -11.1
+          },
+          "mpn": "TNPW04021K33BETP"
+        }
+      ],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    },
+    {
+      "centerMm": [
+        -16.025,
+        -14.875
+      ],
+      "rotation": 270,
+      "mirrorX": true,
+      "distanceMm": 0.6254998001598402,
+      "drillConflictObjects": 5,
+      "drillConflictPairs": 5,
+      "drillWitnesses": [
+        {
+          "id": "m_via_795",
+          "minimumPadGapMm": 0.14009558950389056
+        },
+        {
+          "id": "m_via_817",
+          "minimumPadGapMm": 0.16055512754640155
+        },
+        {
+          "id": "m_via_826",
+          "minimumPadGapMm": 0.10508197259097286
+        },
+        {
+          "id": "m_via_841",
+          "minimumPadGapMm": 0.17499999999999927
+        },
+        {
+          "id": "m_via_935",
+          "minimumPadGapMm": 0.00615528128088251
+        }
+      ],
+      "minimumAllDrillPadGapMm": 0.00615528128088251,
+      "foreignTopCopperFindings": 2,
+      "foreignTopCopperWitnesses": [
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A1",
+          "foreign": "m_via_795",
+          "kind": "via",
+          "net": "SYSBOOT0",
+          "segment": null,
+          "gapMm": 0.09009558950389057
+        },
+        {
+          "pad": "pcb_smtpad_adv_U_VIDEO_ISO_A5",
+          "foreign": "m_via_826",
+          "kind": "via",
+          "net": "GND",
+          "segment": null,
+          "gapMm": 0.05508197259097286
+        }
+      ],
+      "ddrPadTrackViaFindings": 0,
+      "ddrWitnesses": [],
+      "knownBodyBoardMountScreenPassed": true,
+      "localUnknownBodyRefs": [
+        {
+          "ref": "R_AUX_UV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -13.5
+          },
+          "mpn": "TNPW0402140KBETP"
+        },
+        {
+          "ref": "R_AUX_OV_DN",
+          "center": {
+            "x": -22.2,
+            "y": -12.3
+          },
+          "mpn": "TNPW0402118KBETP"
+        },
+        {
+          "ref": "R_AUX_ILM",
+          "center": {
+            "x": -22.2,
+            "y": -11.1
+          },
+          "mpn": "TNPW04021K33BETP"
+        }
+      ],
+      "returnPathsAndUnknownBodiesNotQualified": true
+    }
+  ],
+  "limitations": [
+    "No nativeedit; finiteprojectiononly",
+    "All retaineddrills preserved atactualpositions",
+    "Only160drill-rankedposes getforeignTOPmetal andall-layerDDRpad/trace/via checks; not exhaustiveglobalsearch",
+    "Knownr3bodies/boardedge/engineering2.45mountheadscreen included; unknownbodies/paste/CPL/source-return notqualified",
+    "Not a jointlyrouteddesign ormanufacturingapproval"
+  ],
+  "manufacturingHold": true
+}
