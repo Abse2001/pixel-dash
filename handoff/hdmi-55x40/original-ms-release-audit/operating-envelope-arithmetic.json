@@ -1,0 +1,123 @@
+{
+  "scope": "Original-MS conditional bookkeeping/thermal arithmetic; no new copper solve, operating rating or adopted derating",
+  "inputReports": {
+    "handoff/hdmi-55x40/release-replay/full-dc/3.3/rail-drop-3.3v-carrier-3.3v.json": "6d0e6cabac3eb3ef2a9aa283eaf0ee4316d21ba9152dbefc3f4841617e80280e",
+    "handoff/hdmi-55x40/release-replay/full-dc/3.3/rail-drop-3.3v-carrier-1.8v.json": "24eb257f57f144a49f12f5f25cdde50a1c9a03f584e63081dfbcf10df663bc18"
+  },
+  "basisNativeFittedSha256": "5f0dbdccd268ae7019fff969cc395c500adc8f9d9bc7bdc8e57471a0b83cc53e",
+  "recordedStress": {
+    "copperTemperatureC": 85,
+    "ambientRequirementFoundInReviewedHandoff": false,
+    "pmicInputA": 1.25,
+    "carrierOneRailA": 0.6,
+    "converterEfficiencyAssumed": 0.85,
+    "minimum5VSourceAtModulePads": 4.75
+  },
+  "cm4Primary": {
+    "url": "https://pip-assets.raspberrypi.com/categories/634-raspberry-pi-compute-module-4/documents/RP-008168-DS-4-cm4-datasheet.pdf",
+    "pdfSha256": "d6946f8bb3e0276defa95b99b9d402a01a4805d3de02d53f835e93044ea7af97",
+    "outputTolerance": 0.025,
+    "outputMaximumEachContactA": 0.3,
+    "section5_4SaysEachRail600mA": true,
+    "combined600CommentIsNotPrimaryWording": true
+  },
+  "thermalArithmetic": {
+    "optionalGPIO1V8": {
+      "dissipationW": 0.4405210749215432,
+      "jedecThetaCPerW": 100.2,
+      "exampleAmbientCtoEstimatedJunctionC": {
+        "25": 69.14021170713863,
+        "40": 84.14021170713863,
+        "50": 94.14021170713863,
+        "70": 114.14021170713863,
+        "85": 129.14021170713863
+      }
+    },
+    "HDMI1V2_DBV": {
+      "dissipationW": 0.14457720000000002,
+      "jedecThetaCPerW": 231.1,
+      "exampleAmbientCtoEstimatedJunctionC": {
+        "25": 58.41179092,
+        "40": 73.41179092,
+        "50": 83.41179092,
+        "70": 103.41179092,
+        "85": 118.41179092
+      }
+    },
+    "HDMI3V3_DRV": {
+      "dissipationW": 0.15308328000000002,
+      "jedecThetaCPerW": 100.2,
+      "exampleAmbientCtoEstimatedJunctionC": {
+        "25": 40.338944656,
+        "40": 55.338944656,
+        "50": 65.338944656,
+        "70": 85.338944656,
+        "85": 100.338944656
+      }
+    }
+  },
+  "vinStressInterceptWithoutExternalCarrierA": 1.344951888011071,
+  "carrierExamples": [
+    {
+      "external3V3A": 0,
+      "external1V8A": 0,
+      "modelTotalVinA": 1.344951888011071,
+      "meanSix5VContactsA": 0.22415864800184515,
+      "maxAllowedActualToMeanRatio": 1.3383378365019873,
+      "aggregateWithinSixTimesPoint3": true,
+      "individualSharingProven": false
+    },
+    {
+      "external3V3A": 0.1,
+      "external1V8A": 0,
+      "modelTotalVinA": 1.4266856341411018,
+      "meanSix5VContactsA": 0.23778093902351696,
+      "maxAllowedActualToMeanRatio": 1.2616654692003275,
+      "aggregateWithinSixTimesPoint3": true,
+      "individualSharingProven": false
+    },
+    {
+      "external3V3A": 0.3,
+      "external1V8A": 0,
+      "modelTotalVinA": 1.5901531264011637,
+      "meanSix5VContactsA": 0.2650255210668606,
+      "maxAllowedActualToMeanRatio": 1.131966456635382,
+      "aggregateWithinSixTimesPoint3": true,
+      "individualSharingProven": false
+    },
+    {
+      "external3V3A": 0.6,
+      "external1V8A": 0,
+      "modelTotalVinA": 1.8353543647912567,
+      "meanSix5VContactsA": 0.30589239413187613,
+      "maxAllowedActualToMeanRatio": 0.9807370361443645,
+      "aggregateWithinSixTimesPoint3": false,
+      "individualSharingProven": false
+    },
+    {
+      "external3V3A": 0,
+      "external1V8A": 0.6,
+      "modelTotalVinA": 1.6124441480729905,
+      "meanSix5VContactsA": 0.26874069134549844,
+      "maxAllowedActualToMeanRatio": 1.1163177355018186,
+      "aggregateWithinSixTimesPoint3": true,
+      "individualSharingProven": false
+    }
+  ],
+  "full600At3V3NecessaryPmicInputBoundA": 1.2146456352087434,
+  "full600At3V3ExampleWith1APmicInputVinA": 1.5853543647912567,
+  "sourceOrSoftwareEdited": false,
+  "proposedCommissioningExampleNotProductRating": {
+    "gpioFit": "3.3V/default",
+    "mode": "1280x720p60",
+    "pixelClockMHz": 74.25,
+    "selectedAmbientC": [
+      25,
+      40
+    ],
+    "initialExternalCarrierLoadA": 0,
+    "physicalEvidenceAvailable": false
+  },
+  "noFourDegreeWaiver": true,
+  "manufacturingApproval": false
+}
