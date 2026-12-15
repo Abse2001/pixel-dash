@@ -1,0 +1,56 @@
+{
+  "kind": "READ_ONLY_EXISTING_PMIC_PGOOD_SOURCE_REVIEW",
+  "primary": {
+    "url": "https://www.ti.com/lit/ds/symlink/tps65217.pdf",
+    "sha256": "2de40c068b123c9dd77bee69d41164725df89c13e2b3c15719412d98f531d5e3",
+    "revision": "SLVSB64I March2018",
+    "pinFunctionPages": [
+      6
+    ],
+    "logicTablePages": [
+      14
+    ],
+    "functionalStatePages": [
+      17
+    ]
+  },
+  "nativeBasisSha256": "0a5db20fdaf9821f4acc230e22bb55caf72caba06767f4dcafec19f9b2293a1d",
+  "sourceFacts": {
+    "pmicPin26": "PGOODpushpull",
+    "pmicPin18": "VIO=VDDS_RTC",
+    "runpgDevice": "SN74LVC1G07DBVR",
+    "runpgPin5": "VCC=VDDS_RTC",
+    "runpgPin2": "PMICpin26 source_trace859 key146 exactname torestorebySI",
+    "externalPullupRequired": false,
+    "threeV3PullupWouldLoadOrBackfeedOneV8PushpullNode": true,
+    "highState": "ACTIVE",
+    "lowStates": [
+      "SLEEP",
+      "RESET",
+      "OFF"
+    ],
+    "monitoredRegulators": [
+      "DCDC1",
+      "DCDC2",
+      "DCDC3",
+      "LDO3",
+      "LDO4"
+    ],
+    "LDO1LDO2HaveSeparateLDO_PGOOD": true
+  },
+  "voltageFixture": {
+    "pgoodVohMin": "VIO\u22120.3V atIO1mA",
+    "pgoodVolMaxV": 0.3,
+    "tableFixture": "VBAT3.6\u00b15%,TJ27Cunlessnoted",
+    "notGuaranteedFullTemperatureVohBound": true,
+    "lvcVihMaxAtVcc1p65to1p95V": "0.65VCC",
+    "requiredVddsRtcOperatingRangeV": [
+      1.71,
+      1.89
+    ],
+    "conditionalMinimumHighMarginV": 0.29849999999999993,
+    "loadCurrentAndInputTransitionStillNeedFinalSourceReview": true
+  },
+  "nativeOrSourceEdited": false,
+  "manufacturingApproval": false
+}

@@ -1,0 +1,2041 @@
+{
+  "kind": "V35_COLLISION_DISPOSITION_REQUIRES_INTEGRATOR_ENGINEERING_NOT_PASS",
+  "nativeSha256": "0a5db20fdaf9821f4acc230e22bb55caf72caba06767f4dcafec19f9b2293a1d",
+  "fragmentSha256": "f077161f84cea6c7a5811306544279d8877699c554204113dad921be3551e321",
+  "sourceEcoSha256": "0698200e7509679eb0d3628e1d7c220609e8bd138ea3eeffdc4b2b9b48765ede",
+  "oldDomainAllPortsExplicitlyReboundOrRetired": {
+    "ADV_DVDD_1V8": true,
+    "ADV_AVDD_1V8": true,
+    "ADV_PLL_1V8": true
+  },
+  "provenRetiredPowerNetSourcePorts": {
+    "ADV_1V8_RAW": [
+      {
+        "component": "L_ADV_D",
+        "sourcePortId": "source_port_adv_L_ADV_D_1"
+      },
+      {
+        "component": "L_ADV_A",
+        "sourcePortId": "source_port_adv_L_ADV_A_1"
+      },
+      {
+        "component": "L_ADV_P",
+        "sourcePortId": "source_port_adv_L_ADV_P_1"
+      },
+      {
+        "component": "U_ADV_1V8",
+        "sourcePortId": "source_port_adv_power_U_ADV_1V8_1"
+      },
+      {
+        "component": "C_ADV_1V8_OUT",
+        "sourcePortId": "source_port_adv_power_C_ADV_1V8_OUT_1"
+      },
+      {
+        "component": "R_ADV_FB_UP",
+        "sourcePortId": "source_port_adv_power_R_ADV_FB_UP_1"
+      }
+    ],
+    "ADV_1V8_FB": [
+      {
+        "component": "U_ADV_1V8",
+        "sourcePortId": "source_port_adv_power_U_ADV_1V8_2"
+      },
+      {
+        "component": "R_ADV_FB_UP",
+        "sourcePortId": "source_port_adv_power_R_ADV_FB_UP_2"
+      },
+      {
+        "component": "R_ADV_FB_DN",
+        "sourcePortId": "source_port_adv_power_R_ADV_FB_DN_1"
+      }
+    ]
+  },
+  "copperFindings": [
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_PG_A_8",
+      "newNet": "VIDEO_PG_REF_A",
+      "nativeId": "pcb_smtpad_908",
+      "nativeNet": "GND",
+      "recordSha256": "f28ab63a0bc60c13ca8145a8241b836c1be08151263806db599571d36881d35a",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_PG_A_9",
+      "newNet": "VIDEO_PG_CFG_RAW",
+      "nativeId": "pcb_smtpad_908",
+      "nativeNet": "GND",
+      "recordSha256": "f28ab63a0bc60c13ca8145a8241b836c1be08151263806db599571d36881d35a",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_PG_A_14",
+      "newNet": "CM4_3V3",
+      "nativeId": "m_via_407",
+      "nativeNet": "GND",
+      "recordSha256": "1de52100e0a2f45a931a557cb6be019ac5ecf38e8f916f8d3b818e20c765b1d4",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_PG_B_3",
+      "newNet": "VIN_5V",
+      "nativeId": "m_via_696",
+      "nativeNet": "GND",
+      "recordSha256": "0404f94265296546165edf09991050620f37c1eab4eeac15a40e8c64c7c4d2a0",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_PG_B_7",
+      "newNet": "VIDEO_PG_REF_B",
+      "nativeId": "m_via_403",
+      "nativeNet": "GLOBAL_EN",
+      "recordSha256": "70b557be5a1bfee82af9ca6b045cf2effcd1f15e56791aafb08439184253b35f",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_PG_B_16",
+      "newNet": "GND",
+      "nativeId": "m_via_694",
+      "nativeNet": "VDDS_RTC",
+      "recordSha256": "7dfcd664b93c11456d67bdb7bc32487bd3fcd4280dc5022a71d9d8a9faee3670",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_PG_SWITCH_6",
+      "newNet": "NC:source_port_pgapp_U_VIDEO_PG_SWITCH_7",
+      "nativeId": "m_via_691",
+      "nativeNet": "GND",
+      "recordSha256": "0de77767bb24574b2e70c6bda136d500d19b0553e6b3b65d3650a812741c4c9a",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_PG_SWITCH_9",
+      "newNet": "GND",
+      "nativeId": "m_via_692",
+      "nativeNet": "VDDS_RTC",
+      "recordSha256": "fd4b049416d88e069d56e0f01167b7c3c4a88859836e0f473ee8ab800d67289c",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_SW_0",
+      "newNet": "NC:source_port_pgapp_U_VIDEO_SW_1",
+      "nativeId": "source_net_41_0",
+      "nativeNet": "SDA0",
+      "recordSha256": "34b50c5087bbc1b4d54ef0e947f3e05a65c734aaab6cea4b972b8b3aedc358f1",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_SW_0",
+      "newNet": "NC:source_port_pgapp_U_VIDEO_SW_1",
+      "nativeId": "source_trace_730_0",
+      "nativeNet": "GPIO16",
+      "recordSha256": "e2a933fe18150bd4246be3a796aa8667c1570997d106021bf4e6865fecc1dcc2",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_SW_0",
+      "newNet": "NC:source_port_pgapp_U_VIDEO_SW_1",
+      "nativeId": "source_trace_788_0",
+      "nativeNet": "SD_DAT2",
+      "recordSha256": "55ad9718d4775439fe64501034d632f15dde60b0b37346bcbf20405cbd23a949",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_SW_1",
+      "newNet": "SW_ADV_VIDEO_OE_N",
+      "nativeId": "source_net_41_0",
+      "nativeNet": "SDA0",
+      "recordSha256": "34b50c5087bbc1b4d54ef0e947f3e05a65c734aaab6cea4b972b8b3aedc358f1",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_SW_1",
+      "newNet": "SW_ADV_VIDEO_OE_N",
+      "nativeId": "source_trace_730_0",
+      "nativeNet": "GPIO16",
+      "recordSha256": "e2a933fe18150bd4246be3a796aa8667c1570997d106021bf4e6865fecc1dcc2",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_SW_1",
+      "newNet": "SW_ADV_VIDEO_OE_N",
+      "nativeId": "source_trace_750_0",
+      "nativeNet": "GPIO6",
+      "recordSha256": "cc037f8881c74f70576b86f24d17611962fb5edbbcb91f7365dc7fbc555df6aa",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_SW_1",
+      "newNet": "SW_ADV_VIDEO_OE_N",
+      "nativeId": "source_trace_750_0",
+      "nativeNet": "GPIO6",
+      "recordSha256": "cc037f8881c74f70576b86f24d17611962fb5edbbcb91f7365dc7fbc555df6aa",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_SW_2",
+      "newNet": "GND",
+      "nativeId": "source_net_41_0",
+      "nativeNet": "SDA0",
+      "recordSha256": "34b50c5087bbc1b4d54ef0e947f3e05a65c734aaab6cea4b972b8b3aedc358f1",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_SW_2",
+      "newNet": "GND",
+      "nativeId": "source_trace_750_0",
+      "nativeNet": "GPIO6",
+      "recordSha256": "cc037f8881c74f70576b86f24d17611962fb5edbbcb91f7365dc7fbc555df6aa",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_SW_2",
+      "newNet": "GND",
+      "nativeId": "source_trace_725_0",
+      "nativeNet": "GPIO11",
+      "recordSha256": "153771e44b42af3cdc9b1248121b650f72aa726782f026efb7777b03380e983d",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_SW_3",
+      "newNet": "VIDEO_OD_N",
+      "nativeId": "source_trace_788_0",
+      "nativeNet": "SD_DAT2",
+      "recordSha256": "55ad9718d4775439fe64501034d632f15dde60b0b37346bcbf20405cbd23a949",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_SW_3",
+      "newNet": "VIDEO_OD_N",
+      "nativeId": "source_trace_784_0",
+      "nativeNet": "SD_CLK",
+      "recordSha256": "fe46b5bf1aabb78f091029e727aadb5c8c8f36b727d1d4f4933495cab920613e",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_SW_3",
+      "newNet": "VIDEO_OD_N",
+      "nativeId": "source_trace_743_0",
+      "nativeNet": "GPIO26",
+      "recordSha256": "bf022a0a02e8598121dfd5f60a52b628b2a6a97f22772ea02b1e926184fb559d",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_SW_3",
+      "newNet": "VIDEO_OD_N",
+      "nativeId": "source_net_42_0",
+      "nativeNet": "SD_PWR_ON",
+      "recordSha256": "21a21aae3fbd24d4ff43817e3af49a6c7f012dd7e73acc6cb9e2dc630d12503e",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_SW_4",
+      "newNet": "GPIO_IO",
+      "nativeId": "source_net_31_0",
+      "nativeNet": "CAMERA_GPIO",
+      "recordSha256": "674fb402b71abf31f85c7759562e45f25f739f1e7697f60425b26e9f29103d90",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_SW_4",
+      "newNet": "GPIO_IO",
+      "nativeId": "source_net_42_0",
+      "nativeNet": "SD_PWR_ON",
+      "recordSha256": "21a21aae3fbd24d4ff43817e3af49a6c7f012dd7e73acc6cb9e2dc630d12503e",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_SW_4",
+      "newNet": "GPIO_IO",
+      "nativeId": "source_net_31_0",
+      "nativeNet": "CAMERA_GPIO",
+      "recordSha256": "674fb402b71abf31f85c7759562e45f25f739f1e7697f60425b26e9f29103d90",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_R_VIDEO_PG_UP_1",
+      "newNet": "VIDEO_RAILS_OK",
+      "nativeId": "source_net_57_85",
+      "nativeNet": "CM4_3V3",
+      "recordSha256": "6c77063c76a09c868ca872263a8ccc4fde8547094783170b21f48b3ffd87522c",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_R_VIDEO_CFG_VIN_DN_0",
+      "newNet": "VIDEO_PG_CFG_VIN",
+      "nativeId": "source_net_57_87",
+      "nativeNet": "CM4_3V3",
+      "recordSha256": "125ddc63cbeeefd7d28341b9d1fbe5aab45f49365149bdc859aa882cc379b854",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_R_VIDEO_CFG_VIN_DN_0",
+      "newNet": "VIDEO_PG_CFG_VIN",
+      "nativeId": "source_net_57_88",
+      "nativeNet": "CM4_3V3",
+      "recordSha256": "54683b35cfb3d3898fcadc64079940069783a2ec2344f6634aa9f1097263a97e",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_R_VIDEO_CFG_VIN_DN_1",
+      "newNet": "GND",
+      "nativeId": "source_net_57_89",
+      "nativeNet": "CM4_3V3",
+      "recordSha256": "effced795dde63148e79692fac2502c8171341c034471abefb241a6094ced99d",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_R_VIDEO_CFG_VIN_DN_1",
+      "newNet": "GND",
+      "nativeId": "source_net_57_88",
+      "nativeNet": "CM4_3V3",
+      "recordSha256": "54683b35cfb3d3898fcadc64079940069783a2ec2344f6634aa9f1097263a97e",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_R_VIDEO_SENSE_D_UP_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "source_net_37_3",
+      "nativeNet": "PI_LED_NPWR",
+      "recordSha256": "99d8333d21b5bd31768ac297d0946c73818d7f1e7ca7334edcd04fd721d69635",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_R_VIDEO_SENSE_D_UP_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "source_trace_789_0",
+      "nativeNet": "SD_DAT3",
+      "recordSha256": "6db1b9daa01abda30df8e307ecf0ec17e7922a47048bfe8afb12e5e6f92999ad",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_R_VIDEO_SENSE_D_UP_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "source_net_37_3",
+      "nativeNet": "PI_LED_NPWR",
+      "recordSha256": "99d8333d21b5bd31768ac297d0946c73818d7f1e7ca7334edcd04fd721d69635",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_R_VIDEO_SENSE_D_UP_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "source_trace_789_0",
+      "nativeNet": "SD_DAT3",
+      "recordSha256": "6db1b9daa01abda30df8e307ecf0ec17e7922a47048bfe8afb12e5e6f92999ad",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_R_VIDEO_SENSE_D_DN_0",
+      "newNet": "VIDEO_SENSE_D",
+      "nativeId": "source_net_3_71",
+      "nativeNet": "VDD_1V8",
+      "recordSha256": "b7c36c2fb3e85418d128e017f765cbccb437bde521b4eea45dfe60b0493f6898",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_R_VIDEO_SENSE_D_DN_1",
+      "newNet": "GND",
+      "nativeId": "source_net_3_71",
+      "nativeNet": "VDD_1V8",
+      "recordSha256": "b7c36c2fb3e85418d128e017f765cbccb437bde521b4eea45dfe60b0493f6898",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_R_VIDEO_SENSE_P_UP_1",
+      "newNet": "VIDEO_SENSE_P",
+      "nativeId": "source_net_37_3",
+      "nativeNet": "PI_LED_NPWR",
+      "recordSha256": "99d8333d21b5bd31768ac297d0946c73818d7f1e7ca7334edcd04fd721d69635",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_R_VIDEO_SENSE_P_UP_1",
+      "newNet": "VIDEO_SENSE_P",
+      "nativeId": "source_trace_789_0",
+      "nativeNet": "SD_DAT3",
+      "recordSha256": "6db1b9daa01abda30df8e307ecf0ec17e7922a47048bfe8afb12e5e6f92999ad",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_R_VIDEO_SENSE_P_UP_1",
+      "newNet": "VIDEO_SENSE_P",
+      "nativeId": "source_trace_789_0",
+      "nativeNet": "SD_DAT3",
+      "recordSha256": "6db1b9daa01abda30df8e307ecf0ec17e7922a47048bfe8afb12e5e6f92999ad",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_R_VIDEO_SENSE_P_UP_1",
+      "newNet": "VIDEO_SENSE_P",
+      "nativeId": "source_net_37_3",
+      "nativeNet": "PI_LED_NPWR",
+      "recordSha256": "99d8333d21b5bd31768ac297d0946c73818d7f1e7ca7334edcd04fd721d69635",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_R_VIDEO_SENSE_P_UP_1",
+      "newNet": "VIDEO_SENSE_P",
+      "nativeId": "source_trace_726_0",
+      "nativeNet": "GPIO12",
+      "recordSha256": "6471c329f21bdb1840a5e79bd65c3b815b2a81a43cfd1addb3b216950d011c96",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_R_VIDEO_SENSE_P_UP_1",
+      "newNet": "VIDEO_SENSE_P",
+      "nativeId": "source_trace_789_0",
+      "nativeNet": "SD_DAT3",
+      "recordSha256": "6db1b9daa01abda30df8e307ecf0ec17e7922a47048bfe8afb12e5e6f92999ad",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_R_VIDEO_SENSE_P_UP_1",
+      "newNet": "VIDEO_SENSE_P",
+      "nativeId": "source_net_37_3",
+      "nativeNet": "PI_LED_NPWR",
+      "recordSha256": "99d8333d21b5bd31768ac297d0946c73818d7f1e7ca7334edcd04fd721d69635",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_R_VIDEO_SENSE_P_UP_1",
+      "newNet": "VIDEO_SENSE_P",
+      "nativeId": "source_trace_726_0",
+      "nativeNet": "GPIO12",
+      "recordSha256": "6471c329f21bdb1840a5e79bd65c3b815b2a81a43cfd1addb3b216950d011c96",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_R_VIDEO_SENSE_P_UP_1",
+      "newNet": "VIDEO_SENSE_P",
+      "nativeId": "source_trace_789_0",
+      "nativeNet": "SD_DAT3",
+      "recordSha256": "6db1b9daa01abda30df8e307ecf0ec17e7922a47048bfe8afb12e5e6f92999ad",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_R_VIDEO_SENSE_P_UP_1",
+      "newNet": "VIDEO_SENSE_P",
+      "nativeId": "source_trace_726_0",
+      "nativeNet": "GPIO12",
+      "recordSha256": "6471c329f21bdb1840a5e79bd65c3b815b2a81a43cfd1addb3b216950d011c96",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_R_VIDEO_SENSE_P_UP_1",
+      "newNet": "VIDEO_SENSE_P",
+      "nativeId": "source_net_37_3",
+      "nativeNet": "PI_LED_NPWR",
+      "recordSha256": "99d8333d21b5bd31768ac297d0946c73818d7f1e7ca7334edcd04fd721d69635",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_R_VIDEO_SENSE_P_UP_1",
+      "newNet": "VIDEO_SENSE_P",
+      "nativeId": "source_net_37_3",
+      "nativeNet": "PI_LED_NPWR",
+      "recordSha256": "99d8333d21b5bd31768ac297d0946c73818d7f1e7ca7334edcd04fd721d69635",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_R_VIDEO_SENSE_P_UP_1",
+      "newNet": "VIDEO_SENSE_P",
+      "nativeId": "source_trace_789_0",
+      "nativeNet": "SD_DAT3",
+      "recordSha256": "6db1b9daa01abda30df8e307ecf0ec17e7922a47048bfe8afb12e5e6f92999ad",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_R_VIDEO_SENSE_P_DN_1",
+      "newNet": "GND",
+      "nativeId": "source_net_8_10",
+      "nativeNet": "VDD_3V3",
+      "recordSha256": "2ae59d4ddfc770f231e13fa98e23e7c4aa02f9f502236dfd2e2c6b3ad79d5e4b",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_R_VIDEO_SENSE_P_DN_1",
+      "newNet": "GND",
+      "nativeId": "source_net_8_11",
+      "nativeNet": "VDD_3V3",
+      "recordSha256": "4c6a2fa31cb4424d4bb09e3bcf48ab5a6d0a447bb836717d57c509282580369b",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_C_VIDEO_PG_B_0",
+      "newNet": "VIN_5V",
+      "nativeId": "m_via_696",
+      "nativeNet": "GND",
+      "recordSha256": "0404f94265296546165edf09991050620f37c1eab4eeac15a40e8c64c7c4d2a0",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_0",
+      "newNet": "ADV_LDO_IN",
+      "nativeId": "pcb_trace_adv_power_divider_out",
+      "nativeNet": "ADV_1V8_RAW",
+      "recordSha256": "40ebff7f9df143e06b666ddf91967779771613d20f65cc03cb281270d408ae71",
+      "action": "REMOVE_OR_REPLACE_PROVEN_ALL_PORTS_RETIRED_POWER_NET_METAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_0",
+      "newNet": "ADV_LDO_IN",
+      "nativeId": "source_net_8_4",
+      "nativeNet": "VDD_3V3",
+      "recordSha256": "19570a6d6a34802b136c3938b86644f19739c746d3d2a95ef693a314298b8358",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_0",
+      "newNet": "ADV_LDO_IN",
+      "nativeId": "pcb_trace_adv_power_out_cap",
+      "nativeNet": "ADV_1V8_RAW",
+      "recordSha256": "4fc17742c3519e661c001ea48292ea4c8ee5298571b590cc56a6535fba3eb270",
+      "action": "REMOVE_OR_REPLACE_PROVEN_ALL_PORTS_RETIRED_POWER_NET_METAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_1",
+      "newNet": "ADV_LDO_IN",
+      "nativeId": "source_net_3_67",
+      "nativeNet": "VDD_1V8",
+      "recordSha256": "4989d13b929816091af1991f37e5be37140731fe3489ce73334b646dc22bbda5",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_1",
+      "newNet": "ADV_LDO_IN",
+      "nativeId": "pcb_trace_adv_power_divider_out",
+      "nativeNet": "ADV_1V8_RAW",
+      "recordSha256": "40ebff7f9df143e06b666ddf91967779771613d20f65cc03cb281270d408ae71",
+      "action": "REMOVE_OR_REPLACE_PROVEN_ALL_PORTS_RETIRED_POWER_NET_METAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_1",
+      "newNet": "ADV_LDO_IN",
+      "nativeId": "pcb_trace_adv_power_out_cap",
+      "nativeNet": "ADV_1V8_RAW",
+      "recordSha256": "4fc17742c3519e661c001ea48292ea4c8ee5298571b590cc56a6535fba3eb270",
+      "action": "REMOVE_OR_REPLACE_PROVEN_ALL_PORTS_RETIRED_POWER_NET_METAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_2",
+      "newNet": "ADV_LDO_IN",
+      "nativeId": "pcb_trace_adv_power_fb_tap",
+      "nativeNet": "ADV_1V8_FB",
+      "recordSha256": "4fdab48aad2a65377976e7351bda1e003b9ecaa98d615b321485f90f4c99694f",
+      "action": "REMOVE_OR_REPLACE_PROVEN_ALL_PORTS_RETIRED_POWER_NET_METAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_2",
+      "newNet": "ADV_LDO_IN",
+      "nativeId": "source_net_3_68",
+      "nativeNet": "VDD_1V8",
+      "recordSha256": "022e6f4e2643cee331fcf08eff307699a0e61f15d078aad154578612c5ef907f",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_2",
+      "newNet": "ADV_LDO_IN",
+      "nativeId": "source_net_3_67",
+      "nativeNet": "VDD_1V8",
+      "recordSha256": "4989d13b929816091af1991f37e5be37140731fe3489ce73334b646dc22bbda5",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_3",
+      "newNet": "NC:source_port_qstar_U_ADV_1V8_4",
+      "nativeId": "pcb_trace_adv_power_ground_U_ADV_1V8_3",
+      "nativeNet": "GND",
+      "recordSha256": "326d937299b63829bb4aab0ae9f3ff43c165096d57a95faa46d919dd94aa76db",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_5",
+      "newNet": "ADV_LDO_IN",
+      "nativeId": "pcb_trace_adv_power_input_cap",
+      "nativeNet": "CM4_3V3",
+      "recordSha256": "7608348c156edb0c0b4199c20d9456abdb42f7b3b874c24341d4b7b4512e97ba",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_6",
+      "newNet": "ADV_SET",
+      "nativeId": "pcb_trace_adv_power_input_cap",
+      "nativeNet": "CM4_3V3",
+      "recordSha256": "7608348c156edb0c0b4199c20d9456abdb42f7b3b874c24341d4b7b4512e97ba",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_6",
+      "newNet": "ADV_SET",
+      "nativeId": "pcb_trace_adv_power_input_enable",
+      "nativeNet": "CM4_3V3",
+      "recordSha256": "e94cf1b83e717d01c5e71ce8de88c4a7a432be47b6e2ccc6af1da8e277088523",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_6",
+      "newNet": "ADV_SET",
+      "nativeId": "m_via_367",
+      "nativeNet": "GND",
+      "recordSha256": "cc4ca2fa6e1ff3730dc428209a8d2b8be1b138da8613e68998c913f70cfdb480",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_6",
+      "newNet": "ADV_SET",
+      "nativeId": "pcb_trace_adv_power_input_enable",
+      "nativeNet": "CM4_3V3",
+      "recordSha256": "e94cf1b83e717d01c5e71ce8de88c4a7a432be47b6e2ccc6af1da8e277088523",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_7",
+      "newNet": "GND",
+      "nativeId": "pcb_trace_adv_power_input_enable",
+      "nativeNet": "CM4_3V3",
+      "recordSha256": "e94cf1b83e717d01c5e71ce8de88c4a7a432be47b6e2ccc6af1da8e277088523",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_7",
+      "newNet": "GND",
+      "nativeId": "source_net_3_64",
+      "nativeNet": "VDD_1V8",
+      "recordSha256": "f80c8362c89d36d7873d3e98f3edbb459bb07f4836c67535358598745e2e35cc",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_7",
+      "newNet": "GND",
+      "nativeId": "source_net_3_62",
+      "nativeNet": "VDD_1V8",
+      "recordSha256": "72606fae327b9fa0c48284d8e3c390301def896bf03237865c445c0f81044e40",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_7",
+      "newNet": "GND",
+      "nativeId": "source_net_3_63",
+      "nativeNet": "VDD_1V8",
+      "recordSha256": "a5670a52e3dab8c7b3eee25d0a189c0da1724d91e48ea92263b6643a8b479687",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_8",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "pcb_trace_adv_power_input_enable",
+      "nativeNet": "CM4_3V3",
+      "recordSha256": "e94cf1b83e717d01c5e71ce8de88c4a7a432be47b6e2ccc6af1da8e277088523",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_8",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "source_net_3_64",
+      "nativeNet": "VDD_1V8",
+      "recordSha256": "f80c8362c89d36d7873d3e98f3edbb459bb07f4836c67535358598745e2e35cc",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_8",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "source_net_3_62",
+      "nativeNet": "VDD_1V8",
+      "recordSha256": "72606fae327b9fa0c48284d8e3c390301def896bf03237865c445c0f81044e40",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_8",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "pcb_trace_adv_power_input_enable",
+      "nativeNet": "CM4_3V3",
+      "recordSha256": "e94cf1b83e717d01c5e71ce8de88c4a7a432be47b6e2ccc6af1da8e277088523",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_9",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "m_via_368",
+      "nativeNet": "GND",
+      "recordSha256": "76fbade775d35e25c7c9c98b536a0f74f5912fed479810735921af4ce6f5fee5",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_10",
+      "newNet": "GND",
+      "nativeId": "pcb_trace_adv_power_input_cap",
+      "nativeNet": "CM4_3V3",
+      "recordSha256": "7608348c156edb0c0b4199c20d9456abdb42f7b3b874c24341d4b7b4512e97ba",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_10",
+      "newNet": "GND",
+      "nativeId": "pcb_trace_adv_power_input_enable",
+      "nativeNet": "CM4_3V3",
+      "recordSha256": "e94cf1b83e717d01c5e71ce8de88c4a7a432be47b6e2ccc6af1da8e277088523",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_10",
+      "newNet": "GND",
+      "nativeId": "source_net_3_67",
+      "nativeNet": "VDD_1V8",
+      "recordSha256": "4989d13b929816091af1991f37e5be37140731fe3489ce73334b646dc22bbda5",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_10",
+      "newNet": "GND",
+      "nativeId": "source_net_3_66",
+      "nativeNet": "VDD_1V8",
+      "recordSha256": "3b0bcd7e40f4de2f849e21f846f7328952d5d10fdf91210ed63ed3d9907b9b7b",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_10",
+      "newNet": "GND",
+      "nativeId": "source_net_3_64",
+      "nativeNet": "VDD_1V8",
+      "recordSha256": "f80c8362c89d36d7873d3e98f3edbb459bb07f4836c67535358598745e2e35cc",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_10",
+      "newNet": "GND",
+      "nativeId": "source_net_3_65",
+      "nativeNet": "VDD_1V8",
+      "recordSha256": "aa0b10b7d4a110040a92103af6ff1f8d6b3e6781bdbd8598fddb224497d692e7",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_10",
+      "newNet": "GND",
+      "nativeId": "pcb_trace_adv_power_input_enable",
+      "nativeNet": "CM4_3V3",
+      "recordSha256": "e94cf1b83e717d01c5e71ce8de88c4a7a432be47b6e2ccc6af1da8e277088523",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_10",
+      "newNet": "GND",
+      "nativeId": "pcb_trace_adv_power_divider_out",
+      "nativeNet": "ADV_1V8_RAW",
+      "recordSha256": "40ebff7f9df143e06b666ddf91967779771613d20f65cc03cb281270d408ae71",
+      "action": "REMOVE_OR_REPLACE_PROVEN_ALL_PORTS_RETIRED_POWER_NET_METAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_10",
+      "newNet": "GND",
+      "nativeId": "source_net_8_6",
+      "nativeNet": "VDD_3V3",
+      "recordSha256": "5996f8f82b92eb0fcaf189fb7d0e934aa063feb734dd47ea25ddfc6548bae88b",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_10",
+      "newNet": "GND",
+      "nativeId": "source_net_8_7",
+      "nativeNet": "VDD_3V3",
+      "recordSha256": "a5298535d57d96a96bdfac4a28f8a979748c5900c89d0db652b6e131d278b2e0",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_10",
+      "newNet": "GND",
+      "nativeId": "source_net_8_4",
+      "nativeNet": "VDD_3V3",
+      "recordSha256": "19570a6d6a34802b136c3938b86644f19739c746d3d2a95ef693a314298b8358",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_10",
+      "newNet": "GND",
+      "nativeId": "source_net_8_5",
+      "nativeNet": "VDD_3V3",
+      "recordSha256": "4e6c5674d4352bd15c4b92a8835d1d60ad9db365b413bd7871b6820400a11445",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_10",
+      "newNet": "GND",
+      "nativeId": "pcb_trace_adv_power_out_cap",
+      "nativeNet": "ADV_1V8_RAW",
+      "recordSha256": "4fc17742c3519e661c001ea48292ea4c8ee5298571b590cc56a6535fba3eb270",
+      "action": "REMOVE_OR_REPLACE_PROVEN_ALL_PORTS_RETIRED_POWER_NET_METAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_1V8_IN_A_0",
+      "newNet": "ADV_LDO_IN",
+      "nativeId": "m_via_390",
+      "nativeNet": "VSYS",
+      "recordSha256": "3bb5491583595f6f7edbd1e5a9c91b942f509685d61c701fc24ccdaaa77569e5",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_1V8_IN_A_0",
+      "newNet": "ADV_LDO_IN",
+      "nativeId": "pcb_trace_adv_power_ground_C_ADV_1V8_IN_2",
+      "nativeNet": "GND",
+      "recordSha256": "bebaf9bcc0d04a1f2e0c634910a2fe381b5b703295d2c4d987b2d5efd8f0c9b7",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_1V8_IN_A_1",
+      "newNet": "GND",
+      "nativeId": "pcb_trace_adv_power_input_cap",
+      "nativeNet": "CM4_3V3",
+      "recordSha256": "7608348c156edb0c0b4199c20d9456abdb42f7b3b874c24341d4b7b4512e97ba",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_1V8_IN_B_0",
+      "newNet": "ADV_LDO_IN",
+      "nativeId": "source_net_2_57",
+      "nativeNet": "GPIO_IO",
+      "recordSha256": "adb6357300f0428fa7e5e8ef0229c6e269dc382423694721c0e33c17a5d38665",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_1V8_IN_B_0",
+      "newNet": "ADV_LDO_IN",
+      "nativeId": "m_via_441",
+      "nativeNet": "GPIO_IO",
+      "recordSha256": "47a5bf52028bd8188bf5e2460d20250be1bb131f7e49e2b3ae8f3f04ad814e3e",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_R_ADV_SET_A_0",
+      "newNet": "ADV_SET",
+      "nativeId": "source_net_3_59",
+      "nativeNet": "VDD_1V8",
+      "recordSha256": "0a4c9d811e6962757a2cc802676cc9e9759ab4f0fedcf7f45718ea6340491097",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_R_ADV_SET_A_0",
+      "newNet": "ADV_SET",
+      "nativeId": "m_via_364",
+      "nativeNet": "GND",
+      "recordSha256": "a40907c52f4810d1d65af1f8d2956d205763cb32605b51e142e35c6fd561907f",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_R_ADV_SET_A_0",
+      "newNet": "ADV_SET",
+      "nativeId": "source_net_3_60",
+      "nativeNet": "VDD_1V8",
+      "recordSha256": "52ca14ced6e9a923195439cbecec064d2275232fedceeba6aa55e17a01b278e4",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_R_ADV_SET_A_0",
+      "newNet": "ADV_SET",
+      "nativeId": "source_net_3_61",
+      "nativeNet": "VDD_1V8",
+      "recordSha256": "68b174ab3e76e3730b2762c8bba48c3d28bc28ed3def438ad1d7956ff692cf65",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_R_ADV_SET_A_1",
+      "newNet": "GND",
+      "nativeId": "source_net_3_57",
+      "nativeNet": "VDD_1V8",
+      "recordSha256": "0ac59a8dd60a168b8e2009832036a615d34c8001b2d93cba1ab09388f228acdb",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_R_ADV_SET_A_1",
+      "newNet": "GND",
+      "nativeId": "source_net_3_58",
+      "nativeNet": "VDD_1V8",
+      "recordSha256": "d64aab9980089768b67e57c7d3c6c32394394313fef1e23511c9b397a170be91",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_R_ADV_SET_A_1",
+      "newNet": "GND",
+      "nativeId": "source_net_3_59",
+      "nativeNet": "VDD_1V8",
+      "recordSha256": "0a4c9d811e6962757a2cc802676cc9e9759ab4f0fedcf7f45718ea6340491097",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_SET_0",
+      "newNet": "ADV_SET",
+      "nativeId": "m_via_379",
+      "nativeNet": "ID_SD",
+      "recordSha256": "f87dfd37b6b4c11533280170fa3dd1239f383e9fbf52b271c63ea9b8fbe91bf3",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_R_ADV_BLEED_1",
+      "newNet": "GND",
+      "nativeId": "m_via_380",
+      "nativeNet": "ID_SC",
+      "recordSha256": "a0bdd8e6ae81e10dc2489aa12b75e79f9144f0b0e2808fe7f4c8db70c1258636",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_R_ADV_BLEED_1",
+      "newNet": "GND",
+      "nativeId": "m_via_379",
+      "nativeNet": "ID_SD",
+      "recordSha256": "f87dfd37b6b4c11533280170fa3dd1239f383e9fbf52b271c63ea9b8fbe91bf3",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_1V8_OUT_A_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "m_via_364",
+      "nativeNet": "GND",
+      "recordSha256": "a40907c52f4810d1d65af1f8d2956d205763cb32605b51e142e35c6fd561907f",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_1V8_OUT_A_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "m_via_367",
+      "nativeNet": "GND",
+      "recordSha256": "cc4ca2fa6e1ff3730dc428209a8d2b8be1b138da8613e68998c913f70cfdb480",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_1V8_OUT_A_1",
+      "newNet": "GND",
+      "nativeId": "m_via_759",
+      "nativeNet": "RUN_PG",
+      "recordSha256": "11dab0d4bc982af401438e5068deeb373670b1dc95b6348fe42f8adea8ef98cd",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_1V8_OUT_A_1",
+      "newNet": "GND",
+      "nativeId": "m_via_384",
+      "nativeNet": "VSYS",
+      "recordSha256": "bb68130d2af90f0acd1c023931bbc77fe5a6890f5c426cf4648c28dce2ebbaa6",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_1V8_OUT_B_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "m_via_370",
+      "nativeNet": "GND",
+      "recordSha256": "a4d55eda9bcdcbe6216bc6d9c00b5a5bb45133fd6af18ece98a139492650ffe6",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_1V8_OUT_B_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "m_via_367",
+      "nativeNet": "GND",
+      "recordSha256": "cc4ca2fa6e1ff3730dc428209a8d2b8be1b138da8613e68998c913f70cfdb480",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_1V8_OUT_B_1",
+      "newNet": "GND",
+      "nativeId": "m_via_373",
+      "nativeNet": "VSYS",
+      "recordSha256": "d925f65c0dc341c621cec96e0cec7e6361421e0cdca047e1aac88eaaf9c01212",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_FB_ADV_INPUT_1",
+      "newNet": "ADV_LDO_IN",
+      "nativeId": "m_via_391",
+      "nativeNet": "GND",
+      "recordSha256": "93b20bae13acade8ca06a6ee6aef51fc95f9165101debf80c719ead8bacf839d",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_D1_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "m_via_439",
+      "nativeNet": "VDD_3V3",
+      "recordSha256": "8e78ced4951a3ba8f3adcf557cb8a8a3bfd6c7950ae08e8bbc354cff8026b1b9",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_D1_1",
+      "newNet": "GND",
+      "nativeId": "m_via_685",
+      "nativeNet": "SD_PWR_ON_OUT",
+      "recordSha256": "c72e7e071d0ba3c6a19c30a7c793e24edb398337a989d7608a8eef9b1c5500f6",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_D3_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "source_net_2_57",
+      "nativeNet": "GPIO_IO",
+      "recordSha256": "adb6357300f0428fa7e5e8ef0229c6e269dc382423694721c0e33c17a5d38665",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_D3_1",
+      "newNet": "GND",
+      "nativeId": "source_net_2_57",
+      "nativeNet": "GPIO_IO",
+      "recordSha256": "adb6357300f0428fa7e5e8ef0229c6e269dc382423694721c0e33c17a5d38665",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_D4_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "m_via_670",
+      "nativeNet": "SDA0_OUT",
+      "recordSha256": "0f4097a3a71868b42f36f38473a8144b3158f53b1f9841c3016e82895e1f6758",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A0_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "m_via_536",
+      "nativeNet": "GND",
+      "recordSha256": "5c83c2025613e489522ff11608578e860b681a69971c81c93247af48c83e4db6",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A0_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "m_via_537",
+      "nativeNet": "GND",
+      "recordSha256": "52a7c3c0dfd18ffa4b9e1a8aa98efa4f8edd49288c4a5f0b8f9828d33d157d21",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A0_1",
+      "newNet": "GND",
+      "nativeId": "m_via_534",
+      "nativeNet": "VDD_1V8",
+      "recordSha256": "cbb2c105405786d6bcc7548ab944744d2fc029c0fce682d58e4b35563ae092fa",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A0_1",
+      "newNet": "GND",
+      "nativeId": "m_via_535",
+      "nativeNet": "VDD_1V8",
+      "recordSha256": "1f77a56c8ad5f4382830c7ec5e2f6b1c17b409ec2bd2536889dd89012b96c60c",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A1_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "m_via_673",
+      "nativeNet": "GPIO_IO",
+      "recordSha256": "2705fc7eca407a82dc7b9a213b0c8c04679a0d3343ad6b93c2f7e01987d4b4a9",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A1_1",
+      "newNet": "GND",
+      "nativeId": "m_via_653",
+      "nativeNet": "GPIO_IO",
+      "recordSha256": "136c546800362ec66714c3f015c15c4bc110cc20bb998561eed216c06054c687",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A2_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "pcb_trace_adv_local_C_I2C_A_2",
+      "nativeNet": "GND",
+      "recordSha256": "ab090252c9e4822d7e215c2499febf3f4723f3f4328de428dbced6b71613a312",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A2_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "m_via_746",
+      "nativeNet": "GND",
+      "recordSha256": "d4c1c2c7f8fff5a54b445d9c92bc64a330bc490f95b61cfab4a024545c9915c7",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A2_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "source_net_57_13",
+      "nativeNet": "CM4_3V3",
+      "recordSha256": "b9a0139e38c9fbb0f847e3e7904cc1a61dfad3cfaff3d6d751e31a8dce7ca0a8",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A2_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "pcb_trace_adv_local_C_I2C_A_2",
+      "nativeNet": "GND",
+      "recordSha256": "ab090252c9e4822d7e215c2499febf3f4723f3f4328de428dbced6b71613a312",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A2_1",
+      "newNet": "GND",
+      "nativeId": "m_via_745",
+      "nativeNet": "CM4_DUMP_GATE",
+      "recordSha256": "338befcb596e43539838fdfccf6cae891ff424d2a97997a0e4b9eee5b2a848c8",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A2_1",
+      "newNet": "GND",
+      "nativeId": "pcb_trace_adv_carrier_i2c_8",
+      "nativeNet": "CARRIER_3V3_LIMITED",
+      "recordSha256": "bab8e5d25d876f665479b42fddab8d01c4b074a90bcb8115675c7009d6eca138",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A2_1",
+      "newNet": "GND",
+      "nativeId": "pcb_trace_adv_carrier_i2c_7",
+      "nativeNet": "SCL0_OUT",
+      "recordSha256": "8460b1a97542ff2b024e4cae26eee35826469e93dd32b07a035135bca46b3a3a",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A3_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "pcb_trace_adv_carrier_i2c_3",
+      "nativeNet": "SDA0",
+      "recordSha256": "952d5ff6906d91fceb5765b694415d7977c9a9efb880fb84e99fc18e38aba214",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A3_1",
+      "newNet": "GND",
+      "nativeId": "pcb_smtpad_1059",
+      "nativeNet": "GPIO_IO",
+      "recordSha256": "2b93c70e2c3dc1a571fa055c644433578d160e6f16c8fb52329ba0c3fda21d56",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A3_1",
+      "newNet": "GND",
+      "nativeId": "pcb_trace_adv_local_C_I2C_A_1",
+      "nativeNet": "GPIO_IO",
+      "recordSha256": "69271250ab9860f8b1dc1574b461f221f38eafb2a135edebdf684dc72a6d299a",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A3_1",
+      "newNet": "GND",
+      "nativeId": "pcb_trace_adv_carrier_i2c_1",
+      "nativeNet": "GPIO_IO",
+      "recordSha256": "50471535842ced6b2445b7b5364b25591c851ea864ec97780f8a0578a5972b8a",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A4_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "pcb_trace_adv_carrier_i2c_1",
+      "nativeNet": "GPIO_IO",
+      "recordSha256": "50471535842ced6b2445b7b5364b25591c851ea864ec97780f8a0578a5972b8a",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A4_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "pcb_trace_adv_carrier_i2c_1",
+      "nativeNet": "GPIO_IO",
+      "recordSha256": "50471535842ced6b2445b7b5364b25591c851ea864ec97780f8a0578a5972b8a",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A4_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "pcb_smtpad_1059",
+      "nativeNet": "GPIO_IO",
+      "recordSha256": "2b93c70e2c3dc1a571fa055c644433578d160e6f16c8fb52329ba0c3fda21d56",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A4_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "pcb_trace_adv_carrier_i2c_1",
+      "nativeNet": "GPIO_IO",
+      "recordSha256": "50471535842ced6b2445b7b5364b25591c851ea864ec97780f8a0578a5972b8a",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A4_1",
+      "newNet": "GND",
+      "nativeId": "pcb_smtpad_1059",
+      "nativeNet": "GPIO_IO",
+      "recordSha256": "2b93c70e2c3dc1a571fa055c644433578d160e6f16c8fb52329ba0c3fda21d56",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A4_1",
+      "newNet": "GND",
+      "nativeId": "source_net_57_13",
+      "nativeNet": "CM4_3V3",
+      "recordSha256": "b9a0139e38c9fbb0f847e3e7904cc1a61dfad3cfaff3d6d751e31a8dce7ca0a8",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_P0_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "m_via_389",
+      "nativeNet": "GND",
+      "recordSha256": "8e094314eb70fe2778bdacd1b3c15c7ed80527dbe33108cfd2813dc74260a569",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_P1_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "m_via_751",
+      "nativeNet": "PI_NLED_ACTIVITY_OUT",
+      "recordSha256": "418189bd7c55a8ca1d9735c900bbd174d648a42b10dcd1f4eed4118d3e787e56",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_P2_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "m_via_419",
+      "nativeNet": "VDDS_RTC",
+      "recordSha256": "dd0f5b16233e0b9e25633b582a42a44772f02c31ea5151f3ae9fb95a27d54a57",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_P2_1",
+      "newNet": "GND",
+      "nativeId": "m_via_418",
+      "nativeNet": "RUN_PG",
+      "recordSha256": "75cd76e38554c279720c2ded672428fa4b9c8a6992e4441feae54fe32b2ad213",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_P3_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "pcb_trace_adv_carrier_i2c_8",
+      "nativeNet": "CARRIER_3V3_LIMITED",
+      "recordSha256": "bab8e5d25d876f665479b42fddab8d01c4b074a90bcb8115675c7009d6eca138",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_P3_1",
+      "newNet": "GND",
+      "nativeId": "pcb_trace_adv_carrier_i2c_8",
+      "nativeNet": "CARRIER_3V3_LIMITED",
+      "recordSha256": "bab8e5d25d876f665479b42fddab8d01c4b074a90bcb8115675c7009d6eca138",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_B0_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "m_via_810",
+      "nativeNet": "GND",
+      "recordSha256": "ef23b57ee872dfa0a546c5c94d3997194eab29c47360f52b936a32ac66b7f1a7",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_B1_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "m_via_923",
+      "nativeNet": "GND",
+      "recordSha256": "55f76056198cd441488124cdc74ffdbe8fd39d464b9c07eb3f808bf55319b2ce",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_B4_0",
+      "newNet": "ADV_1V8_STAR",
+      "nativeId": "m_via_817",
+      "nativeNet": "GND",
+      "recordSha256": "8f47e020f1d0427191b7ff171303f2625b2692b2e407997d818d1449320e57aa",
+      "action": "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL"
+    }
+  ],
+  "drillFindings": [
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_PG_A_0",
+      "nativeViaId": "m_via_408",
+      "nativeNet": "VIN_5V",
+      "xyMm": [
+        20.967200000000002,
+        10.399999999999999
+      ],
+      "recordSha256": "4c8653ad339d1f196da2b0b72d3d223f26b9ff479ab1b03ad286718acbebea4e",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_PG_A_1",
+      "nativeViaId": "m_via_408",
+      "nativeNet": "VIN_5V",
+      "xyMm": [
+        20.967200000000002,
+        10.399999999999999
+      ],
+      "recordSha256": "4c8653ad339d1f196da2b0b72d3d223f26b9ff479ab1b03ad286718acbebea4e",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_PG_A_13",
+      "nativeViaId": "m_via_407",
+      "nativeNet": "GND",
+      "xyMm": [
+        19.300000000000004,
+        11.220099999999999
+      ],
+      "recordSha256": "1de52100e0a2f45a931a557cb6be019ac5ecf38e8f916f8d3b818e20c765b1d4",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_PG_A_14",
+      "nativeViaId": "m_via_407",
+      "nativeNet": "GND",
+      "xyMm": [
+        19.300000000000004,
+        11.220099999999999
+      ],
+      "recordSha256": "1de52100e0a2f45a931a557cb6be019ac5ecf38e8f916f8d3b818e20c765b1d4",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_PG_B_3",
+      "nativeViaId": "m_via_696",
+      "nativeNet": "GND",
+      "xyMm": [
+        24.500000000000004,
+        9.920116
+      ],
+      "recordSha256": "0404f94265296546165edf09991050620f37c1eab4eeac15a40e8c64c7c4d2a0",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_PG_B_4",
+      "nativeViaId": "m_via_406",
+      "nativeNet": "GND",
+      "xyMm": [
+        23.400000000000002,
+        9.2
+      ],
+      "recordSha256": "afeebabdd00fdf29c07a6147ee6bd9c01c1d25b8c58a345feece4fc2b77c87ed",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_PG_B_5",
+      "nativeViaId": "m_via_406",
+      "nativeNet": "GND",
+      "xyMm": [
+        23.400000000000002,
+        9.2
+      ],
+      "recordSha256": "afeebabdd00fdf29c07a6147ee6bd9c01c1d25b8c58a345feece4fc2b77c87ed",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_PG_B_7",
+      "nativeViaId": "m_via_403",
+      "nativeNet": "GLOBAL_EN",
+      "xyMm": [
+        22.150000000000002,
+        9.350000000000001
+      ],
+      "recordSha256": "70b557be5a1bfee82af9ca6b045cf2effcd1f15e56791aafb08439184253b35f",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_PG_B_16",
+      "nativeViaId": "m_via_694",
+      "nativeNet": "VDDS_RTC",
+      "xyMm": [
+        22.85,
+        11.05
+      ],
+      "recordSha256": "7dfcd664b93c11456d67bdb7bc32487bd3fcd4280dc5022a71d9d8a9faee3670",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_PG_SWITCH_6",
+      "nativeViaId": "m_via_691",
+      "nativeNet": "GND",
+      "xyMm": [
+        25.550000000000004,
+        12
+      ],
+      "recordSha256": "0de77767bb24574b2e70c6bda136d500d19b0553e6b3b65d3650a812741c4c9a",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_PG_SWITCH_7",
+      "nativeViaId": "m_via_691",
+      "nativeNet": "GND",
+      "xyMm": [
+        25.550000000000004,
+        12
+      ],
+      "recordSha256": "0de77767bb24574b2e70c6bda136d500d19b0553e6b3b65d3650a812741c4c9a",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_PG_SWITCH_8",
+      "nativeViaId": "m_via_692",
+      "nativeNet": "VDDS_RTC",
+      "xyMm": [
+        25.550000000000004,
+        12.95
+      ],
+      "recordSha256": "fd4b049416d88e069d56e0f01167b7c3c4a88859836e0f473ee8ab800d67289c",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_U_VIDEO_PG_SWITCH_9",
+      "nativeViaId": "m_via_692",
+      "nativeNet": "VDDS_RTC",
+      "xyMm": [
+        25.550000000000004,
+        12.95
+      ],
+      "recordSha256": "fd4b049416d88e069d56e0f01167b7c3c4a88859836e0f473ee8ab800d67289c",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_C_VIDEO_PG_A_1",
+      "nativeViaId": "m_via_402",
+      "nativeNet": "GND",
+      "xyMm": [
+        22.150000000000002,
+        8.399999999999999
+      ],
+      "recordSha256": "4130a677da8a799db5d113c5c62ca5fd9fac4ed31359ca3258e2df5b9f41b143",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_pgapp_C_VIDEO_PG_B_0",
+      "nativeViaId": "m_via_696",
+      "nativeNet": "GND",
+      "xyMm": [
+        24.500000000000004,
+        9.920116
+      ],
+      "recordSha256": "0404f94265296546165edf09991050620f37c1eab4eeac15a40e8c64c7c4d2a0",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_6",
+      "nativeViaId": "m_via_367",
+      "nativeNet": "GND",
+      "xyMm": [
+        21.6,
+        -0.1999999999999993
+      ],
+      "recordSha256": "cc4ca2fa6e1ff3730dc428209a8d2b8be1b138da8613e68998c913f70cfdb480",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_7",
+      "nativeViaId": "m_via_367",
+      "nativeNet": "GND",
+      "xyMm": [
+        21.6,
+        -0.1999999999999993
+      ],
+      "recordSha256": "cc4ca2fa6e1ff3730dc428209a8d2b8be1b138da8613e68998c913f70cfdb480",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_9",
+      "nativeViaId": "m_via_368",
+      "nativeNet": "GND",
+      "xyMm": [
+        21.6,
+        1
+      ],
+      "recordSha256": "76fbade775d35e25c7c9c98b536a0f74f5912fed479810735921af4ce6f5fee5",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_10",
+      "nativeViaId": "m_via_370",
+      "nativeNet": "GND",
+      "xyMm": [
+        22.700000000000003,
+        -0.1999999999999993
+      ],
+      "recordSha256": "a4d55eda9bcdcbe6216bc6d9c00b5a5bb45133fd6af18ece98a139492650ffe6",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_U_ADV_1V8_10",
+      "nativeViaId": "m_via_371",
+      "nativeNet": "GND",
+      "xyMm": [
+        22.700000000000003,
+        1
+      ],
+      "recordSha256": "8dd2da3229d8c1a713019cf06f88ab5dbe6bd021f6549320cdce90b274a76223",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_1V8_IN_A_0",
+      "nativeViaId": "m_via_390",
+      "nativeNet": "VSYS",
+      "xyMm": [
+        23.900000000000002,
+        -2.9000000000000004
+      ],
+      "recordSha256": "3bb5491583595f6f7edbd1e5a9c91b942f509685d61c701fc24ccdaaa77569e5",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_1V8_IN_B_0",
+      "nativeViaId": "m_via_441",
+      "nativeNet": "GPIO_IO",
+      "xyMm": [
+        26.1,
+        -3.4328000000000003
+      ],
+      "recordSha256": "47a5bf52028bd8188bf5e2460d20250be1bb131f7e49e2b3ae8f3f04ad814e3e",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_R_ADV_SET_A_0",
+      "nativeViaId": "m_via_364",
+      "nativeNet": "GND",
+      "xyMm": [
+        20.500000000000004,
+        -0.1999999999999993
+      ],
+      "recordSha256": "a40907c52f4810d1d65af1f8d2956d205763cb32605b51e142e35c6fd561907f",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_SET_0",
+      "nativeViaId": "m_via_379",
+      "nativeNet": "ID_SD",
+      "xyMm": [
+        20.200000000000003,
+        -2.557499999999999
+      ],
+      "recordSha256": "f87dfd37b6b4c11533280170fa3dd1239f383e9fbf52b271c63ea9b8fbe91bf3",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_R_ADV_BLEED_1",
+      "nativeViaId": "m_via_379",
+      "nativeNet": "ID_SD",
+      "xyMm": [
+        20.200000000000003,
+        -2.557499999999999
+      ],
+      "recordSha256": "f87dfd37b6b4c11533280170fa3dd1239f383e9fbf52b271c63ea9b8fbe91bf3",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_R_ADV_BLEED_1",
+      "nativeViaId": "m_via_380",
+      "nativeNet": "ID_SC",
+      "xyMm": [
+        20.6,
+        -2.557499999999999
+      ],
+      "recordSha256": "a0bdd8e6ae81e10dc2489aa12b75e79f9144f0b0e2808fe7f4c8db70c1258636",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_1V8_OUT_A_0",
+      "nativeViaId": "m_via_364",
+      "nativeNet": "GND",
+      "xyMm": [
+        20.500000000000004,
+        -0.1999999999999993
+      ],
+      "recordSha256": "a40907c52f4810d1d65af1f8d2956d205763cb32605b51e142e35c6fd561907f",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_1V8_OUT_A_0",
+      "nativeViaId": "m_via_367",
+      "nativeNet": "GND",
+      "xyMm": [
+        21.6,
+        -0.1999999999999993
+      ],
+      "recordSha256": "cc4ca2fa6e1ff3730dc428209a8d2b8be1b138da8613e68998c913f70cfdb480",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_1V8_OUT_A_1",
+      "nativeViaId": "m_via_759",
+      "nativeNet": "RUN_PG",
+      "xyMm": [
+        17.6,
+        -1.4000000000000004
+      ],
+      "recordSha256": "11dab0d4bc982af401438e5068deeb373670b1dc95b6348fe42f8adea8ef98cd",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_1V8_OUT_A_1",
+      "nativeViaId": "m_via_384",
+      "nativeNet": "VSYS",
+      "xyMm": [
+        17.6,
+        -0.1999999999999993
+      ],
+      "recordSha256": "bb68130d2af90f0acd1c023931bbc77fe5a6890f5c426cf4648c28dce2ebbaa6",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_1V8_OUT_B_0",
+      "nativeViaId": "m_via_370",
+      "nativeNet": "GND",
+      "xyMm": [
+        22.700000000000003,
+        -0.1999999999999993
+      ],
+      "recordSha256": "a4d55eda9bcdcbe6216bc6d9c00b5a5bb45133fd6af18ece98a139492650ffe6",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_1V8_OUT_B_0",
+      "nativeViaId": "m_via_367",
+      "nativeNet": "GND",
+      "xyMm": [
+        21.6,
+        -0.1999999999999993
+      ],
+      "recordSha256": "cc4ca2fa6e1ff3730dc428209a8d2b8be1b138da8613e68998c913f70cfdb480",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_1V8_OUT_B_1",
+      "nativeViaId": "m_via_373",
+      "nativeNet": "VSYS",
+      "xyMm": [
+        25.157500000000002,
+        -0.3999999999999986
+      ],
+      "recordSha256": "d925f65c0dc341c621cec96e0cec7e6361421e0cdca047e1aac88eaaf9c01212",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_FB_ADV_INPUT_1",
+      "nativeViaId": "m_via_391",
+      "nativeNet": "GND",
+      "xyMm": [
+        23.900000000000002,
+        -4.300000000000001
+      ],
+      "recordSha256": "93b20bae13acade8ca06a6ee6aef51fc95f9165101debf80c719ead8bacf839d",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_D1_0",
+      "nativeViaId": "m_via_439",
+      "nativeNet": "VDD_3V3",
+      "xyMm": [
+        16.1,
+        -9.4328
+      ],
+      "recordSha256": "8e78ced4951a3ba8f3adcf557cb8a8a3bfd6c7950ae08e8bbc354cff8026b1b9",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_D1_1",
+      "nativeViaId": "m_via_685",
+      "nativeNet": "SD_PWR_ON_OUT",
+      "xyMm": [
+        15.125,
+        -9.532816
+      ],
+      "recordSha256": "c72e7e071d0ba3c6a19c30a7c793e24edb398337a989d7608a8eef9b1c5500f6",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_D4_0",
+      "nativeViaId": "m_via_670",
+      "nativeNet": "SDA0_OUT",
+      "xyMm": [
+        26.3,
+        -11.635
+      ],
+      "recordSha256": "0f4097a3a71868b42f36f38473a8144b3158f53b1f9841c3016e82895e1f6758",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A0_0",
+      "nativeViaId": "m_via_536",
+      "nativeNet": "GND",
+      "xyMm": [
+        16.5,
+        -11.25
+      ],
+      "recordSha256": "5c83c2025613e489522ff11608578e860b681a69971c81c93247af48c83e4db6",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A0_0",
+      "nativeViaId": "m_via_537",
+      "nativeNet": "GND",
+      "xyMm": [
+        16.5,
+        -10.75
+      ],
+      "recordSha256": "52a7c3c0dfd18ffa4b9e1a8aa98efa4f8edd49288c4a5f0b8f9828d33d157d21",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A0_1",
+      "nativeViaId": "m_via_534",
+      "nativeNet": "VDD_1V8",
+      "xyMm": [
+        15.100000000000001,
+        -11.25
+      ],
+      "recordSha256": "cbb2c105405786d6bcc7548ab944744d2fc029c0fce682d58e4b35563ae092fa",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A0_1",
+      "nativeViaId": "m_via_535",
+      "nativeNet": "VDD_1V8",
+      "xyMm": [
+        15.100000000000001,
+        -10.75
+      ],
+      "recordSha256": "1f77a56c8ad5f4382830c7ec5e2f6b1c17b409ec2bd2536889dd89012b96c60c",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A1_0",
+      "nativeViaId": "m_via_673",
+      "nativeNet": "GPIO_IO",
+      "xyMm": [
+        14.779884000000003,
+        -14
+      ],
+      "recordSha256": "2705fc7eca407a82dc7b9a213b0c8c04679a0d3343ad6b93c2f7e01987d4b4a9",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A1_0",
+      "nativeViaId": "m_via_674",
+      "nativeNet": "GND",
+      "xyMm": [
+        15.620116000000003,
+        -13.9
+      ],
+      "recordSha256": "fee21344264e8f01cf7d2cc50959e57c577ac1d89c29a62dcd2fab5a950fd1c6",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A1_1",
+      "nativeViaId": "m_via_653",
+      "nativeNet": "GPIO_IO",
+      "xyMm": [
+        14.300000000000004,
+        -15.05
+      ],
+      "recordSha256": "136c546800362ec66714c3f015c15c4bc110cc20bb998561eed216c06054c687",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A2_0",
+      "nativeViaId": "m_via_746",
+      "nativeNet": "GND",
+      "xyMm": [
+        18.632816000000002,
+        -13
+      ],
+      "recordSha256": "d4c1c2c7f8fff5a54b445d9c92bc64a330bc490f95b61cfab4a024545c9915c7",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [
+        "source_net_0_4",
+        "source_net_0_5"
+      ],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A2_1",
+      "nativeViaId": "m_via_745",
+      "nativeNet": "CM4_DUMP_GATE",
+      "xyMm": [
+        17.767184,
+        -13
+      ],
+      "recordSha256": "338befcb596e43539838fdfccf6cae891ff424d2a97997a0e4b9eee5b2a848c8",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A3_1",
+      "nativeViaId": "m_via_668",
+      "nativeNet": "GND",
+      "xyMm": [
+        20.900000000000002,
+        -12.905000000000001
+      ],
+      "recordSha256": "a39c0e2770af0148920ef32af22ceac4a0a629b454b6399d33dad176d68fd951",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [
+        "source_net_0_3",
+        "source_net_0_4"
+      ],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_A4_1",
+      "nativeViaId": "m_via_676",
+      "nativeNet": "GND",
+      "xyMm": [
+        19.620116000000003,
+        -13.9
+      ],
+      "recordSha256": "9be806ea76f5577f8bba84b6812fe0bee2d50f151d2086d5b925b77dee8af558",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [
+        "source_net_0_3",
+        "source_net_0_5"
+      ],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_P0_0",
+      "nativeViaId": "m_via_389",
+      "nativeNet": "GND",
+      "xyMm": [
+        15.700000000000003,
+        -7.699999999999999
+      ],
+      "recordSha256": "8e094314eb70fe2778bdacd1b3c15c7ed80527dbe33108cfd2813dc74260a569",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_P1_0",
+      "nativeViaId": "m_via_751",
+      "nativeNet": "PI_NLED_ACTIVITY_OUT",
+      "xyMm": [
+        19.1,
+        -7.699999999999999
+      ],
+      "recordSha256": "418189bd7c55a8ca1d9735c900bbd174d648a42b10dcd1f4eed4118d3e787e56",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_P2_0",
+      "nativeViaId": "m_via_419",
+      "nativeNet": "VDDS_RTC",
+      "xyMm": [
+        19.050000000000004,
+        -8.8001
+      ],
+      "recordSha256": "dd0f5b16233e0b9e25633b582a42a44772f02c31ea5151f3ae9fb95a27d54a57",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_P2_1",
+      "nativeViaId": "m_via_418",
+      "nativeNet": "RUN_PG",
+      "xyMm": [
+        17.150000000000006,
+        -8.8001
+      ],
+      "recordSha256": "75cd76e38554c279720c2ded672428fa4b9c8a6992e4441feae54fe32b2ad213",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_P3_1",
+      "nativeViaId": "m_via_536",
+      "nativeNet": "GND",
+      "xyMm": [
+        16.5,
+        -11.25
+      ],
+      "recordSha256": "5c83c2025613e489522ff11608578e860b681a69971c81c93247af48c83e4db6",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_P3_1",
+      "nativeViaId": "m_via_537",
+      "nativeNet": "GND",
+      "xyMm": [
+        16.5,
+        -10.75
+      ],
+      "recordSha256": "52a7c3c0dfd18ffa4b9e1a8aa98efa4f8edd49288c4a5f0b8f9828d33d157d21",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_P4_1",
+      "nativeViaId": "m_via_417",
+      "nativeNet": "GND",
+      "xyMm": [
+        17.150000000000006,
+        -6.1998999999999995
+      ],
+      "recordSha256": "450d51d11de0eda0db7f8ba0b828141038b9dcc4f0a1e77a99f26577dd6fc84c",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_B0_0",
+      "nativeViaId": "m_via_810",
+      "nativeNet": "GND",
+      "xyMm": [
+        -19.720100000000002,
+        -11.65
+      ],
+      "recordSha256": "ef23b57ee872dfa0a546c5c94d3997194eab29c47360f52b936a32ac66b7f1a7",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_B0_1",
+      "nativeViaId": "m_via_818",
+      "nativeNet": "GND",
+      "xyMm": [
+        -18.400099999999995,
+        -10.8451
+      ],
+      "recordSha256": "72affd5e14a0515a0e00cca0d851fa19ca5bac7685413546abc9853eb0c2a1ca",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [
+        "pcb_trace_adv_return_U_VIDEO_ISO_C4"
+      ],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_B1_0",
+      "nativeViaId": "m_via_923",
+      "nativeNet": "GND",
+      "xyMm": [
+        -17.037499999999994,
+        -10.65
+      ],
+      "recordSha256": "55f76056198cd441488124cdc74ffdbe8fd39d464b9c07eb3f808bf55319b2ce",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [
+        "pcb_trace_adv_return_U_VIDEO_ISO_C3",
+        "source_net_0_67"
+      ],
+      "nativeCopperNotModified": true
+    },
+    {
+      "newPad": "pcb_smtpad_qstar_C_ADV_STAR_B4_0",
+      "nativeViaId": "m_via_817",
+      "nativeNet": "GND",
+      "xyMm": [
+        -19.39999999999999,
+        -13.6
+      ],
+      "recordSha256": "8f47e020f1d0427191b7ff171303f2625b2692b2e407997d818d1449320e57aa",
+      "action": "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD",
+      "attachedTracesRequiringExactEndpointReview": [],
+      "nativeCopperNotModified": true
+    }
+  ],
+  "actionCounts": {
+    "REROUTE_RETAINED_NATIVE_METAL_OR_MOVE_NEW_LAND_NO_LOAD_REMOVAL": 142,
+    "REMOVE_OR_REPLACE_PROVEN_ALL_PORTS_RETIRED_POWER_NET_METAL": 7
+  },
+  "drillActionCounts": {
+    "RELOCATE_RETAINED_VIA_AND_REROUTE_ALL_ATTACHED_TRACES_OR_MOVE_NEW_PAD": 59
+  },
+  "protectedDdrExcludedFromReroute": true,
+  "anyActualCopperChanged": false,
+  "actualConnectivityAndFullPowerRerunRequiredAfterIntegration": true,
+  "manufacturingApproval": false
+}

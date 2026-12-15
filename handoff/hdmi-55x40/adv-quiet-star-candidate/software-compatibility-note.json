@@ -1,0 +1,56 @@
+{
+  "kind": "HASH_BOUND_BUILT_SOURCE_SOFTWARE_COMPATIBILITY_ONLY",
+  "files": {
+    "actualBuiltAdvDriver": {
+      "path": "/workspace/hdmi-adv-bsp-build/output/build/linux-6.12.117/drivers/gpu/drm/bridge/adv7511/adv7511_drv.c",
+      "sha256": "169075140ae1cd9abb2f2501eb841e18f580b6d04d0b6d82f9fb15bafa48f38d",
+      "bytes": 40771
+    },
+    "actualBuiltUbootConfig": {
+      "path": "/workspace/hdmi-adv-bsp-build/output/build/uboot-2025.01/.config",
+      "sha256": "58ef0d4ad2753be6ed0acbdcfbcec22b36906ec4351f0a22ae779a41c87aa105",
+      "bytes": 48551
+    },
+    "candidateDtsSource": {
+      "path": "/workspace/hdmi-adv-bsp/software/am3354-cm4-adv7513-vga/board/dts/ti/omap/am3354-cm4.dts",
+      "sha256": "8aa454a0bd5c0b27c473fec646a73e8d642e4fad17b84c1d66f6a25b7ba5e66a",
+      "bytes": 8574
+    }
+  },
+  "driverKernelVersion": "6.12.117",
+  "driverSupplyNames": [
+    "avdd",
+    "dvdd",
+    "pvdd",
+    "bgvdd",
+    "dvdd-3v"
+  ],
+  "driverGetsAndEnablesSupplies": true,
+  "driverDoesNotCallRegulatorSetVoltage": true,
+  "ubootExplicitlyDisabledOptions": {
+    "CONFIG_VIDEO": true,
+    "CONFIG_SPL_VIDEO": true,
+    "CONFIG_SPL_GPIO_HOG": true
+  },
+  "currentDtsNominalDescriptorsV": {
+    "adv1v8": 1.8,
+    "adv3v3": 3.3
+  },
+  "proposedPhysicalSetpointsV": {
+    "adv1v8RawLt3045": 1.82,
+    "adv3v3SourceCarrierLt3041": 3.32453
+  },
+  "fixedRegulatorMinMaxDescribeProviderConsumerNominalConstraintsNotPhysicalCornerGuarantees": true,
+  "adoptedVariantDtsAndManifestMustBindActualSourceProfile": true,
+  "needlessImageRebuildBeforeSourceAdoptionNotRequired": true,
+  "noDtsOrImageModified": true,
+  "noEarlyUbootDisplayEnableEstablishedFromDisabledConfig": true,
+  "allBootloaderMuxAndResetStateTimingStillRequireFinalReview": true,
+  "notHardwareBooted": true,
+  "physicalPass": false,
+  "manufacturingReady": false,
+  "candidate": "ADV1V8_QUIET_STAR_1V820_NOT_ADOPTED",
+  "newNominalDtsDescriptorRequiredOnAdoptionMicroV": 1820000,
+  "eightHardwarePgChannelsNotImplementedByCurrentDts": true,
+  "sharedSourceProviderDoesNotEliminateDistinctPhysicalEndpointMeasurements": true
+}

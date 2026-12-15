@@ -1,0 +1,84 @@
+{
+  "candidateMpn": "SN74AUP1G07DCKR",
+  "replacesOnlyNewU_VIDEO_SWNotOtherBoardLvcGates": true,
+  "primaryUrl": "https://www.ti.com/lit/ds/symlink/sn74aup1g07.pdf",
+  "primarySha256": "adbf835afb162e13161f454c8fa1f81c553923e0f628119fe2ecd2840be1d4b2",
+  "primaryRevision": "SCES591JJune2014",
+  "reviewedPdfPages": [
+    3,
+    4,
+    5,
+    15,
+    32,
+    33
+  ],
+  "visuallyReviewedPinAndBodyPages": [
+    3,
+    32
+  ],
+  "pinMap": {
+    "1": "NC",
+    "2": "A",
+    "3": "GND",
+    "4": "Y_open_drain",
+    "5": "VCC"
+  },
+  "supplyOperatingV": [
+    0.8,
+    3.6
+  ],
+  "operatingFreeAirTemperatureC": [
+    -40,
+    85
+  ],
+  "not125CGrade": true,
+  "normalVioOperatingV": [
+    0,
+    3.6
+  ],
+  "ioffMaxAAtVccZeroAndVio0to3p6V": 6e-07,
+  "deltaIoffMaxAAtVcc0to0p2VAndVio0to3p6V": 6e-07,
+  "ioffNotGuaranteedForEntire0p2to0p8VSupplyInterval": true,
+  "inputLeakageMaxA": 5e-07,
+  "outputVolMaxVAt3p0VAnd4mA": 0.45,
+  "outputCurrentRecommendedAt3p0VA": 0.004,
+  "supplyIccMaxAAtGroundOrVccInputs": 9e-07,
+  "deltaIccMaxAOnlyAt3p3VAndInputVccMinus0p6V": 5e-05,
+  "notUniversalAnalogInputIccGuarantee": true,
+  "sourceBudgetRetainsPrevious510uAEngineeringAllowance": true,
+  "inputHysteresis250mVOnlyTypicalNotGuaranteedSchmittThreshold": true,
+  "qualifiedLogicHighRecommendationV": 2,
+  "qualifiedLogicLowRecommendationV": 0.9,
+  "logicThresholdRangeVccV": [
+    3.0,
+    3.6
+  ],
+  "inputTransitionRateMaxSecondsPerVolt": 2e-07,
+  "softwarePullupMpn": "TNPW04022K20BEED",
+  "softwarePullupOhm": 2200,
+  "softwarePullupTotalDeviation": 0.00450909090909091,
+  "resetPulldownMaxA": 0.00021,
+  "resetWorstDropV": 0.4651881600000001,
+  "inputResetFinalAtPgMinimumV": 2.6218118400000003,
+  "inputHighMarginV": 0.6218118400000003,
+  "softwareNodeTotalCapacitanceRequiredMaximumF": 4e-11,
+  "maximumCapacitanceAllowedByThisRateModelF": 5.627460179554013e-11,
+  "capacitanceIncludesHostPadGateAndAllRouting": true,
+  "gateInputCiOnlyTypicalPfAt3p6V": 1.7,
+  "noGuaranteedCiMaximumAvailable": true,
+  "capacitanceAndEdgeRateRequireExtractionOrMeasurement": true,
+  "resetReleaseRiseAtVihSecondsPerVolt": 1.4216004635743176e-07,
+  "inputRateScope": "StableGPIO_IO>=3.087V; risingRCthrough2Vwithmaximumresetpulldown. Notclaimingpoweruprampsmeetthisinputfixture.",
+  "worstLowOutputThroughTmuxAnd2mVPcbV": 0.45358879834254145,
+  "outputHighIfHostUnpoweredButTmuxOnV": 3.0787479999999996,
+  "negativeControls": {
+    "oldLvc10nsPerVoltFails40pFResetModel": true
+  },
+  "oldLvcRateSecondsPerVolt": 1.4447056485459582e-07,
+  "startupAndShutdownRequirePgSwitchOffBeforeNonOperatingSupplyInterval": true,
+  "pgOffDuringRailRampsNotYetHardwareVerified": true,
+  "normalShutdownRequiresObservedHwOeHighAndOrderedRails": true,
+  "noUniversalAbruptCollapseTimingOrIoffGuarantee": true,
+  "noNativeAdoption": true,
+  "manufacturingApproval": false
+}

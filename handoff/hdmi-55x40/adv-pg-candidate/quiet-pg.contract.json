@@ -1,0 +1,207 @@
+{
+  "sourceNetlistContractSha256": "55e65dc9fcc45844749480d621db26a1f6034cdd46a02ab7cac19fee191aabe2",
+  "kind": "INITIAL_PG_APPLICATION_PACKING_NOT_NATIVE_ADOPTED",
+  "sha256": "f077161f84cea6c7a5811306544279d8877699c554204113dad921be3551e321",
+  "icLayout": {
+    "U_VIDEO_PG_A": {
+      "center": [
+        19.2,
+        10
+      ],
+      "side": "bottom",
+      "rotation": 0,
+      "canonicalBodyIncludingFlash": [
+        3.1,
+        3.1
+      ],
+      "heightMaxMm": 0.8
+    },
+    "U_VIDEO_PG_B": {
+      "center": [
+        23,
+        11
+      ],
+      "side": "bottom",
+      "rotation": 0,
+      "canonicalBodyIncludingFlash": [
+        3.1,
+        3.1
+      ],
+      "heightMaxMm": 0.8
+    },
+    "U_VIDEO_PG_SWITCH": {
+      "center": [
+        26,
+        13.2
+      ],
+      "side": "bottom",
+      "rotation": 0,
+      "canonicalBodyIncludingFlash": [
+        1.9,
+        2.7
+      ],
+      "heightMaxMm": 0.55
+    },
+    "U_VIDEO_SW": {
+      "center": [
+        8.0,
+        11.0
+      ],
+      "side": "top",
+      "rotation": 0,
+      "canonicalBodyIncludingFlash": [
+        1.9,
+        2.65
+      ],
+      "heightMaxMm": 1.1
+    }
+  },
+  "fixedDecouplers": {
+    "C_VIDEO_PG_A": [
+      22,
+      8.7,
+      "bottom",
+      180
+    ],
+    "C_VIDEO_PG_B": [
+      25.25,
+      10.1,
+      "bottom",
+      180
+    ],
+    "C_VIDEO_PG_SWITCH": [
+      26.15,
+      15.15,
+      "bottom",
+      0
+    ],
+    "C_VIDEO_SW": [
+      9.0,
+      13.0,
+      "top",
+      90
+    ]
+  },
+  "resistorPlacement": {
+    "R_VIDEO_CFG_GPIO_DN": {
+      "x": 19.0,
+      "y": 7.5,
+      "side": "bottom",
+      "rotation": 0
+    },
+    "R_VIDEO_CFG_RAW_DN": {
+      "x": 16.5,
+      "y": 11.5,
+      "side": "bottom",
+      "rotation": 90
+    },
+    "R_VIDEO_CFG_VIN_DN": {
+      "x": 25.5,
+      "y": 14.0,
+      "side": "top",
+      "rotation": 0
+    },
+    "R_VIDEO_SENSE_ADV3_DN": {
+      "x": 26.0,
+      "y": 6.5,
+      "side": "bottom",
+      "rotation": 0
+    },
+    "R_VIDEO_SENSE_ADV3_UP": {
+      "x": 19.5,
+      "y": 5.5,
+      "side": "bottom",
+      "rotation": 0
+    },
+    "R_VIDEO_SENSE_A_DN": {
+      "x": 16.5,
+      "y": 11.5,
+      "side": "top",
+      "rotation": 90
+    },
+    "R_VIDEO_SENSE_A_UP": {
+      "x": 16.0,
+      "y": 8.0,
+      "side": "bottom",
+      "rotation": 0
+    },
+    "R_VIDEO_SENSE_B_DN": {
+      "x": 22.5,
+      "y": 4.0,
+      "side": "bottom",
+      "rotation": 0
+    },
+    "R_VIDEO_SENSE_B_UP": {
+      "x": 14.5,
+      "y": 12.0,
+      "side": "bottom",
+      "rotation": 0
+    },
+    "R_VIDEO_SENSE_D_DN": {
+      "x": 14.5,
+      "y": 8.5,
+      "side": "top",
+      "rotation": 90
+    },
+    "R_VIDEO_SENSE_D_UP": {
+      "x": 14.0,
+      "y": 7.5,
+      "side": "bottom",
+      "rotation": 90
+    },
+    "R_VIDEO_SENSE_P_DN": {
+      "x": 16.5,
+      "y": 1.5,
+      "side": "bottom",
+      "rotation": 90
+    },
+    "R_VIDEO_SENSE_P_UP": {
+      "x": 15.0,
+      "y": 4.0,
+      "side": "bottom",
+      "rotation": 0
+    },
+    "R_VIDEO_CFG_GPIO_UP": {
+      "x": 21.5,
+      "y": 11.5,
+      "side": "top",
+      "rotation": 90
+    },
+    "R_VIDEO_CFG_RAW_UP": {
+      "x": 18.5,
+      "y": 13.0,
+      "side": "bottom",
+      "rotation": 90
+    },
+    "R_VIDEO_CFG_VIN_UP": {
+      "x": 23.5,
+      "y": 10.5,
+      "side": "top",
+      "rotation": 90
+    },
+    "R_VIDEO_PG_PD": {
+      "x": 24.0,
+      "y": 13.5,
+      "side": "bottom",
+      "rotation": 0
+    },
+    "R_VIDEO_PG_UP": {
+      "x": 24.5,
+      "y": 12.0,
+      "side": "top",
+      "rotation": 90
+    },
+    "R_VIDEO_SW_DISABLE": {
+      "x": 13.5,
+      "y": 7.5,
+      "side": "top",
+      "rotation": 90
+    }
+  },
+  "includesAdvLdoFragmentSha256": "6c708b3866fe7da4524582c32de3c8d48010d49449ed1e80eb0de2a1fe8e5d87",
+  "sourcePortEcoMandatory": true,
+  "unrouted": true,
+  "noPaste": true,
+  "physicalPass": false,
+  "manufacturingReady": false
+}

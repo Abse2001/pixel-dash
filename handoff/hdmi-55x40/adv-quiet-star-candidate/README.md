@@ -1,0 +1,69 @@
+# ADV1V8_QUIET_STAR_1V820 — concrete unadopted power alternative
+
+The earlier10µH output filters cannot satisfy the assumed full230mA load-release screen. This named alternative replaces the three1.8V series inductors and their three unqualified10µF bulk sources with a **1.820V LT3045 quiet star**, exact input ferrite bead and local X7R decoupling. It preserves the former variants in Git. It is a deliberate deviation from ADI's output-LC recommendation, requiring receiver-noise/coupling and transient verification. It is not a claim that the v35 board already implements this circuit.
+
+```mermaid
+flowchart LR
+ AUX[Isolated AUX5V] --> RAW[Internal raw3.3 converter]
+ RAW --> FB[MPZ1608S221ATA00 input bead]
+ FB --> LDO[LT3045 1.820V]
+ LDO --> STAR[Short low-impedance star]
+ STAR --> D[ADV DVDD]
+ STAR --> A[ADV AVDD]
+ STAR --> P[ADV PVDD/BGVDD]
+ STAR --> B[West AVC VCCB]
+ RAW --> VA[West AVC VCCA/DIR]
+ AUX --> CAR[LT3041 carrier3.3]
+ CAR --> F3[Retained ADV3.3 filter]
+ CAR --> LIM[TPS2553 carrier-only limiter]
+```
+
+The carrier feature remains AUX300-3V3:200mA external plus16mA internal through the limiter, with individually isolated original5V inputs and isolated carrier1.8 pins. The earlier600mA stress lineage and future AUX_FULL600 harness alternative are preserved separately. This packet does not claim the auxiliary/carrier circuit is already adopted or fully qualified.
+
+## Exact circuit and source changes
+
+`build-fragment.py` produces29 parts/67 land rectangles with exact selected body contracts. LT3045IDD#TRPBF remains BOTTOM(23,0), input bead MPZ1608S221ATA00 is BOTTOM(25,-4.7), RSET is exact TNPU060318K2HWEA00 18.2kΩ and the150Ω trim is removed. CSET is exact CL10B105KA8NNNC1µF/25V X7R; output bleeder remains1.5kΩ before the star. Two22µF1206 local output capacitors remain TOP. Five10µF CL10K106MP8NRWC capacitors serve each of four physical branches: ADV DVDD, AVDD, PLL/BGVDD and west AVCVCCB. West bulk caps are TOP; right bulk caps are BOTTOM. Their exact coordinates are in the fragment contract. Max dimensions/heights are manufacturer-bound; actual underside spacing, solder process and thermal coupling remain unqualified.
+
+The input bead is a real lossy ferrite, **not** a fixed10µH inductor. CircuitJSON uses `simple_chip` plus explicit ferrite function/220Ω@100MHz/.05Ω reference-DCR metadata because no fixed-L model is asserted. Actual parser/assembly/export adoption must preserve those semantics. TDK specifies2.2A through85°C product temperature, derating to zero at125°C; temperature includes selfheat. The proposed local product-temperature ceiling110°C and input-current envelope require actual validation, not an ambient rating.
+
+`build-source-eco.py` requires exact v35 SHA0a5db20fdaf9821f4acc230e22bb55caf72caba06767f4dcafec19f9b2293a1d. It emits54 hash-bound existing source-port changes, explicit old-cohort retirement, and nine exact100nF CL05B104KO5NNNC bypass source assignments. Existing unplaced per-pin bypasses still require their actual placement/return loops≤1.5mm. All retained source ports on the three former1.8 domain nets become ADV_1V8_STAR, along with the new source parts. This is an explicit architecture/netlist change; renaming a few copper labels alone is forbidden.
+
+The two LTC2962 monitors now use **all eight channels**. They sense GPIO_IO, RAW3.3 at actual west AVCVCCA, actual ADV DVDD including pin51, AVDD, PLL/BGVDD, VIN5, filtered ADV3.3 and actual west AVCVCCB. Shared star-net naming does not collapse four physically distinct endpoint measurements. The four1.8 sense dividers change to exact E192 TNPU060318K5HWEA00 18.5kΩ /7.5kΩ. Primary28779 permits E192 and2ppm parts in this resistance range. GPIO bank stress remains250mA total; the40mA AVCVCCA allowance stays a separate RAW load, and40mA AVCVCCB remains inside the270mA1.8 load allowance.
+
+## Bounded electrical envelope
+
+`check-electrical.py` calculates conditional full-component DC corners1.778190..1.861912V with a required50nA total SET leakage budget. The leakage budget is not guaranteed by a hot capacitor/PCB specification. New endpoint PG thresholds are1.720953..1.745758V:10.953mV above the ADI1.71V floor and27.432mV static start margin after5mV distribution loss. The preserved high screen is1.89V. No independent hot/biased Ceff or measured leakage evidence exists.
+
+Five10µF bulk capacitors per group give22.508µF in the explicitly stated25°C-typical-bias/tolerance/temperature/aging sensitivity. Four give less than20µF and are a negative control. CSET sensitivity is0.5995µF; required measured operating limits are0.47..1.3µF, and total star capacitance is bounded to350µF for startup modeling. The model uses the minimum CSET for capacitor-charge current and maximum CSET for startup timing; it does not assume nominal capacitance suffices.
+
+There are192 bounded linear rise/release cases. Receiver branches require L≤20nH, hotR≤18.5mΩ, effectiveC≥20µF and ESR≤20mΩ; the40mA west AVC branch permits L≤100nH and hotR≤.125Ω with the same C/ESR limits. Cases include zero resistance/ESR,10ns/1µs/100µs ramps,270mA receiver and40mA west steps. A **required8mV upstream peak dynamic reserve** is added; it is an acceptance limit, not an LT3045 guaranteed transient figure. Modeled endpoint extrema are1.760373..1.878450V. Existing10µH restoration fails the high screen as a negative control. An85°C copper-resistivity example with8mm/1.5mm receiver and40mm/.6mm west traces,15.2µm copper and two parallel.15mm-finished vias at each transition meets the resistance budgets nominally.18µm plating is an average assumption, not a guaranteed minimum. Actual routed extraction and source/return measurements remain mandatory.
+
+LT3045 primary RevD p13 requires≥10µF effective local output capacitance with ESR<20mΩ/ESL<2nH and Kelvin OUTS/local SET-ground return. P19 explicitly supports a bead or short trace **between switcher and LDO input** for high-frequency spikes. The input envelope is separately bounded; actual bead complex impedance/bias and source interaction remain unqualified. DC current/thermal modeling retains a25mA ground-current allowance taken from the500mA fixture, not a guaranteed272mA operating row. The102µA maximum SET-source current is also preserved separately in the input-current/thermal budget. Thermal paths remain measured requirements.85°C is only a preserved harsh screen, not a specified or established board ambient rating; the exact CPU D-grade90°C junction and retained X5R85°C component limits also constrain any future operating envelope.
+
+Receiver AVDD/PVDD noise must be measured against ADI Figure22. A stricter engineering target0.5mVrms over10kHz..10MHz is imposed; primary-curve digitization, actual bandwidth/noise-floor and inter-domain coupling still need review. LT3045 typical noise/PSRR plots do not establish a guaranteed maximum across frequency, temperature or this PCB. Rms noise is not converted into a peak transient guarantee. Measured endpoint peaks and PG behavior must independently satisfy the limits.
+
+## Host disable input correction
+
+The quiet candidate explicitly replaces only new U_VIDEO_SW with **SN74AUP1G07DCKR**, preserving open-drain operation. Primary pin map and DCK drawing were visually checked:1NC/2A/3GND/4Y/5VCC; max flash-inclusive body1.90×2.65/H1.10. This grade is **−40..85°C free air**, not125°C. No Q1 or wider-temperature qualification is claimed.
+
+`check-aup-host.py` uses actual recommended VIH2V/VIL.9V at VCC3.0..3.6V,200ns/V maximum input transition rate, .5µA maximum input leakage and .6µA Ioff at VCC0 (with a separate.0.. .2V ΔIoff row). The entire.2.. .8V supply interval has no such Ioff guarantee. Hysteresis250mV is typical only; the contract relies on the actual input-level/rate tables, not an invented guaranteed Schmitt threshold.
+
+With2.2kΩ pullup,210µA AM335x reset pulldown and VCC≥3.087V, the input ends at≥2.621812V. A required total node-C≤40pF gives142.16ns/V at the VIH crossing, below200ns/V; allowed maximum by this model is56.27pF. The gate's1.7pF Ci is only typical, so the whole node—including host pad and routing—must be extracted/measured. The old LVC10ns/V recommendation fails the same40pF model. AUP output VOL≤.45V at3V/4mA yields≤.45359V through TMUX plus the2mV PCB allowance at the actual~.35mA sink, below AVCVIL.8V. The old510µA source-budget allowance is retained; ICC/ΔICC fixture rows are not generalized to arbitrary analog input states.
+
+These rate calculations apply after GPIO_IO is stable in the3.3V profile. PG must isolate the series switch during startup/shutdown supply ramps and nonoperating intervals; this is not yet demonstrated in hardware. Ordered shutdown must assert/observe HWOE high before rail withdrawal. Abrupt collapse, short faults and near-threshold comparator timing are not universally qualified by this source or linear model. DDC/HPD/I2C powered-off paths remain separate checks.
+
+## Actual geometry status and replay
+
+R_VIDEO_OE remains a single10kΩ RAW-to-HWOE pullup, explicitly rebound by the existing-port ECO; it is not the new2.2kΩ SW-reset pullup. The retained source receives exact TNPW040210K0BEED, clears stale supplier codes pending exact-stock verification, and has a separately marked TOP(-21,-10) placement proposal. It must be placed/routed once, with no duplicate parallel pullup. L_ADV_3 retains the separate conditional10µH3.3 topology with its source moved to pre-limiter CARRIER_LDO_3V3; its MPN/Ceff/geometry qualification is not solved by the1.8 star.
+
+The combined source/footprint packet is `../adv-pg-candidate/quiet-pg.fragment.json`:56 components/168 lands. Host buffer TOP(8,11), decoupler TOP(9,13)rot90 and all19 PG resistors were searched against actual v35. Local spacing passes with foreign-net pad/body minima.15mm. The combined v35 projection has zero scoped body/DDR/edge findings against its declared retained-body model but149 copper and59 drill conflicts. The final report uses the frozen production catalogue r3 SHA24ef27ed…b39e and exact41-part new-source facts, with no width/height fallback. Fifteen retained bodies remain unknown, mostly old power cohorts still awaiting explicit replacement/retirement, plus retained C_LS_CT and the invalid-suffix discharge transistor. Unknowns fail the scoped pass; no alias or guessed envelope closes them. Thus it is **not adoptable as placed metal**. `collision-disposition.json` binds every affected native record: seven findings involve proven all-ports-retired old power-net metal;142 require retained copper rerouting or new-land movement. All59 drill findings require retained-via/attached-trace review or movement. No GND stitching or retained source load was silently removed. SI owns native integration/routing; recovery owns exports.
+
+Run `build-fragment.py`, `build-source-eco.py <exact-v35.circuit.json.gz>`, `check-aup-host.py`, `check-electrical.py`, `build-source-budget.py`, then `check-packet.py`. For the combined packet run `../adv-pg-candidate/build-pg-application.py --source-contract source-netlist-contract.json --ldo-fragment quiet-star.fragment.json --placements ../adv-pg-candidate/quiet-pg-passive-placement.json --output-prefix quiet-pg` from the repository root with full repository-relative paths. Its audit tools require the shared Shapely environment. `check-packet.py` validates exact body/source/endpoint contracts and invokes the actual wrong-native-digest rejection.
+
+The compact software note rechecks actual built driver/U-Boot/DTS hashes. The driver bulk-enables its supplies without requesting a voltage, but adoption requires a source-profile-bound nominal1,820,000µV DTS descriptor and manifest review. Existing124-check software evidence is preserved; no image rebuild or early video enable is adopted here. Final common-native connectivity/DRC, all-rail DC, exact BOM/CPL, noise/transient, mounted reset/PG/Ioff, thermal and actual boot/display captures remain open. Manufacturing stays HOLD.
+
+`primary-1v8-retirement-peer-review.json` separately reviews the coordinator-owned unused carrier1.8 retirement: under LT3041 only, worst PG3 rising3.193951V is below even external loaded3.235164V by41.213mV (59.213mV at the pre-contact SENSE node). The old precise buck cannot borrow this future bound. CT is open (12..28ms at its specified fixture), not the100nF VDD bypass. The review preserves all remaining RUN_PG endpoints and flags pullup tolerance plus internal/external leakage deductions from the400µA low fixture; it does not mutate the legacy integration sequence or approve current native operation.
+
+The retirement peer review does not close the RUN_PG fanout: TCA9517 EN can source30µA in its LOW fixture, consuming most of the nominal50µA spare sink budget before CPU/TXU/input/output leakage and pullup tolerance. RUN_PG's slow rising edge into the legacy U_CPU_COLD LVC input also remains unqualified. The coordinator owns that separate Schmitt/output review; this packet's AUP SW-disable correction does not cover U_CPU_COLD. A private low-capacitance PG3 input plus an AUP open-drain fanout adapter is a separate proposed option, not part of the56-component packet. No push-pull PMIC PGOOD output may be wired directly to an open-drain reset to construct an AND gate.
+
+The final strict geometry replay adds `--catalogue inputs/retained-body-catalogue-r3.json --expected-catalogue-sha256 24ef27ed4afacd580464f7a8e7dc16d62ea08fdc31bef3f78fc79703b0f8b39e --new-body-facts ../power-body-facts-v2/facts.json --expected-new-body-facts-sha256 0135ca2d5a3e597bde4e09356f897d9f49930b598715f5936fbb1200ea3ac9a7`, along with the native/fragment/retirement arguments. This consumes a frozen157kB derived catalogue, not mutable candidate dimensions. The old projection mode remains for historical replay and is explicitly flagged as unqualified retained-envelope mode; it must not be used to close the new catalogue gate.

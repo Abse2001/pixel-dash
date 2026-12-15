@@ -1,3 +1,5 @@
+> Later named alternative: `../adv-quiet-star-candidate/README.md`. The older1.835V/LVC source packet below remains an unadopted historical candidate; its LVC input-rate condition is not closed by static VIH alone.
+
 # RAW VCCA / LT3045 / hardware OE candidate — incomplete
 
 This packet is a distinct source/geometry proposal, not an adopted common native. It replaces the earlier TLV758 ADV1.8 block only if its component, footprint, routing and mounted checks pass. It preserves the recovered MS board, earlier TLV758 and LT3041 checkpoints and all failed placements. Manufacturing readiness and physical approval remain false.

@@ -13,6 +13,7 @@ src('ltc2962','/workspace/hdmi-ltc2962.pdf','https://www.analog.com/media/en/tec
 src('tmux','/workspace/hdmi-tmux1511.pdf','https://www.ti.com/lit/ds/symlink/tmux1511.pdf',[36],'RSV0016A1.9x2.7/H.55, noexternalmoldflashallowanceintheprintednotes')
 src('efuse','/workspace/tps25947.pdf','https://www.ti.com/lit/ds/symlink/tps25947.pdf',[72],'RPW0010A2.1square,H1.0; noexternalmoldflashallowanceintheprintednotes')
 src('limiter','/workspace/tps2553.pdf','https://www.ti.com/lit/ds/symlink/tps2553.pdf',[36],'DBV0006Abare1.75x3.05;excludes.25mmflashPERside→2.25x3.55;H1.45')
+src('aup','/workspace/hdmi-aup1g07.pdf','https://www.ti.com/lit/ds/symlink/sn74aup1g07.pdf',[3,4,5,15,32,33],'SCES591JJune2014;DCKpinmap3/32visuallyreviewed; .25mmflashPERside;TA-40..85not125')
 src('cset','/workspace/hdmi-cl10b105-spec.pdf','https://product.samsungsem.com/part/download.do',[1,2],'publicPOSTmasterKeyCL10B105KA8NNN&type=specsheet;exactCL10B105KA8NNNC,issuedApr09.2024;1u25V±10X7R')
 src('retained-cap','/workspace/hdmi-cl10a106-spec.pdf','https://product.samsungsem.com/part/download.do',[1,2],'publicPOSTmasterKeyCL10A106KP8NNN&type=specsheet;exactCL10A106KP8NNNC,issuedDec04.2026;10u10V±10X5R')
 src('bead','/workspace/hdmi-mpz1608-primary.pdf','https://product.tdk.com/en/catalog/datasheets/beads_commercial_power_mpz1608_en.pdf',[2,6],'20261130;220Ω±25%@100MHz;DCR.05Ωmax;2.2A≤85producttemp,derateto125;temperaturerangeincludesselfheating')
@@ -24,16 +25,17 @@ add('LTC2962HUD#TRPBF',[3.1,3.1],.8,'ltc2962')
 add('TMUX1511RSVR',[1.9,2.7],.55,'tmux',axis='nativecanonicalx1.9/y2.7; TOPreferencepin1leftupper atx-.75/y+.6 manufacturerland; rotation90swaps')
 add('TPS259470LRPWR',[2.1,2.1],1.0,'efuse')
 add('TPS2553DBVR',[2.25,3.55],1.45,'limiter',includesExternalFlashPerSideMm=.25,bareBodyXYmm=[1.75,3.05])
+add('SN74AUP1G07DCKR',[1.9,2.65],1.1,'aup',includesExternalFlashPerSideMm=.25,bareBodyXYmm=[1.4,2.15],operatingFreeAirTemperatureRangeC=[-40,85],not125CGrade=True)
 add('CL10B105KA8NNNC',[1.7,.9],.9,'cset',capacitanceFarad=1e-6,ratedVoltageV=25,temperatureRangeC=[-55,125],formalHotBiasedCeffGuaranteed=False)
 add('CL10A106KP8NNNC',[1.7,.9],.9,'retained-cap',capacitanceFarad=10e-6,ratedVoltageV=10,temperatureRangeC=[-55,85],formalHotBiasedCeffGuaranteed=False,retainedMpnNotSubstitution=True)
 add('MPZ1608S221ATA00',[1.75,.95],.95,'bead',DcrReferenceMaxOhm=.05,hotDcrGuaranteed=False,impedanceAt100MHzOhm=220,ratedCurrentAtProductTempTo85CA=2.2,currentDeratesToZeroAt125C=True,recommendedLand={'twoPadsMm':[.6,.8],'centersXmm':[-.7,.7]})
 # Only selected-validnames: do not family-prefixacceptnativehistoricalinvalidcodes.
 selected=set()
-for rel in ['adv-pg-candidate/source-netlist-contract.json','carrier-ldo-closeout-candidate/replacement-power.fragment.json','raw-buck-x7r22-candidate/raw22.fragment.json']:
+for rel in ['adv-pg-candidate/source-netlist-contract.json','carrier-ldo-closeout-candidate/replacement-power.fragment.json','raw-buck-x7r22-candidate/raw22.fragment.json','adv-quiet-star-candidate/quiet-star.fragment.json']:
  d=json.loads((p.parent/rel).read_text())
  if isinstance(d,list):selected.update(q['manufacturer_part_number'] for q in d if q['type']=='source_component' and q.get('manufacturer_part_number'))
  else:selected.update(q.get('mpn',q.get('manufacturerOrderDescription','')) for q in d['parts'].values())
-selected.update(['TNPU060318K2HWEA00','TNPU060318K7HWEA00','TNPU06037K50HWEA00'])
+selected.update(['TNPU060318K2HWEA00','TNPU060318K7HWEA00','TNPU060318K5HWEA00','TNPU06037K50HWEA00'])
 for mpn in sorted(selected):
  if mpn.startswith('TNPW'):
   m=re.fullmatch(r'TNPW(0402|0603|0805)([0-9RK M]+)B[EY]ED',mpn.replace(' ',''));assert m,mpn

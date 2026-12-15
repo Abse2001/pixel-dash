@@ -1,0 +1,85 @@
+{
+  "kind": "READ_ONLY_PEER_REVIEW_PRIMARY_AUX300_3V3_RETIREMENT_CONDITIONAL_LT3041",
+  "rootLedgerSha256": "be5409c70de92eb4f962bf5832d6088c4526107ff159fb31920266d16e4dee06",
+  "rootLedgerPath": "handoff/hdmi-55x40/unused-carrier-1v8-review/ledger.json",
+  "nativeSha256": "0a5db20fdaf9821f4acc230e22bb55caf72caba06767f4dcafec19f9b2293a1d",
+  "retiredNamesReviewed": [
+    "U_CM4_1V8",
+    "L_CM4_1V8",
+    "C_CM4_1V8_IN",
+    "C_CM4_1V8_OUT",
+    "R_CM4_1V8_FB1",
+    "R_CM4_1V8_FB2",
+    "R_CM4_EN1V8",
+    "C_CM4_EN1V8",
+    "U_CM4_PG1",
+    "C_CM4_PG1",
+    "Q_CARRIER_DISCHARGE",
+    "U_CARRIER_DISCHARGE",
+    "C_CARRIER_DISCHARGE",
+    "R_CARRIER_DUMP",
+    "R_DUMP_GATE"
+  ],
+  "privateOwnershipClosedByRootLedgerNotReinvented": true,
+  "profileOnly": "PRIMARYAUX300-3V3; legacy600mA/1.8 variantsunchanged",
+  "lt3041ContractSha256": "18630a4f3c321c8c6d0c018436756416fc9e74bde03061e236c386efcb3a45de",
+  "lt3041SourceMinimumV": 3.2843241384115,
+  "loadedCarrierMinimumAfterContactV": 3.2351641384114997,
+  "pg3SenseMinimumBeforeContactV": 3.2531641384115,
+  "pg3RisingThresholdMaximumV": 3.193951249999999,
+  "conservativeExternalNodeStartMarginV": 0.041212888411500614,
+  "pg3SenseNodeStartMarginV": 0.05921288841150085,
+  "oldPreciseBuckCannotBorrowFutureLt3041Bound": true,
+  "pg3Part": "TPS3808G33DBVR",
+  "pg3VddAndMr": "VDDS_RTC",
+  "requiredVddsRtcMinimumV": 1.7,
+  "pg3Ct": "OPEN;C_CM4_PG3isVDDbypassnotCT",
+  "publishedCtOpenDelayMs": [
+    12,
+    28
+  ],
+  "publishedDelayFixture": "RLRESET100k\u03a9,CLRESET50pF,overTJ-40..125; actual10kloadnotindependentlytimingqualified",
+  "removedAdditionalPg1DelayMs": [
+    12,
+    28
+  ],
+  "removedOldBuckStartupIsOnlyTypicalNotGuaranteed": true,
+  "newRunPgLogicalCondition": "PMIC_PGOOD AND carrierLIMITED3V3validafterPG3delay",
+  "newRunPgEndpointsCount": 9,
+  "allRemainingRunPgEndpointsPreserved": true,
+  "pg3LowFixture": {
+    "vddRangeV": [
+      1.3,
+      1.8
+    ],
+    "maximumSinkA": 0.0004,
+    "maximumVolV": 0.3
+  },
+  "runPullupNominalOhm": 10000,
+  "runPullupExactCurrentMpn": "0402WGF1002TCE",
+  "pullupToleranceTcrAgingMustNotBeBorrowedFromDifferentMpn": true,
+  "maximumExternalPlusInternalLeakCurrentBeforePullupToleranceA": 5.3500000000000054e-05,
+  "externalBudgetMustDeductInternalInputLeakagesAndOtherOutputLeakage": true,
+  "noFullExternalCarrierLoadQualificationClaim": true,
+  "proposedSupersedingSequence": [
+    "GPIO_IOqualifiesandcarrierLT3041/TPS2553powerup",
+    "PG3sensesCARRIER_3V3_LIMITEDwhilePMICPGOODcoversCPU/PMICrails",
+    "PG3RESETandU_RUNPGopen-draincombineonRUN_PGwiththeexistingpullup",
+    "RUN_PGenablescarrierbuffers/resetchainwithoutanunused1.8buckintermediate"
+  ],
+  "proposedKeepRawRemoval": [
+    "R_CM4_EN1V8.pin1",
+    "U_CARRIER_DISCHARGE.pin5"
+  ],
+  "currentProfileContractNotMutated": true,
+  "sourceClosurePeerAssessment": "LOGICVALIDONLYFORNAMED3V3PROFILE;functionalvoltageboundCONDITIONALONLT3041ADOPTIONandstatedleak/DCassumptions",
+  "switchingFaultTimingBootAndPhysicalMeasurementsRemainOpen": true,
+  "nativeModified": false,
+  "manufacturingApproval": false,
+  "tca9517EnLowInputSourcesCurrentMaximumA": 3e-05,
+  "remainingNominalBudgetAfterTcaOnlyA": 2.3500000000000053e-05,
+  "remainingBudgetBeforeOtherInternalLeakagesAndPullupTolerance": true,
+  "runPgSlowRiseIntoLegacyCpuColdLvcInputNotQualified": true,
+  "rootOwnsCpuColdSchmittAlternativeReview": true,
+  "functionalApprovalPendingFanoutSinkAndInputRateClosure": true
+}

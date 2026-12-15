@@ -1,7 +1,7 @@
 {
   "kind": "PASSIVE_PACKING_FEASIBILITY_NOT_NATIVE_ROUTING_PASS",
-  "nativeSha256": "c4c22f2827a112b03dad1b67f8ec9d6d649074cca064594c41b906f4b9d06af6",
-  "inputFragmentSha256": "57f7229a079198acd72c0b6f29867f2fb018f98cdf97012b7eff2f477dcc790e",
+  "nativeSha256": "0a5db20fdaf9821f4acc230e22bb55caf72caba06767f4dcafec19f9b2293a1d",
+  "inputFragmentSha256": "ce04473f0090b866c3e1d873f7c3fbca869fdee4859988cd60dc84afd104b9ae",
   "placed": 17,
   "unplaced": [],
   "selected": {
@@ -18,9 +18,9 @@
       "rotation": 90
     },
     "R_VIDEO_CFG_VIN_DN": {
-      "x": 23.5,
-      "y": 13.5,
-      "side": "bottom",
+      "x": 25.5,
+      "y": 14.0,
+      "side": "top",
       "rotation": 0
     },
     "R_VIDEO_SENSE_ADV3_DN": {
@@ -54,10 +54,10 @@
       "rotation": 0
     },
     "R_VIDEO_SENSE_D_UP": {
-      "x": 16.0,
-      "y": 14.0,
-      "side": "bottom",
-      "rotation": 0
+      "x": 14.5,
+      "y": 8.5,
+      "side": "top",
+      "rotation": 90
     },
     "R_VIDEO_SENSE_P_DN": {
       "x": 22.5,
@@ -66,66 +66,66 @@
       "rotation": 0
     },
     "R_VIDEO_SENSE_P_UP": {
-      "x": 14.5,
-      "y": 8.5,
-      "side": "top",
+      "x": 14.0,
+      "y": 7.5,
+      "side": "bottom",
       "rotation": 90
     },
     "R_VIDEO_CFG_GPIO_UP": {
+      "x": 21.5,
+      "y": 11.5,
+      "side": "top",
+      "rotation": 90
+    },
+    "R_VIDEO_CFG_RAW_UP": {
       "x": 18.5,
       "y": 13.0,
       "side": "bottom",
       "rotation": 90
     },
-    "R_VIDEO_CFG_RAW_UP": {
-      "x": 21.5,
-      "y": 7.5,
-      "side": "bottom",
+    "R_VIDEO_CFG_VIN_UP": {
+      "x": 23.5,
+      "y": 10.5,
+      "side": "top",
       "rotation": 90
     },
-    "R_VIDEO_CFG_VIN_UP": {
-      "x": 26.0,
-      "y": 9.0,
-      "side": "bottom",
-      "rotation": 0
-    },
     "R_VIDEO_PG_PD": {
-      "x": 26.0,
-      "y": 14.0,
-      "side": "top",
+      "x": 24.0,
+      "y": 13.5,
+      "side": "bottom",
       "rotation": 0
     },
     "R_VIDEO_PG_UP": {
-      "x": 16.5,
-      "y": 14.0,
+      "x": 24.5,
+      "y": 12.0,
       "side": "top",
       "rotation": 90
     },
     "R_VIDEO_SW_DISABLE": {
       "x": 13.5,
-      "y": 13.5,
-      "side": "bottom",
-      "rotation": 0
+      "y": 7.5,
+      "side": "top",
+      "rotation": 90
     }
   },
   "scores": {
     "R_VIDEO_CFG_GPIO_DN": 2.5079872407968904,
     "R_VIDEO_CFG_RAW_DN": 3.0886890422960995,
-    "R_VIDEO_CFG_VIN_DN": 2.5495097567963922,
+    "R_VIDEO_CFG_VIN_DN": 4.905124837953327,
     "R_VIDEO_SENSE_ADV3_DN": 5.408326913195984,
     "R_VIDEO_SENSE_ADV3_UP": 6.519202405202649,
     "R_VIDEO_SENSE_A_DN": 3.2886890422960997,
     "R_VIDEO_SENSE_A_UP": 3.773592452822641,
     "R_VIDEO_SENSE_D_DN": 5.107837115648853,
-    "R_VIDEO_SENSE_D_UP": 5.122499389946278,
+    "R_VIDEO_SENSE_D_UP": 5.5335585534176035,
     "R_VIDEO_SENSE_P_DN": 7.0178344238090995,
-    "R_VIDEO_SENSE_P_UP": 9.460022573334674,
-    "R_VIDEO_CFG_GPIO_UP": 3.0805843601498726,
-    "R_VIDEO_CFG_RAW_UP": 3.3970575502926064,
-    "R_VIDEO_CFG_VIN_UP": 3.605551275463989,
-    "R_VIDEO_PG_PD": 1.8000000000000007,
-    "R_VIDEO_PG_UP": 9.93362470417207,
-    "R_VIDEO_SW_DISABLE": 2.7
+    "R_VIDEO_SENSE_P_UP": 10.656603957913983,
+    "R_VIDEO_CFG_GPIO_UP": 2.945906043549197,
+    "R_VIDEO_CFG_RAW_UP": 3.0805843601498726,
+    "R_VIDEO_CFG_VIN_UP": 0.9071067811865476,
+    "R_VIDEO_PG_PD": 2.0223748416156684,
+    "R_VIDEO_PG_UP": 2.3209372712298544,
+    "R_VIDEO_SW_DISABLE": 6.719202405202649
   },
   "sourceFactSha256": "e3f800d3a55c4b27930d988bc27126ef08a99edb971efe037639e8669096b765",
   "nativeBodiesUsingUnqualifiedEnvelope": [
@@ -344,7 +344,6 @@
     "U_CARRIER_LIMIT",
     "U_CM4_3V3_PRECISE",
     "U_DDR",
-    "U_EXTRST",
     "U_HDMI_ADV",
     "U_PMIC",
     "U_VIDEO_ISO",

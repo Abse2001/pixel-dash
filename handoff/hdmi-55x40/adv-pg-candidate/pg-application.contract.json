@@ -1,6 +1,7 @@
 {
+  "sourceNetlistContractSha256": "8c074c19a7e1d78705587be6ec87d905c39c866e34689758f14a1f01da3f6d7c",
   "kind": "INITIAL_PG_APPLICATION_PACKING_NOT_NATIVE_ADOPTED",
-  "sha256": "26639e7ec7b9776a99e724ee2f709c59dd30d6a4dea8db0f8d67fbd3be44fb78",
+  "sha256": "b6fed6f6caa2a663c772cfc3e4cfcfaccceb8d870e358f3e28195fdd7e287fe1",
   "icLayout": {
     "U_VIDEO_PG_A": {
       "center": [
@@ -43,11 +44,11 @@
     },
     "U_VIDEO_SW": {
       "center": [
-        13.5,
-        16
+        8.0,
+        11.0
       ],
       "side": "top",
-      "rotation": 90,
+      "rotation": 0,
       "canonicalBodyIncludingFlash": [
         1.9,
         2.65
@@ -75,10 +76,10 @@
       0
     ],
     "C_VIDEO_SW": [
-      11.5,
-      17.1,
+      9.0,
+      13.0,
       "top",
-      180
+      90
     ]
   },
   "resistorPlacement": {
@@ -95,9 +96,9 @@
       "rotation": 90
     },
     "R_VIDEO_CFG_VIN_DN": {
-      "x": 23.5,
-      "y": 13.5,
-      "side": "bottom",
+      "x": 25.5,
+      "y": 14.0,
+      "side": "top",
       "rotation": 0
     },
     "R_VIDEO_SENSE_ADV3_DN": {
@@ -131,10 +132,10 @@
       "rotation": 0
     },
     "R_VIDEO_SENSE_D_UP": {
-      "x": 16.0,
-      "y": 14.0,
-      "side": "bottom",
-      "rotation": 0
+      "x": 14.5,
+      "y": 8.5,
+      "side": "top",
+      "rotation": 90
     },
     "R_VIDEO_SENSE_P_DN": {
       "x": 22.5,
@@ -143,46 +144,46 @@
       "rotation": 0
     },
     "R_VIDEO_SENSE_P_UP": {
-      "x": 14.5,
-      "y": 8.5,
-      "side": "top",
+      "x": 14.0,
+      "y": 7.5,
+      "side": "bottom",
       "rotation": 90
     },
     "R_VIDEO_CFG_GPIO_UP": {
+      "x": 21.5,
+      "y": 11.5,
+      "side": "top",
+      "rotation": 90
+    },
+    "R_VIDEO_CFG_RAW_UP": {
       "x": 18.5,
       "y": 13.0,
       "side": "bottom",
       "rotation": 90
     },
-    "R_VIDEO_CFG_RAW_UP": {
-      "x": 21.5,
-      "y": 7.5,
-      "side": "bottom",
+    "R_VIDEO_CFG_VIN_UP": {
+      "x": 23.5,
+      "y": 10.5,
+      "side": "top",
       "rotation": 90
     },
-    "R_VIDEO_CFG_VIN_UP": {
-      "x": 26.0,
-      "y": 9.0,
-      "side": "bottom",
-      "rotation": 0
-    },
     "R_VIDEO_PG_PD": {
-      "x": 26.0,
-      "y": 14.0,
-      "side": "top",
+      "x": 24.0,
+      "y": 13.5,
+      "side": "bottom",
       "rotation": 0
     },
     "R_VIDEO_PG_UP": {
-      "x": 16.5,
-      "y": 14.0,
+      "x": 24.5,
+      "y": 12.0,
       "side": "top",
       "rotation": 90
     },
     "R_VIDEO_SW_DISABLE": {
       "x": 13.5,
-      "y": 13.5,
-      "side": "bottom",
-      "rotation": 0
+      "y": 7.5,
+      "side": "top",
+      "rotation": 90
     }
   },
   "includesAdvLdoFragmentSha256": "51e266b4d193bc991cac2d39934c496f02dda914819adc5bf5501d1482091319",

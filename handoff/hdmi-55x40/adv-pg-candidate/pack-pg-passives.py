@@ -4,17 +4,17 @@ import json,pathlib,gzip,hashlib,math,sys,argparse
 from shapely.geometry import box,Point
 from shapely.ops import unary_union
 from shapely import STRtree
-p=pathlib.Path(__file__).parent;ap=argparse.ArgumentParser();ap.add_argument('native_directory',type=pathlib.Path);ap.add_argument('--expected-sha256',required=True);a=ap.parse_args()
+p=pathlib.Path(__file__).parent;ap=argparse.ArgumentParser();ap.add_argument('native_directory',type=pathlib.Path);ap.add_argument('--expected-sha256',required=True);ap.add_argument('--moving',nargs='+');ap.add_argument('--output-prefix',default='pg-passive');ap.add_argument('--top-only',action='store_true');ap.add_argument('--whole-board',action='store_true');ap.add_argument('--fragment',type=pathlib.Path);ap.add_argument('--contract',type=pathlib.Path);ap.add_argument('--retire-names',type=pathlib.Path);a=ap.parse_args()
 b=gzip.decompress((a.native_directory/'native-floorplan.circuit.json.gz').read_bytes());sha=hashlib.sha256(b).hexdigest();assert sha==a.expected_sha256
 saved=sys.argv;sys.argv=['extract',str(a.native_directory)];ns={'__name__':'extract'};exec(compile((p/'native-geometry-extractor.py').read_text(),'native-extractor','exec'),ns);sys.argv=saved
 r=ns['r'];geoms=ns['geom'];meta=ns['meta'];tree=STRtree(geoms)
-raw=(p/'pg-application.fragment.json').read_bytes();n=json.loads(raw);cfg=json.loads((p/'pg-application.contract.json').read_text());moving=set(cfg['resistorPlacement'])
+raw=(a.fragment or p/'pg-application.fragment.json').read_bytes();n=json.loads(raw);cfg=json.loads((a.contract or p/'pg-application.contract.json').read_text());moving=set(a.moving or cfg['resistorPlacement'])
 sc={q['source_component_id']:q for q in n if q['type']=='source_component'};ports={q['source_port_id']:q for q in n if q['type']=='source_port'};pp={q['pcb_port_id']:q for q in n if q['type']=='pcb_port'};names={q['subcircuit_connectivity_map_key']:q['name'] for q in n if q['type']=='source_net'}
 pc={sc[q['source_component_id']]['name']:q for q in n if q['type']=='pcb_component'}
 padlist={name:[q for q in n if q['type']=='pcb_smtpad' and q['pcb_component_id']==c['pcb_component_id']] for name,c in pc.items()}
 net=lambda q:names.get(ports[pp[q['pcb_port_id']]['source_port_id']].get('subcircuit_connectivity_map_key'),'NC:'+pp[q['pcb_port_id']]['source_port_id'])
 rect=lambda x,y,w,h:box(x-w/2,y-h/2,x+w/2,y+h/2)
-retired=set(json.loads((p/'adv-ldo.fragment-contract.json').read_text())['retireOldOwnedNames'])
+retired=set(json.loads(a.retire_names.read_text()) if a.retire_names else json.loads((p/'adv-ldo.fragment-contract.json').read_text())['retireOldOwnedNames'])
 native_sc={q['source_component_id']:q for q in r if q['type']=='source_component'}
 oldids={q['pcb_component_id'] for q in r if q['type']=='pcb_component' and native_sc[q['source_component_id']]['name'] in retired}
 oldpads={q['pcb_smtpad_id'] for q in r if q['type']=='pcb_smtpad' and q['pcb_component_id'] in oldids}
@@ -37,7 +37,7 @@ vias={q['pcb_via_id']:q for q in r if q['type']=='pcb_via'}
 fixed=[q for name,q in pc.items() if name not in moving];newbodies=[(q['layer'],rect(q['center']['x'],q['center']['y'],q['width'],q['height'])) for q in fixed]
 newpads=[(q['layer'],rect(q['x'],q['y'],q['width'],q['height']),net(q)) for name in pc if name not in moving for q in padlist[name]]
 chosen={};unplaced=[];scores={}
-for name in sorted(moving,key=lambda k:('0603' not in sc[pc[k]['source_component_id']]['manufacturer_part_number'],k)):
+for name in sorted(moving,key=lambda k:(not k.startswith('U_'),'0603' not in sc[pc[k]['source_component_id']]['manufacturer_part_number'],k)):
  placed_body_by_side={side:[q[1] for q in newbodies if q[0]==side] for side in ['top','bottom']}
  placed_body_trees={side:STRtree(gs) for side,gs in placed_body_by_side.items()}
  placed_pad_by_side={side:[q for q in newpads if q[0]==side] for side in ['top','bottom']}
@@ -53,12 +53,12 @@ for name in sorted(moving,key=lambda k:('0603' not in sc[pc[k]['source_component
   if base_angle%180==90:pw,ph=ph,pw
   templates.append((dx,dy,pw,ph,net(q)))
  target=tuple(cfg['icLayout']['U_VIDEO_PG_A']['center']) if ('GPIO' in name or 'RAW' in name or '_D_' in name or '_A_' in name) else tuple(cfg['icLayout']['U_VIDEO_PG_B']['center'])
- if 'SW_DISABLE' in name:target=tuple(cfg['icLayout']['U_VIDEO_SW']['center'])
+ if 'SW_DISABLE' in name or name in ['U_VIDEO_SW','C_VIDEO_SW']:target=tuple(cfg['icLayout']['U_VIDEO_SW']['center'])
  if name in ['R_VIDEO_PG_UP','R_VIDEO_PG_PD']:target=(26,13.2)
  candidates=[]
- for side in ['bottom','top']:
-  for xx in range(54,105,2):
-   for yy in range(-4,57,2):
+ for side in (['top'] if a.top_only else ['bottom','top']):
+  for xx in (range(-104,105,4) if a.whole_board else range(54,105,2)):
+   for yy in (range(-72,73,4) if a.whole_board else range(-4,57,2)):
     x,y=xx*.25,yy*.25
     for angle in [0,90]:
      bw,bh=(w,h) if angle==0 else (h,w);body=rect(x,y,bw,bh)
@@ -98,6 +98,6 @@ out=dict(kind='PASSIVE_PACKING_FEASIBILITY_NOT_NATIVE_ROUTING_PASS',nativeSha256
  nativeBodiesUsingUnqualifiedEnvelope=sorted(fallback),allNativeBodyFactsQualified=False,
  protectedDdrGuardMm=.5,bodyGapMm=.15,padGapMm=.15,padToViaDrillGapMm=.2,
  unchangedNativeNonDdrTraceConflictsRequireRouting=True,physicalPass=False,manufacturingReady=False)
-(p/'pg-passive-packing-receipt.json').write_text(json.dumps(out,indent=2)+'\n')
-if not unplaced:(p/'pg-passive-placement.json').write_text(json.dumps(chosen,indent=2)+'\n')
+(p/(a.output_prefix+'-packing-receipt.json')).write_text(json.dumps(out,indent=2)+'\n')
+if not unplaced:(p/(a.output_prefix+'-placement.json')).write_text(json.dumps(chosen,indent=2)+'\n')
 print('placed',len(chosen),'unplaced',unplaced)
