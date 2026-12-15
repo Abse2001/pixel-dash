@@ -1,0 +1,54 @@
+{
+  "schematicSha256": "31c95e1b70ad002f0a76186834fe7558bb80642643668bbdc0ec19f82b4a61ad",
+  "mode": {
+    "name": "640x480p60_VGA_feature_change",
+    "pixelclockHz": 25175000,
+    "hactive": 640,
+    "hfrontPorch": 16,
+    "hsync": 96,
+    "hbackPorch": 48,
+    "vactive": 480,
+    "vfrontPorch": 10,
+    "vsync": 2,
+    "vbackPorch": 33,
+    "hsyncActive": 0,
+    "vsyncActive": 0
+  },
+  "components": 61,
+  "translatorBallCount": 83,
+  "powerOffIoffMaxUA": 5,
+  "pullDownOhm": 47000,
+  "leakageOnlyPowerOffVoltageBoundV": 0.23500000000000001,
+  "activeHighStaticMarginV": 0.15999999999999992,
+  "activeLowStaticMarginV": 0.49999999999999994,
+  "timing": [
+    {
+      "clockHz": 25175000,
+      "oppBounds": "OPP50",
+      "relativeTranslatorDelayBudgetNs": 3.9000000000000004,
+      "remainingSetupNs": 9.174875868917576,
+      "remainingHoldNs": 9.674875868917576,
+      "prePcbTimingArithmeticPassed": true
+    },
+    {
+      "clockHz": 27000000,
+      "oppBounds": "OPP50",
+      "relativeTranslatorDelayBudgetNs": 3.9000000000000004,
+      "remainingSetupNs": 7.966666666666667,
+      "remainingHoldNs": 8.466666666666667,
+      "prePcbTimingArithmeticPassed": true
+    },
+    {
+      "clockHz": 74250000,
+      "oppBounds": "OPP100_required",
+      "relativeTranslatorDelayBudgetNs": 3.9000000000000004,
+      "remainingSetupNs": -1.5393939393939382,
+      "remainingHoldNs": -0.8393939393939389,
+      "prePcbTimingArithmeticPassed": false
+    }
+  ],
+  "clockAndDataUseOnePackage": true,
+  "guaranteedPackageSkewAssumed": false,
+  "fullNativeBoardPassed": false,
+  "powerRampBrownoutAndMountedElectricalPassed": false
+}
