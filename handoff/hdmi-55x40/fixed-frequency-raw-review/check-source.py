@@ -19,7 +19,9 @@ ru=j['upperResistor'][1];rd=j['lowerResistor'][1];du,dd=j['dividerGeneralMode800
 lo=.792*(1+ru*(1-du)/(rd*(1+dd)))-70e-9*ru*(1+du)
 hi=.808*(1+ru*(1+du)/(rd*(1-dd)))+70e-9*ru*(1+du)
 assert abs(lo-j['dcRangeV'][0])<1e-12 and abs(hi-j['dcRangeV'][1])<1e-12
-capCharge=200e-6*j['nominalVoltageV']/.8*82.5e-6/.47e-6
+maxGain=1+ru*(1+du)/(rd*(1-dd))
+assert abs(maxGain-j['maximumDividerGainForChargingModel'])<1e-12
+capCharge=200e-6*maxGain*82.5e-6/.47e-6
 assert abs(capCharge-j['maximumRawCapacitorChargingCurrentA'])<1e-12
 negative={}
 for label,key,value in [('typicalOnlyFrequencyRejected','guaranteedSwitchingFrequencyHz',[None,2.42e6]),('insufficientCapRejected','prior25CTypicalBiasToleranceTemperatureAgingSensitivityMicroF',35),('wrongSconfRejected','sourcePins',{**j['sourcePins'],'10':['S_CONF','GND']})]:

@@ -132,8 +132,8 @@
     "vendorTps62913Criterion": "actual static peak plus20% transient margin, section8.2.2.2.2; not LMR51420 max-fault-limit criterion",
     "calculatedNormalPeakA": 0.6445652445934537,
     "requiredSaturationWith20PercentMarginA": 0.7734782935121444,
-    "calculatedPeakIncludingRawOwnCapChargingA": 0.789203542465794,
-    "requiredSaturationIncludingCharging20PercentA": 0.9470442509589528
+    "calculatedPeakIncludingRawOwnCapChargingA": 0.7901940783690689,
+    "requiredSaturationIncludingCharging20PercentA": 0.9482328940428826
   },
   "inputCapacitor": [
     "CL31B226KPHNNNE",
@@ -200,8 +200,10 @@
   "physicalPass": false,
   "manufacturingApproval": false,
   "psnsMustConnectDirectlyToGroundPlaneVia": true,
-  "maximumRawCapacitorChargingCurrentA": 0.14463829787234042,
-  "peakIncludingRawOwnCapChargingA": 0.5688371774861897,
+  "maximumRawCapacitorChargingCurrentA": 0.14562883377561525,
+  "peakIncludingRawOwnCapChargingA": 0.5698277133894645,
   "rawOwnChargeModelNotFullControllerStartupGuarantee": true,
-  "noCarrierBuckRestorationRequiredInThisNewProfile": true
+  "noCarrierBuckRestorationRequiredInThisNewProfile": true,
+  "maximumDividerGainForChargingModel": 4.148215265123586,
+  "chargingModelCornerCorrectionA": 0.0009905359032748307
 }

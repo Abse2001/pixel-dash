@@ -1,0 +1,135 @@
+{
+  "kind": "CONDITIONAL_NEW_PROFILE_RAW_CAPACITOR_LEDGER_NOT_COMMON_NATIVE",
+  "nativeSha256": "159e3e53524a98406107c306c79804f008a31b5db4138a5ced94250ebb0528d7",
+  "quietPgSha256": "f077161f84cea6c7a5811306544279d8877699c554204113dad921be3551e321",
+  "sourceEcoSha256": "0698200e7509679eb0d3628e1d7c220609e8bd138ea3eeffdc4b2b9b48765ede",
+  "rows": [
+    {
+      "name": "C_RAW_62913_OUT_A",
+      "source": "newTPS62913sourcecontract",
+      "mpn": "CL31B226KPHNNNE",
+      "nominalFarad": 2.2e-05,
+      "upperTolerance": 0.1,
+      "net": "CM4_3V3",
+      "newUnplaced": true
+    },
+    {
+      "name": "C_RAW_62913_OUT_B",
+      "source": "newTPS62913sourcecontract",
+      "mpn": "CL31B226KPHNNNE",
+      "nominalFarad": 2.2e-05,
+      "upperTolerance": 0.1,
+      "net": "CM4_3V3",
+      "newUnplaced": true
+    },
+    {
+      "name": "C_RAW_62913_OUT_C",
+      "source": "newTPS62913sourcecontract",
+      "mpn": "CL31B226KPHNNNE",
+      "nominalFarad": 2.2e-05,
+      "upperTolerance": 0.1,
+      "net": "CM4_3V3",
+      "newUnplaced": true
+    },
+    {
+      "name": "C_RAW_62913_OUT_D",
+      "source": "newTPS62913sourcecontract",
+      "mpn": "CL31B226KPHNNNE",
+      "nominalFarad": 2.2e-05,
+      "upperTolerance": 0.1,
+      "net": "CM4_3V3",
+      "newUnplaced": true
+    },
+    {
+      "name": "C_ADV_1V8_IN_A",
+      "source": "hashpinnedquietPG",
+      "mpn": "CL10K106MP8NRWC",
+      "nominalFarad": 1e-05,
+      "upperTolerance": 0.2,
+      "net": "ADV_LDO_IN",
+      "afterInputBeadConservativelyCountedAsRawCap": true
+    },
+    {
+      "name": "C_ADV_1V8_IN_B",
+      "source": "hashpinnedquietPG",
+      "mpn": "CL10K106MP8NRWC",
+      "nominalFarad": 1e-05,
+      "upperTolerance": 0.2,
+      "net": "ADV_LDO_IN",
+      "afterInputBeadConservativelyCountedAsRawCap": true
+    },
+    {
+      "name": "C_ISO_A0",
+      "source": "conditionalECOonactualv47",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "upperTolerance": 0.1,
+      "net": "CM4_3V3",
+      "newExactMpnProposalNotYetAdopted": true
+    },
+    {
+      "name": "C_ISO_A1",
+      "source": "conditionalECOonactualv47",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "upperTolerance": 0.1,
+      "net": "CM4_3V3",
+      "newExactMpnProposalNotYetAdopted": true
+    },
+    {
+      "name": "C_ISO_A2",
+      "source": "conditionalECOonactualv47",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "upperTolerance": 0.1,
+      "net": "CM4_3V3",
+      "newExactMpnProposalNotYetAdopted": true
+    },
+    {
+      "name": "C_ISO_A3",
+      "source": "conditionalECOonactualv47",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "upperTolerance": 0.1,
+      "net": "CM4_3V3",
+      "newExactMpnProposalNotYetAdopted": true
+    },
+    {
+      "name": "C_ISO_A4",
+      "source": "conditionalECOonactualv47",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "upperTolerance": 0.1,
+      "net": "CM4_3V3",
+      "newExactMpnProposalNotYetAdopted": true
+    }
+  ],
+  "totalNominalFarad": 0.0001085,
+  "nominalPlusToleranceUpperFarad": 0.00012135000000000001,
+  "nominalPlusToleranceAndX7r15PercentUpperFarad": 0.0001395525,
+  "temperatureCapacitanceMultiplier": 1.15,
+  "requiredMaximumFarad": 0.0002,
+  "headroomBeforeParasiticOrUninventoriedCapsFarad": 6.044750000000002e-05,
+  "oldActualRawCapDispositions": {
+    "C_ADV_1V8_IN": "retired old TLV758 cohort, replaced by two quiet input caps",
+    "C_CARRIER_LIMIT_IN": "new carrierLDO fragment rebinds this cap to CARRIER_LDO_3V3, notRAW",
+    "C_PRECISE_OUT_A": "retire old precise buck",
+    "C_PRECISE_OUT_B": "retire old precise buck",
+    "C_PRECISE_OUT_C": "retire old precise buck",
+    "C_PRECISE_FF": "retire old precise buck"
+  },
+  "carrierLt3041SixInputCapsAreVin5NotRaw": true,
+  "twoNotSixLt3045InputsInAuthoritativeQuietPacket": true,
+  "regulatorOutputsAndNrSetCapsNotPassivelyAddedAcrossRaw": true,
+  "rgpioSourceRecordSha256": "e87ba45f3a86b16b39a017c2ee349d01a9093bac7de4e2e1b6a7e692bf756d8a",
+  "rgpioEndpoints": [
+    "GPIO_IO",
+    "VDD_3V3"
+  ],
+  "gpioIoIsNotRawSupply": true,
+  "copperParasiticAndActualHotBiasValuesNotGuaranteed": true,
+  "allOldCohortRetirementsAndNewSourceBindingsRequiredBeforeUse": true,
+  "actualSourceGraphUpdated": false,
+  "physicalPass": false,
+  "manufacturingApproval": false
+}
