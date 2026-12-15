@@ -1,5 +1,6 @@
 # Additional supported recovery routes
 
+**New original-task route:** the bundle is visible in the original task file viewer, with a pending final-transfer approval and no verified download. See [transfer status](ORIGINAL-TASK-TRANSFER-STATUS.md). Prior missing/unavailable statements apply to this fresh environment.
 Manufacturing hold. These searches were performed after the initial checkpoint; none recovered the exact latest geometry.
 
 - Owned Library listing exhausted five pages, 904 items, including generated files; no HDMI recovery bundle or engineering delta filename. Shared-with-me listing exhausted its cursor with zero files. Recursive Google Drive provider traversal is explicitly unsupported by Library; this is a limitation, not evidence about all Drive contents.
