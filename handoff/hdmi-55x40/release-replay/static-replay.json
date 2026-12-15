@@ -1,0 +1,32 @@
+{
+  "linuxUbootCanonicalDtsMatch": true,
+  "dryRunWrites": 50,
+  "shellSyntaxPassed": true,
+  "verifierSelectsFastData9_10_13": true,
+  "archivedThermalArithmetic": {
+    "estimatedJunctionC": 129.14021170713863,
+    "ambientC": 85,
+    "limitC": 125,
+    "marginC": -4.140211707138633,
+    "maximumAmbientAtSameRiseC": 80.85978829286137,
+    "mountedBoardVerified": false
+  },
+  "sourceFilesSha256": {
+    "software/am3354-cm4/Config.in": "41ef613dfc47cfb3aeda603d685efbd5b0fe77999ad6773bd5876b4c5ada1b8f",
+    "software/am3354-cm4/README.md": "bd86054cc7ac4d35520d7d3892dcdfdb25b7b2bd99626b1ebc0d59542d527fae",
+    "software/am3354-cm4/board/dts/ti/omap/am3354-cm4.dts": "a6e050a45fdf4c55ca7df70e90b9abee8f87c6691f3df1b94c8ef9efe79a4f37",
+    "software/am3354-cm4/board/genimage.cfg": "e65ff2796cbfce4d7077ce9d26305112790647764b5fdc88f224d062670cc661",
+    "software/am3354-cm4/board/linux.config": "7ab3281af7be66914d94438dd2d2a10eacf93416631d5a22eb69a10a1140e32c",
+    "software/am3354-cm4/build.sh": "38d14a51a9cb3f74f40041790e1295dea5ce5e7eb0e342773897101758566f90",
+    "software/am3354-cm4/configs/am3354_cm4_defconfig": "a6a09ab4ef767a1d953dcf0a993a0a19312664baf04c366780060768e261f16e",
+    "software/am3354-cm4/external.desc": "c115291dd9c0c0c9810a2c3ee8c2c8bc783cea4a797e422a12b9a7a2a55898cc",
+    "software/am3354-cm4/external.mk": "d2bb20afa97561b3445446b8d9e8318f8ea9ceec34981086ee47a78347938b67",
+    "software/am3354-cm4/overlay/etc/init.d/S40usbnet": "994a051f1f0e4b5bfb76fd894f44331dbd04f1df24f668f6973ff8b464c7d1b1",
+    "software/am3354-cm4/overlay/etc/init.d/S60ms7210": "fc51900786b57628201477d790207e4182144f44f5752240e7421992729d6ef4",
+    "software/am3354-cm4/overlay/usr/sbin/ms7210-init": "acab8012a402c0418e12675111b25e45e6a925b5a87899f25cd830b84ee5c289",
+    "software/am3354-cm4/patches/uboot/0001-am3354-cm4-board.patch": "b29b33c2dde1c3d83f2570f29272b880c68fb085d4dcb1e9b8519ba583a69257",
+    "software/am3354-cm4/patches/uboot/0002-ti-musb-peripheral-ops.patch": "14fa2b5c774d93b297b19854591cafb153a1847c320d269c951b4d535bd1c5ae",
+    "software/am3354-cm4/verify.py": "30b42091c7cc979f7bfe94b3c452cd29345248299d225ec9eaef3ce05dd42605"
+  },
+  "scope": "Static source, archived DTB decode and thermal arithmetic only; no physical electrical, thermal, boot or production-corner qualification."
+}

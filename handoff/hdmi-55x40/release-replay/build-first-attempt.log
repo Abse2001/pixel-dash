@@ -1,0 +1,28 @@
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  1 6192k    1 98250    0     0  58171      0  0:01:49  0:00:01  0:01:48 58170 42 6192k   42 2623k    0     0   971k      0  0:00:06  0:00:02  0:00:04  971k 92 6192k   92 5743k    0     0  1533k      0  0:00:04  0:00:03  0:00:01 1533k100 6192k  100 6192k    0     0  1649k      0  0:00:03  0:00:03 --:--:-- 1649k
+/workspace/hdmi-release-build/buildroot-2025.02.20.tar.xz: OK
+make: Entering directory '/workspace/hdmi-release-build/buildroot-2025.02.20'
+mkdir -p /workspace/hdmi-release-build/output/build/buildroot-config/lxdialog
+PKG_CONFIG_PATH="" make CC="/usr/bin/gcc" HOSTCC="/usr/bin/gcc" \
+    obj=/workspace/hdmi-release-build/output/build/buildroot-config -C support/kconfig -f Makefile.br conf
+/usr/bin/gcc -DCURSES_LOC="<curses.h>" -DLOCALE  -I/workspace/hdmi-release-build/output/build/buildroot-config -DCONFIG_=\"\"  -MM *.c > /workspace/hdmi-release-build/output/build/buildroot-config/.depend 2>/dev/null || :
+/usr/bin/gcc -DCURSES_LOC="<curses.h>" -DLOCALE  -I/workspace/hdmi-release-build/output/build/buildroot-config -DCONFIG_=\"\"   -c conf.c -o /workspace/hdmi-release-build/output/build/buildroot-config/conf.o
+/usr/bin/gcc -DCURSES_LOC="<curses.h>" -DLOCALE  -I/workspace/hdmi-release-build/output/build/buildroot-config -DCONFIG_=\"\"  -I. -c /workspace/hdmi-release-build/output/build/buildroot-config/zconf.tab.c -o /workspace/hdmi-release-build/output/build/buildroot-config/zconf.tab.o
+/usr/bin/gcc -DCURSES_LOC="<curses.h>" -DLOCALE  -I/workspace/hdmi-release-build/output/build/buildroot-config -DCONFIG_=\"\"   /workspace/hdmi-release-build/output/build/buildroot-config/conf.o /workspace/hdmi-release-build/output/build/buildroot-config/zconf.tab.o  -o /workspace/hdmi-release-build/output/build/buildroot-config/conf
+rm /workspace/hdmi-release-build/output/build/buildroot-config/zconf.tab.c
+  GEN     /workspace/hdmi-release-build/output/Makefile
+#
+# configuration written to /workspace/hdmi-release-build/output/.config
+#
+make: Leaving directory '/workspace/hdmi-release-build/buildroot-2025.02.20'
+make: Entering directory '/workspace/hdmi-release-build/buildroot-2025.02.20'
+/usr/bin/make -j1  O=/workspace/hdmi-release-build/output HOSTCC="/usr/bin/gcc" HOSTCXX="/usr/bin/g++" syncconfig
+make[2]: warning: -j1 forced in submake: resetting jobserver mode.
+  GEN     /workspace/hdmi-release-build/output/Makefile
+You must install 'cpio' on your build machine
+You must install 'rsync' on your build machine
+You must install 'bc' on your build machine
+make[1]: *** [support/dependencies/dependencies.mk:27: dependencies] Error 1
+make: *** [Makefile:83: _all] Error 2
+make: Leaving directory '/workspace/hdmi-release-build/buildroot-2025.02.20'
