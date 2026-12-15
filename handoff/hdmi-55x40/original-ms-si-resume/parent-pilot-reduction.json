@@ -1,0 +1,104 @@
+{
+  "native": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "parentDeckSha256": "ade4760f2b85a8c75e9a9f3752ad6e2724ae670b71c6818c5dab1f6385554be7",
+  "pilotDeckSha256": "95445546e28db6b3700d3d46ee48546041bba3d43641839528718921d206985d",
+  "nativeArchiveSha256": "077b4a05d569d64cedf180cde9536212ccab25dabdcaa0eac00e7c66194e69da",
+  "pilotRawArchiveSha256": "8e50d080138d003c74088c3f15b8bfac775a03ff7481fa89347efb573bfdb6ad",
+  "scope": "New hash-bound reduction of existing exact957 traces. No solve/deck recovery, calibrated waves or postfix board claim.",
+  "acceptedPilotEnergyResidualDb": -44.76,
+  "parentHistoricalEnergyResidualDb": -50.24,
+  "port1": "far receiver",
+  "port2": "source side",
+  "ports": {
+    "1": {
+      "commonTimeComparisons": {
+        "port_ut_1": {
+          "matchedSamples": 28,
+          "parentSamples": 46,
+          "maxAbsDifference": 0.0,
+          "relativeRmsDifferenceToParent": 0.0
+        },
+        "port_it_1": {
+          "matchedSamples": 28,
+          "parentSamples": 46,
+          "maxAbsDifference": 0.0,
+          "relativeRmsDifferenceToParent": 0.0
+        }
+      },
+      "parentCapturedEndSeconds": 5.61944888015e-10,
+      "pilotCapSeconds": 3.37166932809e-10,
+      "parentEndVoltageOverPeak": 0.024934924688426677,
+      "parentLast20PercentDissipationFraction": 0.001126279146452358,
+      "parentDissipationAfterPilotCapFraction": 0.40574844299947593,
+      "alignedPassiveCurrentRelativeRmsError": 0.01041309395873612,
+      "longerWindowSensitivity": [
+        {
+          "frequencyHz": 742500000.0,
+          "pilotCapVsLongerParentComplexIntegralDifference": 2.1892134471435756,
+          "note": "Finite-window sensitivity, NOT S21/loss/error bound"
+        },
+        {
+          "frequencyHz": 1485000000.0,
+          "pilotCapVsLongerParentComplexIntegralDifference": 1.1189203912426116,
+          "note": "Finite-window sensitivity, NOT S21/loss/error bound"
+        },
+        {
+          "frequencyHz": 2970000000.0,
+          "pilotCapVsLongerParentComplexIntegralDifference": 0.6084405180842988,
+          "note": "Finite-window sensitivity, NOT S21/loss/error bound"
+        },
+        {
+          "frequencyHz": 4000000000.0,
+          "pilotCapVsLongerParentComplexIntegralDifference": 0.4931883872660602,
+          "note": "Finite-window sensitivity, NOT S21/loss/error bound"
+        }
+      ]
+    },
+    "2": {
+      "commonTimeComparisons": {
+        "port_ut_2": {
+          "matchedSamples": 28,
+          "parentSamples": 46,
+          "maxAbsDifference": 0.0,
+          "relativeRmsDifferenceToParent": 0.0
+        },
+        "port_it_2": {
+          "matchedSamples": 28,
+          "parentSamples": 46,
+          "maxAbsDifference": 0.0,
+          "relativeRmsDifferenceToParent": 0.0
+        }
+      },
+      "parentCapturedEndSeconds": 5.61944888015e-10,
+      "pilotCapSeconds": 3.37166932809e-10,
+      "parentEndVoltageOverPeak": 0.016048499618196488,
+      "parentLast20PercentDissipationFraction": 0.011143842616091202,
+      "parentDissipationAfterPilotCapFraction": 0.016658167731834733,
+      "alignedPassiveCurrentRelativeRmsError": 0.02607081333689335,
+      "longerWindowSensitivity": [
+        {
+          "frequencyHz": 742500000.0,
+          "pilotCapVsLongerParentComplexIntegralDifference": 0.2761274320302322,
+          "note": "Finite-window sensitivity, NOT S21/loss/error bound"
+        },
+        {
+          "frequencyHz": 1485000000.0,
+          "pilotCapVsLongerParentComplexIntegralDifference": 0.1557115719410734,
+          "note": "Finite-window sensitivity, NOT S21/loss/error bound"
+        },
+        {
+          "frequencyHz": 2970000000.0,
+          "pilotCapVsLongerParentComplexIntegralDifference": 0.08455467496200246,
+          "note": "Finite-window sensitivity, NOT S21/loss/error bound"
+        },
+        {
+          "frequencyHz": 4000000000.0,
+          "pilotCapVsLongerParentComplexIntegralDifference": 0.06856311880522502,
+          "note": "Finite-window sensitivity, NOT S21/loss/error bound"
+        }
+      ]
+    }
+  },
+  "calibrationEstablished": false,
+  "postfixQualified": false
+}
