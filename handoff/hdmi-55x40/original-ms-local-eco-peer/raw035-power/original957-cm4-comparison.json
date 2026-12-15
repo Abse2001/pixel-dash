@@ -1,0 +1,86 @@
+{
+  "mode": "3.3",
+  "carrierLoadRail": "3.3",
+  "scope": "CM4_3V3",
+  "pitchMm": 0.025,
+  "copperTemperatureC": 85.0,
+  "selectorMpn": "PT0402-R-070RL",
+  "selectorMaxResistanceOhm": 0.011,
+  "solverSha256": "c951b00b37210bb6f7155f341dc458cc76a6d91ff24816aeeec37c514b50947e",
+  "padGeometrySha256": "ab0420bd220a04041d5684c25c743d108a51a6606f5f919f66fe449e71c5257c",
+  "circuitSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "planSha256": "b0393d7c68e435f758eb5387bf2e8c0320c92bb07fe9b54624edc90a1580dda2",
+  "assumptions": "85.0 C copper, nominal 15.2 um inner/35 um outer, 18 um via plating; DC only; 1.25 A PMIC input stress; 600 mA on one carrier output; approximate layer depths. Regulator feedback references included. Main LDO corners conservatively combine 2% accuracy, 1% line, 1% load; GPIO LDO uses 2%. Excludes connector contact resistance and transient ripple. HDMI uses the JLC06101H-3313 copper stackup and includes MS7210 table 9.2 1080p60 maximum domain currents apportioned across the corresponding pins, both DDC and host I2C pull-ups low, and a 1 mA TLV755P ground-current allowance. HDMI 1.2 V regulator accuracy and load regulation use a combined 2% DC estimate.",
+  "rails": {
+    "CM4_3V3": {
+      "copperLossMw": 2.6078228467451954,
+      "kclResidualA": 5.1514348342607263e-14,
+      "currentA": 0.6176887544483985,
+      "worstDcDropMv": 5.499604470846828,
+      "maxSinkDeltaMv": 0.0,
+      "source": "V_SRC_CM4_3V3",
+      "feedbackReference": "R_CM4_3V3_FB1.pin1",
+      "pitchMm": 0.025,
+      "loadPointDeltaMv": {
+        "J1.pin84": -2.5177801985911747,
+        "J1.pin86": -2.718196928187295,
+        "U_CARRIER_LEVEL.pin14": -5.499604470846828,
+        "U_CARRIER_I2C.pin8": -5.267567533106426,
+        "U_CARRIER_DISCHARGE.pin5": -3.3453226978400186,
+        "R_SDA0_OUT.pin2": -5.40274629822698,
+        "R_SCL0_OUT.pin2": -5.41852734822155,
+        "R_WARM_MR.pin2": -3.2795988651227073,
+        "R_SD_PWR_OUT.pin2": -5.423177021659641,
+        "R_CM4_3V3_FB1.pin1": 0.0
+      },
+      "worstLoadPoints": [
+        {
+          "name": "U_CARRIER_LEVEL.pin14",
+          "deltaMv": -5.499604470846828
+        },
+        {
+          "name": "R_SD_PWR_OUT.pin2",
+          "deltaMv": -5.423177021659641
+        },
+        {
+          "name": "R_SCL0_OUT.pin2",
+          "deltaMv": -5.41852734822155
+        },
+        {
+          "name": "R_SDA0_OUT.pin2",
+          "deltaMv": -5.40274629822698
+        },
+        {
+          "name": "U_CARRIER_I2C.pin8",
+          "deltaMv": -5.267567533106426
+        },
+        {
+          "name": "U_CARRIER_DISCHARGE.pin5",
+          "deltaMv": -3.3453226978400186
+        },
+        {
+          "name": "R_WARM_MR.pin2",
+          "deltaMv": -3.2795988651227073
+        },
+        {
+          "name": "J1.pin86",
+          "deltaMv": -2.718196928187295
+        },
+        {
+          "name": "J1.pin84",
+          "deltaMv": -2.5177801985911747
+        },
+        {
+          "name": "R_CM4_3V3_FB1.pin1",
+          "deltaMv": 0.0
+        }
+      ],
+      "lowDcAtConnector": 3.218379768412792,
+      "highDcAtConnector": 3.379424336383005,
+      "highNoLoad": 3.379424336383005,
+      "remainingLowBudgetMv": 0.8797684127923748,
+      "remainingHighBudgetMv": 3.0756636169941842
+    }
+  },
+  "dcFailures": []
+}

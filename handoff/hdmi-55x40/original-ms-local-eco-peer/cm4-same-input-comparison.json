@@ -1,0 +1,29 @@
+{
+  "oldNativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "newNativeSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+  "sameInputs": {
+    "planSha256": "b0393d7c68e435f758eb5387bf2e8c0320c92bb07fe9b54624edc90a1580dda2",
+    "solverSha256": "c951b00b37210bb6f7155f341dc458cc76a6d91ff24816aeeec37c514b50947e",
+    "pitchMm": 0.025,
+    "copperTemperatureC": 85.0
+  },
+  "receiptHashes": {
+    "/workspace/hdmi-ms-raw957-cm4-comparison/module/dist/rail-drop-3.3v-carrier-3.3v-subset-c0f96f4803.json": "b692307b5beef524eb10d8e1ee65d1d506eb67df46fbb0338ef80ea1db27b6a4",
+    "/workspace/hdmi-ms-raw035-power/module/dist/rail-drop-3.3v-carrier-3.3v.json": "8a879dfeadbc7d98bb2e2e231c343e6693c07a65a932e9143b30f0d165cc6b14"
+  },
+  "loadPointDifferenceMv": {
+    "J1.pin84": -1.341149413747189e-13,
+    "J1.pin86": -1.3633538742396922e-13,
+    "U_CARRIER_LEVEL.pin14": -8.289369191061269e-12,
+    "U_CARRIER_I2C.pin8": -7.480238650714455e-12,
+    "U_CARRIER_DISCHARGE.pin5": -3.732125719579926e-12,
+    "R_SDA0_OUT.pin2": -8.326672684688674e-12,
+    "R_SCL0_OUT.pin2": -8.569145393266808e-12,
+    "R_WARM_MR.pin2": -3.6211034171174106e-12,
+    "R_SD_PWR_OUT.pin2": -0.0017963190621159697,
+    "R_CM4_3V3_FB1.pin1": 0.0
+  },
+  "lowDcDifferenceV": 0.0,
+  "changedBranchCurrentA": 0.00033,
+  "scope": "Same exact plan/mesh/solver. New local reroute feeds R_SD_PWR_OUT control pullup, not 600mA main carrier path; DC only, no connector/contact/transient qualification."
+}

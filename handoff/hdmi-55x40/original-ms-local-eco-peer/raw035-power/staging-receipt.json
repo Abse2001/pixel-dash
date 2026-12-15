@@ -1,0 +1,2477 @@
+{
+  "scope": "Current RAW035 source-bound default3.3 stage; no historical4partfit or archivedDCpass",
+  "nativeSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+  "planParentSha256": "a6ef54e9eca7328c2d5e52de32eece5048342efce781f807c7e24dce1bcc9e11",
+  "planSha256": "b0393d7c68e435f758eb5387bf2e8c0320c92bb07fe9b54624edc90a1580dda2",
+  "partChanges": [
+    {
+      "reference": "J2",
+      "before": {
+        "name": "J2",
+        "part": "DF40_100",
+        "x": -52.7,
+        "y": 0.040000000000000036,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "USB_ID_CARRIER",
+          "pin3": "USB0_DM",
+          "pin5": "USB0_DP",
+          "pin7": "GND",
+          "pin8": "GND",
+          "pin13": "GND",
+          "pin14": "GND",
+          "pin19": "GND",
+          "pin20": "GND",
+          "pin25": "GND",
+          "pin26": "GND",
+          "pin31": "GND",
+          "pin32": "GND",
+          "pin37": "GND",
+          "pin38": "GND",
+          "pin44": "GND",
+          "pin50": "GND",
+          "pin51": "HDMI0_CEC",
+          "pin53": "HDMI0_HOTPLUG",
+          "pin55": "GND",
+          "pin56": "GND",
+          "pin61": "GND",
+          "pin62": "GND",
+          "pin67": "GND",
+          "pin68": "GND",
+          "pin70": "HDMI0_TX2_P",
+          "pin72": "HDMI0_TX2_N",
+          "pin73": "GND",
+          "pin74": "GND",
+          "pin76": "HDMI0_TX1_P",
+          "pin78": "HDMI0_TX1_N",
+          "pin79": "GND",
+          "pin80": "GND",
+          "pin82": "HDMI0_TX0_P",
+          "pin84": "HDMI0_TX0_N",
+          "pin85": "GND",
+          "pin86": "GND",
+          "pin88": "HDMI0_CLK_P",
+          "pin90": "HDMI0_CLK_N",
+          "pin91": "GND",
+          "pin92": "GND",
+          "pin97": "GND",
+          "pin98": "GND",
+          "pin99": "HDMI0_SDA",
+          "pin100": "HDMI0_SCL"
+        }
+      },
+      "after": {
+        "name": "J2",
+        "part": "DF40_100",
+        "x": -52.7,
+        "y": 0.03999999999999915,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "USB_ID_CARRIER",
+          "pin3": "USB0_DM",
+          "pin5": "USB0_DP",
+          "pin7": "GND",
+          "pin8": "GND",
+          "pin13": "GND",
+          "pin14": "GND",
+          "pin19": "GND",
+          "pin20": "GND",
+          "pin25": "GND",
+          "pin26": "GND",
+          "pin31": "GND",
+          "pin32": "GND",
+          "pin37": "GND",
+          "pin38": "GND",
+          "pin44": "GND",
+          "pin50": "GND",
+          "pin51": "HDMI0_CEC",
+          "pin53": "HDMI0_HOTPLUG",
+          "pin55": "GND",
+          "pin56": "GND",
+          "pin61": "GND",
+          "pin62": "GND",
+          "pin67": "GND",
+          "pin68": "GND",
+          "pin70": "HDMI0_TX2_P",
+          "pin72": "HDMI0_TX2_N",
+          "pin73": "GND",
+          "pin74": "GND",
+          "pin76": "HDMI0_TX1_P",
+          "pin78": "HDMI0_TX1_N",
+          "pin79": "GND",
+          "pin80": "GND",
+          "pin82": "HDMI0_TX0_P",
+          "pin84": "HDMI0_TX0_N",
+          "pin85": "GND",
+          "pin86": "GND",
+          "pin88": "HDMI0_CLK_P",
+          "pin90": "HDMI0_CLK_N",
+          "pin91": "GND",
+          "pin92": "GND",
+          "pin97": "GND",
+          "pin98": "GND",
+          "pin99": "HDMI0_SDA",
+          "pin100": "HDMI0_SCL"
+        }
+      }
+    },
+    {
+      "reference": "Y_OSC0",
+      "before": {
+        "name": "Y_OSC0",
+        "part": "XTAL_24M",
+        "x": -43.55,
+        "y": 4.8,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin3": "OSC0_IN",
+          "pin1": "OSC0_OUT",
+          "pin2": "GND",
+          "pin4": "GND"
+        }
+      },
+      "after": {
+        "name": "Y_OSC0",
+        "part": "XTAL_24M",
+        "x": -43.55,
+        "y": 4.800000000000001,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin3": "OSC0_IN",
+          "pin1": "OSC0_OUT",
+          "pin2": "GND",
+          "pin4": "GND"
+        }
+      }
+    },
+    {
+      "reference": "C_OSC0_OUT",
+      "before": {
+        "name": "C_OSC0_OUT",
+        "part": "C15P_0402",
+        "x": -41.4,
+        "y": 3.7,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin2": "OSC0_OUT",
+          "pin1": "GND"
+        }
+      },
+      "after": {
+        "name": "C_OSC0_OUT",
+        "part": "C15P_0402",
+        "x": -41.4,
+        "y": 3.6999999999999993,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin2": "OSC0_OUT",
+          "pin1": "GND"
+        }
+      }
+    },
+    {
+      "reference": "C_PMIC_OUT3",
+      "before": {
+        "name": "C_PMIC_OUT3",
+        "part": "C10U_0603",
+        "x": -29.9,
+        "y": 9.7,
+        "rot": 270,
+        "layer": "top",
+        "nets": {
+          "pin1": "VDD_CORE",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_PMIC_OUT3",
+        "part": "C10U_0603",
+        "x": -29.750000000000004,
+        "y": 9.7,
+        "rot": 270,
+        "layer": "top",
+        "nets": {
+          "pin1": "VDD_CORE",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "R_GLOBAL_EN",
+      "before": {
+        "name": "R_GLOBAL_EN",
+        "part": "R100K_0402",
+        "x": -28.8,
+        "y": 27.4,
+        "rot": 180,
+        "layer": "top",
+        "nets": {
+          "pin1": "GLOBAL_EN",
+          "pin2": "VIN_5V"
+        }
+      },
+      "after": {
+        "name": "R_GLOBAL_EN",
+        "part": "R100K_0402",
+        "x": -28.800000000000004,
+        "y": 27.55,
+        "rot": 180,
+        "layer": "top",
+        "nets": {
+          "pin1": "GLOBAL_EN",
+          "pin2": "VIN_5V"
+        }
+      }
+    },
+    {
+      "reference": "C_CM4_3V3_IN",
+      "before": {
+        "name": "C_CM4_3V3_IN",
+        "part": "C4U7_0402",
+        "x": -68.3,
+        "y": 30.6,
+        "rot": 0,
+        "layer": "top",
+        "nets": {
+          "pin1": "VIN_5V",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_CM4_3V3_IN",
+        "part": "C4U7_0402",
+        "x": -68.30000000000001,
+        "y": 30.8,
+        "rot": 0,
+        "layer": "top",
+        "nets": {
+          "pin1": "VIN_5V",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "C_CM4_1V8_IN",
+      "before": {
+        "name": "C_CM4_1V8_IN",
+        "part": "C4U7_0402",
+        "x": -69.5,
+        "y": 35.8,
+        "rot": 0,
+        "layer": "top",
+        "nets": {
+          "pin1": "VIN_5V",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_CM4_1V8_IN",
+        "part": "C4U7_0402",
+        "x": -69.5,
+        "y": 36.0,
+        "rot": 0,
+        "layer": "top",
+        "nets": {
+          "pin1": "VIN_5V",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "C_CM4_1V8_OUT",
+      "before": {
+        "name": "C_CM4_1V8_OUT",
+        "part": "C10U_0603",
+        "x": -67.3,
+        "y": 36,
+        "rot": 180,
+        "layer": "top",
+        "nets": {
+          "pin1": "CM4_1V8",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_CM4_1V8_OUT",
+        "part": "C10U_0603",
+        "x": -67.30000000000001,
+        "y": 36.15,
+        "rot": 180,
+        "layer": "top",
+        "nets": {
+          "pin1": "CM4_1V8",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "R_CM4_1V8_FB1",
+      "before": {
+        "name": "R_CM4_1V8_FB1",
+        "part": "R2K_0P1_0402",
+        "x": -70.2,
+        "y": 31.8,
+        "rot": 0,
+        "layer": "top",
+        "nets": {
+          "pin1": "CM4_1V8",
+          "pin2": "CM4_FB1"
+        }
+      },
+      "after": {
+        "name": "R_CM4_1V8_FB1",
+        "part": "R2K_0P1_0402",
+        "x": -70.2,
+        "y": 31.65,
+        "rot": 0,
+        "layer": "top",
+        "nets": {
+          "pin1": "CM4_1V8",
+          "pin2": "CM4_FB1"
+        }
+      }
+    },
+    {
+      "reference": "R_PU_RUN_PG",
+      "before": {
+        "name": "R_PU_RUN_PG",
+        "part": "R10K_0402",
+        "x": -34.1,
+        "y": 8,
+        "rot": 270,
+        "layer": "top",
+        "nets": {
+          "pin1": "RUN_PG",
+          "pin2": "VDD_3V3"
+        }
+      },
+      "after": {
+        "name": "R_PU_RUN_PG",
+        "part": "R10K_0402",
+        "x": -34.1,
+        "y": 7.699999999999999,
+        "rot": 270,
+        "layer": "top",
+        "nets": {
+          "pin1": "RUN_PG",
+          "pin2": "VDD_3V3"
+        }
+      }
+    },
+    {
+      "reference": "C_SRAM_CORE",
+      "before": {
+        "name": "C_SRAM_CORE",
+        "part": "C1U_0402",
+        "x": -45.6,
+        "y": 19.15,
+        "rot": 45.0091,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "CAP_VDD_SRAM_CORE",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_SRAM_CORE",
+        "part": "C1U_0402",
+        "x": -45.6,
+        "y": 19.15,
+        "rot": 45.00909999999999,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "CAP_VDD_SRAM_CORE",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "C_CAP_RTC",
+      "before": {
+        "name": "C_CAP_RTC",
+        "part": "C1U_0402",
+        "x": -47.3802,
+        "y": 19.7449,
+        "rot": 221.5481,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "CAP_VDD_RTC",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_CAP_RTC",
+        "part": "C1U_0402",
+        "x": -47.3802,
+        "y": 19.7449,
+        "rot": 221.54810000000003,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "CAP_VDD_RTC",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "C_R10",
+      "before": {
+        "name": "C_R10",
+        "part": "C100N_0402",
+        "x": -44.2051,
+        "y": 10.2448,
+        "rot": 111.0962,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "VDD_1V8",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_R10",
+        "part": "C100N_0402",
+        "x": -44.2051,
+        "y": 10.2448,
+        "rot": 111.09619999999995,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "VDD_1V8",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "C_R11",
+      "before": {
+        "name": "C_R11",
+        "part": "C100N_0402",
+        "x": -43.4052,
+        "y": 10.2448,
+        "rot": 111.0989,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "VDD_1V8",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_R11",
+        "part": "C100N_0402",
+        "x": -43.4052,
+        "y": 10.2448,
+        "rot": 111.09890000000001,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "VDD_1V8",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "C_H15",
+      "before": {
+        "name": "C_H15",
+        "part": "C100N_0402",
+        "x": -40.2051,
+        "y": 16.0448,
+        "rot": 122.5681,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "VDD_1V8",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_H15",
+        "part": "C100N_0402",
+        "x": -40.2051,
+        "y": 16.0448,
+        "rot": 122.56810000000002,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "VDD_1V8",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "C_N16",
+      "before": {
+        "name": "C_N16",
+        "part": "C100N_0402",
+        "x": -39.4052,
+        "y": 12.8448,
+        "rot": 248.504,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "VDD_1V8",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_N16",
+        "part": "C100N_0402",
+        "x": -39.4052,
+        "y": 12.8448,
+        "rot": 248.50399999999996,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "VDD_1V8",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "C_HS_CPU_U1",
+      "before": {
+        "name": "C_HS_CPU_U1",
+        "part": "C100N_0201",
+        "x": -45.7684,
+        "y": 16.2063,
+        "rot": 148.1921,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "GND",
+          "pin2": "VDDS_DDR"
+        }
+      },
+      "after": {
+        "name": "C_HS_CPU_U1",
+        "part": "C100N_0201",
+        "x": -45.7684,
+        "y": 16.2063,
+        "rot": 148.19209999999998,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "GND",
+          "pin2": "VDDS_DDR"
+        }
+      }
+    },
+    {
+      "reference": "C_HS_CPU_U2",
+      "before": {
+        "name": "C_HS_CPU_U2",
+        "part": "C100N_0201",
+        "x": -45.7684,
+        "y": 15.4065,
+        "rot": 148.1962,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "GND",
+          "pin2": "VDDS_DDR"
+        }
+      },
+      "after": {
+        "name": "C_HS_CPU_U2",
+        "part": "C100N_0201",
+        "x": -45.7684,
+        "y": 15.4065,
+        "rot": 148.19619999999998,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "GND",
+          "pin2": "VDDS_DDR"
+        }
+      }
+    },
+    {
+      "reference": "C_HS_CPU_U3",
+      "before": {
+        "name": "C_HS_CPU_U3",
+        "part": "C100N_0201",
+        "x": -45.0186,
+        "y": 14.9564,
+        "rot": 228.6871,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "GND",
+          "pin2": "VDDS_DDR"
+        }
+      },
+      "after": {
+        "name": "C_HS_CPU_U3",
+        "part": "C100N_0201",
+        "x": -45.0186,
+        "y": 14.9564,
+        "rot": 228.68709999999996,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "GND",
+          "pin2": "VDDS_DDR"
+        }
+      }
+    },
+    {
+      "reference": "C_HS_CPU_X4",
+      "before": {
+        "name": "C_HS_CPU_X4",
+        "part": "C100N_0402",
+        "x": -53.4,
+        "y": 7.7,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "VDDS_DDR",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_HS_CPU_X4",
+        "part": "C100N_0402",
+        "x": -53.4,
+        "y": 7.699999999999999,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "VDDS_DDR",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "C_BULK_3V3",
+      "before": {
+        "name": "C_BULK_3V3",
+        "part": "C10U_0603",
+        "x": -36.2,
+        "y": 4.2,
+        "rot": 0,
+        "layer": "top",
+        "nets": {
+          "pin1": "GPIO_IO",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_BULK_3V3",
+        "part": "C10U_0603",
+        "x": -36.2,
+        "y": 4.199999999999999,
+        "rot": 0,
+        "layer": "top",
+        "nets": {
+          "pin1": "GPIO_IO",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "R_VREF_BOT",
+      "before": {
+        "name": "R_VREF_BOT",
+        "part": "R1K_0402",
+        "x": -58,
+        "y": 4.7,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "DDR_VREF",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "R_VREF_BOT",
+        "part": "R1K_0402",
+        "x": -58.0,
+        "y": 4.699999999999999,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "DDR_VREF",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "C_VREF_DIV",
+      "before": {
+        "name": "C_VREF_DIV",
+        "part": "C100N_0402",
+        "x": -58,
+        "y": 6.3,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "DDR_VREF",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_VREF_DIV",
+        "part": "C100N_0402",
+        "x": -58.0,
+        "y": 6.300000000000001,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "DDR_VREF",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "C_HS_CPU_U4",
+      "before": {
+        "name": "C_HS_CPU_U4",
+        "part": "C100N_0201",
+        "x": -44.2185,
+        "y": 14.1566,
+        "rot": 228.6834,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "GND",
+          "pin2": "VDDS_DDR"
+        }
+      },
+      "after": {
+        "name": "C_HS_CPU_U4",
+        "part": "C100N_0201",
+        "x": -44.2185,
+        "y": 14.1566,
+        "rot": 228.68339999999998,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "GND",
+          "pin2": "VDDS_DDR"
+        }
+      }
+    },
+    {
+      "reference": "C_HS_CPU_U5",
+      "before": {
+        "name": "C_HS_CPU_U5",
+        "part": "C100N_0201",
+        "x": -44.1935,
+        "y": 13.3315,
+        "rot": 221.3087,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "GND",
+          "pin2": "VDDS_DDR"
+        }
+      },
+      "after": {
+        "name": "C_HS_CPU_U5",
+        "part": "C100N_0201",
+        "x": -44.1935,
+        "y": 13.3315,
+        "rot": 221.30870000000002,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "GND",
+          "pin2": "VDDS_DDR"
+        }
+      }
+    },
+    {
+      "reference": "C_HS_CPU_U6",
+      "before": {
+        "name": "C_HS_CPU_U6",
+        "part": "C100N_0201",
+        "x": -43.3937,
+        "y": 14.5814,
+        "rot": 140.7755,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "GND",
+          "pin2": "VDDS_DDR"
+        }
+      },
+      "after": {
+        "name": "C_HS_CPU_U6",
+        "part": "C100N_0201",
+        "x": -43.3937,
+        "y": 14.5814,
+        "rot": 140.77549999999997,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "GND",
+          "pin2": "VDDS_DDR"
+        }
+      }
+    },
+    {
+      "reference": "C_HS_CPU_U7",
+      "before": {
+        "name": "C_HS_CPU_U7",
+        "part": "C100N_0201",
+        "x": -51.8686,
+        "y": 8.4064,
+        "rot": 348.1306,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "GND",
+          "pin2": "VDDS_DDR"
+        }
+      },
+      "after": {
+        "name": "C_HS_CPU_U7",
+        "part": "C100N_0201",
+        "x": -51.8686,
+        "y": 8.4064,
+        "rot": 348.13059999999996,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "GND",
+          "pin2": "VDDS_DDR"
+        }
+      }
+    },
+    {
+      "reference": "C_HS_CPU_U8",
+      "before": {
+        "name": "C_HS_CPU_U8",
+        "part": "C100N_0201",
+        "x": -43.7937,
+        "y": 8.1564,
+        "rot": 45.0012,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "GND",
+          "pin2": "VDDS_DDR"
+        }
+      },
+      "after": {
+        "name": "C_HS_CPU_U8",
+        "part": "C100N_0201",
+        "x": -43.7937,
+        "y": 8.1564,
+        "rot": 45.00119999999998,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "GND",
+          "pin2": "VDDS_DDR"
+        }
+      }
+    },
+    {
+      "reference": "C_HS_CPU_T15",
+      "before": {
+        "name": "C_HS_CPU_T15",
+        "part": "C100N_0402",
+        "x": -48.3,
+        "y": 7.95,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "VDDS_DDR",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_HS_CPU_T15",
+        "part": "C100N_0402",
+        "x": -48.3,
+        "y": 7.949999999999999,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "VDDS_DDR",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "C_HS_CPU_T17",
+      "before": {
+        "name": "C_HS_CPU_T17",
+        "part": "C100N_0402",
+        "x": -46.7,
+        "y": 7.95,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "VDDS_DDR",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_HS_CPU_T17",
+        "part": "C100N_0402",
+        "x": -46.7,
+        "y": 7.949999999999999,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "VDDS_DDR",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "R_SYSBOOT0",
+      "before": {
+        "name": "R_SYSBOOT0",
+        "part": "R1K8_0201",
+        "x": -54.5001,
+        "y": 7.95,
+        "rot": 90,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "SYSBOOT0",
+          "pin2": "GPIO_IO"
+        }
+      },
+      "after": {
+        "name": "R_SYSBOOT0",
+        "part": "R1K8_0201",
+        "x": -54.5001,
+        "y": 7.949999999999999,
+        "rot": 90,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "SYSBOOT0",
+          "pin2": "GPIO_IO"
+        }
+      }
+    },
+    {
+      "reference": "R_SYSBOOT1",
+      "before": {
+        "name": "R_SYSBOOT1",
+        "part": "R1K8_0201",
+        "x": -53.4,
+        "y": 6.95,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "SYSBOOT1",
+          "pin2": "GPIO_IO"
+        }
+      },
+      "after": {
+        "name": "R_SYSBOOT1",
+        "part": "R1K8_0201",
+        "x": -53.4,
+        "y": 6.949999999999999,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "SYSBOOT1",
+          "pin2": "GPIO_IO"
+        }
+      }
+    },
+    {
+      "reference": "R_SYSBOOT2",
+      "before": {
+        "name": "R_SYSBOOT2",
+        "part": "R1K8_0201",
+        "x": -47.5,
+        "y": 2.9,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "SYSBOOT2",
+          "pin2": "GPIO_IO"
+        }
+      },
+      "after": {
+        "name": "R_SYSBOOT2",
+        "part": "R1K8_0201",
+        "x": -47.5,
+        "y": 2.9000000000000004,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "SYSBOOT2",
+          "pin2": "GPIO_IO"
+        }
+      }
+    },
+    {
+      "reference": "R_SYSBOOT4",
+      "before": {
+        "name": "R_SYSBOOT4",
+        "part": "R1K8_0201",
+        "x": -55.1001,
+        "y": 7.9501,
+        "rot": 90,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "SYSBOOT4",
+          "pin2": "GPIO_IO"
+        }
+      },
+      "after": {
+        "name": "R_SYSBOOT4",
+        "part": "R1K8_0201",
+        "x": -55.1001,
+        "y": 7.950099999999999,
+        "rot": 90,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "SYSBOOT4",
+          "pin2": "GPIO_IO"
+        }
+      }
+    },
+    {
+      "reference": "R_SYSBOOT10",
+      "before": {
+        "name": "R_SYSBOOT10",
+        "part": "R1K8_0201",
+        "x": -64.65,
+        "y": -0.15,
+        "rot": 180,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "SYSBOOT10_HDMI",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "R_SYSBOOT10",
+        "part": "R1K8_0201",
+        "x": -64.65,
+        "y": -0.14999999999999858,
+        "rot": 180,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "SYSBOOT10_HDMI",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "R_SYSBOOT12",
+      "before": {
+        "name": "R_SYSBOOT12",
+        "part": "R1K8_0201",
+        "x": -69.5,
+        "y": -2.3,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "SYSBOOT12",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "R_SYSBOOT12",
+        "part": "R1K8_0201",
+        "x": -69.5,
+        "y": -2.3000000000000007,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "SYSBOOT12",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "R_SYSBOOT15",
+      "before": {
+        "name": "R_SYSBOOT15",
+        "part": "R1K8_0201",
+        "x": -56.7,
+        "y": 2.85,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "SYSBOOT15",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "R_SYSBOOT15",
+        "part": "R1K8_0201",
+        "x": -56.7,
+        "y": 2.8499999999999996,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "SYSBOOT15",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "Q_CARRIER_DISCHARGE",
+      "before": {
+        "name": "Q_CARRIER_DISCHARGE",
+        "part": "NFET_DMN2053UW",
+        "x": -24.9,
+        "y": 10.9,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin1": "CM4_DUMP_GATE",
+          "pin2": "GND",
+          "pin3": "CM4_DUMP_DRAIN"
+        }
+      },
+      "after": {
+        "name": "Q_CARRIER_DISCHARGE",
+        "part": "DMN2053UW-7",
+        "x": -24.9,
+        "y": 10.9,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin1": "CM4_DUMP_GATE",
+          "pin2": "GND",
+          "pin3": "CM4_DUMP_DRAIN"
+        }
+      }
+    },
+    {
+      "reference": "U_EXTRST",
+      "before": {
+        "name": "U_EXTRST",
+        "part": "RESET_TPS3808",
+        "x": -36,
+        "y": 32.8,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin1": "NEXTRST_OUT",
+          "pin2": "GND",
+          "pin3": "NEXTRST_MR",
+          "pin4": "EXTRST_CT",
+          "pin5": "RUN_PG",
+          "pin6": "CM4_3V3"
+        }
+      },
+      "after": {
+        "name": "U_EXTRST",
+        "part": "TPS3808G01DBVR",
+        "x": -36.0,
+        "y": 32.8,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin1": "NEXTRST_OUT",
+          "pin2": "GND",
+          "pin3": "NEXTRST_MR",
+          "pin4": "EXTRST_CT",
+          "pin5": "RUN_PG",
+          "pin6": "CM4_3V3"
+        }
+      }
+    },
+    {
+      "reference": "C_TX_A",
+      "before": {
+        "name": "C_TX_A",
+        "part": "C100N_0402",
+        "x": -35,
+        "y": 3.1,
+        "rot": 0,
+        "layer": "top",
+        "nets": {
+          "pin1": "GPIO_IO",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_TX_A",
+        "part": "C100N_0402",
+        "x": -35.0,
+        "y": 3.0999999999999996,
+        "rot": 0,
+        "layer": "top",
+        "nets": {
+          "pin1": "GPIO_IO",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "C_TX_B",
+      "before": {
+        "name": "C_TX_B",
+        "part": "C100N_0402",
+        "x": -31,
+        "y": 3.1,
+        "rot": 0,
+        "layer": "top",
+        "nets": {
+          "pin1": "CM4_3V3",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_TX_B",
+        "part": "C100N_0402",
+        "x": -31.0,
+        "y": 3.0999999999999996,
+        "rot": 0,
+        "layer": "top",
+        "nets": {
+          "pin1": "CM4_3V3",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "C_I2C_A",
+      "before": {
+        "name": "C_I2C_A",
+        "part": "C100N_0402",
+        "x": -30.6,
+        "y": 6.7,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin1": "GPIO_IO",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_I2C_A",
+        "part": "C100N_0402",
+        "x": -30.6,
+        "y": 6.699999999999999,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin1": "GPIO_IO",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "R_SCL0_OUT",
+      "before": {
+        "name": "R_SCL0_OUT",
+        "part": "R1K8_0402",
+        "x": -32.5,
+        "y": 5.7,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin1": "SCL0_OUT",
+          "pin2": "CM4_3V3"
+        }
+      },
+      "after": {
+        "name": "R_SCL0_OUT",
+        "part": "R1K8_0402",
+        "x": -32.5,
+        "y": 5.699999999999999,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin1": "SCL0_OUT",
+          "pin2": "CM4_3V3"
+        }
+      }
+    },
+    {
+      "reference": "U_CM4_PG1",
+      "before": {
+        "name": "U_CM4_PG1",
+        "part": "RESET_TPS3808_G18",
+        "x": -60,
+        "y": 1.4,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin1": "RUN_PG",
+          "pin2": "GND",
+          "pin3": "VDDS_RTC",
+          "pin5": "CM4_1V8",
+          "pin6": "VDDS_RTC"
+        }
+      },
+      "after": {
+        "name": "U_CM4_PG1",
+        "part": "RESET_TPS3808_G18",
+        "x": -60.0,
+        "y": 1.4000000000000004,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin1": "RUN_PG",
+          "pin2": "GND",
+          "pin3": "VDDS_RTC",
+          "pin5": "CM4_1V8",
+          "pin6": "VDDS_RTC"
+        }
+      }
+    },
+    {
+      "reference": "C_CM4_PG1",
+      "before": {
+        "name": "C_CM4_PG1",
+        "part": "C100N_0402",
+        "x": -61.575,
+        "y": -1.525,
+        "rot": 270,
+        "layer": "top",
+        "nets": {
+          "pin1": "VDDS_RTC",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_CM4_PG1",
+        "part": "C100N_0402",
+        "x": -61.575,
+        "y": -1.5249999999999986,
+        "rot": 270,
+        "layer": "top",
+        "nets": {
+          "pin1": "VDDS_RTC",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "U_GPIO_1V8",
+      "before": {
+        "name": "U_GPIO_1V8",
+        "part": "LDO_GPIO_1V8",
+        "x": -56,
+        "y": 0.1,
+        "rot": 0,
+        "layer": "top",
+        "nets": {
+          "pin1": "GPIO_1V8",
+          "pin3": "GND",
+          "pin4": "VDD_3V3",
+          "pin6": "VDD_3V3",
+          "pin7": "GND"
+        }
+      },
+      "after": {
+        "name": "U_GPIO_1V8",
+        "part": "LDO_GPIO_1V8",
+        "x": -56.0,
+        "y": 0.10000000000000142,
+        "rot": 0,
+        "layer": "top",
+        "nets": {
+          "pin1": "GPIO_1V8",
+          "pin3": "GND",
+          "pin4": "VDD_3V3",
+          "pin6": "VDD_3V3",
+          "pin7": "GND"
+        }
+      }
+    },
+    {
+      "reference": "C_GPIO_LDO_IN",
+      "before": {
+        "name": "C_GPIO_LDO_IN",
+        "part": "C10U_0603",
+        "x": -53.2,
+        "y": 0.1,
+        "rot": 0,
+        "layer": "top",
+        "nets": {
+          "pin1": "VDD_3V3",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_GPIO_LDO_IN",
+        "part": "C10U_0603",
+        "x": -53.2,
+        "y": 0.10000000000000142,
+        "rot": 0,
+        "layer": "top",
+        "nets": {
+          "pin1": "VDD_3V3",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "C_GPIO_LDO_OUT",
+      "before": {
+        "name": "C_GPIO_LDO_OUT",
+        "part": "C4U7_0402",
+        "x": -57.7,
+        "y": 0.1,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin1": "GPIO_1V8",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_GPIO_LDO_OUT",
+        "part": "C4U7_0402",
+        "x": -57.7,
+        "y": 0.10000000000000142,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin1": "GPIO_1V8",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "R_GPIO_3V3",
+      "before": {
+        "name": "R_GPIO_3V3",
+        "part": "R0_0402",
+        "x": -53,
+        "y": 2.2,
+        "rot": 0,
+        "layer": "top",
+        "nets": {
+          "pin1": "VDD_3V3",
+          "pin2": "GPIO_IO"
+        }
+      },
+      "after": {
+        "name": "R_GPIO_3V3",
+        "part": "R0_0402",
+        "x": -53.0,
+        "y": 2.1999999999999993,
+        "rot": 0,
+        "layer": "top",
+        "nets": {
+          "pin1": "VDD_3V3",
+          "pin2": "GPIO_IO"
+        }
+      }
+    },
+    {
+      "reference": "R_GPIO_1V8",
+      "before": {
+        "name": "R_GPIO_1V8",
+        "part": "R0_0402",
+        "x": -51.3,
+        "y": 2.2,
+        "rot": 0,
+        "layer": "top",
+        "nets": {
+          "pin1": "GPIO_1V8",
+          "pin2": "GPIO_IO"
+        },
+        "dnp": true
+      },
+      "after": {
+        "name": "R_GPIO_1V8",
+        "part": "R0_0402",
+        "x": -51.3,
+        "y": 2.1999999999999993,
+        "rot": 0,
+        "layer": "top",
+        "nets": {
+          "pin1": "GPIO_1V8",
+          "pin2": "GPIO_IO"
+        },
+        "dnp": true
+      }
+    },
+    {
+      "reference": "C_BANK2_BULK",
+      "before": {
+        "name": "C_BANK2_BULK",
+        "part": "C10U_0603",
+        "x": -44.95,
+        "y": 3.05,
+        "rot": 180,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "PMIC_LDO2",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_BANK2_BULK",
+        "part": "C10U_0603",
+        "x": -44.95,
+        "y": 3.0500000000000007,
+        "rot": 180,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "PMIC_LDO2",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "U_CPU_COLD",
+      "before": {
+        "name": "U_CPU_COLD",
+        "part": "BUF_LVC1G07",
+        "x": -48.8,
+        "y": 1.9,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin2": "RUN_PG",
+          "pin3": "GND",
+          "pin4": "CPU_PORZ",
+          "pin5": "GPIO_IO"
+        }
+      },
+      "after": {
+        "name": "U_CPU_COLD",
+        "part": "BUF_LVC1G07",
+        "x": -48.8,
+        "y": 1.9000000000000021,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin2": "RUN_PG",
+          "pin3": "GND",
+          "pin4": "CPU_PORZ",
+          "pin5": "GPIO_IO"
+        }
+      }
+    },
+    {
+      "reference": "C_CPU_COLD",
+      "before": {
+        "name": "C_CPU_COLD",
+        "part": "C100N_0402",
+        "x": -50.9,
+        "y": 3.4,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin1": "GPIO_IO",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_CPU_COLD",
+        "part": "C100N_0402",
+        "x": -50.95,
+        "y": 3.4000000000000004,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin1": "GPIO_IO",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "R_CPU_PORZ",
+      "before": {
+        "name": "R_CPU_PORZ",
+        "part": "R10K_0402",
+        "x": -52.2,
+        "y": 3.8,
+        "rot": 0,
+        "layer": "top",
+        "nets": {
+          "pin1": "CPU_PORZ",
+          "pin2": "GPIO_IO"
+        }
+      },
+      "after": {
+        "name": "R_CPU_PORZ",
+        "part": "R10K_0402",
+        "x": -52.2,
+        "y": 3.8000000000000007,
+        "rot": 0,
+        "layer": "top",
+        "nets": {
+          "pin1": "CPU_PORZ",
+          "pin2": "GPIO_IO"
+        }
+      }
+    },
+    {
+      "reference": "U_HDMI",
+      "before": {
+        "name": "U_HDMI",
+        "part": "MS7210",
+        "x": -66.75,
+        "y": 3.2,
+        "rot": 180,
+        "layer": "top",
+        "nets": {
+          "pin2": "GND",
+          "pin3": "GND",
+          "pin4": "GND",
+          "pin5": "GND",
+          "pin6": "GND",
+          "pin7": "GND",
+          "pin32": "GND",
+          "pin41": "GND",
+          "pin42": "GND",
+          "pin43": "GND",
+          "pin50": "GND",
+          "pin52": "GND",
+          "pin59": "GND",
+          "pin60": "GND",
+          "pin61": "GND",
+          "pin65": "GND",
+          "pin1": "GPIO_IO",
+          "pin34": "GPIO_IO",
+          "pin13": "HDMI_3V3",
+          "pin19": "HDMI_AVDD33",
+          "pin8": "HDMI_1V2",
+          "pin18": "HDMI_1V2",
+          "pin23": "HDMI_AVDD12",
+          "pin28": "HDMI_AVDD12",
+          "pin35": "HDMI_1V2",
+          "pin11": "HDMI_I2C_SDA",
+          "pin12": "HDMI_I2C_SCL",
+          "pin14": "HDMI0_HOTPLUG",
+          "pin15": "HDMI0_SDA",
+          "pin16": "HDMI0_SCL",
+          "pin17": "HDMI0_CEC",
+          "pin20": "HDMI_REXT",
+          "pin33": "HDMI_RST_N",
+          "pin21": "HDMI0_CLK_N",
+          "pin22": "HDMI0_CLK_P",
+          "pin24": "HDMI0_TX0_N",
+          "pin25": "HDMI0_TX0_P",
+          "pin26": "HDMI0_TX1_N",
+          "pin27": "HDMI0_TX1_P",
+          "pin29": "HDMI0_TX2_N",
+          "pin30": "HDMI0_TX2_P",
+          "pin36": "SYSBOOT15",
+          "pin37": "SYSBOOT14",
+          "pin38": "SYSBOOT13",
+          "pin39": "SYSBOOT12_HDMI",
+          "pin40": "SYSBOOT11",
+          "pin44": "SYSBOOT10_HDMI",
+          "pin45": "SYSBOOT9",
+          "pin46": "SYSBOOT8_HDMI",
+          "pin47": "SYSBOOT7",
+          "pin48": "SYSBOOT6",
+          "pin49": "SYSBOOT5",
+          "pin53": "SYSBOOT4",
+          "pin54": "SYSBOOT3",
+          "pin55": "SYSBOOT2",
+          "pin57": "SYSBOOT1",
+          "pin58": "SYSBOOT0",
+          "pin51": "LCD_PCLK_HDMI",
+          "pin62": "LCD_DE",
+          "pin63": "LCD_HSYNC",
+          "pin64": "LCD_VSYNC"
+        }
+      },
+      "after": {
+        "name": "U_HDMI",
+        "part": "MS7210",
+        "x": -66.75,
+        "y": 3.1999999999999993,
+        "rot": 180,
+        "layer": "top",
+        "nets": {
+          "pin2": "GND",
+          "pin3": "GND",
+          "pin4": "GND",
+          "pin5": "GND",
+          "pin6": "GND",
+          "pin7": "GND",
+          "pin32": "GND",
+          "pin41": "GND",
+          "pin42": "GND",
+          "pin43": "GND",
+          "pin50": "GND",
+          "pin52": "GND",
+          "pin59": "GND",
+          "pin60": "GND",
+          "pin61": "GND",
+          "pin65": "GND",
+          "pin1": "GPIO_IO",
+          "pin34": "GPIO_IO",
+          "pin13": "HDMI_3V3",
+          "pin19": "HDMI_AVDD33",
+          "pin8": "HDMI_1V2",
+          "pin18": "HDMI_1V2",
+          "pin23": "HDMI_AVDD12",
+          "pin28": "HDMI_AVDD12",
+          "pin35": "HDMI_1V2",
+          "pin11": "HDMI_I2C_SDA",
+          "pin12": "HDMI_I2C_SCL",
+          "pin14": "HDMI0_HOTPLUG",
+          "pin15": "HDMI0_SDA",
+          "pin16": "HDMI0_SCL",
+          "pin17": "HDMI0_CEC",
+          "pin20": "HDMI_REXT",
+          "pin33": "HDMI_RST_N",
+          "pin21": "HDMI0_CLK_N",
+          "pin22": "HDMI0_CLK_P",
+          "pin24": "HDMI0_TX0_N",
+          "pin25": "HDMI0_TX0_P",
+          "pin26": "HDMI0_TX1_N",
+          "pin27": "HDMI0_TX1_P",
+          "pin29": "HDMI0_TX2_N",
+          "pin30": "HDMI0_TX2_P",
+          "pin36": "SYSBOOT15",
+          "pin37": "SYSBOOT14",
+          "pin38": "SYSBOOT13",
+          "pin39": "SYSBOOT12_HDMI",
+          "pin40": "SYSBOOT11",
+          "pin44": "SYSBOOT10_HDMI",
+          "pin45": "SYSBOOT9",
+          "pin46": "SYSBOOT8_HDMI",
+          "pin47": "SYSBOOT7",
+          "pin48": "SYSBOOT6",
+          "pin49": "SYSBOOT5",
+          "pin53": "SYSBOOT4",
+          "pin54": "SYSBOOT3",
+          "pin55": "SYSBOOT2",
+          "pin57": "SYSBOOT1",
+          "pin58": "SYSBOOT0",
+          "pin51": "LCD_PCLK_HDMI",
+          "pin62": "LCD_DE",
+          "pin63": "LCD_HSYNC",
+          "pin64": "LCD_VSYNC"
+        }
+      }
+    },
+    {
+      "reference": "C_HDMI_1V2_IN",
+      "before": {
+        "name": "C_HDMI_1V2_IN",
+        "part": "C1U_0402",
+        "x": -75.37,
+        "y": 8.52,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin1": "HDMI_3V3",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_HDMI_1V2_IN",
+        "part": "C1U_0402",
+        "x": -75.55000000000001,
+        "y": 8.5,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin1": "HDMI_3V3",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "C_HDMI_P8",
+      "before": {
+        "name": "C_HDMI_P8",
+        "part": "C100N_0201",
+        "x": -66.85,
+        "y": 6.7,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "HDMI_1V2",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_HDMI_P8",
+        "part": "C100N_0201",
+        "x": -66.85,
+        "y": 6.699999999999999,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "HDMI_1V2",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "C_HDMI_P13",
+      "before": {
+        "name": "C_HDMI_P13",
+        "part": "C100N_0201",
+        "x": -62.875,
+        "y": 6.3999,
+        "rot": 90,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "HDMI_3V3",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_HDMI_P13",
+        "part": "C100N_0201",
+        "x": -62.875,
+        "y": 6.399899999999999,
+        "rot": 90,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "HDMI_3V3",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "C_HDMI_P19",
+      "before": {
+        "name": "C_HDMI_P19",
+        "part": "C100N_0201",
+        "x": -63.7,
+        "y": 6.2,
+        "rot": 180,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "HDMI_3V3",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_HDMI_P19",
+        "part": "C100N_0201",
+        "x": -63.7,
+        "y": 6.199999999999999,
+        "rot": 180,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "HDMI_3V3",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "C_HDMI_P23",
+      "before": {
+        "name": "C_HDMI_P23",
+        "part": "C100N_0402",
+        "x": -64.1499,
+        "y": 7.075,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "HDMI_1V2",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_HDMI_P23",
+        "part": "C100N_0402",
+        "x": -64.1499,
+        "y": 7.074999999999999,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "HDMI_1V2",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "C_HDMI_P34",
+      "before": {
+        "name": "C_HDMI_P34",
+        "part": "C100N_0201",
+        "x": -70.0,
+        "y": -0.8,
+        "rot": 180,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "GPIO_IO",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_HDMI_P34",
+        "part": "C100N_0201",
+        "x": -70.0,
+        "y": -0.8000000000000007,
+        "rot": 180,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "GPIO_IO",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "C_HDMI_P35",
+      "before": {
+        "name": "C_HDMI_P35",
+        "part": "C100N_0201",
+        "x": -71.825,
+        "y": 5.8501,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "HDMI_1V2",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_HDMI_P35",
+        "part": "C100N_0201",
+        "x": -71.825,
+        "y": 5.850100000000001,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "HDMI_1V2",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "R_HDMI_REXT",
+      "before": {
+        "name": "R_HDMI_REXT",
+        "part": "R5K6_0402",
+        "x": -64.15,
+        "y": 1.15,
+        "rot": 90,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "HDMI_REXT",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "R_HDMI_REXT",
+        "part": "R5K6_0402",
+        "x": -64.15,
+        "y": 1.1500000000000004,
+        "rot": 90,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "HDMI_REXT",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "D_HDMI_SCL",
+      "before": {
+        "name": "D_HDMI_SCL",
+        "part": "PESD5V0S1UL",
+        "x": -62.55,
+        "y": -2.1,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "HDMI0_SCL",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "D_HDMI_SCL",
+        "part": "PESD5V0S1UL",
+        "x": -62.55,
+        "y": -2.1000000000000014,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "HDMI0_SCL",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "D_HDMI_SDA",
+      "before": {
+        "name": "D_HDMI_SDA",
+        "part": "PESD5V0S1UL",
+        "x": -61.9,
+        "y": 2.2,
+        "rot": 180,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "HDMI0_SDA",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "D_HDMI_SDA",
+        "part": "PESD5V0S1UL",
+        "x": -61.9,
+        "y": 2.1999999999999993,
+        "rot": 180,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "HDMI0_SDA",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "D_HDMI_HPD",
+      "before": {
+        "name": "D_HDMI_HPD",
+        "part": "PESD5V0S1UL",
+        "x": -54.95,
+        "y": 2.45,
+        "rot": 90,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "HDMI0_HOTPLUG",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "D_HDMI_HPD",
+        "part": "PESD5V0S1UL",
+        "x": -54.95,
+        "y": 2.4499999999999993,
+        "rot": 90,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "HDMI0_HOTPLUG",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "R_HDMI_SCL_PU",
+      "before": {
+        "name": "R_HDMI_SCL_PU",
+        "part": "R1K8_0402",
+        "x": -63.7,
+        "y": -1.55,
+        "rot": 90,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "HDMI0_SCL",
+          "pin2": "VIN_5V"
+        }
+      },
+      "after": {
+        "name": "R_HDMI_SCL_PU",
+        "part": "R1K8_0402",
+        "x": -63.7,
+        "y": -1.6499999999999986,
+        "rot": 90,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "HDMI0_SCL",
+          "pin2": "VIN_5V"
+        }
+      }
+    },
+    {
+      "reference": "R_HDMI_HPD_PD",
+      "before": {
+        "name": "R_HDMI_HPD_PD",
+        "part": "R100K_0402",
+        "x": -55.7,
+        "y": 2.7,
+        "rot": 90,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "HDMI0_HOTPLUG",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "R_HDMI_HPD_PD",
+        "part": "R100K_0402",
+        "x": -55.7,
+        "y": 2.6999999999999993,
+        "rot": 90,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "HDMI0_HOTPLUG",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "R_HDMI_CEC_PU",
+      "before": {
+        "name": "R_HDMI_CEC_PU",
+        "part": "R27K_0402",
+        "x": -51.45,
+        "y": 0.2,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin1": "HDMI0_CEC",
+          "pin2": "HDMI_CEC_BIAS"
+        }
+      },
+      "after": {
+        "name": "R_HDMI_CEC_PU",
+        "part": "R27K_0402",
+        "x": -51.45,
+        "y": 0.1999999999999993,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin1": "HDMI0_CEC",
+          "pin2": "HDMI_CEC_BIAS"
+        }
+      }
+    },
+    {
+      "reference": "R_HDMI_RST_PD",
+      "before": {
+        "name": "R_HDMI_RST_PD",
+        "part": "R10K_0402",
+        "x": -72.2,
+        "y": 3.05,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin1": "HDMI_RST_N",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "R_HDMI_RST_PD",
+        "part": "R10K_0402",
+        "x": -72.2,
+        "y": 3.0500000000000007,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin1": "HDMI_RST_N",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "R_LCD_TERM8",
+      "before": {
+        "name": "R_LCD_TERM8",
+        "part": "R33_0201",
+        "x": -64.575,
+        "y": -1.815,
+        "rot": 180,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "SYSBOOT8",
+          "pin2": "SYSBOOT8_HDMI"
+        }
+      },
+      "after": {
+        "name": "R_LCD_TERM8",
+        "part": "RC0201FR-07240RL",
+        "x": -64.575,
+        "y": -1.8150000000000013,
+        "rot": 180,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "SYSBOOT8",
+          "pin2": "SYSBOOT8_HDMI"
+        }
+      }
+    },
+    {
+      "reference": "C_HDMI_AVDD12_28",
+      "before": {
+        "name": "C_HDMI_AVDD12_28",
+        "part": "C100N_0201",
+        "x": -70.405,
+        "y": 1.35,
+        "rot": 180,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "HDMI_AVDD12",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_HDMI_AVDD12_28",
+        "part": "C100N_0201",
+        "x": -70.405,
+        "y": 1.3499999999999996,
+        "rot": 180,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "HDMI_AVDD12",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "R_LCD_TERM12_TRIAL",
+      "before": {
+        "name": "R_LCD_TERM12_TRIAL",
+        "part": "R33_0201",
+        "x": -69.231,
+        "y": -2.225,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin1": "SYSBOOT12",
+          "pin2": "SYSBOOT12_HDMI"
+        }
+      },
+      "after": {
+        "name": "R_LCD_TERM12_TRIAL",
+        "part": "RC0201FR-07240RL",
+        "x": -69.231,
+        "y": -2.210000000000001,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin1": "SYSBOOT12",
+          "pin2": "SYSBOOT12_HDMI"
+        }
+      }
+    },
+    {
+      "reference": "D_HDMI_CEC_BIAS",
+      "before": {
+        "name": "D_HDMI_CEC_BIAS",
+        "part": "RB751S40T1G",
+        "x": -52.55,
+        "y": 1.35,
+        "rot": 180,
+        "layer": "top",
+        "nets": {
+          "pin1": "HDMI_CEC_BIAS",
+          "pin2": "VDD_3V3"
+        }
+      },
+      "after": {
+        "name": "D_HDMI_CEC_BIAS",
+        "part": "RB751S40T1G",
+        "x": -52.55,
+        "y": 1.3499999999999996,
+        "rot": 180,
+        "layer": "top",
+        "nets": {
+          "pin1": "HDMI_CEC_BIAS",
+          "pin2": "VDD_3V3"
+        }
+      }
+    },
+    {
+      "reference": "U_HDMI_3V3",
+      "before": {
+        "name": "U_HDMI_3V3",
+        "part": "TLV75533PDRVR",
+        "x": -75.26,
+        "y": 4.595,
+        "rot": 270,
+        "layer": "top",
+        "nets": {
+          "pin1": "HDMI_3V3",
+          "pin3": "GND",
+          "pin4": "GPIO_IO",
+          "pin6": "VIN_5V",
+          "pin7": "GND"
+        }
+      },
+      "after": {
+        "name": "U_HDMI_3V3",
+        "part": "TLV75533PDRVR",
+        "x": -75.26,
+        "y": 4.594999999999999,
+        "rot": 270,
+        "layer": "top",
+        "nets": {
+          "pin1": "HDMI_3V3",
+          "pin3": "GND",
+          "pin4": "GPIO_IO",
+          "pin6": "VIN_5V",
+          "pin7": "GND"
+        }
+      }
+    },
+    {
+      "reference": "C_HDMI_3V3_OUT",
+      "before": {
+        "name": "C_HDMI_3V3_OUT",
+        "part": "C2U2_0402",
+        "x": -75.47,
+        "y": 7.178,
+        "rot": 180,
+        "layer": "top",
+        "nets": {
+          "pin1": "HDMI_3V3",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_HDMI_3V3_OUT",
+        "part": "C2U2_0402",
+        "x": -75.80000000000001,
+        "y": 7.199999999999999,
+        "rot": 180,
+        "layer": "top",
+        "nets": {
+          "pin1": "HDMI_3V3",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "C_HDMI_3V3_IN",
+      "before": {
+        "name": "C_HDMI_3V3_IN",
+        "part": "C2U2_0402",
+        "x": -76.55,
+        "y": 4.267,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin1": "VIN_5V",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_HDMI_3V3_IN",
+        "part": "C2U2_0402",
+        "x": -76.75,
+        "y": 4.25,
+        "rot": 90,
+        "layer": "top",
+        "nets": {
+          "pin1": "VIN_5V",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "R_LCD_TERM10",
+      "before": {
+        "name": "R_LCD_TERM10",
+        "part": "R33_0201",
+        "x": -66.415,
+        "y": -2.128,
+        "rot": 0,
+        "layer": "top",
+        "nets": {
+          "pin1": "SYSBOOT10",
+          "pin2": "SYSBOOT10_HDMI"
+        }
+      },
+      "after": {
+        "name": "R_LCD_TERM10",
+        "part": "RC0201FR-07240RL",
+        "x": -66.415,
+        "y": -2.128,
+        "rot": 0,
+        "layer": "top",
+        "nets": {
+          "pin1": "SYSBOOT10",
+          "pin2": "SYSBOOT10_HDMI"
+        }
+      }
+    },
+    {
+      "reference": "R_LCD_RC9",
+      "before": {
+        "name": "R_LCD_RC9",
+        "part": "R33_0201",
+        "x": -52.425,
+        "y": 3.3,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "SYSBOOT9",
+          "pin2": "SYSBOOT9_RC"
+        }
+      },
+      "after": {
+        "name": "R_LCD_RC9",
+        "part": "R33_0201",
+        "x": -52.425,
+        "y": 3.3000000000000007,
+        "rot": 0,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "SYSBOOT9",
+          "pin2": "SYSBOOT9_RC"
+        }
+      }
+    },
+    {
+      "reference": "C_LCD_RC9",
+      "before": {
+        "name": "C_LCD_RC9",
+        "part": "C15P_0402",
+        "x": -49.955,
+        "y": 2.585,
+        "rot": 180,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "SYSBOOT9_RC",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_LCD_RC9",
+        "part": "0402CG150F500NT",
+        "x": -49.955,
+        "y": 2.585000000000001,
+        "rot": 180,
+        "layer": "bottom",
+        "nets": {
+          "pin1": "SYSBOOT9_RC",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "C_LCD_RC11",
+      "before": {
+        "name": "C_LCD_RC11",
+        "part": "native-source-map-only",
+        "nets": {
+          "pin1": "SYSBOOT11_RC",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_LCD_RC11",
+        "part": "0402CG150F500NT",
+        "nets": {
+          "pin1": "SYSBOOT11_RC",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "C_SYSBOOT13_DAMP",
+      "before": {
+        "name": "C_SYSBOOT13_DAMP",
+        "part": "native-source-map-only",
+        "nets": {
+          "pin1": "SYSBOOT13",
+          "pin2": "GND"
+        }
+      },
+      "after": {
+        "name": "C_SYSBOOT13_DAMP",
+        "part": "0402CG220J500NT",
+        "nets": {
+          "pin1": "SYSBOOT13",
+          "pin2": "GND"
+        }
+      }
+    },
+    {
+      "reference": "R_LCD_PCLK_SRC",
+      "before": {
+        "name": "R_LCD_PCLK_SRC",
+        "part": "native-source-map-only",
+        "nets": {
+          "pin1": "LCD_PCLK",
+          "pin2": "LCD_PCLK_HDMI"
+        }
+      },
+      "after": {
+        "name": "R_LCD_PCLK_SRC",
+        "part": "RC0201FR-0733RL",
+        "nets": {
+          "pin1": "LCD_PCLK",
+          "pin2": "LCD_PCLK_HDMI"
+        }
+      }
+    }
+  ],
+  "removedAbsentFitPartLabels": [
+    "R_PCLK_TERM_UP",
+    "R_PCLK_TERM_DN",
+    "C_PCLK_TERM_BYP",
+    "D_PCLK_CLAMP"
+  ],
+  "allRenderedNativeViasRetained": true,
+  "unusedSignalViaLabelFilteringInheritedFrom": "/workspace/hdmi-full-dc/3.3/excluded-unused-signal-labels.json",
+  "note": "Actual geometry comes from current raw native. Plan/routes/pours provide source labels; old pour artwork is not used as current geometry.",
+  "actualDcPassed": false
+}

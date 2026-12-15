@@ -1,0 +1,52 @@
+{
+  "scope": "Actual unchanged103-check entry point on exact retained MS inputs; selectively staged source/config and derived actual-MS kallsyms. No build.",
+  "exitCode": 0,
+  "checks": 103,
+  "passed": true,
+  "canonicalSourceFilesMatched": 15,
+  "checkerSha256": "9755296e6884ec49d2ef8d35cb5bf06499e49dacc67db5695352245c1db215ae",
+  "freshValidationSha256": "179095edc3321e75ceb0bd5033b8741890111d57aed63059de2efbca71667e4b",
+  "freshValidationByteIdenticalToCompletedMS103": true,
+  "stagedKernelConfigSha256": "9f0d11d28e064c8e8eed196808c0f57cd76287b8a43280f65119b8ee9e32fae7",
+  "stagedDtsSha256": "4df728eea3974d10d9b40f024903f0952569b516cc9d137aa814ca531e391fe5",
+  "actualMSKernelImageSha256": "67285ecd451bff93ba10a36a441ba3733ec44208883115b8dce0ccceac4695df",
+  "derivedEmbeddedKallsymsSha256": "5f4d2eb14cfc1a8506a1f2679bdcef750d1bc9154d1a4d4c0adbb0e5c2bb39e7",
+  "originalSystemMapBytesRecovered": false,
+  "derivationCaveat": "Only the linked-symbol property uses a validated embedded-kallsyms recovery; never represented as old linker-map byte recovery.",
+  "originalImageOutputsByteUnchanged": true,
+  "artifacts": {
+    "MLO": {
+      "bytes": 87562,
+      "sha256": "b32ea3c2a8fa7d1680aca0cd61140a97522297aa05bff5cbd0b3771d68b592b6"
+    },
+    "am3354-cm4.dtb": {
+      "bytes": 65237,
+      "sha256": "39245ded33b1fedbbec4bb5581cb76c132880c9d43624d0eaedf3bb5f757ee1b"
+    },
+    "rootfs.ext4": {
+      "bytes": 134217728,
+      "sha256": "3f370e018a180c9dbdc3e72f5b7fe522a5421d99ae0d6de8d61e94014d253a30"
+    },
+    "zImage": {
+      "bytes": 4224144,
+      "sha256": "67285ecd451bff93ba10a36a441ba3733ec44208883115b8dce0ccceac4695df"
+    },
+    "u-boot.img": {
+      "bytes": 388220,
+      "sha256": "1ad575d879e57227d9db8190a05d5c140ace24db034c38ca922e8ac68241d22f"
+    },
+    "sdcard.img": {
+      "bytes": 202375168,
+      "sha256": "a360c72213d919424d637fb5ad19bd1764590e74531e31605632725d6a65b500"
+    },
+    "u-boot-spl.bin": {
+      "bytes": 87042,
+      "sha256": "c52978baf08ebb16ea209d139cbf2aef3a6b06d194395bc5be483dc4f4b53525"
+    }
+  },
+  "buildPerformed": false,
+  "sourceCircuitOrSoftwareEdited": false,
+  "hardwareBootTested": false,
+  "ddrPhyCalibrated": false,
+  "manufacturingApproval": false
+}
