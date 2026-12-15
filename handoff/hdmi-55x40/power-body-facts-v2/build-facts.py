@@ -14,6 +14,7 @@ src('tmux','/workspace/hdmi-tmux1511.pdf','https://www.ti.com/lit/ds/symlink/tmu
 src('efuse','/workspace/tps25947.pdf','https://www.ti.com/lit/ds/symlink/tps25947.pdf',[72],'RPW0010A2.1square,H1.0; noexternalmoldflashallowanceintheprintednotes')
 src('limiter','/workspace/tps2553.pdf','https://www.ti.com/lit/ds/symlink/tps2553.pdf',[36],'DBV0006Abare1.75x3.05;excludes.25mmflashPERside→2.25x3.55;H1.45')
 src('cset','/workspace/hdmi-cl10b105-spec.pdf','https://product.samsungsem.com/part/download.do',[1,2],'publicPOSTmasterKeyCL10B105KA8NNN&type=specsheet;exactCL10B105KA8NNNC,issuedApr09.2024;1u25V±10X7R')
+src('retained-cap','/workspace/hdmi-cl10a106-spec.pdf','https://product.samsungsem.com/part/download.do',[1,2],'publicPOSTmasterKeyCL10A106KP8NNN&type=specsheet;exactCL10A106KP8NNNC,issuedDec04.2026;10u10V±10X5R')
 src('bead','/workspace/hdmi-mpz1608-primary.pdf','https://product.tdk.com/en/catalog/datasheets/beads_commercial_power_mpz1608_en.pdf',[2,6],'20261130;220Ω±25%@100MHz;DCR.05Ωmax;2.2A≤85producttemp,derateto125;temperaturerangeincludesselfheating')
 facts={}
 def add(mpn,body,height,source,axis='canonicalTOPXlength/Ywidth; worldrotation90 swapsXY;BOTTOMreflectiondoesnotchangedimensions',**extra):facts[mpn]=dict(canonicalMaxBodyXYmm=body,maxHeightMm=height,sourceId=source,axisContract=axis,**extra)
@@ -24,6 +25,7 @@ add('TMUX1511RSVR',[1.9,2.7],.55,'tmux',axis='nativecanonicalx1.9/y2.7; TOPrefer
 add('TPS259470LRPWR',[2.1,2.1],1.0,'efuse')
 add('TPS2553DBVR',[2.25,3.55],1.45,'limiter',includesExternalFlashPerSideMm=.25,bareBodyXYmm=[1.75,3.05])
 add('CL10B105KA8NNNC',[1.7,.9],.9,'cset',capacitanceFarad=1e-6,ratedVoltageV=25,temperatureRangeC=[-55,125],formalHotBiasedCeffGuaranteed=False)
+add('CL10A106KP8NNNC',[1.7,.9],.9,'retained-cap',capacitanceFarad=10e-6,ratedVoltageV=10,temperatureRangeC=[-55,85],formalHotBiasedCeffGuaranteed=False,retainedMpnNotSubstitution=True)
 add('MPZ1608S221ATA00',[1.75,.95],.95,'bead',DcrReferenceMaxOhm=.05,hotDcrGuaranteed=False,impedanceAt100MHzOhm=220,ratedCurrentAtProductTempTo85CA=2.2,currentDeratesToZeroAt125C=True,recommendedLand={'twoPadsMm':[.6,.8],'centersXmm':[-.7,.7]})
 # Only selected-validnames: do not family-prefixacceptnativehistoricalinvalidcodes.
 selected=set()
