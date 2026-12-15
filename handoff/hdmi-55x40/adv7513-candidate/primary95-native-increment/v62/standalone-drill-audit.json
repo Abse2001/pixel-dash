@@ -1,0 +1,130 @@
+{
+  "nativeSha256": "e5fd693bcc4eb25474ea7d4dbd9e39af6e8c3f913732e18fb2d83b7d62ab25ce",
+  "checkerSha256": "7d05f0245c821ceb942c17cbcb8d465ab087dc385c87b4a8bfbce8639e95f55d",
+  "viaCount": 947,
+  "minimumActualDrillMm": 0.15,
+  "minimumScopedClearanceMm": {
+    "innerPour": 0.19999999999999502,
+    "trace": -0.14999999999999786,
+    "innerViaLand": 0.19999999999999857
+  },
+  "minimumViaWallToWallMm": 0.24999999999999858,
+  "nominalRulesSource": "https://jlcpcb.com/capabilities/Capabilities",
+  "findings": [
+    {
+      "via": "m_via_367",
+      "foreign": "pcb_trace_adv_power_input_enable:1",
+      "kind": "trace",
+      "layer": "bottom",
+      "clearanceMm": -0.14999999999999786,
+      "rule": "holeToForeignTraceOrInnerCopper0.200mm"
+    },
+    {
+      "via": "m_via_368",
+      "foreign": "pcb_trace_adv_power_input_enable:1",
+      "kind": "trace",
+      "layer": "bottom",
+      "clearanceMm": 0.17589172119045476,
+      "rule": "holeToForeignTraceOrInnerCopper0.200mm"
+    },
+    {
+      "via": "m_via_368",
+      "foreign": "pcb_trace_adv_power_input_enable:0",
+      "kind": "trace",
+      "layer": "bottom",
+      "clearanceMm": 0.17499999999999966,
+      "rule": "holeToForeignTraceOrInnerCopper0.200mm"
+    },
+    {
+      "via": "m_via_373",
+      "foreign": "pcb_trace_adv_power_fb:0",
+      "kind": "trace",
+      "layer": "bottom",
+      "clearanceMm": 0.16749999999999687,
+      "rule": "holeToForeignTraceOrInnerCopper0.200mm"
+    },
+    {
+      "via": "m_via_374",
+      "foreign": "pcb_trace_adv_power_fb:0",
+      "kind": "trace",
+      "layer": "bottom",
+      "clearanceMm": 0.16749999999999687,
+      "rule": "holeToForeignTraceOrInnerCopper0.200mm"
+    },
+    {
+      "via": "m_via_400",
+      "foreign": "source_trace_857_0:1",
+      "kind": "trace",
+      "layer": "top",
+      "clearanceMm": 0.17744182333175124,
+      "rule": "holeToForeignTraceOrInnerCopper0.200mm"
+    },
+    {
+      "via": "m_via_400",
+      "foreign": "source_trace_857_0:2",
+      "kind": "trace",
+      "layer": "top",
+      "clearanceMm": -0.11479999999999961,
+      "rule": "holeToForeignTraceOrInnerCopper0.200mm"
+    },
+    {
+      "via": "m_via_400",
+      "foreign": "source_trace_857_0:3",
+      "kind": "trace",
+      "layer": "top",
+      "clearanceMm": 0.09487680478464507,
+      "rule": "holeToForeignTraceOrInnerCopper0.200mm"
+    },
+    {
+      "via": "m_via_528",
+      "foreign": "source_trace_862_0:1",
+      "kind": "trace",
+      "layer": "top",
+      "clearanceMm": 0.14102659698196895,
+      "rule": "holeToForeignTraceOrInnerCopper0.200mm"
+    },
+    {
+      "via": "m_via_528",
+      "foreign": "source_trace_862_0:2",
+      "kind": "trace",
+      "layer": "top",
+      "clearanceMm": 0.14102659698196895,
+      "rule": "holeToForeignTraceOrInnerCopper0.200mm"
+    },
+    {
+      "via": "m_via_529",
+      "foreign": "source_trace_862_0:2",
+      "kind": "trace",
+      "layer": "top",
+      "clearanceMm": 0.14431615994184166,
+      "rule": "holeToForeignTraceOrInnerCopper0.200mm"
+    },
+    {
+      "via": "m_via_529",
+      "foreign": "source_trace_862_0:3",
+      "kind": "trace",
+      "layer": "top",
+      "clearanceMm": 0.04767197847956127,
+      "rule": "holeToForeignTraceOrInnerCopper0.200mm"
+    },
+    {
+      "via": "m_via_755",
+      "foreign": "source_trace_862_0:0",
+      "kind": "trace",
+      "layer": "top",
+      "clearanceMm": 0.008999999999993971,
+      "rule": "holeToForeignTraceOrInnerCopper0.200mm"
+    },
+    {
+      "via": "m_via_755",
+      "foreign": "source_trace_862_0:1",
+      "kind": "trace",
+      "layer": "top",
+      "clearanceMm": 0.13872409853244705,
+      "rule": "holeToForeignTraceOrInnerCopper0.200mm"
+    }
+  ],
+  "passed": false,
+  "scope": "0.150/0.250mm nominal actual via drill/land diameters, six-layer through vias, 0.200mm via-hole wall spacing, 0.200mm bore-wall to foreign traces/all layers and inner pours/via lands. Analytic capsule/circle distances; outer-pour/pad and non-via plated pad-hole rules are separate. Supplier positional/process tolerances are not qualified by nominal CAD. Not manufacturing approval.",
+  "manufacturingApproval": false
+}
