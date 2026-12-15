@@ -1,0 +1,120 @@
+{
+  "scope": "Conditional RC/current-limit/PG design requirements, not native or bench proof.",
+  "producerSha256": "ef3b15c64d61317d9f0e65c4811705cbc709d3cc8f83bee762351d12722b37a3",
+  "carrierContractSha256": "18630a4f3c321c8c6d0c018436756416fc9e74bde03061e236c386efcb3a45de",
+  "preLimiterSourceV": [
+    3.2843241384115,
+    3.3648293492884997
+  ],
+  "sourceAndOutputRequirements": {
+    "receiverAllocationA": 0.005,
+    "pgDividerMaximumA": 7.244684711321363e-05,
+    "additionalPreFilterInputCurrentReserveA": 0.001,
+    "additionalReserveIncludesIqProgrammingAndLeakageButMustBeVerified": true,
+    "carrierLdoIncrementalDissipationAt1mAReserveW": 0.0018156758615884999,
+    "minimumEffectiveOutputCF": 5e-07,
+    "maximumEffectiveOutputCF": 1.5e-05,
+    "addedSeriesResistorOhm": [
+      9.935,
+      10.065
+    ],
+    "switchRonRequiredMaximumOhm": 0.116,
+    "routeResistanceRequiredMaximumOhm": 0.02,
+    "additionalDcReserveV": 0.002,
+    "dynamicReserveRequiredV": 0.008,
+    "outputV": [
+      3.2225801081240983,
+      3.3728293492884998
+    ],
+    "pgThresholdV": [
+      3.155232667665194,
+      3.2048738278428925
+    ],
+    "minimumPgReleaseMarginV": 0.0177062802812058
+  },
+  "ilim": {
+    "exactNominalSeriesOhm": [
+      19100,
+      100
+    ],
+    "resistorCornerOhm": [
+      19113.559999999998,
+      19286.44
+    ],
+    "tableFixtureRohm": 19200,
+    "tableFixtureVdropV": 0.5,
+    "tableGuaranteedA": [
+      0.034,
+      0.066
+    ],
+    "fixtureInputRangeV": [
+      1.8,
+      5.5
+    ],
+    "fixtureTemperatureC": [
+      -40,
+      125
+    ],
+    "scaledByTypicalExponentSensitivityA": [
+      0.03383666990515335,
+      0.06632002396160537
+    ],
+    "requiredActualMaximumA": 0.07,
+    "requiredActualMinimumA": 0.03,
+    "actualLimitsQualified": false,
+    "currentLimitResponse5usTypicalNotGuaranteedMaximum": true
+  },
+  "rc": {
+    "inductorRemoved": true,
+    "idealRcHasNoLcRinging": true,
+    "maximumTimeConstantS": 0.000153015,
+    "idealStepTimeToWorstPgS": 0.0007282560379895918,
+    "sourceAndSwitchRampNotBoundedByThisTime": true,
+    "ideal1p98MHzAttenuationAtMinimumC": 0.016179318164736896,
+    "capEsrEslAndActualRfNoiseMustBeMeasured": true
+  },
+  "faultThermal": {
+    "resistorAt70mA_W": 0.04931850000000001,
+    "resistor100CAmbientGeneralEnvelopeW": 0.06363636363636364,
+    "resistorLocalAmbientRequiredMaximumC": 100,
+    "resistorFilmRequiredMaximumC": 125,
+    "eightThousandHourGeneralDriftSensitivityUsed": true,
+    "advancedMode8000hDriftNotInvented": true,
+    "switchDissipationAt70mA_W": 0.23553805445019502,
+    "requiredThetaFor150JunctionAtHypothetical85AmbientCPerW": 275.9638995563852,
+    "vendorReferenceWcspThetaCPerW": 135.8,
+    "actualThetaUnknown": true,
+    "shortDetectionExcursionResponseAndPulseDurationRemainToVerify": true,
+    "noUseOfTypicalShutdownThresholdAsGuaranteedProtection": true
+  },
+  "integration": {
+    "retireL_ADV_3Once": true,
+    "retainC_ADV_3AndEndpoint100nF": true,
+    "pgUpChangesTo": "TNPU0603 40K2 0.02% T-50 ET1 e3",
+    "pgDownUnchanged": true,
+    "exactDevice": "TPS22950YBHR",
+    "forbiddenLowCurrentSubstitutions": [
+      "TPS22950LYBHR",
+      "TPS22950CDDCR"
+    ],
+    "enableTiedToOwnPreLimiterInput": true,
+    "rawBuckNeverUsedAsReceiver3VSource": true,
+    "physicalDownstreamPgSenseStillRequired": true
+  },
+  "negativeControls": {
+    "old40700UpFailsNewFilteredLow": true,
+    "unlimitedSeries0402FaultExceedsP70": true,
+    "66mARowIsNot5mAReceiverBudget": true,
+    "noSourceMarginIfReceiverBudgetRaisedTo20mA": true,
+    "wrong500mADeviceCannotUse50mAFixture": true
+  },
+  "limits": [
+    "This is a proposed conditional interface, not a universal guarantee or release result",
+    "34..66mA current row is Vdrop=.5V; verify actual lowdrop/fault/Rtolerance corners",
+    "116mOhm Ron is a conservative requirement, not an invented guarantee across arbitrary input/load",
+    "5mA receiver allocation, effective C, source reserves, theta and short response need final hardware evidence",
+    "Actual native copper/source/DRC/CAM and assembly gates must be rerun after explicit adoption"
+  ],
+  "nativeAdopted": false,
+  "manufacturingHold": true
+}
