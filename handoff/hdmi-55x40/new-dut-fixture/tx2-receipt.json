@@ -1,0 +1,133 @@
+{
+  "scope": "NEW preliminary passive fixture. Not historical954455; not a board/electrical pass.",
+  "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "contextSha256": "8c644bc0f720764d8648b17ba868ad56a08218472810185f39c0b0d7a7466fc3",
+  "generatorSha256": "83c08d120458bb30009c0e20bdddfb10a420fc306e60bd848b6b0ccca330c55f",
+  "lane": "TX2",
+  "sourceAndReceiverPorts": [
+    {
+      "name": "source",
+      "ref": "U_HDMI",
+      "PxyMm": [
+        -21.024971999999998,
+        -16.550058
+      ],
+      "NxyMm": [
+        -21.024971999999998,
+        -16.049932
+      ],
+      "axis": 1,
+      "nativeVoltageDirection": "Positive V(P)-V(N); sorted integration axis uses Weight=sign(N-P)",
+      "surfaceLayer": "top",
+      "fixtureZmm": 0.8,
+      "Rohm": 100,
+      "PsourcePortId": "source_port_1161",
+      "NsourcePortId": "source_port_1160",
+      "PpcbPortId": "pcb_port_1161",
+      "NpcbPortId": "pcb_port_1160"
+    },
+    {
+      "name": "receiver",
+      "ref": "J2",
+      "PxyMm": [
+        -6.300000000000001,
+        -18.315
+      ],
+      "NxyMm": [
+        -6.699999999999999,
+        -18.315
+      ],
+      "axis": 0,
+      "nativeVoltageDirection": "Positive V(P)-V(N); sorted integration axis uses Weight=sign(N-P)",
+      "surfaceLayer": "bottom",
+      "fixtureZmm": -0.8,
+      "Rohm": 100,
+      "PsourcePortId": "source_port_589",
+      "NsourcePortId": "source_port_591",
+      "PpcbPortId": "pcb_port_589",
+      "NpcbPortId": "pcb_port_591"
+    }
+  ],
+  "portFiles": {
+    "sourceVoltage": "source_ut",
+    "sourceContourCurrent": "source_it",
+    "receiverVoltage": "receiver_ut",
+    "receiverContourCurrent": "receiver_it"
+  },
+  "mesh": {
+    "dimensions": [
+      256,
+      204,
+      69
+    ],
+    "cells": 3603456,
+    "minimumGridStepMm": [
+      0.0249970000000026,
+      0.009932000000002716,
+      0.007599999999999996
+    ],
+    "vacuumCourantUpperBoundSeconds": 1.9570423501224793e-14,
+    "approximateMinimumStepsFor1p2ns": 61318,
+    "estimatedFieldOperatorBytesAt120PerCell": 432414720,
+    "fineStepMm": 0.125,
+    "staircaseCopperRealizationNotYetVerified": true
+  },
+  "assumptions": {
+    "stack": {
+      "copperConductivitySPerM": null,
+      "dielectricIntervalsMm": [
+        0.0994,
+        0.25,
+        0.2028,
+        0.25,
+        0.0994
+      ],
+      "innerCopperMm": 0.0152,
+      "manufacturingTolerancesNotQualified": true,
+      "name": "JLC06101H-3313 nominal documented preset",
+      "outerCopperMm": 0.035,
+      "relativePermittivity": [
+        4.1,
+        4.23,
+        4.4,
+        4.23,
+        4.1
+      ],
+      "tanDelta": null
+    },
+    "boardNativeThicknessMm": 1,
+    "namedPresetPhysicalThicknessMm": 1.0324,
+    "copperModel": "PEC",
+    "viaWallEngineeringAssumptionMm": 0.025,
+    "tanDeltaAtReference": 0.0,
+    "lossReferenceHz": 3000000000.0,
+    "receiverCdiffF": 0,
+    "outerCopperBackground": "air, soldermask not modeled; mask/material corner required",
+    "actualMS7210OutputModel": false,
+    "actualReceiverModel": false,
+    "cableModel": false,
+    "RsourceAndRloadAreEngineeringDifferentialReferences": true,
+    "commonModeLoad": "Not characterized by across-pair R; no common-mode compliance claim."
+  },
+  "calibration": {
+    "idealTEMPreviouslyCheckedButNotTransferred": true,
+    "sameSourceFixtureStandardsRequired": true,
+    "sourceCurrentOperatorReadbackRequired": true,
+    "signedNativeContourToIncidentWaveNotEstablished": true,
+    "deembeddingPlanes": "Native U_HDMI P/N and native J2 P/N land centers; raised fixture parasitics must be removed using matching reference/thru.",
+    "applied": false
+  },
+  "excitedPort": "source",
+  "bothExcitationDirectionsRequiredForTwoPortS": true,
+  "emptyOperator": false,
+  "boardQualified": false,
+  "deckSha256": "43d846d4fba45b25ec5e26a0d0be94540fd387f85d7b7e4e2de19e688c2c9e75",
+  "compressedDeckSha256": "10048b84e52351f863405d64747600bc279c9ce9cd47538d1dea66932cded81a",
+  "uncompressedDeckBytes": 42568653,
+  "compressedDeckBytes": 3861333,
+  "propertyCount": 291,
+  "elapsedBuildSeconds": 13.847592893000183,
+  "preprocessingRan": false,
+  "marchingRan": false,
+  "launchAllowed": false
+}

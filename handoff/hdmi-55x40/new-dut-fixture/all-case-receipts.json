@@ -1,0 +1,1158 @@
+[
+  {
+    "case": "CLK-forward",
+    "receipt": {
+      "scope": "NEW preliminary passive fixture. Not historical954455; not a board/electrical pass.",
+      "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+      "contextSha256": "0034aa83b54de7fc174bb316db3b8f70a976769dd54531df17c223e163acbce8",
+      "generatorSha256": "83c08d120458bb30009c0e20bdddfb10a420fc306e60bd848b6b0ccca330c55f",
+      "lane": "CLK",
+      "sourceAndReceiverPorts": [
+        {
+          "name": "source",
+          "ref": "U_HDMI",
+          "PxyMm": [
+            -21.024971999999998,
+            -12.550066000000001
+          ],
+          "NxyMm": [
+            -21.024971999999998,
+            -12.04994
+          ],
+          "axis": 1,
+          "nativeVoltageDirection": "Positive V(P)-V(N); sorted integration axis uses Weight=sign(N-P)",
+          "surfaceLayer": "top",
+          "fixtureZmm": 0.8,
+          "Rohm": 100,
+          "PsourcePortId": "source_port_1153",
+          "NsourcePortId": "source_port_1152",
+          "PpcbPortId": "pcb_port_1153",
+          "NpcbPortId": "pcb_port_1152"
+        },
+        {
+          "name": "receiver",
+          "ref": "J2",
+          "PxyMm": [
+            -9.899999999999999,
+            -18.315
+          ],
+          "NxyMm": [
+            -10.3,
+            -18.315
+          ],
+          "axis": 0,
+          "nativeVoltageDirection": "Positive V(P)-V(N); sorted integration axis uses Weight=sign(N-P)",
+          "surfaceLayer": "bottom",
+          "fixtureZmm": -0.8,
+          "Rohm": 100,
+          "PsourcePortId": "source_port_607",
+          "NsourcePortId": "source_port_609",
+          "PpcbPortId": "pcb_port_607",
+          "NpcbPortId": "pcb_port_609"
+        }
+      ],
+      "portFiles": {
+        "sourceVoltage": "source_ut",
+        "sourceContourCurrent": "source_it",
+        "receiverVoltage": "receiver_ut",
+        "receiverContourCurrent": "receiver_it"
+      },
+      "mesh": {
+        "dimensions": [
+          212,
+          202,
+          69
+        ],
+        "cells": 2954856,
+        "minimumGridStepMm": [
+          0.020000000000008455,
+          0.00999999999999801,
+          0.007599999999999996
+        ],
+        "vacuumCourantUpperBoundSeconds": 1.931862960191561e-14,
+        "approximateMinimumStepsFor1p2ns": 62117,
+        "estimatedFieldOperatorBytesAt120PerCell": 354582720,
+        "fineStepMm": 0.125,
+        "staircaseCopperRealizationNotYetVerified": true
+      },
+      "assumptions": {
+        "stack": {
+          "copperConductivitySPerM": null,
+          "dielectricIntervalsMm": [
+            0.0994,
+            0.25,
+            0.2028,
+            0.25,
+            0.0994
+          ],
+          "innerCopperMm": 0.0152,
+          "manufacturingTolerancesNotQualified": true,
+          "name": "JLC06101H-3313 nominal documented preset",
+          "outerCopperMm": 0.035,
+          "relativePermittivity": [
+            4.1,
+            4.23,
+            4.4,
+            4.23,
+            4.1
+          ],
+          "tanDelta": null
+        },
+        "boardNativeThicknessMm": 1,
+        "namedPresetPhysicalThicknessMm": 1.0324,
+        "copperModel": "PEC",
+        "viaWallEngineeringAssumptionMm": 0.025,
+        "tanDeltaAtReference": 0.0,
+        "lossReferenceHz": 3000000000.0,
+        "receiverCdiffF": 0,
+        "outerCopperBackground": "air, soldermask not modeled; mask/material corner required",
+        "actualMS7210OutputModel": false,
+        "actualReceiverModel": false,
+        "cableModel": false,
+        "RsourceAndRloadAreEngineeringDifferentialReferences": true,
+        "commonModeLoad": "Not characterized by across-pair R; no common-mode compliance claim."
+      },
+      "calibration": {
+        "idealTEMPreviouslyCheckedButNotTransferred": true,
+        "sameSourceFixtureStandardsRequired": true,
+        "sourceCurrentOperatorReadbackRequired": true,
+        "signedNativeContourToIncidentWaveNotEstablished": true,
+        "deembeddingPlanes": "Native U_HDMI P/N and native J2 P/N land centers; raised fixture parasitics must be removed using matching reference/thru.",
+        "applied": false
+      },
+      "excitedPort": "source",
+      "bothExcitationDirectionsRequiredForTwoPortS": true,
+      "emptyOperator": false,
+      "boardQualified": false,
+      "deckSha256": "df588f2af796495fa2f78aa8aeb4284f493b2bdef2da20cb28645e26cf7216fa",
+      "compressedDeckSha256": "b343aeb7c1ea6daa60f99aa91b11380c970ba206df8888151bf6528a80d38bd1",
+      "uncompressedDeckBytes": 54402301,
+      "compressedDeckBytes": 4898413,
+      "propertyCount": 335,
+      "elapsedBuildSeconds": 17.52802990700002,
+      "preprocessingRan": false,
+      "marchingRan": false,
+      "launchAllowed": false
+    },
+    "binding": {
+      "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+      "deckSha256": "df588f2af796495fa2f78aa8aeb4284f493b2bdef2da20cb28645e26cf7216fa",
+      "fixtureInvariantSha256": "62729dcf3e67d90ddb865f21581ea763a5405063a5959eb1d99af5485cf308ca",
+      "excitedPort": "source",
+      "scope": "All XML except physical excitation element remains bound; no physical simulation/calibration pass."
+    }
+  },
+  {
+    "case": "CLK-reverse",
+    "receipt": {
+      "scope": "NEW preliminary passive fixture. Not historical954455; not a board/electrical pass.",
+      "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+      "contextSha256": "0034aa83b54de7fc174bb316db3b8f70a976769dd54531df17c223e163acbce8",
+      "generatorSha256": "83c08d120458bb30009c0e20bdddfb10a420fc306e60bd848b6b0ccca330c55f",
+      "lane": "CLK",
+      "sourceAndReceiverPorts": [
+        {
+          "name": "source",
+          "ref": "U_HDMI",
+          "PxyMm": [
+            -21.024971999999998,
+            -12.550066000000001
+          ],
+          "NxyMm": [
+            -21.024971999999998,
+            -12.04994
+          ],
+          "axis": 1,
+          "nativeVoltageDirection": "Positive V(P)-V(N); sorted integration axis uses Weight=sign(N-P)",
+          "surfaceLayer": "top",
+          "fixtureZmm": 0.8,
+          "Rohm": 100,
+          "PsourcePortId": "source_port_1153",
+          "NsourcePortId": "source_port_1152",
+          "PpcbPortId": "pcb_port_1153",
+          "NpcbPortId": "pcb_port_1152"
+        },
+        {
+          "name": "receiver",
+          "ref": "J2",
+          "PxyMm": [
+            -9.899999999999999,
+            -18.315
+          ],
+          "NxyMm": [
+            -10.3,
+            -18.315
+          ],
+          "axis": 0,
+          "nativeVoltageDirection": "Positive V(P)-V(N); sorted integration axis uses Weight=sign(N-P)",
+          "surfaceLayer": "bottom",
+          "fixtureZmm": -0.8,
+          "Rohm": 100,
+          "PsourcePortId": "source_port_607",
+          "NsourcePortId": "source_port_609",
+          "PpcbPortId": "pcb_port_607",
+          "NpcbPortId": "pcb_port_609"
+        }
+      ],
+      "portFiles": {
+        "sourceVoltage": "source_ut",
+        "sourceContourCurrent": "source_it",
+        "receiverVoltage": "receiver_ut",
+        "receiverContourCurrent": "receiver_it"
+      },
+      "mesh": {
+        "dimensions": [
+          212,
+          202,
+          69
+        ],
+        "cells": 2954856,
+        "minimumGridStepMm": [
+          0.020000000000008455,
+          0.00999999999999801,
+          0.007599999999999996
+        ],
+        "vacuumCourantUpperBoundSeconds": 1.931862960191561e-14,
+        "approximateMinimumStepsFor1p2ns": 62117,
+        "estimatedFieldOperatorBytesAt120PerCell": 354582720,
+        "fineStepMm": 0.125,
+        "staircaseCopperRealizationNotYetVerified": true
+      },
+      "assumptions": {
+        "stack": {
+          "copperConductivitySPerM": null,
+          "dielectricIntervalsMm": [
+            0.0994,
+            0.25,
+            0.2028,
+            0.25,
+            0.0994
+          ],
+          "innerCopperMm": 0.0152,
+          "manufacturingTolerancesNotQualified": true,
+          "name": "JLC06101H-3313 nominal documented preset",
+          "outerCopperMm": 0.035,
+          "relativePermittivity": [
+            4.1,
+            4.23,
+            4.4,
+            4.23,
+            4.1
+          ],
+          "tanDelta": null
+        },
+        "boardNativeThicknessMm": 1,
+        "namedPresetPhysicalThicknessMm": 1.0324,
+        "copperModel": "PEC",
+        "viaWallEngineeringAssumptionMm": 0.025,
+        "tanDeltaAtReference": 0.0,
+        "lossReferenceHz": 3000000000.0,
+        "receiverCdiffF": 0,
+        "outerCopperBackground": "air, soldermask not modeled; mask/material corner required",
+        "actualMS7210OutputModel": false,
+        "actualReceiverModel": false,
+        "cableModel": false,
+        "RsourceAndRloadAreEngineeringDifferentialReferences": true,
+        "commonModeLoad": "Not characterized by across-pair R; no common-mode compliance claim."
+      },
+      "calibration": {
+        "idealTEMPreviouslyCheckedButNotTransferred": true,
+        "sameSourceFixtureStandardsRequired": true,
+        "sourceCurrentOperatorReadbackRequired": true,
+        "signedNativeContourToIncidentWaveNotEstablished": true,
+        "deembeddingPlanes": "Native U_HDMI P/N and native J2 P/N land centers; raised fixture parasitics must be removed using matching reference/thru.",
+        "applied": false
+      },
+      "excitedPort": "receiver",
+      "bothExcitationDirectionsRequiredForTwoPortS": true,
+      "emptyOperator": false,
+      "boardQualified": false,
+      "deckSha256": "3c3e79c6a1c0ccd38ef3e1c279fac4409d780fe9b09ad9ba539186a2fc080b83",
+      "compressedDeckSha256": "2a55ccbdc753ebcfc46b40a8cd251d29bdf0176948f160c806c615857ec98ddb",
+      "uncompressedDeckBytes": 54402292,
+      "compressedDeckBytes": 4898418,
+      "propertyCount": 335,
+      "elapsedBuildSeconds": 17.52802990700002,
+      "preprocessingRan": false,
+      "marchingRan": false,
+      "launchAllowed": false,
+      "forwardDeckSha256": "df588f2af796495fa2f78aa8aeb4284f493b2bdef2da20cb28645e26cf7216fa",
+      "reverseTransformScope": "Excitation vector and box only; all other source/load/copper/material/mesh elements byte-identical after restoring excitation.",
+      "reverseTransformSha256": "14531b29b79bd2a40edd6d4d50f5cd5dcbe0cef0734deda34053d79e1d528a19"
+    },
+    "binding": {
+      "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+      "deckSha256": "3c3e79c6a1c0ccd38ef3e1c279fac4409d780fe9b09ad9ba539186a2fc080b83",
+      "fixtureInvariantSha256": "62729dcf3e67d90ddb865f21581ea763a5405063a5959eb1d99af5485cf308ca",
+      "excitedPort": "receiver",
+      "scope": "All XML except physical excitation element remains bound; no physical simulation/calibration pass."
+    }
+  },
+  {
+    "case": "TX0-forward",
+    "receipt": {
+      "scope": "NEW preliminary passive fixture. Not historical954455; not a board/electrical pass.",
+      "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+      "contextSha256": "9a27362945d8278dc24b2cd15b50f57157059e44ee0c701d785806934e7b43c8",
+      "generatorSha256": "83c08d120458bb30009c0e20bdddfb10a420fc306e60bd848b6b0ccca330c55f",
+      "lane": "TX0",
+      "sourceAndReceiverPorts": [
+        {
+          "name": "source",
+          "ref": "U_HDMI",
+          "PxyMm": [
+            -21.024971999999998,
+            -14.049936
+          ],
+          "NxyMm": [
+            -21.024971999999998,
+            -13.550064
+          ],
+          "axis": 1,
+          "nativeVoltageDirection": "Positive V(P)-V(N); sorted integration axis uses Weight=sign(N-P)",
+          "surfaceLayer": "top",
+          "fixtureZmm": 0.8,
+          "Rohm": 100,
+          "PsourcePortId": "source_port_1156",
+          "NsourcePortId": "source_port_1155",
+          "PpcbPortId": "pcb_port_1156",
+          "NpcbPortId": "pcb_port_1155"
+        },
+        {
+          "name": "receiver",
+          "ref": "J2",
+          "PxyMm": [
+            -8.7,
+            -18.315
+          ],
+          "NxyMm": [
+            -9.100000000000001,
+            -18.315
+          ],
+          "axis": 0,
+          "nativeVoltageDirection": "Positive V(P)-V(N); sorted integration axis uses Weight=sign(N-P)",
+          "surfaceLayer": "bottom",
+          "fixtureZmm": -0.8,
+          "Rohm": 100,
+          "PsourcePortId": "source_port_601",
+          "NsourcePortId": "source_port_603",
+          "PpcbPortId": "pcb_port_601",
+          "NpcbPortId": "pcb_port_603"
+        }
+      ],
+      "portFiles": {
+        "sourceVoltage": "source_ut",
+        "sourceContourCurrent": "source_it",
+        "receiverVoltage": "receiver_ut",
+        "receiverContourCurrent": "receiver_it"
+      },
+      "mesh": {
+        "dimensions": [
+          224,
+          200,
+          69
+        ],
+        "cells": 3091200,
+        "minimumGridStepMm": [
+          0.019999999999994245,
+          0.009935999999997946,
+          0.007599999999999996
+        ],
+        "vacuumCourantUpperBoundSeconds": 1.9276892144452387e-14,
+        "approximateMinimumStepsFor1p2ns": 62251,
+        "estimatedFieldOperatorBytesAt120PerCell": 370944000,
+        "fineStepMm": 0.125,
+        "staircaseCopperRealizationNotYetVerified": true
+      },
+      "assumptions": {
+        "stack": {
+          "copperConductivitySPerM": null,
+          "dielectricIntervalsMm": [
+            0.0994,
+            0.25,
+            0.2028,
+            0.25,
+            0.0994
+          ],
+          "innerCopperMm": 0.0152,
+          "manufacturingTolerancesNotQualified": true,
+          "name": "JLC06101H-3313 nominal documented preset",
+          "outerCopperMm": 0.035,
+          "relativePermittivity": [
+            4.1,
+            4.23,
+            4.4,
+            4.23,
+            4.1
+          ],
+          "tanDelta": null
+        },
+        "boardNativeThicknessMm": 1,
+        "namedPresetPhysicalThicknessMm": 1.0324,
+        "copperModel": "PEC",
+        "viaWallEngineeringAssumptionMm": 0.025,
+        "tanDeltaAtReference": 0.0,
+        "lossReferenceHz": 3000000000.0,
+        "receiverCdiffF": 0,
+        "outerCopperBackground": "air, soldermask not modeled; mask/material corner required",
+        "actualMS7210OutputModel": false,
+        "actualReceiverModel": false,
+        "cableModel": false,
+        "RsourceAndRloadAreEngineeringDifferentialReferences": true,
+        "commonModeLoad": "Not characterized by across-pair R; no common-mode compliance claim."
+      },
+      "calibration": {
+        "idealTEMPreviouslyCheckedButNotTransferred": true,
+        "sameSourceFixtureStandardsRequired": true,
+        "sourceCurrentOperatorReadbackRequired": true,
+        "signedNativeContourToIncidentWaveNotEstablished": true,
+        "deembeddingPlanes": "Native U_HDMI P/N and native J2 P/N land centers; raised fixture parasitics must be removed using matching reference/thru.",
+        "applied": false
+      },
+      "excitedPort": "source",
+      "bothExcitationDirectionsRequiredForTwoPortS": true,
+      "emptyOperator": false,
+      "boardQualified": false,
+      "deckSha256": "88d2d483c5dbfc3473ee58727283bf8603bf7274e41b043655253ea4aa81e77b",
+      "compressedDeckSha256": "67fae9274e7e9cc5367c9c17488db4057c393d8b37fd137242b325adc34e48f9",
+      "uncompressedDeckBytes": 51470767,
+      "compressedDeckBytes": 4629719,
+      "propertyCount": 333,
+      "elapsedBuildSeconds": 15.753025342999535,
+      "preprocessingRan": false,
+      "marchingRan": false,
+      "launchAllowed": false
+    },
+    "binding": {
+      "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+      "deckSha256": "88d2d483c5dbfc3473ee58727283bf8603bf7274e41b043655253ea4aa81e77b",
+      "fixtureInvariantSha256": "abf6e624b188c5ec7662b31f83cde62c4cda0e100de1c7e0d3642af901e2d93e",
+      "excitedPort": "source",
+      "scope": "All XML except physical excitation element remains bound; no physical simulation/calibration pass."
+    }
+  },
+  {
+    "case": "TX0-reverse",
+    "receipt": {
+      "scope": "NEW preliminary passive fixture. Not historical954455; not a board/electrical pass.",
+      "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+      "contextSha256": "9a27362945d8278dc24b2cd15b50f57157059e44ee0c701d785806934e7b43c8",
+      "generatorSha256": "83c08d120458bb30009c0e20bdddfb10a420fc306e60bd848b6b0ccca330c55f",
+      "lane": "TX0",
+      "sourceAndReceiverPorts": [
+        {
+          "name": "source",
+          "ref": "U_HDMI",
+          "PxyMm": [
+            -21.024971999999998,
+            -14.049936
+          ],
+          "NxyMm": [
+            -21.024971999999998,
+            -13.550064
+          ],
+          "axis": 1,
+          "nativeVoltageDirection": "Positive V(P)-V(N); sorted integration axis uses Weight=sign(N-P)",
+          "surfaceLayer": "top",
+          "fixtureZmm": 0.8,
+          "Rohm": 100,
+          "PsourcePortId": "source_port_1156",
+          "NsourcePortId": "source_port_1155",
+          "PpcbPortId": "pcb_port_1156",
+          "NpcbPortId": "pcb_port_1155"
+        },
+        {
+          "name": "receiver",
+          "ref": "J2",
+          "PxyMm": [
+            -8.7,
+            -18.315
+          ],
+          "NxyMm": [
+            -9.100000000000001,
+            -18.315
+          ],
+          "axis": 0,
+          "nativeVoltageDirection": "Positive V(P)-V(N); sorted integration axis uses Weight=sign(N-P)",
+          "surfaceLayer": "bottom",
+          "fixtureZmm": -0.8,
+          "Rohm": 100,
+          "PsourcePortId": "source_port_601",
+          "NsourcePortId": "source_port_603",
+          "PpcbPortId": "pcb_port_601",
+          "NpcbPortId": "pcb_port_603"
+        }
+      ],
+      "portFiles": {
+        "sourceVoltage": "source_ut",
+        "sourceContourCurrent": "source_it",
+        "receiverVoltage": "receiver_ut",
+        "receiverContourCurrent": "receiver_it"
+      },
+      "mesh": {
+        "dimensions": [
+          224,
+          200,
+          69
+        ],
+        "cells": 3091200,
+        "minimumGridStepMm": [
+          0.019999999999994245,
+          0.009935999999997946,
+          0.007599999999999996
+        ],
+        "vacuumCourantUpperBoundSeconds": 1.9276892144452387e-14,
+        "approximateMinimumStepsFor1p2ns": 62251,
+        "estimatedFieldOperatorBytesAt120PerCell": 370944000,
+        "fineStepMm": 0.125,
+        "staircaseCopperRealizationNotYetVerified": true
+      },
+      "assumptions": {
+        "stack": {
+          "copperConductivitySPerM": null,
+          "dielectricIntervalsMm": [
+            0.0994,
+            0.25,
+            0.2028,
+            0.25,
+            0.0994
+          ],
+          "innerCopperMm": 0.0152,
+          "manufacturingTolerancesNotQualified": true,
+          "name": "JLC06101H-3313 nominal documented preset",
+          "outerCopperMm": 0.035,
+          "relativePermittivity": [
+            4.1,
+            4.23,
+            4.4,
+            4.23,
+            4.1
+          ],
+          "tanDelta": null
+        },
+        "boardNativeThicknessMm": 1,
+        "namedPresetPhysicalThicknessMm": 1.0324,
+        "copperModel": "PEC",
+        "viaWallEngineeringAssumptionMm": 0.025,
+        "tanDeltaAtReference": 0.0,
+        "lossReferenceHz": 3000000000.0,
+        "receiverCdiffF": 0,
+        "outerCopperBackground": "air, soldermask not modeled; mask/material corner required",
+        "actualMS7210OutputModel": false,
+        "actualReceiverModel": false,
+        "cableModel": false,
+        "RsourceAndRloadAreEngineeringDifferentialReferences": true,
+        "commonModeLoad": "Not characterized by across-pair R; no common-mode compliance claim."
+      },
+      "calibration": {
+        "idealTEMPreviouslyCheckedButNotTransferred": true,
+        "sameSourceFixtureStandardsRequired": true,
+        "sourceCurrentOperatorReadbackRequired": true,
+        "signedNativeContourToIncidentWaveNotEstablished": true,
+        "deembeddingPlanes": "Native U_HDMI P/N and native J2 P/N land centers; raised fixture parasitics must be removed using matching reference/thru.",
+        "applied": false
+      },
+      "excitedPort": "receiver",
+      "bothExcitationDirectionsRequiredForTwoPortS": true,
+      "emptyOperator": false,
+      "boardQualified": false,
+      "deckSha256": "2cd0587bd0e47341c4857ecf3965755dad096a280abbb838012fcd8c6f50b0f2",
+      "compressedDeckSha256": "d90843734661452695afabe98cb23b3b640b861b2e02f6154d637915364210c7",
+      "uncompressedDeckBytes": 51470758,
+      "compressedDeckBytes": 4629726,
+      "propertyCount": 333,
+      "elapsedBuildSeconds": 15.753025342999535,
+      "preprocessingRan": false,
+      "marchingRan": false,
+      "launchAllowed": false,
+      "forwardDeckSha256": "88d2d483c5dbfc3473ee58727283bf8603bf7274e41b043655253ea4aa81e77b",
+      "reverseTransformScope": "Excitation vector and box only; all other source/load/copper/material/mesh elements byte-identical after restoring excitation.",
+      "reverseTransformSha256": "14531b29b79bd2a40edd6d4d50f5cd5dcbe0cef0734deda34053d79e1d528a19"
+    },
+    "binding": {
+      "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+      "deckSha256": "2cd0587bd0e47341c4857ecf3965755dad096a280abbb838012fcd8c6f50b0f2",
+      "fixtureInvariantSha256": "abf6e624b188c5ec7662b31f83cde62c4cda0e100de1c7e0d3642af901e2d93e",
+      "excitedPort": "receiver",
+      "scope": "All XML except physical excitation element remains bound; no physical simulation/calibration pass."
+    }
+  },
+  {
+    "case": "TX1-forward",
+    "receipt": {
+      "scope": "NEW preliminary passive fixture. Not historical954455; not a board/electrical pass.",
+      "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+      "contextSha256": "7234e3bbc76070b79287a65aa568105e02156f451054f3d65ecef7d1267d478a",
+      "generatorSha256": "83c08d120458bb30009c0e20bdddfb10a420fc306e60bd848b6b0ccca330c55f",
+      "lane": "TX1",
+      "sourceAndReceiverPorts": [
+        {
+          "name": "source",
+          "ref": "U_HDMI",
+          "PxyMm": [
+            -21.024971999999998,
+            -15.049934
+          ],
+          "NxyMm": [
+            -21.024971999999998,
+            -14.550062
+          ],
+          "axis": 1,
+          "nativeVoltageDirection": "Positive V(P)-V(N); sorted integration axis uses Weight=sign(N-P)",
+          "surfaceLayer": "top",
+          "fixtureZmm": 0.8,
+          "Rohm": 100,
+          "PsourcePortId": "source_port_1158",
+          "NsourcePortId": "source_port_1157",
+          "PpcbPortId": "pcb_port_1158",
+          "NpcbPortId": "pcb_port_1157"
+        },
+        {
+          "name": "receiver",
+          "ref": "J2",
+          "PxyMm": [
+            -7.5,
+            -18.315
+          ],
+          "NxyMm": [
+            -7.9,
+            -18.315
+          ],
+          "axis": 0,
+          "nativeVoltageDirection": "Positive V(P)-V(N); sorted integration axis uses Weight=sign(N-P)",
+          "surfaceLayer": "bottom",
+          "fixtureZmm": -0.8,
+          "Rohm": 100,
+          "PsourcePortId": "source_port_595",
+          "NsourcePortId": "source_port_597",
+          "PpcbPortId": "pcb_port_595",
+          "NpcbPortId": "pcb_port_597"
+        }
+      ],
+      "portFiles": {
+        "sourceVoltage": "source_ut",
+        "sourceContourCurrent": "source_it",
+        "receiverVoltage": "receiver_ut",
+        "receiverContourCurrent": "receiver_it"
+      },
+      "mesh": {
+        "dimensions": [
+          232,
+          193,
+          69
+        ],
+        "cells": 3089544,
+        "minimumGridStepMm": [
+          0.02000299999999644,
+          0.011599081200676764,
+          0.007599999999999996
+        ],
+        "vacuumCourantUpperBoundSeconds": 2.0208556148222185e-14,
+        "approximateMinimumStepsFor1p2ns": 59381,
+        "estimatedFieldOperatorBytesAt120PerCell": 370745280,
+        "fineStepMm": 0.125,
+        "staircaseCopperRealizationNotYetVerified": true
+      },
+      "assumptions": {
+        "stack": {
+          "copperConductivitySPerM": null,
+          "dielectricIntervalsMm": [
+            0.0994,
+            0.25,
+            0.2028,
+            0.25,
+            0.0994
+          ],
+          "innerCopperMm": 0.0152,
+          "manufacturingTolerancesNotQualified": true,
+          "name": "JLC06101H-3313 nominal documented preset",
+          "outerCopperMm": 0.035,
+          "relativePermittivity": [
+            4.1,
+            4.23,
+            4.4,
+            4.23,
+            4.1
+          ],
+          "tanDelta": null
+        },
+        "boardNativeThicknessMm": 1,
+        "namedPresetPhysicalThicknessMm": 1.0324,
+        "copperModel": "PEC",
+        "viaWallEngineeringAssumptionMm": 0.025,
+        "tanDeltaAtReference": 0.0,
+        "lossReferenceHz": 3000000000.0,
+        "receiverCdiffF": 0,
+        "outerCopperBackground": "air, soldermask not modeled; mask/material corner required",
+        "actualMS7210OutputModel": false,
+        "actualReceiverModel": false,
+        "cableModel": false,
+        "RsourceAndRloadAreEngineeringDifferentialReferences": true,
+        "commonModeLoad": "Not characterized by across-pair R; no common-mode compliance claim."
+      },
+      "calibration": {
+        "idealTEMPreviouslyCheckedButNotTransferred": true,
+        "sameSourceFixtureStandardsRequired": true,
+        "sourceCurrentOperatorReadbackRequired": true,
+        "signedNativeContourToIncidentWaveNotEstablished": true,
+        "deembeddingPlanes": "Native U_HDMI P/N and native J2 P/N land centers; raised fixture parasitics must be removed using matching reference/thru.",
+        "applied": false
+      },
+      "excitedPort": "source",
+      "bothExcitationDirectionsRequiredForTwoPortS": true,
+      "emptyOperator": false,
+      "boardQualified": false,
+      "deckSha256": "46e19729e7d6ef3fcd9ba60f5a43f4350c0e551e5aa372ff02827fa387735cd5",
+      "compressedDeckSha256": "12a137879dc4761a7ff0f63a88327ca05b6b35303f57c6bf4837604b7ecb2719",
+      "uncompressedDeckBytes": 51312627,
+      "compressedDeckBytes": 4633126,
+      "propertyCount": 315,
+      "elapsedBuildSeconds": 16.761623170999883,
+      "preprocessingRan": false,
+      "marchingRan": false,
+      "launchAllowed": false
+    },
+    "binding": {
+      "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+      "deckSha256": "46e19729e7d6ef3fcd9ba60f5a43f4350c0e551e5aa372ff02827fa387735cd5",
+      "fixtureInvariantSha256": "e079731a7a69b3a3f05b3a81d47d00b57439e2af4139352e3429e57cbf4a44aa",
+      "excitedPort": "source",
+      "scope": "All XML except physical excitation element remains bound; no physical simulation/calibration pass."
+    }
+  },
+  {
+    "case": "TX1-reverse",
+    "receipt": {
+      "scope": "NEW preliminary passive fixture. Not historical954455; not a board/electrical pass.",
+      "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+      "contextSha256": "7234e3bbc76070b79287a65aa568105e02156f451054f3d65ecef7d1267d478a",
+      "generatorSha256": "83c08d120458bb30009c0e20bdddfb10a420fc306e60bd848b6b0ccca330c55f",
+      "lane": "TX1",
+      "sourceAndReceiverPorts": [
+        {
+          "name": "source",
+          "ref": "U_HDMI",
+          "PxyMm": [
+            -21.024971999999998,
+            -15.049934
+          ],
+          "NxyMm": [
+            -21.024971999999998,
+            -14.550062
+          ],
+          "axis": 1,
+          "nativeVoltageDirection": "Positive V(P)-V(N); sorted integration axis uses Weight=sign(N-P)",
+          "surfaceLayer": "top",
+          "fixtureZmm": 0.8,
+          "Rohm": 100,
+          "PsourcePortId": "source_port_1158",
+          "NsourcePortId": "source_port_1157",
+          "PpcbPortId": "pcb_port_1158",
+          "NpcbPortId": "pcb_port_1157"
+        },
+        {
+          "name": "receiver",
+          "ref": "J2",
+          "PxyMm": [
+            -7.5,
+            -18.315
+          ],
+          "NxyMm": [
+            -7.9,
+            -18.315
+          ],
+          "axis": 0,
+          "nativeVoltageDirection": "Positive V(P)-V(N); sorted integration axis uses Weight=sign(N-P)",
+          "surfaceLayer": "bottom",
+          "fixtureZmm": -0.8,
+          "Rohm": 100,
+          "PsourcePortId": "source_port_595",
+          "NsourcePortId": "source_port_597",
+          "PpcbPortId": "pcb_port_595",
+          "NpcbPortId": "pcb_port_597"
+        }
+      ],
+      "portFiles": {
+        "sourceVoltage": "source_ut",
+        "sourceContourCurrent": "source_it",
+        "receiverVoltage": "receiver_ut",
+        "receiverContourCurrent": "receiver_it"
+      },
+      "mesh": {
+        "dimensions": [
+          232,
+          193,
+          69
+        ],
+        "cells": 3089544,
+        "minimumGridStepMm": [
+          0.02000299999999644,
+          0.011599081200676764,
+          0.007599999999999996
+        ],
+        "vacuumCourantUpperBoundSeconds": 2.0208556148222185e-14,
+        "approximateMinimumStepsFor1p2ns": 59381,
+        "estimatedFieldOperatorBytesAt120PerCell": 370745280,
+        "fineStepMm": 0.125,
+        "staircaseCopperRealizationNotYetVerified": true
+      },
+      "assumptions": {
+        "stack": {
+          "copperConductivitySPerM": null,
+          "dielectricIntervalsMm": [
+            0.0994,
+            0.25,
+            0.2028,
+            0.25,
+            0.0994
+          ],
+          "innerCopperMm": 0.0152,
+          "manufacturingTolerancesNotQualified": true,
+          "name": "JLC06101H-3313 nominal documented preset",
+          "outerCopperMm": 0.035,
+          "relativePermittivity": [
+            4.1,
+            4.23,
+            4.4,
+            4.23,
+            4.1
+          ],
+          "tanDelta": null
+        },
+        "boardNativeThicknessMm": 1,
+        "namedPresetPhysicalThicknessMm": 1.0324,
+        "copperModel": "PEC",
+        "viaWallEngineeringAssumptionMm": 0.025,
+        "tanDeltaAtReference": 0.0,
+        "lossReferenceHz": 3000000000.0,
+        "receiverCdiffF": 0,
+        "outerCopperBackground": "air, soldermask not modeled; mask/material corner required",
+        "actualMS7210OutputModel": false,
+        "actualReceiverModel": false,
+        "cableModel": false,
+        "RsourceAndRloadAreEngineeringDifferentialReferences": true,
+        "commonModeLoad": "Not characterized by across-pair R; no common-mode compliance claim."
+      },
+      "calibration": {
+        "idealTEMPreviouslyCheckedButNotTransferred": true,
+        "sameSourceFixtureStandardsRequired": true,
+        "sourceCurrentOperatorReadbackRequired": true,
+        "signedNativeContourToIncidentWaveNotEstablished": true,
+        "deembeddingPlanes": "Native U_HDMI P/N and native J2 P/N land centers; raised fixture parasitics must be removed using matching reference/thru.",
+        "applied": false
+      },
+      "excitedPort": "receiver",
+      "bothExcitationDirectionsRequiredForTwoPortS": true,
+      "emptyOperator": false,
+      "boardQualified": false,
+      "deckSha256": "4f6e2874d001f3ac122ff8de99aad89be84c8c0d662287334de28465c4f24e4e",
+      "compressedDeckSha256": "b6c6a50c7e3ccfeafe15133b7bace59112c660800bf343456137d3083e52ffb6",
+      "uncompressedDeckBytes": 51312621,
+      "compressedDeckBytes": 4633129,
+      "propertyCount": 315,
+      "elapsedBuildSeconds": 16.761623170999883,
+      "preprocessingRan": false,
+      "marchingRan": false,
+      "launchAllowed": false,
+      "forwardDeckSha256": "46e19729e7d6ef3fcd9ba60f5a43f4350c0e551e5aa372ff02827fa387735cd5",
+      "reverseTransformScope": "Excitation vector and box only; all other source/load/copper/material/mesh elements byte-identical after restoring excitation.",
+      "reverseTransformSha256": "14531b29b79bd2a40edd6d4d50f5cd5dcbe0cef0734deda34053d79e1d528a19"
+    },
+    "binding": {
+      "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+      "deckSha256": "4f6e2874d001f3ac122ff8de99aad89be84c8c0d662287334de28465c4f24e4e",
+      "fixtureInvariantSha256": "e079731a7a69b3a3f05b3a81d47d00b57439e2af4139352e3429e57cbf4a44aa",
+      "excitedPort": "receiver",
+      "scope": "All XML except physical excitation element remains bound; no physical simulation/calibration pass."
+    }
+  },
+  {
+    "case": "TX2-forward",
+    "receipt": {
+      "scope": "NEW preliminary passive fixture. Not historical954455; not a board/electrical pass.",
+      "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+      "contextSha256": "8c644bc0f720764d8648b17ba868ad56a08218472810185f39c0b0d7a7466fc3",
+      "generatorSha256": "83c08d120458bb30009c0e20bdddfb10a420fc306e60bd848b6b0ccca330c55f",
+      "lane": "TX2",
+      "sourceAndReceiverPorts": [
+        {
+          "name": "source",
+          "ref": "U_HDMI",
+          "PxyMm": [
+            -21.024971999999998,
+            -16.550058
+          ],
+          "NxyMm": [
+            -21.024971999999998,
+            -16.049932
+          ],
+          "axis": 1,
+          "nativeVoltageDirection": "Positive V(P)-V(N); sorted integration axis uses Weight=sign(N-P)",
+          "surfaceLayer": "top",
+          "fixtureZmm": 0.8,
+          "Rohm": 100,
+          "PsourcePortId": "source_port_1161",
+          "NsourcePortId": "source_port_1160",
+          "PpcbPortId": "pcb_port_1161",
+          "NpcbPortId": "pcb_port_1160"
+        },
+        {
+          "name": "receiver",
+          "ref": "J2",
+          "PxyMm": [
+            -6.300000000000001,
+            -18.315
+          ],
+          "NxyMm": [
+            -6.699999999999999,
+            -18.315
+          ],
+          "axis": 0,
+          "nativeVoltageDirection": "Positive V(P)-V(N); sorted integration axis uses Weight=sign(N-P)",
+          "surfaceLayer": "bottom",
+          "fixtureZmm": -0.8,
+          "Rohm": 100,
+          "PsourcePortId": "source_port_589",
+          "NsourcePortId": "source_port_591",
+          "PpcbPortId": "pcb_port_589",
+          "NpcbPortId": "pcb_port_591"
+        }
+      ],
+      "portFiles": {
+        "sourceVoltage": "source_ut",
+        "sourceContourCurrent": "source_it",
+        "receiverVoltage": "receiver_ut",
+        "receiverContourCurrent": "receiver_it"
+      },
+      "mesh": {
+        "dimensions": [
+          256,
+          204,
+          69
+        ],
+        "cells": 3603456,
+        "minimumGridStepMm": [
+          0.0249970000000026,
+          0.009932000000002716,
+          0.007599999999999996
+        ],
+        "vacuumCourantUpperBoundSeconds": 1.9570423501224793e-14,
+        "approximateMinimumStepsFor1p2ns": 61318,
+        "estimatedFieldOperatorBytesAt120PerCell": 432414720,
+        "fineStepMm": 0.125,
+        "staircaseCopperRealizationNotYetVerified": true
+      },
+      "assumptions": {
+        "stack": {
+          "copperConductivitySPerM": null,
+          "dielectricIntervalsMm": [
+            0.0994,
+            0.25,
+            0.2028,
+            0.25,
+            0.0994
+          ],
+          "innerCopperMm": 0.0152,
+          "manufacturingTolerancesNotQualified": true,
+          "name": "JLC06101H-3313 nominal documented preset",
+          "outerCopperMm": 0.035,
+          "relativePermittivity": [
+            4.1,
+            4.23,
+            4.4,
+            4.23,
+            4.1
+          ],
+          "tanDelta": null
+        },
+        "boardNativeThicknessMm": 1,
+        "namedPresetPhysicalThicknessMm": 1.0324,
+        "copperModel": "PEC",
+        "viaWallEngineeringAssumptionMm": 0.025,
+        "tanDeltaAtReference": 0.0,
+        "lossReferenceHz": 3000000000.0,
+        "receiverCdiffF": 0,
+        "outerCopperBackground": "air, soldermask not modeled; mask/material corner required",
+        "actualMS7210OutputModel": false,
+        "actualReceiverModel": false,
+        "cableModel": false,
+        "RsourceAndRloadAreEngineeringDifferentialReferences": true,
+        "commonModeLoad": "Not characterized by across-pair R; no common-mode compliance claim."
+      },
+      "calibration": {
+        "idealTEMPreviouslyCheckedButNotTransferred": true,
+        "sameSourceFixtureStandardsRequired": true,
+        "sourceCurrentOperatorReadbackRequired": true,
+        "signedNativeContourToIncidentWaveNotEstablished": true,
+        "deembeddingPlanes": "Native U_HDMI P/N and native J2 P/N land centers; raised fixture parasitics must be removed using matching reference/thru.",
+        "applied": false
+      },
+      "excitedPort": "source",
+      "bothExcitationDirectionsRequiredForTwoPortS": true,
+      "emptyOperator": false,
+      "boardQualified": false,
+      "deckSha256": "43d846d4fba45b25ec5e26a0d0be94540fd387f85d7b7e4e2de19e688c2c9e75",
+      "compressedDeckSha256": "10048b84e52351f863405d64747600bc279c9ce9cd47538d1dea66932cded81a",
+      "uncompressedDeckBytes": 42568653,
+      "compressedDeckBytes": 3861333,
+      "propertyCount": 291,
+      "elapsedBuildSeconds": 14.189999233998606,
+      "preprocessingRan": false,
+      "marchingRan": false,
+      "launchAllowed": false
+    },
+    "binding": {
+      "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+      "deckSha256": "43d846d4fba45b25ec5e26a0d0be94540fd387f85d7b7e4e2de19e688c2c9e75",
+      "fixtureInvariantSha256": "05c173feca705fc38a69c595c15de398600d3701c604a025d76ed0e0c4bb93dd",
+      "excitedPort": "source",
+      "scope": "All XML except physical excitation element remains bound; no physical simulation/calibration pass."
+    }
+  },
+  {
+    "case": "TX2-reverse",
+    "receipt": {
+      "scope": "NEW preliminary passive fixture. Not historical954455; not a board/electrical pass.",
+      "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+      "contextSha256": "8c644bc0f720764d8648b17ba868ad56a08218472810185f39c0b0d7a7466fc3",
+      "generatorSha256": "83c08d120458bb30009c0e20bdddfb10a420fc306e60bd848b6b0ccca330c55f",
+      "lane": "TX2",
+      "sourceAndReceiverPorts": [
+        {
+          "name": "source",
+          "ref": "U_HDMI",
+          "PxyMm": [
+            -21.024971999999998,
+            -16.550058
+          ],
+          "NxyMm": [
+            -21.024971999999998,
+            -16.049932
+          ],
+          "axis": 1,
+          "nativeVoltageDirection": "Positive V(P)-V(N); sorted integration axis uses Weight=sign(N-P)",
+          "surfaceLayer": "top",
+          "fixtureZmm": 0.8,
+          "Rohm": 100,
+          "PsourcePortId": "source_port_1161",
+          "NsourcePortId": "source_port_1160",
+          "PpcbPortId": "pcb_port_1161",
+          "NpcbPortId": "pcb_port_1160"
+        },
+        {
+          "name": "receiver",
+          "ref": "J2",
+          "PxyMm": [
+            -6.300000000000001,
+            -18.315
+          ],
+          "NxyMm": [
+            -6.699999999999999,
+            -18.315
+          ],
+          "axis": 0,
+          "nativeVoltageDirection": "Positive V(P)-V(N); sorted integration axis uses Weight=sign(N-P)",
+          "surfaceLayer": "bottom",
+          "fixtureZmm": -0.8,
+          "Rohm": 100,
+          "PsourcePortId": "source_port_589",
+          "NsourcePortId": "source_port_591",
+          "PpcbPortId": "pcb_port_589",
+          "NpcbPortId": "pcb_port_591"
+        }
+      ],
+      "portFiles": {
+        "sourceVoltage": "source_ut",
+        "sourceContourCurrent": "source_it",
+        "receiverVoltage": "receiver_ut",
+        "receiverContourCurrent": "receiver_it"
+      },
+      "mesh": {
+        "dimensions": [
+          256,
+          204,
+          69
+        ],
+        "cells": 3603456,
+        "minimumGridStepMm": [
+          0.0249970000000026,
+          0.009932000000002716,
+          0.007599999999999996
+        ],
+        "vacuumCourantUpperBoundSeconds": 1.9570423501224793e-14,
+        "approximateMinimumStepsFor1p2ns": 61318,
+        "estimatedFieldOperatorBytesAt120PerCell": 432414720,
+        "fineStepMm": 0.125,
+        "staircaseCopperRealizationNotYetVerified": true
+      },
+      "assumptions": {
+        "stack": {
+          "copperConductivitySPerM": null,
+          "dielectricIntervalsMm": [
+            0.0994,
+            0.25,
+            0.2028,
+            0.25,
+            0.0994
+          ],
+          "innerCopperMm": 0.0152,
+          "manufacturingTolerancesNotQualified": true,
+          "name": "JLC06101H-3313 nominal documented preset",
+          "outerCopperMm": 0.035,
+          "relativePermittivity": [
+            4.1,
+            4.23,
+            4.4,
+            4.23,
+            4.1
+          ],
+          "tanDelta": null
+        },
+        "boardNativeThicknessMm": 1,
+        "namedPresetPhysicalThicknessMm": 1.0324,
+        "copperModel": "PEC",
+        "viaWallEngineeringAssumptionMm": 0.025,
+        "tanDeltaAtReference": 0.0,
+        "lossReferenceHz": 3000000000.0,
+        "receiverCdiffF": 0,
+        "outerCopperBackground": "air, soldermask not modeled; mask/material corner required",
+        "actualMS7210OutputModel": false,
+        "actualReceiverModel": false,
+        "cableModel": false,
+        "RsourceAndRloadAreEngineeringDifferentialReferences": true,
+        "commonModeLoad": "Not characterized by across-pair R; no common-mode compliance claim."
+      },
+      "calibration": {
+        "idealTEMPreviouslyCheckedButNotTransferred": true,
+        "sameSourceFixtureStandardsRequired": true,
+        "sourceCurrentOperatorReadbackRequired": true,
+        "signedNativeContourToIncidentWaveNotEstablished": true,
+        "deembeddingPlanes": "Native U_HDMI P/N and native J2 P/N land centers; raised fixture parasitics must be removed using matching reference/thru.",
+        "applied": false
+      },
+      "excitedPort": "receiver",
+      "bothExcitationDirectionsRequiredForTwoPortS": true,
+      "emptyOperator": false,
+      "boardQualified": false,
+      "deckSha256": "c53b206da5bdd21e073861bd96126a16a413771e8d7ee9fa8be0ec0039994739",
+      "compressedDeckSha256": "7189dd0cee760e11f30290dfe18782a3f7c7fe88dfd761b3c7c49f83710c049a",
+      "uncompressedDeckBytes": 42568653,
+      "compressedDeckBytes": 3861337,
+      "propertyCount": 291,
+      "elapsedBuildSeconds": 14.189999233998606,
+      "preprocessingRan": false,
+      "marchingRan": false,
+      "launchAllowed": false,
+      "forwardDeckSha256": "43d846d4fba45b25ec5e26a0d0be94540fd387f85d7b7e4e2de19e688c2c9e75",
+      "reverseTransformScope": "Excitation vector and box only; all other source/load/copper/material/mesh elements byte-identical after restoring excitation.",
+      "reverseTransformSha256": "14531b29b79bd2a40edd6d4d50f5cd5dcbe0cef0734deda34053d79e1d528a19"
+    },
+    "binding": {
+      "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+      "deckSha256": "c53b206da5bdd21e073861bd96126a16a413771e8d7ee9fa8be0ec0039994739",
+      "fixtureInvariantSha256": "05c173feca705fc38a69c595c15de398600d3701c604a025d76ed0e0c4bb93dd",
+      "excitedPort": "receiver",
+      "scope": "All XML except physical excitation element remains bound; no physical simulation/calibration pass."
+    }
+  }
+]
