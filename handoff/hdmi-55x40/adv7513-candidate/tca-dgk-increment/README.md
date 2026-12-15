@@ -38,3 +38,7 @@ Restore the frozen v16 and original957df inputs. Run the repackage producer with
 Run the changed-record schema checker against original957df, real connectivity helper, check-tca-dgk.py, check-tca-placement.py, check-carrier-routes.py, audit-native-floorplan.py and pinned actual export helper. Tool hashes and production locks are recorded. Check from actual native bytes, not the older routing plan or package geometry alone. The route guard requires≥2GB free and bounded grids; no solver is launched.
 
 The top-level `integrate-lt3041-power.py` is a preserved historical, UNEXECUTED draft: compile-only, no native adoption or route result. Its older source/placement manifest must be reviewed against the changing power contracts before use. It did not generate any candidate in this packet.
+
+## Remaining board blockers
+
+The56 generic ADV passives are still unplaced. Full PMIC/global rail routing, the recorded GPIO-sourced AVC VCCA over-budget condition, regulator/filter/capacitor qualification and the hardware PG/OE isolation gate remain open. The RAW VCCA alternative is not implemented here. Actual mated underside clearance and eventual CPL metadata need verification. The separately preserved power/PMIC trials are not combined into this native. Calibrated HDMI fixture/decks and physical mounted-receiver/settling evidence remain unavailable; this change does not qualify HDMI or manufacturing.
