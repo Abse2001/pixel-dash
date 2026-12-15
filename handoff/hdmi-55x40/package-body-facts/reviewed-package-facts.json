@@ -1,0 +1,217 @@
+{
+  "kind": "REVIEWED_PRIMARY_PACKAGE_FACTS_NOT_ASSEMBLY_QUALIFICATION",
+  "sources": {
+    "tlv755p": {
+      "url": "https://www.ti.com/lit/ds/symlink/tlv755p.pdf",
+      "sha256": "45404def9a9117803716726ee36e84a4d53d93bc1e430b5c26859c97bc323438",
+      "bytes": 3071538
+    },
+    "tps3808": {
+      "url": "https://www.ti.com/lit/ds/symlink/tps3808.pdf",
+      "sha256": "b25476cfb25be6ec75733b5a468123cc01a57996e4d75981cef11523876b0c83",
+      "bytes": 2044617
+    },
+    "tlv62569": {
+      "url": "https://www.ti.com/lit/ds/symlink/tlv62569.pdf",
+      "sha256": "09b7433e90311c1814d60cae392ea1f18cd93f4a355d7d6c10ca41187af9f93f",
+      "bytes": 1361282
+    },
+    "tps22918": {
+      "url": "https://www.ti.com/lit/ds/symlink/tps22918.pdf",
+      "sha256": "766d8364c068a616f89506ab8bc777162d8716edc8a6a5d939ebdf4ed2aeb046",
+      "bytes": 1072916
+    },
+    "lvc1g04": {
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g04.pdf",
+      "sha256": "0b191e6446a4f9f6ccf64643836b2c9eb4846920ce3b08ea4b8dedc758bfb0b0",
+      "bytes": 2749505
+    },
+    "lvc1g07": {
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g07.pdf",
+      "sha256": "771bc49a138ebfe0adbb87aeffbfab1112cb74a742da38323331dd085cdbc4b1",
+      "bytes": 3049758
+    }
+  },
+  "families": {
+    "DBV0005A": {
+      "canonicalBareBodyXYMaxMm": [
+        1.75,
+        3.05
+      ],
+      "excludedPlanFlashPerSideMaxMm": 0.25,
+      "conservativeBodyXYIncludingFlashMaxMm": [
+        2.25,
+        3.55
+      ],
+      "seatedPackageHeightMaxMm": 1.45,
+      "leadSpanXMaxMm": 3.0,
+      "pinCount": 5,
+      "drawing": "4214839/K08/2024",
+      "exclusionNote": 4,
+      "pin1ToPin3PitchMm": 1.9,
+      "visuallyReviewedSource": "tlv755p",
+      "pdfPage": 44
+    },
+    "DBV0006A": {
+      "canonicalBareBodyXYMaxMm": [
+        1.75,
+        3.05
+      ],
+      "excludedPlanFlashPerSideMaxMm": 0.25,
+      "conservativeBodyXYIncludingFlashMaxMm": [
+        2.25,
+        3.55
+      ],
+      "seatedPackageHeightMaxMm": 1.45,
+      "leadSpanXMaxMm": 3.0,
+      "pinCount": 6,
+      "drawing": "4214840/G08/2024",
+      "exclusionNote": 3,
+      "pin1ToPin3PitchMm": 1.9,
+      "visuallyReviewedSource": "tps22918",
+      "pdfPage": 27
+    },
+    "DCK0005A": {
+      "canonicalBareBodyXYMaxMm": [
+        1.4,
+        2.15
+      ],
+      "excludedPlanFlashPerSideMaxMm": 0.25,
+      "conservativeBodyXYIncludingFlashMaxMm": [
+        1.9,
+        2.65
+      ],
+      "seatedPackageHeightMaxMm": 1.1,
+      "leadSpanXMaxMm": 2.4,
+      "pinCount": 5,
+      "drawing": "4214834/G11/2024",
+      "exclusionNote": 6,
+      "pin1ToPin3PitchMm": 1.3,
+      "visuallyReviewedSource": "lvc1g07",
+      "pdfPage": 30
+    },
+    "DRV0006A": {
+      "canonicalBareBodyXYMaxMm": [
+        2.1,
+        2.1
+      ],
+      "excludedPlanFlashPerSideMaxMm": 0,
+      "conservativeBodyXYIncludingFlashMaxMm": [
+        2.1,
+        2.1
+      ],
+      "seatedPackageHeightMaxMm": 0.8,
+      "leadSpanXMaxMm": 2.1,
+      "pinCount": 6,
+      "thermalPadIsAdditionalGroundLandNotExternalBody": true,
+      "drawing": "4222173/D09/2026",
+      "exclusionNote": null,
+      "noMoldFlashExclusionInThisDrawing": true,
+      "visuallyReviewedSource": "tlv755p",
+      "pdfPage": 48
+    }
+  },
+  "exactManufacturerPartMappings": {
+    "TLV75512PDRVR": {
+      "family": "DRV0006A",
+      "source": "tlv755p",
+      "pdfPage": 48,
+      "manufacturerOrderingListed": true
+    },
+    "TLV75512PDBVR": {
+      "family": "DBV0005A",
+      "source": "tlv755p",
+      "pdfPage": 44,
+      "manufacturerOrderingListed": true
+    },
+    "TLV75518PDRVR": {
+      "family": "DRV0006A",
+      "source": "tlv755p",
+      "pdfPage": 48,
+      "manufacturerOrderingListed": true
+    },
+    "TLV75518PDBVR": {
+      "family": "DBV0005A",
+      "source": "tlv755p",
+      "pdfPage": 44,
+      "manufacturerOrderingListed": true
+    },
+    "TLV75533PDRVR": {
+      "family": "DRV0006A",
+      "source": "tlv755p",
+      "pdfPage": 48,
+      "manufacturerOrderingListed": true
+    },
+    "TLV75533PDBVR": {
+      "family": "DBV0005A",
+      "source": "tlv755p",
+      "pdfPage": 44,
+      "manufacturerOrderingListed": true
+    },
+    "SN74LVC1G07DBVR": {
+      "family": "DBV0005A",
+      "source": "lvc1g07",
+      "pdfPage": 33,
+      "manufacturerOrderingListed": true
+    },
+    "SN74LVC1G07DCKR": {
+      "family": "DCK0005A",
+      "source": "lvc1g07",
+      "pdfPage": 30,
+      "manufacturerOrderingListed": true
+    },
+    "SN74LVC1G04DCKR": {
+      "family": "DCK0005A",
+      "source": "lvc1g04",
+      "pdfPage": 31,
+      "manufacturerOrderingListed": true
+    },
+    "TPS22918DBVR": {
+      "family": "DBV0006A",
+      "source": "tps22918",
+      "pdfPage": 27,
+      "manufacturerOrderingListed": true
+    },
+    "TLV62569DBVR": {
+      "family": "DBV0005A",
+      "source": "tlv62569",
+      "pdfPage": 22,
+      "manufacturerOrderingListed": true
+    },
+    "TPS3808G01DBVR": {
+      "family": "DBV0006A",
+      "source": "tps3808",
+      "pdfPage": 36,
+      "manufacturerOrderingListed": true
+    },
+    "TPS3808G18DBVR": {
+      "family": "DBV0006A",
+      "source": "tps3808",
+      "pdfPage": 36,
+      "manufacturerOrderingListed": true
+    },
+    "TPS3808G33DBVR": {
+      "family": "DBV0006A",
+      "source": "tps3808",
+      "pdfPage": 36,
+      "manufacturerOrderingListed": true
+    }
+  },
+  "unsupportedOrderingAliases": {
+    "TPS3808G01DBVR-TP": {
+      "possibleBaseManufacturerPart": "TPS3808G01DBVR",
+      "manufacturerOrderingVerified": false,
+      "bodyFamilyCanOnlyBeUsedAsExplicitConditionalMechanicalLookup": true,
+      "notSilentlyQualified": true
+    }
+  },
+  "canonicalAxes": "TOP package reference with leadsleft/right andpin1lefttop: Xcrossesleadrows,Yparallelsthreepinrow. DRVissquare. Rotation/mirroringmustbeboundtoactualpads.",
+  "rotationRule": "WorldBBoxX=abs(cos\u03b8)*X+abs(sin\u03b8)*Y;WorldBBoxY=abs(sin\u03b8)*X+abs(cos\u03b8)*Y. BOTTOMmirrordoesnotalteraxislengthsatcardinalrotations.",
+  "flashIsPlanEnvelopeNotExtraLeadOrLandSize": true,
+  "heightIsMaximumSeatedPackageOutlineNotNominalBodyHeight": true,
+  "undersideNominal1p5mmDoesNotEstablishClearance": true,
+  "mechanicalBoardClearanceApproved": false,
+  "sourcingStockApproved": false,
+  "physicalPass": false,
+  "manufacturingReady": false
+}
