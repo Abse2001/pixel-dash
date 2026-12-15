@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "contracts": {
+    "TI-D0008A-occupied-inspection-20261215": {
+      "exactMpn": "TCA9517DR",
+      "profileKind": "conditional-package-occupied-envelope",
+      "occupiedMaxMm": [
+        6.2,
+        5.3086
+      ],
+      "heightMaxMm": 1.75,
+      "manufacturerUniversalBodyMaximumClaim": false,
+      "incomingInspectionRequired": true,
+      "inspectionAcceptance": {
+        "allAssembledPartMaterialIncludingLeadsAndFlashMustFitEnvelopeMm": [
+          6.2,
+          5.3086,
+          1.75
+        ],
+        "rejectOrReworkIfExceeded": true,
+        "actualLotInspectionRecorded": false
+      },
+      "primarySource": {
+        "url": "https://www.ti.com/lit/ds/symlink/tca9517.pdf",
+        "pdfSha256": "3affd28ba6c0ba3abf3bc58481efcd6518738b2d3d3547e1267508747b1681cd",
+        "page": 22,
+        "drawing": "D0008A4214825/C02/2019"
+      },
+      "derivation": {
+        "overallLeadSpanUpperShownInches": 0.244,
+        "overallLeadSpanUpperShownMm": 6.1976,
+        "drawingOverallSpanMarkedTYP": true,
+        "conservativeRoundedOccupiedXmm": 6.2,
+        "longBareResinUpperInches": 0.197,
+        "perSidePermittedLongFlashInches": 0.006,
+        "longIncludingFlashMm": 5.3086,
+        "innerResinWidthExcludesUnboundedInterleadFlash": true
+      },
+      "interpretation": "Controlled CAD/package-occupied acceptance limit plus incoming inspection. Published overall TYP span is not asserted to be a universal manufacturer resin/flash guarantee. No nominal-only body fallback.",
+      "scope": "Geometry acceptance conditional on controlled incoming envelope; no material/electrical/CPL/process approval"
+    }
+  }
+}

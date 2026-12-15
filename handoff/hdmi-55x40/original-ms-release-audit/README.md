@@ -13,3 +13,5 @@ Order blockers therefore include complete assembly/body and height evidence; exa
 ADV69’s110 disconnected nets and49 unplaced sources describe a separate unfinished redesign. They do not describe original957. No manufacturing approval is granted by this audit. `audit.json` pins each reviewed existing receipt; two fresh lightweight gate outputs are retained alongside it.
 
 The independent [original power/BSP review](POWER-AND-BSP-REVIEW.md) verifies all15 current canonical source hashes and the retained103-check image streams. It separates original default3.3V configuration from the1.8V fitted thermal model and records receiver/PCLK limitations.
+
+The [C24/mounted readiness follow-up](ORIGINAL-MS-FOLLOWUP.md) preserves unadopted timing experiments and explicit NOT-MEASURED templates. The [R6 package/gate checkpoint](../release-gate-v2-r6-ms/README.md) admits exact passive evidence and conditional TCA occupied bounds; original957 remains held by two legacy order strings and12 spatial findings until reviewed native fixes are adopted.

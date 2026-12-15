@@ -1,0 +1,40 @@
+{
+  "scope": "Actual composite-checker prefix controls; deliberately no fabricated downstream pass receipts.",
+  "unitSha256": "188bca866201b25206b702cb5a654615948085d7c6a2f4cadc7b679b0ad85c9b",
+  "producerSha256": "bd9cc09d3097c4675cd36dd7e8bb72ee53f1f1cd8c045f16b4d8943e3f5ae6cd",
+  "cases": [
+    {
+      "case": "actual-prefix-no-downstream-receipts",
+      "expectedRejectionVerified": true,
+      "firstFailure": "[Errno 2] No such file or directory: '/workspace/hdmi-ms-r6-composite-controls/output/native-dfm.json'",
+      "reportSha256": "6dc07ec8baf62ad97a59c0ea542493b0d35fb1512bd7ef4085be6c11e4670d53"
+    },
+    {
+      "case": "forge-inspection-qualified",
+      "expectedRejectionVerified": true,
+      "firstFailure": "Controlled package-occupied envelopes remain explicitly conditional on incoming inspection; no universal resin-body guarantee",
+      "reportSha256": "e0d403d23997a8c260599856761c196ef954f708a8c3742f23bbd5a09cf28e41"
+    },
+    {
+      "case": "drop-conditional-records",
+      "expectedRejectionVerified": true,
+      "firstFailure": "Controlled package-occupied envelopes remain explicitly conditional on incoming inspection; no universal resin-body guarantee",
+      "reportSha256": "b1bff8921a3454dcfdfe473eec41bd4c64908163face68b5ffd2dfd93ac6d9d4"
+    },
+    {
+      "case": "stale-contract-digest",
+      "expectedRejectionVerified": true,
+      "firstFailure": "All same-side component body pairs covered by independently reviewed source/MPN envelopes; unknown bodies fail",
+      "reportSha256": "160db91a3ad4c46bf9ecd337c2a4fcc3ca9dba185c50f047accbccb24be16b91"
+    },
+    {
+      "case": "erase-source-value-failure",
+      "expectedRejectionVerified": true,
+      "firstFailure": "All same-side component body pairs covered by independently reviewed source/MPN envelopes; unknown bodies fail",
+      "reportSha256": "6a791c84d9c6fe4170c447e3f196cce2f45ee60384ea65b3a7d6bbd4db563a6c"
+    }
+  ],
+  "actualSourceAndBodyReportsGenerated": true,
+  "downstreamDfmCamOrElectricalPassNotFabricated": true,
+  "manufacturingApproval": false
+}

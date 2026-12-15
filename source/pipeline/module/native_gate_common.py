@@ -4,7 +4,8 @@ from pathlib import Path
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[2]
 REGISTRY_SHA256='ae69e0074aa73867a5e88a86bcf6117eb89c2c6eb1bebdcc0806987c6f844755'
-CATALOG_SHA256='c013f111b474866dafa31371aebc676e7d924693274f8b34271701afc0bc85cc'
+CATALOG_SHA256='08e91abd66e193cf6f3b6d933f9eb5f89f2e5219ad70b8c129503bba97f18cac'
+PACKAGE_ENVELOPE_CONTRACTS_SHA256='581bb13914104e85abd3405962a9c5b3b9699bace5f9b56b3503329eef140914'
 BASE_SHA256='7a6b0ad2826a9003a0c292847b4cc77396616909fc3547a544e917f00fbb568b'
 PROTECTED={'J1','J2','U1','U_DDR'}
 def digest(data):return hashlib.sha256(data).hexdigest()
@@ -54,4 +55,17 @@ def review_contract(manifest,rows,native_sha):
   if sid in seen or not s or row.get('kind')!='simulation-only-source' or s.get('ftype') not in {'simple_power_source','simple_voltage_source','simple_current_source'} or canonical(s)!=row.get('sourceComponentSha256') or len(row.get('reason',''))<20:raise ValueError('Unsupported individually reviewed nonphysical source')
   seen.add(sid)
  return {'landChanges':lands,'virtualSources':virtual,'registrySha256':REGISTRY_SHA256,'recordSha256':registered['sha256']}
-def body_catalog():return pinned(HERE/'native-body-catalog.json',CATALOG_SHA256)
+def body_catalog():
+ catalog=pinned(HERE/'native-body-catalog.json',CATALOG_SHA256)
+ contracts=pinned(HERE/'native-package-envelope-contracts.json',PACKAGE_ENVELOPE_CONTRACTS_SHA256)
+ if contracts.get('schemaVersion')!=1:raise ValueError('Unsupported package-envelope contract schema')
+ for mpn,entry in catalog['byMpn'].items():
+  kind=entry.get('profileKind')
+  if kind is None:continue
+  if kind!='conditional-package-occupied-envelope':raise ValueError('Unsupported reviewed envelope kind')
+  c=contracts['contracts'].get(entry.get('reviewedEnvelopeContractId'))
+  if not c or c.get('exactMpn')!=mpn or c.get('profileKind')!=kind or c.get('occupiedMaxMm')!=entry.get('bodyMaxMm') or c.get('heightMaxMm')!=entry.get('heightMaxMm'):raise ValueError('Package occupied envelope contract mismatch')
+  if c.get('incomingInspectionRequired') is not True or entry.get('incomingInspectionRequired') is not True or c.get('manufacturerUniversalBodyMaximumClaim') is not False or entry.get('manufacturerUniversalBodyMaximumClaim') is not False:raise ValueError('Conditional envelope cannot imply manufacturer body guarantee or waive inspection')
+  a=c.get('inspectionAcceptance',{})
+  if a.get('allAssembledPartMaterialIncludingLeadsAndFlashMustFitEnvelopeMm')!=c['occupiedMaxMm']+[c['heightMaxMm']] or a.get('rejectOrReworkIfExceeded') is not True or a.get('actualLotInspectionRecorded') is not False:raise ValueError('Unreviewed conditional inspection policy')
+ return catalog

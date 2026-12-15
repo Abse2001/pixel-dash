@@ -1015,7 +1015,9 @@
         "nominalPinDistanceMm": 1.9,
         "axisSineTolerance": 1e-06,
         "scope": "Body orientation only; pitch/polarity/CPL conformity is separate"
-      }
+      },
+      "expectedSourcePinCount": 6,
+      "expectedSourceFtype": "simple_chip"
     },
     "TPS3808G18DBVR": {
       "bodyMaxMm": [
@@ -3080,6 +3082,167 @@
           15
         ]
       }
+    },
+    "0402B102K500NT": {
+      "bodyMaxMm": [
+        1.05,
+        0.55
+      ],
+      "heightMaxMm": 0.55,
+      "bodyView": "Peer-reviewed exact manufacturer-family maximum, including selected dimension code where applicable",
+      "basis": "Original-MS evidence-only profile; source/order unchanged",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/original-ms-six-identities/identity-and-body-facts.json",
+        "factsSha256": "f5a75c78aa4bd8250f0e861ff4c94ce314ef692226b1ff34b0a051ca3559a7d7",
+        "url": "http://www.china-fenghua.com/uploads/20260922/110408_%E9%80%9A%E7%94%A8%E5%9E%8B%E7%B3%BB%E5%88%97%E5%A4%9A%E5%B1%82%E7%89%87%E5%BC%8F%E9%99%B6%E7%93%B7%E7%94%B5%E5%AE%B9%E5%99%A8-A0006.pdf",
+        "pdfSha256": "fcbcad908c6c321869c5ef7948315c2fe84700c50cf2e2e415e12de023482b2a",
+        "pages": [
+          3,
+          4,
+          8
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06
+      },
+      "expectedSourceFtype": "simple_capacitor",
+      "expectedSourceValues": {
+        "capacitance": 1e-09
+      }
+    },
+    "PTFR0402B16K2N9": {
+      "bodyMaxMm": [
+        1.05,
+        0.55
+      ],
+      "heightMaxMm": 0.4,
+      "bodyView": "Peer-reviewed exact manufacturer-family maximum, including selected dimension code where applicable",
+      "basis": "Original-MS evidence-only profile; source/order unchanged",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/original-ms-six-identities/identity-and-body-facts.json",
+        "factsSha256": "f5a75c78aa4bd8250f0e861ff4c94ce314ef692226b1ff34b0a051ca3559a7d7",
+        "url": "https://s.resistor.today/shop/products/epdf/PTFR.pdf",
+        "pdfSha256": "638d866ec25a4b31c8d03ea2278b37cc9fd81181e06f120c5278e780b5be6cce",
+        "pages": [
+          3
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06
+      },
+      "expectedSourceFtype": "simple_resistor",
+      "expectedSourceValues": {
+        "resistance": 16200
+      }
+    },
+    "ARG02BTC3601": {
+      "bodyMaxMm": [
+        1.05,
+        0.55
+      ],
+      "heightMaxMm": 0.4,
+      "bodyView": "Peer-reviewed exact manufacturer-family maximum, including selected dimension code where applicable",
+      "basis": "Original-MS evidence-only profile; source/order unchanged",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/original-ms-six-identities/identity-and-body-facts.json",
+        "factsSha256": "f5a75c78aa4bd8250f0e861ff4c94ce314ef692226b1ff34b0a051ca3559a7d7",
+        "url": "https://www.viking.com.tw/Templates/att/ARG_Series.pdf?lng=en",
+        "pdfSha256": "7463713a6562e2690be868092fb59123f9bdb35bc77e440418600983c7b5b238",
+        "pages": [
+          2
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06
+      },
+      "expectedSourceFtype": "simple_resistor",
+      "expectedSourceValues": {
+        "resistance": 3600
+      }
+    },
+    "TCA9517DR": {
+      "profileKind": "conditional-package-occupied-envelope",
+      "reviewedEnvelopeContractId": "TI-D0008A-occupied-inspection-20261215",
+      "bodyMaxMm": [
+        6.2,
+        5.3086
+      ],
+      "heightMaxMm": 1.75,
+      "bodyView": "Controlled package-OCCUPIED envelope including leads, conditional incoming limit; not manufacturer universal resin/flash bound",
+      "basis": "Independent peer accepts conservative package envelope with explicit incoming-process hold",
+      "expectedSourcePinCount": 8,
+      "expectedSourceFtype": "simple_chip",
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          4
+        ],
+        "canonicalAxisDirection": [
+          0,
+          1
+        ],
+        "axisSineTolerance": 1e-06
+      },
+      "incomingInspectionRequired": true,
+      "manufacturerUniversalBodyMaximumClaim": false
+    },
+    "DMN2053UW-7": {
+      "bodyMaxMm": [
+        2.2,
+        1.35
+      ],
+      "heightMaxMm": 1.1,
+      "bodyView": "Manufacturer SOT323 package maximum; exact corrected order only, unsupported -TP alias excluded",
+      "basis": "Independent order/pin/land coverage peer; explicit source ECO required",
+      "primarySource": {
+        "url": "https://www.diodes.com/assets/Datasheets/DMN2053UW.pdf",
+        "pdfSha256": "7fabd1b866a75a68c0d6bdd48c7c5bb47aaa7f048085a3ce483b8d8697f5981d",
+        "pages": [
+          1,
+          2,
+          6
+        ]
+      },
+      "expectedSourcePinCount": 3,
+      "expectedSourceFtype": "simple_chip",
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06
+      }
     }
   },
   "baselineNativeSha256": "7a6b0ad2826a9003a0c292847b4cc77396616909fc3547a544e917f00fbb568b",
@@ -5134,8 +5297,8 @@
     "handoff/hdmi-55x40/samsung-body-review/primary-facts.json": "494bb5a185f6b9a60667dec88b2c70a7cf850018f298fe0cae370a904c6a4962",
     "handoff/hdmi-55x40/inductor-body-review/primary-facts.json": "0cdb464940b9384222cba8e09b62dd189fe6306f6b0c29ff497097c0c003fc06"
   },
-  "catalogueRevision": 5,
-  "previousCatalogueSha256": "c90f7895888733e97e076aa9c98cfbc228e3d8abea55cf9cbb354b810fe46640",
+  "catalogueRevision": 6,
+  "previousCatalogueSha256": "c013f111b474866dafa31371aebc676e7d924693274f8b34271701afc0bc85cc",
   "revision2ReviewedInputSha256": {
     "handoff/hdmi-55x40/adv7513-candidate/combined-primary-increment/frozen-v2-tools/native-body-catalog.json": "b87e7215a9ba8487231976458a021a2a68151a45e730fdc4a615a4b83e44ad9b",
     "handoff/hdmi-55x40/power-body-facts-v2/facts.json": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
@@ -5157,5 +5320,9 @@
     "handoff/hdmi-55x40/release-gate-v2-r5/inputs/catalogue-r4.json": "c90f7895888733e97e076aa9c98cfbc228e3d8abea55cf9cbb354b810fe46640",
     "handoff/hdmi-55x40/primary-power-source-contract/body-facts.json": "18f1a10f3ee61ffd68b25a79b59e9bd5311f943bb8468f6b77b59381f405a968",
     "handoff/hdmi-55x40/primary95-axis-peer-review/review.json": "50ef2ed37613bcfb8af9ce0c490d6457946611fcf6d2facfbe6cb2b7cdaf2a70"
+  },
+  "revision6OriginalMsReviewedInputSha256": {
+    "identity-and-body-facts.json": "f5a75c78aa4bd8250f0e861ff4c94ce314ef692226b1ff34b0a051ca3559a7d7",
+    "native-package-envelope-contracts.json": "581bb13914104e85abd3405962a9c5b3b9699bace5f9b56b3503329eef140914"
   }
 }

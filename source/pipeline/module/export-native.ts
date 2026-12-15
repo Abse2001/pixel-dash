@@ -56,8 +56,10 @@ export async function exportNative(manifestPath:string){
  console.log('Native export: engineering assembly and exact-MPN source proposals')
  run([python,join(dir,'export-native-assembly.py'),manifestPath])
  const sourcing=JSON.parse(readFileSync(join(out,'assembly-sourcing-review.json'),'utf8'));const missing=sourcing.missingExactSourceRefs
+ const packageEnvelopeConditions=JSON.parse(readFileSync(join(out,'native-all-bodies.json'),'utf8')).conditionalPackageEnvelopeContracts
+ if(!Array.isArray(packageEnvelopeConditions))throw new Error('Missing conditional package-envelope provenance')
  writeFileSync(join(out,'assembly-option.json'),JSON.stringify({gpioVolts:m.voltage,populate:m.voltage==='1.8'?'R_GPIO_1V8':'R_GPIO_3V3',omit:m.voltage==='1.8'?'R_GPIO_3V3':'R_GPIO_1V8'},null,2))
- writeFileSync(join(out,'export-readiness.json'),JSON.stringify({nativeSha256:sha,missingExactSourceRefs:missing,artworkGenerated:true,factoryFileReadiness:false,manufacturingApproval:false,remaining:['Factory CPL orientation/zero-angle review',...(missing.length?['Resolve exact source provenance or reviewed consignment proposal']:[])],scope:'Actual native fabrication export; no electrical or order approval'},null,2))
+ writeFileSync(join(out,'export-readiness.json'),JSON.stringify({nativeSha256:sha,missingExactSourceRefs:missing,artworkGenerated:true,factoryFileReadiness:false,manufacturingApproval:false,conditionalPackageEnvelopeContracts:packageEnvelopeConditions,remaining:[...(packageEnvelopeConditions.length?['Incoming inspection of controlled package-occupied envelope limits']:[]),'Factory CPL orientation/zero-angle review',...(missing.length?['Resolve exact source provenance or reviewed consignment proposal']:[])],scope:'Actual native fabrication export; no electrical or order approval'},null,2))
  run([python,join(dir,'check-native-fabrication-files.py'),manifestPath,dir])
  console.log('Native artwork exported; factory and physical gates remain explicitly open')
 }
