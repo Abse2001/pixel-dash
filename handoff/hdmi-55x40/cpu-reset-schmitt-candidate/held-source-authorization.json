@@ -1,0 +1,20 @@
+{
+  "decision": "AUTHORIZED_SOURCE_ONLY_HELD_PRIMARY3V3_COMMON_TRIAL",
+  "beforeMpn": "SN74LVC1G07DBVR",
+  "afterMpn": "SN74LVC1G17DBVR",
+  "targetRef": "U_CPU_COLD",
+  "proposalSha256": "7c9e47345ff1645860c9b6db2ac60cdc000e0152c00453d89c9fa94a6b76b3b1",
+  "peerReviewSha256": "8c8585216f663e2abe3ed99c49d1477b99defd94e75d94ac4c448633fce2a63f",
+  "allowedChanges": [
+    "ExactlyoneexistingSOURCErowMpnchangeandoldSupplierMappingRemoval",
+    "Noports/nets/physicalgeometrychange; rejectifsourceclosureorpin/net/CPUbankconditionsdiffer"
+  ],
+  "requiredBeforeSnapshot": "dec9e9389e0a8b02fca89fa5fa0169988846df85d79f40e8d5dfc691028e0793",
+  "portsAndPhysicalMustMatchPinnedV41Rebind": true,
+  "noPushpullOntoRunPg": true,
+  "testpointObservationOnly": true,
+  "bodyCatalogueNewExactMpnEntryRequired": true,
+  "fullCommonSourceBodyCopperDrillCamRegressionRequired": true,
+  "physicalResetAndBootPass": false,
+  "manufacturingHold": true
+}
