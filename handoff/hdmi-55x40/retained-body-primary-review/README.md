@@ -1,0 +1,7 @@
+# Retained-part primary body facts — catalogue adoption pending
+
+Fresh public manufacturer PDFs establish TPS65217DRSLR maximum6.15×6.15/H1.0mm (TI mechanical PDFp91); RT0402BRB072KL and RT0402BRB071KL maximum1.10×.55/H.35; PT0402-R-070RL maximum1.10×.55/H.40. The exact Yageo product sheets distinguish RT and PT height. The PMIC nominal6mm generic package picture is not substituted for its detailed maximum drawing. Only derived facts/URLs/hashes are published; original PDFs remain local.
+
+`audit-source-axes.py NATIVE_GZIP OUT --expected-sha256 SHA` binds all four exact parts to actual source pin-number sets and land-row axes. Unchanged v35 passes. Inconsistent rotation and duplicated pin-number controls reject before report. This is body orientation, not pin1/pitch/mask/paste/CPL, electrical, thermal, current or factory qualification. Production catalogue r2 and archived counts are unchanged until a separate reviewed adoption.
+
+Three retained gaps stay unknown. The native DMN2053UW-TP suffix is not listed by the reviewed Diodes primary, which lists -7/-13; no alias or part substitution is approved. Micron’s exact public product page supplies nominal8×14×1.2mm, not maximum tolerances. Its available mirror byte fetches returned403. Fenghua’s exact primary page returned a server error and the discovered mirror byte fetch returned403. No bypass or private access was attempted, and no generic case size was promoted to a maximum envelope. Old invalid power aliases remain unknown. Manufacturing HOLD.
