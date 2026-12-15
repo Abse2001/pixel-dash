@@ -7,7 +7,7 @@ assert not any('gpio-hog' in q for q in nodes.values()),'No GPIO hog may enable 
 pad=[];labels=[]
 for name,q in nodes.items():
  if 'pinctrl-single,pins' in q:
-  b=q['pinctrl-single,pins'];v=struct.unpack('>'+str(len(b)//4)+'I',b);pad += [(name,x,y) for x,y in zip(v[::2],v[1::2]) if x==0x6c]
+  b=q['pinctrl-single,pins'];v=struct.unpack('>'+str(len(b)//4)+'I',b);assert len(v)%3==0;pad += [(name,x,conf|mux) for x,conf,mux in zip(v[::3],v[1::3],v[2::3]) if x==0x6c]
  if b'ADV_VIDEO_OE_N\0' in q.get('gpio-line-names',b''):labels.append(q['gpio-line-names'].split(b'\0').index(b'ADV_VIDEO_OE_N'))
 assert len(pad)==1 and pad[0][2]==0x37,('GPMC_A11 must be mode7 INPUT pullUP, no output-pulldown',pad)
 assert labels==[27],labels
