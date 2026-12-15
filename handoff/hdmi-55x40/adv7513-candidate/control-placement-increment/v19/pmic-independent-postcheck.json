@@ -1,0 +1,54 @@
+{
+  "inputSha256": "3c7a1e27915f8de8891da74e3b1491ff0861decf653d9a263b6d44ecff2fd00b",
+  "candidateSha256": "7ce7c2fdd7ebbe2bd90e758dc5bd76dee970244779db6abf8925410b51436513",
+  "scriptSha256": "065ae2de864c50fa4acde8cda66b5ac617dda25a999cd1f09b8bf831e9f47a79",
+  "allSourceViasPoursUnchanged": true,
+  "coreBulkPadPortXyPreserved": true,
+  "pmicCohortParts": 21,
+  "conservedSwitchLoops": [
+    {
+      "id": "source_trace_857_0",
+      "net": "PMIC_SW1",
+      "beforeLengthMm": 3.279898987322335,
+      "afterLengthMm": 3.279898987322335
+    },
+    {
+      "id": "source_trace_858_0",
+      "net": "PMIC_SW2",
+      "beforeLengthMm": 3.280609594546356,
+      "afterLengthMm": 3.2806095945463563
+    },
+    {
+      "id": "source_trace_860_0",
+      "net": "PMIC_SW3",
+      "beforeLengthMm": 1.8035533905932748,
+      "afterLengthMm": 1.8035533905932748
+    }
+  ],
+  "localRepairs": {
+    "C_PMIC_LDO2": {
+      "center": {
+        "x": 18.7,
+        "y": 2.2
+      },
+      "layer": "bottom",
+      "findings": [],
+      "bodyAllDrillAndProposedHeadPassed": true,
+      "nearestHoleCenterToBodyMm": 14.528407960043525
+    },
+    "C_PMIC_OUT2": {
+      "center": {
+        "x": 23.5,
+        "y": 12.8
+      },
+      "layer": "top",
+      "findings": [],
+      "bodyAllDrillAndProposedHeadPassed": true,
+      "nearestHoleCenterToBodyMm": 2.60045754638276
+    }
+  },
+  "findings": [],
+  "scope": "Actual two local capacitor repair bodies, every via drill-to-pad, proposed screw-head radius; other cohort placement/global copper still independently failing",
+  "fullNativeElectricalPassed": false,
+  "manufacturingHold": true
+}

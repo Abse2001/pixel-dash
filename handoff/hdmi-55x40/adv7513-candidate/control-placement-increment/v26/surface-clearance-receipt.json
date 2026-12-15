@@ -1,0 +1,70 @@
+{
+  "inputSha256": "b177c5dfb5f32e66341afb90dfdd0d0bf9f72204119ed968ca211f95efcf193a",
+  "candidateSha256": "8b769a29676e04ada4c50647b910f2a9e4d5044e3b29b114fc1e6b81a71138ac",
+  "changedPours": [
+    {
+      "id": "m_pour_2990",
+      "net": "GPIO_IO",
+      "layer": "bottom",
+      "removedMm2": 0.007656664521451562,
+      "resultPieces": 1,
+      "distanceToProjectedDdrMm": 14.63385999871939
+    },
+    {
+      "id": "m_pour_2999",
+      "net": "GPIO_IO",
+      "layer": "bottom",
+      "removedMm2": 1.0509111095433445,
+      "resultPieces": 1,
+      "distanceToProjectedDdrMm": 20.578813945633055
+    },
+    {
+      "id": "m_pour_3035",
+      "net": "GPIO_IO",
+      "layer": "top",
+      "removedMm2": 0.5086796421588934,
+      "resultPieces": 1,
+      "distanceToProjectedDdrMm": 12.2167464795593
+    },
+    {
+      "id": "m_pour_3084",
+      "net": "CM4_1V8",
+      "layer": "bottom",
+      "removedMm2": 0.3514296176258425,
+      "resultPieces": 1,
+      "distanceToProjectedDdrMm": 19.04808896583078
+    },
+    {
+      "id": "m_pour_3299",
+      "net": "VDD_3V3",
+      "layer": "top",
+      "removedMm2": 0.011008986826133577,
+      "resultPieces": 1,
+      "distanceToProjectedDdrMm": 12.469040425481678
+    }
+  ],
+  "eligibleMasks": 30,
+  "selectedRefs": [
+    "U_LS",
+    "C_LS_IN",
+    "C_LS_CT",
+    "R_GLOBAL_EN",
+    "U_CM4_PG3",
+    "C_CM4_PG3",
+    "R_PU_ID_SC",
+    "R_PU_GPIO2",
+    "R_PU_GPIO3",
+    "R_PU_SDA0",
+    "R_PU_WAKE"
+  ],
+  "skippedNearDdrPads": [],
+  "requiredPadPourGapMm": 0.1,
+  "carveGapIncludingGuardMm": 0.101,
+  "minimumDdrProjectedGuardMm": 0.5,
+  "approvedDdrLedgerPassed": true,
+  "protectedDdrMechanicalRecordsUnchanged": 154,
+  "fullDrcPassed": false,
+  "globalConnectivityPassed": false,
+  "dcRailRecheckPassed": false,
+  "manufacturingHold": true
+}
