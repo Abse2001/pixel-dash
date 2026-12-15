@@ -1,0 +1,124 @@
+{
+  "scriptSha256": "0bfeee69f6ce89b78ed063fe34ec483eaefe2751f59b1d7c677438ef36164443",
+  "scope": "Source-derived scalar regulator/path corner screen; no native or hardware acceptance.",
+  "carrierLimitsV": [
+    3.2175,
+    3.3824999999999994
+  ],
+  "externalLoadA": 0.2,
+  "postLimiterInternalLoadA": 0.016,
+  "switchLoadA": 0.21600000000000003,
+  "maxSwitchResistanceOhm": 0.135,
+  "maxSingleContactResistanceOhm": 0.09,
+  "pcbVoltageDropAllocationV": 0.002,
+  "loadedPathDropV": 0.04916000000000001,
+  "pathDropIfInternalLoadWereOmittedV": 0.047,
+  "omittedInternalLoadErrorV": 0.00216,
+  "parts": [
+    {
+      "regulator": "LT3045",
+      "currentReferenceBoundsA": [
+        9.8e-05,
+        0.000102
+      ],
+      "fullRangeOffsetBoundV": 0.002,
+      "idealZeroToleranceResistorRangeOhm": [
+        33353.67346938775,
+        33142.1568627451
+      ],
+      "idealResistorIntervalNonempty": false,
+      "resistorDeviationAllocation": 0.0015,
+      "nominalResistorRangeWithAllocationOhm": [
+        33403.77913809489,
+        33092.51808561667
+      ],
+      "allocatedIntervalNonempty": false,
+      "candidates": [
+        {
+          "nominalResistanceOhm": 33200.0,
+          "loadedCarrierLowV": 3.1975596000000004,
+          "noLoadCarrierHighV": 3.3934796,
+          "lowMarginV": -0.019940399999999414,
+          "highMarginV": -0.010979600000000644,
+          "passesScalarScreen": false,
+          "exactResistorPartQualified": false
+        },
+        {
+          "nominalResistanceOhm": 33300.0,
+          "loadedCarrierLowV": 3.2073449000000003,
+          "noLoadCarrierHighV": 3.4036948999999996,
+          "lowMarginV": -0.010155099999999528,
+          "highMarginV": -0.02119490000000024,
+          "passesScalarScreen": false,
+          "exactResistorPartQualified": false
+        },
+        {
+          "nominalResistanceOhm": 33243.2,
+          "loadedCarrierLowV": 3.2017868496,
+          "noLoadCarrierHighV": 3.3978926096,
+          "lowMarginV": -0.015713150399999876,
+          "highMarginV": -0.01539260960000055,
+          "passesScalarScreen": false,
+          "exactResistorPartQualified": false
+        }
+      ]
+    },
+    {
+      "regulator": "LT3041",
+      "currentReferenceBoundsA": [
+        9.9e-05,
+        0.000101
+      ],
+      "fullRangeOffsetBoundV": 0.002,
+      "idealZeroToleranceResistorRangeOhm": [
+        33016.767676767675,
+        33470.29702970297
+      ],
+      "idealResistorIntervalNonempty": true,
+      "resistorDeviationAllocation": 0.0015,
+      "nominalResistorRangeWithAllocationOhm": [
+        33066.36722760909,
+        33420.16677953367
+      ],
+      "allocatedIntervalNonempty": true,
+      "candidates": [
+        {
+          "nominalResistanceOhm": 33200.0,
+          "loadedCarrierLowV": 3.2307098,
+          "noLoadCarrierHighV": 3.3602298,
+          "lowMarginV": 0.013209800000000271,
+          "highMarginV": 0.022270199999999463,
+          "passesScalarScreen": true,
+          "exactResistorPartQualified": false
+        },
+        {
+          "nominalResistanceOhm": 33300.0,
+          "loadedCarrierLowV": 3.24059495,
+          "noLoadCarrierHighV": 3.3703449500000002,
+          "lowMarginV": 0.02309495000000039,
+          "highMarginV": 0.012155049999999168,
+          "passesScalarScreen": true,
+          "exactResistorPartQualified": false
+        },
+        {
+          "nominalResistanceOhm": 33243.2,
+          "loadedCarrierLowV": 3.2349801848,
+          "noLoadCarrierHighV": 3.3645995448,
+          "lowMarginV": 0.01748018480000013,
+          "highMarginV": 0.0179004551999995,
+          "passesScalarScreen": true,
+          "exactResistorPartQualified": false
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Resistor deviation is an explicit design allocation, not a new vendor guarantee",
+    "PCB loss is an allocation pending actual common-native DC solve",
+    "Reference full-range rows include line/load/temperature; separate typical regulation rows are not added as guarantees",
+    "LT3041 DC corners require load strictly above1mA; dedicated upstream bleeder remains to select",
+    "No ripple/transient, contact heating, current-limit dynamics, reverse leakage at all temperatures, Ceff/stability, startup/thermal or complete BOM/package/native qualification"
+  ],
+  "manufacturingApproval": false,
+  "commonNativePassed": false
+}
