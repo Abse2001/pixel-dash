@@ -1,0 +1,73 @@
+{
+  "beforeSha256": "f9f7d1402e41c27145ae42e486847cb9d764f2415b4e16e37acc0a009ee9c608",
+  "afterSha256": "a1e16426c1f4e83f4a84eeb7f6b376edf2fdffb572db46328e40797524b630a3",
+  "checkerSha256": "6851ef3cfc523117450bd83518f8a6aacd38020a3051db76cd6483d3d8ee643c",
+  "padGeometrySha256": "ab0420bd220a04041d5684c25c743d108a51a6606f5f919f66fe449e71c5257c",
+  "allExistingNonPourRecordsByteCanonicalEqual": true,
+  "removedNativeRecords": 0,
+  "addedTraces": 2,
+  "addedPourPieces": 4,
+  "changedOriginalPours": 4,
+  "drillsChangedOrAdded": 0,
+  "routes": [
+    {
+      "trace": "pcb_trace_body_repair_R_ADV_REXT_1",
+      "net": "ADV_REXT",
+      "lengthMm": 0.6512468905286116,
+      "landsOnActualRextPadAndAdvTarget": true,
+      "advTargetPin": 14,
+      "traceSha256": "7a3311df94cc676fd9ac9480bf35742e23a96a793af6ee0cb701380d68d2cae7"
+    },
+    {
+      "trace": "pcb_trace_body_repair_R_ADV_REXT_2",
+      "net": "GND",
+      "lengthMm": 5.423346369686148,
+      "landsOnActualRextPadAndAdvTarget": true,
+      "advTargetPin": 65,
+      "traceSha256": "95b32e10367635d2afa62afa2ffd658db1128ba42bd3da6b035d4bbe56e89f6e"
+    }
+  ],
+  "cuts": [
+    {
+      "parent": "m_pour_2965",
+      "net": "VDD_1V8",
+      "layer": "top",
+      "removedAreaMm2": 0.3591598385854852,
+      "noAddedCopperAboveTolerance": true,
+      "distanceToDdrTraceViaMetalMm": 14.52112382711021,
+      "scope": "DDR trace/via distance only; source-pad and return-path qualification remain separate"
+    },
+    {
+      "parent": "m_pour_2987",
+      "net": "GPIO_IO",
+      "layer": "top",
+      "removedAreaMm2": 0.6979870946026431,
+      "noAddedCopperAboveTolerance": true,
+      "distanceToDdrTraceViaMetalMm": 12.622740076898365,
+      "scope": "DDR trace/via distance only; source-pad and return-path qualification remain separate"
+    },
+    {
+      "parent": "m_pour_3243",
+      "net": "SD_PWR_ON_OUT",
+      "layer": "top",
+      "removedAreaMm2": 0.03323666283012387,
+      "noAddedCopperAboveTolerance": true,
+      "distanceToDdrTraceViaMetalMm": 14.837538971996008,
+      "scope": "DDR trace/via distance only; source-pad and return-path qualification remain separate"
+    },
+    {
+      "parent": "m_pour_3530",
+      "net": "VDD_1V8",
+      "layer": "top",
+      "removedAreaMm2": 0.011457852899384753,
+      "noAddedCopperAboveTolerance": true,
+      "distanceToDdrTraceViaMetalMm": 15.173809836045985,
+      "scope": "DDR trace/via distance only; source-pad and return-path qualification remain separate"
+    }
+  ],
+  "previousV44RejectedByFullConnectivity": true,
+  "padShapeSourcePackageConformitySeparate": true,
+  "fullNativeElectricalOrCamPass": false,
+  "nativeWritten": false,
+  "manufacturingHold": true
+}

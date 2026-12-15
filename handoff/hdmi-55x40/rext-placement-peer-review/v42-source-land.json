@@ -1,0 +1,77 @@
+{
+  "nativeSha256": "00f91fd900e6425c3f239756a7dbc308089d43871ad75c7cc501273b3183042e",
+  "version": "v42",
+  "checkerSha256": "14f360b57b0ed08370d9b2f3956b349c7f3aa9f629a7705848f2223a677bf156",
+  "padGeometrySha256": "ab0420bd220a04041d5684c25c743d108a51a6606f5f919f66fe449e71c5257c",
+  "sourceSha256": "b88b1e8ea58ff11acb2e782f0d48c85e0dafe4371d5e6e4a1f43dcce166cc75f",
+  "sourceAndTwoLandContractPassed": true,
+  "nativePortsUnchangedFromV35": true,
+  "part": "TNPW0402887RBEED",
+  "nominalOhm": 887,
+  "initialToleranceFraction": 0.001,
+  "tcrPpmPerC": 25,
+  "manufacturerBodyMaxXYMm": [
+    1.05,
+    0.55
+  ],
+  "heightMaxMm": 0.4,
+  "ipcReflowGapMm": 0.4,
+  "ipcReflowSpanMm": 1.5,
+  "componentCenter": [
+    12.55,
+    -10.75
+  ],
+  "componentRotation": 180,
+  "pads": [
+    {
+      "pin": 1,
+      "padId": "pcb_smtpad_adv_R_ADV_REXT_1",
+      "sourcePortSha256": "bf6788399e7f411b54d64a6462505a91cc1f3080fdc20fd859d0a8fdfd4e810e",
+      "padSha256": "c8ec93463513d5b22583630efde931f48893c08ec4077202e4c58cf7a16199c6",
+      "pasteSha256": "d0c5884cddf8279d529a9959e78ed28b687468bcbf3f5eb62152f88b79b9af0d",
+      "worldCenter": [
+        13.025,
+        -10.75
+      ],
+      "canonicalCenter": [
+        -0.47499999999999964,
+        -5.817072295949923e-17
+      ],
+      "net": "ADV_REXT",
+      "distanceToAdv14Mm": 1.2249999999999996
+    },
+    {
+      "pin": 2,
+      "padId": "pcb_smtpad_adv_R_ADV_REXT_2",
+      "sourcePortSha256": "e40814e7e2b23e444ac216346e80a1c580b0cf86c01c5da26850c9449454e0b0",
+      "padSha256": "ae6ff6c0b331692b64a914aed19d8e5c3f0d80481b1ba447329c8529d1cae4e6",
+      "pasteSha256": "2ec18ac2d39f0fabf1985fe79837b215d155327aad98da334d66827f35973c47",
+      "worldCenter": [
+        12.075000000000001,
+        -10.75
+      ],
+      "canonicalCenter": [
+        0.47499999999999964,
+        5.817072295949923e-17
+      ],
+      "net": "GND",
+      "distanceToAdv14Mm": 2.174999999999999
+    }
+  ],
+  "knownActualPlacementBlockers": [
+    {
+      "kind": "actual foreign trace contact",
+      "pad": "pcb_smtpad_adv_R_ADV_REXT_2",
+      "trace": "source_net_49_1",
+      "segment": 4,
+      "net": "ADV_VIDEO_OE_N",
+      "overlapAreaMm2": 0.05400000000000004,
+      "placementRejected": true
+    }
+  ],
+  "nominalMatchesAdi887Ohm1PercentInstruction": true,
+  "factoryCplAngleOrPasteProcessQualified": false,
+  "wholeNativePlacementOrConnectivityPassed": false,
+  "nativeModified": false,
+  "manufacturingHold": true
+}

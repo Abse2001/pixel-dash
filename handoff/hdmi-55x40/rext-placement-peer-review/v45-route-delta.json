@@ -1,0 +1,52 @@
+{
+  "beforeSha256": "f9f7d1402e41c27145ae42e486847cb9d764f2415b4e16e37acc0a009ee9c608",
+  "afterSha256": "9f4cbaf9c92c8c3ee85f7e16fa26d9869d01c21a3f542b0f31513f80625af1a7",
+  "checkerSha256": "6851ef3cfc523117450bd83518f8a6aacd38020a3051db76cd6483d3d8ee643c",
+  "padGeometrySha256": "ab0420bd220a04041d5684c25c743d108a51a6606f5f919f66fe449e71c5257c",
+  "allExistingNonPourRecordsByteCanonicalEqual": true,
+  "removedNativeRecords": 0,
+  "addedTraces": 2,
+  "addedPourPieces": 1,
+  "changedOriginalPours": 1,
+  "drillsChangedOrAdded": 0,
+  "routes": [
+    {
+      "trace": "pcb_trace_body_repair_R_ADV_REXT_1",
+      "net": "ADV_REXT",
+      "lengthMm": 0.6512468905286116,
+      "landsOnActualRextPadAndAdvTarget": true,
+      "advTargetPin": 14,
+      "traceSha256": "7a3311df94cc676fd9ac9480bf35742e23a96a793af6ee0cb701380d68d2cae7"
+    },
+    {
+      "trace": "pcb_trace_body_repair_R_ADV_REXT_2",
+      "net": "GND",
+      "lengthMm": 1.7434473823637628,
+      "landsOnActualRextPadAndAdvTarget": false,
+      "advTargetPin": null,
+      "traceSha256": "a803b8048ce5b1af54a844f55772f785b19a18cb60484e6abaa3c29af5f00c56",
+      "retainedGroundEndpointDonors": [
+        {
+          "pad": "pcb_smtpad_914",
+          "sourcePort": "source_port_907"
+        }
+      ]
+    }
+  ],
+  "cuts": [
+    {
+      "parent": "m_pour_2987",
+      "net": "GPIO_IO",
+      "layer": "top",
+      "removedAreaMm2": 0.6755026725071333,
+      "noAddedCopperAboveTolerance": true,
+      "distanceToDdrTraceViaMetalMm": 12.622740076898365,
+      "scope": "DDR trace/via distance only; source-pad and return-path qualification remain separate"
+    }
+  ],
+  "previousV44RejectedByFullConnectivity": false,
+  "padShapeSourcePackageConformitySeparate": true,
+  "fullNativeElectricalOrCamPass": false,
+  "nativeWritten": false,
+  "manufacturingHold": true
+}
