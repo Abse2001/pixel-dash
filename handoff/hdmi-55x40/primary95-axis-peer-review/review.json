@@ -1,0 +1,291 @@
+{
+  "scope": "Full DD10 registration check, independent reference vs actual PRIMARY62.",
+  "nativeSha256": "e5fd693bcc4eb25474ea7d4dbd9e39af6e8c3f913732e18fb2d83b7d62ab25ce",
+  "referenceSha256": "1db51f79ab8d04c4983863321fc5b00800b2c966ab856262c80999b69fb31766",
+  "factPacketSha256": "18f1a10f3ee61ffd68b25a79b59e9bd5311f943bb8468f6b77b59381f405a968",
+  "elevenFunctionsAndLandDimensionsMatchIndependentTopCouponUnderBottomMirror": true,
+  "actualLandChecks": [
+    {
+      "pin": 1,
+      "function": "IN",
+      "actualXY": [
+        24.425,
+        1.0
+      ],
+      "sourcePortSha256": "287d76a28bdbe458c562e15ff1b07bc0b7f69e7c848f12d470cf501581bff280"
+    },
+    {
+      "pin": 2,
+      "function": "IN",
+      "actualXY": [
+        24.425,
+        0.5
+      ],
+      "sourcePortSha256": "5c6695324a572567d6604b5f893e5a5bc02ff2fafcf8dd8a8b91ed323f1e3cf3"
+    },
+    {
+      "pin": 3,
+      "function": "EN_UV",
+      "actualXY": [
+        24.425,
+        0.0
+      ],
+      "sourcePortSha256": "882444bf4cbd1340aab318e6d43e8d03598c3be69c24a506c0d7a373317b504a"
+    },
+    {
+      "pin": 4,
+      "function": "PG",
+      "actualXY": [
+        24.425,
+        -0.5
+      ],
+      "sourcePortSha256": "8cf57fbfbce318739a35b7bd320bc4a104212d4e202a6f3338f0acb991b2fff1"
+    },
+    {
+      "pin": 5,
+      "function": "ILIM",
+      "actualXY": [
+        24.425,
+        -1.0
+      ],
+      "sourcePortSha256": "3c969bbf61d433f196d2a95df420822bf296381f63f47b80d7d90f08bf5a0669"
+    },
+    {
+      "pin": 6,
+      "function": "PGFB",
+      "actualXY": [
+        21.575,
+        -1.0
+      ],
+      "sourcePortSha256": "c67fd8e257ae9d25b2133eb67eabb61f7d2b340a83e83e1314dbe3c7a6e27435"
+    },
+    {
+      "pin": 7,
+      "function": "SET",
+      "actualXY": [
+        21.575,
+        -0.5
+      ],
+      "sourcePortSha256": "727d16eb04056430bada9fa78ac351c4eea568d1cbd9fea8f54d002711e55cae"
+    },
+    {
+      "pin": 8,
+      "function": "GND",
+      "actualXY": [
+        21.575,
+        0.0
+      ],
+      "sourcePortSha256": "8189c4316258ca7def78229b81546574030ea1ca0d98a08d15dc4573bfec2e0d"
+    },
+    {
+      "pin": 9,
+      "function": "OUTS",
+      "actualXY": [
+        21.575,
+        0.5
+      ],
+      "sourcePortSha256": "99778d93ff7f6641626bda912e2a87cb0f0dc30da426bb540ae575356acc636f"
+    },
+    {
+      "pin": 10,
+      "function": "OUT",
+      "actualXY": [
+        21.575,
+        1.0
+      ],
+      "sourcePortSha256": "b6172cc90244786f9b794493c91fe78172c8ec9c01b1cc51d7dbcb0e73225845"
+    },
+    {
+      "pin": 11,
+      "function": "EP_GND",
+      "actualXY": [
+        23,
+        0
+      ],
+      "sourcePortSha256": "dc4d8e148901e3514e2d755be7bc8f16b7f380404201998e6c9c953fec5e8d9f"
+    }
+  ],
+  "canonicalPin1to5VectorMm": [
+    2.0,
+    0.0
+  ],
+  "requiredCatalogueAxisRule": {
+    "pinNumbers": [
+      1,
+      5
+    ],
+    "canonicalAxisDirection": [
+      1,
+      0
+    ]
+  },
+  "existingR4ExpectedYAxisIncorrectForCanonicalHorizontalTop": true,
+  "noNativeOrCplChangeRequiredByThisFinding": true,
+  "negativeControls": {
+    "canonicalYAxisRejectsActual": true,
+    "pin1and5SwapRejectsGolden": true,
+    "wrongNoBottomMirrorRejectsGolden": true,
+    "PGandILIMFunctionSwapRejectsGolden": true
+  },
+  "newExactMpnFacts": {
+    "CL05B103KB5NNNC": {
+      "canonicalMaxBodyXYmm": [
+        1.05,
+        0.55
+      ],
+      "maxHeightMm": 0.55,
+      "sourceId": "cap-CL05B103KB5NNNC",
+      "capacitanceFarad": 1e-08,
+      "voltageV": 50,
+      "tolerance": 0.1,
+      "dielectric": "X7R",
+      "temperatureRangeC": [
+        -55,
+        125
+      ],
+      "axisContract": "TOPXlength/Ywidth;worldrotation90swapsXY;BOTTOMreflectionpreservesdimensions",
+      "stockVerified": false
+    },
+    "TPS62913RPUR": {
+      "canonicalMaxBodyXYmm": [
+        2.1,
+        2.1
+      ],
+      "maxHeightMm": 1.0,
+      "sourceId": "tps62913",
+      "axisContract": "canonicalTOPfunctionalFigure5-1; pin1RIGHTbelowcenter; reflectiononlyBOTTOM; squarebody",
+      "availabilityVerified": false
+    },
+    "TFM201610ALM-2R2MTAA": {
+      "canonicalMaxBodyXYmm": [
+        2.2,
+        1.8
+      ],
+      "maxHeightMm": 1.0,
+      "sourceId": "tfm",
+      "axisContract": "canonicalTOPXlength/Ywidth; worldrotation90 swapsXY;BOTTOMreflectiondoesnotchangedimensions",
+      "availabilityVerified": false
+    },
+    "TNPW040231K2BEED": {
+      "canonicalMaxBodyXYmm": [
+        1.05,
+        0.55
+      ],
+      "maxHeightMm": 0.4,
+      "sourceId": "tnpw",
+      "axisContract": "canonicalTOPXlength/Ywidth; worldrotation90 swapsXY;BOTTOMreflectiondoesnotchangedimensions",
+      "resistanceOhm": 31200,
+      "availabilityVerified": false
+    },
+    "SN74AUP1G07DCKR": {
+      "canonicalMaxBodyXYmm": [
+        1.9,
+        2.65
+      ],
+      "maxHeightMm": 1.1,
+      "sourceId": "aup",
+      "axisContract": "canonicalTOPXlength/Ywidth; worldrotation90 swapsXY;BOTTOMreflectiondoesnotchangedimensions",
+      "includesExternalFlashPerSideMm": 0.25,
+      "bareBodyXYmm": [
+        1.4,
+        2.15
+      ],
+      "operatingFreeAirTemperatureRangeC": [
+        -40,
+        85
+      ],
+      "not125CGrade": true
+    },
+    "TNPU060318K5HWEA00": {
+      "canonicalMaxBodyXYmm": [
+        1.7,
+        0.95
+      ],
+      "maxHeightMm": 0.55,
+      "sourceId": "tnpu",
+      "axisContract": "canonicalTOPXlength/Ywidth; worldrotation90 swapsXY;BOTTOMreflectiondoesnotchangedimensions",
+      "manufacturerAcceptsProductDescription": true,
+      "availabilityVerified": false
+    },
+    "TNPW04021K50BEED": {
+      "canonicalMaxBodyXYmm": [
+        1.05,
+        0.55
+      ],
+      "maxHeightMm": 0.4,
+      "sourceId": "tnpw",
+      "axisContract": "canonicalTOPXlength/Ywidth; worldrotation90 swapsXY;BOTTOMreflectiondoesnotchangedimensions",
+      "resistanceOhm": 1500.0,
+      "availabilityVerified": false
+    }
+  },
+  "primarySources": {
+    "cap-CL05B103KB5NNNC": {
+      "url": "https://product.samsungsem.com/part/download.do",
+      "postFields": "masterKey=CL05B103KB5NNN&type=specsheet",
+      "productPage": "https://product.samsungsem.com/mlcc/CL05B103KB5NNN.do",
+      "sha256": "66f3cb9cdf1326e1ab55a91a57814bab13f76429433f078fb40ada3d34f020f8",
+      "issued": "DEC.04.2026",
+      "pdfPage1VisuallyReviewed": true
+    },
+    "tps62913": {
+      "url": "https://www.ti.com/lit/ds/symlink/tps62913.pdf",
+      "sha256": "6b27cbc00d3de5f5b838cbab15a37c5b136b835e43fdaf98bac290015b862bc5",
+      "pdfPages": [
+        3,
+        6,
+        38,
+        39,
+        40
+      ],
+      "independentReferenceContractSha256": "8e28010b76a4ba08888e401c2a7da4c20e99568afe3eb5d86d4e3978924ef22b"
+    },
+    "tfm": {
+      "url": "https://product.tdk.com/system/files/dam/doc/product/inductor/inductor/smd/catalog/inductor_commercial_power_tfm201610alm_en.pdf",
+      "sha256": "a3db8c72774e66d2f5cfd9ed97006471e9fe83e6d46f9dc9b46b2f65d512d953",
+      "pdfPages": [
+        2,
+        3
+      ]
+    },
+    "tnpw": {
+      "url": "https://www.vishay.com/docs/28758/tnpw_e3.pdf",
+      "sha256": "6f0508c568cb355aaf2accdd33fe3a780d3ea5ef207c4c9a71839a8acadc33a5",
+      "bytes": 363615,
+      "pdfPages": [
+        4,
+        15
+      ],
+      "notes": "Rev10-Apr2026; puretinED;0402max100k,0603max332k,0805max1M; no aliasesinvalidoldparts"
+    },
+    "aup": {
+      "url": "https://www.ti.com/lit/ds/symlink/sn74aup1g07.pdf",
+      "sha256": "adbf835afb162e13161f454c8fa1f81c553923e0f628119fe2ecd2840be1d4b2",
+      "bytes": 2506756,
+      "pdfPages": [
+        3,
+        4,
+        5,
+        15,
+        32,
+        33
+      ],
+      "notes": "SCES591JJune2014;DCKpinmap3/32visuallyreviewed; .25mmflashPERside;TA-40..85not125"
+    },
+    "tnpu": {
+      "url": "https://www.vishay.com/docs/28779/tnpu_e3.pdf",
+      "sha256": "d1f1bfcd0370494ab90164dd8803c993f2426dc80078a35299d48d635bed1413",
+      "bytes": 138888,
+      "pdfPages": [
+        3,
+        8
+      ],
+      "notes": "Rev04-Mar2025; ordering accepts either exact PN or product description; BODYmaxlength1.70 for0603, unlikeTNPW1.60"
+    }
+  },
+  "strictAxisNegativesMustRemainEnabled": true,
+  "catalogueRevisionOnlyAfterIndependentExporterReview": true,
+  "customWireStillUnknown": true,
+  "fullBodyOrCplApproval": false,
+  "manufacturingHold": true
+}
