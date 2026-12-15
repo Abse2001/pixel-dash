@@ -1,0 +1,50 @@
+{
+  "kind": "SOURCE_LEDGER_NOT_CURRENT_NATIVE_DC",
+  "originalMsReceiptSha256": "6d0e6cabac3eb3ef2a9aa283eaf0ee4316d21ba9152dbefc3f4841617e80280e",
+  "originalMsFittedNativeSha256": "5f0dbdccd268ae7019fff969cc395c500adc8f9d9bc7bdc8e57471a0b83cc53e",
+  "originalMsVdd3v3A": 0.39474320741215935,
+  "originalMsGpioIoA": 0.2646135777825297,
+  "retiredAllocationsA": {
+    "MS_IO_domain": 0.00248,
+    "oldPclkReceiverPullup750Ohm": 0.00464321608040201,
+    "oldPclkDriverEngineeringAllowance": 0.006
+  },
+  "preservedSocBankStressA": 0.25,
+  "advHypothesisVdd3v3A": 0.38161999133175734,
+  "advHypothesisGpioIoA": 0.2514903617021277,
+  "oldHypothesisAvc40mAAssignedRail": "PMIC_LDO2",
+  "actualV11AvcVccaRail": "GPIO_IO",
+  "actualV11VccaPins": [
+    "B4",
+    "D4",
+    "H4",
+    "L4",
+    "N4"
+  ],
+  "actualV11DirPins": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6"
+  ],
+  "actualV11Unused6OePin": "A1",
+  "v11NativeSha256": "8e7deae0f92fe9152d22b1a14088e6738e155ceba486d223dd8f4ff8834b87d3",
+  "ifNativeVccaGPIO40mAIsAddedVdd3v3A": 0.4216199913317573,
+  "pmicLdo4RatedA": 0.4,
+  "overBudgetA": 0.021619991331757293,
+  "rawVccaAlternative": {
+    "status": "DESIGN_CONTRACT_ONLY_NOT_NATIVE_ADOPTED",
+    "vdd3v3WithOpenDrainBufferAllowanceA": 0.38212999133175735,
+    "openDrainBufferAllowanceA": 0.00051,
+    "rawBuckOutputA": 0.31762329961658625,
+    "extraRawAvcAndControlsA": 0.0403535,
+    "pmicLdo2StressRestoredA": 0.05,
+    "removePriorPhantomPmIcLdo2AvcAllowanceA": 0.04,
+    "fortyMilliampAvcDynamicBudgetGuaranteed": false
+  },
+  "physicalPass": false,
+  "commonNativePass": false,
+  "manufacturingReady": false
+}

@@ -1,0 +1,52 @@
+{
+  "fragmentSha256": "8c59456d204a255228d693a8c7b1c4d4904b10f7044396ae6a3300869e3b6921",
+  "componentCount": 27,
+  "padRectangleCount": 83,
+  "minimumDifferentNetPadGapMm": 0.0,
+  "minimumBodyGapMm": 0.15000000000000036,
+  "intentionalSameNetJoinedLands": [
+    [
+      "pcb_smtpad_auxlt3041_J_AUX_WIRE_0",
+      "pcb_smtpad_auxlt3041_R_AUX_UV_UP_0",
+      "auxlt3041_AUX5V_IN"
+    ],
+    [
+      "pcb_smtpad_auxlt3041_J_AUX_WIRE_0",
+      "pcb_smtpad_auxlt3041_R_AUX_OV_UP_0",
+      "auxlt3041_AUX5V_IN"
+    ],
+    [
+      "pcb_smtpad_auxlt3041_U_CARRIER_LIMIT_1",
+      "pcb_smtpad_auxlt3041_R_CARRIER_ILIM_1",
+      "auxlt3041_GND"
+    ]
+  ],
+  "failures": [
+    {
+      "type": "differentNetPadGap",
+      "a": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_7",
+      "b": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_B_0",
+      "gapMm": 0.0
+    },
+    {
+      "type": "differentNetPadGap",
+      "a": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_8",
+      "b": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_B_0",
+      "gapMm": 0.0
+    },
+    {
+      "type": "differentNetPadGap",
+      "a": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_9",
+      "b": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_B_0",
+      "gapMm": 0.0
+    },
+    {
+      "type": "differentNetPadGap",
+      "a": "pcb_smtpad_auxlt3041_U_CARRIER_LDO_10",
+      "b": "pcb_smtpad_auxlt3041_C_CARRIER_LDO_OUT_B_0",
+      "gapMm": 0.0
+    }
+  ],
+  "scope": "Fragmentonly; no fullnative/copper/DDR/drill/height/thermalqualification",
+  "manufacturingReady": false
+}
