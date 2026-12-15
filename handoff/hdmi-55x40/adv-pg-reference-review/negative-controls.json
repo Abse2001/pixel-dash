@@ -1,0 +1,48 @@
+{
+  "scope": "Semantic primary-review controls: asymmetric pin1, pin numbering, bottom mirror, EP dimensions.",
+  "controls": [
+    {
+      "case": "tmux-pin1-ordinary",
+      "returncode": 1,
+      "detected": true,
+      "errors": [
+        "REF_TMUX1511 pin1 primary land registration/dimensions"
+      ]
+    },
+    {
+      "case": "ltc-pin-functions-swapped",
+      "returncode": 1,
+      "detected": true,
+      "errors": [
+        "REF_LTC2962 pin1 function/source binding"
+      ]
+    },
+    {
+      "case": "bottom-not-mirrored",
+      "returncode": 1,
+      "detected": true,
+      "errors": [
+        "U_ADV_1V8 pin1 primary land registration/dimensions",
+        "U_ADV_1V8 pin2 primary land registration/dimensions",
+        "U_ADV_1V8 pin3 primary land registration/dimensions",
+        "U_ADV_1V8 pin4 primary land registration/dimensions",
+        "U_ADV_1V8 pin5 primary land registration/dimensions",
+        "U_ADV_1V8 pin6 primary land registration/dimensions",
+        "U_ADV_1V8 pin7 primary land registration/dimensions",
+        "U_ADV_1V8 pin8 primary land registration/dimensions",
+        "U_ADV_1V8 pin9 primary land registration/dimensions",
+        "U_ADV_1V8 pin10 primary land registration/dimensions"
+      ]
+    },
+    {
+      "case": "wrong-ep-axis",
+      "returncode": 1,
+      "detected": true,
+      "errors": [
+        "REF_LT3045 pin11 primary land registration/dimensions"
+      ]
+    }
+  ],
+  "allRejected": true,
+  "manufacturingApproval": false
+}

@@ -1,0 +1,47 @@
+{
+  "scope": "Reject selected geometry collisions, incomplete poses and wrong native binding.",
+  "cases": [
+    {
+      "case": "fixed-pmic-body-collision",
+      "detected": true,
+      "returncode": 1,
+      "reportWritten": true,
+      "findingExamples": [
+        [
+          "U_LS",
+          "drillToPad",
+          "m_via_396"
+        ],
+        [
+          "U_LS",
+          "drillToPad",
+          "m_via_401"
+        ],
+        [
+          "U_LS",
+          "drillToPad",
+          "m_via_394"
+        ]
+      ],
+      "rejectionBeforeOutput": false
+    },
+    {
+      "case": "missing-selected-part",
+      "detected": true,
+      "returncode": 1,
+      "reportWritten": false,
+      "findingExamples": [],
+      "rejectionBeforeOutput": true
+    },
+    {
+      "case": "wrong-native-binding",
+      "detected": true,
+      "returncode": 1,
+      "reportWritten": false,
+      "findingExamples": [],
+      "rejectionBeforeOutput": true
+    }
+  ],
+  "allRejected": true,
+  "manufacturingApproval": false
+}

@@ -1,0 +1,103 @@
+{
+  "scope": "Source-bound header/pullup max-envelope screen and explicit unadopted move opportunity.",
+  "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "checkerSha256": "bd7ed328131799848483ce607c8e860209af8ee3e44f125c53e0443e06f5dd1b",
+  "factsSha256": "95caf85c14db26ef5e8bef315874def1bf654559428bb0544fe8d2b36c88e6d4",
+  "trials": [
+    {
+      "resistorEngineeringSensitivityBodyMm": [
+        1.05,
+        0.55
+      ],
+      "centerMm": [
+        -13.5,
+        -18.55
+      ],
+      "adopted": false,
+      "envelopes": {
+        "resin": {
+          "gapMm": 0.03999999999999914,
+          "overlapMm2": 0.0
+        },
+        "overallConservativeOccupied": {
+          "gapMm": 0.0,
+          "overlapMm2": 0.07020000000000123
+        }
+      },
+      "passesPoint1MmForBothBounds": false
+    },
+    {
+      "resistorEngineeringSensitivityBodyMm": [
+        1.05,
+        0.55
+      ],
+      "centerMm": [
+        -13.9,
+        -18.55
+      ],
+      "adopted": false,
+      "envelopes": {
+        "resin": {
+          "gapMm": 0.2680018656651519,
+          "overlapMm2": 0.0
+        },
+        "overallConservativeOccupied": {
+          "gapMm": 0.2650000000000041,
+          "overlapMm2": 0.0
+        }
+      },
+      "passesPoint1MmForBothBounds": true
+    },
+    {
+      "resistorEngineeringSensitivityBodyMm": [
+        1.1,
+        0.6
+      ],
+      "centerMm": [
+        -13.5,
+        -18.55
+      ],
+      "adopted": false,
+      "envelopes": {
+        "resin": {
+          "gapMm": 0.015000000000000567,
+          "overlapMm2": 0.0
+        },
+        "overallConservativeOccupied": {
+          "gapMm": 0.0,
+          "overlapMm2": 0.08720000000000229
+        }
+      },
+      "passesPoint1MmForBothBounds": false
+    },
+    {
+      "resistorEngineeringSensitivityBodyMm": [
+        1.1,
+        0.6
+      ],
+      "centerMm": [
+        -13.9,
+        -18.55
+      ],
+      "adopted": false,
+      "envelopes": {
+        "resin": {
+          "gapMm": 0.240468293128223,
+          "overlapMm2": 0.0
+        },
+        "overallConservativeOccupied": {
+          "gapMm": 0.240000000000002,
+          "overlapMm2": 0.0
+        }
+      },
+      "passesPoint1MmForBothBounds": true
+    }
+  ],
+  "existingPositionHasRequiredGap": false,
+  "proposedMoveHasBothConservativeEnvelopeGaps": true,
+  "exactResistorPrimaryBodyVerified": false,
+  "proposalCopperDrillRouteAndAllNeighborChecksPassed": false,
+  "originalNativeModified": false,
+  "physicalCollisionMeasured": false,
+  "manufacturingHold": true
+}
