@@ -277,11 +277,36 @@
     },
     "CL10A106KP8NNNC": {
       "bodyMaxMm": [
-        1.75,
-        0.95
+        1.7,
+        0.9
       ],
-      "basis": "Exact source MPN bound to independently preserved reviewed conservative recipe",
-      "recipe": "C10U_0603"
+      "heightMaxMm": 0.9,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "retained-cap",
+        "url": "https://product.samsungsem.com/part/download.do",
+        "pdfSha256": "242f2b2edbb8890c19fe91ba0165a509c5706fa2051f345b04b5844354a46eef",
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
     },
     "CL05A225MQ5NSNC": {
       "bodyMaxMm": [
@@ -322,11 +347,35 @@
     },
     "CL05B104KO5NNNC": {
       "bodyMaxMm": [
-        1.1,
-        0.6
+        1.05,
+        0.55
       ],
-      "basis": "Exact source MPN bound to independently preserved reviewed conservative recipe",
-      "recipe": "C100N_0402"
+      "heightMaxMm": 0.55,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "cap-CL05B104KO5NNNC",
+        "url": "https://product.samsungsem.com/mlcc/CL05B104KO5NNN.do",
+        "pdfSha256": "4f5a2dcf3dcb4c183cd55320ac4b1b050bbc89f066a0ce86353ece3e56294afd",
+        "pages": [
+          1
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
     },
     "0402WGF1002TCE": {
       "bodyMaxMm": [
@@ -807,21 +856,20 @@
         1.9,
         2.65
       ],
-      "bareResinBodyMaxMm": [
-        1.4,
-        2.15
-      ],
-      "bodyView": "Molded body plus documented permitted plan flash; lead span is separate",
       "heightMaxMm": 1.1,
-      "basis": "Reviewed primary exact-MPN package mapping",
-      "packageFamily": "DCK0005A",
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
       "primarySource": {
-        "factsPath": "handoff/hdmi-55x40/package-body-facts/reviewed-package-facts.json",
-        "factsSha256": "e3f800d3a55c4b27930d988bc27126ef08a99edb971efe037639e8669096b765",
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "prior-lvc1g07",
         "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g07.pdf",
         "pdfSha256": "771bc49a138ebfe0adbb87aeffbfab1112cb74a742da38323331dd085cdbc4b1",
-        "pdfPage": 30
+        "pages": [
+          30
+        ]
       },
+      "expectedSourcePinCount": 5,
       "axisRule": {
         "pinNumbers": [
           1,
@@ -831,9 +879,8 @@
           0,
           1
         ],
-        "nominalPinDistanceMm": 1.3,
         "axisSineTolerance": 1e-06,
-        "scope": "Body orientation only; pitch/polarity/CPL conformity is separate"
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
       }
     },
     "SN74LVC1G04DCKR": {
@@ -909,21 +956,20 @@
         2.25,
         3.55
       ],
-      "bareResinBodyMaxMm": [
-        1.75,
-        3.05
-      ],
-      "bodyView": "Molded body plus documented permitted plan flash; lead span is separate",
       "heightMaxMm": 1.45,
-      "basis": "Reviewed primary exact-MPN package mapping",
-      "packageFamily": "DBV0005A",
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
       "primarySource": {
-        "factsPath": "handoff/hdmi-55x40/package-body-facts/reviewed-package-facts.json",
-        "factsSha256": "e3f800d3a55c4b27930d988bc27126ef08a99edb971efe037639e8669096b765",
-        "url": "https://www.ti.com/lit/ds/symlink/tlv62569.pdf",
-        "pdfSha256": "09b7433e90311c1814d60cae392ea1f18cd93f4a355d7d6c10ca41187af9f93f",
-        "pdfPage": 22
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "prior-tlv755p",
+        "url": "https://www.ti.com/lit/ds/symlink/tlv755p.pdf",
+        "pdfSha256": "45404def9a9117803716726ee36e84a4d53d93bc1e430b5c26859c97bc323438",
+        "pages": [
+          44
+        ]
       },
+      "expectedSourcePinCount": 5,
       "axisRule": {
         "pinNumbers": [
           1,
@@ -933,9 +979,8 @@
           0,
           1
         ],
-        "nominalPinDistanceMm": 1.9,
         "axisSineTolerance": 1e-06,
-        "scope": "Body orientation only; pitch/polarity/CPL conformity is separate"
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
       }
     },
     "TPS3808G01DBVR": {
@@ -1242,6 +1287,1200 @@
         "page": 1,
         "currentManufacturerHostedCopyEstablished": false
       }
+    },
+    "LT3045IDD#TRPBF": {
+      "bodyMaxMm": [
+        3.1,
+        3.1
+      ],
+      "heightMaxMm": 0.8,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "lt3045",
+        "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/LT3045.pdf",
+        "pdfSha256": "9132e595759a58a0920e7c63997872df02ca9ce598ead76c6f7a31051405eba6",
+        "pages": [
+          29
+        ]
+      },
+      "expectedSourcePinCount": 11,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          5
+        ],
+        "canonicalAxisDirection": [
+          0,
+          1
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "LT3041ADE#TRPBF": {
+      "bodyMaxMm": [
+        4.1,
+        3.1
+      ],
+      "heightMaxMm": 0.8,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "lt3041",
+        "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/lt3041.pdf",
+        "pdfSha256": "35dda1deb2ffc9e20545ebe2aefd2fbd690cf9b04e8772290fd4991a4b8ef584",
+        "pages": [
+          36
+        ]
+      },
+      "expectedSourcePinCount": 15,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          7
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "LTC2962HUD#TRPBF": {
+      "bodyMaxMm": [
+        3.1,
+        3.1
+      ],
+      "heightMaxMm": 0.8,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "ltc2962",
+        "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/LTC2962-2963-2964.pdf",
+        "pdfSha256": "b78607fc4f53d74a8bd82a81f148877429b4bc2f95d890d45f2cc60cb1208c6a",
+        "pages": [
+          18
+        ]
+      },
+      "expectedSourcePinCount": 17,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          4
+        ],
+        "canonicalAxisDirection": [
+          0,
+          1
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "TMUX1511RSVR": {
+      "bodyMaxMm": [
+        1.9,
+        2.7
+      ],
+      "heightMaxMm": 0.55,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "tmux",
+        "url": "https://www.ti.com/lit/ds/symlink/tmux1511.pdf",
+        "pdfSha256": "04291b41a68347fedbbb0776aa44f500eaca65f2ca3af0e022ee60d41c7b1e9f",
+        "pages": [
+          36
+        ]
+      },
+      "expectedSourcePinCount": 16,
+      "axisRule": {
+        "pinNumbers": [
+          2,
+          4
+        ],
+        "canonicalAxisDirection": [
+          0,
+          1
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "TPS259470LRPWR": {
+      "bodyMaxMm": [
+        2.1,
+        2.1
+      ],
+      "heightMaxMm": 1.0,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "efuse",
+        "url": "https://www.ti.com/lit/ds/symlink/tps25947.pdf",
+        "pdfSha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+        "pages": [
+          72
+        ]
+      },
+      "expectedSourcePinCount": 10
+    },
+    "TPS2553DBVR": {
+      "bodyMaxMm": [
+        2.25,
+        3.55
+      ],
+      "heightMaxMm": 1.45,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "limiter",
+        "url": "https://www.ti.com/lit/ds/symlink/tps2553.pdf",
+        "pdfSha256": "b6a2d18ce02fb21eafcc7e1f1d8c4d69074cac38fad44d496682f3393f26445e",
+        "pages": [
+          36
+        ]
+      },
+      "expectedSourcePinCount": 6,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          3
+        ],
+        "canonicalAxisDirection": [
+          0,
+          1
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "CL10B105KA8NNNC": {
+      "bodyMaxMm": [
+        1.7,
+        0.9
+      ],
+      "heightMaxMm": 0.9,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "cset",
+        "url": "https://product.samsungsem.com/part/download.do",
+        "pdfSha256": "539c3d71c5a428e546e0ea102e6e753a3412329ada2d9f42ed118833b5d05a25",
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "MPZ1608S221ATA00": {
+      "bodyMaxMm": [
+        1.75,
+        0.95
+      ],
+      "heightMaxMm": 0.95,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "bead",
+        "url": "https://product.tdk.com/en/catalog/datasheets/beads_commercial_power_mpz1608_en.pdf",
+        "pdfSha256": "234a223a44eaa70f214a18901df6c647da569e5399c29cf82cd5647e5a14da66",
+        "pages": [
+          2,
+          6
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "TNPU0603 16K5 0.02% T-20 ET1 e3": {
+      "bodyMaxMm": [
+        1.7,
+        0.95
+      ],
+      "heightMaxMm": 0.55,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "tnpu",
+        "url": "https://www.vishay.com/docs/28779/tnpu_e3.pdf",
+        "pdfSha256": "d1f1bfcd0370494ab90164dd8803c993f2426dc80078a35299d48d635bed1413",
+        "pages": [
+          3,
+          8
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "TNPU0603 16K7 0.02% T-20 ET1 e3": {
+      "bodyMaxMm": [
+        1.7,
+        0.95
+      ],
+      "heightMaxMm": 0.55,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "tnpu",
+        "url": "https://www.vishay.com/docs/28779/tnpu_e3.pdf",
+        "pdfSha256": "d1f1bfcd0370494ab90164dd8803c993f2426dc80078a35299d48d635bed1413",
+        "pages": [
+          3,
+          8
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "TNPU0603 18K7 0.02% T-20 ET1 e3": {
+      "bodyMaxMm": [
+        1.7,
+        0.95
+      ],
+      "heightMaxMm": 0.55,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "tnpu",
+        "url": "https://www.vishay.com/docs/28779/tnpu_e3.pdf",
+        "pdfSha256": "d1f1bfcd0370494ab90164dd8803c993f2426dc80078a35299d48d635bed1413",
+        "pages": [
+          3,
+          8
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "TNPU0603 40K7 0.02% T-50 ET1 e3": {
+      "bodyMaxMm": [
+        1.7,
+        0.95
+      ],
+      "heightMaxMm": 0.55,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "tnpu",
+        "url": "https://www.vishay.com/docs/28779/tnpu_e3.pdf",
+        "pdfSha256": "d1f1bfcd0370494ab90164dd8803c993f2426dc80078a35299d48d635bed1413",
+        "pages": [
+          3,
+          8
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "TNPU0603 7K50 0.02% T-20 ET1 e3": {
+      "bodyMaxMm": [
+        1.7,
+        0.95
+      ],
+      "heightMaxMm": 0.55,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "tnpu",
+        "url": "https://www.vishay.com/docs/28779/tnpu_e3.pdf",
+        "pdfSha256": "d1f1bfcd0370494ab90164dd8803c993f2426dc80078a35299d48d635bed1413",
+        "pages": [
+          3,
+          8
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "TNPU060318K2HWEA00": {
+      "bodyMaxMm": [
+        1.7,
+        0.95
+      ],
+      "heightMaxMm": 0.55,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "tnpu",
+        "url": "https://www.vishay.com/docs/28779/tnpu_e3.pdf",
+        "pdfSha256": "d1f1bfcd0370494ab90164dd8803c993f2426dc80078a35299d48d635bed1413",
+        "pages": [
+          3,
+          8
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "TNPU060318K7HWEA00": {
+      "bodyMaxMm": [
+        1.7,
+        0.95
+      ],
+      "heightMaxMm": 0.55,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "tnpu",
+        "url": "https://www.vishay.com/docs/28779/tnpu_e3.pdf",
+        "pdfSha256": "d1f1bfcd0370494ab90164dd8803c993f2426dc80078a35299d48d635bed1413",
+        "pages": [
+          3,
+          8
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "TNPU06037K50HWEA00": {
+      "bodyMaxMm": [
+        1.7,
+        0.95
+      ],
+      "heightMaxMm": 0.55,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "tnpu",
+        "url": "https://www.vishay.com/docs/28779/tnpu_e3.pdf",
+        "pdfSha256": "d1f1bfcd0370494ab90164dd8803c993f2426dc80078a35299d48d635bed1413",
+        "pages": [
+          3,
+          8
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "TNPW0402100KBEED": {
+      "bodyMaxMm": [
+        1.05,
+        0.55
+      ],
+      "heightMaxMm": 0.4,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "tnpw",
+        "url": "https://www.vishay.com/docs/28758/tnpw_e3.pdf",
+        "pdfSha256": "6f0508c568cb355aaf2accdd33fe3a780d3ea5ef207c4c9a71839a8acadc33a5",
+        "pages": [
+          4,
+          15
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "TNPW040210K0BEED": {
+      "bodyMaxMm": [
+        1.05,
+        0.55
+      ],
+      "heightMaxMm": 0.4,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "tnpw",
+        "url": "https://www.vishay.com/docs/28758/tnpw_e3.pdf",
+        "pdfSha256": "6f0508c568cb355aaf2accdd33fe3a780d3ea5ef207c4c9a71839a8acadc33a5",
+        "pages": [
+          4,
+          15
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "TNPW040216K2BEED": {
+      "bodyMaxMm": [
+        1.05,
+        0.55
+      ],
+      "heightMaxMm": 0.4,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "tnpw",
+        "url": "https://www.vishay.com/docs/28758/tnpw_e3.pdf",
+        "pdfSha256": "6f0508c568cb355aaf2accdd33fe3a780d3ea5ef207c4c9a71839a8acadc33a5",
+        "pages": [
+          4,
+          15
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "TNPW04021K33BEED": {
+      "bodyMaxMm": [
+        1.05,
+        0.55
+      ],
+      "heightMaxMm": 0.4,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "tnpw",
+        "url": "https://www.vishay.com/docs/28758/tnpw_e3.pdf",
+        "pdfSha256": "6f0508c568cb355aaf2accdd33fe3a780d3ea5ef207c4c9a71839a8acadc33a5",
+        "pages": [
+          4,
+          15
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "TNPW040220K0BEED": {
+      "bodyMaxMm": [
+        1.05,
+        0.55
+      ],
+      "heightMaxMm": 0.4,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "tnpw",
+        "url": "https://www.vishay.com/docs/28758/tnpw_e3.pdf",
+        "pdfSha256": "6f0508c568cb355aaf2accdd33fe3a780d3ea5ef207c4c9a71839a8acadc33a5",
+        "pages": [
+          4,
+          15
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "TNPW04022K20BEED": {
+      "bodyMaxMm": [
+        1.05,
+        0.55
+      ],
+      "heightMaxMm": 0.4,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "tnpw",
+        "url": "https://www.vishay.com/docs/28758/tnpw_e3.pdf",
+        "pdfSha256": "6f0508c568cb355aaf2accdd33fe3a780d3ea5ef207c4c9a71839a8acadc33a5",
+        "pages": [
+          4,
+          15
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "TNPW04023K01BEED": {
+      "bodyMaxMm": [
+        1.05,
+        0.55
+      ],
+      "heightMaxMm": 0.4,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "tnpw",
+        "url": "https://www.vishay.com/docs/28758/tnpw_e3.pdf",
+        "pdfSha256": "6f0508c568cb355aaf2accdd33fe3a780d3ea5ef207c4c9a71839a8acadc33a5",
+        "pages": [
+          4,
+          15
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "TNPW04023K60BEED": {
+      "bodyMaxMm": [
+        1.05,
+        0.55
+      ],
+      "heightMaxMm": 0.4,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "tnpw",
+        "url": "https://www.vishay.com/docs/28758/tnpw_e3.pdf",
+        "pdfSha256": "6f0508c568cb355aaf2accdd33fe3a780d3ea5ef207c4c9a71839a8acadc33a5",
+        "pages": [
+          4,
+          15
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "TNPW040240K2BEED": {
+      "bodyMaxMm": [
+        1.05,
+        0.55
+      ],
+      "heightMaxMm": 0.4,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "tnpw",
+        "url": "https://www.vishay.com/docs/28758/tnpw_e3.pdf",
+        "pdfSha256": "6f0508c568cb355aaf2accdd33fe3a780d3ea5ef207c4c9a71839a8acadc33a5",
+        "pages": [
+          4,
+          15
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "TNPW040245R3BEED": {
+      "bodyMaxMm": [
+        1.05,
+        0.55
+      ],
+      "heightMaxMm": 0.4,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "tnpw",
+        "url": "https://www.vishay.com/docs/28758/tnpw_e3.pdf",
+        "pdfSha256": "6f0508c568cb355aaf2accdd33fe3a780d3ea5ef207c4c9a71839a8acadc33a5",
+        "pages": [
+          4,
+          15
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "TNPW0603105KBEED": {
+      "bodyMaxMm": [
+        1.6,
+        0.95
+      ],
+      "heightMaxMm": 0.55,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "tnpw",
+        "url": "https://www.vishay.com/docs/28758/tnpw_e3.pdf",
+        "pdfSha256": "6f0508c568cb355aaf2accdd33fe3a780d3ea5ef207c4c9a71839a8acadc33a5",
+        "pages": [
+          4,
+          15
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "TNPW0603110KBEED": {
+      "bodyMaxMm": [
+        1.6,
+        0.95
+      ],
+      "heightMaxMm": 0.55,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "tnpw",
+        "url": "https://www.vishay.com/docs/28758/tnpw_e3.pdf",
+        "pdfSha256": "6f0508c568cb355aaf2accdd33fe3a780d3ea5ef207c4c9a71839a8acadc33a5",
+        "pages": [
+          4,
+          15
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "TNPW0603118KBEED": {
+      "bodyMaxMm": [
+        1.6,
+        0.95
+      ],
+      "heightMaxMm": 0.55,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "tnpw",
+        "url": "https://www.vishay.com/docs/28758/tnpw_e3.pdf",
+        "pdfSha256": "6f0508c568cb355aaf2accdd33fe3a780d3ea5ef207c4c9a71839a8acadc33a5",
+        "pages": [
+          4,
+          15
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "TNPW0603130KBEED": {
+      "bodyMaxMm": [
+        1.6,
+        0.95
+      ],
+      "heightMaxMm": 0.55,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "tnpw",
+        "url": "https://www.vishay.com/docs/28758/tnpw_e3.pdf",
+        "pdfSha256": "6f0508c568cb355aaf2accdd33fe3a780d3ea5ef207c4c9a71839a8acadc33a5",
+        "pages": [
+          4,
+          15
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "TNPW0603140KBEED": {
+      "bodyMaxMm": [
+        1.6,
+        0.95
+      ],
+      "heightMaxMm": 0.55,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "tnpw",
+        "url": "https://www.vishay.com/docs/28758/tnpw_e3.pdf",
+        "pdfSha256": "6f0508c568cb355aaf2accdd33fe3a780d3ea5ef207c4c9a71839a8acadc33a5",
+        "pages": [
+          4,
+          15
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "TNPW0805402KBEED": {
+      "bodyMaxMm": [
+        2.1,
+        1.4
+      ],
+      "heightMaxMm": 0.55,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "tnpw",
+        "url": "https://www.vishay.com/docs/28758/tnpw_e3.pdf",
+        "pdfSha256": "6f0508c568cb355aaf2accdd33fe3a780d3ea5ef207c4c9a71839a8acadc33a5",
+        "pages": [
+          4,
+          15
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "CL10K106MP8NRWC": {
+      "bodyMaxMm": [
+        1.8,
+        1.0
+      ],
+      "heightMaxMm": 1.0,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "cap-CL10K106MP8NRWC",
+        "url": "https://product.samsungsem.com/mlcc/CL10K106MP8NRW.do",
+        "pdfSha256": "70f9e0824b5dbc26bb44f570bc93d2d1076489ed7fb965be4285f960073ea16b",
+        "pages": [
+          1
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "CL31B226KPHNNNE": {
+      "bodyMaxMm": [
+        3.4,
+        1.8
+      ],
+      "heightMaxMm": 1.8,
+      "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+      "basis": "Reviewed exact selected power fact; not historical alias equivalence",
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/power-body-facts-v2/facts.json",
+        "factsSha256": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+        "sourceId": "cap-CL31B226KPHNNNE",
+        "url": "https://product.samsungsem.com/mlcc/CL31B226KPHNNN.do",
+        "pdfSha256": "546cc26cf5ca8e82b643c85f4dd15264746f39b5761920131c29ef092d5cdcb9",
+        "pages": [
+          1
+        ]
+      },
+      "expectedSourcePinCount": 2,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          2
+        ],
+        "canonicalAxisDirection": [
+          1,
+          0
+        ],
+        "axisSineTolerance": 1e-06,
+        "scope": "Body axis only; source cardinality, footprint/CPL and electrical qualifications remain separate"
+      }
+    },
+    "TXU0104PWR": {
+      "bodyMaxMm": [
+        5.0,
+        5.4
+      ],
+      "heightMaxMm": 1.2,
+      "bodyView": "Resin body plus asymmetric manufacturer-permitted flash, separate from lead span",
+      "expectedSourcePinCount": 14,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          7
+        ],
+        "canonicalAxisDirection": [
+          0,
+          1
+        ],
+        "nominalPinDistanceMm": 3.9,
+        "axisSineTolerance": 1e-06
+      },
+      "primarySource": {
+        "factsPath": "handoff/hdmi-55x40/retained-txu-body-review/primary-facts.json",
+        "factsSha256": "62628b14e4e150cb90ab79cdc4b8ca01fdbe44f92b35721755e9238091c60d84",
+        "url": "https://www.ti.com/lit/ds/symlink/txu0104.pdf",
+        "pdfSha256": "f331ba62c302c5921ffdc98082083438ef1c9b6821fdedb5f9be41f23af81545",
+        "page": 33
+      }
+    },
+    "ADV7513BSWZ": {
+      "bodyMaxMm": [
+        10.2,
+        10.2
+      ],
+      "heightMaxMm": 1.6,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          16
+        ],
+        "canonicalAxisDirection": [
+          0,
+          1
+        ],
+        "nominalPinDistanceMm": 7.5,
+        "axisSineTolerance": 1e-06
+      },
+      "expectedSourcePinCount": 65,
+      "bodyView": "Manufacturer maximum body, no external flash exclusion printed on reviewed outline; lead span is separate",
+      "primarySource": {
+        "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/ADV7513.pdf",
+        "pdfSha256": "94e6510bbdee8f743f9bdc05ca34ca8529cbc462db08e28b4a7b1b9f6d0f0964",
+        "outlinePdfPage": 9,
+        "previousIndependentReviewPath": "handoff/hdmi-55x40/adv7513-footprint-review/manufacturer-source-review.json",
+        "previousIndependentReviewSha256": "18fa69cb3fa72e83f42d6ce0e05c5b9879eff9d36b5f8dc7d5c4484d1e802194"
+      },
+      "visuallyReReviewedForCatalogue": true,
+      "availabilityOrElectricalQualified": false
+    },
+    "SN74AVC24T245NMUR": {
+      "bodyMaxMm": [
+        4.6,
+        10.1
+      ],
+      "heightMaxMm": 1.0,
+      "axisRule": {
+        "pinNumbers": [
+          1,
+          78
+        ],
+        "canonicalAxisDirection": [
+          0,
+          1
+        ],
+        "nominalPinDistanceMm": 8.45,
+        "axisSineTolerance": 1e-06,
+        "sourcePinNames": {
+          "1": "A1",
+          "78": "P1"
+        }
+      },
+      "expectedSourcePinCount": 83,
+      "bodyView": "Manufacturer maximum body, no external flash exclusion printed on reviewed outline; lead span is separate",
+      "primarySource": {
+        "url": "https://www.ti.com/lit/ds/symlink/sn74avc24t245.pdf",
+        "pdfSha256": "97ac881263988b55295fa708f4d9a1ceb983c73c972dc4459cd1cf21d797cf57",
+        "outlinePdfPage": 26,
+        "previousIndependentReviewPath": "handoff/hdmi-55x40/adv7513-footprint-review/manufacturer-source-review.json",
+        "previousIndependentReviewSha256": "18fa69cb3fa72e83f42d6ce0e05c5b9879eff9d36b5f8dc7d5c4484d1e802194"
+      },
+      "visuallyReReviewedForCatalogue": true,
+      "availabilityOrElectricalQualified": false
     }
   },
   "baselineNativeSha256": "7a6b0ad2826a9003a0c292847b4cc77396616909fc3547a544e917f00fbb568b",
@@ -3295,5 +4534,13 @@
     "handoff/hdmi-55x40/tca-dgk-independent-review/review.json": "62d38630a74a34d076167a26dd064825496d28b3b4cf121ea9b86e988c0614ec",
     "handoff/hdmi-55x40/samsung-body-review/primary-facts.json": "494bb5a185f6b9a60667dec88b2c70a7cf850018f298fe0cae370a904c6a4962",
     "handoff/hdmi-55x40/inductor-body-review/primary-facts.json": "0cdb464940b9384222cba8e09b62dd189fe6306f6b0c29ff497097c0c003fc06"
+  },
+  "catalogueRevision": 2,
+  "previousCatalogueSha256": "b87e7215a9ba8487231976458a021a2a68151a45e730fdc4a615a4b83e44ad9b",
+  "revision2ReviewedInputSha256": {
+    "handoff/hdmi-55x40/adv7513-candidate/combined-primary-increment/frozen-v2-tools/native-body-catalog.json": "b87e7215a9ba8487231976458a021a2a68151a45e730fdc4a615a4b83e44ad9b",
+    "handoff/hdmi-55x40/power-body-facts-v2/facts.json": "e7e3893b80b14b213a573eaa8047897622ca5ba9364fb0c53198f3c6c942aeb4",
+    "handoff/hdmi-55x40/retained-txu-body-review/primary-facts.json": "62628b14e4e150cb90ab79cdc4b8ca01fdbe44f92b35721755e9238091c60d84",
+    "handoff/hdmi-55x40/release-gate-v2-r2/adv-avc-primary-facts.json": "478efd07ba4d22b15a26afe6845ed315419fd62ad8876f52c97ff7eed5bb9076"
   }
 }

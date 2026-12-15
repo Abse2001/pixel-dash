@@ -1,4 +1,6 @@
-# Actual export gates v2 — fail closed, manufacturing HOLD
+# Actual export gates v2 — historical catalogue r1 batch
+
+Current production body catalogue is [r2](../release-gate-v2-r2/README.md). The following r1 receipts remain pinned to their original tools/catalogue; they are not relabelled as current r2 results. Manufacturing HOLD.
 
 The supported `source/pipeline/module/export.ts` native-manifest path now checks authored-source/physical completeness and all same-side body pairs before expensive DFM or artwork conversion. The production composite and standalone assembly exporter require these checks too. Existing protected CPU/DDR/connector/mount locks remain intact. These gates do not grant electrical, hardware, assembly or order approval.
 

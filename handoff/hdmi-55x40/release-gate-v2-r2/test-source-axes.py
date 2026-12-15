@@ -1,0 +1,17 @@
+#!/usr/bin/env python3
+"""Exercise actual body checker on source-bound native IC units and rejecting mutations."""
+import argparse,copy,gzip,hashlib,json,subprocess,sys
+from pathlib import Path
+p=argparse.ArgumentParser();p.add_argument('repository',type=Path);p.add_argument('native_gzip',type=Path);p.add_argument('work',type=Path);p.add_argument('receipt',type=Path);a=p.parse_args();assert not a.work.exists();a.work.mkdir(parents=True);raw=gzip.decompress(a.native_gzip.read_bytes());expected='0a5db20fdaf9821f4acc230e22bb55caf72caba06767f4dcafec19f9b2293a1d';assert hashlib.sha256(raw).hexdigest()==expected;n=json.loads(raw);module=a.repository/'source/pipeline/module';cases=[]
+def unit(ref):
+ s=next(q for q in n if q['type']=='source_component' and q.get('name')==ref);sid=s['source_component_id'];c=next(q for q in n if q['type']=='pcb_component' and q.get('source_component_id')==sid);cid=c['pcb_component_id'];return copy.deepcopy([q for q in n if q.get('source_component_id')==sid or q.get('pcb_component_id')==cid])
+def run(name,rows,passed,reason):
+ f=a.work/(name+'.json');f.write_text(json.dumps(rows));b=f.read_bytes();report=a.work/(name+'-report.json');r=subprocess.run([sys.executable,str(module/'audit-native-all-bodies.py'),str(f),str(report),'--expected-native-sha256',hashlib.sha256(b).hexdigest()],capture_output=True);q=json.loads(report.read_bytes());assert q['passed']==passed and r.returncode==(0 if passed else 1),(name,r.stderr);assert reason(q),name;cases.append(dict(case=name,exitCode=r.returncode,expectedResultVerified=True,reportSha256=hashlib.sha256(report.read_bytes()).hexdigest()));f.unlink()
+for name in ['U_HDMI_ADV','U_VIDEO_ISO','U_CARRIER_LEVEL']:run('actual-'+name,unit(name),True,lambda q:q['knownBodyCount']==1 and not q['axisFailures'])
+r=unit('U_VIDEO_ISO');next(q for q in r if q['type']=='source_port' and q.get('pin_number')==1)['name']='P1';run('misnamed-AVC-A1',r,False,lambda q:bool(q['axisFailures']))
+r=unit('U_VIDEO_ISO');r.remove(next(q for q in r if q['type']=='source_port' and q.get('pin_number')==2));run('missing-AVC-source-ball',r,False,lambda q:any(x.get('reason')=='Reviewed exact source-pin cardinality mismatch' for x in q['axisFailures']))
+r=unit('U_VIDEO_ISO');next(q for q in r if q['type']=='source_port' and q.get('pin_number')==2)['pin_number']=3;run('duplicate-AVC-source-ball',r,False,lambda q:any(x.get('reason')=='Reviewed exact source-pin cardinality mismatch' for x in q['axisFailures']))
+r=unit('U_VIDEO_ISO');next(q for q in r if q['type']=='pcb_component')['rotation']+=90;run('AVC-axis-rotation-without-lands',r,False,lambda q:bool(q['axisFailures']))
+r=unit('U_VIDEO_ISO');next(q for q in r if q['type']=='source_component')['manufacturer_part_number']='SN74AVC24T245N_FAKE';run('unreviewed-similar-MPN',r,False,lambda q:len(q['unknownBodies'])==1)
+c=json.loads((module/'native-body-catalog.json').read_bytes());assert c['byMpn']['TNPU060318K2HWEA00']['bodyMaxMm']==[1.7,.95];assert all(m not in c['byMpn'] for m in ['TNPW0402402KBETP','TNPW0402105KBETP','TNPW0402402KBEED'])
+a.receipt.write_text(json.dumps(dict(nativeSha256=expected,checkerSha256=hashlib.sha256((module/'audit-native-all-bodies.py').read_bytes()).hexdigest(),catalogueSha256=hashlib.sha256((module/'native-body-catalog.json').read_bytes()).hexdigest(),cases=cases,invalidHistoricalAliasesNotMapped=True,tnpu0603MaxLengthMm=1.7,manufacturingApproval=False),indent=2)+'\n')

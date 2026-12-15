@@ -4,7 +4,7 @@ from pathlib import Path
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[2]
 REGISTRY_SHA256='ae69e0074aa73867a5e88a86bcf6117eb89c2c6eb1bebdcc0806987c6f844755'
-CATALOG_SHA256='b87e7215a9ba8487231976458a021a2a68151a45e730fdc4a615a4b83e44ad9b'
+CATALOG_SHA256='01520fc4171ffde52e10db26cbd1cfd5931251f8e9078f43ed65ec7d7c5889c4'
 BASE_SHA256='7a6b0ad2826a9003a0c292847b4cc77396616909fc3547a544e917f00fbb568b'
 PROTECTED={'J1','J2','U1','U_DDR'}
 def digest(data):return hashlib.sha256(data).hexdigest()

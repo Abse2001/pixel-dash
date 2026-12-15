@@ -1,0 +1,58 @@
+{
+  "nativeSha256": "0a5db20fdaf9821f4acc230e22bb55caf72caba06767f4dcafec19f9b2293a1d",
+  "checkerSha256": "c5ccba604d81f0132a8ef9f626e3e19d38c6c3298cdd1aa1672b474faf0380fb",
+  "catalogueSha256": "01520fc4171ffde52e10db26cbd1cfd5931251f8e9078f43ed65ec7d7c5889c4",
+  "cases": [
+    {
+      "case": "actual-U_HDMI_ADV",
+      "exitCode": 0,
+      "expectedResultVerified": true,
+      "reportSha256": "30ce6b986254534f9783a2c0fda4c4a02c2e7597d56d30fe35a74ffa43ebfe13"
+    },
+    {
+      "case": "actual-U_VIDEO_ISO",
+      "exitCode": 0,
+      "expectedResultVerified": true,
+      "reportSha256": "87a99fbbe3dfc8356761d8c96b4e64461f2aad25826ade84a59100f6abab3105"
+    },
+    {
+      "case": "actual-U_CARRIER_LEVEL",
+      "exitCode": 0,
+      "expectedResultVerified": true,
+      "reportSha256": "c6e4a92b5cbacced90236f2ee2c928434bf79cdbe5ad16ba08afd68c91a71f31"
+    },
+    {
+      "case": "misnamed-AVC-A1",
+      "exitCode": 1,
+      "expectedResultVerified": true,
+      "reportSha256": "2fc18724d641945330f24fe221ac2576e5a3633cf524668f55b2c3d189f8b80e"
+    },
+    {
+      "case": "missing-AVC-source-ball",
+      "exitCode": 1,
+      "expectedResultVerified": true,
+      "reportSha256": "fb08c99a72d273e89315988d17ce2badf1533cd8a424540ba57c3e1d4b0f69e6"
+    },
+    {
+      "case": "duplicate-AVC-source-ball",
+      "exitCode": 1,
+      "expectedResultVerified": true,
+      "reportSha256": "03df31338c920ea0174e1ccab06245ded2ce1212c61a2a36bdc2ae185de95887"
+    },
+    {
+      "case": "AVC-axis-rotation-without-lands",
+      "exitCode": 1,
+      "expectedResultVerified": true,
+      "reportSha256": "41c5b76fc29775a496f3af876c1d93476e6d465a1f4d6adbfff87dbbf4a2cce0"
+    },
+    {
+      "case": "unreviewed-similar-MPN",
+      "exitCode": 1,
+      "expectedResultVerified": true,
+      "reportSha256": "f7f6fb6d9e653342bf26cb75cc9fd31aaf1ab1de42b004159561c01281c7d5dd"
+    }
+  ],
+  "invalidHistoricalAliasesNotMapped": true,
+  "tnpu0603MaxLengthMm": 1.7,
+  "manufacturingApproval": false
+}
