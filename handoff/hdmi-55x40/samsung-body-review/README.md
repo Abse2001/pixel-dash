@@ -1,0 +1,9 @@
+Exact manufacturer body references and lifecycle distinction
+
+Samsung's public product pages and their observed download form were used to retrieve three exact manufacturer SPECIFICATION(Reference Sheet) PDFs. Their first pages were rendered and inspected. `primary-facts.json` records URLs, public POST form fields, issued dates, hashes and four original source-component identities; no PDF, HTML or page image is republished.
+
+CL05A475MP5NRNC (2026-11-03) publishes maximum length1.15mm, width/thickness0.65mm. This exact reference is wider than a generic1.10×0.60mm0402 envelope. It covers original C_CM4_3V3_IN, C_CM4_1V8_IN and C_GPIO_LDO_OUT. The manufacturer page lists MassProduction. No hot capacitance or regulator stability qualification follows from those body dimensions.
+
+CL21A226MAQNNNE (2026-12-03), original C_CARRIER_HOLD, publishes maxima2.15×1.40mm and height1.40mm. The primary manufacturer page says **NRND** and recommends CL21A226MAYNNNE. Distributor wording that calls it obsolete is not substituted for that primary status. The recommended part's2025-11-13 reference has larger maxima2.20×1.45mm and height1.45mm. Both electrical descriptions are nominal22µF/25V/±20%/X5R, but this does not establish equal effective capacitance, transient behavior, fit or a drop-in replacement. No source/BOM/layout change adopts it.
+
+The stated dimensions require actual two-terminal pin-axis mapping before application to board X/Y; metadata rotation alone is insufficient. A1.40mm or1.45mm maximum component height does not prove clearance under a nominal1.5mm mated board gap. Mating tolerances, warpage and solder height remain separate. The sheets are reference documents, not factory acceptance or guaranteed effective hot capacitance/ESR/leakage/thermal evidence. Manufacturing HOLD remains.
