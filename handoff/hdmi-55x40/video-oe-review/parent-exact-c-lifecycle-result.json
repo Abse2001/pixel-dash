@@ -1,0 +1,42 @@
+{
+  "casesPassed": 20,
+  "failed": 0,
+  "negativeControls": [
+    {
+      "name": "wrong-active-polarity",
+      "compiled": true,
+      "exitCode": -6,
+      "rejected": true
+    },
+    {
+      "name": "disabled-value-used-for-enable",
+      "compiled": true,
+      "exitCode": -6,
+      "rejected": true
+    },
+    {
+      "name": "recovery-cancelled-after-cleanup",
+      "compiled": true,
+      "exitCode": -6,
+      "rejected": true
+    }
+  ],
+  "scope": "Compile and exercise exact patched C functions with fault-injecting kernel stubs.\nThis tests call ordering and logical GPIO intent, not physical pins or a hardware boot.\n",
+  "testScriptSha256": "1cd24b11671b40f3ea99a4e4231fe9b45d80ea6d7eecb478e0d45cea7f71a7b4",
+  "sourceFilesSha256": {
+    "tilcdc_drv.c": "0cb7049ad8b634fe47ec91741a8702209530429d6529c90e76e3015edcda340b",
+    "tilcdc_crtc.c": "93b52a2d522c21d2f9cc7038d6acd0e55e023c447ec64732ac5635c347a33d1b"
+  },
+  "extractedFunctionSha256": {
+    "tilcdc_video_disable": "ed2f200562572e18d7f0ade59adfe16936d5b4425b3893da913a0fdbae05af50",
+    "tilcdc_video_init": "3336b1d98dccead28f42e33b530fa73cb5e79509c181cc96c445fdb2446d6f0f",
+    "tilcdc_crtc_enable": "c8f8ae33b3cc354e27bcfaebf698c7d5931fbd1db2775fe3e6d55e0cfde6ac06",
+    "tilcdc_crtc_off": "e036eb8e2719f02ee547d382980bc12a28ecc2fd2af33792fb4bcc25bdd8ef14",
+    "tilcdc_crtc_shutdown": "5529f701e3a8a6cdb6dfbba5f32d22109000efd5c0dca8026f51436110ee70a0",
+    "tilcdc_crtc_destroy": "8258c4f68af0a31282c94ffbdb54e8f60e41ce2e543c4b1f3f319da77cdcb4a8"
+  },
+  "generatedHarnessSha256": "1af3fdf71398da42acf48183dc008005c0952e5fb37f8b8dce08b076eca512ac",
+  "compilerVersion": "cc (Debian 14.2.0-19) 14.2.0",
+  "physicalPinTested": false,
+  "hardwareBooted": false
+}

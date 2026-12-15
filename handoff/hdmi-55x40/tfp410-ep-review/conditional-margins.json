@@ -1,0 +1,55 @@
+{
+  "sourceContractSha256": "7d672ff4df7f9039a3e5c1ac1332699a335c057e2f6ddaa22b97d37cda0dd3a4",
+  "checkerSha256": "eb69fa4b3b4b91e44be5fe2f3584b6eba23291b3f9a725044f1d3256aba5c5fa",
+  "examples": {
+    "commonRail3V3ZeroOtherError": {
+      "highMarginV": 0.54,
+      "lowMarginV": 0.5399999999999998
+    },
+    "source3V135receiver3V6ZeroOtherError": {
+      "highMarginV": 0.1649999999999996,
+      "lowMarginV": 0.4499999999999999
+    },
+    "oppositeCorners170mVLoss": {
+      "highMarginV": -0.0050000000000003375,
+      "lowMarginV": 0.2799999999999999
+    }
+  },
+  "conditionalOppositeEdgeTimingBudgetNsBeforeSkewJitter": 13.374875868917577,
+  "nominalClockLowerRangeHeadroomFraction": 0.006951340615690249,
+  "tests": [
+    {
+      "name": "Shared3.3V steady-state ideal tracking margin",
+      "passed": true
+    },
+    {
+      "name": "Opposite supply corners remain explicit",
+      "passed": true
+    },
+    {
+      "name": "170mV loss rejects that corner",
+      "passed": true
+    },
+    {
+      "name": "Fixed2.4V floor cannot cover3.6Vreceiver",
+      "passed": true
+    },
+    {
+      "name": "Out-of-range clock rejected",
+      "passed": true
+    },
+    {
+      "name": "Out-of-range source rejected",
+      "passed": true
+    },
+    {
+      "name": "Timing uncertainty can exhaust budget",
+      "passed": true
+    }
+  ],
+  "allTestsPassed": true,
+  "actualSharedRailContractProvided": false,
+  "receiver25MHzSetupHoldGuaranteedByThisCalculation": false,
+  "fullElectricalQualification": false,
+  "manufacturingApproval": false
+}

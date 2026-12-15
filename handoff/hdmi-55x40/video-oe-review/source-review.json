@@ -1,0 +1,145 @@
+{
+  "scope": "Independent exact-source lifecycle/order review; no hardware, kernel-build or interlock approval.",
+  "reviewContractSha256": "88e386de7ab2cc96f44bcdeffbdf9f385b730c90228d00054022ffc32cc09b0e",
+  "reviewerSha256": "8402bd6a6a29e30b9ffef45be62017cba7b3a05a68b22281b179210106f68344",
+  "inputsSha256": {
+    "variant/patches/linux/0003-tilcdc-opt-in-video-interlock-request.patch": "b7c095f6b3842fdfd1681725a5cb144546311df4d1f6836231a70753d22dcc8a",
+    "variant/board/dts/ti/omap/am3354-cm4.dts": "8aa454a0bd5c0b27c473fec646a73e8d642e4fad17b84c1d66f6a25b7ba5e66a",
+    "variant/patches/uboot/0001-am3354-cm4-board.patch": "2098d3d1c61d23245aa8332beb99fcd2ccc9efa57e527e1ce8907f4a018a18f6",
+    "variant/tests/check-video-lifecycle.py": "1cd24b11671b40f3ea99a4e4231fe9b45d80ea6d7eecb478e0d45cea7f71a7b4",
+    "stage/tilcdc_drv.c": "0cb7049ad8b634fe47ec91741a8702209530429d6529c90e76e3015edcda340b",
+    "stage/tilcdc_crtc.c": "93b52a2d522c21d2f9cc7038d6acd0e55e023c447ec64732ac5635c347a33d1b",
+    "stage/tilcdc_drv.h": "005bfcc052afd353c8788d472cce093d13be53346b9a76ce09572c0caf8a516d",
+    "linux/Makefile": "d95e8bd6793df060187a17ffe77c4cd9f156121f5450f677c050143dacde14d4",
+    "linux/drivers/base/component.c": "2b5a1ab6c19cb05295e7ebd2cda8bdbe808650d89e035fbdc143acb055a90b19",
+    "linux/drivers/gpio/gpiolib.c": "d329bc84431bcacb051f26f1defa5b2ebfe7bc1da3ac3eee3e85ced2c8e17813",
+    "linux/drivers/gpu/drm/drm_mode_config.c": "60a57abb881fb6af4bf494d4440d9d63889b0a4288221c0d77e6390194c1d805",
+    "linux/drivers/cpufreq/cpufreq.c": "9d758de627ae1a16bacdffe54d8aefe1ca76dd68d64b00fc7f6927f074012110",
+    "linux/include/linux/pm_runtime.h": "db201e2781439d480ffe8e9944194b6a36971a75aa080c4920e1426deef5d975"
+  },
+  "extractedFunctionSha256": {
+    "init": "35a8b23ef9600a376f08c21dad91f78572fb2efea158e746dbb0e3f5c8a47133",
+    "managedCleanup": "103cd2095735a9c3dc4b301e4db88c9abc5ead3e1a4883e6c7859a1e92766326",
+    "enable": "6f30df6d58f406dbfee9ef037394e0ccb99e500efc6c893c51dbbf536c4bee60",
+    "off": "0b5f840a7fd46699402dc6061c6fa974d3f7ae5a964573cf1333d5e2e6388eea",
+    "destroy": "fc9ba75b3cf4a791291257db6494d65194ad8852a3e245a494bc1ea3c96efb4d",
+    "irq": "41694a0dd38f648c8f9cb95f5be82dae1026090f6f9acf6893aea66b1b418796",
+    "fini": "4d34296d0ae16fd5cb6fce97c5a0c3f82d966887ad4e64e3a766334c10038776"
+  },
+  "checks": [
+    {
+      "check": "Optional GPIO initially requested as INPUT, not output",
+      "passed": true
+    },
+    {
+      "check": "Acquisition/error/polarity validation precede inactive output and managed action",
+      "passed": true
+    },
+    {
+      "check": "Wrong polarity returns before any output transition",
+      "passed": true
+    },
+    {
+      "check": "Initial output is logical inactive0",
+      "passed": true
+    },
+    {
+      "check": "Absent optional descriptor performs no direction/action call",
+      "passed": true
+    },
+    {
+      "check": "Managed private allocation outlives GPIO/action; action data does not need DRM-device lifetime",
+      "passed": true
+    },
+    {
+      "check": "Managed cleanup requests inactive and reports provider error without dereferencing released DRM device",
+      "passed": true
+    },
+    {
+      "check": "Enable guards, inactive request, PM, mode, raster and vblank precede active request outside IRQ spinlock",
+      "passed": true
+    },
+    {
+      "check": "Failed initial inactive request aborts before PM/raster",
+      "passed": true
+    },
+    {
+      "check": "PM failure returns with inactive intent and released mutex",
+      "passed": true
+    },
+    {
+      "check": "Active-write failure releases mutex and uses normal off path to unwind raster/IRQ/PM",
+      "passed": true
+    },
+    {
+      "check": "Off requests inactive before repeated-off guard, raster stop and PM release",
+      "passed": true
+    },
+    {
+      "check": "Off reports GPIO provider error; physical deassert is not presumed",
+      "passed": true
+    },
+    {
+      "check": "Destroy shuts down, joins system recovery, retains private-work flush, then frees CRTC state",
+      "passed": true
+    },
+    {
+      "check": "Recovery join occurs outside local enable/modeset locks",
+      "passed": true
+    },
+    {
+      "check": "IRQ defers recovery and never directly calls sleepable GPIO hook",
+      "passed": true
+    },
+    {
+      "check": "Normal fini removes IRQ before destroy/cancel and keeps private state valid through CRTC cleanup",
+      "passed": true
+    },
+    {
+      "check": "Component master teardown releases the bind devres group after unbind",
+      "passed": true
+    },
+    {
+      "check": "Reviewed core cleanup invokes destroy without directly holding a CRTC mutex",
+      "passed": true
+    },
+    {
+      "check": "Exact gpiolib applies active-low inversion to logical output values",
+      "passed": true
+    },
+    {
+      "check": "Clock transition notifier uses SRCU/process-capable context",
+      "passed": true
+    },
+    {
+      "check": "variant/board/dts/ti/omap/am3354-cm4.dts: diagnostic DTS omits enable property",
+      "passed": true
+    },
+    {
+      "check": "variant/board/dts/ti/omap/am3354-cm4.dts: board OE pin remains GPIO input/pull-up configuration",
+      "passed": true
+    },
+    {
+      "check": "variant/patches/uboot/0001-am3354-cm4-board.patch: diagnostic DTS omits enable property",
+      "passed": true
+    },
+    {
+      "check": "variant/patches/uboot/0001-am3354-cm4-board.patch: board OE pin remains GPIO input/pull-up configuration",
+      "passed": true
+    }
+  ],
+  "sourceReviewChecksPassed": true,
+  "compiledKernelCheckedByThisTool": false,
+  "compiledDtbCheckedByThisTool": false,
+  "earlyBootPadApplicationCheckedByThisTool": false,
+  "physicalPinTested": false,
+  "hardwareInterlockQualified": false,
+  "manufacturingApproval": false,
+  "limitations": [
+    "Static order/context checks complement exact-C fault injection; not formal proof or real concurrent execution.",
+    "GPIOD_IN itself does not configure bias; board pinctrl/external pull-up and hardware interlock are prerequisites for any future enable property.",
+    "Provider errors can leave the physical line asserted; error logs and software requests do not guarantee an electrical state.",
+    "Diagnostic property stays omitted. No image, native, power architecture or default-enable adoption is approved.",
+    "U-Boot DTS pad definitions alone do not prove early board C mux application or GPIO bank direction; the subsequent early-mux fix is a separate review."
+  ]
+}
