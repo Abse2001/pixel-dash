@@ -1,0 +1,24 @@
+{
+  "reviewedPowerCommits": [
+    "2155e21b0cd12b67dc8f9d34a35aef197c48f730",
+    "5b527212d7f9a59b65a13fa92828f3f76e549c4c",
+    "fbd88a7c55c04fd207f8ab1b301623eed8bb7178",
+    "cecdf98151f94f0b6ccefe24b6b9e780cbebeb96"
+  ],
+  "manifestInputFilesVerified": 31,
+  "independentByteIdenticalReplays": {
+    "local-audit.json": "e52f7611171a27746e34d0df359e18ceb456daf10fc83910d78707a3f85c56ec",
+    "voltage-thermal-contract.json": "18630a4f3c321c8c6d0c018436756416fc9e74bde03061e236c386efcb3a45de",
+    "control-replay.json": "8492d12c9d2507432980287dbbb0aedcf855e2f9d418cecd2900f3564d71c2f2",
+    "source-budget.json": "05a953ec203cac0d2d50bdaa3f60f368e9c2fd29a1edf0d089f7a67f18445484"
+  },
+  "sourceBudgetReplayAtInitialReview": "Initially failed missing dependency; repaired by cecdf98 with local hash-bound archived receipt",
+  "nativeBoardAdopted": false,
+  "manufacturingApproval": false,
+  "sourceBudgetReplayAfterDependencyRepair": "PASS byte-identical; historical hypothetical load budget, not current-native DC",
+  "sourceBudgetWrongDependencyHashControl": {
+    "exitCode": 1,
+    "rejected": true,
+    "dependencyExpectedSha256": "1e5a67170a765d57dc19ecc315934f2b76be07b55e906709b5c2e1ec72814b1a"
+  }
+}
