@@ -1,0 +1,5789 @@
+{
+  "nativeSha256": "0a5db20fdaf9821f4acc230e22bb55caf72caba06767f4dcafec19f9b2293a1d",
+  "catalogSha256": "da4dda43ab257509986fb2306c6049eeae953b53e5031d86f3dcacd5b87d2951",
+  "producerSha256": "9c788b7b72f180b2449cd41d50d4f94c79d7ddac6bedf5e1883db0bef6bfbc9f",
+  "eligibleCount": 48,
+  "heldCount": 8,
+  "sourcePortsBound": 112,
+  "entries": [
+    {
+      "ref": "R_ADV_REXT",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ADV_REXT",
+        "name": "R_ADV_REXT",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 887.0
+      },
+      "sourceComponentSha256": "4365042744fbf3776d95bf17ae753f35bfcb73a8614be3764111cd9da6a366c4",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ADV_REXT_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_R_ADV_REXT",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ADV_REXT"
+          },
+          "sha256": "bf6788399e7f411b54d64a6462505a91cc1f3080fdc20fd859d0a8fdfd4e810e",
+          "net": "ADV_REXT"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ADV_REXT_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_R_ADV_REXT",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "e40814e7e2b23e444ac216346e80a1c580b0cf86c01c5da26850c9449454e0b0",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "R_ADV_REXT",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW0402887RBEED",
+        "kind": "resistor",
+        "nominalSI": 887,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.4
+        ],
+        "landSourceId": "vishay-land",
+        "bodySourceId": "vishay-e3",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "padCentersMm": [
+          [
+            -0.475,
+            0
+          ],
+          [
+            0.475,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.5,
+        "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "R_ADV_PCLK",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ADV_PCLK",
+        "name": "R_ADV_PCLK",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 33.0
+      },
+      "sourceComponentSha256": "da11cd4c44361d0fbca7868daaea36430747621e203b6fd16714e4bb65a57193",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ADV_PCLK_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_R_ADV_PCLK",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ISO_LCD_PCLK_UPSTREAM"
+          },
+          "sha256": "531066107187ebc86ee5ff0369fb696f4c9566dc1e2c718588e4aed326777376",
+          "net": "ISO_LCD_PCLK_UPSTREAM"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ADV_PCLK_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_R_ADV_PCLK",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_LCD_PCLK_DIRECT"
+          },
+          "sha256": "7f5a4537d28f7223431a299a6dfba5cd00a867303d8320b9f294813eaa884c48",
+          "net": "LCD_PCLK_DIRECT"
+        }
+      ],
+      "selection": {
+        "ref": "R_ADV_PCLK",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040233R0BEED",
+        "kind": "resistor",
+        "nominalSI": 33,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.4
+        ],
+        "landSourceId": "vishay-land",
+        "bodySourceId": "vishay-e3",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "padCentersMm": [
+          [
+            -0.475,
+            0
+          ],
+          [
+            0.475,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.5,
+        "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "L_ADV_D",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_L_ADV_D",
+        "name": "L_ADV_D",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_inductor",
+        "inductance": 1e-05
+      },
+      "sourceComponentSha256": "5324b36a45cbcb03d4a35fade860e0a8001b4feadb2286c255888fe5d2b1d0a5",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_L_ADV_D_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_L_ADV_D",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ADV_1V8_RAW"
+          },
+          "sha256": "e02693faed3c50065c5be5b3512ac04cb0d48508682ec621331185712ac9d741",
+          "net": "ADV_1V8_RAW"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_L_ADV_D_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_L_ADV_D",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ADV_DVDD_1V8"
+          },
+          "sha256": "400d853f56b601335956bbc521a359e5a6628db4930003954d65522b94a8a17b",
+          "net": "ADV_DVDD_1V8"
+        }
+      ],
+      "selection": {
+        "ref": "L_ADV_D",
+        "manufacturer": "Coilcraft",
+        "mpn": "XGL5030-103MEC",
+        "kind": "power-inductor",
+        "nominalSI": 1e-05,
+        "unit": "H",
+        "packageId": "L_XGL5030",
+        "sourceIds": [
+          "adi-filter",
+          "coilcraft-current",
+          "coilcraft-drawing-copy"
+        ],
+        "toleranceFraction": 0.2,
+        "Dcr25MaxOhm": 0.0484,
+        "hotDcrGuaranteedOhm": null,
+        "selectionStatus": "CONDITIONAL_DESIGN_PROPOSAL_NOT_ADOPTED",
+        "LCNoiseTransientAndMechanicalQualified": false
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          5.48,
+          5.68,
+          3.1
+        ],
+        "bodySourceId": "coilcraft-current",
+        "landSourceId": "coilcraft-drawing-copy",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          1.18,
+          4.7
+        ],
+        "padCentersMm": [
+          [
+            -1.655,
+            0
+          ],
+          [
+            1.655,
+            0
+          ]
+        ],
+        "centerSeparationMm": 3.31,
+        "qualification": "Conditional part proposal.3.1mm height exceeds1.5mm underside mating gap; no bottom placement or completed footprint approval. End-to-end land/body/keepout review required."
+      },
+      "status": "HELD",
+      "reason": "PDN/control source and filter topology not qualified"
+    },
+    {
+      "ref": "L_ADV_A",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_L_ADV_A",
+        "name": "L_ADV_A",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_inductor",
+        "inductance": 1e-05
+      },
+      "sourceComponentSha256": "a408d76faadbcabc642f1d358b552867cc2e6bbbef2ae5bf6d0b8efd7f53d9eb",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_L_ADV_A_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_L_ADV_A",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ADV_1V8_RAW"
+          },
+          "sha256": "7ad9903b3dfa849021e8ef9f13c6d088f2639a08e95972473cef00349857ac12",
+          "net": "ADV_1V8_RAW"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_L_ADV_A_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_L_ADV_A",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ADV_AVDD_1V8"
+          },
+          "sha256": "8e092fae1c850f184e1a11cadd1dd8cbd9c1a51e70ca219b53c672ed4f375908",
+          "net": "ADV_AVDD_1V8"
+        }
+      ],
+      "selection": {
+        "ref": "L_ADV_A",
+        "manufacturer": "Coilcraft",
+        "mpn": "XGL5030-103MEC",
+        "kind": "power-inductor",
+        "nominalSI": 1e-05,
+        "unit": "H",
+        "packageId": "L_XGL5030",
+        "sourceIds": [
+          "adi-filter",
+          "coilcraft-current",
+          "coilcraft-drawing-copy"
+        ],
+        "toleranceFraction": 0.2,
+        "Dcr25MaxOhm": 0.0484,
+        "hotDcrGuaranteedOhm": null,
+        "selectionStatus": "CONDITIONAL_DESIGN_PROPOSAL_NOT_ADOPTED",
+        "LCNoiseTransientAndMechanicalQualified": false
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          5.48,
+          5.68,
+          3.1
+        ],
+        "bodySourceId": "coilcraft-current",
+        "landSourceId": "coilcraft-drawing-copy",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          1.18,
+          4.7
+        ],
+        "padCentersMm": [
+          [
+            -1.655,
+            0
+          ],
+          [
+            1.655,
+            0
+          ]
+        ],
+        "centerSeparationMm": 3.31,
+        "qualification": "Conditional part proposal.3.1mm height exceeds1.5mm underside mating gap; no bottom placement or completed footprint approval. End-to-end land/body/keepout review required."
+      },
+      "status": "HELD",
+      "reason": "PDN/control source and filter topology not qualified"
+    },
+    {
+      "ref": "L_ADV_P",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_L_ADV_P",
+        "name": "L_ADV_P",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_inductor",
+        "inductance": 1e-05
+      },
+      "sourceComponentSha256": "60cad87e9555710330e5038ab79cf589c81976c2ea01daa727bed35bad0c2a9b",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_L_ADV_P_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_L_ADV_P",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ADV_1V8_RAW"
+          },
+          "sha256": "d42426bf10f06b61c87117d1437286712d53b4ece017a056ecec5b0ab0285040",
+          "net": "ADV_1V8_RAW"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_L_ADV_P_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_L_ADV_P",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ADV_PLL_1V8"
+          },
+          "sha256": "7f0adbddbd7ce0b8f3a39f7319f3f20975cd2d9b675ba518221729b28c7b9daa",
+          "net": "ADV_PLL_1V8"
+        }
+      ],
+      "selection": {
+        "ref": "L_ADV_P",
+        "manufacturer": "Coilcraft",
+        "mpn": "XGL5030-103MEC",
+        "kind": "power-inductor",
+        "nominalSI": 1e-05,
+        "unit": "H",
+        "packageId": "L_XGL5030",
+        "sourceIds": [
+          "adi-filter",
+          "coilcraft-current",
+          "coilcraft-drawing-copy"
+        ],
+        "toleranceFraction": 0.2,
+        "Dcr25MaxOhm": 0.0484,
+        "hotDcrGuaranteedOhm": null,
+        "selectionStatus": "CONDITIONAL_DESIGN_PROPOSAL_NOT_ADOPTED",
+        "LCNoiseTransientAndMechanicalQualified": false
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          5.48,
+          5.68,
+          3.1
+        ],
+        "bodySourceId": "coilcraft-current",
+        "landSourceId": "coilcraft-drawing-copy",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          1.18,
+          4.7
+        ],
+        "padCentersMm": [
+          [
+            -1.655,
+            0
+          ],
+          [
+            1.655,
+            0
+          ]
+        ],
+        "centerSeparationMm": 3.31,
+        "qualification": "Conditional part proposal.3.1mm height exceeds1.5mm underside mating gap; no bottom placement or completed footprint approval. End-to-end land/body/keepout review required."
+      },
+      "status": "HELD",
+      "reason": "PDN/control source and filter topology not qualified"
+    },
+    {
+      "ref": "L_ADV_3",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_L_ADV_3",
+        "name": "L_ADV_3",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_inductor",
+        "inductance": 1e-05
+      },
+      "sourceComponentSha256": "1e0d3f1f85439709fe4cbb7fc93127c80af1c32b52ba159c2e30b516eec79bec",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_L_ADV_3_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_L_ADV_3",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net59"
+          },
+          "sha256": "49e62b07be3ab4dd841058d2213042a3affab80b52904ca29e5df2b603ea5246",
+          "net": "VDD_3V3"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_L_ADV_3_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_L_ADV_3",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ADV_3V3"
+          },
+          "sha256": "e79ac27f7ecfef500c289bad573dcd71ac941c6b67061c44e7d0d99c978931ec",
+          "net": "ADV_3V3"
+        }
+      ],
+      "selection": {
+        "ref": "L_ADV_3",
+        "manufacturer": "Coilcraft",
+        "mpn": "XGL5030-103MEC",
+        "kind": "power-inductor",
+        "nominalSI": 1e-05,
+        "unit": "H",
+        "packageId": "L_XGL5030",
+        "sourceIds": [
+          "adi-filter",
+          "coilcraft-current",
+          "coilcraft-drawing-copy"
+        ],
+        "toleranceFraction": 0.2,
+        "Dcr25MaxOhm": 0.0484,
+        "hotDcrGuaranteedOhm": null,
+        "selectionStatus": "CONDITIONAL_DESIGN_PROPOSAL_NOT_ADOPTED",
+        "LCNoiseTransientAndMechanicalQualified": false
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          5.48,
+          5.68,
+          3.1
+        ],
+        "bodySourceId": "coilcraft-current",
+        "landSourceId": "coilcraft-drawing-copy",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          1.18,
+          4.7
+        ],
+        "padCentersMm": [
+          [
+            -1.655,
+            0
+          ],
+          [
+            1.655,
+            0
+          ]
+        ],
+        "centerSeparationMm": 3.31,
+        "qualification": "Conditional part proposal.3.1mm height exceeds1.5mm underside mating gap; no bottom placement or completed footprint approval. End-to-end land/body/keepout review required."
+      },
+      "status": "HELD",
+      "reason": "PDN/control source and filter topology not qualified"
+    },
+    {
+      "ref": "C_ADV_D",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_C_ADV_D",
+        "name": "C_ADV_D",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_capacitor",
+        "capacitance": 1e-05
+      },
+      "sourceComponentSha256": "f139a438f7d0e472695fd1b02bd2013b8757167071a9e286b86572fb3fae4f91",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ADV_D_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_C_ADV_D",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ADV_DVDD_1V8"
+          },
+          "sha256": "9f621622a27d02c6ef0480cbadc2317fee14dd6dcae271efdae39fc32e95724c",
+          "net": "ADV_DVDD_1V8"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ADV_D_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_C_ADV_D",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "154abbb2cb07c6fcb8517c4bc50fa7aa377abad2ca28da164c34f5a3f4533dd7",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "C_ADV_D",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL10K106MP8NRWC",
+        "kind": "capacitor",
+        "nominalSI": 1e-05,
+        "unit": "F",
+        "packageId": "C0603_SAMSUNG1608",
+        "sourceIds": [
+          "samsung10u",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 10,
+        "dielectric": "X7R(S)",
+        "toleranceFraction": 0.2,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.8,
+          1.0,
+          1.0
+        ],
+        "bodySourceId": "samsung10u",
+        "landSourceId": "samsung-land",
+        "metricSize": "1608",
+        "pinCount": 2,
+        "landRangesMm": {
+          "a": [
+            0.67,
+            0.77
+          ],
+          "b": [
+            0.74,
+            0.84
+          ],
+          "c": [
+            0.95,
+            1.05
+          ]
+        },
+        "padDimensionsMm": [
+          0.79,
+          1.0
+        ],
+        "padCentersMm": [
+          [
+            -0.755,
+            0
+          ],
+          [
+            0.755,
+            0
+          ]
+        ],
+        "gapMm": 0.72,
+        "overallSpanMm": 2.3,
+        "qualification": "Selected midpoint of vendor ranges for\u00b10.2mm chip tolerance; actual process and stencil review pending"
+      },
+      "status": "HELD",
+      "reason": "Quiet-star retirement proposal; no adoption"
+    },
+    {
+      "ref": "C_ADV_A",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_C_ADV_A",
+        "name": "C_ADV_A",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_capacitor",
+        "capacitance": 1e-05
+      },
+      "sourceComponentSha256": "6e0a96a262ab25c341621b3e4b9fc88a169e8f37c68a5078676d8e0c94a55ea0",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ADV_A_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_C_ADV_A",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ADV_AVDD_1V8"
+          },
+          "sha256": "e5992ac94919f399eec9c91aeb8fe58ce5d13726410e8e2738cdb1dc918e2a70",
+          "net": "ADV_AVDD_1V8"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ADV_A_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_C_ADV_A",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "35d96598f80046d78862be6e6b4658e5db5de80abb65c90b381f4ad1177a54c0",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "C_ADV_A",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL10K106MP8NRWC",
+        "kind": "capacitor",
+        "nominalSI": 1e-05,
+        "unit": "F",
+        "packageId": "C0603_SAMSUNG1608",
+        "sourceIds": [
+          "samsung10u",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 10,
+        "dielectric": "X7R(S)",
+        "toleranceFraction": 0.2,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.8,
+          1.0,
+          1.0
+        ],
+        "bodySourceId": "samsung10u",
+        "landSourceId": "samsung-land",
+        "metricSize": "1608",
+        "pinCount": 2,
+        "landRangesMm": {
+          "a": [
+            0.67,
+            0.77
+          ],
+          "b": [
+            0.74,
+            0.84
+          ],
+          "c": [
+            0.95,
+            1.05
+          ]
+        },
+        "padDimensionsMm": [
+          0.79,
+          1.0
+        ],
+        "padCentersMm": [
+          [
+            -0.755,
+            0
+          ],
+          [
+            0.755,
+            0
+          ]
+        ],
+        "gapMm": 0.72,
+        "overallSpanMm": 2.3,
+        "qualification": "Selected midpoint of vendor ranges for\u00b10.2mm chip tolerance; actual process and stencil review pending"
+      },
+      "status": "HELD",
+      "reason": "Quiet-star retirement proposal; no adoption"
+    },
+    {
+      "ref": "C_ADV_P",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_C_ADV_P",
+        "name": "C_ADV_P",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_capacitor",
+        "capacitance": 1e-05
+      },
+      "sourceComponentSha256": "5ca0b1b709af9ba2739bc9521ff647f4696dc751ff3641ee2aa0acdfefebbf16",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ADV_P_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_C_ADV_P",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ADV_PLL_1V8"
+          },
+          "sha256": "0c885302283459a2a862fd30c0d029d38a7cefdfef768f37ab0a24fe1f395b24",
+          "net": "ADV_PLL_1V8"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ADV_P_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_C_ADV_P",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "aefcf1a148364e0c4d08726962ba91d4bf1c69011eba77e89b8f6b20d2089a65",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "C_ADV_P",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL10K106MP8NRWC",
+        "kind": "capacitor",
+        "nominalSI": 1e-05,
+        "unit": "F",
+        "packageId": "C0603_SAMSUNG1608",
+        "sourceIds": [
+          "samsung10u",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 10,
+        "dielectric": "X7R(S)",
+        "toleranceFraction": 0.2,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.8,
+          1.0,
+          1.0
+        ],
+        "bodySourceId": "samsung10u",
+        "landSourceId": "samsung-land",
+        "metricSize": "1608",
+        "pinCount": 2,
+        "landRangesMm": {
+          "a": [
+            0.67,
+            0.77
+          ],
+          "b": [
+            0.74,
+            0.84
+          ],
+          "c": [
+            0.95,
+            1.05
+          ]
+        },
+        "padDimensionsMm": [
+          0.79,
+          1.0
+        ],
+        "padCentersMm": [
+          [
+            -0.755,
+            0
+          ],
+          [
+            0.755,
+            0
+          ]
+        ],
+        "gapMm": 0.72,
+        "overallSpanMm": 2.3,
+        "qualification": "Selected midpoint of vendor ranges for\u00b10.2mm chip tolerance; actual process and stencil review pending"
+      },
+      "status": "HELD",
+      "reason": "Quiet-star retirement proposal; no adoption"
+    },
+    {
+      "ref": "C_ADV_3",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_C_ADV_3",
+        "name": "C_ADV_3",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_capacitor",
+        "capacitance": 1e-05
+      },
+      "sourceComponentSha256": "41cfe6b3f8c61ffbb9feefe4c2744293e44cd7ddc069f8c0de0d5f30a37d649a",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ADV_3_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_C_ADV_3",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ADV_3V3"
+          },
+          "sha256": "1214873ed0eeea58dc982a16a14beeb60b68ede08de5ec46750b8bec2efa4e30",
+          "net": "ADV_3V3"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ADV_3_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_C_ADV_3",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "5daf1eb0125beda6fa3f9ed8c6bf2b6420cb588af1790580959258ceed08edf0",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "C_ADV_3",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL10K106MP8NRWC",
+        "kind": "capacitor",
+        "nominalSI": 1e-05,
+        "unit": "F",
+        "packageId": "C0603_SAMSUNG1608",
+        "sourceIds": [
+          "samsung10u",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 10,
+        "dielectric": "X7R(S)",
+        "toleranceFraction": 0.2,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.8,
+          1.0,
+          1.0
+        ],
+        "bodySourceId": "samsung10u",
+        "landSourceId": "samsung-land",
+        "metricSize": "1608",
+        "pinCount": 2,
+        "landRangesMm": {
+          "a": [
+            0.67,
+            0.77
+          ],
+          "b": [
+            0.74,
+            0.84
+          ],
+          "c": [
+            0.95,
+            1.05
+          ]
+        },
+        "padDimensionsMm": [
+          0.79,
+          1.0
+        ],
+        "padCentersMm": [
+          [
+            -0.755,
+            0
+          ],
+          [
+            0.755,
+            0
+          ]
+        ],
+        "gapMm": 0.72,
+        "overallSpanMm": 2.3,
+        "qualification": "Selected midpoint of vendor ranges for\u00b10.2mm chip tolerance; actual process and stencil review pending"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "C_ADV_PIN1",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_C_ADV_PIN1",
+        "name": "C_ADV_PIN1",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_capacitor",
+        "capacitance": 1e-07
+      },
+      "sourceComponentSha256": "49f5175e4ee833f8aab36d408d19c492f58d0df89d014fd0c7b1b2c7d0c38f32",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ADV_PIN1_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_C_ADV_PIN1",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ADV_DVDD_1V8"
+          },
+          "sha256": "5e1488e533f8097f1eb4e0cdf42defbc2a31d56fce9949137251acc9cb5a85b4",
+          "net": "ADV_DVDD_1V8"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ADV_PIN1_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_C_ADV_PIN1",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "ca9976dccc0e4c3f18ba5ed542f39b794865688c74fddf813ddb1231ae8f06cf",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "C_ADV_PIN1",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.55
+        ],
+        "bodySourceId": "samsung100n",
+        "landSourceId": "samsung-land",
+        "metricSize": "1005",
+        "pinCount": 2,
+        "landRangesMm": {
+          "a": [
+            0.36,
+            0.44
+          ],
+          "b": [
+            0.49,
+            0.57
+          ],
+          "c": [
+            0.51,
+            0.59
+          ]
+        },
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "padCentersMm": [
+          [
+            -0.465,
+            0
+          ],
+          [
+            0.465,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.46,
+        "qualification": "Selected midpoint of vendor ranges; actual process and stencil review pending"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "C_ADV_PIN11",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_C_ADV_PIN11",
+        "name": "C_ADV_PIN11",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_capacitor",
+        "capacitance": 1e-07
+      },
+      "sourceComponentSha256": "8c3b4cbe2e78b1e6080817b34db47a7d056c365068a5c518227e38623dcde891",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ADV_PIN11_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_C_ADV_PIN11",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ADV_DVDD_1V8"
+          },
+          "sha256": "76441a191f87a93837479ee92bd32011bbe522fc3b7e5c9a2bec362be32bd786",
+          "net": "ADV_DVDD_1V8"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ADV_PIN11_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_C_ADV_PIN11",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "6bf78d1d23e31ceb6685ea6abcb64fc4fabc340b8a0ff14cf8fc2491704ba627",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "C_ADV_PIN11",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.55
+        ],
+        "bodySourceId": "samsung100n",
+        "landSourceId": "samsung-land",
+        "metricSize": "1005",
+        "pinCount": 2,
+        "landRangesMm": {
+          "a": [
+            0.36,
+            0.44
+          ],
+          "b": [
+            0.49,
+            0.57
+          ],
+          "c": [
+            0.51,
+            0.59
+          ]
+        },
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "padCentersMm": [
+          [
+            -0.465,
+            0
+          ],
+          [
+            0.465,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.46,
+        "qualification": "Selected midpoint of vendor ranges; actual process and stencil review pending"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "C_ADV_PIN31",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_C_ADV_PIN31",
+        "name": "C_ADV_PIN31",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_capacitor",
+        "capacitance": 1e-07
+      },
+      "sourceComponentSha256": "a17bc80da6506009837db8edd74d46431513a5f2adb626901283a4e63f694951",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ADV_PIN31_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_C_ADV_PIN31",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ADV_DVDD_1V8"
+          },
+          "sha256": "792910ca041c8714e52c8448214b34961f341abb9613e86df31e110768e01456",
+          "net": "ADV_DVDD_1V8"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ADV_PIN31_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_C_ADV_PIN31",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "dce6fd00cb723a389fd56854bdadbe356bccf05798e686589448f72ba4e0d012",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "C_ADV_PIN31",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.55
+        ],
+        "bodySourceId": "samsung100n",
+        "landSourceId": "samsung-land",
+        "metricSize": "1005",
+        "pinCount": 2,
+        "landRangesMm": {
+          "a": [
+            0.36,
+            0.44
+          ],
+          "b": [
+            0.49,
+            0.57
+          ],
+          "c": [
+            0.51,
+            0.59
+          ]
+        },
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "padCentersMm": [
+          [
+            -0.465,
+            0
+          ],
+          [
+            0.465,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.46,
+        "qualification": "Selected midpoint of vendor ranges; actual process and stencil review pending"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "C_ADV_PIN51",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_C_ADV_PIN51",
+        "name": "C_ADV_PIN51",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_capacitor",
+        "capacitance": 1e-07
+      },
+      "sourceComponentSha256": "85a9219b856c4ad1f9c31bf731d695f464863116e99feeb1c7b04a26356dba73",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ADV_PIN51_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_C_ADV_PIN51",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ADV_DVDD_1V8"
+          },
+          "sha256": "19efc24c5880d0e964e4e3ac89d37c5b638d67411cfa66ae6575c153c3fe49a7",
+          "net": "ADV_DVDD_1V8"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ADV_PIN51_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_C_ADV_PIN51",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "be4f1dec09a61b6bde7e458bf65fe7e3ebdf83ef705d97739a68db184708d845",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "C_ADV_PIN51",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.55
+        ],
+        "bodySourceId": "samsung100n",
+        "landSourceId": "samsung-land",
+        "metricSize": "1005",
+        "pinCount": 2,
+        "landRangesMm": {
+          "a": [
+            0.36,
+            0.44
+          ],
+          "b": [
+            0.49,
+            0.57
+          ],
+          "c": [
+            0.51,
+            0.59
+          ]
+        },
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "padCentersMm": [
+          [
+            -0.465,
+            0
+          ],
+          [
+            0.465,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.46,
+        "qualification": "Selected midpoint of vendor ranges; actual process and stencil review pending"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "C_ADV_PIN12",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_C_ADV_PIN12",
+        "name": "C_ADV_PIN12",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_capacitor",
+        "capacitance": 1e-07
+      },
+      "sourceComponentSha256": "8561649754c2fd89c2f126498ed0499d769905eb53bd9bc2c830d8ee0a8fa5c7",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ADV_PIN12_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_C_ADV_PIN12",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ADV_PLL_1V8"
+          },
+          "sha256": "6dd842ade369d8dd132496569a42dec99c499286ca01c8346292b81f80fd2070",
+          "net": "ADV_PLL_1V8"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ADV_PIN12_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_C_ADV_PIN12",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "bc71d004fc9f77292d332ae7bb6479de99c592471abddc944b1ed481ae53782b",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "C_ADV_PIN12",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.55
+        ],
+        "bodySourceId": "samsung100n",
+        "landSourceId": "samsung-land",
+        "metricSize": "1005",
+        "pinCount": 2,
+        "landRangesMm": {
+          "a": [
+            0.36,
+            0.44
+          ],
+          "b": [
+            0.49,
+            0.57
+          ],
+          "c": [
+            0.51,
+            0.59
+          ]
+        },
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "padCentersMm": [
+          [
+            -0.465,
+            0
+          ],
+          [
+            0.465,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.46,
+        "qualification": "Selected midpoint of vendor ranges; actual process and stencil review pending"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "C_ADV_PIN13",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_C_ADV_PIN13",
+        "name": "C_ADV_PIN13",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_capacitor",
+        "capacitance": 1e-07
+      },
+      "sourceComponentSha256": "96d48037c02d2ed4cde6cb21f7306fae3921cce8e12519128629a563eba96654",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ADV_PIN13_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_C_ADV_PIN13",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ADV_PLL_1V8"
+          },
+          "sha256": "4047d35a029a83f7dc2bba22ff99d6e0384e64e1851e55fb81fb18680070ae81",
+          "net": "ADV_PLL_1V8"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ADV_PIN13_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_C_ADV_PIN13",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "777a4409ec4db0441d595ea3a29e5fe50d96b5eb6ece1f7e888e3e64196ed386",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "C_ADV_PIN13",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.55
+        ],
+        "bodySourceId": "samsung100n",
+        "landSourceId": "samsung-land",
+        "metricSize": "1005",
+        "pinCount": 2,
+        "landRangesMm": {
+          "a": [
+            0.36,
+            0.44
+          ],
+          "b": [
+            0.49,
+            0.57
+          ],
+          "c": [
+            0.51,
+            0.59
+          ]
+        },
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "padCentersMm": [
+          [
+            -0.465,
+            0
+          ],
+          [
+            0.465,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.46,
+        "qualification": "Selected midpoint of vendor ranges; actual process and stencil review pending"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "C_ADV_PIN15",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_C_ADV_PIN15",
+        "name": "C_ADV_PIN15",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_capacitor",
+        "capacitance": 1e-07
+      },
+      "sourceComponentSha256": "97f350afbc2732e8005cfb0fe76e139f8f0e4e5ae32ef82376897fd9aa8b0c77",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ADV_PIN15_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_C_ADV_PIN15",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ADV_AVDD_1V8"
+          },
+          "sha256": "db7daa4e0cc1f32760c08588a9be2c674075848c8973d007cd6a911a13b9f0d3",
+          "net": "ADV_AVDD_1V8"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ADV_PIN15_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_C_ADV_PIN15",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "3078c9f35c57e219c5cd326c2f4dd6199d977c3f03438f965d761a66bbb41640",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "C_ADV_PIN15",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.55
+        ],
+        "bodySourceId": "samsung100n",
+        "landSourceId": "samsung-land",
+        "metricSize": "1005",
+        "pinCount": 2,
+        "landRangesMm": {
+          "a": [
+            0.36,
+            0.44
+          ],
+          "b": [
+            0.49,
+            0.57
+          ],
+          "c": [
+            0.51,
+            0.59
+          ]
+        },
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "padCentersMm": [
+          [
+            -0.465,
+            0
+          ],
+          [
+            0.465,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.46,
+        "qualification": "Selected midpoint of vendor ranges; actual process and stencil review pending"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "C_ADV_PIN19",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_C_ADV_PIN19",
+        "name": "C_ADV_PIN19",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_capacitor",
+        "capacitance": 1e-07
+      },
+      "sourceComponentSha256": "00da6ea3be4e02cfad7b7222ed52f4f821537a624cfeafe34be433f3ede5a510",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ADV_PIN19_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_C_ADV_PIN19",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ADV_AVDD_1V8"
+          },
+          "sha256": "982eee7e5a5992d80c4f0328b96ff3e330cd41bf395a8078bfc8117c91209d3e",
+          "net": "ADV_AVDD_1V8"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ADV_PIN19_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_C_ADV_PIN19",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "0007b16ae04e789903c4cf68441cba4f7d78a4072f287695340a45b08404ffcf",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "C_ADV_PIN19",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.55
+        ],
+        "bodySourceId": "samsung100n",
+        "landSourceId": "samsung-land",
+        "metricSize": "1005",
+        "pinCount": 2,
+        "landRangesMm": {
+          "a": [
+            0.36,
+            0.44
+          ],
+          "b": [
+            0.49,
+            0.57
+          ],
+          "c": [
+            0.51,
+            0.59
+          ]
+        },
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "padCentersMm": [
+          [
+            -0.465,
+            0
+          ],
+          [
+            0.465,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.46,
+        "qualification": "Selected midpoint of vendor ranges; actual process and stencil review pending"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "C_ADV_PIN25",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_C_ADV_PIN25",
+        "name": "C_ADV_PIN25",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_capacitor",
+        "capacitance": 1e-07
+      },
+      "sourceComponentSha256": "231a992260ed4e523e72e5619aa604ead5507f8b8f7ab62673970f3c8535b71e",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ADV_PIN25_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_C_ADV_PIN25",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ADV_AVDD_1V8"
+          },
+          "sha256": "5458af5b29c6f5219ae54ce9f0a77c437b2c0bbb11cbd254220129f917262b8d",
+          "net": "ADV_AVDD_1V8"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ADV_PIN25_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_C_ADV_PIN25",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "cde0303037bb7df42305c3e0ca337a678f4b86acec686d203730ef213435d01a",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "C_ADV_PIN25",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.55
+        ],
+        "bodySourceId": "samsung100n",
+        "landSourceId": "samsung-land",
+        "metricSize": "1005",
+        "pinCount": 2,
+        "landRangesMm": {
+          "a": [
+            0.36,
+            0.44
+          ],
+          "b": [
+            0.49,
+            0.57
+          ],
+          "c": [
+            0.51,
+            0.59
+          ]
+        },
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "padCentersMm": [
+          [
+            -0.465,
+            0
+          ],
+          [
+            0.465,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.46,
+        "qualification": "Selected midpoint of vendor ranges; actual process and stencil review pending"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "C_ADV_PIN29",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_C_ADV_PIN29",
+        "name": "C_ADV_PIN29",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_capacitor",
+        "capacitance": 1e-07
+      },
+      "sourceComponentSha256": "d43f6fb3635add2eb8e7867bc5f6806ab9412d09590a6906fdf9a37b7c59eb22",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ADV_PIN29_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_C_ADV_PIN29",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ADV_3V3"
+          },
+          "sha256": "7de04099dee9e0e78d209f3e38fb7c4a41567a7ff99b1c14093e49e196ade502",
+          "net": "ADV_3V3"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ADV_PIN29_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_C_ADV_PIN29",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "bf7915bbe8fd0ccb8cd4e782ced6776d596161b9f48a88d04800534f05a73b90",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "C_ADV_PIN29",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.55
+        ],
+        "bodySourceId": "samsung100n",
+        "landSourceId": "samsung-land",
+        "metricSize": "1005",
+        "pinCount": 2,
+        "landRangesMm": {
+          "a": [
+            0.36,
+            0.44
+          ],
+          "b": [
+            0.49,
+            0.57
+          ],
+          "c": [
+            0.51,
+            0.59
+          ]
+        },
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "padCentersMm": [
+          [
+            -0.465,
+            0
+          ],
+          [
+            0.465,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.46,
+        "qualification": "Selected midpoint of vendor ranges; actual process and stencil review pending"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "R_ADV_SDA",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ADV_SDA",
+        "name": "R_ADV_SDA",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 2000.0
+      },
+      "sourceComponentSha256": "9b1a14d2c6facf114f1787548f245e13095c5fd01cce62b80da5524075a5f197",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ADV_SDA_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_R_ADV_SDA",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net52"
+          },
+          "sha256": "2f693ad653a86f24b15341f56d13dcff96105a16c5d92e02606c2e19e14037f3",
+          "net": "GPIO_IO"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ADV_SDA_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_R_ADV_SDA",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net140"
+          },
+          "sha256": "f8b2922438a4498feaecd8b72f6ae1e2bae06938a14be82e5a7d10793be1775c",
+          "net": "HDMI_I2C_SDA"
+        }
+      ],
+      "selection": {
+        "ref": "R_ADV_SDA",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW04022K00BEED",
+        "kind": "resistor",
+        "nominalSI": 2000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.4
+        ],
+        "landSourceId": "vishay-land",
+        "bodySourceId": "vishay-e3",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "padCentersMm": [
+          [
+            -0.475,
+            0
+          ],
+          [
+            0.475,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.5,
+        "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "R_ADV_SCL",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ADV_SCL",
+        "name": "R_ADV_SCL",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 2000.0
+      },
+      "sourceComponentSha256": "0b86f698cc72be583a6fba980d42197d3ef80e9808adad0a9f69d92fc17042cf",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ADV_SCL_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_R_ADV_SCL",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net52"
+          },
+          "sha256": "df40081d20f48aeec078250cf3072d1a153c875eb96fa09fd9fdc3997f02685a",
+          "net": "GPIO_IO"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ADV_SCL_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_R_ADV_SCL",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net138"
+          },
+          "sha256": "323cdcea74b54df9dd48ed029d8435bef285d30f8cb7bf757d72d86edecc3c94",
+          "net": "HDMI_I2C_SCL"
+        }
+      ],
+      "selection": {
+        "ref": "R_ADV_SCL",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW04022K00BEED",
+        "kind": "resistor",
+        "nominalSI": 2000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.4
+        ],
+        "landSourceId": "vishay-land",
+        "bodySourceId": "vishay-e3",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "padCentersMm": [
+          [
+            -0.475,
+            0
+          ],
+          [
+            0.475,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.5,
+        "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "R_ADV_DDCSDA",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ADV_DDCSDA",
+        "name": "R_ADV_DDCSDA",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 1800.0
+      },
+      "sourceComponentSha256": "9348d93beed2c761bded69d097c41db3a6af13ced3012a88854035c8339c162b",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ADV_DDCSDA_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_R_ADV_DDCSDA",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_HDMI_5V_DDC"
+          },
+          "sha256": "fc7a9bb292381b9025b5caf36611dddd91b91f3acf5d7c2ffde0a1d090d49601",
+          "net": "HDMI_5V_DDC"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ADV_DDCSDA_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_R_ADV_DDCSDA",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net178"
+          },
+          "sha256": "20c9fc078771360dd4eb19f05476bbbf994ad640f861f01d303d0b2cdeb8d200",
+          "net": "HDMI0_SDA"
+        }
+      ],
+      "selection": {
+        "ref": "R_ADV_DDCSDA",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW04021K80BEED",
+        "kind": "resistor",
+        "nominalSI": 1800,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.4
+        ],
+        "landSourceId": "vishay-land",
+        "bodySourceId": "vishay-e3",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "padCentersMm": [
+          [
+            -0.475,
+            0
+          ],
+          [
+            0.475,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.5,
+        "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "R_ADV_DDCSCL",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ADV_DDCSCL",
+        "name": "R_ADV_DDCSCL",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 1800.0
+      },
+      "sourceComponentSha256": "f051f0c320a41632ad3ca7b460611b16bc7846e87512cb0720264a6aac3e24d2",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ADV_DDCSCL_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_R_ADV_DDCSCL",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_HDMI_5V_DDC"
+          },
+          "sha256": "4f29e5b407c6d10f8f3d8497aa2a43488e01937a5f207fa1ec56d2611e720d87",
+          "net": "HDMI_5V_DDC"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ADV_DDCSCL_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_R_ADV_DDCSCL",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net179"
+          },
+          "sha256": "5fa9f8b1f8bd35dc9a39be9d092deb4de02db664aef129ec224cbc2470a9c2f3",
+          "net": "HDMI0_SCL"
+        }
+      ],
+      "selection": {
+        "ref": "R_ADV_DDCSCL",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW04021K80BEED",
+        "kind": "resistor",
+        "nominalSI": 1800,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.4
+        ],
+        "landSourceId": "vishay-land",
+        "bodySourceId": "vishay-e3",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "padCentersMm": [
+          [
+            -0.475,
+            0
+          ],
+          [
+            0.475,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.5,
+        "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "R_ADV_HPD",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ADV_HPD",
+        "name": "R_ADV_HPD",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 10000.0
+      },
+      "sourceComponentSha256": "50575d49e194b8f7e720c5de389a602b720b027935041f6dc30387e8ca8eb3f2",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ADV_HPD_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_R_ADV_HPD",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net177"
+          },
+          "sha256": "132125b767f708851b63eab0f60b37dd6ffdbc02fdb351a17adcaedb565c6437",
+          "net": "HDMI0_HOTPLUG"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ADV_HPD_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_R_ADV_HPD",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "2d887bb5950344535894c9f7f65cbefd0c0771731e820722b9905ecdd038d1dc",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "R_ADV_HPD",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040210K0BEED",
+        "kind": "resistor",
+        "nominalSI": 10000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.4
+        ],
+        "landSourceId": "vishay-land",
+        "bodySourceId": "vishay-e3",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "padCentersMm": [
+          [
+            -0.475,
+            0
+          ],
+          [
+            0.475,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.5,
+        "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "R_VIDEO_OE",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_VIDEO_OE",
+        "name": "R_VIDEO_OE",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 10000.0
+      },
+      "sourceComponentSha256": "0b01c4e0931b783b5772ed9c6a28474f0e794997e56352d9ffe95231dbbc4ce6",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_VIDEO_OE_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_R_VIDEO_OE",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net52"
+          },
+          "sha256": "08574967365057951126db2dbff172930d75a34a72fd931c9c48d3d598b20d07",
+          "net": "GPIO_IO"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_VIDEO_OE_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_R_VIDEO_OE",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net139"
+          },
+          "sha256": "e2feb3ed5284c3afd73236d81db1e6b41808c82305b54ce3c7ab947aba4d01ae",
+          "net": "ADV_VIDEO_OE_N"
+        }
+      ],
+      "selection": {
+        "ref": "R_VIDEO_OE",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040210K0BEED",
+        "kind": "resistor",
+        "nominalSI": 10000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.4
+        ],
+        "landSourceId": "vishay-land",
+        "bodySourceId": "vishay-e3",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "padCentersMm": [
+          [
+            -0.475,
+            0
+          ],
+          [
+            0.475,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.5,
+        "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+      },
+      "status": "HELD",
+      "reason": "Requires exact HW_OE/RAW supply PG source ECO; current reset proposal not approved"
+    },
+    {
+      "ref": "R_ISO_OFF_0",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_0",
+        "name": "R_ISO_OFF_0",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "sourceComponentSha256": "6e2f94b490918f0706776fff506e754b1fc0b8f8090a77696cff2f8a58174646",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_0_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_0",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ISO_SYSBOOT0"
+          },
+          "sha256": "87ea79a6c7eb5a78e4079d51046412f06544ad88c2b051baaab6a8372307e20e",
+          "net": "ISO_SYSBOOT0"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_0_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_0",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "0bc66880b64accc241ace1e4a4bb5692a17b7037d8c6f8e84781a22dcb6a7378",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "R_ISO_OFF_0",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.4
+        ],
+        "landSourceId": "vishay-land",
+        "bodySourceId": "vishay-e3",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "padCentersMm": [
+          [
+            -0.475,
+            0
+          ],
+          [
+            0.475,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.5,
+        "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "R_ISO_OFF_1",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_1",
+        "name": "R_ISO_OFF_1",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "sourceComponentSha256": "e072a484d211a4679799dc93122d05ae5e8a5208714079fd66130a9057e1df73",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_1_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_1",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ISO_SYSBOOT1"
+          },
+          "sha256": "430a5e1a1e05469a8cf99c2f4bf8cd4c94d5171cc8cf5a1afdb79dcacf679a95",
+          "net": "ISO_SYSBOOT1"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_1_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_1",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "72acc083524b749233e24e3d596593b88f4e433dee400c86d3565ebc088087d4",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "R_ISO_OFF_1",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.4
+        ],
+        "landSourceId": "vishay-land",
+        "bodySourceId": "vishay-e3",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "padCentersMm": [
+          [
+            -0.475,
+            0
+          ],
+          [
+            0.475,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.5,
+        "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "R_ISO_OFF_2",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_2",
+        "name": "R_ISO_OFF_2",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "sourceComponentSha256": "807c8b0d024a9f3fa3c1de59bdac8da1a3ec29730f129f0adda8d6cc77f10c33",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_2_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_2",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ISO_SYSBOOT2"
+          },
+          "sha256": "49cd58ae8795f487c34add23f370eab9d8b2de021d819405fd22a995141d8fcd",
+          "net": "ISO_SYSBOOT2"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_2_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_2",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "a0a54c717e64cd4adb98b959ba382894d9ea852b387ac016ee5f97359d9ed049",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "R_ISO_OFF_2",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.4
+        ],
+        "landSourceId": "vishay-land",
+        "bodySourceId": "vishay-e3",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "padCentersMm": [
+          [
+            -0.475,
+            0
+          ],
+          [
+            0.475,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.5,
+        "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "R_ISO_OFF_3",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_3",
+        "name": "R_ISO_OFF_3",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "sourceComponentSha256": "e8024d43f66efeee60134befdb5e824931e269769dc21515b70290cf774560f3",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_3_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_3",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ISO_SYSBOOT3"
+          },
+          "sha256": "a0c44189cef79c05b59bd79f13d6f66e6381c2856c2b875c9b0b685148923aa0",
+          "net": "ISO_SYSBOOT3"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_3_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_3",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "7f01b6d3f6c19cd04bad99fa8c4ef5d4639b440fef360dc79cc82a4b82d3bd3f",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "R_ISO_OFF_3",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.4
+        ],
+        "landSourceId": "vishay-land",
+        "bodySourceId": "vishay-e3",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "padCentersMm": [
+          [
+            -0.475,
+            0
+          ],
+          [
+            0.475,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.5,
+        "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "R_ISO_OFF_4",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_4",
+        "name": "R_ISO_OFF_4",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "sourceComponentSha256": "68eeccfa9c8569f69f21c7faa2497a1982412adcc41a5592365ae008961e3229",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_4_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_4",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ISO_SYSBOOT4"
+          },
+          "sha256": "913c6cf9d0cded1116d103e48dace82bc42d5936dbfa12ffca897c8ca7191ee6",
+          "net": "ISO_SYSBOOT4"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_4_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_4",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "9510f6504f33218202c13bc778d70f32a7953484798d3dd2e65865c97bf0f03c",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "R_ISO_OFF_4",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.4
+        ],
+        "landSourceId": "vishay-land",
+        "bodySourceId": "vishay-e3",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "padCentersMm": [
+          [
+            -0.475,
+            0
+          ],
+          [
+            0.475,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.5,
+        "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "R_ISO_OFF_5",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_5",
+        "name": "R_ISO_OFF_5",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "sourceComponentSha256": "918f75c5643bd02d691da78c04e2a30e224da815ab4bfcf1ca60dc26a76590f6",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_5_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_5",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ISO_SYSBOOT5"
+          },
+          "sha256": "5126dde89a725724cfd51b3a9094e4971579363c43ab3a6aec02a99eedb701f8",
+          "net": "ISO_SYSBOOT5"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_5_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_5",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "2f3c669439b237ceb6e02c8621e7b3f89cfe09b4db8e261e24cce68df091a3a6",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "R_ISO_OFF_5",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.4
+        ],
+        "landSourceId": "vishay-land",
+        "bodySourceId": "vishay-e3",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "padCentersMm": [
+          [
+            -0.475,
+            0
+          ],
+          [
+            0.475,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.5,
+        "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "R_ISO_OFF_6",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_6",
+        "name": "R_ISO_OFF_6",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "sourceComponentSha256": "a52fd3c68e8cab3c59abac02c93d6541d96048a6327ce72bbf63bbd269194589",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_6_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_6",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ISO_SYSBOOT6"
+          },
+          "sha256": "73abc84e944f3b030ef2c067207a4f20514a90e30fd32cfda71d3e5967811464",
+          "net": "ISO_SYSBOOT6"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_6_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_6",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "12ff02235b0e6bc5bbdf34821dcf80a4da348337b4dd44199d2facd15fb8471e",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "R_ISO_OFF_6",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.4
+        ],
+        "landSourceId": "vishay-land",
+        "bodySourceId": "vishay-e3",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "padCentersMm": [
+          [
+            -0.475,
+            0
+          ],
+          [
+            0.475,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.5,
+        "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "R_ISO_OFF_7",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_7",
+        "name": "R_ISO_OFF_7",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "sourceComponentSha256": "4a89e16e313aeed2c0e152a8812de5f7a662dad4f0d0c2eee5394bfebfc89efe",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_7_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_7",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ISO_SYSBOOT7"
+          },
+          "sha256": "872c97b53336b7a88ace83fa8bc6bc8f876f86c8f1f88019468ca0bd0e97c0f1",
+          "net": "ISO_SYSBOOT7"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_7_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_7",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "bcec532d10398529d1939fcf0ad3783ab0f2bcdd817fdb7c74363fb54230dc8b",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "R_ISO_OFF_7",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.4
+        ],
+        "landSourceId": "vishay-land",
+        "bodySourceId": "vishay-e3",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "padCentersMm": [
+          [
+            -0.475,
+            0
+          ],
+          [
+            0.475,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.5,
+        "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "R_ISO_OFF_8",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_8",
+        "name": "R_ISO_OFF_8",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "sourceComponentSha256": "b8efed4783cb727a5f5cba9d917ec4cbae185df9e8242c0242fb37f1a5f8626a",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_8_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_8",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ISO_SYSBOOT8"
+          },
+          "sha256": "fd9913505d0626de3b0edee9c227971824ec1f8db84e6e3d2c27997749d09021",
+          "net": "ISO_SYSBOOT8"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_8_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_8",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "f64d51278b077d7730279b87e52b500136da356265f781806f4df5fb7025c8c9",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "R_ISO_OFF_8",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.4
+        ],
+        "landSourceId": "vishay-land",
+        "bodySourceId": "vishay-e3",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "padCentersMm": [
+          [
+            -0.475,
+            0
+          ],
+          [
+            0.475,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.5,
+        "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "R_ISO_OFF_9",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_9",
+        "name": "R_ISO_OFF_9",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "sourceComponentSha256": "27c27b7750ef0b1bd90d56dd518de27914e7ce533f4440134b6f620901ec626b",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_9_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_9",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ISO_SYSBOOT9"
+          },
+          "sha256": "c941b3fc0ef152407cc4d7627a654c430df1b7f5c97bafe47a5c2399f7fcf22c",
+          "net": "ISO_SYSBOOT9"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_9_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_9",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "ada061e0c0f56247af8c9832f721eb97b8afe57d04520599f6af6fcc1038db8a",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "R_ISO_OFF_9",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.4
+        ],
+        "landSourceId": "vishay-land",
+        "bodySourceId": "vishay-e3",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "padCentersMm": [
+          [
+            -0.475,
+            0
+          ],
+          [
+            0.475,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.5,
+        "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "R_ISO_OFF_10",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_10",
+        "name": "R_ISO_OFF_10",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "sourceComponentSha256": "9c6508ae8f6b64d80854993a677f2b8efe6168f680832177a3d47f05e4d83335",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_10_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_10",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ISO_SYSBOOT10"
+          },
+          "sha256": "96f9b2257c1aea1a1323b7603f870502e0d35e176ede21b646f516e5a9ecb265",
+          "net": "ISO_SYSBOOT10"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_10_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_10",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "d5b0c9f3245c57df15837c9f041e9d92106f346bad64a6817b3ddd4dcad012bc",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "R_ISO_OFF_10",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.4
+        ],
+        "landSourceId": "vishay-land",
+        "bodySourceId": "vishay-e3",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "padCentersMm": [
+          [
+            -0.475,
+            0
+          ],
+          [
+            0.475,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.5,
+        "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "R_ISO_OFF_11",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_11",
+        "name": "R_ISO_OFF_11",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "sourceComponentSha256": "3177a7d8c5700e7438ad2cd0ffe3739a8485871c7d767f4df3d214e29701f077",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_11_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_11",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ISO_SYSBOOT11"
+          },
+          "sha256": "6a7165214048115e850918f6d53158add64e6a47ebd369b7b3ddbd7f415ad6e9",
+          "net": "ISO_SYSBOOT11"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_11_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_11",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "7d6d241d261f3a5f3221788967590c7f8962321e9428ed24100c6c64f109db19",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "R_ISO_OFF_11",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.4
+        ],
+        "landSourceId": "vishay-land",
+        "bodySourceId": "vishay-e3",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "padCentersMm": [
+          [
+            -0.475,
+            0
+          ],
+          [
+            0.475,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.5,
+        "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "R_ISO_OFF_12",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_12",
+        "name": "R_ISO_OFF_12",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "sourceComponentSha256": "13e4878d2cdf6eef6622034f313a999c0feb35c3a071593a2b2ed3089120076f",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_12_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_12",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ISO_SYSBOOT12"
+          },
+          "sha256": "c55e412f16717dbe702f15e2d0e8c5288bd5dcf873607cdf2f04e8840db5ac4a",
+          "net": "ISO_SYSBOOT12"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_12_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_12",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "26ed0d726f43ab588d03ebef8be03d05506272ee7b8c3b761f7ae9d6dd857974",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "R_ISO_OFF_12",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.4
+        ],
+        "landSourceId": "vishay-land",
+        "bodySourceId": "vishay-e3",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "padCentersMm": [
+          [
+            -0.475,
+            0
+          ],
+          [
+            0.475,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.5,
+        "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "R_ISO_OFF_13",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_13",
+        "name": "R_ISO_OFF_13",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "sourceComponentSha256": "065bab93ee0ff028f34e758d4ba940cc053f6ef6c36c5205628f0548e662187f",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_13_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_13",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ISO_SYSBOOT13"
+          },
+          "sha256": "8be883467443562f955f5cc3464d56c3f23a4886102cdd5b49134cfa5f726d69",
+          "net": "ISO_SYSBOOT13"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_13_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_13",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "7e5418c52f19a1c6b0a0ec6498f7c2b6933c2edaa278fcca5d7f25a1111b0c70",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "R_ISO_OFF_13",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.4
+        ],
+        "landSourceId": "vishay-land",
+        "bodySourceId": "vishay-e3",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "padCentersMm": [
+          [
+            -0.475,
+            0
+          ],
+          [
+            0.475,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.5,
+        "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "R_ISO_OFF_14",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_14",
+        "name": "R_ISO_OFF_14",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "sourceComponentSha256": "954b69933f242f50fd6f3a594341b46e8f1f99ab158f0b33e176f6edf835f814",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_14_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_14",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ISO_SYSBOOT14"
+          },
+          "sha256": "08588e59187b0bacc1341df221190bf7f544263acf7c6f6bb9f2683fe41fba0f",
+          "net": "ISO_SYSBOOT14"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_14_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_14",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "6d43a13e4a7aded4a491846366953bdedbe98d6bf83728d08b5e64e148548b76",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "R_ISO_OFF_14",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.4
+        ],
+        "landSourceId": "vishay-land",
+        "bodySourceId": "vishay-e3",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "padCentersMm": [
+          [
+            -0.475,
+            0
+          ],
+          [
+            0.475,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.5,
+        "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "R_ISO_OFF_15",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_15",
+        "name": "R_ISO_OFF_15",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "sourceComponentSha256": "7028b9a20862ecd489839f7b545648ef9147b32dd5a6ddd60fa8243dffcfaa2d",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_15_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_15",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ISO_SYSBOOT15"
+          },
+          "sha256": "40b1749094baf79ca422e4c4ad83f6e7979f828cb902725e16576e1c87f52b11",
+          "net": "ISO_SYSBOOT15"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_15_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_15",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "6f705f35a1b6610cd09ee85c6f8b329c2742e99b567d63a241b83e6957e4a901",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "R_ISO_OFF_15",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.4
+        ],
+        "landSourceId": "vishay-land",
+        "bodySourceId": "vishay-e3",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "padCentersMm": [
+          [
+            -0.475,
+            0
+          ],
+          [
+            0.475,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.5,
+        "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "R_ISO_OFF_16",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_16",
+        "name": "R_ISO_OFF_16",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "sourceComponentSha256": "26f86261617dfc34050948675a517385e4fba81241ef62b981860764c790e0e4",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_16_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_16",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ISO_LCD_DE"
+          },
+          "sha256": "104b4a48dc6613364d0fbe7f01d4229b69022119ee483f31421692ccb2ee391e",
+          "net": "ISO_LCD_DE"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_16_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_16",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "62620a9f85df6c6bb27c7fb6abbf392975765645cba88e734363189f3d5cabbf",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "R_ISO_OFF_16",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.4
+        ],
+        "landSourceId": "vishay-land",
+        "bodySourceId": "vishay-e3",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "padCentersMm": [
+          [
+            -0.475,
+            0
+          ],
+          [
+            0.475,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.5,
+        "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "R_ISO_OFF_17",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_17",
+        "name": "R_ISO_OFF_17",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "sourceComponentSha256": "5e38e27c83e0c747c11baca6bdffa453897b660a3078785a0ab0994eff414530",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_17_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_17",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ISO_LCD_HSYNC"
+          },
+          "sha256": "a09d545fce9a1439057bf4eac03f82631f3ce62972ddcdd5574463a95b1761aa",
+          "net": "ISO_LCD_HSYNC"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_17_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_17",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "c8b2846360de5f5fc92952bf64cb74c6f9bedb1a59a405c525035078a7ae1e9e",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "R_ISO_OFF_17",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.4
+        ],
+        "landSourceId": "vishay-land",
+        "bodySourceId": "vishay-e3",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "padCentersMm": [
+          [
+            -0.475,
+            0
+          ],
+          [
+            0.475,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.5,
+        "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "R_ISO_OFF_18",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_18",
+        "name": "R_ISO_OFF_18",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "sourceComponentSha256": "2b4a50405248b23048950b285cdc03420130c6dc9717b67c96da2f7e66b27984",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_18_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_18",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ISO_LCD_VSYNC"
+          },
+          "sha256": "4b0d2f0836adc744393fdf002b562d9262fc1a1e187e449dc69cd1d48b5bb014",
+          "net": "ISO_LCD_VSYNC"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_18_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_18",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "07171d9a8e4ce4c01564dc97a19c01ebf51211037a2a5a2d52372d67651a8a35",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "R_ISO_OFF_18",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.4
+        ],
+        "landSourceId": "vishay-land",
+        "bodySourceId": "vishay-e3",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "padCentersMm": [
+          [
+            -0.475,
+            0
+          ],
+          [
+            0.475,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.5,
+        "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "R_ISO_OFF_19",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_R_ISO_OFF_19",
+        "name": "R_ISO_OFF_19",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_resistor",
+        "resistance": 47000.0
+      },
+      "sourceComponentSha256": "73fcc0d6624fca3e19f35638d95cd31c07634c0d1b62ab56964683dd74b9c44b",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_19_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_19",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ISO_LCD_PCLK_UPSTREAM"
+          },
+          "sha256": "22f67b557d333c70456194dcf4bc62563dcc57f85a2273e0b615cbee42744c64",
+          "net": "ISO_LCD_PCLK_UPSTREAM"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_R_ISO_OFF_19_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_R_ISO_OFF_19",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "9a032cb451aba82993fa628fc7c003ddf5d62e4a4b527d52908d9fd4581f4bf9",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "R_ISO_OFF_19",
+        "manufacturer": "Vishay",
+        "mpn": "TNPW040247K0BEED",
+        "kind": "resistor",
+        "nominalSI": 47000,
+        "unit": "ohm",
+        "packageId": "R0402_VISHAY_IPC",
+        "sourceIds": [
+          "vishay-e3",
+          "vishay-land"
+        ],
+        "toleranceFraction": 0.001,
+        "tcrPpmPerK": 25,
+        "ratingP70W": 0.13,
+        "orderingEvidence": "Primary family ordering/range table; exact supplier availability unverified",
+        "applicationQualificationPending": true
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.4
+        ],
+        "landSourceId": "vishay-land",
+        "bodySourceId": "vishay-e3",
+        "pinCount": 2,
+        "padDimensionsMm": [
+          0.55,
+          0.6
+        ],
+        "padCentersMm": [
+          [
+            -0.475,
+            0
+          ],
+          [
+            0.475,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.5,
+        "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "C_ISO_A0",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_C_ISO_A0",
+        "name": "C_ISO_A0",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_capacitor",
+        "capacitance": 1e-07
+      },
+      "sourceComponentSha256": "ee50c1cd345908fdc10554210a1c8d30c187fe562ecdd7ec2c7ca4617c4020a9",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ISO_A0_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_C_ISO_A0",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net52"
+          },
+          "sha256": "fd026b2636ee5cd6051ccc86cc08c96b10fce798abc2d85801f5c750bcef8e17",
+          "net": "GPIO_IO"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ISO_A0_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_C_ISO_A0",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "8235b3b3d98913230a45d110708827766e76f5b0c540322758b91d2d2da6b46d",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "C_ISO_A0",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.55
+        ],
+        "bodySourceId": "samsung100n",
+        "landSourceId": "samsung-land",
+        "metricSize": "1005",
+        "pinCount": 2,
+        "landRangesMm": {
+          "a": [
+            0.36,
+            0.44
+          ],
+          "b": [
+            0.49,
+            0.57
+          ],
+          "c": [
+            0.51,
+            0.59
+          ]
+        },
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "padCentersMm": [
+          [
+            -0.465,
+            0
+          ],
+          [
+            0.465,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.46,
+        "qualification": "Selected midpoint of vendor ranges; actual process and stencil review pending"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "C_ISO_B0",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_C_ISO_B0",
+        "name": "C_ISO_B0",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_capacitor",
+        "capacitance": 1e-07
+      },
+      "sourceComponentSha256": "3a6504c8c1d457e61358fa4294a2f8d8035ab1c70993c8487239e6dc63b438af",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ISO_B0_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_C_ISO_B0",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ADV_DVDD_1V8"
+          },
+          "sha256": "105b734f0da4162e3b44834a566c57c461f65981a68400ac83210e1c2edf33e6",
+          "net": "ADV_DVDD_1V8"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ISO_B0_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_C_ISO_B0",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "0ca5b08df5ed0276bc4e0be1ce4c71c2fa675e7675b486148ee6029ff34adcad",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "C_ISO_B0",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.55
+        ],
+        "bodySourceId": "samsung100n",
+        "landSourceId": "samsung-land",
+        "metricSize": "1005",
+        "pinCount": 2,
+        "landRangesMm": {
+          "a": [
+            0.36,
+            0.44
+          ],
+          "b": [
+            0.49,
+            0.57
+          ],
+          "c": [
+            0.51,
+            0.59
+          ]
+        },
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "padCentersMm": [
+          [
+            -0.465,
+            0
+          ],
+          [
+            0.465,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.46,
+        "qualification": "Selected midpoint of vendor ranges; actual process and stencil review pending"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "C_ISO_A1",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_C_ISO_A1",
+        "name": "C_ISO_A1",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_capacitor",
+        "capacitance": 1e-07
+      },
+      "sourceComponentSha256": "a35cf192405d05539a6806753fa76606071c3ca4c463fe2a226d3ea897582e02",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ISO_A1_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_C_ISO_A1",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net52"
+          },
+          "sha256": "1e5aa0987ab9eb1c509a0f5d114d4d6b666b9b22634daa167aa8b328a486a608",
+          "net": "GPIO_IO"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ISO_A1_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_C_ISO_A1",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "41b49466f516982c0c3f7c0d480df3fdfa9bc29d3c38e709ebf5ebf938910524",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "C_ISO_A1",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.55
+        ],
+        "bodySourceId": "samsung100n",
+        "landSourceId": "samsung-land",
+        "metricSize": "1005",
+        "pinCount": 2,
+        "landRangesMm": {
+          "a": [
+            0.36,
+            0.44
+          ],
+          "b": [
+            0.49,
+            0.57
+          ],
+          "c": [
+            0.51,
+            0.59
+          ]
+        },
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "padCentersMm": [
+          [
+            -0.465,
+            0
+          ],
+          [
+            0.465,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.46,
+        "qualification": "Selected midpoint of vendor ranges; actual process and stencil review pending"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "C_ISO_B1",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_C_ISO_B1",
+        "name": "C_ISO_B1",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_capacitor",
+        "capacitance": 1e-07
+      },
+      "sourceComponentSha256": "a02ee09334c4b9d2c5aadaa9c0edc0f4d4b804279524769e67753846b83c8d22",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ISO_B1_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_C_ISO_B1",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ADV_DVDD_1V8"
+          },
+          "sha256": "56c18e58004c5bdec292eb44ac31e20403169de9291951be873acbceebaae24d",
+          "net": "ADV_DVDD_1V8"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ISO_B1_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_C_ISO_B1",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "d0d2ed834aed2ca84aa44568d2b72a2f35c050d2dc457f1da5a5e7095d40b430",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "C_ISO_B1",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.55
+        ],
+        "bodySourceId": "samsung100n",
+        "landSourceId": "samsung-land",
+        "metricSize": "1005",
+        "pinCount": 2,
+        "landRangesMm": {
+          "a": [
+            0.36,
+            0.44
+          ],
+          "b": [
+            0.49,
+            0.57
+          ],
+          "c": [
+            0.51,
+            0.59
+          ]
+        },
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "padCentersMm": [
+          [
+            -0.465,
+            0
+          ],
+          [
+            0.465,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.46,
+        "qualification": "Selected midpoint of vendor ranges; actual process and stencil review pending"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "C_ISO_A2",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_C_ISO_A2",
+        "name": "C_ISO_A2",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_capacitor",
+        "capacitance": 1e-07
+      },
+      "sourceComponentSha256": "51fc1dc4dc5ec8e30218a99ba3dd1a2a5ebd8a1d33336fd68b4659da6a933d8d",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ISO_A2_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_C_ISO_A2",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net52"
+          },
+          "sha256": "2f44d7239946cc23a7a05a129da9b7d56a37dfeecb55e0a13e4b873ffa696694",
+          "net": "GPIO_IO"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ISO_A2_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_C_ISO_A2",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "0db6529eda86832f5f1ca90b508a6497953ce5f1f7bdaf06b1b7ebea701e5920",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "C_ISO_A2",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.55
+        ],
+        "bodySourceId": "samsung100n",
+        "landSourceId": "samsung-land",
+        "metricSize": "1005",
+        "pinCount": 2,
+        "landRangesMm": {
+          "a": [
+            0.36,
+            0.44
+          ],
+          "b": [
+            0.49,
+            0.57
+          ],
+          "c": [
+            0.51,
+            0.59
+          ]
+        },
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "padCentersMm": [
+          [
+            -0.465,
+            0
+          ],
+          [
+            0.465,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.46,
+        "qualification": "Selected midpoint of vendor ranges; actual process and stencil review pending"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "C_ISO_B2",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_C_ISO_B2",
+        "name": "C_ISO_B2",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_capacitor",
+        "capacitance": 1e-07
+      },
+      "sourceComponentSha256": "b84759ebd317c20ae07b461b56a30027481bcaf354a7bab4ab1156fb2fe0a9de",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ISO_B2_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_C_ISO_B2",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ADV_DVDD_1V8"
+          },
+          "sha256": "ccb81784c977adcb7f22eabc827f2b66acd83727b73a7baadd7968184d951ac0",
+          "net": "ADV_DVDD_1V8"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ISO_B2_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_C_ISO_B2",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "627893814681915332813240fa0ee1664d54329f4654a1a5525f44dacde55d38",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "C_ISO_B2",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.55
+        ],
+        "bodySourceId": "samsung100n",
+        "landSourceId": "samsung-land",
+        "metricSize": "1005",
+        "pinCount": 2,
+        "landRangesMm": {
+          "a": [
+            0.36,
+            0.44
+          ],
+          "b": [
+            0.49,
+            0.57
+          ],
+          "c": [
+            0.51,
+            0.59
+          ]
+        },
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "padCentersMm": [
+          [
+            -0.465,
+            0
+          ],
+          [
+            0.465,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.46,
+        "qualification": "Selected midpoint of vendor ranges; actual process and stencil review pending"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "C_ISO_A3",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_C_ISO_A3",
+        "name": "C_ISO_A3",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_capacitor",
+        "capacitance": 1e-07
+      },
+      "sourceComponentSha256": "41dbd7b86e7353edd096ed9f04ca46c9e5b5b695f0a308082a36f81a24ba7d3c",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ISO_A3_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_C_ISO_A3",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net52"
+          },
+          "sha256": "ec527c039005159ec76add62762e06bff62514d105e8b4096d6f1bca1236db32",
+          "net": "GPIO_IO"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ISO_A3_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_C_ISO_A3",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "6e9fae0dee37558e979cc5e691488d27659dc12f310f24dcba5e00498469fdc3",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "C_ISO_A3",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.55
+        ],
+        "bodySourceId": "samsung100n",
+        "landSourceId": "samsung-land",
+        "metricSize": "1005",
+        "pinCount": 2,
+        "landRangesMm": {
+          "a": [
+            0.36,
+            0.44
+          ],
+          "b": [
+            0.49,
+            0.57
+          ],
+          "c": [
+            0.51,
+            0.59
+          ]
+        },
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "padCentersMm": [
+          [
+            -0.465,
+            0
+          ],
+          [
+            0.465,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.46,
+        "qualification": "Selected midpoint of vendor ranges; actual process and stencil review pending"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "C_ISO_B3",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_C_ISO_B3",
+        "name": "C_ISO_B3",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_capacitor",
+        "capacitance": 1e-07
+      },
+      "sourceComponentSha256": "97ba0a7fb1263bf7efbc8b1f7c80424cae00b937972773332ef8ba703f3c8be1",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ISO_B3_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_C_ISO_B3",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ADV_DVDD_1V8"
+          },
+          "sha256": "db1c912fd4833a3a018eafaf1d4b0241daab30c89ad0d7083d2f699ddb990940",
+          "net": "ADV_DVDD_1V8"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ISO_B3_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_C_ISO_B3",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "2b0ff4f2066e301b5ed9dca7d5440ca32bb9a1b7ea65b0cbf65b251c8ec4bf8c",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "C_ISO_B3",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.55
+        ],
+        "bodySourceId": "samsung100n",
+        "landSourceId": "samsung-land",
+        "metricSize": "1005",
+        "pinCount": 2,
+        "landRangesMm": {
+          "a": [
+            0.36,
+            0.44
+          ],
+          "b": [
+            0.49,
+            0.57
+          ],
+          "c": [
+            0.51,
+            0.59
+          ]
+        },
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "padCentersMm": [
+          [
+            -0.465,
+            0
+          ],
+          [
+            0.465,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.46,
+        "qualification": "Selected midpoint of vendor ranges; actual process and stencil review pending"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "C_ISO_A4",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_C_ISO_A4",
+        "name": "C_ISO_A4",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_capacitor",
+        "capacitance": 1e-07
+      },
+      "sourceComponentSha256": "75a781f9fc468d1ffc08a6ad5a1dbeb245565e2ee227ed3fe8c5022fb6152e13",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ISO_A4_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_C_ISO_A4",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net52"
+          },
+          "sha256": "bfa85ab04412148f20884527aa18fe00661be45722261710ccd16f1c061a1dee",
+          "net": "GPIO_IO"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ISO_A4_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_C_ISO_A4",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "636d38f88e9440870dbfeee02172ba9a9fc0860db07f68d1007da3cc24bbe496",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "C_ISO_A4",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.55
+        ],
+        "bodySourceId": "samsung100n",
+        "landSourceId": "samsung-land",
+        "metricSize": "1005",
+        "pinCount": 2,
+        "landRangesMm": {
+          "a": [
+            0.36,
+            0.44
+          ],
+          "b": [
+            0.49,
+            0.57
+          ],
+          "c": [
+            0.51,
+            0.59
+          ]
+        },
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "padCentersMm": [
+          [
+            -0.465,
+            0
+          ],
+          [
+            0.465,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.46,
+        "qualification": "Selected midpoint of vendor ranges; actual process and stencil review pending"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    },
+    {
+      "ref": "C_ISO_B4",
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_adv_C_ISO_B4",
+        "name": "C_ISO_B4",
+        "source_group_id": "source_group_0",
+        "ftype": "simple_capacitor",
+        "capacitance": 1e-07
+      },
+      "sourceComponentSha256": "dbc8d57cdc92a5f6518f8065ee1f44e855d608b002d5ad6e9a5783d6c2fb9162",
+      "sourcePorts": [
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ISO_B4_1",
+            "name": "1",
+            "pin_number": 1,
+            "port_hints": [
+              "1",
+              "pin1"
+            ],
+            "source_component_id": "source_component_adv_C_ISO_B4",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "adv_alternative_ADV_DVDD_1V8"
+          },
+          "sha256": "aa126135aba4ee9d4c5ef57abbdfcc259ac801e8c877b6641d901643bcae91c1",
+          "net": "ADV_DVDD_1V8"
+        },
+        {
+          "record": {
+            "type": "source_port",
+            "source_port_id": "source_port_adv_C_ISO_B4_2",
+            "name": "2",
+            "pin_number": 2,
+            "port_hints": [
+              "2",
+              "pin2"
+            ],
+            "source_component_id": "source_component_adv_C_ISO_B4",
+            "subcircuit_id": "subcircuit_source_group_1",
+            "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+          },
+          "sha256": "14499e220a52ebc9a4efde5a2e9d3a65831962c7ab39f0b84dc8ce96a83b30a1",
+          "net": "GND"
+        }
+      ],
+      "selection": {
+        "ref": "C_ISO_B4",
+        "manufacturer": "Samsung Electro-Mechanics",
+        "mpn": "CL05B104KO5NNNC",
+        "kind": "capacitor",
+        "nominalSI": 1e-07,
+        "unit": "F",
+        "packageId": "C0402_SAMSUNG1005",
+        "sourceIds": [
+          "samsung100n",
+          "samsung-land"
+        ],
+        "ratedVoltageV": 16,
+        "dielectric": "X7R",
+        "toleranceFraction": 0.1,
+        "componentOperatingRangeC": [
+          -55,
+          125
+        ],
+        "guaranteedHotBiasedCeffF": null,
+        "effectiveCapacitanceQualified": false
+      },
+      "primaryPackageContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55,
+          0.55
+        ],
+        "bodySourceId": "samsung100n",
+        "landSourceId": "samsung-land",
+        "metricSize": "1005",
+        "pinCount": 2,
+        "landRangesMm": {
+          "a": [
+            0.36,
+            0.44
+          ],
+          "b": [
+            0.49,
+            0.57
+          ],
+          "c": [
+            0.51,
+            0.59
+          ]
+        },
+        "padDimensionsMm": [
+          0.53,
+          0.55
+        ],
+        "padCentersMm": [
+          [
+            -0.465,
+            0
+          ],
+          [
+            0.465,
+            0
+          ]
+        ],
+        "gapMm": 0.4,
+        "overallSpanMm": 1.46,
+        "qualification": "Selected midpoint of vendor ranges; actual process and stencil review pending"
+      },
+      "status": "ELIGIBLE_FOR_GUARDED_PLACEMENT",
+      "reason": "Exact primary land/body proposal bound; still needs native footprint adoption, actual clearance/CAM/routes and application qualification"
+    }
+  ],
+  "noPartsDeleted": true,
+  "physicalAdoption": false,
+  "manufacturingHold": true
+}

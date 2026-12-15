@@ -1,0 +1,83 @@
+{
+  "inputSha256": "735dc23add0bf52b55c9e81cf7fb794d177b03c284add6e419ac8fa88eb471ec",
+  "candidateSha256": "24cbed2a31b260d9272aa0dbdf051c5476931a5470201b90d1e57ec52db0a9ab",
+  "component": "C_CM4_1V8_IN",
+  "movedComponent": null,
+  "newCenterMm": [
+    -19.3,
+    19.35
+  ],
+  "side": "top",
+  "retainedMpn": "CL05A475MP5NRNC",
+  "changedPhysicalRecords": [],
+  "routes": [
+    {
+      "pin": "1",
+      "net": "VIN_5V",
+      "lengthMm": 0.5505775997630509,
+      "vertices": 3,
+      "expandedNodes": 83,
+      "foreignGuardPassed": true
+    },
+    {
+      "pin": "2",
+      "net": "GND",
+      "lengthMm": 0.5505775997630378,
+      "vertices": 3,
+      "expandedNodes": 83,
+      "foreignGuardPassed": true
+    }
+  ],
+  "unrouted": [],
+  "carvedGroundPours": [],
+  "approvedDdrLedgerPassed": true,
+  "addedDrills": 0,
+  "singleSurfaceLayerOnly": true,
+  "requestedPins": null,
+  "goalReferenceNativeSha256": "0a5db20fdaf9821f4acc230e22bb55caf72caba06767f4dcafec19f9b2293a1d",
+  "goalMode": "old-port",
+  "restoredSavedNativeNetNames": [],
+  "intentionallyUnroutedNcPins": [],
+  "explicitGoalAnchors": {
+    "1": {
+      "x": -19.720115999999997,
+      "y": 18.799999999999997,
+      "net": "VIN_5V",
+      "sourcePortId": "source_port_762",
+      "sourcePcbPortSha256": "e31ab84cf5c314119129f38140271e3ef8300379f230f3d50e3ab8449b5d959c"
+    },
+    "2": {
+      "x": -18.879883999999997,
+      "y": 18.799999999999997,
+      "net": "GND",
+      "sourcePortId": "source_port_763",
+      "sourcePcbPortSha256": "5acdfe8bda2fbb4552fb3cf28617c588919bec24755287cea2f3d30787090799"
+    }
+  },
+  "goalExcludedReferences": [],
+  "goalExcludedMetalIds": [
+    "pcb_smtpad_1112",
+    "pcb_smtpad_1113",
+    "pcb_smtpad_737",
+    "pcb_smtpad_738",
+    "pcb_smtpad_739",
+    "pcb_smtpad_740",
+    "pcb_smtpad_741",
+    "pcb_smtpad_742",
+    "pcb_smtpad_743",
+    "pcb_smtpad_770",
+    "pcb_smtpad_771",
+    "pcb_smtpad_772",
+    "pcb_smtpad_773",
+    "pcb_smtpad_778",
+    "pcb_smtpad_779"
+  ],
+  "retiredPriorRoutes": [],
+  "existingPlacement": true,
+  "refillAllSurfacePours": true,
+  "gridMm": 0.1,
+  "maxExpandedNodesPerPin": 250000,
+  "elapsedSeconds": 44.99399977099529,
+  "promoted": false,
+  "manufacturingHold": true
+}

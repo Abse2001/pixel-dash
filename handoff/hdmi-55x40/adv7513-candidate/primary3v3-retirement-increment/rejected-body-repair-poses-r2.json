@@ -1,0 +1,209 @@
+{
+  "nativeSha256": "0a5db20fdaf9821f4acc230e22bb55caf72caba06767f4dcafec19f9b2293a1d",
+  "bodyCheckerSha256": "c5ccba604d81f0132a8ef9f626e3e19d38c6c3298cdd1aa1672b474faf0380fb",
+  "bodyCatalogSha256": "01520fc4171ffde52e10db26cbd1cfd5931251f8e9078f43ed65ec7d7c5889c4",
+  "bodyFactRevision": "release-gate-v2-r2",
+  "selected": [
+    {
+      "ref": "U_RUNPG",
+      "centerMm": [
+        -15.9,
+        -16.45
+      ],
+      "rotationDeg": 180,
+      "side": "top",
+      "bodyContract": {
+        "bodyMaxMm": [
+          2.25,
+          3.55
+        ],
+        "bodyView": "Molded body plus documented permitted plan flash; lead span is separate",
+        "sourceComponentSha256": "84669ea614df6e7db01a6eb96906d690be932f3df2e3ef29270ee7c938e393d7",
+        "binding": "exact reviewed MPN"
+      },
+      "retainedFootprintUnchanged": true
+    },
+    {
+      "ref": "C_RUNPG",
+      "centerMm": [
+        -18.35,
+        -18.85
+      ],
+      "rotationDeg": 0,
+      "side": "top",
+      "bodyContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55
+        ],
+        "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+        "sourceComponentSha256": "c052337f1e2782f846b13d1752b830cedbc66146c8bf493be3b8c9e88e957cf7",
+        "binding": "exact reviewed MPN"
+      },
+      "retainedFootprintUnchanged": true
+    },
+    {
+      "ref": "R_PU_RUN_PG",
+      "centerMm": [
+        -18.9,
+        -16.1
+      ],
+      "rotationDeg": 90,
+      "side": "top",
+      "bodyContract": {
+        "bodyMaxMm": [
+          1.1,
+          0.55
+        ],
+        "bodyView": "Manufacturer-authored archived resistor length/width maxima, bound to actual terminal axis",
+        "sourceComponentSha256": "ce41ce53e9330d11e516ff72d7405c495298791cddb8d30bc7d4259cc905aa8b",
+        "binding": "exact reviewed MPN"
+      },
+      "retainedFootprintUnchanged": true
+    },
+    {
+      "ref": "C_CM4_1V8_IN",
+      "centerMm": [
+        -19.3,
+        19.35
+      ],
+      "rotationDeg": 0,
+      "side": "top",
+      "bodyContract": {
+        "bodyMaxMm": [
+          1.15,
+          0.65
+        ],
+        "bodyView": "Exact manufacturer reference-sheet maximum length/width, bound to actual terminal axis",
+        "sourceComponentSha256": "af554f0dd4ca76e4eb48a43b70b8b7d3582ad81135d912251dc9126fde743f39",
+        "binding": "exact reviewed MPN"
+      },
+      "retainedFootprintUnchanged": true
+    },
+    {
+      "ref": "C_CM4_1V8_OUT",
+      "centerMm": [
+        -17.1,
+        17.6
+      ],
+      "rotationDeg": 0,
+      "side": "bottom",
+      "bodyContract": {
+        "bodyMaxMm": [
+          1.7,
+          0.9
+        ],
+        "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+        "sourceComponentSha256": "694461522111f273f967712221726d5fa8168d6a286b3ab2cadbde1332b41b29",
+        "binding": "exact reviewed MPN"
+      },
+      "retainedFootprintUnchanged": true
+    },
+    {
+      "ref": "C_CPU_COLD",
+      "centerMm": [
+        0.0,
+        -14.65
+      ],
+      "rotationDeg": 180,
+      "side": "bottom",
+      "bodyContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55
+        ],
+        "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+        "sourceComponentSha256": "04da5ee406011eebd3f1a32f85338dd57c347800ac08e5b52acde5413281a0ec",
+        "binding": "exact reviewed MPN"
+      },
+      "retainedFootprintUnchanged": true
+    }
+  ],
+  "allRequestedPlaced": true,
+  "movingRefs": [
+    "C_CM4_1V8_IN",
+    "C_CM4_1V8_OUT",
+    "C_CPU_COLD",
+    "C_RUNPG",
+    "R_PU_RUN_PG",
+    "U_RUNPG"
+  ],
+  "placementStatistics": {
+    "U_RUNPG": {
+      "rejected": {
+        "all-drill": 4980,
+        "retained-nonpour": 93,
+        "pad-edge-or-DDR": 108
+      },
+      "placed": true,
+      "candidates": 470
+    },
+    "C_RUNPG": {
+      "rejected": {
+        "all-drill": 1865,
+        "retained-nonpour": 135,
+        "new-pad": 72,
+        "body": 28
+      },
+      "placed": true,
+      "candidates": 4
+    },
+    "R_PU_RUN_PG": {
+      "rejected": {
+        "all-drill": 2
+      },
+      "placed": true,
+      "candidates": 1
+    },
+    "C_CM4_1V8_IN": {
+      "rejected": {
+        "all-drill": 294,
+        "body": 336,
+        "edge-or-body-projected-DDR": 126,
+        "retained-nonpour": 1
+      },
+      "placed": true,
+      "candidates": 63
+    },
+    "C_CM4_1V8_OUT": {
+      "rejected": {},
+      "placed": true,
+      "candidates": 1
+    },
+    "C_CPU_COLD": {
+      "rejected": {},
+      "placed": true,
+      "candidates": 1
+    }
+  },
+  "unknownBodiesRemainUnqualified": [
+    "C_AUX_DVDT",
+    "C_CM4_EN1V8",
+    "C_LS_CT",
+    "C_PRECISE_FF",
+    "J_AUX_WIRE",
+    "L_CM4_3V3_PRECISE",
+    "Q_CARRIER_DISCHARGE",
+    "R_ADV_FB_DN",
+    "R_ADV_FB_UP",
+    "R_AUX_ILM",
+    "R_AUX_OV_DN",
+    "R_AUX_OV_UP",
+    "R_AUX_UV_DN",
+    "R_AUX_UV_UP",
+    "R_CARRIER_ILIM",
+    "R_CM4_1V8_FB1",
+    "R_CM4_1V8_FB2",
+    "R_GPIO_3V3",
+    "R_PRECISE_FB_DN",
+    "R_PRECISE_FB_UP",
+    "U_ADV_1V8",
+    "U_CM4_3V3_PRECISE",
+    "U_DDR",
+    "U_PMIC"
+  ],
+  "unknownExclusionOnly": "Native occupied envelope plus1mm is a search exclusion, never primary body qualification; ADV/AVC use separately reviewed actual maxima",
+  "foreignPoursNotYetCleared": true,
+  "connectivityNotYetRepaired": true,
+  "manufacturingHold": true
+}

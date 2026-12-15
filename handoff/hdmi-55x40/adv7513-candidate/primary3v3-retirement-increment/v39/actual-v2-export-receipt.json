@@ -1,0 +1,34 @@
+{
+  "nativeSha256": "bcc376e4180e55362d1dace482b4d9f5051aeead7dfbe7ad86e84a906a3ffd94",
+  "entrypointGateFamily": "source-completeness-and-all-component-body-v2-r3-radius-aware",
+  "entrypointAndContractHashes": {
+    "native_pad_geometry.py": "ab0420bd220a04041d5684c25c743d108a51a6606f5f919f66fe449e71c5257c",
+    "export.ts": "cea4f24b7766c7f73659e2d954c23e71e343f483a26bb53110e81722cb284e11",
+    "export-native.ts": "1e71a7b99f563531147b14c765c4dd012abb5f1f17ec69a9c27cbf1a4c7c72ac",
+    "audit-native-dfm.py": "7fb0d568639dacf2f7be9f384036ef384d619674810b50d7b4f6397fdca0a970",
+    "check-native-source-completeness.py": "fee729cf8ccddcb0654297eb57875368a341aaf292c645cc627156ac7a1b8ed5",
+    "audit-native-all-bodies.py": "c5ccba604d81f0132a8ef9f626e3e19d38c6c3298cdd1aa1672b474faf0380fb",
+    "native-body-catalog.json": "24ef27ed4afacd580464f7a8e7dc16d62ea08fdc31bef3f78fc79703b0f8b39e",
+    "native_gate_common.py": "48fbfe6cb6c5adaa36b1ad54c761baf9ea04f4f9e384ae977d14f6045fc18742",
+    "native-review-registry.json": "ae69e0074aa73867a5e88a86bcf6117eb89c2c6eb1bebdcc0806987c6f844755"
+  },
+  "exitCode": 1,
+  "elapsedSeconds": 1.7334393790006288,
+  "observedGateReports": [
+    {
+      "file": "native-source-completeness.json",
+      "gateVersion": 2,
+      "passed": false,
+      "checkerSha256": "fee729cf8ccddcb0654297eb57875368a341aaf292c645cc627156ac7a1b8ed5",
+      "bodyCatalogSha256": null,
+      "failureCount": 168,
+      "unknownBodyCount": 0,
+      "axisFailureCount": 0,
+      "unplacedCount": 56
+    }
+  ],
+  "firstFailedGate": "native-source-completeness.json",
+  "artworkArchivesGenerated": 0,
+  "fullNativeElectricalPassed": false,
+  "manufacturingHold": true
+}

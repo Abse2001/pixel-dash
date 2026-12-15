@@ -1,0 +1,708 @@
+{
+  "inputSha256": "0a5db20fdaf9821f4acc230e22bb55caf72caba06767f4dcafec19f9b2293a1d",
+  "candidateSha256": "735dc23add0bf52b55c9e81cf7fb794d177b03c284add6e419ac8fa88eb471ec",
+  "posesSha256": "91b3cc9392d9096cbc0f69c2a976083ee9684d5fc62ea3aa93ca2558b5467b74",
+  "poses": [
+    {
+      "ref": "U_RUNPG",
+      "centerMm": [
+        -15.9,
+        -16.45
+      ],
+      "rotationDeg": 180,
+      "side": "top",
+      "bodyContract": {
+        "bodyMaxMm": [
+          2.25,
+          3.55
+        ],
+        "bodyView": "Molded body plus documented permitted plan flash; lead span is separate",
+        "sourceComponentSha256": "84669ea614df6e7db01a6eb96906d690be932f3df2e3ef29270ee7c938e393d7",
+        "binding": "exact reviewed MPN"
+      },
+      "retainedFootprintUnchanged": true
+    },
+    {
+      "ref": "C_RUNPG",
+      "centerMm": [
+        -18.35,
+        -18.85
+      ],
+      "rotationDeg": 0,
+      "side": "top",
+      "bodyContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55
+        ],
+        "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+        "sourceComponentSha256": "c052337f1e2782f846b13d1752b830cedbc66146c8bf493be3b8c9e88e957cf7",
+        "binding": "exact reviewed MPN"
+      },
+      "retainedFootprintUnchanged": true
+    },
+    {
+      "ref": "R_PU_RUN_PG",
+      "centerMm": [
+        -18.9,
+        -16.1
+      ],
+      "rotationDeg": 90,
+      "side": "top",
+      "bodyContract": {
+        "bodyMaxMm": [
+          1.1,
+          0.55
+        ],
+        "bodyView": "Manufacturer-authored archived resistor length/width maxima, bound to actual terminal axis",
+        "sourceComponentSha256": "ce41ce53e9330d11e516ff72d7405c495298791cddb8d30bc7d4259cc905aa8b",
+        "binding": "exact reviewed MPN"
+      },
+      "retainedFootprintUnchanged": true
+    },
+    {
+      "ref": "C_CM4_1V8_IN",
+      "centerMm": [
+        -19.3,
+        19.35
+      ],
+      "rotationDeg": 0,
+      "side": "top",
+      "bodyContract": {
+        "bodyMaxMm": [
+          1.15,
+          0.65
+        ],
+        "bodyView": "Exact manufacturer reference-sheet maximum length/width, bound to actual terminal axis",
+        "sourceComponentSha256": "af554f0dd4ca76e4eb48a43b70b8b7d3582ad81135d912251dc9126fde743f39",
+        "binding": "exact reviewed MPN"
+      },
+      "retainedFootprintUnchanged": true
+    },
+    {
+      "ref": "C_CM4_1V8_OUT",
+      "centerMm": [
+        -17.1,
+        17.6
+      ],
+      "rotationDeg": 0,
+      "side": "bottom",
+      "bodyContract": {
+        "bodyMaxMm": [
+          1.7,
+          0.9
+        ],
+        "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+        "sourceComponentSha256": "694461522111f273f967712221726d5fa8168d6a286b3ab2cadbde1332b41b29",
+        "binding": "exact reviewed MPN"
+      },
+      "retainedFootprintUnchanged": true
+    },
+    {
+      "ref": "C_CPU_COLD",
+      "centerMm": [
+        0.0,
+        -14.65
+      ],
+      "rotationDeg": 180,
+      "side": "bottom",
+      "bodyContract": {
+        "bodyMaxMm": [
+          1.05,
+          0.55
+        ],
+        "bodyView": "Manufacturer maximum body including documented external flash where applicable; no land/lead-envelope fallback",
+        "sourceComponentSha256": "04da5ee406011eebd3f1a32f85338dd57c347800ac08e5b52acde5413281a0ec",
+        "binding": "exact reviewed MPN"
+      },
+      "retainedFootprintUnchanged": true
+    }
+  ],
+  "changedPhysicalRecords": [
+    {
+      "type": "pcb_component",
+      "id": "pcb_component_45",
+      "ref": "C_CM4_1V8_OUT"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_772",
+      "ref": "C_CM4_1V8_OUT"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_772",
+      "ref": "C_CM4_1V8_OUT"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_773",
+      "ref": "C_CM4_1V8_OUT"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_773",
+      "ref": "C_CM4_1V8_OUT"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_206",
+      "ref": "C_CM4_1V8_OUT"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_207",
+      "ref": "C_CM4_1V8_OUT"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_208",
+      "ref": "C_CM4_1V8_OUT"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_209",
+      "ref": "C_CM4_1V8_OUT"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_210",
+      "ref": "C_CM4_1V8_OUT"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_211",
+      "ref": "C_CM4_1V8_OUT"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_212",
+      "ref": "C_CM4_1V8_OUT"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_213",
+      "ref": "C_CM4_1V8_OUT"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_214",
+      "ref": "C_CM4_1V8_OUT"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_215",
+      "ref": "C_CM4_1V8_OUT"
+    },
+    {
+      "type": "pcb_courtyard_outline",
+      "id": "pcb_courtyard_outline_25",
+      "ref": "C_CM4_1V8_OUT"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_764",
+      "ref": "C_CM4_1V8_OUT"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_765",
+      "ref": "C_CM4_1V8_OUT"
+    },
+    {
+      "type": "cad_component",
+      "id": "cad_component_45",
+      "ref": "C_CM4_1V8_OUT"
+    },
+    {
+      "type": "pcb_component",
+      "id": "pcb_component_199",
+      "ref": "C_CPU_COLD"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_1112",
+      "ref": "C_CPU_COLD"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_1112",
+      "ref": "C_CPU_COLD"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_1113",
+      "ref": "C_CPU_COLD"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_1113",
+      "ref": "C_CPU_COLD"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1204",
+      "ref": "C_CPU_COLD"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1205",
+      "ref": "C_CPU_COLD"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1206",
+      "ref": "C_CPU_COLD"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1207",
+      "ref": "C_CPU_COLD"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1208",
+      "ref": "C_CPU_COLD"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1209",
+      "ref": "C_CPU_COLD"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1210",
+      "ref": "C_CPU_COLD"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1211",
+      "ref": "C_CPU_COLD"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1212",
+      "ref": "C_CPU_COLD"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_1213",
+      "ref": "C_CPU_COLD"
+    },
+    {
+      "type": "pcb_courtyard_outline",
+      "id": "pcb_courtyard_outline_128",
+      "ref": "C_CPU_COLD"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_1104",
+      "ref": "C_CPU_COLD"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_1105",
+      "ref": "C_CPU_COLD"
+    },
+    {
+      "type": "cad_component",
+      "id": "cad_component_199",
+      "ref": "C_CPU_COLD"
+    },
+    {
+      "type": "pcb_component",
+      "id": "pcb_component_33",
+      "ref": "C_RUNPG"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_742",
+      "ref": "C_RUNPG"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_742",
+      "ref": "C_RUNPG"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_743",
+      "ref": "C_RUNPG"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_743",
+      "ref": "C_RUNPG"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_186",
+      "ref": "C_RUNPG"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_187",
+      "ref": "C_RUNPG"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_188",
+      "ref": "C_RUNPG"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_189",
+      "ref": "C_RUNPG"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_190",
+      "ref": "C_RUNPG"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_191",
+      "ref": "C_RUNPG"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_192",
+      "ref": "C_RUNPG"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_193",
+      "ref": "C_RUNPG"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_194",
+      "ref": "C_RUNPG"
+    },
+    {
+      "type": "pcb_silkscreen_path",
+      "id": "pcb_silkscreen_path_195",
+      "ref": "C_RUNPG"
+    },
+    {
+      "type": "pcb_courtyard_outline",
+      "id": "pcb_courtyard_outline_23",
+      "ref": "C_RUNPG"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_734",
+      "ref": "C_RUNPG"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_735",
+      "ref": "C_RUNPG"
+    },
+    {
+      "type": "cad_component",
+      "id": "cad_component_33",
+      "ref": "C_RUNPG"
+    },
+    {
+      "type": "pcb_component",
+      "id": "pcb_component_32",
+      "ref": "U_RUNPG"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_737",
+      "ref": "U_RUNPG"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_737",
+      "ref": "U_RUNPG"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_738",
+      "ref": "U_RUNPG"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_738",
+      "ref": "U_RUNPG"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_739",
+      "ref": "U_RUNPG"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_739",
+      "ref": "U_RUNPG"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_740",
+      "ref": "U_RUNPG"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_740",
+      "ref": "U_RUNPG"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_741",
+      "ref": "U_RUNPG"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_741",
+      "ref": "U_RUNPG"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_729",
+      "ref": "U_RUNPG"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_730",
+      "ref": "U_RUNPG"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_731",
+      "ref": "U_RUNPG"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_732",
+      "ref": "U_RUNPG"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_733",
+      "ref": "U_RUNPG"
+    },
+    {
+      "type": "cad_component",
+      "id": "cad_component_32",
+      "ref": "U_RUNPG"
+    },
+    {
+      "type": "pcb_component",
+      "id": "pcb_component_48",
+      "ref": "R_PU_RUN_PG"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_778",
+      "ref": "R_PU_RUN_PG"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_778",
+      "ref": "R_PU_RUN_PG"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_779",
+      "ref": "R_PU_RUN_PG"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_779",
+      "ref": "R_PU_RUN_PG"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_770",
+      "ref": "R_PU_RUN_PG"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_771",
+      "ref": "R_PU_RUN_PG"
+    },
+    {
+      "type": "cad_component",
+      "id": "cad_component_48",
+      "ref": "R_PU_RUN_PG"
+    },
+    {
+      "type": "pcb_component",
+      "id": "pcb_component_44",
+      "ref": "C_CM4_1V8_IN"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_770",
+      "ref": "C_CM4_1V8_IN"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_770",
+      "ref": "C_CM4_1V8_IN"
+    },
+    {
+      "type": "pcb_smtpad",
+      "id": "pcb_smtpad_771",
+      "ref": "C_CM4_1V8_IN"
+    },
+    {
+      "type": "pcb_solder_paste",
+      "id": "pcb_solder_paste_771",
+      "ref": "C_CM4_1V8_IN"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_762",
+      "ref": "C_CM4_1V8_IN"
+    },
+    {
+      "type": "pcb_port",
+      "id": "pcb_port_763",
+      "ref": "C_CM4_1V8_IN"
+    },
+    {
+      "type": "cad_component",
+      "id": "cad_component_44",
+      "ref": "C_CM4_1V8_IN"
+    }
+  ],
+  "detachedOldTraceTerminalMetadata": [
+    {
+      "id": "source_net_5_3",
+      "net": "VDDS_RTC",
+      "detached": [
+        {
+          "field": "start_pcb_port_id",
+          "port": "pcb_port_734"
+        },
+        {
+          "field": "end_pcb_port_id",
+          "port": "pcb_port_733"
+        },
+        {
+          "field": "connectsTo",
+          "port": "pcb_port_734"
+        },
+        {
+          "field": "connectsTo",
+          "port": "pcb_port_733"
+        }
+      ],
+      "oldRecordSha256": "08b7d12ff633ad8c0f2d72ac28120a16aec9ca0e445a08365143841b3572c070",
+      "conductorCoordinatesWidthsLayersUnchanged": true
+    },
+    {
+      "id": "source_net_44_7",
+      "net": "VIN_5V",
+      "detached": [
+        {
+          "field": "start_pcb_port_id",
+          "port": "pcb_port_762"
+        },
+        {
+          "field": "connectsTo",
+          "port": "pcb_port_762"
+        }
+      ],
+      "oldRecordSha256": "67bc9dac7748b09ce934ad13928798c222985713d75aa35ce92dad51ba098ed0",
+      "conductorCoordinatesWidthsLayersUnchanged": true
+    },
+    {
+      "id": "source_net_60_0",
+      "net": "CM4_1V8",
+      "detached": [
+        {
+          "field": "start_pcb_port_id",
+          "port": "pcb_port_764"
+        },
+        {
+          "field": "connectsTo",
+          "port": "pcb_port_764"
+        }
+      ],
+      "oldRecordSha256": "88cc463294d67996110aaaa58dba6f22551fcc9ab802184601feaaf7e5121ba8",
+      "conductorCoordinatesWidthsLayersUnchanged": true
+    },
+    {
+      "id": "source_net_55_0",
+      "net": "RUN_PG",
+      "detached": [
+        {
+          "field": "start_pcb_port_id",
+          "port": "pcb_port_770"
+        },
+        {
+          "field": "end_pcb_port_id",
+          "port": "pcb_port_732"
+        },
+        {
+          "field": "connectsTo",
+          "port": "pcb_port_770"
+        },
+        {
+          "field": "connectsTo",
+          "port": "pcb_port_732"
+        }
+      ],
+      "oldRecordSha256": "b59b8e69cb84c065643d1664d25fb5f03421d432b2225aa0880cd3a1878c841b",
+      "conductorCoordinatesWidthsLayersUnchanged": true
+    },
+    {
+      "id": "source_net_0_20",
+      "net": "GND",
+      "detached": [
+        {
+          "field": "end_pcb_port_id",
+          "port": "pcb_port_1105"
+        },
+        {
+          "field": "connectsTo",
+          "port": "pcb_port_1105"
+        }
+      ],
+      "oldRecordSha256": "5546faa57c2cf2a76e48b9cf6e688c07b5cf52fc7aa5016c2b6253e5c152438b",
+      "conductorCoordinatesWidthsLayersUnchanged": true
+    },
+    {
+      "id": "source_net_2_3",
+      "net": "GPIO_IO",
+      "detached": [
+        {
+          "field": "start_pcb_port_id",
+          "port": "pcb_port_1104"
+        },
+        {
+          "field": "connectsTo",
+          "port": "pcb_port_1104"
+        }
+      ],
+      "oldRecordSha256": "979a891d7b443f36cb1b7d41cb65566a3a2765cd6967798ed63c52b7fb3caa01",
+      "conductorCoordinatesWidthsLayersUnchanged": true
+    }
+  ],
+  "allSourceObjectsUnchanged": true,
+  "allViasAndPoursUnchanged": true,
+  "allOldTraceCopperUnchanged": true,
+  "protectedInputObjectsUnchanged": 2918,
+  "approvedDdrLedgerPassed": true,
+  "activeCplCanonicalConventionStillUnqualified": true,
+  "bottomCapHeightProof": {
+    "C_CM4_1V8_OUT": {
+      "mpn": "CL10A106KP8NNNC",
+      "heightMaxMm": 0.9,
+      "manufacturerPdfSha256": "242f2b2edbb8890c19fe91ba0165a509c5706fa2051f345b04b5844354a46eef"
+    },
+    "C_CPU_COLD": {
+      "mpn": "CL05B104KO5NNNC",
+      "heightMaxMm": 0.55
+    }
+  },
+  "actualMinimumMatedClearanceQualified": false,
+  "routeExtensionsRequired": true,
+  "fullNativeElectricalPassed": false,
+  "manufacturingHold": true
+}
