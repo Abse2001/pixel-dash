@@ -1,0 +1,76 @@
+{
+  "nativeSha256": "f9f7d1402e41c27145ae42e486847cb9d764f2415b4e16e37acc0a009ee9c608",
+  "version": "v43",
+  "checkerSha256": "8125a557d159b86a2b265bee7961ecc8e7233ba0e137ef13ed723e33731df09f",
+  "padGeometrySha256": "ab0420bd220a04041d5684c25c743d108a51a6606f5f919f66fe449e71c5257c",
+  "sourceSha256": "b88b1e8ea58ff11acb2e782f0d48c85e0dafe4371d5e6e4a1f43dcce166cc75f",
+  "sourceAndTwoLandContractPassed": true,
+  "nativePortsUnchangedFromV35": true,
+  "part": "TNPW0402887RBEED",
+  "nominalOhm": 887,
+  "initialToleranceFraction": 0.001,
+  "tcrPpmPerC": 25,
+  "manufacturerBodyMaxXYMm": [
+    1.05,
+    0.55
+  ],
+  "heightMaxMm": 0.4,
+  "ipcReflowGapMm": 0.4,
+  "ipcReflowSpanMm": 1.5,
+  "componentCenter": [
+    12.85,
+    -11.2
+  ],
+  "componentRotation": 270,
+  "pads": [
+    {
+      "pin": 1,
+      "padId": "pcb_smtpad_adv_R_ADV_REXT_1",
+      "sourcePortSha256": "bf6788399e7f411b54d64a6462505a91cc1f3080fdc20fd859d0a8fdfd4e810e",
+      "padSha256": "5b4ef241e9529c1abdfd7ba3ed7d27c0ff4e4f6780b08a100b578fd1b071d690",
+      "pasteSha256": "8925af1454c5413b448fee961620327cbe6b4ace2d998743cdd7163109ad3c7c",
+      "worldCenter": [
+        12.85,
+        -10.725
+      ],
+      "canonicalCenter": [
+        -0.47499999999999964,
+        -8.725608443924884e-17
+      ],
+      "net": "ADV_REXT",
+      "distanceToAdv14Mm": 1.400223196494045
+    },
+    {
+      "pin": 2,
+      "padId": "pcb_smtpad_adv_R_ADV_REXT_2",
+      "sourcePortSha256": "e40814e7e2b23e444ac216346e80a1c580b0cf86c01c5da26850c9449454e0b0",
+      "padSha256": "0fd74e3db6dc139c40000c378089da1177cfdb64d7aa71dd6fa1b3256affe67a",
+      "pasteSha256": "1d4a0b8cea9e85d70668228e806f5d4378064d0de68b8a9b0e4f2c4c29bdc13f",
+      "worldCenter": [
+        12.85,
+        -11.674999999999999
+      ],
+      "canonicalCenter": [
+        0.47499999999999964,
+        8.725608443924884e-17
+      ],
+      "net": "GND",
+      "distanceToAdv14Mm": 1.677982419454983
+    }
+  ],
+  "knownActualPlacementBlockers": [
+    {
+      "kind": "actual foreign surface-pour contact",
+      "pad": "pcb_smtpad_adv_R_ADV_REXT_2",
+      "pour": "m_pour_2987",
+      "net": "GPIO_IO",
+      "overlapAreaMm2": 0.19991272754020517,
+      "requiresActualReviewedCut": true
+    }
+  ],
+  "nominalMatchesAdi887Ohm1PercentInstruction": true,
+  "factoryCplAngleOrPasteProcessQualified": false,
+  "wholeNativePlacementOrConnectivityPassed": false,
+  "nativeModified": false,
+  "manufacturingHold": true
+}

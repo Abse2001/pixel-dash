@@ -1,0 +1,74 @@
+{
+  "inputSha256": "bf773dad3b545ba4be6f70fdf6227c816ad4c6d7500cb65088dbf246e6a27be2",
+  "candidateSha256": "f9f7d1402e41c27145ae42e486847cb9d764f2415b4e16e37acc0a009ee9c608",
+  "producerSha256": "afaa3da5c4757453c68b7b348cd77d1725320ae43281a3d110137aff9df0cc8f",
+  "readinessManifestSha256": "b84568aa5f71a5d7d9bcb1ff33329776a43fdb07059f83b51ba8c8e406f6f909",
+  "adoptedSource": {
+    "type": "source_component",
+    "source_component_id": "source_component_adv_R_ADV_REXT",
+    "name": "R_ADV_REXT",
+    "source_group_id": "source_group_0",
+    "ftype": "simple_resistor",
+    "resistance": 887.0,
+    "manufacturer_part_number": "TNPW0402887RBEED"
+  },
+  "exactLandContract": {
+    "bodyMaxMm": [
+      1.05,
+      0.55,
+      0.4
+    ],
+    "landSourceId": "vishay-land",
+    "bodySourceId": "vishay-e3",
+    "pinCount": 2,
+    "padDimensionsMm": [
+      0.55,
+      0.6
+    ],
+    "padCentersMm": [
+      [
+        -0.475,
+        0
+      ],
+      [
+        0.475,
+        0
+      ]
+    ],
+    "gapMm": 0.4,
+    "overallSpanMm": 1.5,
+    "qualification": "Manufacturer recommended IPC reflow pattern; actual board stencil/thermal/clearance and factory library remain open"
+  },
+  "newPads": [
+    {
+      "pcbSmtpadId": "pcb_smtpad_adv_R_ADV_REXT_1",
+      "ref": "R_ADV_REXT",
+      "pin": "1",
+      "net": "ADV_REXT",
+      "layer": "top",
+      "x": 12.85,
+      "y": -10.725,
+      "width": 0.6,
+      "height": 0.55,
+      "shape": "rect"
+    },
+    {
+      "pcbSmtpadId": "pcb_smtpad_adv_R_ADV_REXT_2",
+      "ref": "R_ADV_REXT",
+      "pin": "2",
+      "net": "GND",
+      "layer": "top",
+      "x": 12.85,
+      "y": -11.674999999999999,
+      "width": 0.6,
+      "height": 0.55,
+      "shape": "rect"
+    }
+  ],
+  "maskAndPasteEngineeringProposal": true,
+  "existingRecordsUnchangedExceptNamedSource": true,
+  "routeRequired": true,
+  "landIndependentReviewPending": true,
+  "fullNativeElectricalPassed": false,
+  "manufacturingHold": true
+}
