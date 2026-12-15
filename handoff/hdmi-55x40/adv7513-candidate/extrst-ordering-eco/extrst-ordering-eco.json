@@ -1,0 +1,110 @@
+{
+  "inputNativeSha256": "734c4aa3f21031611d355817072e93c581fa23136a2d31c2a01cc57daba302d0",
+  "candidateSha256": "68d425b44e03fb715a54cfd33cd28d44a3fc79c2c4ff31da44d5c5c1678f25ce",
+  "before": {
+    "type": "source_component",
+    "source_component_id": "source_component_168",
+    "ftype": "simple_chip",
+    "name": "U_EXTRST",
+    "manufacturer_part_number": "TPS3808G01DBVR-TP",
+    "supplier_part_numbers": {
+      "jlcpcb": [
+        "C42394092"
+      ]
+    },
+    "source_group_id": "source_group_0"
+  },
+  "after": {
+    "type": "source_component",
+    "source_component_id": "source_component_168",
+    "ftype": "simple_chip",
+    "name": "U_EXTRST",
+    "manufacturer_part_number": "TPS3808G01DBVR",
+    "source_group_id": "source_group_0"
+  },
+  "unsupportedAliasAbsentFromReviewedPrimaryOrderTable": true,
+  "removedUnverifiedSupplierMapping": {
+    "jlcpcb": [
+      "C42394092"
+    ]
+  },
+  "primaryUrl": "https://www.ti.com/lit/ds/symlink/tps3808.pdf",
+  "primaryPdfSha256": "b25476cfb25be6ec75733b5a468123cc01a57996e4d75981cef11523876b0c83",
+  "document": "SBVS050N, pin table5-1 and packaging order table",
+  "verifiedOrderCode": "TPS3808G01DBVR",
+  "manufacturerOrderStatus": "Active Production DBV6 -40..125C",
+  "stockAvailabilityVerified": false,
+  "dbvFunctionsMatchActualSourcePorts": [
+    {
+      "pin": 1,
+      "function": "RESET",
+      "net": "NEXTRST_OUT",
+      "sourcePortId": "source_port_1011",
+      "sourcePortSha256": "39662f6ce6a2eccc0761ad0afd6fa5ac2eaabbabc55e443d24d292875506ef86"
+    },
+    {
+      "pin": 2,
+      "function": "GND",
+      "net": "GND",
+      "sourcePortId": "source_port_1012",
+      "sourcePortSha256": "8591464edf97c23cbe5caba6b6d5db50f1cd60182c6559e6ce5b457aaf32d358"
+    },
+    {
+      "pin": 3,
+      "function": "MR",
+      "net": "NEXTRST_MR",
+      "sourcePortId": "source_port_1013",
+      "sourcePortSha256": "4656fd23c6c8951906abf853d054460c3948329b07c82d2af3ba4f2941a04d45"
+    },
+    {
+      "pin": 4,
+      "function": "CT",
+      "net": "EXTRST_CT",
+      "sourcePortId": "source_port_1014",
+      "sourcePortSha256": "bc5929ecdd707f28215e8262e08f4260abf86c34ae8e42c38e31b92ffde57fbf"
+    },
+    {
+      "pin": 5,
+      "function": "SENSE",
+      "net": "RUN_PG",
+      "sourcePortId": "source_port_1015",
+      "sourcePortSha256": "d26a0a2e9768adb030cbc30e5a264b054033714cf9c731bca7e8923c4020a497"
+    },
+    {
+      "pin": 6,
+      "function": "VDD",
+      "net": "CARRIER_3V3_LIMITED",
+      "sourcePortId": "source_port_1016",
+      "sourcePortSha256": "0742dee525b31fd3bde3893c48593bfaf8301842c95e25c1bb24343d0b0a41ce"
+    }
+  ],
+  "sourcePortRowsUnchanged": 6,
+  "allOtherRecordsUnchanged": true,
+  "identicalPcbAndCadRecords": 9447,
+  "nominalBodyCanonicalMm": [
+    1.75,
+    3.05
+  ],
+  "flashInclusiveBodyCanonicalMm": [
+    2.25,
+    3.55
+  ],
+  "heightMaxMm": 1.45,
+  "manufacturerDrawing": "DBV0006A4214840/G08/2024",
+  "existingNativeRowSpanMm": 2.7,
+  "tiExampleRowSpanMm": 2.6,
+  "existingLeadPadsCanonicalMm": [
+    1.1,
+    0.6
+  ],
+  "leadPitchMm": 0.95,
+  "nativeRotationDeg": 90,
+  "tiTopDrawingOrientationForActualPadsDeg": 270,
+  "nativeCplCanonicalOffsetNotQualified": true,
+  "physicalGeometryAndConnectivityNotRerunBecauseExactlyUnchanged": true,
+  "originalAliasEquivalenceNotAsserted": true,
+  "newUnbuiltSourceAlternative": true,
+  "fullBoardElectricalPassed": false,
+  "physicalTestsPassed": false,
+  "manufacturingHold": true
+}
