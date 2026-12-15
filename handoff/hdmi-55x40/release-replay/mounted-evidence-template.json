@@ -1,0 +1,39 @@
+{
+  "status": "NOT_MEASURED",
+  "boardNativeSha256": null,
+  "assemblyVariant": null,
+  "boardSerial": null,
+  "receiverGuaranteedLimitsSource": null,
+  "receiverLimits": {
+    "vihMinV": null,
+    "vilMaxV": null,
+    "absoluteMinimumV": null,
+    "absoluteMaximumV": null,
+    "poweredClampCurrentLimitA": null,
+    "unpoweredClampCurrentLimitA": null,
+    "setupMinimumS": null,
+    "holdMinimumS": null,
+    "inputAdmittanceSource": null
+  },
+  "captureRecords": [],
+  "requiredCaptureFields": [
+    "sha256", "file", "boardSerial", "supplyVoltageV", "temperatureC",
+    "fittedTermination", "probeCalibrationAndLoading", "localReceiverGround",
+    "pin51Waveform", "lcdDataTimingRelativeToPclk", "localDvddCorrelatedSwitching",
+    "poweredAndUnpoweredClampMeasurements", "measurementUncertainty",
+    "guaranteedLimitComparison"
+  ],
+  "thermalRecords": [],
+  "requiredThermalFields": [
+    "sha256", "file", "regulatorFittedPart", "boardSerial", "ambientC",
+    "inputVoltageV", "outputVoltageV", "loadCurrentA", "steadyStateCriterion",
+    "junctionTemperatureMethodAndUncertainty", "junctionLimitSource",
+    "enclosureAndAirflow", "transientDroopCapture", "cornerCoverage", "limitComparison"
+  ],
+  "coverage": {
+    "1.8V": false,
+    "3.3VWithExternalClamp": false,
+    "coldHotAndSupplyCorners": false,
+    "productionGuaranteedLimits": false
+  }
+}
