@@ -1,0 +1,20 @@
+[
+  {
+    "test": "wrong-native-digest",
+    "rejectedForExpectedReason": true
+  },
+  {
+    "test": "unpopulated-MPN-declaration",
+    "rejectedForExpectedReason": true
+  },
+  {
+    "test": "tampered-review-record",
+    "rejectedForExpectedReason": true
+  },
+  {
+    "test": "Synthetic proposal with pending reviews cannot approve factory sourcing",
+    "syntheticFixtureOnly": true,
+    "factoryAssemblyFileReadiness": false,
+    "factorySourcingAcceptance": false
+  }
+]

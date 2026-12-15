@@ -48,15 +48,11 @@ export async function exportNative(manifestPath:string){
  console.log('Native export: actual independent CAM audit')
  const adapter=resolve(dir,'../../../handoff/hdmi-55x40/exact-recovery/tools/audit-cam-lr.py')
  run([python,adapter,dir],{FAB_OUT:out,CAM_CIRCUIT:m.native,CAM_PLAN:m.plan,CAM_EXPECTED_PLAN_SHA256:m.planSha256,CAM_EXPECTED_CIRCUIT_SHA256:sha,CAM_ADAPTER_SHA256:hash(readFileSync(adapter))})
- const sources=new Map(cj.filter(x=>x.type==='source_component').map(x=>[x.source_component_id,x]));const recipes=new Map(plan.parts.map((x:any)=>[x.name,x]));const missing:string[]=[],bom:string[]=['Designator,Manufacturer Part,LCSC Part #'],cpl:string[]=['Designator,Mid X,Mid Y,Layer,Rotation']
- for(const pc of cj.filter(x=>x.type==='pcb_component')){const s:any=sources.get(pc.source_component_id),p:any=recipes.get(s.name)??{};const excluded=s.name.startsWith('TP_')||p.part==='TESTPOINT'||p.part==='DNP_C0402'||s.manufacturer_part_number==='DNP'||pc.do_not_place||(p.dnp&&!['R_GPIO_1V8','R_GPIO_3V3'].includes(s.name))||(s.name==='R_GPIO_1V8'&&m.voltage!=='1.8')||(s.name==='R_GPIO_3V3'&&m.voltage!=='3.3');if(excluded)continue
-  const override=m.supplierMappings?.[s.manufacturer_part_number];if(override&&(!/^C\d+$/.test(override.lcsc)||!override.sourceUrl?.startsWith('https://www.lcsc.com/')))throw Error('Unreviewable supplier mapping')
-  const code=s.supplier_part_numbers?.jlcpcb?.[0]??override?.lcsc??'';if(!s.manufacturer_part_number||!code)missing.push(s.name)
-  const quote=(v:any)=>'"'+String(v??'').replaceAll('"','""')+'"';bom.push([s.name,s.manufacturer_part_number,code].map(quote).join(','));cpl.push([s.name,pc.center.x,pc.center.y,pc.layer,pc.rotation??0].map(quote).join(','))
- }
- writeFileSync(join(out,'bom.csv'),bom.join('\n')+'\n');writeFileSync(join(out,'cpl-native-orientation-review.csv'),cpl.join('\n')+'\n')
+ console.log('Native export: engineering assembly and exact-MPN source proposals')
+ run([python,join(dir,'export-native-assembly.py'),manifestPath])
+ const sourcing=JSON.parse(readFileSync(join(out,'assembly-sourcing-review.json'),'utf8'));const missing=sourcing.missingExactSourceRefs
  writeFileSync(join(out,'assembly-option.json'),JSON.stringify({gpioVolts:m.voltage,populate:m.voltage==='1.8'?'R_GPIO_1V8':'R_GPIO_3V3',omit:m.voltage==='1.8'?'R_GPIO_3V3':'R_GPIO_1V8'},null,2))
- writeFileSync(join(out,'export-readiness.json'),JSON.stringify({nativeSha256:sha,missingSupplierRefs:missing,artworkGenerated:true,factoryFileReadiness:false,manufacturingApproval:false,remaining:['Factory CPL orientation/zero-angle review',...(missing.length?['Resolve exact supplier codes']:[])],scope:'Actual native fabrication export; no electrical or order approval'},null,2))
+ writeFileSync(join(out,'export-readiness.json'),JSON.stringify({nativeSha256:sha,missingExactSourceRefs:missing,artworkGenerated:true,factoryFileReadiness:false,manufacturingApproval:false,remaining:['Factory CPL orientation/zero-angle review',...(missing.length?['Resolve exact source provenance or reviewed consignment proposal']:[])],scope:'Actual native fabrication export; no electrical or order approval'},null,2))
  run([python,join(dir,'check-native-fabrication-files.py'),manifestPath,dir])
  console.log('Native artwork exported; factory and physical gates remain explicitly open')
 }
