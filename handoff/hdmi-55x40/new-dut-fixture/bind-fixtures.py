@@ -1,6 +1,6 @@
-import pathlib,json,gzip,hashlib
+import pathlib,json,gzip,hashlib,sys
 from xml.etree import ElementTree as E
-p=pathlib.Path(__file__).parent/'all-four-lanes';sha=lambda b:hashlib.sha256(b).hexdigest();rows=[]
+p=pathlib.Path(sys.argv[1]) if len(sys.argv)>1 else pathlib.Path(__file__).parent/'all-four-lanes';sha=lambda b:hashlib.sha256(b).hexdigest();rows=[]
 for lane in ['TX0','TX1','TX2','CLK']:
  ids=[]
  for drive in ['forward','reverse']:

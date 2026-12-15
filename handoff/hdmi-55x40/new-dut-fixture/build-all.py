@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Stage all four lanes and two drives; never invoke solver or overwrite a directory."""
-import argparse,pathlib,json,subprocess,hashlib,gzip,copy,shutil
+import argparse,pathlib,json,subprocess,hashlib,gzip,copy,shutil,sys
 from xml.etree import ElementTree as E
-p=argparse.ArgumentParser();p.add_argument('contexts',type=pathlib.Path);p.add_argument('native',type=pathlib.Path);p.add_argument('output',type=pathlib.Path);p.add_argument('--expected-native-sha256',required=True);p.add_argument('--expected-builder-sha256',required=True);p.add_argument('--max-cells',type=int,default=5000000);a=p.parse_args();here=pathlib.Path(__file__).resolve().parent;sha=lambda b:hashlib.sha256(b).hexdigest();assert sha((here/'build-dut.py').read_bytes())==a.expected_builder_sha256
+p=argparse.ArgumentParser();p.add_argument('contexts',type=pathlib.Path);p.add_argument('native',type=pathlib.Path);p.add_argument('output',type=pathlib.Path);p.add_argument('--expected-native-sha256',required=True);p.add_argument('--expected-builder-sha256',required=True);p.add_argument('--builder',type=pathlib.Path);p.add_argument('--max-cells',type=int,default=5000000);a=p.parse_args();here=pathlib.Path(__file__).resolve().parent;sha=lambda b:hashlib.sha256(b).hexdigest();builder=a.builder or here/'build-dut.py';assert sha(builder.read_bytes())==a.expected_builder_sha256
 raw=a.native.read_bytes();raw=gzip.decompress(raw) if a.native.suffix=='.gz' else raw;assert sha(raw)==a.expected_native_sha256
 receipt=json.loads((a.contexts/'receipt.json').read_bytes());assert receipt['nativeSha256']==a.expected_native_sha256;assert not a.output.exists();a.output.mkdir();rows=[]
 for lane in ['TX0','TX1','TX2','CLK']:
  assert shutil.disk_usage(a.output).free>2**31
- case=a.output/(lane+'-forward');args=[str(here/'build-dut.py'),str(a.contexts/(lane+'.json.gz')),str(a.native),str(case),'--expected-native-sha256',a.expected_native_sha256,'--expected-context-sha256',receipt['lanes'][lane]['geometryPayloadSha256'],'--via-wall-mm','.025','--tan-delta','0','--max-cells',str(a.max_cells)]
- q=subprocess.run(['/workspace/hdmi-exact/venv/bin/python',*args],capture_output=True,text=True);(a.output/(lane+'-generator.log')).write_text(q.stdout+q.stderr)
+ case=a.output/(lane+'-forward');args=[str(builder),str(a.contexts/(lane+'.json.gz')),str(a.native),str(case),'--expected-native-sha256',a.expected_native_sha256,'--expected-context-sha256',receipt['lanes'][lane]['geometryPayloadSha256'],'--via-wall-mm','.025','--tan-delta','0','--max-cells',str(a.max_cells)]
+ q=subprocess.run([sys.executable,*args],capture_output=True,text=True);(a.output/(lane+'-generator.log')).write_text(q.stdout+q.stderr)
  if q.returncode:
   rows.append({'lane':lane,'forwardStagePassed':False,'exit':q.returncode});continue
  r=json.loads((case/'receipt.json').read_bytes());data=gzip.decompress((case/'deck.xml.gz').read_bytes());t=E.fromstring(data);assert E.tostring(t)==data

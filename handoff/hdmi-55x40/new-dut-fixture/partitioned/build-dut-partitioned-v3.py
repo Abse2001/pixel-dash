@@ -1,0 +1,142 @@
+#!/usr/bin/env python3
+"""New hash-bound passive DUT fixture. No native board writes or implicit solver launch."""
+import argparse,pathlib,json,gzip,hashlib,math,collections,shutil,sys,time
+import numpy as np
+import shapely
+from shapely.geometry import shape,Point,Polygon,box
+from shapely.ops import unary_union,split
+from shapely.geometry import LineString
+from xml.etree import ElementTree as E
+p=argparse.ArgumentParser();p.add_argument('context',type=pathlib.Path);p.add_argument('native',type=pathlib.Path);p.add_argument('out',type=pathlib.Path);p.add_argument('--expected-native-sha256',required=True);p.add_argument('--expected-context-sha256',required=True);p.add_argument('--fine-step-mm',type=float,default=.125);p.add_argument('--via-wall-mm',type=float,required=True);p.add_argument('--copper',choices=['PEC','nominal-conductivity'],default='PEC');p.add_argument('--tan-delta',type=float,required=True);p.add_argument('--loss-reference-hz',type=float,default=3e9);p.add_argument('--source-r-ohm',type=float,default=100);p.add_argument('--load-r-ohm',type=float,default=100);p.add_argument('--receiver-cdiff-f',type=float,default=0);p.add_argument('--max-cells',type=int,default=3000000);p.add_argument('--max-model-bytes',type=int,default=100*2**20);p.add_argument('--excite-port',choices=['source','receiver'],default='source');p.add_argument('--empty-operator',action='store_true');a=p.parse_args()
+sha=lambda b:hashlib.sha256(b).hexdigest();start=time.monotonic()
+assert not a.out.exists();assert shutil.disk_usage(a.out.parent).free>2**31
+assert .0125<=a.fine_step_mm<=.2 and 0<a.via_wall_mm<=.05 and a.tan_delta>=0 and a.source_r_ohm>0 and a.load_r_ohm>0 and a.receiver_cdiff_f>=0
+raw=a.native.read_bytes();raw=gzip.decompress(raw) if a.native.suffix=='.gz' else raw;assert sha(raw)==a.expected_native_sha256
+ctxraw=gzip.decompress(a.context.read_bytes());assert sha(ctxraw)==a.expected_context_sha256;ctx=json.loads(ctxraw);assert ctx['nativeSha256']==sha(raw)
+r=json.loads(raw);board=next(q for q in r if q['type']=='pcb_board');holes=[q for q in r if q['type']=='pcb_hole'];roi=ctx['roiMm'];lane=ctx['lane'];lys=['top','inner1','inner2','inner3','inner4','bottom'];zc=[.4987,.3742,.109,-.109,-.3742,-.4987];th=[.035,.0152,.0152,.0152,.0152,.035]
+term={}
+for ref in ['U_HDMI','J2']:
+ q=[v for v in ctx['terminals'] if v['ref']==ref];assert len(q)==2
+ term[ref]={v['net'][-1]:v for v in q};assert set(term[ref])=={'P','N'}
+# Explicit new raised differential fixtures keep lumped source away from coplanar PEC.
+# Six physical coordinates are frozen in receipt; source-current coefficient readback remains mandatory.
+ports=[]
+for name,ref,z,R in [('source','U_HDMI',.8,a.source_r_ohm),('receiver','J2',-.8,a.load_r_ohm)]:
+ q=term[ref];P=np.array([q['P']['smtpad'][v] for v in ['x','y']]);N=np.array([q['N']['smtpad'][v] for v in ['x','y']]);delta=N-P;axis=int(np.argmax(abs(delta)));assert abs(delta[1-axis])<1e-3 and abs(delta[axis])>.2
+ ports.append({'name':name,'ref':ref,'PxyMm':P.tolist(),'NxyMm':N.tolist(),'axis':axis,'nativeVoltageDirection':'Positive V(P)-V(N); sorted integration axis uses Weight=sign(N-P)','surfaceLayer':q['P']['smtpad']['layer'],'fixtureZmm':z,'Rohm':R,'PsourcePortId':q['P']['sourcePort']['source_port_id'],'NsourcePortId':q['N']['sourcePort']['source_port_id'],'PpcbPortId':q['P']['pcbPort']['pcb_port_id'],'NpcbPortId':q['N']['pcbPort']['pcb_port_id']})
+# Smoothly graded mesh with critical signal bbox refined uniformly in projection; no hidden geometric snapping.
+critical=[v for v in ctx['allLayerConductorContext'] if v['net'] in [f'HDMI0_{lane}_P',f'HDMI0_{lane}_N']];bounds=[shape(v['polygon']).bounds for v in critical]
+def graded(lo,hi,criticalLo,criticalHi,extra):
+ fine=a.fine_step_mm;start=max(lo,criticalLo-.4);stop=min(hi,criticalHi+.4)
+ vals=list(np.arange(lo,start,.4))+list(np.arange(start,stop,fine))+list(np.arange(stop,hi,.4))+[lo,hi,start,stop]+extra
+ vals=sorted(v for v in vals if lo<=v<=hi);out=[]
+ for v in vals:
+  if not out or v-out[-1]>.008:out.append(v)
+ # Avoid adjacent grading jumps larger than1.8 by adding midpoint lines until stable.
+ for _ in range(12):
+  dif=np.diff(out);adds=[]
+  for k in range(1,len(dif)):
+   if dif[k]>1.8*dif[k-1]:adds.append((out[k]+out[k+1])/2)
+   if dif[k-1]>1.8*dif[k]:adds.append((out[k-1]+out[k])/2)
+  if not adds:break
+  out=sorted(set(out+adds))
+ return np.array(out)
+axes=[]
+for k in range(2):
+ extra=[]
+ for port in ports:
+  for sign in ['P','N']:
+   c=port[sign+'xyMm'][k];extra.extend([c-.03,c,c+.03])
+ axes.append(graded(roi[k]-1,roi[k+2]+1,min(b[k] for b in bounds),max(b[k+2] for b in bounds),extra))
+zlines=list(np.arange(-1.8,-.6,.1))+list(np.arange(.6,1.8001,.1))+[-1.8,1.8]
+for z,t in zip(zc,th):zlines.extend([z-t/2,z,z+t/2])
+for j in range(5):
+ lower=zc[j+1]+th[j+1]/2;upper=zc[j]-th[j]/2;n=math.ceil((upper-lower)/.04);zlines.extend(np.linspace(lower,upper,n+1))
+for port in ports:zlines.extend([port['fixtureZmm']-.03,port['fixtureZmm'],port['fixtureZmm']+.03])
+zz=[]
+for z in sorted(zlines):
+ if not zz or z-zz[-1]>.003:zz.append(z)
+axes.append(np.array(zz));cells=math.prod(len(v) for v in axes);minsteps=[float(min(np.diff(v))) for v in axes];dtUpper=1/(299792458*math.sqrt(sum(1/(s*.001)**2 for s in minsteps)))
+# Accurate geometry is kept even when current mesh is deliberately a coarse admission/debug model.
+base={'scope':'NEW preliminary passive fixture. Not historical954455; not a board/electrical pass.','nativeSha256':sha(raw),'contextSha256':sha(ctxraw),'generatorSha256':sha(pathlib.Path(__file__).read_bytes()),'lane':lane,'sourceAndReceiverPorts':ports,'portFiles':{'sourceVoltage':'source_ut','sourceContourCurrent':'source_it','receiverVoltage':'receiver_ut','receiverContourCurrent':'receiver_it'},'mesh':{'dimensions':[len(v) for v in axes],'cells':cells,'minimumGridStepMm':minsteps,'vacuumCourantUpperBoundSeconds':dtUpper,'approximateMinimumStepsFor1p2ns':math.ceil(1.2e-9/dtUpper),'estimatedFieldOperatorBytesAt120PerCell':cells*120,'fineStepMm':a.fine_step_mm,'staircaseCopperRealizationNotYetVerified':True},'assumptions':{'stack':ctx['nominalStack'],'boardNativeThicknessMm':board['thickness'],'namedPresetPhysicalThicknessMm':1.0324,'copperModel':a.copper,'viaWallEngineeringAssumptionMm':a.via_wall_mm,'tanDeltaAtReference':a.tan_delta,'lossReferenceHz':a.loss_reference_hz,'receiverCdiffF':a.receiver_cdiff_f,'outerCopperBackground':'air, soldermask not modeled; mask/material corner required','actualMS7210OutputModel':False,'actualReceiverModel':False,'cableModel':False,'RsourceAndRloadAreEngineeringDifferentialReferences':True,'commonModeLoad':'Not characterized by across-pair R; no common-mode compliance claim.'},'calibration':{'idealTEMPreviouslyCheckedButNotTransferred':True,'sameSourceFixtureStandardsRequired':True,'sourceCurrentOperatorReadbackRequired':True,'signedNativeContourToIncidentWaveNotEstablished':True,'deembeddingPlanes':'Native U_HDMI P/N and native J2 P/N land centers; raised fixture parasitics must be removed using matching reference/thru.','applied':False},'excitedPort':a.excite_port,'bothExcitationDirectionsRequiredForTwoPortS':True,'emptyOperator':a.empty_operator,'boardQualified':False}
+a.out.mkdir();(a.out/'plan.json').write_text(json.dumps(base,indent=2)+'\n')
+if cells>a.max_cells:
+ (a.out/'ADMISSION-REJECTED.json').write_text(json.dumps({'reason':'cell budget exceeded before deck generation','cells':cells,'maxCells':a.max_cells},indent=2)+'\n');raise SystemExit('ADMISSION REJECTED: '+str(cells)+' cells')
+root=E.Element('openEMS');fd=E.SubElement(root,'FDTD',NumberOfTimesteps='1',endCriteria=str(10**(-44.76/10)),f_max='10000000000',OverSampling='4');E.SubElement(fd,'Excitation',Type='0',f0='5000000000',fc='5000000000');E.SubElement(fd,'BoundaryCond',**{v:'PML_8' for v in ['xmin','xmax','ymin','ymax','zmin','zmax']});cs=E.SubElement(root,'ContinuousStructure',CoordSystem='0');grid=E.SubElement(cs,'RectilinearGrid',DeltaUnit='.001')
+for axis,vec in zip('XYZ',axes):E.SubElement(grid,axis+'Lines').text=','.join(format(v,'.17g') for v in vec)
+props=E.SubElement(cs,'Properties');counter=0
+
+def prop(kind,name,attrs={}):
+ global counter
+ q=E.SubElement(props,kind,dict(ID=str(counter),Name=name,**attrs));counter+=1;E.SubElement(q,'Primitives');return q
+
+def cuboid(q,lo,hi,priority=10):
+ b=E.SubElement(q.find('Primitives'),'Box',Priority=str(priority))
+ for n,pt in [('P1',lo),('P2',hi)]:E.SubElement(b,n,{v:format(float(x),'.17g') for v,x in zip('XYZ',pt)})
+
+def linpoly(q,g,z,t,priority=10):
+ ps=[g] if g.geom_type=='Polygon' else list(g.geoms)
+ for pg in ps:
+  if pg.area<1e-15:continue
+  pieces=[];pending=[pg]
+  while pending:
+   current=pending.pop()
+   if not current.interiors:pieces.append(current);continue
+   hole=Polygon(current.interiors[0]);yy=hole.representative_point().y;bb=current.bounds;cut=LineString([(bb[0]-1,yy),(bb[2]+1,yy)]);children=list(split(current,cut).geoms)
+   assert len(children)>1 and sum(len(v.interiors) for v in children)<len(current.interiors),'hole partition failed closed'
+   assert unary_union(children).symmetric_difference(current).area<1e-9
+   pending.extend(children)
+  clean=[]
+  for pc in pieces:
+   clipped=pc.intersection(pg);assert pc.symmetric_difference(clipped).area<1e-12,'partition lost finite copper'
+   candidates=[clipped] if clipped.geom_type=='Polygon' else list(clipped.geoms)
+   for candidate in candidates:
+    if candidate.geom_type!='Polygon' or candidate.area<=1e-15:continue
+    clean.extend(shapely.constrained_delaunay_triangles(candidate).geoms if candidate.interiors else [candidate])
+  assert unary_union(clean).symmetric_difference(pg).area<1e-9,'partition union mismatch'
+  for pc in clean:
+   assert pc.difference(pg).area<1e-15,'partition escaped actual copper'
+   v=E.SubElement(q.find('Primitives'),'LinPoly',Priority=str(priority),Elevation=format(z,'.17g'),Length=format(t,'.17g'),NormDir='2')
+   for x,y in list(pc.exterior.coords)[:-1]:E.SubElement(v,'Vertex',X1=format(x,'.17g'),X2=format(y,'.17g'))
+
+if not a.empty_operator:
+ # Finite-board dielectric, not air/dielectric extended past the actual PCB edge.
+ outline=Polygon([(v['x'],v['y']) for v in board['outline']]);clipped=outline.intersection(box(*roi));eps=[4.1,4.23,4.4,4.23,4.1]
+ for j in range(5):
+  upper=zc[j]-th[j]/2;lower=zc[j+1]+th[j+1]/2;mat=prop('Material','dielectric_'+str(j));E.SubElement(mat,'Property',Epsilon=str(eps[j]),Kappa=str(2*math.pi*a.loss_reference_hz*8.8541878128e-12*eps[j]*a.tan_delta));linpoly(mat,clipped,lower,upper-lower,0)
+ # Inter-copper gaps on outermost layers are bare-air in this declared mask-free model.
+ # Internal thin-layer gaps use adjacent bulk dielectric; mask/material corners remain required.
+ for j in range(6):
+  mat=prop('Material','copper_layer_background_'+str(j));E.SubElement(mat,'Property',Epsilon=str(1 if j in [0,5] else eps[min(j,4)]));linpoly(mat,clipped,zc[j]-th[j]/2,th[j],0)
+ # Native NPTH bores remain air. Barrel-land distinction explicit.
+ for j,hole in enumerate(holes):
+  diam=hole.get('hole_diameter',hole.get('diameter'))
+  assert diam is not None
+  air=prop('Material','NPTH_air_'+str(j));E.SubElement(air,'Property',Epsilon='1');cy=E.SubElement(air.find('Primitives'),'Cylinder',Priority='5',Radius=str(diam/2));E.SubElement(cy,'P1',X=str(hole['x']),Y=str(hole['y']),Z='-.5162');E.SubElement(cy,'P2',X=str(hole['x']),Y=str(hole['y']),Z='.5162')
+ groups=collections.defaultdict(list)
+ for v in ctx['allLayerConductorContext']:groups[(v['layer'],v['net'])].append(shape(v['polygon']))
+ for (ly,net),geoms in groups.items():
+  material=prop('Metal' if a.copper=='PEC' else 'Material','cu_'+ly+'_'+net)
+  if a.copper!='PEC':E.SubElement(material,'Property',Kappa='58000000')
+  i=lys.index(ly);g=unary_union(geoms);linpoly(material,g,zc[i]-th[i]/2,th[i])
+ barrel=prop('Metal','via_barrels_engineering_wall');airhole=prop('Material','via_air_bores');E.SubElement(airhole,'Property',Epsilon='1')
+ for v in ctx['viasWithNativeLandAndHoleDimensions']:
+  inner=v['hole_diameter']/2;outer=inner+a.via_wall_mm;assert outer<=v['outer_diameter']/2,'assumed barrel wall exceeds native land'
+  annulus=Point(v['x'],v['y']).buffer(outer,quad_segs=16).difference(Point(v['x'],v['y']).buffer(inner,quad_segs=16));linpoly(barrel,annulus,-.5162,1.0324)
+  cy=E.SubElement(airhole.find('Primitives'),'Cylinder',Priority='5',Radius=str(inner));E.SubElement(cy,'P1',X=str(v['x']),Y=str(v['y']),Z='-.5162');E.SubElement(cy,'P2',X=str(v['x']),Y=str(v['y']),Z='.5162')
+for port in ports:
+ axis=port['axis'];other=1-axis;xyP=port['PxyMm'];xyN=port['NxyMm'];z=port['fixtureZmm'];sign=1 if xyN[axis]>xyP[axis] else -1
+ lo=[min(xyP[0],xyN[0]),min(xyP[1],xyN[1]),z-.03];hi=[max(xyP[0],xyN[0]),max(xyP[1],xyN[1]),z+.03];lo[other]-=.03;hi[other]+=.03
+ tabs=prop('Metal',port['name']+'_raised_contacts')
+ if not a.empty_operator:
+  surface=.5162 if z>0 else -.5162
+  for xy in [xyP,xyN]:cuboid(tabs,[xy[0]-.03,xy[1]-.03,min(surface,z)],[xy[0]+.03,xy[1]+.03,max(surface,z)],20)
+ R=prop('LumpedElement',port['name']+'_R',{'Direction':str(axis),'Caps':'1','R':str(port['Rohm'])});cuboid(R,lo,hi,30)
+ if port['name']=='receiver' and a.receiver_cdiff_f>0:
+  C=prop('LumpedElement','receiver_Cdiff',{'Direction':str(axis),'Caps':'1','C':str(a.receiver_cdiff_f)});cuboid(C,lo,hi,30)
+ if port['name']==a.excite_port:
+  vec=[0.,0.,0.];vec[axis]=sign;ex=prop('Excitation','source_excite',{'Type':'0','Excite':','.join(map(str,vec))});cuboid(ex,lo,hi,30)
+ u0=[(xyP[0]+xyN[0])/2,(xyP[1]+xyN[1])/2,z];u1=u0.copy();u0[axis]=xyP[axis];u1[axis]=xyN[axis];pr=prop('ProbeBox',port['name']+'_ut',{'Type':'0','Weight':str(sign),'NormDir':'-1'});cuboid(pr,u0,u1,30)
+ il=lo.copy();ih=hi.copy();il[axis]=ih[axis]=(xyP[axis]+xyN[axis])/2;pr=prop('ProbeBox',port['name']+'_it',{'Type':'1','Weight':str(sign),'NormDir':str(axis)});cuboid(pr,il,ih,30)
+rawxml=E.tostring(root);assert len(rawxml)<=a.max_model_bytes,'model byte budget exceeded';gz=gzip.compress(rawxml,mtime=0);assert shutil.disk_usage(a.out).free-len(gz)>2**31
+(a.out/'deck.xml.gz').write_bytes(gz);base.update({'deckSha256':sha(rawxml),'compressedDeckSha256':sha(gz),'uncompressedDeckBytes':len(rawxml),'compressedDeckBytes':len(gz),'propertyCount':counter,'elapsedBuildSeconds':time.monotonic()-start,'preprocessingRan':False,'marchingRan':False,'launchAllowed':False});(a.out/'receipt.json').write_text(json.dumps(base,indent=2)+'\n');print(json.dumps(base,indent=2))
