@@ -1,0 +1,41 @@
+{
+  "allPassed": true,
+  "tests": [
+    {
+      "test": "Pinned artifacts remain blocked on nine missing external classes",
+      "exitCode": 1,
+      "artifactErrorsPresent": false,
+      "missingEvidenceClasses": 9,
+      "manufacturingApproval": false
+    },
+    {
+      "test": "Stripped artifact ID rejected",
+      "exitCode": 1,
+      "artifactErrorsPresent": true,
+      "missingEvidenceClasses": 9,
+      "manufacturingApproval": false
+    },
+    {
+      "test": "Actual artifact byte tampering rejected",
+      "exitCode": 1,
+      "artifactErrorsPresent": true,
+      "missingEvidenceClasses": 9,
+      "manufacturingApproval": false
+    },
+    {
+      "test": "Supplied empty requirements cannot erase hardcoded external classes",
+      "exitCode": 1,
+      "artifactErrorsPresent": false,
+      "missingEvidenceClasses": 9,
+      "manufacturingApproval": false
+    },
+    {
+      "test": "Arbitrary file existence cannot satisfy physical record schema",
+      "exitCode": 1,
+      "artifactErrorsPresent": true,
+      "missingEvidenceClasses": 8,
+      "manufacturingApproval": false
+    }
+  ],
+  "actualEvidenceModified": false
+}

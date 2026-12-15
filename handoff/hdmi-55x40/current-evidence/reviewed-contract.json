@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "artifacts": {
+    "base118": {
+      "path": "handoff/hdmi-55x40/layout-118.circuit.json.gz",
+      "sha256": "d6dc65835a71c225a7fe78d94fddf6c518cb4d578a0a05a3cc5d889648cebc3a"
+    },
+    "bsp": {
+      "path": "handoff/hdmi-55x40/release-replay/bsp-validation.json",
+      "sha256": "c9bba650c59c0ac2e35929e1137ffea74860dbeb63b94594c10d8b088b7d09b7"
+    },
+    "cam-1.8": {
+      "path": "handoff/hdmi-55x40/exact-recovery/cam-1.8/module-gerbers.zip",
+      "sha256": "4fad65be8405751c3193b5805b69f0002cdafd13bbe58e0c7cb9729b8a84bf6c"
+    },
+    "cam-3.3": {
+      "path": "handoff/hdmi-55x40/exact-recovery/cam-3.3/module-gerbers.zip",
+      "sha256": "e0435ca9f5e872eaa71b58c24fe39c3b942ecbce19f33b0533404a0c6590c5da"
+    },
+    "cam-audit-1.8": {
+      "path": "handoff/hdmi-55x40/exact-recovery/cam-1.8/audit.json",
+      "sha256": "98c3377ac3756e2021c4c810cfd69eb7799d5f0ce972e79a3dda8b26cc876877"
+    },
+    "cam-audit-3.3": {
+      "path": "handoff/hdmi-55x40/exact-recovery/cam-3.3/audit.json",
+      "sha256": "71f1dea85c91af092e9517282ab1df4974763630298b82d9cde0a818407d36ab"
+    },
+    "cli": {
+      "path": "handoff/hdmi-55x40/exact-recovery/checks/local-cli-build-receipt.json",
+      "sha256": "cfff481068153fcd96aaf1cbfe936e67f96b273a8b624896ba47fe09fd6be70c"
+    },
+    "ddr-input": {
+      "path": "handoff/hdmi-55x40/continuation/ddr-exact-wire-analysis-input.json.gz",
+      "sha256": "740244223270293d1cfbaca8baea358805f859fcc460bf101e4cc51c07e9fa7e"
+    },
+    "ddr-limits": {
+      "path": "handoff/hdmi-55x40/continuation/ddr-native-binding.json",
+      "sha256": "2ebea2f7bf4934760fffbb6600f17a1f5b63bfe3c461f15256d5b825a0c0a6c5"
+    },
+    "ddr-log": {
+      "path": "handoff/hdmi-55x40/continuation/ddr-exact-wire-suite.log.gz",
+      "sha256": "d6b79c94eb2f8e6ef93c22b7d9c2a18035564641bbda4edfa2113365697130ba"
+    },
+    "ddr-receipt": {
+      "path": "handoff/hdmi-55x40/continuation/ddr-exact-wire-suite-receipt.json",
+      "sha256": "3e94b74c34cedc2e634c73cf81e8793e53fc333b95018abf0baafd01c5265c53"
+    },
+    "delta": {
+      "path": "handoff/hdmi-55x40/layout-zero-clearance.engineering-delta.json.gz",
+      "sha256": "905ce8281af90c8b2f510eda5e6ef28961120197d4a6c3c56dcbfb783fbb0825"
+    },
+    "dfm-1.8": {
+      "path": "handoff/hdmi-55x40/exact-recovery/coordinator/fitted-1.8-analytic-dfm.json",
+      "sha256": "b28a6373d42705d1852832d5cc45a8e9d6e13abcaa02d69c4f95c1ac9b6bf3c3"
+    },
+    "dfm-3.3": {
+      "path": "handoff/hdmi-55x40/exact-recovery/coordinator/fitted-3.3-analytic-dfm.json",
+      "sha256": "4e0c0809caa4fe6d480945edecadf621b194c62e252f96c7660adcaebdb0008a"
+    },
+    "dfm-base": {
+      "path": "handoff/hdmi-55x40/exact-recovery/coordinator/base-analytic-dfm.json",
+      "sha256": "494f657c5185e91124596d34cef43d1a2c0ba0c48c30f4d29410fb572ef9b46d"
+    },
+    "dfm-checker": {
+      "path": "handoff/hdmi-55x40/exact-recovery/coordinator/audit-native-analytic-dfm.py",
+      "sha256": "7d70a76220e148b2453c3b4a26193acc36a63e8aa5c8a35fdd35cfc6ebb18ffd"
+    },
+    "image": {
+      "path": "handoff/hdmi-55x40/release-replay/hdmi-engineering-NOT-HARDWARE-BOOTED.img.xz",
+      "sha256": "1549cb9ee9e2c000752ff459467c90b3dd7cb5f205f0d5ada21edfd0d924c470"
+    },
+    "population-1.8": {
+      "path": "handoff/hdmi-55x40/exact-recovery/population/population-1.8/population-review.json",
+      "sha256": "ba06aae0855552d4c9872877be458b09c6e6cb4161acda47b9704fa7697b5a92"
+    },
+    "population-3.3": {
+      "path": "handoff/hdmi-55x40/exact-recovery/population/population-3.3/population-review.json",
+      "sha256": "05f79bce51015186a216d05f40bce4f92a7d2ffe22d716d5b1a5c080893e3a87"
+    },
+    "power-1.8-carrier-1.8": {
+      "path": "handoff/hdmi-55x40/release-replay/thermal-review/corrected-dc/rail-drop-1.8v-carrier-1.8v.json",
+      "sha256": "55edd6ca9afb3e7ca3e86871fe0084ce56ba934c78f98e1d3797a1e348da7a54"
+    },
+    "power-1.8-carrier-3.3": {
+      "path": "handoff/hdmi-55x40/release-replay/thermal-review/corrected-dc/rail-drop-1.8v-carrier-3.3v.json",
+      "sha256": "7b592a72751807135c9a0c863b3e4fea0b0a0e9a5821385d2b8f23bb0c99cd08"
+    },
+    "power-3.3-carrier-1.8": {
+      "path": "handoff/hdmi-55x40/release-replay/full-dc/3.3/rail-drop-3.3v-carrier-1.8v.json",
+      "sha256": "24eb257f57f144a49f12f5f25cdde50a1c9a03f584e63081dfbcf10df663bc18"
+    },
+    "power-3.3-carrier-3.3": {
+      "path": "handoff/hdmi-55x40/release-replay/full-dc/3.3/rail-drop-3.3v-carrier-3.3v.json",
+      "sha256": "6d0e6cabac3eb3ef2a9aa283eaf0ee4316d21ba9152dbefc3f4841617e80280e"
+    },
+    "power-consistency": {
+      "path": "handoff/hdmi-55x40/release-replay/thermal-review/model-consistency-summary.json",
+      "sha256": "8460d673fbd9ccdd88cca58c59742197c5ba44a2aa72fd5382848ad05a27ac23"
+    },
+    "power-solver": {
+      "path": "source/pipeline/module/check-rail-drop.py",
+      "sha256": "91e9ff78213da8be9c73c07392ed5dd98832dce2ab424b336ca2d49255f8bb9b"
+    },
+    "receiver-source": {
+      "path": "handoff/hdmi-55x40/exact-recovery/coordinator/ms7210-source-review.json",
+      "sha256": "76882eb0c38d75a989805578d3428caa48c3c1a028fcd270075c1990001a3409"
+    },
+    "replay-tool": {
+      "path": "handoff/hdmi-55x40/compact-circuit-delta.py",
+      "sha256": "b19cc54788bd5b09c52789ad356c6c2ebb2b0f48afdfd9725086b8300e6a967a"
+    },
+    "restoration": {
+      "path": "handoff/hdmi-55x40/exact-recovery/restoration-receipt.json",
+      "sha256": "209f44c642ebc265634cb97138f78335e748bc2ab28cd750ac91b86eeacfd1ad"
+    },
+    "source-connectivity": {
+      "path": "handoff/hdmi-55x40/exact-recovery/checks/source-bound-connectivity-summary.json",
+      "sha256": "54aff39520814970ab0c29cbd0c1cac33b9278e50c0e8b506b20c3ae4a9335af"
+    },
+    "supplier-review": {
+      "path": "handoff/hdmi-55x40/exact-recovery/population/supplier-code-review.json",
+      "sha256": "109bf3504b130de808d2db3913bf7e1944aca587a831de26abbcbb9cccc4cc76"
+    },
+    "thermal": {
+      "path": "handoff/hdmi-55x40/release-replay/thermal-review/screen-review.json",
+      "sha256": "498db46d499e70fd08c4964ef93b5d3223050f864ed42180dbbaeb558233a4a2"
+    },
+    "thermal-reference": {
+      "path": "handoff/hdmi-55x40/release-replay/thermal-review/source-reference.json",
+      "sha256": "1405027b78736a97e493b4d07dddbbb06a089658aceee31f71369ff2ea522fbc"
+    }
+  },
+  "scope": "Reviewed scoped-model artifacts. This contract preserves observed failures/limitations too; integrity is not engineering acceptance."
+}

@@ -1,0 +1,57 @@
+{
+  "nativeSha256": "5f0dbdccd268ae7019fff969cc395c500adc8f9d9bc7bdc8e57471a0b83cc53e",
+  "planSha256": "ff47bd4b24f109919329f8a59fa1887af64621531c1e0125aa17b56f9ec7b4e9",
+  "checkerSha256": "f6fffdbd50c35a3848ad7b3bd83359955e882f9f86ed5b7ccdfdacb1e3598277",
+  "voltage": "3.3",
+  "components": 280,
+  "populated": 269,
+  "excluded": 11,
+  "resolvedDnpMetadata": [
+    {
+      "ref": "C_CM4_EN1V8",
+      "resolution": "Explicit preserved DNP_C0402 recipe and source MPN DNP govern assembly exclusion; false generic PCB flag retained unchanged."
+    }
+  ],
+  "unresolvedIntent": [],
+  "missingSupplierCodes": [
+    {
+      "ref": "R_LCD_TERM12_TRIAL",
+      "manufacturerPartNumber": "ERA1AEB1960C",
+      "resistanceOhm": 196,
+      "capacitanceF": null
+    },
+    {
+      "ref": "C_LCD_RC11",
+      "manufacturerPartNumber": "VJ0402A180JXXCW1BC",
+      "resistanceOhm": null,
+      "capacitanceF": 1.8e-11
+    },
+    {
+      "ref": "R_LCD_PCLK_SRC",
+      "manufacturerPartNumber": "CPF0201B52R3E1",
+      "resistanceOhm": 52.3,
+      "capacitanceF": null
+    },
+    {
+      "ref": "R_PCLK_TERM_UP",
+      "manufacturerPartNumber": "CPF0201B750RE1",
+      "resistanceOhm": 750,
+      "capacitanceF": null
+    },
+    {
+      "ref": "R_PCLK_TERM_DN",
+      "manufacturerPartNumber": "CPF0201B511RE1",
+      "resistanceOhm": 511,
+      "capacitanceF": null
+    }
+  ],
+  "populationIntentConsistent": true,
+  "sourcingComplete": false,
+  "manufacturingApproval": false,
+  "scope": "Review population intent from exact fitted native bytes and the preserved assembly recipe.\nOutputs native-placement engineering inventory, not an approved BOM/CPL or purchasing instruction.\n",
+  "limitations": [
+    "Native coordinates/rotation are recorded for engineering review only; factory component zero-angle and library package orientation are not qualified.",
+    "Missing supplier codes are not filled with donor values or inferred substitutes.",
+    "No order, contact, component substitution, native-byte edit or assembly approval occurs."
+  ]
+}

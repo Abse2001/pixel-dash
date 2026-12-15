@@ -1,0 +1,9 @@
+# Exact fitted population review — manufacturing HOLD
+
+The digest-bound native inventories consistently select one GPIO voltage resistor. The 1.8 V variant contains 268 populated / 12 excluded components; 3.3 V contains 269 / 11. These are engineering native-placement inventories, not approved factory BOM/CPL files. Factory zero-angle, component orientation and assembly-library matching remain unqualified.
+
+C_CM4_EN1V8 has a false generic native do_not_place flag, but the preserved assembly recipe explicitly assigns DNP_C0402 and its source MPN is DNP. The supported export recipe excludes this part. This review therefore resolves the intent as excluded without changing the native geometry or metadata. Voltage selector handling follows export.ts precedence, overriding the inherited generic recipe dnp on the selected selector.
+
+Reproduce by decompressing preserved-population-recipe.json.gz, then run audit-assembly-population.py VOLTAGE fitted-VOLTAGE.circuit.json preserved-population-recipe.json output-dir. The script rejects any fitted native or recipe hash mismatch. population-negative-control.json demonstrates rejection of an empty recipe. Both inventories and compact exit receipts are preserved.
+
+The native supplier fields lack codes for ERA1AEB1960C and VJ0402A180JXXCW1BC in both variants, and CPF0201B52R3E1 / CPF0201B750RE1 / CPF0201B511RE1 in 3.3 V. supplier-code-review.json records two exact catalog mappings separately, verified against explicit MPN and supplier-code fields on the [52.3 ohm](https://www.lcsc.com/product-detail/C4236694.html) and [511 ohm](https://www.lcsc.com/product-detail/C3920633.html) primary catalog pages. No donor supplier code or substitute was inserted into native bytes. The other three exact catalog codes remain unresolved. Stock, factory library availability, sourcing and final orientation review remain open before an order-review package can pass.

@@ -1,0 +1,39 @@
+{
+  "nativeSha256": "850e9f8cc33b0cdf3b561b5e075b5fe397d9cb824be2870e47b9d67b235aee33",
+  "planSha256": "ff47bd4b24f109919329f8a59fa1887af64621531c1e0125aa17b56f9ec7b4e9",
+  "checkerSha256": "f6fffdbd50c35a3848ad7b3bd83359955e882f9f86ed5b7ccdfdacb1e3598277",
+  "voltage": "1.8",
+  "components": 280,
+  "populated": 268,
+  "excluded": 12,
+  "resolvedDnpMetadata": [
+    {
+      "ref": "C_CM4_EN1V8",
+      "resolution": "Explicit preserved DNP_C0402 recipe and source MPN DNP govern assembly exclusion; false generic PCB flag retained unchanged."
+    }
+  ],
+  "unresolvedIntent": [],
+  "missingSupplierCodes": [
+    {
+      "ref": "R_LCD_TERM12_TRIAL",
+      "manufacturerPartNumber": "ERA1AEB1960C",
+      "resistanceOhm": 196,
+      "capacitanceF": null
+    },
+    {
+      "ref": "C_LCD_RC11",
+      "manufacturerPartNumber": "VJ0402A180JXXCW1BC",
+      "resistanceOhm": null,
+      "capacitanceF": 1.8e-11
+    }
+  ],
+  "populationIntentConsistent": true,
+  "sourcingComplete": false,
+  "manufacturingApproval": false,
+  "scope": "Review population intent from exact fitted native bytes and the preserved assembly recipe.\nOutputs native-placement engineering inventory, not an approved BOM/CPL or purchasing instruction.\n",
+  "limitations": [
+    "Native coordinates/rotation are recorded for engineering review only; factory component zero-angle and library package orientation are not qualified.",
+    "Missing supplier codes are not filled with donor values or inferred substitutes.",
+    "No order, contact, component substitution, native-byte edit or assembly approval occurs."
+  ]
+}
