@@ -1,5 +1,5 @@
 {
-  "state": "running",
+  "state": "completed",
   "entrypoint": "source/pipeline/module/export.ts",
   "manifestMode": "NATIVE_EXPORT_MANIFEST",
   "nativeSha256": "850e9f8cc33b0cdf3b561b5e075b5fe397d9cb824be2870e47b9d67b235aee33",
@@ -11,7 +11,7 @@
     "shorts": [],
     "protectedMechanicalProjectionEqualToArchived118": true
   },
-  "pendingStage": "Actual gerber conversion child actively CPU-bound; no fabrication export success claimed",
+  "pendingStage": null,
   "executedSourceSha256": {
     "export.ts": "cea4f24b7766c7f73659e2d954c23e71e343f483a26bb53110e81722cb284e11",
     "export-native.ts": "5b41c5e1c52643fcaadf5f66f35af7356fc2b9790bc18e6c75a8d779c7d180e6",
@@ -19,5 +19,18 @@
     "audit-native-dfm.py": "9e2e820062bd0fcef1653fb3284729d3e19e57f6e2334e081e4d1db9f300eb3e"
   },
   "factoryFileReadiness": false,
-  "manufacturingApproval": false
+  "manufacturingApproval": false,
+  "exitCode": 0,
+  "artworkGenerated": true,
+  "artifactsSha256": {
+    "module-gerbers.zip": "d91691ee00f562137166d6d85a9ad1689b719986fb462d6dc24b289cf8273728",
+    "bom.csv": "c2609240c52264a02973c226200eab2187d97dd2215cf396543fd28d3cdef5cd",
+    "cpl-native-orientation-review.csv": "e584d2b32c6120a5b0d1e8212fceb28af12aab70cd7cce7aa0a6d4d54d3b5c74",
+    "export-readiness.json": "092c999d08b1aad189743b28e44d5b12059bfdaf8bd4a81b4f392e46abf51949"
+  },
+  "independentCamAuditPassed": true,
+  "remainingFileReview": [
+    "Exact supplier source traceability for R_LCD_TERM12_TRIAL and C_LCD_RC11",
+    "Factory CPL library/zero-angle review"
+  ]
 }

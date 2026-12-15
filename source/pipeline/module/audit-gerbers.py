@@ -28,6 +28,8 @@ sys.path.insert(0, str(HERE.parent / "checks"))
 from ddr_cam import artwork, NORMALIZED_REGIONS  # noqa: E402
 
 FAB = Path(os.environ.get("FAB_OUT", str(HERE / "fab")))
+CIRCUIT = Path(os.environ.get("CAM_CIRCUIT", str(HERE / "dist/module.circuit.json")))
+PLAN = Path(os.environ.get("CAM_PLAN", str(HERE / "plan.json")))
 ZIP = FAB / "module-gerbers.zip"
 LAYERS = ["top", "inner1", "inner2", "inner3", "inner4", "bottom"]
 COPPER = ["F_Cu.gbr", "In1_Cu.gbr", "In2_Cu.gbr", "In3_Cu.gbr", "In4_Cu.gbr", "B_Cu.gbr"]
@@ -94,7 +96,7 @@ for x, y, d in plated:
 say(not dry, f"every plated hole lands on copper on both outer layers: {len(plated)} holes, {len(dry)} without" + (f", e.g. {dry[:3]}" if dry else ""))
 
 # ---------- pads and their planned nets ----------
-plan = json.loads((HERE / "plan.json").read_text())
+plan = json.loads(PLAN.read_text())
 routes = json.loads((HERE / "routes.json").read_text())
 pad_net = dict(plan["ballNet"])
 for p in plan["parts"]:
@@ -106,13 +108,19 @@ for p in plan["pins"]:
 for net, r in routes["nets"].items():
     pad_net[f"{r['conn']}.{r['pin']}"] = net
 
-cj = json.loads((HERE / "dist/module.circuit.json").read_text())
+cj = json.loads(CIRCUIT.read_text())
 comp = {e["source_component_id"]: e["name"] for e in cj if e["type"] == "source_component"}
 sport = {e["source_port_id"]: e for e in cj if e["type"] == "source_port"}
 pport = {e["pcb_port_id"]: e for e in cj if e["type"] == "pcb_port"}
 assembly=json.loads((FAB/"assembly-option.json").read_text())
 dnp={p["name"] for p in plan["parts"] if p.get("dnp") or p["part"]=="DNP_C0402"}
 dnp.discard(assembly["populate"]);dnp.add(assembly["omit"])
+# Bind native-only DNP cohort without changing artwork or pretending MPN-only ambiguity is solved.
+source_records={r["source_component_id"]:r for r in cj if r["type"]=="source_component"}
+for component in cj:
+ if component["type"]=="pcb_component" and component.get("do_not_place"):
+  source=source_records[component["source_component_id"]]
+  if source.get("manufacturer_part_number")=="DNP":dnp.add(source["name"])
 pcbcomp = {q["pcb_component_id"]: comp[q["source_component_id"]] for q in cj if q["type"] == "pcb_component"}
 pads = []  # (key, net, layer index, x, y, smd shape)
 for s in cj:
@@ -179,6 +187,6 @@ for x, y, d in plated:
 say(not open_vias, f"every via outside a pad is tented on both sides: {len(open_vias)} exposed" + (f", e.g. {open_vias[:4]}" if open_vias else ""))
 
 say(True, f"self-touching contour normalizations preserve filled area: {len(NORMALIZED_REGIONS)} regions; proper crossings remain rejected")
-(FAB/'audit.json').write_text(json.dumps(dict(passed=not fails,archiveSha256=hashlib.sha256(ZIP.read_bytes()).hexdigest(),circuitSha256=hashlib.sha256((HERE/'dist/module.circuit.json').read_bytes()).hexdigest(),checks=checks,openPadGroups=open_pad_groups,normalizedRegions=NORMALIZED_REGIONS),indent=2)+'\n')
+(FAB/'audit.json').write_text(json.dumps(dict(passed=not fails,archiveSha256=hashlib.sha256(ZIP.read_bytes()).hexdigest(),circuitSha256=hashlib.sha256(CIRCUIT.read_bytes()).hexdigest(),checks=checks,openPadGroups=open_pad_groups,normalizedRegions=NORMALIZED_REGIONS),indent=2)+'\n')
 print("GERBER AUDIT: " + ("PASS" if not fails else f"FAIL ({len(fails)})"))
 sys.exit(1 if fails else 0)
