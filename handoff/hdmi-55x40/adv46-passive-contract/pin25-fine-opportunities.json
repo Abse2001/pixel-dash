@@ -1,0 +1,460 @@
+{
+  "scope": "Read-only bounded passive placement opportunities on actual held62.\n\nNo joint placement or routing is claimed. Copper pours may be reported as\nexplicit rework witnesses; fixed metal, drills and protected regions may not.\n",
+  "producerSha256": "98b859fb79d53d5c660407144733a71fd0c149a5626689b1752474fc5f210f44",
+  "nativeSha256": "e5fd693bcc4eb25474ea7d4dbd9e39af6e8c3f913732e18fb2d83b7d62ab25ce",
+  "contractSha256": "47dd59362e1d1988f0f6475408231d9c49950423320dac4297a14939bd65cab5",
+  "helperSha256": "ab0420bd220a04041d5684c25c743d108a51a6606f5f919f66fe449e71c5257c",
+  "bodyFactsSha256": "18f1a10f3ee61ffd68b25a79b59e9bd5311f943bb8468f6b77b59381f405a968",
+  "bodyCatalogueSha256": "c90f7895888733e97e076aa9c98cfbc228e3d8abea55cf9cbb354b810fe46640",
+  "protectionSha256": [
+    "4e6483b82ac82cc4fe8e79bbf7c23d141e0e8b2be22051818dc8ae8d647a531a",
+    "c163bd03549d01f3cade256ff759aabb896a4378f2be4d9bf9aee64dd9a50ced"
+  ],
+  "gridStepMm": 0.05,
+  "gridRadiusMm": 2.6,
+  "protectedRegions": 438,
+  "unknownBodyContracts": [
+    {
+      "ref": "TP_WARM_RESET",
+      "layer": "bottom",
+      "center": {
+        "x": -10.699999999999996,
+        "y": 14.899999999999999
+      }
+    },
+    {
+      "ref": "TP_RAW_PI_NLED_ACTIVITY",
+      "layer": "top",
+      "center": {
+        "x": 4.700000000000003,
+        "y": 15.200000000000003
+      }
+    },
+    {
+      "ref": "TP_RAW_PI_LED_NPWR",
+      "layer": "bottom",
+      "center": {
+        "x": 8.600000000000001,
+        "y": 16.200000000000003
+      }
+    },
+    {
+      "ref": "TP_RAW_CAMERA_GPIO",
+      "layer": "bottom",
+      "center": {
+        "x": 5.300000000000004,
+        "y": 18.9
+      }
+    },
+    {
+      "ref": "TP_RAW_SD_PWR_ON",
+      "layer": "top",
+      "center": {
+        "x": 7.100000000000001,
+        "y": 15.200000000000003
+      }
+    },
+    {
+      "ref": "TP_RAW_SCL0",
+      "layer": "bottom",
+      "center": {
+        "x": -6.699999999999996,
+        "y": 14.899999999999999
+      }
+    },
+    {
+      "ref": "TP_RAW_SDA0",
+      "layer": "top",
+      "center": {
+        "x": 2.4000000000000057,
+        "y": 15.299999999999997
+      }
+    },
+    {
+      "ref": "TP_CPU_PORZ",
+      "layer": "top",
+      "center": {
+        "x": 8.700000000000003,
+        "y": 4.5
+      }
+    },
+    {
+      "ref": "TP_CARRIER_PORZ",
+      "layer": "top",
+      "center": {
+        "x": 8.5,
+        "y": 3.8999999999999986
+      }
+    },
+    {
+      "ref": "J_AUX_WIRE",
+      "layer": "top",
+      "center": {
+        "x": -26,
+        "y": -11.3
+      }
+    }
+  ],
+  "results": [
+    {
+      "ref": "C_ADV_PIN25",
+      "counts": {
+        "scanned": 88200,
+        "body": 65394,
+        "fixedMetal": 9182,
+        "drill": 2628,
+        "edgeOrHead": 10984,
+        "scopedClear": 12
+      },
+      "nearestClear": [
+        {
+          "centerMm": [
+            21.55,
+            -14.4
+          ],
+          "side": "bottom",
+          "rotation": 90,
+          "pads": [
+            {
+              "pin": 1,
+              "net": "ADV_1V8_STAR",
+              "centerMm": [
+                21.55,
+                -13.935
+              ]
+            },
+            {
+              "pin": 2,
+              "net": "GND",
+              "centerMm": [
+                21.55,
+                -14.865
+              ]
+            }
+          ],
+          "minimumMatchingAnchorDistanceMm": 1.3130974830529536,
+          "foreignPourWitnesses": []
+        },
+        {
+          "centerMm": [
+            21.3,
+            -15.4
+          ],
+          "side": "top",
+          "rotation": 270,
+          "pads": [
+            {
+              "pin": 1,
+              "net": "ADV_1V8_STAR",
+              "centerMm": [
+                21.3,
+                -14.935
+              ]
+            },
+            {
+              "pin": 2,
+              "net": "GND",
+              "centerMm": [
+                21.3,
+                -15.865
+              ]
+            }
+          ],
+          "minimumMatchingAnchorDistanceMm": 1.5832640335711547,
+          "foreignPourWitnesses": []
+        },
+        {
+          "centerMm": [
+            21.3,
+            -15.45
+          ],
+          "side": "top",
+          "rotation": 270,
+          "pads": [
+            {
+              "pin": 1,
+              "net": "ADV_1V8_STAR",
+              "centerMm": [
+                21.3,
+                -14.985
+              ]
+            },
+            {
+              "pin": 2,
+              "net": "GND",
+              "centerMm": [
+                21.3,
+                -15.915
+              ]
+            }
+          ],
+          "minimumMatchingAnchorDistanceMm": 1.6210259097250728,
+          "foreignPourWitnesses": []
+        },
+        {
+          "centerMm": [
+            21.3,
+            -15.5
+          ],
+          "side": "top",
+          "rotation": 270,
+          "pads": [
+            {
+              "pin": 1,
+              "net": "ADV_1V8_STAR",
+              "centerMm": [
+                21.3,
+                -15.035
+              ]
+            },
+            {
+              "pin": 2,
+              "net": "GND",
+              "centerMm": [
+                21.3,
+                -15.965
+              ]
+            }
+          ],
+          "minimumMatchingAnchorDistanceMm": 1.6594351448610463,
+          "foreignPourWitnesses": []
+        },
+        {
+          "centerMm": [
+            21.3,
+            -15.55
+          ],
+          "side": "top",
+          "rotation": 270,
+          "pads": [
+            {
+              "pin": 1,
+              "net": "ADV_1V8_STAR",
+              "centerMm": [
+                21.3,
+                -15.085
+              ]
+            },
+            {
+              "pin": 2,
+              "net": "GND",
+              "centerMm": [
+                21.3,
+                -16.015
+              ]
+            }
+          ],
+          "minimumMatchingAnchorDistanceMm": 1.6984478208058096,
+          "foreignPourWitnesses": []
+        },
+        {
+          "centerMm": [
+            21.55,
+            -14.4
+          ],
+          "side": "bottom",
+          "rotation": 270,
+          "pads": [
+            {
+              "pin": 1,
+              "net": "ADV_1V8_STAR",
+              "centerMm": [
+                21.55,
+                -14.865
+              ]
+            },
+            {
+              "pin": 2,
+              "net": "GND",
+              "centerMm": [
+                21.55,
+                -13.935
+              ]
+            }
+          ],
+          "minimumMatchingAnchorDistanceMm": 1.712666050343733,
+          "foreignPourWitnesses": []
+        },
+        {
+          "centerMm": [
+            21.3,
+            -15.6
+          ],
+          "side": "top",
+          "rotation": 270,
+          "pads": [
+            {
+              "pin": 1,
+              "net": "ADV_1V8_STAR",
+              "centerMm": [
+                21.3,
+                -15.135
+              ]
+            },
+            {
+              "pin": 2,
+              "net": "GND",
+              "centerMm": [
+                21.3,
+                -16.065
+              ]
+            }
+          ],
+          "minimumMatchingAnchorDistanceMm": 1.7380233024905047,
+          "foreignPourWitnesses": []
+        },
+        {
+          "centerMm": [
+            21.3,
+            -15.4
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "pin": 1,
+              "net": "ADV_1V8_STAR",
+              "centerMm": [
+                21.3,
+                -15.865
+              ]
+            },
+            {
+              "pin": 2,
+              "net": "GND",
+              "centerMm": [
+                21.3,
+                -14.935
+              ]
+            }
+          ],
+          "minimumMatchingAnchorDistanceMm": 2.36129731291932,
+          "foreignPourWitnesses": []
+        },
+        {
+          "centerMm": [
+            21.3,
+            -15.45
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "pin": 1,
+              "net": "ADV_1V8_STAR",
+              "centerMm": [
+                21.3,
+                -15.915
+              ]
+            },
+            {
+              "pin": 2,
+              "net": "GND",
+              "centerMm": [
+                21.3,
+                -14.985
+              ]
+            }
+          ],
+          "minimumMatchingAnchorDistanceMm": 2.4061847393747633,
+          "foreignPourWitnesses": []
+        },
+        {
+          "centerMm": [
+            21.3,
+            -15.5
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "pin": 1,
+              "net": "ADV_1V8_STAR",
+              "centerMm": [
+                21.3,
+                -15.965
+              ]
+            },
+            {
+              "pin": 2,
+              "net": "GND",
+              "centerMm": [
+                21.3,
+                -15.035
+              ]
+            }
+          ],
+          "minimumMatchingAnchorDistanceMm": 2.451270078959069,
+          "foreignPourWitnesses": []
+        },
+        {
+          "centerMm": [
+            21.3,
+            -15.55
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "pin": 1,
+              "net": "ADV_1V8_STAR",
+              "centerMm": [
+                21.3,
+                -16.015
+              ]
+            },
+            {
+              "pin": 2,
+              "net": "GND",
+              "centerMm": [
+                21.3,
+                -15.085
+              ]
+            }
+          ],
+          "minimumMatchingAnchorDistanceMm": 2.496542609289896,
+          "foreignPourWitnesses": []
+        },
+        {
+          "centerMm": [
+            21.3,
+            -15.6
+          ],
+          "side": "top",
+          "rotation": 90,
+          "pads": [
+            {
+              "pin": 1,
+              "net": "ADV_1V8_STAR",
+              "centerMm": [
+                21.3,
+                -16.065
+              ]
+            },
+            {
+              "pin": 2,
+              "net": "GND",
+              "centerMm": [
+                21.3,
+                -15.135
+              ]
+            }
+          ],
+          "minimumMatchingAnchorDistanceMm": 2.541992328863328,
+          "foreignPourWitnesses": []
+        }
+      ],
+      "nearestPourRework": []
+    }
+  ],
+  "limits": [
+    "No native/source/copper/guard write",
+    "Only independent part poses, not joint placement",
+    "Locality rank is geometric, not inductance or signal-integrity qualification",
+    "All current62 fixed copper retained; existing current62 failures remain",
+    "Actual62 quiet-west-cap and TOP REXT positions may change; any result must be rebound to the new native",
+    "Unknown body avoidance radius3mm is a screening reservation, not a manufacturer envelope",
+    "Paste/mask/assembly/topology/routing/return-path checks remain"
+  ],
+  "manufacturingHold": true
+}

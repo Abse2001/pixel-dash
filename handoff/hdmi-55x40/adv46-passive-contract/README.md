@@ -32,6 +32,32 @@ schema implementations with all fields retained. These checks establish source
 and template consistency; they are not routing, DRC, export, simulation, or
 electrical qualification.
 
+The subsequent read-only placement screen retains all actual held62 copper,
+drills, and fixed component bodies. `search-poses-coarse-v1.py` is the exact
+hash-pinned producer of `pose-opportunities.json`: 268,272 poses on a .2mm
+grid. The parameterized `search-poses.py` adds .05mm fine-grid searches for
+pins11,12,25 (264,600 additional poses). Every prospective land is excluded
+from all 438 protected regions, clears all bores by .2mm, and clears other
+component assembly lands by .15mm even on the same net. Same-net land sharing
+is not an implicit assembly exception. Plane-rework candidates are recorded
+separately and have not been cut.
+
+The fine screen finds 12 clear pin25 candidates (nearest bottom centre
+21.55,-14.4, rotation90); it finds no clear pin11/pin12 candidate within this
+bounded 2.6mm neighbourhood. Pin12 has 166 candidates requiring plane rework.
+The current TOP REXT and all other held62 geometry remain fixed in these
+screens. This is not a proof that the board cannot fit these capacitors.
+
+`joint-pack.py` checks the recorded nearest candidates against each other.
+It correctly finds **no complete joint placement**: two bypasses lack clear
+individual sites, and four candidate-pair conflicts remain. These concern
+pin1 versus pulldown18, pin51 versus pulldowns5/6, and pulldown5 versus6.
+Pulldowns may be placed elsewhere on their actual signal nets; a useful next
+screen is near the translator outputs instead of the receiver pins. The
+script's search is limited to up to24 recorded nearest poses per owner, so
+its no-fit result must not be generalized to the board. No candidate has
+been placed in the native file, and no final-board simulation has been run.
+
 Reproduce with the pinned Python environment:
 
 ```sh
@@ -39,6 +65,14 @@ python build-contract.py "$NATIVE62_GZ" "$PASSIVE_CATALOGUE" contract.json
 python verify.py "$NATIVE62_GZ" contract.json /tmp/hdmi-adv46-source.json verification.json
 bun ../primary-power-source-contract/check-schema.mjs /tmp/hdmi-adv46-source.json \
   "$TOP_SCHEMA" "$NESTED_SCHEMA" > source-schema.json
+python search-poses-coarse-v1.py "$NATIVE62_GZ" contract.json "$PRIMARY95_DIR" \
+  "$PIPELINE_MODULE" pose-opportunities.json
+python search-poses.py "$NATIVE62_GZ" contract.json "$PRIMARY95_DIR" \
+  "$PIPELINE_MODULE" pin25-fine-opportunities.json --only C_ADV_PIN25 --step .05
+python search-poses.py "$NATIVE62_GZ" contract.json "$PRIMARY95_DIR" \
+  "$PIPELINE_MODULE" pin11-12-fine-opportunities.json --only C_ADV_PIN11,C_ADV_PIN12 --step .05
+python joint-pack.py contract.json pose-opportunities.json joint-pack-result.json \
+  --extra pin25-fine-opportunities.json --extra pin11-12-fine-opportunities.json
 ```
 
 All five input hashes/schema identities are recorded in the output receipts.

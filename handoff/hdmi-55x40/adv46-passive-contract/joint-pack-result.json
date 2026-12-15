@@ -1,0 +1,98 @@
+{
+  "scope": "Bounded read-only joint packing of recorded held62 clear passive poses.",
+  "producerSha256": "5527126efcf1fe22c526df2f065f3e460dbff1cb0b8a8364c2588407f3db1dfc",
+  "contractSha256": "47dd59362e1d1988f0f6475408231d9c49950423320dac4297a14939bd65cab5",
+  "poseInputSha256": "410d575c27361adf490dea9bd2f013ed39897ac8d911a71ab95932ea217bfb8b",
+  "extraPoseInputSha256": [
+    "526197439e5ff8bacf8cf7103fd23c707e8128b06666a654dca1447c2638cbc4",
+    "65866c80c65e1e4cd171843f6eb329a5293ed2d67785d48491e605cd6f246acb"
+  ],
+  "nativeSha256": "e5fd693bcc4eb25474ea7d4dbd9e39af6e8c3f913732e18fb2d83b7d62ab25ce",
+  "candidateCounts": {
+    "R_ADV_PCLK": 24,
+    "R_ADV_SDA": 24,
+    "R_ADV_SCL": 24,
+    "R_ADV_DDCSDA": 24,
+    "R_ADV_DDCSCL": 24,
+    "R_ADV_HPD": 24,
+    "R_VIDEO_OE": 24,
+    "R_ISO_OFF_0": 24,
+    "R_ISO_OFF_1": 24,
+    "R_ISO_OFF_2": 24,
+    "R_ISO_OFF_3": 24,
+    "R_ISO_OFF_4": 24,
+    "R_ISO_OFF_5": 2,
+    "R_ISO_OFF_6": 2,
+    "R_ISO_OFF_7": 24,
+    "R_ISO_OFF_8": 24,
+    "R_ISO_OFF_9": 24,
+    "R_ISO_OFF_10": 24,
+    "R_ISO_OFF_11": 24,
+    "R_ISO_OFF_12": 24,
+    "R_ISO_OFF_13": 24,
+    "R_ISO_OFF_14": 24,
+    "R_ISO_OFF_15": 24,
+    "R_ISO_OFF_16": 24,
+    "R_ISO_OFF_17": 24,
+    "R_ISO_OFF_18": 8,
+    "R_ISO_OFF_19": 24,
+    "C_ADV_PIN1": 10,
+    "C_ADV_PIN11": 0,
+    "C_ADV_PIN31": 24,
+    "C_ADV_PIN51": 4,
+    "C_ADV_PIN12": 0,
+    "C_ADV_PIN13": 8,
+    "C_ADV_PIN15": 24,
+    "C_ADV_PIN19": 12,
+    "C_ADV_PIN25": 12,
+    "C_ISO_A0": 24,
+    "C_ISO_A1": 24,
+    "C_ISO_A2": 24,
+    "C_ISO_A3": 24,
+    "C_ISO_A4": 24,
+    "C_ISO_B0": 24,
+    "C_ISO_B1": 24,
+    "C_ISO_B2": 24,
+    "C_ISO_B3": 24,
+    "C_ISO_B4": 24
+  },
+  "all46JointPackFound": false,
+  "eligibleSubsetPacked": false,
+  "missingIndividualSites": [
+    "C_ADV_PIN11",
+    "C_ADV_PIN12"
+  ],
+  "eligibleCount": 44,
+  "unavoidableRecordedCandidatePairConflicts": [
+    [
+      "C_ADV_PIN1",
+      "R_ISO_OFF_18"
+    ],
+    [
+      "C_ADV_PIN51",
+      "R_ISO_OFF_5"
+    ],
+    [
+      "C_ADV_PIN51",
+      "R_ISO_OFF_6"
+    ],
+    [
+      "R_ISO_OFF_5",
+      "R_ISO_OFF_6"
+    ]
+  ],
+  "boundedSearchExhausted": true,
+  "limitReached": false,
+  "visits": 1,
+  "elapsedSeconds": 0.025174386000344384,
+  "selected": [],
+  "selectedCount": 0,
+  "limits": [
+    "Read-only independent candidate packing, not native placement or routes",
+    "Uses only up to24 recorded nearest clear poses per part; no-fit is not proof of infeasibility",
+    "Same-side body gap.1mm and all intercomponent assembly lands.15mm including same-net lands",
+    "No new vias; current fixed copper and all438 protected regions screened by upstream pose producer",
+    "Manufacturing mask/paste, new routes, decoupling return/loop, SI and final complete export gates remain"
+  ],
+  "manufacturingHold": true
+}
