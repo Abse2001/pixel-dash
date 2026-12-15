@@ -1,0 +1,54 @@
+{
+  "kind": "USER_ACCEPTANCE_OF_RETAINED_HISTORICAL_TX2_SEPARATE_FEED_PILOT",
+  "userInstruction": "I think the current -44.76 is ok you can try to make it better but we can keep this",
+  "instructionReceivedVia": "Parent coordinator forwarded explicit user acceptance",
+  "acceptedResultDb": -44.76,
+  "acceptedResultScope": "Retain this historical TX2 separate-feed pilot result; further improvement optional",
+  "pilotNativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "pilotDeckSha256": "95445546e28db6b3700d3d46ee48546041bba3d43641839528718921d206985d",
+  "parentDeckSha256": "ade4760f2b85a8c75e9a9f3752ad6e2724ae670b71c6818c5dab1f6385554be7",
+  "lastSolverStep": 14256,
+  "plannedHorizonNs": 0.33716723039999996,
+  "capReached": true,
+  "sealedRawCaptures": 12,
+  "formerBenchmarkDb": -50,
+  "formerBenchmarkStillMandatoryForThisRetainedPilot": false,
+  "historicalMeasurementsAndFormerBenchmarkReceiptsEdited": false,
+  "noNewGlobalResidualThresholdDefined": true,
+  "inputs": {
+    "recovered-tmds/tx2-separate-pilot-evidence.tar.gz": {
+      "sha256": "73e6a13163cf22f11fd806bfd746201087d1312f144a936ce328406a7f8637d6",
+      "bytes": 197825
+    },
+    "recovered-tmds/tx2-separate-reference.tar.gz": {
+      "sha256": "7f95f074abbbea82b77de189d4fa0e17cf46de945d12a8bafca63ac1a4110848",
+      "bytes": 4360
+    },
+    "continuation/saved-si-audit.json": {
+      "sha256": "eb60481685a3d610908c5ab6029d4ee84919d42afe3cb85d55c5627d430cd123",
+      "bytes": 5804
+    },
+    "continuation/pilot-run-contract.json": {
+      "sha256": "879679eb1ffc125e3796d974c57f455afe8e37cca615a396d74d2aaaa3f4cc08",
+      "bytes": 361
+    },
+    "layout-zero-clearance.engineering-delta.json.gz": {
+      "sha256": "905ce8281af90c8b2f510eda5e6ef28961120197d4a6c3c56dcbfb783fbb0825",
+      "bytes": 5059617
+    },
+    "layout-118.circuit.json.gz": {
+      "sha256": "d6dc65835a71c225a7fe78d94fddf6c518cb4d578a0a05a3cc5d889648cebc3a",
+      "bytes": 12479582
+    }
+  },
+  "scopeExclusions": [
+    "New ADV layout or any geometry beyond the bound historical pilot",
+    "TX0/TX1/CLK qualification",
+    "Calibrated full-path HDMI or receiver settling",
+    "Mounted hardware, EMC, eye or manufacturing qualification"
+  ],
+  "solverRerun": false,
+  "geometryChanged": false,
+  "fullHdmiQualified": false,
+  "manufacturingApproval": false
+}

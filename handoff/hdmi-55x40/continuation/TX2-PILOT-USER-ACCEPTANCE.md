@@ -1,0 +1,7 @@
+# Retained TX2 pilot accepted by the user
+
+The user said: “I think the current -44.76 is ok you can try to make it better but we can keep this”. This accepts retaining the historical TX2 separate-feed pilot at **−44.76 dB**. Further improvement is optional; reaching−50 dB is no longer a mandatory acceptance condition for this retained pilot. This does not define a universal residual threshold for future runs.
+
+The retained result reached step14,256 at the planned0.337167ns cap. Its plan binds exact native `957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8` and pilot deck `95445546e28db6b3700d3d46ee48546041bba3d43641839528718921d206985d`. Exact deck bytes remain unrecovered. The [sealed pilot archive with full12 raw captures](../recovered-tmds/tx2-separate-pilot-evidence.tar.gz), [reference plan archive](../recovered-tmds/tx2-separate-reference.tar.gz), [independent saved-data audit](saved-si-audit.json), [settling reduction](pilot-settling-reduction.json) and [exact geometry reconstruction delta](../layout-zero-clearance.engineering-delta.json.gz) remain preserved. The companionJSON binds these evidence/input hashes. No measured data, frozen historical criterion, geometry or solver result was rewritten.
+
+Acceptance applies to this pilot. New ADV geometry, TX0/TX1/CLK, receiver settling, calibrated full-path HDMI, mounted hardware and manufacturing remain unqualified. Historical receiver-tail/calibration limitations stay recorded; they are not evidence that the user rejected this accepted pilot result. Manufacturing HOLD.
