@@ -2,6 +2,8 @@
 
 ## Current independent reviews and candidate repair
 
+The [bounded PMIC relocation search](pmic-floorplan-search/README.md) is a read-only21-part/89-land proposal on v11. Its explicit core-capacitor sideflip preserves global pin coordinates/nets and passes the scoped neighbor screen, but the selected PMIC transform still has39 pad and13 native-body conflicts. Three negative controls replay successfully. It is not a pass for a subsequent SI native trial, screw-head clearance or full placement.
+
 The [separate closer-COUT85-land trial review](carrier-ldo-closeout-manufacturing-review/README.md) preserves the current AVC-source ledger mismatch and a new manufacturing-only overlay without native adoption. Converter/schema/geometry checks pass, but four same-net paste overlaps retain a process hold, and the power trial still has188 projected copper/32drill conflicts. The earlier83-land CAM is not evidence for this trial.
 
 The [carrier LT3041 manufacturing fragment review](carrier-ldo-manufacturing-review/README.md) preserves the separate27-part power proposal and its repaired standalone budget dependency. Its15-land pin/orientation audit, two schema checks and actual fragment CAM pass with all83 copper lands unchanged. RPW/LT3041/DBV aperture transfer and candidate passive paste remain subject to stencil/process qualification; the power fragment is not adopted into a common native board.
