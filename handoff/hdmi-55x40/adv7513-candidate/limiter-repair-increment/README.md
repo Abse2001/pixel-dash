@@ -1,0 +1,13 @@
+# Limiter placement regression repaired
+
+Native `8e7deae0f92fe9152d22b1a14088e6738e155ceba486d223dd8f4ff8834b87d3` is selected only for continued engineering in the INCOMPLETE ADV lineage. It repairs all five new short-pair regressions in rejected v8. It remains separate from the original MS7210 board.
+
+The actual-copper placement search moved the bottom limiter to (23.25,-7.75), its ILIM resistor to (26.25,-7.75), and input capacitor to (23.25,-10.35). The ten pads have zero retained non-pour copper or foreign-drill findings in that search. Selected surface pours were carved with 0.101 mm clearance, outside the 0.5 mm projected DDR guard. The existing eight-pin TCA placement remains bottom (18.5,-16.5); only its two power routes were rerouted. All six clear signal/ground routes remain.
+
+Independent postchecks pass all eight actual new routes: foreign copper at least 0.1 mm and foreign drills at least 0.2 mm. All eight pin mappings, 1550 protected/fixed objects and the approved eighteen-record DDR ledger pass. Current new-record schema and source-only power binding pass. No drills were added.
+
+Actual full copper still fails: 230 metal nets, 72 disconnected nets and 102 short contacts. Against the cleaned foundation's 72/117, there are no new short pairs and no worsened group counts. The expanded new/moved-pad screen finds 342 foreign spacing findings and zero internal new-pad findings. The actual production export entrypoint rejects with 591 DFM findings, versus 606 on rejected v8 and 655 on the foundation; it emits no artwork archive. Production DFM counts are not interchangeable with the spacing screen.
+
+Reconstruct the compact delta directly from immutable original957df71c. To reproduce the repair from v8: move-limiter-cohort.py --center 23.25 -7.75 --unroute-carrier-power; clear-surface-pours.py --only-refs U_CARRIER_LIMIT R_CARRIER_ILIM C_CARRIER_LIMIT_IN; route-carrier-i2c.py --existing-placement --route-pins 1 8 --refill-all-surface-pours. Use fresh output directories at each step. Run the bound checker, schema, placement, route, source binding and actual-export entrypoints. Tool hashes and native-bound receipts are preserved.
+
+The historical precision carrier buck still appears in this trial and is being superseded independently by the LT3041 carrier LDO architecture. No obsolete buck routes were added. The TCA decouplers still require relocation near the moved chip; the ADV floorplan/cohort, unplaced passives, hardware interlock/control isolation, complete power and video routing, DC/thermal/brownout analysis and mounted evidence remain open. This packet is not a full-board or manufacturing pass. Manufacturing HOLD remains.
