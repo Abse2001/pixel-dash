@@ -1,0 +1,32 @@
+From: Abse board support <noreply@abse.local>
+Subject: [PATCH] drm/tilcdc: explicit fixed-board opposite capture edge
+
+--- a/drivers/gpu/drm/tilcdc/tilcdc_external.c
++++ b/drivers/gpu/drm/tilcdc/tilcdc_external.c
+@@ -38,6 +38,14 @@
+ 		.sync_edge              = 0,
+ 		.sync_ctrl              = 1,
+ 		.raster_order           = 0,
++};
++
++/* Fixed RGB565 ADV7513 board: data launch and receiver capture use opposite edges. */
++static const struct tilcdc_panel_info panel_info_adv7513_fixed = {
++	.ac_bias = 255, .ac_bias_intrpt = 0, .dma_burst_sz = 16,
++	.bpp = 16, .fdd = 0x80, .tft_alt_mode = 0,
++	.invert_pxl_clk = 1, .sync_edge = 0, .sync_ctrl = 1,
++	.raster_order = 0,
+ };
+ 
+ static
+@@ -98,7 +106,10 @@
+ 	if (ret)
+ 		return ret;
+ 
+-	tilcdc_crtc_set_panel_info(priv->crtc, &panel_info_default);
++	if (of_property_read_bool(ddev->dev->of_node, "abse,invert-pixel-clock"))
++		tilcdc_crtc_set_panel_info(priv->crtc, &panel_info_adv7513_fixed);
++	else
++		tilcdc_crtc_set_panel_info(priv->crtc, &panel_info_default);
+ 
+ 	priv->external_connector =
+ 		tilcdc_encoder_find_connector(ddev, priv->external_encoder);

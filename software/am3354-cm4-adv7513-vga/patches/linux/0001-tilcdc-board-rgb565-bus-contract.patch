@@ -1,0 +1,19 @@
+From: Abse board support <noreply@abse.local>
+Subject: [PATCH] drm/tilcdc: honor fixed RGB565-only board wiring
+
+--- a/drivers/gpu/drm/tilcdc/tilcdc_drv.c
++++ b/drivers/gpu/drm/tilcdc/tilcdc_drv.c
+@@ -286,6 +286,13 @@
+ 				ARRAY_SIZE(tilcdc_legacy_formats);
+ 			bpp = 16; /* This is just a guess */
+ 		}
++	}
++
++	/* This board physically carries sixteen RGB565 data wires. */
++	if (of_property_read_bool(node, "abse,rgb565-only")) {
++		priv->pixelformats = tilcdc_rev1_formats;
++		priv->num_pixelformats = ARRAY_SIZE(tilcdc_rev1_formats);
++		bpp = 16;
+ 	}
+ 
+ 	if (of_property_read_u32(node, "max-bandwidth", &priv->max_bandwidth))
