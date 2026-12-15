@@ -1,0 +1,83 @@
+{
+  "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "scope": "Read-only original-MS release audit; archived evidence reviewed, fresh lightweight source/body gates only. No geometry/source/tool mutations or repeated copper solver.",
+  "actualOriginalSource": {
+    "sourceComponents": 276,
+    "pcbComponents": 276,
+    "unplaced": 0,
+    "passed": true
+  },
+  "freshR5Body": {
+    "components": 276,
+    "known": 259,
+    "unknown": 6,
+    "conflicts": 12,
+    "axisFailures": 0,
+    "passed": false
+  },
+  "archivedOriginalConnectivity": {
+    "nets": 206,
+    "disconnected": 0,
+    "contacts": 0,
+    "freshRadiusAwareReplayPassed": true
+  },
+  "archivedBaseAnalyticDfmFindings": 0,
+  "archivedBaseDrill": {
+    "historicalScopedFindings": 0,
+    "broaderAllPrimitivePoint2ScreenFindings": 297,
+    "scope": "Foreign-net traces all layers, inner pours/via lands only. Outer pads/pours are separate categories; universal zero not claimed."
+  },
+  "fittedNativeIdentities": {
+    "1.8": "850e9f8cc33b0cdf3b561b5e075b5fe397d9cb824be2870e47b9d67b235aee33",
+    "3.3": "5f0dbdccd268ae7019fff969cc395c500adc8f9d9bc7bdc8e57471a0b83cc53e"
+  },
+  "fittedArtwork": "Both generated and actual CAM audited under stated historical scopes; not identical to base957 or current strict all-body release approval.",
+  "factoryFileReadiness": false,
+  "manufacturingApproval": false,
+  "receipts": [
+    {
+      "path": "handoff/hdmi-55x40/rounded-copper-review/original-native-replay.json",
+      "sha256": "b5af150adda6561bbc6599388f4e7c667b21d9f57992ff4396a28485902633d4"
+    },
+    {
+      "path": "handoff/hdmi-55x40/exact-recovery/checks/source-bound-connectivity-summary.json",
+      "sha256": "54aff39520814970ab0c29cbd0c1cac33b9278e50c0e8b506b20c3ae4a9335af"
+    },
+    {
+      "path": "handoff/hdmi-55x40/exact-recovery/coordinator/base-analytic-dfm.json",
+      "sha256": "494f657c5185e91124596d34cef43d1a2c0ba0c48c30f4d29410fb572ef9b46d"
+    },
+    {
+      "path": "handoff/hdmi-55x40/exact-recovery/checks/scoped-native-drill-audit.json",
+      "sha256": "566689e9575ff7a2d5665c0d8dafbf33ad848823d65f00215494193eb7e40676"
+    },
+    {
+      "path": "handoff/hdmi-55x40/toolchain-repair/real-export-1.8/audit.json",
+      "sha256": "dd97bc5126a852b25ecdc3a0a673b35966e29690558f535e21923be7eff35951"
+    },
+    {
+      "path": "handoff/hdmi-55x40/toolchain-repair/real-export-1.8/export-readiness.json",
+      "sha256": "092c999d08b1aad189743b28e44d5b12059bfdaf8bd4a81b4f392e46abf51949"
+    },
+    {
+      "path": "handoff/hdmi-55x40/toolchain-repair/real-export-3.3/audit.json",
+      "sha256": "218f1bbf2c1bd2995ed7a01e279ff57e578e9a56ba23aebb65e909ba576cede5"
+    },
+    {
+      "path": "handoff/hdmi-55x40/toolchain-repair/real-export-3.3/native-fabrication-check.json",
+      "sha256": "2f2b3e76f86e7f894792cfc7b756c91940fab6f0b89f304e0fe90099e3ece753"
+    },
+    {
+      "path": "handoff/hdmi-55x40/toolchain-repair/real-export-3.3/export-readiness.json",
+      "sha256": "79cd58059da1c1249b7dc5f025e1c09073db53ad77c093f0e7a8b73c8def9738"
+    },
+    {
+      "path": "handoff/hdmi-55x40/release-gate-v2-r5/r5-ms-3.3-all-bodies.json.gz",
+      "sha256": "80726c54d56d860bb771710c97f7e3f3bef63877d0a49cd4ae39bdc4827a45ca"
+    },
+    {
+      "path": "handoff/hdmi-55x40/release-gate-v2/ms-evidence-integrity-replay.json",
+      "sha256": "eece7d6dde3e2ededbb3b8bd4311202ba97bee69b6b6bdb41df5f914faf8665a"
+    }
+  ]
+}
