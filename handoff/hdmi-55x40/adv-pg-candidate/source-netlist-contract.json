@@ -34,8 +34,8 @@
       }
     },
     "R_VIDEO_SW_DISABLE": {
-      "mpn": "TNPW040210K0BEED",
-      "ohm": 10000,
+      "mpn": "TNPW04022K20BEED",
+      "ohm": 2200,
       "pins": {
         "1": "GPIO_IO",
         "2": "SW_ADV_VIDEO_OE_N"
@@ -327,5 +327,6 @@
   "gpioBankTotalStressA": 0.25,
   "additionalDriverCurrentWithinBankEnvelopeNotAddedAgain": true,
   "postLimiterCarrierBudgetA": 0.216,
-  "adv3v3LoadBeforeLimiterEngineeringA": 0.005
+  "adv3v3LoadBeforeLimiterEngineeringA": 0.005,
+  "softwareDisableProfile": "GPIO_IO3.3Vonly;1.8Vprofileunqualified"
 }

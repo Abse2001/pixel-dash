@@ -39,6 +39,11 @@ switch_current=3.465/(10000*(1-.0045))+5e-6
 low_oe=.4+switch_current*4.5+.002
 off_oe=3.135-(5e-6+2e-6)*10000*(1+.0045)
 buffer_off_oe=3.135-(5e-6+10e-6)*10000*(1+.0045)
+sw_r=2200.;sw_dev=.001+.0025+.001+.02/sw_r
+sw_drop=(210e-6+5e-6)*sw_r*(1+sw_dev)
+assert sw_drop<.6 and 3.087-sw_drop>2
+sw_sink=3.465/(sw_r*(1-sw_dev))+5e-6
+assert sw_sink<.006
 # Two monitor weakpullups max10uAeach;100kPD prevents PGhigh atRAW0.
 pg_when_raw0=20e-6/(1/(10000*(1+.0045))+1/(100000*(1+.0045)))
 assert low_oe<.8 and min(off_oe,buffer_off_oe)>2 and pg_when_raw0<.45
@@ -71,6 +76,21 @@ r=dict(candidate='RAW_VCCA_LT3045_QUADMONITOR_TMUX_SOURCE_CONTRACT_NOT_ADOPTED',
  'tmuxControlTransitionMaxNsAtDataSheetFixture':80,'tmuxTestLoadPf':15,
  'tmuxPowerOnMaxUsAt1usSupplyRamp':60,'tmuxPowerOffMaxUsAt1usSupplyRamp':4,
  'hostBufferIoffMaxA':10e-6,'hostBufferSupplyMaxStaticPlusDeltaAllowanceA':.000510,
+ 'softwareDisablePullupOhm':sw_r,'softwareDisablePullupMpn':'TNPW04022K20BEED',
+ 'softwareDisablePullupTotalDeviation':sw_dev,
+ 'hostV17ResetState':'L:highZwithpulldown;resetreleaseL/mode7',
+ 'hostV17Bank':'VDDSHV3 configured3.3Vonly',
+ 'hostResetPulldownMaxA':210e-6,'bufferInputLeakageMaxA':5e-6,
+ 'softwareInputResetWorstDropV':sw_drop,
+ 'softwareInputAt3p135V':3.135-sw_drop,'softwareInputAtPgMinimum3p087V':3.087-sw_drop,
+ 'softwareInputVihMarginAtPgMinimumV':3.087-sw_drop-2,
+ 'softwareEnabledSinkMaxA':sw_sink,'hostVolMaxAtSixMilliampFixtureV':.45,
+ 'threePointThreeGpioProfileOnly':True,'onePointEightProfileNotAdoptedOrScreened':True,
+ 'bufferIccMaxTenMicroampOnlyAtInputGroundOr5p5V':True,
+ 'bufferDeltaIccMax500MicroampOnlyAtInputVccMinus0p6V':True,
+ 'resetDropBelow0p6VDoesNotCreateUnstatedUniversalAnalogIccGuarantee':True,
+ 'hostLow0p45VFixtureIsNotExactGroundIccFixture':True,
+ 'controlQuiescentAndTransitionsStillRequireMeasurement':True,
  'oeRiseEngineeringCapBudgetPf':50,'oeRiseToVihEngineeringSeconds':rise_to_vih,
  'oeCapacitanceAndNonFixtureTimingQualified':False},
  monitors={'vccNet':'VIN_5V','dvccNet':'GND','rdisNet':'VIN_5V','resetOutputs':'WIRED_VIDEO_RAILS_OK',

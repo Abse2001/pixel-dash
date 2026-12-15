@@ -10,7 +10,7 @@ oldadv=.270+1.89/(35800*(1-.0045))+.001
 newadv=r['thermal']['outputCurrentEngineeringA']+.025+.000102
 raw=old['rawBuckOutputTotalA']-.005+(newadv-oldadv)+.040+3.465/10000+7e-6+3.465/110000+3.465/.8e6
 newrawin=raw*3.465/(4.75*.85);extracarrier=.005+3.45/(40700+7500)
-extragpio=.000510+3.465/(10000*(1-.0045))+3.465/.8e6
+extragpio=.000510+3.465/(r['gate']['softwareDisablePullupOhm']*(1-r['gate']['softwareDisablePullupTotalDeviation']))+3.465/.8e6
 pgvin=2*.000210+.000070+.000024+.000020
 base=old['auxiliaryInputTotalEngineeringA']-.040-old['rawBuckInputAllowanceA']+newrawin+extracarrier+extragpio+pgvin
 pullups=5*3.465/(1800*.99);mainpmic=.38161999133175734+extragpio
