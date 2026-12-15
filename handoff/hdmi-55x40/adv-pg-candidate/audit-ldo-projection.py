@@ -35,6 +35,9 @@ for q in [q for q in f if q['type']=='pcb_component']:
   bx,by=b['center']['x'],b['center']['y'];bw,bh=b['width'],b['height'];body_source='nativeFootprintEnvelopeConservative'
   if ns['pc'][b['pcb_component_id']]=='C_OSC0_OUT':bw,bh=.70,1.20;body_source='Conservative0402cap1.20x.70rot90; exactmanufacturerbodypending'
   if ns['pc'][b['pcb_component_id']]=='C_BULK_3V3':bw,bh=1.8,1.0;body_source='SamsungCL10A106K0603max1.8x1.0'
+  if ns['pc'][b['pcb_component_id']]=='C_PMIC_LDOIN':
+   source=next(t for t in r if t['type']=='source_component' and t['source_component_id']==b['source_component_id']);assert source['manufacturer_part_number']=='CL10A106KP8NNNC'
+   bw,bh=(1.0,1.8) if b.get('rotation',0)%180==90 else (1.8,1.0);body_source='ExplicitCL10A106Kconservative1.8x1.0(upwardfrompreserved1.75x.95catalog),actualrotation'
   if ns['pc'][b['pcb_component_id']]=='R_PU_SD_PWR_ON':bw,bh=.60,1.10;body_source='Conservative0402res1.10x.60rot90; exactmanufacturerbodypending'
   bg=box(bx-bw/2,by-bh/2,bx+bw/2,by+bh/2);gap=g.distance(bg)
   if gap<.15-1e-9:bodyhits.append(dict(component=q['pcb_component_id'],retained=ns['pc'][b['pcb_component_id']],gapMm=gap,retainedBodyContract=body_source))

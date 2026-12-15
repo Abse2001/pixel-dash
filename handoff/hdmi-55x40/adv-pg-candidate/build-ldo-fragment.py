@@ -21,12 +21,12 @@ passive2('R_ADV_SET_A','TNPU0603 18K2 0.02% T-20 ET1 e3',19.3,-.5,'bottom','ADV_
 passive2('R_ADV_SET_TRIM','TNPW0402150RBEED',18.0,-3.4,'bottom','ADV_SET_MID','GND',150)
 passive2('C_ADV_SET','CL05B104KO5NNNC',19.3,-2.1,'bottom','ADV_SET','GND',100e-9,cap=True)
 passive2('R_ADV_BLEED','TNPW04021K50BEED',21,-2.2,'bottom','ADV_1V8_RAW','GND',1500)
-for name,x in [('C_ADV_1V8_OUT_A',21),('C_ADV_1V8_OUT_B',24)]:
- passive2(name,'CL31B226KPHNNNE',x,.8,'top','ADV_1V8_RAW','GND',22e-6,'1206',True,True)
+comp('C_ADV_1V8_OUT_A','CL31B226KPHNNNE',19.5,-.45,'top',[3.4,1.8],[(1,'1',1.5,0,1.2,1.8,'ADV_1V8_RAW'),(2,'2',-1.5,0,1.2,1.8,'GND')],'simple_capacitor',22e-6)
+passive2('C_ADV_1V8_OUT_B','CL31B226KPHNNNE',23.4,-.45,'top','ADV_1V8_RAW','GND',22e-6,'1206',True,False)
 for q in records:
  if q['type']=='pcb_component':
   if q['source_component_id']=='source_component_advpg_U_ADV_1V8':q['rotation']=270
-  if q['source_component_id'] in ['source_component_advpg_C_ADV_1V8_OUT_A','source_component_advpg_C_ADV_1V8_OUT_B']:q['rotation']=270
+  if q['source_component_id']=='source_component_advpg_C_ADV_1V8_OUT_A':q['rotation']=180
 b=json.dumps(records,separators=(',',':')).encode();(root/'adv-ldo.fragment.json').write_bytes(b)
 c=dict(kind='LT3045_ADV_SUPPLY_SOURCE_LAND_TRIAL_NOT_ADOPTED',fragmentSha256=hashlib.sha256(b).hexdigest(),
  parts=locations,retireOldOwnedNames=['U_ADV_1V8','C_ADV_1V8_IN','C_ADV_1V8_OUT','R_ADV_FB_UP','R_ADV_FB_DN'],
