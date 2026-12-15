@@ -20,7 +20,7 @@ with tempfile.TemporaryDirectory(prefix='component-controls-') as temp:
   results.append({'test':name,'expectedExitCode':r.returncode,'syntheticFixtureOnly':True,'completeOrderableBomPassed':False,'manufacturingApproval':False})
 spec=importlib.util.spec_from_file_location('audit',tool);m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
 assert math.isclose(m.nominal('1uF','capacitance'),1e-6,rel_tol=1e-12) and math.isclose(m.nominal('0.47uH','inductance'),.47e-6,rel_tol=1e-12)
-for value,kind in [('ferrite_90ohm_at100MHz','inductance'),('unknown','capacitance')]:
+for value,kind in [('ferrite_90ohm_at100MHz','inductance'),('unknown','capacitance'),('1uF1garbage','capacitance')]:
  try:m.nominal(value,kind)
  except ValueError:pass
  else:raise AssertionError('Unknown nominal accepted')

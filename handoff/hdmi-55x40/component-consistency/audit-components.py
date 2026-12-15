@@ -8,8 +8,8 @@ def nominal(value,kind):
  if isinstance(value,(float,int)):return float(value)
  unit={'capacitance':'F','inductance':'H','resistance':'ohm'}[kind]
  text=str(value).replace('µ','u').replace('Ω','ohm')
- pattern=r'^([0-9]+(?:\.[0-9]+)?)([pnumkM]?)(?:'+unit+r')(?:$|_|[0-9%])'
- m=re.match(pattern,text)
+ pattern=r'^([0-9]+(?:\.[0-9]+)?)([pnumkM]?)(?:'+unit+r')(?:_[A-Za-z0-9_]+|[0-9.]+%)?$'
+ m=re.fullmatch(pattern,text)
  if not m:raise ValueError('Unsupported explicit nominal '+kind+': '+text)
  return float(m[1])*{'':1,'p':1e-12,'n':1e-9,'u':1e-6,'m':1e-3,'k':1e3,'M':1e6}[m[2]]
 def graph(rows):
