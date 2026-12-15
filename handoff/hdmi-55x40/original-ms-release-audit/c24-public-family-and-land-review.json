@@ -1,0 +1,166 @@
+{
+  "scope": "Read-only public family source and exact957 pad comparison; not component adoption or assembly approval",
+  "exactCandidateMpn": "0402CG240J500NT",
+  "distributorCode": "C285039",
+  "productUrl": "https://item.szlcsc.com/270464.html",
+  "manufacturerAuthoredGeneralPdfUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260730/02F3503A6D76391150EDFB346112EFA5.pdf",
+  "pdfSha256": "705023d3be0454148a96fc2715d249a32d8ff442e70b64d1116d3490ed1d8136",
+  "pdfBytes": 3187974,
+  "pagesOneBased": {
+    "ordering": 4,
+    "dimensionsAndTemperature": 5,
+    "standardCapRange": 6,
+    "reflowLandDrawing": 28
+  },
+  "sourceLimitations": [
+    "General Fenghua family document linked from exact distributor product, not exact24pF signed part approval",
+    "24pF is not a row in the standard-value range table; do not silently assign exact CA size from neighboring22/27pF entries",
+    "Cover revision/customer/date not populated; URL path date is not document revision"
+  ],
+  "familyEvidence": {
+    "nominalSizeMm": [
+      1,
+      0.5
+    ],
+    "conservativeFamilyBodyMaxMm": [
+      1.2,
+      0.7
+    ],
+    "conservativeFamilyHeightMaxMm": 0.7,
+    "c0gTemperatureCoefficientPpmPerK": [
+      -30,
+      30
+    ],
+    "c0gOperatingTemperatureC": [
+      -55,
+      125
+    ],
+    "partCodeInterpretation": {
+      "CG": "C0G",
+      "240": "24pF",
+      "J": "5percent",
+      "500": "50V",
+      "N": "nickel barrier",
+      "T": "7inch reel"
+    }
+  },
+  "nativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "component": {
+    "type": "pcb_component",
+    "pcb_component_id": "pcb_component_266",
+    "center": {
+      "x": -9.311999999999998,
+      "y": -11.780000000000001
+    },
+    "footprint_origin": {
+      "x": -9.311999999999998,
+      "y": -11.780000000000001
+    },
+    "width": 0.5400039999999997,
+    "height": 1.3400023999999995,
+    "layer": "top",
+    "rotation": 270,
+    "source_component_id": "source_component_266",
+    "subcircuit_id": "subcircuit_source_group_1",
+    "do_not_place": false,
+    "obstructs_within_bounds": true,
+    "is_allowed_to_be_off_board": false,
+    "pcb_group_id": "pcb_group_0",
+    "position_mode": "relative_to_group_anchor",
+    "positioned_relative_to_pcb_group_id": "pcb_group_0",
+    "display_offset_x": "-59.512mm",
+    "display_offset_y": "5.22mm",
+    "pin1_location": "topside_left"
+  },
+  "pads": [
+    {
+      "type": "pcb_smtpad",
+      "pcb_smtpad_id": "pcb_smtpad_1321",
+      "pcb_component_id": "pcb_component_266",
+      "pcb_port_id": "pcb_port_1314",
+      "layer": "top",
+      "shape": "rect",
+      "width": 0.540004,
+      "height": 0.499999,
+      "port_hints": [
+        "pin2"
+      ],
+      "is_covered_with_solder_mask": false,
+      "x": -9.311999999999998,
+      "y": -12.200001700000001,
+      "subcircuit_id": "subcircuit_source_group_1",
+      "pcb_group_id": "pcb_group_0"
+    },
+    {
+      "type": "pcb_smtpad",
+      "pcb_smtpad_id": "pcb_smtpad_1322",
+      "pcb_component_id": "pcb_component_266",
+      "pcb_port_id": "pcb_port_1313",
+      "layer": "top",
+      "shape": "rect",
+      "width": 0.540004,
+      "height": 0.499999,
+      "port_hints": [
+        "pin1"
+      ],
+      "is_covered_with_solder_mask": false,
+      "x": -9.311999999999998,
+      "y": -11.3599983,
+      "subcircuit_id": "subcircuit_source_group_1",
+      "pcb_group_id": "pcb_group_0"
+    }
+  ],
+  "padInterpretation": "Part long axis Y at actual270deg. Manufacturer A is inner gap, B each pad length along part axis, C transverse pad width.",
+  "actualLandMm": {
+    "A": 0.3400044000000005,
+    "B": 0.499999,
+    "C": 0.540004
+  },
+  "recommendedLandRangesMm": {
+    "CA": {
+      "A": [
+        0.3,
+        0.5
+      ],
+      "B": [
+        0.35,
+        0.45
+      ],
+      "C": [
+        0.4,
+        0.6
+      ]
+    },
+    "CB_CC": {
+      "A": [
+        0.4,
+        0.6
+      ],
+      "B": [
+        0.4,
+        0.5
+      ],
+      "C": [
+        0.5,
+        0.7
+      ]
+    }
+  },
+  "recommendationChecks": {
+    "CA": {
+      "A": true,
+      "B": false,
+      "C": true
+    },
+    "CB_CC": {
+      "A": false,
+      "B": true,
+      "C": true
+    }
+  },
+  "allWithinOneRecommendedRow": false,
+  "interpretation": "Existing stock27pF and proposed24pF have the same inherited land/process deviation; recommendation mismatch alone is not a solder-joint failure or automatic permission to reroute. Exact size/process acceptance remains reviewed assembly evidence.",
+  "physicalEdits": false,
+  "c24Adopted": false,
+  "manufacturingApproval": false
+}

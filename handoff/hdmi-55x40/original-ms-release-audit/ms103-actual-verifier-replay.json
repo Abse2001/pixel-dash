@@ -1,0 +1,75 @@
+{
+  "scope": "Attempted current103 verifier against historical hdmi-release-build output through symlink shadow; fails before checks because exact Linux build source directory was cleaned. This is not a fresh103 pass.",
+  "exitCode": 1,
+  "checks": 1,
+  "passed": false,
+  "checkerSha256": "9755296e6884ec49d2ef8d35cb5bf06499e49dacc67db5695352245c1db215ae",
+  "report": {
+    "passed": false,
+    "sourceFilesSha256": {
+      "Config.in": "41ef613dfc47cfb3aeda603d685efbd5b0fe77999ad6773bd5876b4c5ada1b8f",
+      "external.mk": "d2bb20afa97561b3445446b8d9e8318f8ea9ceec34981086ee47a78347938b67",
+      "verify.py": "9755296e6884ec49d2ef8d35cb5bf06499e49dacc67db5695352245c1db215ae",
+      "external.desc": "c115291dd9c0c0c9810a2c3ee8c2c8bc783cea4a797e422a12b9a7a2a55898cc",
+      "build.sh": "38d14a51a9cb3f74f40041790e1295dea5ce5e7eb0e342773897101758566f90",
+      "README.md": "bd86054cc7ac4d35520d7d3892dcdfdb25b7b2bd99626b1ebc0d59542d527fae",
+      "board/linux.config": "7ab3281af7be66914d94438dd2d2a10eacf93416631d5a22eb69a10a1140e32c",
+      "board/genimage.cfg": "e65ff2796cbfce4d7077ce9d26305112790647764b5fdc88f224d062670cc661",
+      "configs/am3354_cm4_defconfig": "a6a09ab4ef767a1d953dcf0a993a0a19312664baf04c366780060768e261f16e",
+      "board/dts/ti/omap/am3354-cm4.dts": "4df728eea3974d10d9b40f024903f0952569b516cc9d137aa814ca531e391fe5",
+      "patches/uboot/0002-ti-musb-peripheral-ops.patch": "14fa2b5c774d93b297b19854591cafb153a1847c320d269c951b4d535bd1c5ae",
+      "patches/uboot/0001-am3354-cm4-board.patch": "623ace137441d8c4aa5880284d8d1e3a146787180cd4a56c6861e5b758ce4dad",
+      "overlay/etc/init.d/S60ms7210": "fc51900786b57628201477d790207e4182144f44f5752240e7421992729d6ef4",
+      "overlay/etc/init.d/S40usbnet": "994a051f1f0e4b5bfb76fd894f44331dbd04f1df24f668f6973ff8b464c7d1b1",
+      "overlay/usr/sbin/ms7210-init": "acab8012a402c0418e12675111b25e45e6a925b5a87899f25cd830b84ee5c289"
+    },
+    "scope": "cross-build and static boot-artifact validation; not a hardware boot",
+    "hardwareBootTested": false,
+    "ddrPhyCalibrated": false,
+    "productionQualified": false,
+    "checks": [
+      {
+        "passed": false,
+        "check": ""
+      }
+    ],
+    "artifacts": {
+      "MLO": {
+        "bytes": 87562,
+        "sha256": "b32ea3c2a8fa7d1680aca0cd61140a97522297aa05bff5cbd0b3771d68b592b6"
+      },
+      "am3354-cm4.dtb": {
+        "bytes": 65237,
+        "sha256": "39245ded33b1fedbbec4bb5581cb76c132880c9d43624d0eaedf3bb5f757ee1b"
+      },
+      "rootfs.ext4": {
+        "bytes": 134217728,
+        "sha256": "3f370e018a180c9dbdc3e72f5b7fe522a5421d99ae0d6de8d61e94014d253a30"
+      },
+      "zImage": {
+        "bytes": 4224144,
+        "sha256": "67285ecd451bff93ba10a36a441ba3733ec44208883115b8dce0ccceac4695df"
+      },
+      "u-boot.img": {
+        "bytes": 388220,
+        "sha256": "1ad575d879e57227d9db8190a05d5c140ace24db034c38ca922e8ac68241d22f"
+      },
+      "sdcard.img": {
+        "bytes": 202375168,
+        "sha256": "a360c72213d919424d637fb5ad19bd1764590e74531e31605632725d6a65b500"
+      },
+      "u-boot-spl.bin": {
+        "bytes": 87042,
+        "sha256": "c52978baf08ebb16ea209d139cbf2aef3a6b06d194395bc5be483dc4f4b53525"
+      }
+    },
+    "checkerSha256": "9755296e6884ec49d2ef8d35cb5bf06499e49dacc67db5695352245c1db215ae"
+  },
+  "hardwareBootTested": false,
+  "ddrPhyCalibrated": false,
+  "originalBuildOutputModified": false,
+  "failureDiagnosis": "StopIteration: required output/build/linux-6.12.117 absent; first source/config prerequisite unavailable",
+  "retainedBuildDirectory": "/workspace/hdmi-release-build/output",
+  "retained103SourceAndImageHashProofUnaffected": true,
+  "noRebuildPerformed": true
+}

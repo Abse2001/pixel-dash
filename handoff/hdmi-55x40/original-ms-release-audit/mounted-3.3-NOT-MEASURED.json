@@ -1,0 +1,96 @@
+{
+  "status": "NOT_MEASURED",
+  "boardNativeSha256": "5f0dbdccd268ae7019fff969cc395c500adc8f9d9bc7bdc8e57471a0b83cc53e",
+  "assemblyVariant": "3.3V",
+  "boardSerial": null,
+  "receiverGuaranteedLimitsSource": null,
+  "receiverLimits": {
+    "vihMinV": null,
+    "vilMaxV": null,
+    "absoluteMinimumV": null,
+    "absoluteMaximumV": null,
+    "poweredClampCurrentLimitA": null,
+    "unpoweredClampCurrentLimitA": null,
+    "setupMinimumS": null,
+    "holdMinimumS": null,
+    "inputAdmittanceSource": null
+  },
+  "captureRecords": [],
+  "requiredCaptureFields": [
+    "sha256",
+    "file",
+    "boardSerial",
+    "supplyVoltageV",
+    "temperatureC",
+    "fittedTermination",
+    "probeCalibrationAndLoading",
+    "localReceiverGround",
+    "pin51Waveform",
+    "lcdDataTimingRelativeToPclk",
+    "localDvddCorrelatedSwitching",
+    "poweredAndUnpoweredClampMeasurements",
+    "measurementUncertainty",
+    "guaranteedLimitComparison"
+  ],
+  "thermalRecords": [],
+  "requiredThermalFields": [
+    "sha256",
+    "file",
+    "regulatorFittedPart",
+    "boardSerial",
+    "ambientC",
+    "inputVoltageV",
+    "outputVoltageV",
+    "loadCurrentA",
+    "steadyStateCriterion",
+    "junctionTemperatureMethodAndUncertainty",
+    "junctionLimitSource",
+    "enclosureAndAirflow",
+    "transientDroopCapture",
+    "cornerCoverage",
+    "limitComparison"
+  ],
+  "coverage": {
+    "1.8V": false,
+    "3.3VWithExternalClamp": false,
+    "coldHotAndSupplyCorners": false,
+    "productionGuaranteedLimits": false
+  },
+  "sourceNativeSha256": "957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8",
+  "expectedFittedRecipe": {
+    "assemblySha256": "5f0dbdccd268ae7019fff969cc395c500adc8f9d9bc7bdc8e57471a0b83cc53e",
+    "matchesArchivedExpected": true,
+    "records": 13443,
+    "downstreamPclkTraceRecordsPreserved": 3,
+    "pin51": {
+      "type": "source_port",
+      "source_port_id": "source_port_1182",
+      "name": "PCLK",
+      "pin_number": 51,
+      "port_hints": [
+        "PCLK",
+        "pin51",
+        "51"
+      ],
+      "source_component_id": "source_component_211",
+      "subcircuit_id": "subcircuit_source_group_1",
+      "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net192"
+    },
+    "receiverMpn": "MS7210",
+    "fitted1V8Regulator": "TLV75518PDRVR",
+    "recipeOhm": {
+      "R_LCD_PCLK_SRC": 52.3,
+      "R_PCLK_TERM_UP": 750,
+      "R_PCLK_TERM_DN": 511
+    },
+    "externalClamp": "BAT24-02LS E6327",
+    "capacitorsF": {
+      "C_LCD_RC9": 2e-11,
+      "C_LCD_RC11": 1.8e-11,
+      "C_SYSBOOT13_DAMP": 2.7e-11
+    }
+  },
+  "expectedImageSha256": "077e0f8126b84a47fd644d5b2b98fba18f6b387b2443bc7faab9b3f5fccb39e7",
+  "expectedImageMeaning": "CompressedMS103engineeringimage,notphysicalboot",
+  "c24Adopted": false
+}

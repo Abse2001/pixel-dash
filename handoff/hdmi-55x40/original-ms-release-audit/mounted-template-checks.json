@@ -1,0 +1,61 @@
+{
+  "checkerSha256": "e8a03758e38f293fdbd525a2e0e55c303d8e02e64d7fbe73bac0e086a2a98cc7",
+  "cases": [
+    {
+      "variant": "1.8",
+      "checkerExitCode": 1,
+      "requiredFalseReadiness": {
+        "evidenceComplete": false,
+        "missing": [
+          "boardSerial",
+          "receiverGuaranteedLimitsSource",
+          "receiverLimits.vihMinV",
+          "receiverLimits.vilMaxV",
+          "receiverLimits.absoluteMinimumV",
+          "receiverLimits.absoluteMaximumV",
+          "receiverLimits.poweredClampCurrentLimitA",
+          "receiverLimits.unpoweredClampCurrentLimitA",
+          "receiverLimits.setupMinimumS",
+          "receiverLimits.holdMinimumS",
+          "receiverLimits.inputAdmittanceSource",
+          "coverage.1.8V",
+          "coverage.3.3VWithExternalClamp",
+          "coverage.coldHotAndSupplyCorners",
+          "coverage.productionGuaranteedLimits",
+          "captureRecords",
+          "thermalRecords"
+        ],
+        "manufacturingApproval": false,
+        "scope": "Completeness and file integrity only. Engineering review must assess recorded limits, uncertainty and corner coverage."
+      }
+    },
+    {
+      "variant": "3.3",
+      "checkerExitCode": 1,
+      "requiredFalseReadiness": {
+        "evidenceComplete": false,
+        "missing": [
+          "boardSerial",
+          "receiverGuaranteedLimitsSource",
+          "receiverLimits.vihMinV",
+          "receiverLimits.vilMaxV",
+          "receiverLimits.absoluteMinimumV",
+          "receiverLimits.absoluteMaximumV",
+          "receiverLimits.poweredClampCurrentLimitA",
+          "receiverLimits.unpoweredClampCurrentLimitA",
+          "receiverLimits.setupMinimumS",
+          "receiverLimits.holdMinimumS",
+          "receiverLimits.inputAdmittanceSource",
+          "coverage.1.8V",
+          "coverage.3.3VWithExternalClamp",
+          "coverage.coldHotAndSupplyCorners",
+          "coverage.productionGuaranteedLimits",
+          "captureRecords",
+          "thermalRecords"
+        ],
+        "manufacturingApproval": false,
+        "scope": "Completeness and file integrity only. Engineering review must assess recorded limits, uncertainty and corner coverage."
+      }
+    }
+  ]
+}

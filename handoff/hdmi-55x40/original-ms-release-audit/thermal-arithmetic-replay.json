@@ -1,0 +1,31 @@
+{
+  "scope": "Screen arithmetic and measurement-bound gate only; no physical qualification or manufacturing approval.",
+  "fittedPart": "TLV75518PDRVR",
+  "dcReportSha256": "5ccdf8613f2f8a652cce2fa3369ce20cd5a8753df373f5688064b17a0ca1dae5",
+  "dcCircuitSha256": "850e9f8cc33b0cdf3b561b5e075b5fe397d9cb824be2870e47b9d67b235aee33",
+  "inputCeilingV": 3.432,
+  "regulatorOutputFloorV": 1.764,
+  "outputLoadA": 0.2620438099050019,
+  "groundCurrentAllowanceA": 0.001,
+  "passDeviceDissipationW": 0.4370890749215432,
+  "groundCurrentDissipationW": 0.003432,
+  "totalDissipationW": 0.4405210749215432,
+  "assumedJedecThetaJaCPerW": 100.2,
+  "ambientC": 85.0,
+  "recommendedJunctionLimitC": 125.0,
+  "estimatedJunctionC": 129.14021170713863,
+  "marginC": -4.140211707138633,
+  "screenWithinRecommendedJunctionLimit": false,
+  "exactlyMatchesArchivedEstimate": true,
+  "zeroMarginRequiredEffectiveThetaCPerW": 90.80155814820891,
+  "measuredJunctionUpperBoundRequiredC": 125.0,
+  "assumptions": [
+    "JEDEC reference thermal resistance is not the mounted board thermal path.",
+    "1 mA loaded ground current is an engineering allowance, not a guaranteed loaded-corner maximum.",
+    "Regulator output reference voltage is used; remote copper loss is not double-counted as LDO heat."
+  ],
+  "datasheet": "https://www.ti.com/lit/ds/symlink/tlv755p.pdf",
+  "datasheetRevision": "SBVS320D September 2024",
+  "manufacturingApproval": false,
+  "physicalEvidencePassed": false
+}
