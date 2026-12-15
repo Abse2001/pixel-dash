@@ -1,0 +1,57 @@
+{
+  "checkerSha256": "8981902eb5437d5cd4253e9d8d1f9f94585379d7a51d25f9be387802ba5a508c",
+  "tests": [
+    {
+      "case": "mirrored-pin-map",
+      "rejected": true
+    },
+    {
+      "case": "wrong-source-function",
+      "rejected": true
+    },
+    {
+      "case": "shifted-land",
+      "rejected": true
+    },
+    {
+      "case": "solid-LDO-EP",
+      "actualConverterExitCode": 0,
+      "camExitCode": 1,
+      "inputSha256": "332f4424d2fda5e95e92e26a172f3399c00a1d653bf7b3efb220da4fb8662469",
+      "rejected": true,
+      "errors": [
+        "F paste count",
+        "F missing/ambiguous reviewed rect paste geometry",
+        "F missing/ambiguous reviewed rect paste geometry",
+        "F missing/ambiguous reviewed rect paste geometry",
+        "F missing/ambiguous reviewed rect paste geometry",
+        "F unexpected paste geometries"
+      ]
+    },
+    {
+      "case": "missing-RPW-split-window",
+      "actualConverterExitCode": 0,
+      "camExitCode": 1,
+      "inputSha256": "acf62fd3acb9ff99e933089f7f810fdb98a0632fa556d37c7feae1d075e471cb",
+      "rejected": true,
+      "errors": [
+        "B paste count",
+        "B missing/ambiguous reviewed polygon paste geometry"
+      ]
+    },
+    {
+      "case": "wire-paste-added",
+      "actualConverterExitCode": 0,
+      "camExitCode": 1,
+      "inputSha256": "43380604482aa82fcbacd3dcbd7d10106eb3b4ba12ecb2e67c9d62d572ccd704",
+      "rejected": true,
+      "errors": [
+        "F paste count",
+        "F unexpected paste geometries"
+      ]
+    }
+  ],
+  "allControlsPassed": true,
+  "fullNativeModified": false,
+  "manufacturingApproval": false
+}

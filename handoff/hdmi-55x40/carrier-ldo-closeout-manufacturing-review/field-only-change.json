@@ -1,0 +1,223 @@
+{
+  "inputSha256": "0e2e3d5d15d3e8c25cfd2793d4da7981e8f09926d5a10a7dbca9da69ecb7f06d",
+  "referencesSha256": {
+    "lt3041-footprint-review/after.circuit.json": "1b77c0849274e86023e3038bf47686dfe8284e36bcfee7dc1745ec9571d1da29",
+    "aux-footprint-review/aux-manufacturing-fragment.json": "83888a663f35cbe4d3df7fe7e149d6092011cb044e59b32330ca684f13fdb876"
+  },
+  "ldo15LandAndSourceFunctionAudit": [
+    {
+      "pin": 1,
+      "sourceFunction": "IN",
+      "localLand": [
+        -1.5,
+        -1.45,
+        "rect",
+        0.25,
+        0.7
+      ],
+      "passed": true
+    },
+    {
+      "pin": 2,
+      "sourceFunction": "IN",
+      "localLand": [
+        -1.0,
+        -1.45,
+        "rect",
+        0.25,
+        0.7
+      ],
+      "passed": true
+    },
+    {
+      "pin": 3,
+      "sourceFunction": "IN",
+      "localLand": [
+        -0.5,
+        -1.45,
+        "rect",
+        0.25,
+        0.7
+      ],
+      "passed": true
+    },
+    {
+      "pin": 4,
+      "sourceFunction": "VIOC",
+      "localLand": [
+        0.0,
+        -1.45,
+        "rect",
+        0.25,
+        0.7
+      ],
+      "passed": true
+    },
+    {
+      "pin": 5,
+      "sourceFunction": "EN_UV",
+      "localLand": [
+        0.5,
+        -1.45,
+        "rect",
+        0.25,
+        0.7
+      ],
+      "passed": true
+    },
+    {
+      "pin": 6,
+      "sourceFunction": "PG",
+      "localLand": [
+        1.0,
+        -1.45,
+        "rect",
+        0.25,
+        0.7
+      ],
+      "passed": true
+    },
+    {
+      "pin": 7,
+      "sourceFunction": "ILIM",
+      "localLand": [
+        1.5,
+        -1.45,
+        "rect",
+        0.25,
+        0.7
+      ],
+      "passed": true
+    },
+    {
+      "pin": 8,
+      "sourceFunction": "PGFB",
+      "localLand": [
+        1.5,
+        1.45,
+        "rect",
+        0.25,
+        0.7
+      ],
+      "passed": true
+    },
+    {
+      "pin": 9,
+      "sourceFunction": "SET",
+      "localLand": [
+        1.0,
+        1.45,
+        "rect",
+        0.25,
+        0.7
+      ],
+      "passed": true
+    },
+    {
+      "pin": 10,
+      "sourceFunction": "GND",
+      "localLand": [
+        0.5,
+        1.45,
+        "rect",
+        0.25,
+        0.7
+      ],
+      "passed": true
+    },
+    {
+      "pin": 11,
+      "sourceFunction": "GND",
+      "localLand": [
+        -0.0,
+        1.45,
+        "rect",
+        0.25,
+        0.7
+      ],
+      "passed": true
+    },
+    {
+      "pin": 12,
+      "sourceFunction": "OUTS",
+      "localLand": [
+        -0.5,
+        1.45,
+        "rect",
+        0.25,
+        0.7
+      ],
+      "passed": true
+    },
+    {
+      "pin": 13,
+      "sourceFunction": "OUT",
+      "localLand": [
+        -1.0,
+        1.45,
+        "rect",
+        0.25,
+        0.7
+      ],
+      "passed": true
+    },
+    {
+      "pin": 14,
+      "sourceFunction": "OUT",
+      "localLand": [
+        -1.5,
+        1.45,
+        "rect",
+        0.25,
+        0.7
+      ],
+      "passed": true
+    },
+    {
+      "pin": 15,
+      "sourceFunction": "EPAD_GND",
+      "localLand": [
+        0.0,
+        -0.0,
+        "rect",
+        3.3,
+        1.7
+      ],
+      "passed": true
+    }
+  ],
+  "reviewedIcPatternsTransferred": [
+    {
+      "component": "U_CARRIER_LDO",
+      "reference": "lt3041-footprint-review/after.circuit.json",
+      "matchedCopperLands": 15,
+      "pasteApertures": 18
+    },
+    {
+      "component": "U_AUX_EFUSE",
+      "reference": "aux-footprint-review/aux-manufacturing-fragment.json",
+      "matchedCopperLands": 14,
+      "pasteApertures": 12
+    },
+    {
+      "component": "U_CARRIER_LIMIT",
+      "reference": "aux-footprint-review/aux-manufacturing-fragment.json",
+      "matchedCopperLands": 6,
+      "pasteApertures": 6
+    }
+  ],
+  "passiveOneToOneCandidatePastePads": 48,
+  "customWirePasteOmitted": true,
+  "inputCopperPadsPreserved": 85,
+  "allSourceAndPlacementRecordsPreserved": true,
+  "addedPasteApertures": 84,
+  "stencilProcessHold": {
+    "RPWmm": 0.1,
+    "DBVandLT3041mm": 0.125,
+    "passives": "1:1 candidate; paste volume/process qualification outstanding"
+  },
+  "fullNativeAdopted": false,
+  "manufacturingApproval": false,
+  "outputSha256": "3906ce858caff7037b5d310b08ff1aea52164c5304de29495927b65ebe8acb87",
+  "producerSha256": "b725835bf25f1ac9dbdfda23e16336e4eb61ca412d3b298b70335e42c1a54fdb"
+}

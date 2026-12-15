@@ -1,0 +1,84 @@
+{
+  "inputSha256": "3906ce858caff7037b5d310b08ff1aea52164c5304de29495927b65ebe8acb87",
+  "checkerSha256": "86fac7998869d098606895eabf085b038a46b344fd071f369a72f0289be4ff9b",
+  "actualPasteGerberSha256": {
+    "F_Paste.gbr": "c7e438744633afcb0c123e3e6d3e884d991dd8c3c4931d14fc4c22811b34b293",
+    "B_Paste.gbr": "a58b3923ecac52b0f9c80dc23fc883de1ac6e17dc77cfa7071296cf7a5bb293e"
+  },
+  "actualAperturesMapped": 84,
+  "overlapPairs": [
+    {
+      "side": "top",
+      "apertures": [
+        "paste_carrier_review_U_CARRIER_LDO_11",
+        "paste_carrier_review_passive_44"
+      ],
+      "components": [
+        "U_CARRIER_LDO",
+        "C_CARRIER_LDO_OUT_B"
+      ],
+      "sourceConnectivityKeys": [
+        "auxlt3041_CARRIER_LDO_3V3",
+        "auxlt3041_CARRIER_LDO_3V3"
+      ],
+      "overlapAreaMm2": 0.125,
+      "sameNet": true
+    },
+    {
+      "side": "top",
+      "apertures": [
+        "paste_carrier_review_U_CARRIER_LDO_12",
+        "paste_carrier_review_passive_44"
+      ],
+      "components": [
+        "U_CARRIER_LDO",
+        "C_CARRIER_LDO_OUT_B"
+      ],
+      "sourceConnectivityKeys": [
+        "auxlt3041_CARRIER_LDO_3V3",
+        "auxlt3041_CARRIER_LDO_3V3"
+      ],
+      "overlapAreaMm2": 0.125,
+      "sameNet": true
+    },
+    {
+      "side": "top",
+      "apertures": [
+        "paste_carrier_review_U_CARRIER_LDO_13",
+        "paste_carrier_review_passive_44"
+      ],
+      "components": [
+        "U_CARRIER_LDO",
+        "C_CARRIER_LDO_OUT_B"
+      ],
+      "sourceConnectivityKeys": [
+        "auxlt3041_CARRIER_LDO_3V3",
+        "auxlt3041_CARRIER_LDO_3V3"
+      ],
+      "overlapAreaMm2": 0.125,
+      "sameNet": true
+    },
+    {
+      "side": "bottom",
+      "apertures": [
+        "paste_carrier_review_U_CARRIER_LIMIT_31",
+        "paste_carrier_review_passive_17"
+      ],
+      "components": [
+        "U_CARRIER_LIMIT",
+        "R_CARRIER_ILIM"
+      ],
+      "sourceConnectivityKeys": [
+        "auxlt3041_GND",
+        "auxlt3041_GND"
+      ],
+      "overlapAreaMm2": 0.23892068015000134,
+      "sameNet": true
+    }
+  ],
+  "foreignNetOverlapCount": 0,
+  "allOverlapsClassifiedSameNet": true,
+  "stencilDepositionQualified": false,
+  "overlapOrWickingProcessHold": true,
+  "manufacturingApproval": false
+}
