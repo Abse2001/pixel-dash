@@ -13,6 +13,7 @@ def comp(name,mpn,x,y,side,body,pads,kind='simple_chip',value=None):
  src=dict(type='source_component',source_component_id=sid,name=name,ftype=kind,manufacturer_part_number=mpn)
  if kind=='simple_resistor':src['resistance']=value
  if kind=='simple_capacitor':src['capacitance']=value
+ if kind=='simple_inductor':src['inductance']=value
  records.append(src);records.append(dict(type='pcb_component',pcb_component_id=pid,source_component_id=sid,center=dict(x=x,y=y),footprint_origin=dict(x=x,y=y),width=body[0],height=body[1],layer=side,rotation=0,subcircuit_id=sc,pcb_group_id=group,do_not_place=False))
  locations[name]=dict(centerMm=[x,y],side=side,bodyMaxMm=body,mpn=mpn)
  seen=set()
@@ -61,7 +62,7 @@ pads=[]
 for pin,x,y,w in [(1,-.65,.5,.6),(2,-.65,0,.6),(3,-.65,-.5,.6),(4,.45,-.5,1),(5,.45,0,1),(6,.45,.5,1)]:
  f,n=func[pin];pads.append((pin,f,x,y,w,.25 if pin<4 else .2,n))
 comp('U_CM4_3V3_PRECISE','TPS62824ADMQR',-17.3,11.6,'top',[1.6,1.6],pads)
-comp('L_CM4_3V3_PRECISE','TFM201610ALM-R47MTAA',-13.2,12.6,'top',[2.2,1.8],[(1,'SW',-.9,0,.6,1.6,'CM4_SW3'),(2,'OUT',.9,0,.6,1.6,'CM4_3V3')])
+comp('L_CM4_3V3_PRECISE','TFM201610ALM-R47MTAA',-13.2,12.6,'top',[2.2,1.8],[(1,'SW',-.9,0,.6,1.6,'CM4_SW3'),(2,'OUT',.9,0,.6,1.6,'CM4_3V3')],'simple_inductor',.47e-6)
 for name,x,y,n in [('C_PRECISE_IN_A',-18.8,13.8,'VIN_5V'),('C_PRECISE_IN_B',-16.1,13.8,'VIN_5V'),('C_PRECISE_OUT_A',-13.2,10.5,'CM4_3V3'),('C_PRECISE_OUT_B',-13.2,8.9,'CM4_3V3'),('C_PRECISE_OUT_C',-13.2,7.3,'CM4_3V3')]:passive(name,'CL10K106MP8NRWC',x,y,'top',n,'GND',10e-6,True,'0603')
 passive('C_PRECISE_FF','GRM1555C1H332JA01D',-19.7,12.4,'top','CM4_3V3','CM4_FB3',3.3e-9,True)
 passive('R_PRECISE_FB_UP','TNPW040216K2BYTP',-19.7,11.1,'top','CM4_3V3','CM4_FB3',16200)
