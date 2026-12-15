@@ -17,6 +17,7 @@ from shapely.geometry import Point,Polygon,LineString,box
 from shapely.affinity import rotate
 from shapely.ops import unary_union
 from shapely import STRtree
+from native_pad_geometry import smtpad_polygon,IMPLEMENTATION_SHA256 as PAD_GEOMETRY_SHA256
 
 R=Path(__file__).resolve().parent
 p=json.loads((R/'plan.json').read_text());routes=json.loads((R/'routes.json').read_text())
@@ -48,7 +49,7 @@ for q in cj:
   port=pp.get(q.get('pcb_port_id'),{});hints=[port.get('name','')]+port.get('port_hints',[])
   key=next((ref+'.'+h for h in hints if ref+'.'+h in padnet),ref+'.'+port.get('name',''))
   net=padnet.get(key,'NC:'+key);x=q['x']+cx;y=q['y']+cy
-  g=Point(x,y).buffer(q['radius'],quad_segs=32) if q['shape']=='circle' else rotate(box(x-q['width']/2,y-q['height']/2,x+q['width']/2,y+q['height']/2),q.get('ccw_rotation',0),origin=(x,y))
+  g=smtpad_polygon(q,offset=(cx,cy),quad_segs=32)
   add(hard,q['layer'],net,g);pads.append(dict(ref=key,net=net,layer=q['layer'],x=x,y=y))
  elif t=='pcb_trace':
   net=q.get('net_name')

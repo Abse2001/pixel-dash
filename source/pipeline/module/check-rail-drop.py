@@ -11,6 +11,7 @@ import shapely
 from shapely.geometry import Point,Polygon,LineString,box
 from shapely.ops import unary_union
 from shapely.affinity import rotate
+from native_pad_geometry import smtpad_polygon,IMPLEMENTATION_SHA256 as PAD_GEOMETRY_SHA256
 R=Path(__file__).resolve().parent
 circuit_path = R / 'dist/module.circuit.json'
 if not circuit_path.exists():
@@ -30,6 +31,8 @@ _solver_sha=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
 _circuit_sha=hashlib.sha256(raw_circuit).hexdigest()
 del raw_circuit
 assert _native.get('pass_') and _native['circuitSha256']==_circuit_sha, 'DC analysis requires a passing exact connectivity check on this circuit'
+if any(q['type']=='pcb_smtpad' and (q.get('corner_radius',0)!=0 or q.get('shape') in ('pill','rotated_pill')) for q in cj):
+ assert _native.get('padGeometrySha256')==PAD_GEOMETRY_SHA256, 'Rounded-pad DC requires fresh radius-aware connectivity evidence'
 for _kind,_sha in _native['inputsSha256'].items():
  assert hashlib.sha256((R/(_kind+'.json')).read_bytes()).hexdigest()==_sha, 'Native check inputs are stale: '+_kind
 
@@ -179,7 +182,7 @@ for q in cj:
   port=ports[pcbports[q['pcb_port_id']]['source_port_id']];ref=comp[port['source_component_id']]
   key=next((ref+'.'+h for h in [port['name']]+port.get('port_hints',[]) if ref+'.'+h in padnet),None);net=padnet.get(key)
   if key:padpoints.setdefault(key,[]).append(dict(x=q['x']+cx,y=q['y']+cy,layer=q['layer'],net=net))
-  x,y=q['x'],q['y'];g=Point(x,y).buffer(q['radius']) if q['shape']=='circle' else rotate(box(x-q['width']/2,y-q['height']/2,x+q['width']/2,y+q['height']/2),q.get('ccw_rotation',0),origin=(x,y))
+  g=smtpad_polygon(q,quad_segs=16)
   add(q['layer'],net,g)
 domains=json.loads((R/'cm4/io-domains.json').read_text())['supplies']
 rendered_by_net = {}
@@ -368,7 +371,7 @@ assumptions=f'{TEMP} C copper, nominal {inner_copper_um:g} um inner/35 um outer,
 if 'HDMI_1V2' in loads:
  assumptions+=' HDMI uses the JLC06101H-3313 copper stackup and includes MS7210 table 9.2 1080p60 maximum domain currents apportioned across the corresponding pins, both DDC and host I2C pull-ups low, and a 1 mA TLV755P ground-current allowance. HDMI 1.2 V regulator accuracy and load regulation use a combined 2% DC estimate.'
  if mode=='1.8': assumptions+=' GPIO 1.8 V TLV75518 input includes the thermal screen\'s separate 1 mA ground-current engineering allowance; this is not a guaranteed loaded-corner specification.'
-report = {'mode':mode,'carrierLoadRail':carrier_load,'scope':scope or 'all','pitchMm':P,'copperTemperatureC':TEMP,'selectorMpn':'PT0402-R-070RL','selectorMaxResistanceOhm':.011,'solverSha256':_solver_sha,'circuitSha256':_circuit_sha,'planSha256':_native['inputsSha256']['plan'],'assumptions':assumptions,'rails':res,'dcFailures':fails}
+report = {'mode':mode,'carrierLoadRail':carrier_load,'scope':scope or 'all','pitchMm':P,'copperTemperatureC':TEMP,'selectorMpn':'PT0402-R-070RL','selectorMaxResistanceOhm':.011,'solverSha256':_solver_sha,'padGeometrySha256':PAD_GEOMETRY_SHA256,'circuitSha256':_circuit_sha,'planSha256':_native['inputsSha256']['plan'],'assumptions':assumptions,'rails':res,'dcFailures':fails}
 if retained_digest is not None:
     if hashlib.sha256(retained_path.read_bytes()).hexdigest() != retained_digest:
         raise ValueError('Retained copper changed during DC analysis')

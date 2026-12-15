@@ -1,0 +1,45 @@
+{
+  "scope": "Boundary/numeric and stale-DC controls for the actual shared SMT primitive loader.",
+  "padGeometrySha256": "ab0420bd220a04041d5684c25c743d108a51a6606f5f919f66fe449e71c5257c",
+  "negativeControls": [
+    {
+      "case": "nan-radius",
+      "rejected": true
+    },
+    {
+      "case": "infinite-radius",
+      "rejected": true
+    },
+    {
+      "case": "negative-radius",
+      "rejected": true
+    },
+    {
+      "case": "excess-radius",
+      "rejected": true
+    },
+    {
+      "case": "ignored-alias",
+      "rejected": true
+    },
+    {
+      "case": "boolean-width",
+      "rejected": true
+    },
+    {
+      "case": "ignored-rect-rotation",
+      "rejected": true
+    },
+    {
+      "case": "supplied-old-style-positive-receipt-rejected-before-DC",
+      "rejected": true,
+      "returncode": 1,
+      "solverInvoked": false
+    }
+  ],
+  "allRejected": true,
+  "degenerateCoreCasesPassed": 3,
+  "rotatedAreaErrorMm2": 1.9713111376606918e-07,
+  "physicalQualification": false,
+  "manufacturingApproval": false
+}

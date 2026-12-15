@@ -1,0 +1,103 @@
+{
+  "nativeSha256": "c3f7f1e0da636be87d4a884c74510802faf7101507846970a98d2d5d819f4404",
+  "checkerSha256": "7fb0d568639dacf2f7be9f384036ef384d619674810b50d7b4f6397fdca0a970",
+  "padGeometrySha256": "ab0420bd220a04041d5684c25c743d108a51a6606f5f919f66fe449e71c5257c",
+  "inputSha256": {
+    "plan.json": "39ec5c72deedb0ce031a4bf82c100821d9cd1b72a259c2be3aa7486b5951dea4",
+    "routes.json": "3c148187647e67688bc46e4e4f653b70045f00f57d4396727406718b5499c5c1"
+  },
+  "shapelyVersion": "2.1.2",
+  "toleranceMm": 1e-06,
+  "traceSegments": 0,
+  "physicalPrimitives": 2,
+  "omittedTpPads": [],
+  "wireViaHintPairsCovered": 0,
+  "uncoveredWireViaHints": [],
+  "maxBroadPhaseInwardErrorMm": 1.5059065189787502e-05,
+  "broadPhaseCollarMm": 0.201,
+  "minimumByRule": {
+    "foreignCopperSpacing": {
+      "minimumMm": 0.1380904037956216,
+      "requiredMm": 0.09,
+      "witness": {
+        "layer": "top",
+        "objects": [
+          "padA",
+          "padB"
+        ],
+        "kinds": [
+          "pad",
+          "pad"
+        ],
+        "nets": [
+          "N",
+          "M"
+        ]
+      }
+    },
+    "differentNetSmdPadSpacing": {
+      "minimumMm": 0.1380904037956216,
+      "requiredMm": 0.15,
+      "witness": {
+        "layer": "top",
+        "objects": [
+          "padA",
+          "padB"
+        ],
+        "kinds": [
+          "pad",
+          "pad"
+        ],
+        "nets": [
+          "N",
+          "M"
+        ]
+      }
+    },
+    "copperToRoutedBoardEdge": {
+      "minimumMm": 1.117,
+      "requiredMm": 0.2,
+      "witness": {
+        "layer": "top",
+        "object": "padB",
+        "kind": "pad",
+        "net": "M"
+      }
+    }
+  },
+  "comparisonsByRule": {
+    "foreignCopperSpacing": 1,
+    "differentNetSmdPadSpacing": 1,
+    "copperToRoutedBoardEdge": 2
+  },
+  "findingCount": 1,
+  "findings": [
+    {
+      "rule": "differentNetSmdPadSpacing",
+      "distanceMm": 0.1380904037956216,
+      "requiredMm": 0.15,
+      "layer": "top",
+      "objects": [
+        "padA",
+        "padB"
+      ],
+      "kinds": [
+        "pad",
+        "pad"
+      ],
+      "nets": [
+        "N",
+        "M"
+      ]
+    }
+  ],
+  "passed": false,
+  "scope": "Analytic native copper clearance screen. Circle/round-track distances use core distance minus radii.\nBroad-phase polygons only select candidates; they do not determine acceptance distances.\nDrill-specific, CAM, physical assembly/body and electrical checks remain separate.\n",
+  "manufacturingApproval": false,
+  "limitations": [
+    "Signed distances use native BREP polygons, analytic discs/capsules/rounded rectangles with native corner_radius; process tolerances are not modeled.",
+    "Rules checked are general multilayer1oz spacing, pad/track, pad/pad, trace width, routed edge and NPTH-to-track only.",
+    "Drill-specific classes, finished CAM mask/paste/artwork, bodies, supplier process acceptance and electrical qualification remain separate.",
+    "The existing production convention omitting TP_ pads is explicit; no native bytes are changed."
+  ]
+}

@@ -28,7 +28,7 @@ for net,gs in groups.items():
  components.append(dict(net=net,groups=[dict(pads=[t['ref'] for t in g['terminals'] if t['kind']=='pad'],vias=[dict(x=t['x'],y=t['y']) for t in g['terminals'] if t['kind']=='via'],pours=[dict(layer=ly,net=net,outer=[dict(x=x,y=y) for x,y in list(q.exterior.coords)[:-1]],holes=[[dict(x=x,y=y) for x,y in list(h.coords)[:-1]] for h in q.interiors]) for ly,geometry in g['metal'].items() for q in pieces(geometry)]) for g in gs]))
 circuit=Path(os.environ.get('FEASIBILITY_CIRCUIT',str(R/'dist/module.circuit.json')))
 splits={n:len(gs) for n,gs in groups.items() if len(gs)>1}
-report=dict(kind='exact rendered copper connectivity',circuitSha256=hashlib.sha256(circuit.read_bytes()).hexdigest(),inputsSha256={k:hashlib.sha256((R/(k+'.json')).read_bytes()).hexdigest() for k in ['plan','routes','pours']},netCount=len(netnames),disconnectedNets=splits,shorts=shorts,components=components,pass_=not splits and not shorts)
+report=dict(kind='rendered copper connectivity',circuitSha256=hashlib.sha256(circuit.read_bytes()).hexdigest(),padGeometrySha256=PAD_GEOMETRY_SHA256,padPolygonScope='Native corner_radius honored; round arcs use inscribed32-segment-per-quadrant polygons. Analytic spacing and finished CAM are separate.',inputsSha256={k:hashlib.sha256((R/(k+'.json')).read_bytes()).hexdigest() for k in ['plan','routes','pours']},netCount=len(netnames),disconnectedNets=splits,shorts=shorts,components=components,pass_=not splits and not shorts)
 out=Path(os.environ.get('EXACT_REPORT',str(R/'dist/exact-native-connectivity.json')));out.write_text(json.dumps(report)+'\n')
 print('Exact rendered copper:',len(netnames),'nets,',len(splits),'disconnected nets,',len(shorts),'short contacts')
 if splits:print('Disconnected:',splits)

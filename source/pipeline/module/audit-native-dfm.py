@@ -10,6 +10,7 @@ import shapely
 from shapely import STRtree
 from shapely.geometry import Point,LineString,Polygon,box
 from shapely.affinity import rotate
+from native_pad_geometry import smtpad_core_radius,IMPLEMENTATION_SHA256 as PAD_GEOMETRY_SHA256
 p=argparse.ArgumentParser(description=__doc__);p.add_argument('native',type=Path);p.add_argument('module',type=Path);p.add_argument('--expected-native-sha256',default='957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8');a=p.parse_args()
 if len(a.expected_native_sha256)!=64 or any(x not in '0123456789abcdef' for x in a.expected_native_sha256):raise SystemExit('BLOCKED: explicit native SHA invalid')
 raw=a.native.read_bytes();sha=hashlib.sha256(raw).hexdigest()
@@ -36,15 +37,7 @@ for q in c:
   ref=pc[q['pcb_component_id']]
   if ref.startswith('TP_'):omitted_tp.append(q['pcb_smtpad_id']);continue
   port=pp.get(q.get('pcb_port_id'),{});hints=[port.get('name','')]+port.get('port_hints',[]);key=next((ref+'.'+h for h in hints if ref+'.'+h in padnet),ref+'.'+port.get('name',''));net=padnet.get(key,'NC:'+key);x,y=q['x']+cx,q['y']+cy
-  if q['shape']=='circle':add(q['layer'],net,'pad',q['pcb_smtpad_id'],Point(x,y),q['radius'],ref)
-  elif q['shape'] in ('rect','rotated_rect'):add(q['layer'],net,'pad',q['pcb_smtpad_id'],rotate(box(x-q['width']/2,y-q['height']/2,x+q['width']/2,y+q['height']/2),q.get('ccw_rotation',0),origin=(x,y)),ref=ref)
-  elif q['shape']=='rotated_pill':
-   radius=min(q['width'],q['height'])/2
-   if abs(q['radius']-radius)>1e-9:raise ValueError('Non-capsule pill radius')
-   delta=abs(q['width']-q['height'])/2
-   core=Point(x,y) if delta==0 else LineString([(x-delta,y),(x+delta,y)]) if q['width']>=q['height'] else LineString([(x,y-delta),(x,y+delta)])
-   add(q['layer'],net,'pad',q['pcb_smtpad_id'],rotate(core,q.get('ccw_rotation',0),origin=(x,y)),radius,ref)
-  else:raise ValueError('Unsupported pad:'+q['shape'])
+  core,radius=smtpad_core_radius(q,offset=(cx,cy));add(q['layer'],net,'pad',q['pcb_smtpad_id'],core,radius,ref)
  elif t=='pcb_trace':
   for i,(x,y) in enumerate(zip(q['route'],q['route'][1:])):
    if x.get('route_type')==y.get('route_type')=='wire' and x['layer']==y['layer']:
@@ -99,5 +92,5 @@ for q in c:
   if not any(inside(v) for v in vias):uncovered.append(q['pcb_trace_id'])
 error=maxradius*(1-math.cos(math.pi/128))
 assert .201-.15>2*error,'Broad-phase collar insufficient'
-report=dict(nativeSha256=sha,checkerSha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),inputSha256={n:hashlib.sha256((a.module/n).read_bytes()).hexdigest() for n in ['plan.json','routes.json']},shapelyVersion=shapely.__version__,toleranceMm=tol,traceSegments=len(widths),physicalPrimitives=sum(map(len,rows.values())),omittedTpPads=omitted_tp,wireViaHintPairsCovered=hintpairs,uncoveredWireViaHints=sorted(set(uncovered)),maxBroadPhaseInwardErrorMm=error,broadPhaseCollarMm=.201,minimumByRule=mins,comparisonsByRule=dict(counts),findingCount=len(bad),findings=bad,passed=not bad and not uncovered,scope=__doc__,manufacturingApproval=False,limitations=['Signed distances use native BREP polygons, analytic discs/capsules (including pill pads) and rotated rectangles; process tolerances are not modeled.','Rules checked are general multilayer1oz spacing, pad/track, pad/pad, trace width, routed edge and NPTH-to-track only.','Drill-specific classes, finished CAM mask/paste/artwork, bodies, supplier process acceptance and electrical qualification remain separate.','The existing production convention omitting TP_ pads is explicit; no native bytes are changed.'])
+report=dict(nativeSha256=sha,checkerSha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),padGeometrySha256=PAD_GEOMETRY_SHA256,inputSha256={n:hashlib.sha256((a.module/n).read_bytes()).hexdigest() for n in ['plan.json','routes.json']},shapelyVersion=shapely.__version__,toleranceMm=tol,traceSegments=len(widths),physicalPrimitives=sum(map(len,rows.values())),omittedTpPads=omitted_tp,wireViaHintPairsCovered=hintpairs,uncoveredWireViaHints=sorted(set(uncovered)),maxBroadPhaseInwardErrorMm=error,broadPhaseCollarMm=.201,minimumByRule=mins,comparisonsByRule=dict(counts),findingCount=len(bad),findings=bad,passed=not bad and not uncovered,scope=__doc__,manufacturingApproval=False,limitations=['Signed distances use native BREP polygons, analytic discs/capsules/rounded rectangles with native corner_radius; process tolerances are not modeled.','Rules checked are general multilayer1oz spacing, pad/track, pad/pad, trace width, routed edge and NPTH-to-track only.','Drill-specific classes, finished CAM mask/paste/artwork, bodies, supplier process acceptance and electrical qualification remain separate.','The existing production convention omitting TP_ pads is explicit; no native bytes are changed.'])
 print(json.dumps(report,indent=2));raise SystemExit(0 if report['passed'] else 1)

@@ -1,0 +1,5 @@
+import fs from 'node:fs';import crypto from 'node:crypto';import {pathToFileURL} from 'node:url';
+const [file,...modules]=process.argv.slice(2),rows=JSON.parse(fs.readFileSync(file)).filter(x=>['pcb_smtpad','pcb_solder_paste'].includes(x.type)),reports=[];
+if(rows.length!==16)throw Error('Expected eight Cu and eight paste records');
+for(const path of modules){const m=await import(pathToFileURL(path).href),bad=[];for(const q of rows){const p=m.any_circuit_element.safeParse(q);if(!p.success){bad.push(q[q.type+'_id']);continue;}for(const k of ['corner_radius','width','height','x','y','shape','points','layer','soldermask_margin','pcb_smtpad_id'])if(k in q&&JSON.stringify(p.data[k])!==JSON.stringify(q[k]))bad.push(q[q.type+'_id']+':'+k);}reports.push({schemaSha256:crypto.createHash('sha256').update(fs.readFileSync(path)).digest('hex'),checked:rows.length,failures:bad,passed:bad.length===0});}
+console.log(JSON.stringify({inputSha256:crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex'),reports,manufacturingApproval:false},null,2));process.exitCode=reports.every(x=>x.passed)?0:1;

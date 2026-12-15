@@ -1,0 +1,33 @@
+{
+  "nativeSha256": "62b47f4a06666fae58eb34c3340059caa9d319127cfca874d1473073ef6d83be",
+  "checkerSha256": "d3513d55e06ad0936609daa75d01981bcf36efa3634904f9202111bba3ecdb18",
+  "primitiveProducerSha256": "7fb0d568639dacf2f7be9f384036ef384d619674810b50d7b4f6397fdca0a970",
+  "padGeometrySha256": "ab0420bd220a04041d5684c25c743d108a51a6606f5f919f66fe449e71c5257c",
+  "inputSha256": {
+    "plan.json": "39ec5c72deedb0ce031a4bf82c100821d9cd1b72a259c2be3aa7486b5951dea4",
+    "routes.json": "3c148187647e67688bc46e4e4f653b70045f00f57d4396727406718b5499c5c1"
+  },
+  "requiredProjectGapMm": 0.2,
+  "toleranceMm": 1e-06,
+  "minimumByCopperKind": {
+    "pad": {
+      "gapMm": 0.21084689655672517,
+      "hole": "mount",
+      "layer": "top",
+      "kind": "pad",
+      "object": "padA"
+    }
+  },
+  "comparisonsByKind": {
+    "pad": 1
+  },
+  "findings": [],
+  "passed": true,
+  "manufacturingApproval": false,
+  "scope": "Supplemental0.2mm NPTH-to-all-copper project screen, not an inferred universal supplier rule.",
+  "limitations": [
+    "Uses actual native polygons/analytic primitive distances; tolerance and physical process variation remain separate.",
+    "Test-point pads omitted by the existing manufacturing convention; unsupported primitive types fail in the producer.",
+    "This supplemental project threshold is not supplier acceptance or manufacturing approval."
+  ]
+}
