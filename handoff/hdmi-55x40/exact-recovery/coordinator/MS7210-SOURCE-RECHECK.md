@@ -1,0 +1,7 @@
+# MS7210 source recheck
+
+The [manufacturer-authored PDF linked by LCSC C2914249](https://datasheet.lcsc.com/datasheet/pdf/e4439f1d9c6dbcdd582eb2467d0e45cf.pdf?productCode=C2914249) was reviewed again on 2026-12-15. Its body identifies MS7210/QFN64 plus exposed pad, with revision history through V1.1.3 (2023-11). The web extractor's MS1820 title is inconsistent metadata; the body and pin table identify MS7210. The source URL and review limits are recorded in ms7210-source-review.json. A direct local byte request returned HTTP403, so no PDF-byte hash is claimed; the PDF is not republished.
+
+The pin table identifies 51 as PCLK, 52 as data input D8, and 65 as exposed ground. Exact native source intent independently maps 51 to LCD_PCLK_HDMI and 52/65 to GND. Thus the historical pin 52 passive reference uses an externally grounded data input; it is not a dedicated silicon ground pin. Receiver return-path and mounted probe reference assumptions must preserve that distinction.
+
+The reviewed electrical tables do not supply numeric PCLK VIH/VIL, input admittance or powered/unpowered clamp limits. Timing table 11.1 explicitly says its values come from simulation rather than measurement. It supplies useful timing information, but does not close the missing guaranteed production-corner receiver model or mounted qualification. No new numeric threshold, clamp or ground-return assumption is adopted here. Manufacturing remains HOLD.
