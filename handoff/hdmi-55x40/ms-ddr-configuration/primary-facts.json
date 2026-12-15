@@ -1,0 +1,109 @@
+{
+  "scope": "Primary encodings and nominal/fixture constraints, not full electrical or hardware qualification.",
+  "sources": [
+    {
+      "document": "TI SPRUH73Q",
+      "url": "https://www.ti.com/lit/ug/spruh73q/spruh73q.pdf",
+      "sha256": "4c069cba3fe69df2f4873dad424536d27cc49450429d23120dad383f1d832c07",
+      "pages": {
+        "slewAndImpedanceTables9_7_9_8": 1457,
+        "CMDIOFields9_97": [
+          1553,
+          1554
+        ],
+        "EMIFconfiguration7_224": [
+          932,
+          933
+        ],
+        "MR1MR2Initialization": [
+          921,
+          922
+        ]
+      },
+      "impedanceTableVisuallyReviewed": true
+    },
+    {
+      "document": "Micron8Gb x16 single-rank TwinDie RevC03/2020",
+      "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6506/ddr3l8gbx161cstwindiev00hit.pdf",
+      "sha256": "b3a96043ad46a6e18c5ff53c95afd37ff33103efbb085b8bb566c4923ce895c0",
+      "manufacturerAuthoredMirror": true,
+      "pages": {
+        "two4GbX8DieAndBaseReference": 1,
+        "wholePackageCapacitance": 13
+      },
+      "capacitanceTableVisuallyReviewed": true
+    },
+    {
+      "document": "Micron4Gb DDR3L RevI09/2013",
+      "url": "https://www.micro-semiconductor.com/datasheet/1b-MT41K512M8RH-107-IT-E.pdf",
+      "sha256": "55bb327511103b8af777740587172255fd70908cd29bf36fde5c8f05a359e852",
+      "manufacturerAuthoredMirror": true,
+      "currentManufacturerHostedGuaranteeEstablished": false,
+      "pages": {
+        "nominalOutputDrive": 141,
+        "voltageDependent40ohmAndCalibration": [
+          66,
+          67
+        ],
+        "dynamicODT": [
+          194,
+          195,
+          196
+        ]
+      },
+      "dynamicODTtableVisuallyReviewed": true
+    },
+    {
+      "document": "UniohmSMD-SP-001 V7 2022-10-13",
+      "url": "https://uploadcdn.oneyac.com/attachments/files/brand_pdf/uni-ohm/B0/F7/Chip_Series.pdf",
+      "sha256": "77df41139a5f3c901e03d9335c771988e8aec7b5ff4bc748c1c3ccd422281bf1",
+      "manufacturerAuthoredMirror": true,
+      "currentManufacturerHostedGuaranteeEstablished": false,
+      "pages": {
+        "orderingF1percent": 2,
+        "0402gt10ohmTCR100ppm": 6
+      },
+      "orderingAndTcrVisuallyReviewed": true
+    }
+  ],
+  "R_VTP": {
+    "exactMpn": "0402WGF499JTCE",
+    "nominalOhm": 49.9,
+    "initialToleranceFraction": 0.01,
+    "tcrPpmPerC": 100,
+    "conditionalModelComponentTemperatureC": 85,
+    "referenceTemperatureC": 25,
+    "temperatureDifferenceC": 60,
+    "conditionalRextMinOhm": 49.104594,
+    "conditionalRextMaxOhm": 50.701394,
+    "conditionalCKDqsMinOhm": 43.21204272,
+    "conditionalCKDqsMaxOhm": 44.61722672,
+    "scope": "Resistor initial+tcr-only sensitivity inputs at assumed85C resistor temperature. Not guaranteed IO-calibrated Ron range; excludes aging, solder drift, calibration error and nonlinearity.85C is a stress case, not a user ambient rating."
+  },
+  "wholeTwinDieBallCapacitancePf": {
+    "CK_CKn": [
+      2.4,
+      4.0
+    ],
+    "DQ_DM_DQS": [
+      2.8,
+      4.2
+    ],
+    "CTRL_CMD_ADDR": [
+      2.4,
+      4.6
+    ],
+    "conditions": "VDD=VDDQ1.35V(1.283..1.45),VREF=VSS,100MHz,TC25C,VoutDC0.5VDDQ/0.1Vpp",
+    "notPerDie": true,
+    "notHotFastPvtGuarantee": true
+  },
+  "stockPackagePartition": {
+    "receiverNodeCapPf": 0.5,
+    "receiverSeriesPackageLNh": 1.5,
+    "CdieScope": "Behind series L, distinct from whole-device ball capacitance. Low-frequency approximate package-total=Cdie+.5pF. Partition/L not manufacturer-established."
+  },
+  "ODTscope": "MR2=0x400 enables120ohm dynamic-write window; MR1=0x4 nominal60ohm. On/off/turnaround/transitions inclundefinedtADC not represented by a constant120ohm resistor.40ohm DRAMread drive is nominal, voltage/calibration dependent (baseTable43 ratios0.6..1.45 at specified Vout); not fixed fullPVT40ohm.",
+  "SlowSlewScope": "TRM gives Slow selector name, not a numeric guaranteed150/200/250ps waveform.",
+  "hardwareTested": false,
+  "firmwareChanged": false
+}

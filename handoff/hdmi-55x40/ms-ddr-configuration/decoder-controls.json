@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "actualMloLiteralMutationRejected": true,
+  "mutatedByteOffset": 67548,
+  "originalImageUntouched": true,
+  "stderr": "Traceback (most recent call last):\n  File \"/workspace/hdmi-ms-clock-fix/handoff/hdmi-55x40/ms-ddr-configuration/decode-compiled-ddr.py\", line 20, in <module>\n    obj=u/'spl/board/abse/am3354_cm4/board.o';linked=u/'spl/u-boot-spl';go,so=elf(obj);gl,sl=elf(linked);bare=(u/'spl/u-boot-spl.bin').read_bytes();mlo=(a.images/'MLO').read_bytes();assert mlo.endswith(bare);base=sl['.text'][3];literal={}\n                                                                                                                                                                                             ^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+  "wrong40OhmProcessorClaimRejectedByDecodedIoCode": true,
+  "hardwareTested": false
+}
