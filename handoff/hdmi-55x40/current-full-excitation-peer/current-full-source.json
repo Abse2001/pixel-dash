@@ -1,0 +1,62 @@
+{
+  "scope": "Actual ongoing full-source arrays only, no run completion/DUT response/settling/HDMI qualification. No active files written. Final completed-run reader must recheck hashes later.",
+  "runDirectory": "/workspace/hdmi-ms-post-forward-TX2-95934-t3",
+  "inputSha256": "c7934adfccb5009fe2d84bad6b2531b61b95c4dc984dba5daef155edafe31a28",
+  "runtimeRecipeSha256": "953486c2d204022ad455d23d0bcc841c3ff38014aac05865e603b645cdb1508c",
+  "claimedRunDeckSha256": "c1aba4e71514b64f98b3a6c497b9db67e02f30578f332c2ce22802ffc6965571",
+  "runDeckNotRebuiltInThisSourceCheck": true,
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "modelDeckSha256": "fdc59a67158a6f2033fdad139089816cd5e5a9b7efa13d6c6bbb81d5796f86aa",
+  "measurementRecipeSha256": "e0b9bfdb2d86d6666ade7ef85e005981917c66370e59b86f097e3b2da03289c0",
+  "pinnedNativeLibrarySha256": "ab9981423700d01568c94f05319d38c42b133d74cbfcecdd7ed6e0f656c53292",
+  "pinnedExcitationCppSha256": "d118a0d909f44a5228447011983d16a164417eaf6828befa503aea0f9685e60c",
+  "nativeIdentitySnapshot": {
+    "pid": 8381,
+    "startTicks": 657891,
+    "bootId": "3805c224-6337-4663-b521-b6f52a62cf45",
+    "sessionId": 8380,
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "logPreMarchPrefixSha256": "209ce461e946a139eac52aea26abea3875909cfafce2f88b82d602dfeccd43bf",
+  "logSnapshotByteCount": 1165999,
+  "logIsActiveNotFinalReceipt": true,
+  "gridPoints": 6487728,
+  "dtSecondsUsed": 1.263777315682e-14,
+  "fullGaussianLength": 22669,
+  "f0Hz": 0,
+  "fcHz": 10000000000.0,
+  "roundingRule": "C++freshstream default six significant digits (Python .6g matches every actual token), float32 stored amplitude. No arbitrary numeric tolerance.",
+  "currentTimeOffsetDt": 0.5,
+  "sourceFiles": [
+    {
+      "file": "et",
+      "rows": 22669,
+      "sha256": "9be1340659475f32336abaf0d6ca41e933a601793aae98bd4b16f4be7e4dccd8",
+      "everyTimeTokenMatchesDeclared6SignificantDigitWriter": true,
+      "everyAmplitudeTokenMatchesFloat32LawAt6SignificantDigits": true,
+      "first": "0\t0.00012341",
+      "last": "2.86473e-10\t0.000123501"
+    },
+    {
+      "file": "ht",
+      "rows": 22669,
+      "sha256": "10e62d05a85c3e1003eae252e2b306c5ec199e3d4cdbd719db1d8be7fe16f604",
+      "everyTimeTokenMatchesDeclared6SignificantDigitWriter": true,
+      "everyAmplitudeTokenMatchesFloat32LawAt6SignificantDigits": true,
+      "first": "6.31889e-15\t0.000123508",
+      "last": "2.86479e-10\t0.000123403"
+    }
+  ],
+  "stableAcrossTwoReads": true,
+  "wrongHhalfStepNegativeAmplitudeTokenMismatches": 22655,
+  "truncated1000WouldFailRequiredLength": true,
+  "allChecksPass": true,
+  "normalCaptureCompletedClaimed": false,
+  "qualified": false
+}
