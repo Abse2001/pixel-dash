@@ -1,0 +1,85 @@
+{
+  "maxFull200GammaError": 1.5018716277324116e-05,
+  "maxFull100GammaError": 3.372257880509427e-05,
+  "maxFullNortonHoldoutError": 3.0926975849602894e-07,
+  "postOrientation": [
+    {
+      "case": "100-diff",
+      "mode": "d",
+      "positiveIntoDUT_topZWeightPlus": true,
+      "bottomZWeightMinusGivesOppositeIntoDUT": true,
+      "postCurrentOverPositiveLoadCurrentDCRealImag": [
+        0.9999993717945036,
+        0.0
+      ],
+      "postPathVoverIntoCurrentDCohmRealImag": [
+        99.99981610657278,
+        0.0
+      ],
+      "nominalLoadModeOhm": 100,
+      "oppositeWeightPairs": [
+        {
+          "leg": "P",
+          "oppositeWeightsExactlyNegateEverySample": true
+        },
+        {
+          "leg": "N",
+          "oppositeWeightsExactlyNegateEverySample": true
+        }
+      ],
+      "notHighFrequencyVoverRConstraint": true
+    },
+    {
+      "case": "100-common",
+      "mode": "c",
+      "positiveIntoDUT_topZWeightPlus": true,
+      "bottomZWeightMinusGivesOppositeIntoDUT": true,
+      "postCurrentOverPositiveLoadCurrentDCRealImag": [
+        0.9999996475738345,
+        -0.0
+      ],
+      "postPathVoverIntoCurrentDCohmRealImag": [
+        24.999898125978806,
+        0.0
+      ],
+      "nominalLoadModeOhm": 25,
+      "oppositeWeightPairs": [
+        {
+          "leg": "P",
+          "oppositeWeightsExactlyNegateEverySample": true
+        },
+        {
+          "leg": "N",
+          "oppositeWeightsExactlyNegateEverySample": true
+        }
+      ],
+      "notHighFrequencyVoverRConstraint": true
+    },
+    {
+      "case": "200-diff",
+      "mode": "d",
+      "positiveIntoDUT_topZWeightPlus": true,
+      "bottomZWeightMinusGivesOppositeIntoDUT": true,
+      "postCurrentOverPositiveLoadCurrentDCRealImag": [
+        0.9999985657612727,
+        0.0
+      ],
+      "postPathVoverIntoCurrentDCohmRealImag": [
+        199.99997392945886,
+        0.0
+      ],
+      "nominalLoadModeOhm": 200,
+      "oppositeWeightPairs": [
+        {
+          "leg": "P",
+          "oppositeWeightsExactlyNegateEverySample": true
+        },
+        {
+          "leg": "N",
+          "oppositeWeightsExactlyNegateEverySample": true
+        }
+      ],
+      "notHighFrequencyVoverRConstraint": true
+    }
+  ]
+}

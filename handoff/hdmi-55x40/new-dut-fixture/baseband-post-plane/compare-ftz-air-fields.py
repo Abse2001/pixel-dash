@@ -1,0 +1,11 @@
+"""Paired native AIR FTZ candidate comparison; records measured differences, no physical threshold waiver."""
+import pathlib,json,hashlib,numpy as np
+base=pathlib.Path('/workspace/hdmi-ms-baseband-air');a=base/'100-diff-post40k-t1';b=base/'100-diff-post40k-t1-ftz';sha=lambda q:hashlib.sha256(q.read_bytes()).hexdigest();reports=[]
+for p in [a,b]:
+ r=json.loads((p/'march-run.json').read_bytes());assert r['exit']==0 and r['guardStop'] is None and r['stepsRequested']==40000 and r['threads']==1;assert 'Time for 40000 iterations' in(p/'march.log').read_text()
+ for n,h in r['files'].items():assert sha(p/n)==h
+assert (a/'deck.xml').read_bytes()==(b/'deck.xml').read_bytes() and(a/'input.json').read_bytes()==(b/'input.json').read_bytes()
+for f in sorted(a.iterdir()):
+ if f.name.endswith(('_ut','_it')) or f.name in ['et','ht']:
+  x=np.loadtxt(f,comments='%');y=np.loadtxt(b/f.name,comments='%');assert x.shape==y.shape and np.array_equal(x[:,0],y[:,0]);delta=np.max(np.abs(x[:,1:]-y[:,1:]));peak=np.max(abs(x[:,1:]));reports.append({'file':f.name,'shape':list(x.shape),'rawOriginalSha256':sha(f),'rawFtzSha256':sha(b/f.name),'numericBytesEqual':x.tobytes()==y.tobytes(),'maxAbsoluteDifference':float(delta),'differenceOverOriginalPeak':float(delta/peak) if peak else None,'originalPeak':float(peak)})
+ra=json.loads((a/'march-run.json').read_bytes());rb=json.loads((b/'march-run.json').read_bytes());out={'scope':'Native AIR one40kpaired control, samegeometry/source/mesh/timestep/probes. Does not prove futurewholeboard/physicalqualification or eliminate underflow differences outside measuredprobes. Originalexecutable/libsunchanged.','allSampleTimesEqual':True,'allMeasuredNumericBytesEqual':all(r['numericBytesEqual'] for r in reports),'measuredSignals':reports,'originalWallSeconds':ra['wallSeconds'],'FTZWallSeconds':rb['wallSeconds'],'observedWallRatio':rb['wallSeconds']/ra['wallSeconds'],'noGuaranteedPerformanceGain':True,'qualified':False};(base/'ftz-paired-comparison.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps({'signals':len(reports),'allNumericBytesEqual':out['allMeasuredNumericBytesEqual'],'maximumNormalizedDifference':max((r['differenceOverOriginalPeak'] or 0) for r in reports),'wallRatio':out['observedWallRatio']},indent=2))

@@ -1,0 +1,2120 @@
+{
+  "scope": "NewGaussian0/10GHz SAME AIRfixture reference-control only. Fixed old25/100/400 errorbox and NortonY computed from frozen oldfullcaptures, NOT fitted to new200. New100 sets source amplitude only; new200 is independentholdout. AIRnotDUTdeembedding; nochip/receiver/complianceclaim. DC is finiteintegral; actualtail/windowerrors govern, no mincyclegate. Postcurrentorientation is validated separately from highfrequencyV/R.",
+  "caseReceipts": {
+    "100-diff": {
+      "runSha256": "a96a8ee8c86f099963fc62bd7d3a858a14adcda78242dabcc3b1d451ff7e01f8",
+      "deckSha256": "4dffbb504f7b94cb06299eacd6d87dbe23290c51090a6c84b6bcb673bd9ca6a4",
+      "nativeOperatorParitySha256": "e51f067429d583e5cbe2936ab8b6f75551e158962e57abbb151ba6b1c94145f4"
+    },
+    "100-common": {
+      "runSha256": "876606f8f93ef174f6de3ed8c7baee4b5bef7fa7a3e01bfbd679ee1615af190e",
+      "deckSha256": "5eb2eb46b8272f82ef8d2f9540b0bdb3d8dcd3c83129b502f793943301d79f7c",
+      "nativeOperatorParitySha256": "3f00e6aabded1005fbf6fb4397f1d8db3f6de5f25de0dfe6a4769884315e6d34"
+    },
+    "200-diff": {
+      "runSha256": "a64d381022f52d73b50f5db057110bec27cd268afa0066e79f3aacd102448cea",
+      "deckSha256": "68891d3158aabf2bd6c5b98153b47653e7d3a8e51f3c6a6d11eb1dd8330f4fd4",
+      "nativeOperatorParitySha256": "aeb7b4142d4da07f1a4b19a39d0fbcb6da344e7a087c0e840489813f7de74ba5"
+    }
+  },
+  "rows": [
+    {
+      "sourceIncoming90to100RelativeComplexChangeByCase": {
+        "100-diff": 0.00010373980105391644,
+        "100-common": 0.00010373964715086038,
+        "200-diff": 0.00010374040399714617
+      },
+      "frequencyHz": 0.0,
+      "oldThreeStandardErrorBoxABCRealImag": [
+        [
+          2.494644250949918e-06,
+          0.0
+        ],
+        [
+          0.9999989900371794,
+          0.0
+        ],
+        [
+          8.743387648881808e-06,
+          0.0
+        ]
+      ],
+      "oldNortonYRealImag": [
+        0.009999998547950077,
+        0.0
+      ],
+      "windows": [
+        {
+          "fraction": 0.8,
+          "known100CorrectedGammaRealImag": [
+            -3.0648404225163413e-06,
+            -0.0
+          ],
+          "known100AbsoluteGammaError": 3.0648404225163413e-06,
+          "independent200CorrectedGammaRealImag": [
+            0.33333281248518637,
+            -0.0
+          ],
+          "independent200AbsoluteGammaError": 5.208481469454185e-07,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 1.0653434837516942e-07,
+          "CM100RawGammaDifferenceFromSameOldFixture": 4.190228176898449e-06,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 2.493639429635294e-15,
+            "100-common": 2.4936395038804116e-15,
+            "200-diff": 2.4936394014310033e-15
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              2.493639429635294e-15,
+              0.0
+            ],
+            "100-common": [
+              2.4936395038804116e-15,
+              0.0
+            ],
+            "200-diff": [
+              2.4936394014310033e-15,
+              0.0
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 1.0,
+            "100-common": 1.0,
+            "200-diff": 1.0
+          }
+        },
+        {
+          "fraction": 0.9,
+          "known100CorrectedGammaRealImag": [
+            -3.0731409494138366e-06,
+            -0.0
+          ],
+          "known100AbsoluteGammaError": 3.0731409494138366e-06,
+          "independent200CorrectedGammaRealImag": [
+            0.33333280264770737,
+            -0.0
+          ],
+          "independent200AbsoluteGammaError": 5.306856259434944e-07,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 1.0597492702235862e-07,
+          "CM100RawGammaDifferenceFromSameOldFixture": 4.172951782212911e-06,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 2.49389817059824e-15,
+            "100-common": 2.4938982457110324e-15,
+            "200-diff": 2.4938981428560667e-15
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              2.49389817059824e-15,
+              0.0
+            ],
+            "100-common": [
+              2.4938982457110324e-15,
+              0.0
+            ],
+            "200-diff": [
+              2.4938981428560667e-15,
+              0.0
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 1.0,
+            "100-common": 1.0,
+            "200-diff": 1.0
+          }
+        },
+        {
+          "fraction": 1.0,
+          "known100CorrectedGammaRealImag": [
+            -3.088933412917076e-06,
+            -0.0
+          ],
+          "known100AbsoluteGammaError": 3.088933412917076e-06,
+          "independent200CorrectedGammaRealImag": [
+            0.3333327885948898,
+            -0.0
+          ],
+          "independent200AbsoluteGammaError": 5.447384435197655e-07,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 1.0416590616409635e-07,
+          "CM100RawGammaDifferenceFromSameOldFixture": 4.176880049614604e-06,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 2.4941569139402893e-15,
+            "100-common": 2.4941569886769766e-15,
+            "200-diff": 2.494156887699229e-15
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              2.4941569139402893e-15,
+              0.0
+            ],
+            "100-common": [
+              2.4941569886769766e-15,
+              0.0
+            ],
+            "200-diff": [
+              2.494156887699229e-15,
+              0.0
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 1.0,
+            "100-common": 1.0,
+            "200-diff": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "sourceIncoming90to100RelativeComplexChangeByCase": {
+        "100-diff": 0.00010374856691789434,
+        "100-common": 0.00010374841308899732,
+        "200-diff": 0.00010374917051940286
+      },
+      "frequencyHz": 74250000.0,
+      "oldThreeStandardErrorBoxABCRealImag": [
+        [
+          5.898217942168493e-06,
+          0.001052961764534911
+        ],
+        [
+          0.9999892251296901,
+          -0.00298627080160273
+        ],
+        [
+          5.177575832154267e-06,
+          -0.001051707210525567
+        ]
+      ],
+      "oldNortonYRealImag": [
+        0.009999998829821114,
+        1.3173638974844394e-07
+      ],
+      "windows": [
+        {
+          "fraction": 0.8,
+          "known100CorrectedGammaRealImag": [
+            -4.974692950493143e-06,
+            -1.009345150417576e-05
+          ],
+          "known100AbsoluteGammaError": 1.125279224098775e-05,
+          "independent200CorrectedGammaRealImag": [
+            0.3333324944752727,
+            -1.8049817054735982e-06
+          ],
+          "independent200AbsoluteGammaError": 1.9903873499826236e-06,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 1.095431342245855e-07,
+          "CM100RawGammaDifferenceFromSameOldFixture": 1.618561496337927e-05,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 2.4933206686183306e-15,
+            "100-common": 2.493320742702648e-15,
+            "200-diff": 2.4933206253549207e-15
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              2.487746372105988e-15,
+              -1.6663116345045699e-16
+            ],
+            "100-common": [
+              2.4877462509084894e-15,
+              -1.6663408139405213e-16
+            ],
+            "200-diff": [
+              2.4877459662552577e-15,
+              -1.6663657521968655e-16
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 0.9998721703654606,
+            "100-common": 0.9998721703047824,
+            "200-diff": 0.9998721643250024
+          }
+        },
+        {
+          "fraction": 0.9,
+          "known100CorrectedGammaRealImag": [
+            -5.005758818193893e-06,
+            -1.0197417334128284e-05
+          ],
+          "known100AbsoluteGammaError": 1.1359794964360312e-05,
+          "independent200CorrectedGammaRealImag": [
+            0.33333248105945096,
+            -1.820385152167549e-06
+          ],
+          "independent200AbsoluteGammaError": 2.0100181274754015e-06,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 1.0924246436080818e-07,
+          "CM100RawGammaDifferenceFromSameOldFixture": 1.6335747528986674e-05,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 2.4935734191785254e-15,
+            "100-common": 2.4935734942066633e-15,
+            "200-diff": 2.4935733764875043e-15
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              2.4879948613945435e-15,
+              -1.6670322884703816e-16
+            ],
+            "100-common": [
+              2.487994741071337e-15,
+              -1.6670614689146817e-16
+            ],
+            "200-diff": [
+              2.487994455988439e-15,
+              -1.6670864074211493e-16
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 0.9998697816039391,
+            "100-common": 0.9998697815739164,
+            "200-diff": 0.9998697756083212
+          }
+        },
+        {
+          "fraction": 1.0,
+          "known100CorrectedGammaRealImag": [
+            -5.047522546606537e-06,
+            -1.029847520219301e-05
+          ],
+          "known100AbsoluteGammaError": 1.1468917793265662e-05,
+          "independent200CorrectedGammaRealImag": [
+            0.33333246304832354,
+            -1.834320904634371e-06
+          ],
+          "independent200AbsoluteGammaError": 2.030302730980263e-06,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 1.0774408629380225e-07,
+          "CM100RawGammaDifferenceFromSameOldFixture": 1.649166983616979e-05,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 2.493824198333236e-15,
+            "100-common": 2.493824273064976e-15,
+            "200-diff": 2.493824157242718e-15
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              2.4882408232531482e-15,
+              -1.6678350544614078e-16
+            ],
+            "100-common": [
+              2.4882407025642983e-15,
+              -1.6678642339945444e-16
+            ],
+            "200-diff": [
+              2.48824041928293e-15,
+              -1.6678891777951303e-16
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 0.9998666019747219,
+            "100-common": 0.9998666019767356,
+            "200-diff": 0.9998665960196202
+          }
+        }
+      ]
+    },
+    {
+      "sourceIncoming90to100RelativeComplexChangeByCase": {
+        "100-diff": 0.00010395717753887793,
+        "100-common": 0.00010395702554901709,
+        "200-diff": 0.00010395779703842678
+      },
+      "frequencyHz": 371250000.0,
+      "oldThreeStandardErrorBoxABCRealImag": [
+        [
+          6.316026367159111e-05,
+          0.005233044044369669
+        ],
+        [
+          0.99982388012983,
+          -0.014841946846540777
+        ],
+        [
+          -5.6186818062839895e-05,
+          -0.0052276444866355964
+        ]
+      ],
+      "oldNortonYRealImag": [
+        0.010000002520786856,
+        6.547508825853823e-07
+      ],
+      "windows": [
+        {
+          "fraction": 0.8,
+          "known100CorrectedGammaRealImag": [
+            -2.674758295218068e-05,
+            -1.8752667759746792e-05
+          ],
+          "known100AbsoluteGammaError": 3.2666431422658234e-05,
+          "independent200CorrectedGammaRealImag": [
+            0.3333289110598018,
+            -3.6406596062709226e-06
+          ],
+          "independent200AbsoluteGammaError": 5.728080442560577e-06,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 1.079856495650654e-07,
+          "CM100RawGammaDifferenceFromSameOldFixture": 4.719496277049139e-05,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 2.4856936137665723e-15,
+            "100-common": 2.4856936836647994e-15,
+            "200-diff": 2.485693209534566e-15
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              2.348019468829962e-15,
+              -8.157679299380339e-16
+            ],
+            "100-common": [
+              2.3480147582381876e-15,
+              -8.157817012576006e-16
+            ],
+            "200-diff": [
+              2.3480102091342528e-15,
+              -8.157933498917327e-16
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 0.9968135666390695,
+            "100-common": 0.9968135649907505,
+            "200-diff": 0.9968134158082851
+          }
+        },
+        {
+          "fraction": 0.9,
+          "known100CorrectedGammaRealImag": [
+            -2.7226864887924256e-05,
+            -1.9006084303349834e-05
+          ],
+          "known100AbsoluteGammaError": 3.320441856397012e-05,
+          "independent200CorrectedGammaRealImag": [
+            0.33332882764157445,
+            -3.6750591253813165e-06
+          ],
+          "independent200AbsoluteGammaError": 5.814406057449977e-06,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 1.109068175794443e-07,
+          "CM100RawGammaDifferenceFromSameOldFixture": 4.7985690118755676e-05,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 2.485816117116996e-15,
+            "100-common": 2.4858161894055855e-15,
+            "200-diff": 2.4858157155929834e-15
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              2.3480604986956635e-15,
+              -8.160230772372131e-16
+            ],
+            "100-common": [
+              2.348055788965852e-15,
+              -8.160368492996232e-16
+            ],
+            "200-diff": [
+              2.3480512390878825e-15,
+              -8.160484976439302e-16
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 0.9967592688520618,
+            "100-common": 0.996759267817223,
+            "200-diff": 0.996759118937461
+          }
+        },
+        {
+          "fraction": 1.0,
+          "known100CorrectedGammaRealImag": [
+            -2.7743994255908827e-05,
+            -1.916984882553566e-05
+          ],
+          "known100AbsoluteGammaError": 3.372257880509427e-05,
+          "independent200CorrectedGammaRealImag": [
+            0.33332873820695713,
+            -3.691255125305962e-06
+          ],
+          "independent200AbsoluteGammaError": 5.894111537220358e-06,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 1.1302209743265233e-07,
+          "CM100RawGammaDifferenceFromSameOldFixture": 4.874984740259379e-05,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 2.4858993520369128e-15,
+            "100-common": 2.4858994255119547e-15,
+            "200-diff": 2.4858989537945395e-15
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              2.3480587946936813e-15,
+              -8.162814986995592e-16
+            ],
+            "100-common": [
+              2.3480540848323986e-15,
+              -8.16295270390901e-16
+            ],
+            "200-diff": [
+              2.3480495352202114e-15,
+              -8.163069206058076e-16
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 0.996689237209887,
+            "100-common": 0.9966892368032527,
+            "200-diff": 0.9966890880259313
+          }
+        }
+      ]
+    },
+    {
+      "sourceIncoming90to100RelativeComplexChangeByCase": {
+        "100-diff": 0.0001045906275548165,
+        "100-common": 0.00010459048187819875,
+        "200-diff": 0.00010459129780552627
+      },
+      "frequencyHz": 742500000.0,
+      "oldThreeStandardErrorBoxABCRealImag": [
+        [
+          0.0001490171731247658,
+          0.01043848600779559
+        ],
+        [
+          0.9995711583163919,
+          -0.029607294364801258
+        ],
+        [
+          -0.0001531941805860085,
+          -0.010429990012551956
+        ]
+      ],
+      "oldNortonYRealImag": [
+        0.010000001935607907,
+        1.3063121046688955e-06
+      ],
+      "windows": [
+        {
+          "fraction": 0.8,
+          "known100CorrectedGammaRealImag": [
+            -1.203572648045087e-06,
+            -7.962112147454808e-06
+          ],
+          "known100AbsoluteGammaError": 8.052565862367702e-06,
+          "independent200CorrectedGammaRealImag": [
+            0.3333334082897948,
+            -2.0870804535205136e-06
+          ],
+          "independent200AbsoluteGammaError": 2.0884260318683344e-06,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 5.189553056753517e-08,
+          "CM100RawGammaDifferenceFromSameOldFixture": 1.0791450712545211e-05,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 2.4621325633346203e-15,
+            "100-common": 2.4621326166894576e-15,
+            "200-diff": 2.4621310376369398e-15
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              1.93195204791366e-15,
+              -1.5263217367235923e-15
+            ],
+            "100-common": [
+              1.9319342103754712e-15,
+              -1.5263444005030385e-15
+            ],
+            "200-diff": [
+              1.931917631576681e-15,
+              -1.5263628373680684e-15
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 0.9873651074304348,
+            "100-common": 0.9873650994291976,
+            "200-diff": 0.987364506762292
+          }
+        },
+        {
+          "fraction": 0.9,
+          "known100CorrectedGammaRealImag": [
+            -2.118789241048978e-06,
+            -7.368422977050231e-06
+          ],
+          "known100AbsoluteGammaError": 7.667002348813172e-06,
+          "independent200CorrectedGammaRealImag": [
+            0.33333326168993177,
+            -1.981334244841033e-06
+          ],
+          "independent200AbsoluteGammaError": 1.9826291046902022e-06,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 4.7091315301072884e-08,
+          "CM100RawGammaDifferenceFromSameOldFixture": 1.0300556191272993e-05,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 2.4619907632959392e-15,
+            "100-common": 2.461990819907129e-15,
+            "200-diff": 2.4619892420481493e-15
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              1.93170754892369e-15,
+              -1.5264024580646322e-15
+            ],
+            "100-common": [
+              1.9316897110108153e-15,
+              -1.526425123509807e-15
+            ],
+            "200-diff": [
+              1.931673132160586e-15,
+              -1.5264435588811437e-15
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 0.9872058098929329,
+            "100-common": 0.9872058028595283,
+            "200-diff": 0.9872052108866906
+          }
+        },
+        {
+          "fraction": 1.0,
+          "known100CorrectedGammaRealImag": [
+            -2.784969799238824e-06,
+            -6.503830282439256e-06
+          ],
+          "known100AbsoluteGammaError": 7.075016969975848e-06,
+          "independent200CorrectedGammaRealImag": [
+            0.33333316074371305,
+            -1.8307596062839101e-06
+          ],
+          "independent200AbsoluteGammaError": 1.838876807462371e-06,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 4.603135156220089e-08,
+          "CM100RawGammaDifferenceFromSameOldFixture": 9.512992369266973e-06,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 2.4617866587036798e-15,
+            "100-common": 2.461786717270824e-15,
+            "200-diff": 2.461785139866066e-15
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              1.9314500915073324e-15,
+              -1.5263990621681297e-15
+            ],
+            "100-common": [
+              1.9314322539504398e-15,
+              -1.5264217273515805e-15
+            ],
+            "200-diff": [
+              1.9314156732494014e-15,
+              -1.526440163253033e-15
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 0.9870215642585731,
+            "100-common": 0.987021558164499,
+            "200-diff": 0.9870209656847109
+          }
+        }
+      ]
+    },
+    {
+      "sourceIncoming90to100RelativeComplexChangeByCase": {
+        "100-diff": 0.00010699232520992517,
+        "100-common": 0.00010699220851834796,
+        "200-diff": 0.00010699320744780486
+      },
+      "frequencyHz": 1485000000.0,
+      "oldThreeStandardErrorBoxABCRealImag": [
+        [
+          0.0006020715734510462,
+          0.020856868105838283
+        ],
+        [
+          0.9982567779653101,
+          -0.05916508565899813
+        ],
+        [
+          -0.0006339458921451449,
+          -0.020852759031828944
+        ]
+      ],
+      "oldNortonYRealImag": [
+        0.010000011838244026,
+        2.613223590523968e-06
+      ],
+      "windows": [
+        {
+          "fraction": 0.8,
+          "known100CorrectedGammaRealImag": [
+            2.3428496738062436e-06,
+            2.358951664708198e-06
+          ],
+          "known100AbsoluteGammaError": 3.3246951063945098e-06,
+          "independent200CorrectedGammaRealImag": [
+            0.3333343995321155,
+            -1.2462305167726543e-07
+          ],
+          "independent200AbsoluteGammaError": 1.0734573807044656e-06,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 5.049293258481024e-08,
+          "CM100RawGammaDifferenceFromSameOldFixture": 5.266701417348147e-06,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 2.3713577037311405e-15,
+            "100-common": 2.371357664672738e-15,
+            "200-diff": 2.3713518357473935e-15
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              5.501376268782323e-16,
+              -2.306661212778724e-15
+            ],
+            "100-common": [
+              5.500835459289325e-16,
+              -2.306674070236277e-15
+            ],
+            "200-diff": [
+              5.500359496555743e-16,
+              -2.3066794278765793e-15
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 0.9509625471706478,
+            "100-common": 0.95096250319367,
+            "200-diff": 0.9509602047459493
+          }
+        },
+        {
+          "fraction": 0.9,
+          "known100CorrectedGammaRealImag": [
+            4.37305853543137e-06,
+            3.2897149679469936e-06
+          ],
+          "known100AbsoluteGammaError": 5.472281564817699e-06,
+          "independent200CorrectedGammaRealImag": [
+            0.33333473967401694,
+            1.9907399650617067e-08
+          ],
+          "independent200AbsoluteGammaError": 1.4064815757742698e-06,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 5.450001196892581e-08,
+          "CM100RawGammaDifferenceFromSameOldFixture": 8.280444179981992e-06,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 2.3712580702650677e-15,
+            "100-common": 2.371258022700714e-15,
+            "200-diff": 2.3712521919028284e-15
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              5.50341477059531e-16,
+              -2.306510154849778e-15
+            ],
+            "100-common": [
+              5.502873951052544e-16,
+              -2.306523009425827e-15
+            ],
+            "200-diff": [
+              5.502398001613755e-16,
+              -2.3065283696331023e-15
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 0.950823934281265,
+            "100-common": 0.9508238865714617,
+            "200-diff": 0.9508215877602838
+          }
+        },
+        {
+          "fraction": 1.0,
+          "known100CorrectedGammaRealImag": [
+            6.54422019303939e-06,
+            2.76316646006033e-06
+          ],
+          "known100AbsoluteGammaError": 7.103654469425357e-06,
+          "independent200CorrectedGammaRealImag": [
+            0.3333350959973091,
+            -8.036419019916731e-08
+          ],
+          "independent200AbsoluteGammaError": 1.7644950253761551e-06,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 5.158239343150458e-08,
+          "CM100RawGammaDifferenceFromSameOldFixture": 1.0452219512228989e-05,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 2.371323459016883e-15,
+            "100-common": 2.3713234061367843e-15,
+            "200-diff": 2.371317569815746e-15
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              5.505951021084263e-16,
+              -2.3065168503217157e-15
+            ],
+            "100-common": [
+              5.505410198581169e-16,
+              -2.306529705411518e-15
+            ],
+            "200-diff": [
+              5.504934266868682e-16,
+              -2.306535064570102e-15
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 0.9507515127709616,
+            "100-common": 0.9507514630803776,
+            "200-diff": 0.9507491615746763
+          }
+        }
+      ]
+    },
+    {
+      "sourceIncoming90to100RelativeComplexChangeByCase": {
+        "100-diff": 0.00011694134052001963,
+        "100-common": 0.00011694135348415388,
+        "200-diff": 0.00011694315983134218
+      },
+      "frequencyHz": 2970000000.0,
+      "oldThreeStandardErrorBoxABCRealImag": [
+        [
+          0.0024313976443564034,
+          0.04162827304803943
+        ],
+        [
+          0.9929664829181699,
+          -0.11809367366001076
+        ],
+        [
+          -0.002532829037057298,
+          -0.04162579154642412
+        ]
+      ],
+      "oldNortonYRealImag": [
+        0.010000048519194015,
+        5.2287510470183304e-06
+      ],
+      "windows": [
+        {
+          "fraction": 0.8,
+          "known100CorrectedGammaRealImag": [
+            -1.0460503308930519e-06,
+            -4.902838117569614e-06
+          ],
+          "known100AbsoluteGammaError": 5.013186900750362e-06,
+          "independent200CorrectedGammaRealImag": [
+            0.33333472919055845,
+            -7.785171781158864e-07
+          ],
+          "independent200AbsoluteGammaError": 1.5982823247459299e-06,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 7.549438346011554e-08,
+          "CM100RawGammaDifferenceFromSameOldFixture": 7.1971619136943e-06,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 2.044183277299456e-15,
+            "100-common": 2.044182941064845e-15,
+            "200-diff": 2.0441630661635583e-15
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              -1.8237886735164826e-15,
+              -9.232985137774959e-16
+            ],
+            "100-common": [
+              -1.823831694065001e-15,
+              -9.232127860165865e-16
+            ],
+            "200-diff": [
+              -1.823850482590827e-15,
+              -9.231316581183904e-16
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 0.8197589647507406,
+            "100-common": 0.819758805506507,
+            "200-diff": 0.8197508689470066
+          }
+        },
+        {
+          "fraction": 0.9,
+          "known100CorrectedGammaRealImag": [
+            -4.762190263219294e-06,
+            -1.7342208534948654e-06
+          ],
+          "known100AbsoluteGammaError": 5.0681335885902914e-06,
+          "independent200CorrectedGammaRealImag": [
+            0.33333412594013373,
+            -2.421839667299922e-07
+          ],
+          "independent200AbsoluteGammaError": 8.287814029073449e-07,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 8.75772036209359e-08,
+          "CM100RawGammaDifferenceFromSameOldFixture": 7.322891175588075e-06,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 2.044017876251295e-15,
+            "100-common": 2.044017551532475e-15,
+            "200-diff": 2.043997679845782e-15
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              -1.823719039216773e-15,
+              -9.230698480792807e-16
+            ],
+            "100-common": [
+              -1.8237620649293235e-15,
+              -9.229841176843427e-16
+            ],
+            "200-diff": [
+              -1.8237808482868695e-15,
+              -9.229029919969743e-16
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 0.819607592783539,
+            "100-common": 0.8196074378927628,
+            "200-diff": 0.8195995035727286
+          }
+        },
+        {
+          "fraction": 1.0,
+          "known100CorrectedGammaRealImag": [
+            -2.5712244226967442e-06,
+            2.632451146275841e-06
+          ],
+          "known100AbsoluteGammaError": 3.6798089718626966e-06,
+          "independent200CorrectedGammaRealImag": [
+            0.333334506366647,
+            4.7104676451765147e-07
+          ],
+          "independent200AbsoluteGammaError": 1.2640776121057112e-06,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 6.827687688244944e-08,
+          "CM100RawGammaDifferenceFromSameOldFixture": 5.411220046197437e-06,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 2.043810638495819e-15,
+            "100-common": 2.0438103086749775e-15,
+            "200-diff": 2.043790430055732e-15
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              -1.8234803675956554e-15,
+              -9.23082485491898e-16
+            ],
+            "100-common": [
+              -1.8235233933706795e-15,
+              -9.229967560484644e-16
+            ],
+            "200-diff": [
+              -1.82354217525291e-15,
+              -9.229156283546616e-16
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 0.8194394775535555,
+            "100-common": 0.819439320761888,
+            "200-diff": 0.8194313838617651
+          }
+        }
+      ]
+    },
+    {
+      "sourceIncoming90to100RelativeComplexChangeByCase": {
+        "100-diff": 0.0001285947386575335,
+        "100-common": 0.00012859493490624844,
+        "200-diff": 0.0001285977602267081
+      },
+      "frequencyHz": 4000000000.0,
+      "oldThreeStandardErrorBoxABCRealImag": [
+        [
+          0.004395499929402358,
+          0.055936546823747865
+        ],
+        [
+          0.9872818152949014,
+          -0.1586817979914692
+        ],
+        [
+          -0.004580338105103544,
+          -0.0559214696552577
+        ]
+      ],
+      "oldNortonYRealImag": [
+        0.01000008677161648,
+        7.041881092842081e-06
+      ],
+      "windows": [
+        {
+          "fraction": 0.8,
+          "known100CorrectedGammaRealImag": [
+            -3.678351840910618e-07,
+            5.493911318017292e-06
+          ],
+          "known100AbsoluteGammaError": 5.506211428277505e-06,
+          "independent200CorrectedGammaRealImag": [
+            0.33333616995815535,
+            7.930787453855884e-07
+          ],
+          "independent200AbsoluteGammaError": 2.9454056218726482e-06,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 7.752632892209738e-08,
+          "CM100RawGammaDifferenceFromSameOldFixture": 8.015879342274179e-06,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 1.7391348066426126e-15,
+            "100-common": 1.7391342064259047e-15,
+            "200-diff": 1.739103704289811e-15
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              -1.5596016497206005e-15,
+              7.695664817704957e-16
+            ],
+            "100-common": [
+              -1.5595524009461241e-15,
+              7.696649249276216e-16
+            ],
+            "200-diff": [
+              -1.5594846373423915e-15,
+              7.69733304572182e-16
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 0.6974283394680557,
+            "100-common": 0.6974280780038962,
+            "200-diff": 0.6974158746817228
+          }
+        },
+        {
+          "fraction": 0.9,
+          "known100CorrectedGammaRealImag": [
+            5.869788732564476e-06,
+            1.818728480235489e-06
+          ],
+          "known100AbsoluteGammaError": 6.145095039929046e-06,
+          "independent200CorrectedGammaRealImag": [
+            0.3333371870946999,
+            1.6502836704078942e-07
+          ],
+          "independent200AbsoluteGammaError": 3.8572932261451155e-06,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 3.280912508844804e-08,
+          "CM100RawGammaDifferenceFromSameOldFixture": 8.969451416115929e-06,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 1.7392633139967849e-15,
+            "100-common": 1.739262696674473e-15,
+            "200-diff": 1.7392321905127624e-15
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              -1.5597979234929564e-15,
+              7.694591043597706e-16
+            ],
+            "100-common": [
+              -1.5597486720844651e-15,
+              7.695575403919497e-16
+            ],
+            "200-diff": [
+              -1.5596809113540844e-15,
+              7.696259268459674e-16
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 0.697407510259157,
+            "100-common": 0.6974072417211208,
+            "200-diff": 0.6973950381634094
+          }
+        },
+        {
+          "fraction": 1.0,
+          "known100CorrectedGammaRealImag": [
+            9.277253019080015e-07,
+            -3.4714716656162713e-06
+          ],
+          "known100AbsoluteGammaError": 3.5932978948282175e-06,
+          "independent200CorrectedGammaRealImag": [
+            0.333336349539075,
+            -6.895931952748924e-07
+          ],
+          "independent200AbsoluteGammaError": 3.094032296379938e-06,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 7.098629299616992e-08,
+          "CM100RawGammaDifferenceFromSameOldFixture": 5.219146518672975e-06,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 1.739414348148183e-15,
+            "100-common": 1.7394137405897744e-15,
+            "200-diff": 1.7393832457140953e-15
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              -1.5598603712554173e-15,
+              7.696738898589975e-16
+            ],
+            "100-common": [
+              -1.559811118808175e-15,
+              7.697723264673138e-16
+            ],
+            "200-diff": [
+              -1.5597433608998076e-15,
+              7.698407131347843e-16
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 0.6973957165350283,
+            "100-common": 0.6973954520450796,
+            "200-diff": 0.6973832537529805
+          }
+        }
+      ]
+    },
+    {
+      "sourceIncoming90to100RelativeComplexChangeByCase": {
+        "100-diff": 0.00014458611460036895,
+        "100-common": 0.00014458661219953265,
+        "200-diff": 0.0001445909561856529
+      },
+      "frequencyHz": 5000000000.0,
+      "oldThreeStandardErrorBoxABCRealImag": [
+        [
+          0.0068404640816117634,
+          0.06971463590541083
+        ],
+        [
+          0.9802022350769023,
+          -0.1977683600206071
+        ],
+        [
+          -0.007133616278396343,
+          -0.06968513541187363
+        ]
+      ],
+      "oldNortonYRealImag": [
+        0.01000013481947586,
+        8.802105011940578e-06
+      ],
+      "windows": [
+        {
+          "fraction": 0.8,
+          "known100CorrectedGammaRealImag": [
+            8.859607788144198e-06,
+            4.0502520212697016e-06
+          ],
+          "known100AbsoluteGammaError": 9.741518957305613e-06,
+          "independent200CorrectedGammaRealImag": [
+            0.3333394579158436,
+            7.334180178896359e-07
+          ],
+          "independent200AbsoluteGammaError": 6.168339558903139e-06,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 3.1328905594403526e-08,
+          "CM100RawGammaDifferenceFromSameOldFixture": 1.3773908851844473e-05,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 1.4205513095817867e-15,
+            "100-common": 1.4205504426606666e-15,
+            "200-diff": 1.420511736054655e-15
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              -2.9950870580255676e-16,
+              1.3886182190591504e-15
+            ],
+            "100-common": [
+              -2.9939851642574033e-16,
+              1.3886410942016233e-15
+            ],
+            "200-diff": [
+              -2.993009363506248e-16,
+              1.388622533940973e-15
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 0.5696698940109192,
+            "100-common": 0.5696695293967369,
+            "200-diff": 0.5696540306667749
+          }
+        },
+        {
+          "fraction": 0.9,
+          "known100CorrectedGammaRealImag": [
+            -9.436305230141075e-07,
+            6.790815440984363e-06
+          ],
+          "known100AbsoluteGammaError": 6.856063952259746e-06,
+          "independent200CorrectedGammaRealImag": [
+            0.33333785159884505,
+            1.2206877079809722e-06
+          ],
+          "independent200AbsoluteGammaError": 4.68025658644142e-06,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 8.494051004128457e-08,
+          "CM100RawGammaDifferenceFromSameOldFixture": 9.387303601836412e-06,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 1.4204765198698127e-15,
+            "100-common": 1.4204756761756437e-15,
+            "200-diff": 1.4204369739035295e-15
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              -2.9930590857132426e-16,
+              1.3885854372690752e-15
+            ],
+            "100-common": [
+              -2.9919571655915946e-16,
+              1.3886083212336382e-15
+            ],
+            "200-diff": [
+              -2.990981387840389e-16,
+              1.3885897523056046e-15
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 0.5695808019014131,
+            "100-common": 0.5695804464430558,
+            "200-diff": 0.56956495114785
+          }
+        },
+        {
+          "fraction": 1.0,
+          "known100CorrectedGammaRealImag": [
+            7.265929474323965e-06,
+            1.2811521465229805e-05
+          ],
+          "known100AbsoluteGammaError": 1.4728503433135825e-05,
+          "independent200CorrectedGammaRealImag": [
+            0.3333392308196635,
+            2.1811219172787818e-06
+          ],
+          "independent200AbsoluteGammaError": 6.287896137233677e-06,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 4.5473387092981745e-08,
+          "CM100RawGammaDifferenceFromSameOldFixture": 2.0776662021829282e-05,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 1.4203720348107054e-15,
+            "100-common": 1.4203711778963557e-15,
+            "200-diff": 1.4203324612945502e-15
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              -2.9945671431931997e-16,
+              1.3884460355092598e-15
+            ],
+            "100-common": [
+              -2.9934652358977e-16,
+              1.388468920002677e-15
+            ],
+            "200-diff": [
+              -2.9924894414266195e-16,
+              1.3884503484232113e-15
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 0.5694798217674245,
+            "100-common": 0.5694794611343973,
+            "200-diff": 0.5694639612685939
+          }
+        }
+      ]
+    },
+    {
+      "sourceIncoming90to100RelativeComplexChangeByCase": {
+        "100-diff": 0.00023142508967943326,
+        "100-common": 0.00023142842980589839,
+        "200-diff": 0.00023144296596325567
+      },
+      "frequencyHz": 8000000000.0,
+      "oldThreeStandardErrorBoxABCRealImag": [
+        [
+          0.017341592891377156,
+          0.11015192738331364
+        ],
+        [
+          0.9497950208737087,
+          -0.3124873517782098
+        ],
+        [
+          -0.01807613832296609,
+          -0.11003436841255682
+        ]
+      ],
+      "oldNortonYRealImag": [
+        0.01000034372558444,
+        1.408778537169723e-05
+      ],
+      "windows": [
+        {
+          "fraction": 0.8,
+          "known100CorrectedGammaRealImag": [
+            -1.8769800204129453e-05,
+            -3.277056537003819e-05
+          ],
+          "known100AbsoluteGammaError": 3.776526650739916e-05,
+          "independent200CorrectedGammaRealImag": [
+            0.33334221082942866,
+            -6.414472430404132e-06
+          ],
+          "independent200AbsoluteGammaError": 1.0952414961247775e-05,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 2.8147842076270054e-07,
+          "CM100RawGammaDifferenceFromSameOldFixture": 5.3866513239993835e-05,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 5.905864546670958e-16,
+            "100-common": 5.905851607433177e-16,
+            "200-diff": 5.905449736411964e-16
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              3.591507648279312e-16,
+              -4.688316206910128e-16
+            ],
+            "100-common": [
+              3.590900906210359e-16,
+              -4.688764644423802e-16
+            ],
+            "200-diff": [
+              3.590213337673135e-16,
+              -4.688785000325997e-16
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 0.23683714960886376,
+            "100-common": 0.23683662366765287,
+            "200-diff": 0.23682051755450506
+          }
+        },
+        {
+          "fraction": 0.9,
+          "known100CorrectedGammaRealImag": [
+            4.117413493613873e-06,
+            -2.0170313566896388e-05
+          ],
+          "known100AbsoluteGammaError": 2.058627317569448e-05,
+          "independent200CorrectedGammaRealImag": [
+            0.3333460196185652,
+            -4.454474568783029e-06
+          ],
+          "independent200AbsoluteGammaError": 1.3445600643648897e-05,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 2.247270155895317e-07,
+          "CM100RawGammaDifferenceFromSameOldFixture": 2.910924566478277e-05,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 5.905405655219754e-16,
+            "100-common": 5.905392426123434e-16,
+            "200-diff": 5.904990554837639e-16
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              3.5922508009391095e-16,
+              -4.687168669447877e-16
+            ],
+            "100-common": [
+              3.5916439572802464e-16,
+              -4.68761702687499e-16
+            ],
+            "200-diff": [
+              3.5909564875205686e-16,
+              -4.687637460113108e-16
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 0.2367941772780224,
+            "100-common": 0.2367936396875629,
+            "200-diff": 0.23677753527155343
+          }
+        },
+        {
+          "fraction": 1.0,
+          "known100CorrectedGammaRealImag": [
+            -2.1947351090928013e-05,
+            -2.2008206348099903e-05
+          ],
+          "known100AbsoluteGammaError": 3.108130252368784e-05,
+          "independent200CorrectedGammaRealImag": [
+            0.33334173322661204,
+            -4.630740535099846e-06
+          ],
+          "independent200AbsoluteGammaError": 9.591765478644674e-06,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 2.1939567599828042e-07,
+          "CM100RawGammaDifferenceFromSameOldFixture": 4.4295047531821254e-05,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 5.905282775143552e-16,
+            "100-common": 5.905269709815866e-16,
+            "200-diff": 5.904868002786801e-16
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              3.59109565674402e-16,
+              -4.687898957797765e-16
+            ],
+            "100-common": [
+              3.590488794348408e-16,
+              -4.688347316840688e-16
+            ],
+            "200-diff": [
+              3.589801349371086e-16,
+              -4.688367775931078e-16
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 0.236764685579238,
+            "100-common": 0.23676415464723058,
+            "200-diff": 0.23674805830814566
+          }
+        }
+      ]
+    },
+    {
+      "sourceIncoming90to100RelativeComplexChangeByCase": {
+        "100-diff": 0.00033015837952019,
+        "100-common": 0.0003301686550925223,
+        "200-diff": 0.00033019803622952326
+      },
+      "frequencyHz": 10000000000.0,
+      "oldThreeStandardErrorBoxABCRealImag": [
+        [
+          0.026880691096627718,
+          0.13604456670806012
+        ],
+        [
+          0.9221530461898877,
+          -0.38596827842116077
+        ],
+        [
+          -0.028023899656393892,
+          -0.13586090345791457
+        ]
+      ],
+      "oldNortonYRealImag": [
+        0.010000547669827551,
+        1.761113388987906e-05
+      ],
+      "windows": [
+        {
+          "fraction": 0.8,
+          "known100CorrectedGammaRealImag": [
+            1.3454256413668267e-06,
+            -2.9956727907587923e-05
+          ],
+          "known100AbsoluteGammaError": 2.9986925769169878e-05,
+          "independent200CorrectedGammaRealImag": [
+            0.33335088137508534,
+            -5.21798496051266e-06
+          ],
+          "independent200AbsoluteGammaError": 1.8307406598940653e-05,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 3.6413915132475764e-07,
+          "CM100RawGammaDifferenceFromSameOldFixture": 4.040410776874258e-05,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 2.628749636689397e-16,
+            "100-common": 2.6287377248756536e-16,
+            "200-diff": 2.628464807445742e-16
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              -2.395108728108911e-16,
+              -1.0834107406386345e-16
+            ],
+            "100-common": [
+              -2.395272042769151e-16,
+              -1.0830207141661359e-16
+            ],
+            "200-diff": [
+              -2.3951408047911904e-16,
+              -1.0826484975304737e-16
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              5.694559934214052e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 0.10541819340231814,
+            "100-common": 0.10541771257573568,
+            "200-diff": 0.10540677236401413
+          }
+        },
+        {
+          "fraction": 0.9,
+          "known100CorrectedGammaRealImag": [
+            2.5885581642554918e-05,
+            9.670224971040426e-06
+          ],
+          "known100AbsoluteGammaError": 2.7632889605756216e-05,
+          "independent200CorrectedGammaRealImag": [
+            0.3333550910782648,
+            1.1066622442784424e-06
+          ],
+          "independent200AbsoluteGammaError": 2.1785870784190098e-05,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 7.525542046735254e-08,
+          "CM100RawGammaDifferenceFromSameOldFixture": 4.02614138334357e-05,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 2.6281182635570937e-16,
+            "100-common": 2.628106152651108e-16,
+            "200-diff": 2.6278332713173e-16
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              -2.3942886674802523e-16,
+              -1.0836915539109791e-16
+            ],
+            "100-common": [
+              -2.39445192841575e-16,
+              -1.0833013948614237e-16
+            ],
+            "200-diff": [
+              -2.3943207434282956e-16,
+              -1.082929304909215e-16
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              6.406368663337026e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 0.10538193958924381,
+            "100-common": 0.10538145079378777,
+            "200-diff": 0.10537051318013525
+          }
+        },
+        {
+          "fraction": 1.0,
+          "known100CorrectedGammaRealImag": [
+            -1.8623105527999866e-05,
+            2.3783197443456095e-05
+          ],
+          "known100AbsoluteGammaError": 3.0206961782698963e-05,
+          "independent200CorrectedGammaRealImag": [
+            0.3333479020736041,
+            3.6487868588428e-06
+          ],
+          "independent200AbsoluteGammaError": 1.5018716277324116e-05,
+          "fixedOldNortonY_New100Amplitude_200RelativeCurrentError": 3.0926975849602894e-07,
+          "CM100RawGammaDifferenceFromSameOldFixture": 4.452145436258718e-05,
+          "sourceIncomingAmplitudeByCase": {
+            "100-diff": 2.6276968071781647e-16,
+            "100-common": 2.627684806966862e-16,
+            "200-diff": 2.62741204060058e-16
+          },
+          "sourceIncomingRealImagByCase": {
+            "100-diff": [
+              -2.3942172680480946e-16,
+              -1.0828269408518795e-16
+            ],
+            "100-common": [
+              -2.3943805269524456e-16,
+              -1.0824367588526379e-16
+            ],
+            "200-diff": [
+              -2.394249373198201e-16,
+              -1.0820646792280616e-16
+            ]
+          },
+          "newWindowsSeconds": {
+            "100-diff": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ],
+            "100-common": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ],
+            "200-diff": [
+              9.01012302531e-15,
+              7.11817739246e-10
+            ]
+          },
+          "sourceIncomingRelativeBandPeakByCase": {
+            "100-diff": 0.10535410953863797,
+            "100-common": 0.10535362524877455,
+            "200-diff": 0.1053426932988275
+          }
+        }
+      ]
+    }
+  ],
+  "postOrientation": [
+    {
+      "case": "100-diff",
+      "mode": "d",
+      "positiveIntoDUT_topZWeightPlus": true,
+      "bottomZWeightMinusGivesOppositeIntoDUT": true,
+      "postCurrentOverPositiveLoadCurrentDCRealImag": [
+        0.9999993717945036,
+        0.0
+      ],
+      "postPathVoverIntoCurrentDCohmRealImag": [
+        99.99981610657278,
+        0.0
+      ],
+      "nominalLoadModeOhm": 100,
+      "oppositeWeightPairs": [
+        {
+          "leg": "P",
+          "oppositeWeightsExactlyNegateEverySample": true
+        },
+        {
+          "leg": "N",
+          "oppositeWeightsExactlyNegateEverySample": true
+        }
+      ],
+      "notHighFrequencyVoverRConstraint": true
+    },
+    {
+      "case": "100-common",
+      "mode": "c",
+      "positiveIntoDUT_topZWeightPlus": true,
+      "bottomZWeightMinusGivesOppositeIntoDUT": true,
+      "postCurrentOverPositiveLoadCurrentDCRealImag": [
+        0.9999996475738345,
+        -0.0
+      ],
+      "postPathVoverIntoCurrentDCohmRealImag": [
+        24.999898125978806,
+        0.0
+      ],
+      "nominalLoadModeOhm": 25,
+      "oppositeWeightPairs": [
+        {
+          "leg": "P",
+          "oppositeWeightsExactlyNegateEverySample": true
+        },
+        {
+          "leg": "N",
+          "oppositeWeightsExactlyNegateEverySample": true
+        }
+      ],
+      "notHighFrequencyVoverRConstraint": true
+    },
+    {
+      "case": "200-diff",
+      "mode": "d",
+      "positiveIntoDUT_topZWeightPlus": true,
+      "bottomZWeightMinusGivesOppositeIntoDUT": true,
+      "postCurrentOverPositiveLoadCurrentDCRealImag": [
+        0.9999985657612727,
+        0.0
+      ],
+      "postPathVoverIntoCurrentDCohmRealImag": [
+        199.99997392945886,
+        0.0
+      ],
+      "nominalLoadModeOhm": 200,
+      "oppositeWeightPairs": [
+        {
+          "leg": "P",
+          "oppositeWeightsExactlyNegateEverySample": true
+        },
+        {
+          "leg": "N",
+          "oppositeWeightsExactlyNegateEverySample": true
+        }
+      ],
+      "notHighFrequencyVoverRConstraint": true
+    }
+  ],
+  "rawTails": [
+    {
+      "case": "100-diff",
+      "trace": "load_P_it",
+      "finalAbsOverPeak": 0.00012434714429341757,
+      "last20percentSquaredTraceFraction": 3.6311086755700516e-08
+    },
+    {
+      "case": "100-diff",
+      "trace": "load_N_it",
+      "finalAbsOverPeak": 0.00012434218106320203,
+      "last20percentSquaredTraceFraction": 3.630963263202561e-08
+    },
+    {
+      "case": "100-diff",
+      "trace": "source_N_ut",
+      "finalAbsOverPeak": 0.00012315612989219734,
+      "last20percentSquaredTraceFraction": 3.5926149023142725e-08
+    },
+    {
+      "case": "100-diff",
+      "trace": "load_P_ut",
+      "finalAbsOverPeak": 0.00012435632741248065,
+      "last20percentSquaredTraceFraction": 3.6311456474166556e-08
+    },
+    {
+      "case": "100-diff",
+      "trace": "source_P_it",
+      "finalAbsOverPeak": 0.0001249414968782869,
+      "last20percentSquaredTraceFraction": 3.638102787472033e-08
+    },
+    {
+      "case": "100-diff",
+      "trace": "load_N_ut",
+      "finalAbsOverPeak": 0.00012435196606426223,
+      "last20percentSquaredTraceFraction": 3.6312049061659936e-08
+    },
+    {
+      "case": "100-diff",
+      "trace": "source_P_ut",
+      "finalAbsOverPeak": 0.00012315676410158918,
+      "last20percentSquaredTraceFraction": 3.592613688904987e-08
+    },
+    {
+      "case": "100-diff",
+      "trace": "source_N_it",
+      "finalAbsOverPeak": 0.00012495099063615205,
+      "last20percentSquaredTraceFraction": 3.638115866155735e-08
+    },
+    {
+      "case": "100-common",
+      "trace": "load_P_it",
+      "finalAbsOverPeak": 0.0001243221836197829,
+      "last20percentSquaredTraceFraction": 3.639827857229691e-08
+    },
+    {
+      "case": "100-common",
+      "trace": "load_N_it",
+      "finalAbsOverPeak": 0.00012432342189794819,
+      "last20percentSquaredTraceFraction": 3.640194024625516e-08
+    },
+    {
+      "case": "100-common",
+      "trace": "source_N_ut",
+      "finalAbsOverPeak": 0.0001220988456556913,
+      "last20percentSquaredTraceFraction": 3.5709661653900927e-08
+    },
+    {
+      "case": "100-common",
+      "trace": "load_P_ut",
+      "finalAbsOverPeak": 0.00012434151434218381,
+      "last20percentSquaredTraceFraction": 3.640522830451008e-08
+    },
+    {
+      "case": "100-common",
+      "trace": "source_P_it",
+      "finalAbsOverPeak": 0.00012470975655474173,
+      "last20percentSquaredTraceFraction": 3.6426600467008304e-08
+    },
+    {
+      "case": "100-common",
+      "trace": "load_N_ut",
+      "finalAbsOverPeak": 0.00012434065999757763,
+      "last20percentSquaredTraceFraction": 3.6405377136277925e-08
+    },
+    {
+      "case": "100-common",
+      "trace": "source_P_ut",
+      "finalAbsOverPeak": 0.00012209180915021342,
+      "last20percentSquaredTraceFraction": 3.571036768607153e-08
+    },
+    {
+      "case": "100-common",
+      "trace": "source_N_it",
+      "finalAbsOverPeak": 0.0001247096112641389,
+      "last20percentSquaredTraceFraction": 3.642473729350766e-08
+    },
+    {
+      "case": "200-diff",
+      "trace": "load_P_it",
+      "finalAbsOverPeak": 0.00012443707278378803,
+      "last20percentSquaredTraceFraction": 3.623971958081209e-08
+    },
+    {
+      "case": "200-diff",
+      "trace": "load_N_it",
+      "finalAbsOverPeak": 0.00012442855014049167,
+      "last20percentSquaredTraceFraction": 3.6238465632555036e-08
+    },
+    {
+      "case": "200-diff",
+      "trace": "source_N_ut",
+      "finalAbsOverPeak": 0.0001250384019279324,
+      "last20percentSquaredTraceFraction": 3.6206432417251837e-08
+    },
+    {
+      "case": "200-diff",
+      "trace": "load_P_ut",
+      "finalAbsOverPeak": 0.00012442232102241726,
+      "last20percentSquaredTraceFraction": 3.624340394026202e-08
+    },
+    {
+      "case": "200-diff",
+      "trace": "source_P_it",
+      "finalAbsOverPeak": 0.00012552377663363788,
+      "last20percentSquaredTraceFraction": 3.6277137835669407e-08
+    },
+    {
+      "case": "200-diff",
+      "trace": "load_N_ut",
+      "finalAbsOverPeak": 0.00012442153592915855,
+      "last20percentSquaredTraceFraction": 3.6243047877191834e-08
+    },
+    {
+      "case": "200-diff",
+      "trace": "source_P_ut",
+      "finalAbsOverPeak": 0.0001250392932846995,
+      "last20percentSquaredTraceFraction": 3.620559574549536e-08
+    },
+    {
+      "case": "200-diff",
+      "trace": "source_N_it",
+      "finalAbsOverPeak": 0.00012555060871608358,
+      "last20percentSquaredTraceFraction": 3.62768433286361e-08
+    }
+  ],
+  "transferredToDUT": false,
+  "qualified": false
+}
