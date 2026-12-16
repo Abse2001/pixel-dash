@@ -1,0 +1,268 @@
+{
+  "scope": "Emit finite procurement review from observed public sources, never stock approval.",
+  "reviewedAtUtc": "2026-12-16T08:27:50.839948+00:00",
+  "basisCommit": "b4b5aab7eb431c9e430b500a57384881aac453b2",
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "bom": {
+    "path": "handoff/hdmi-55x40/ms7210-minimal-clearance/exact-sourcing/assembly-overlay-replay/bom.csv",
+    "sha256": "fde5bc230da9ff4c07848cad46c8a2231bfc7b4e3b187a34322d77c840529c33"
+  },
+  "parts": [
+    {
+      "reference": "Q_CARRIER_DISCHARGE",
+      "mpn": "DMN2053UW-7",
+      "manufacturer": "Diodes Incorporated",
+      "package": "SOT-323",
+      "lcsc": "C2960346",
+      "quantityPerBoard": 1,
+      "totalBuildQuantity": null,
+      "liveFulfillmentConfirmed": false,
+      "stockReserved": false,
+      "freshPositiveDistributorDisplay": true,
+      "observedQuantity": 43594,
+      "observedAtUtc": "2026-12-16T08:26:52.776728+00:00"
+    },
+    {
+      "reference": "U_EXTRST",
+      "mpn": "TPS3808G01DBVR",
+      "manufacturer": "Texas Instruments",
+      "package": "SOT-23-6 (DBV)",
+      "lcsc": "C19653",
+      "quantityPerBoard": 1,
+      "totalBuildQuantity": null,
+      "liveFulfillmentConfirmed": false,
+      "stockReserved": false,
+      "freshPositiveDistributorDisplay": true,
+      "observedQuantity": 11426,
+      "observedAtUtc": "2026-12-16T08:26:54.564024+00:00"
+    }
+  ],
+  "observations": [
+    {
+      "reference": "Q_CARRIER_DISCHARGE",
+      "mpn": "DMN2053UW-7",
+      "supplier": "LCSC",
+      "sku": "C2960346",
+      "url": "https://www.lcsc.com/product-detail/C2960346.html",
+      "reportedQuantity": 0,
+      "sourceFreshnessAsReported": "historical capture 2026-12-15T23:07:19.756258+00:00; identity page opened today",
+      "method": "retained structured Product + present primary page open",
+      "status": "historical-zero; current-inventory-inaccessible",
+      "notes": "Current parsed page names exact MPN/package/code but exposes no stock field. Direct anonymous HTTP returned403; old zero is not a new live zero.",
+      "reviewedAtUtc": "2026-12-16T08:27:50.839948+00:00",
+      "stockReserved": false,
+      "currentGuaranteedQuantity": null
+    },
+    {
+      "reference": "U_EXTRST",
+      "mpn": "TPS3808G01DBVR",
+      "supplier": "LCSC",
+      "sku": "C19653",
+      "url": "https://www.lcsc.com/product-detail/C19653.html",
+      "reportedQuantity": 0,
+      "sourceFreshnessAsReported": "historical capture 2026-12-15T23:07:19.756258+00:00; identity page opened today",
+      "method": "retained structured Product + present primary page open",
+      "status": "historical-zero; current-inventory-inaccessible",
+      "notes": "Current parsed page names exact MPN/package/code but exposes no stock field. Direct anonymous HTTP returned403; old zero is not a new live zero.",
+      "reviewedAtUtc": "2026-12-16T08:27:50.839948+00:00",
+      "stockReserved": false,
+      "currentGuaranteedQuantity": null
+    },
+    {
+      "reference": "Q_CARRIER_DISCHARGE",
+      "mpn": "DMN2053UW-7",
+      "supplier": "DigiKey",
+      "sku": "31-DMN2053UW-7CT-ND / -TR-ND / -DKR-ND",
+      "url": "https://www.digikey.com/en/products/detail/diodes-incorporated/DMN2053UW-7/10706892",
+      "reportedQuantity": 117903,
+      "sourceFreshnessAsReported": "search crawl2months old",
+      "method": "primary distributor indexed extract; direct open failed",
+      "status": "candidate-exact-MPN; current-inventory-unconfirmed",
+      "notes": "CT minimum1; full reel3000. Stock number is dated search evidence only; manufacturer datasheet binds SOT323, not other distributor attributes.",
+      "reviewedAtUtc": "2026-12-16T08:27:50.839948+00:00",
+      "stockReserved": false,
+      "currentGuaranteedQuantity": null
+    },
+    {
+      "reference": "Q_CARRIER_DISCHARGE",
+      "mpn": "DMN2053UW-7",
+      "supplier": "Mouser",
+      "sku": "621-DMN2053UW-7",
+      "url": "https://www.mouser.com/en/ProductDetail/Diodes-Incorporated/DMN2053UW-7?qs=bZr6mbWTK5kcXj%252BYR7cMRg%3D%3D",
+      "reportedQuantity": 42227,
+      "sourceFreshnessAsReported": "opened primary page; tool crawl6days old",
+      "method": "primary distributor page open",
+      "status": "candidate-exact-MPN; current-inventory-unconfirmed",
+      "notes": "Minimum1/multiple1, cut tape/MouseReel/full reel3000 shown. Search older snapshot45002 differs. Attribute table wrongly saysSOT23-3/6.5A versus manufacturerSOT323/2.9A; exact label route only, no electrical/package override.",
+      "reviewedAtUtc": "2026-12-16T08:27:50.839948+00:00",
+      "stockReserved": false,
+      "currentGuaranteedQuantity": null
+    },
+    {
+      "reference": "U_EXTRST",
+      "mpn": "TPS3808G01DBVR",
+      "supplier": "Texas Instruments",
+      "sku": "TPS3808G01DBVR",
+      "url": "https://www.ti.com/product/TPS3808/part-details/TPS3808G01DBVR",
+      "reportedQuantity": null,
+      "sourceFreshnessAsReported": "primary page crawl today",
+      "method": "manufacturer page open",
+      "status": "public-out-of-stock; inventory-login-gated",
+      "notes": "ACTIVE; DBV6;3000 largeT&R. Public out-of-stock and log-in-to-view-inventory coexist; no available numerical quantity obtained.",
+      "reviewedAtUtc": "2026-12-16T08:27:50.839948+00:00",
+      "stockReserved": false,
+      "currentGuaranteedQuantity": null
+    },
+    {
+      "reference": "U_EXTRST",
+      "mpn": "TPS3808G01DBVR",
+      "supplier": "DigiKey",
+      "sku": "296-17188-1-ND / -2-ND / -6-ND",
+      "url": "https://www.digikey.com/en/products/detail/texas-instruments/TPS3808G01DBVR/666712",
+      "reportedQuantity": 101682,
+      "sourceFreshnessAsReported": "search crawl3months old",
+      "method": "primary distributor indexed extract; direct open failed",
+      "status": "candidate-exact-MPN; conflicting-dated-stock",
+      "notes": "Other same-MPN indexed extracts91005 and90439. CT minimum1; full reel3000. None is live verified stock; /666713 also inaccessible.",
+      "reviewedAtUtc": "2026-12-16T08:27:50.839948+00:00",
+      "stockReserved": false,
+      "currentGuaranteedQuantity": null
+    },
+    {
+      "reference": "U_EXTRST",
+      "mpn": "TPS3808G01DBVR",
+      "supplier": "Mouser",
+      "sku": "595-TPS3808G01DBVR",
+      "url": "https://www.mouser.com/en/ProductDetail/Texas-Instruments/TPS3808G01DBVR?qs=zwk82MlA57ZFbh4v6Meb8A%3D%3D",
+      "reportedQuantity": 0,
+      "sourceFreshnessAsReported": "search crawl3months old",
+      "method": "primary distributor indexed extract; direct open failed",
+      "status": "dated-zero; current-inventory-unconfirmed",
+      "notes": "Indexed page reports backorder93466 expected2027-03-26, not a delivery commitment.",
+      "reviewedAtUtc": "2026-12-16T08:27:50.839948+00:00",
+      "stockReserved": false,
+      "currentGuaranteedQuantity": null
+    },
+    {
+      "reference": "U_EXTRST",
+      "mpn": "TPS3808G01DBVR",
+      "supplier": "TME",
+      "sku": "TPS3808G01DBVR",
+      "url": "https://www.tme.com/us/en-us/details/tps3808g01dbvr/watchdog-and-reset-circuits/texas-instruments/",
+      "reportedQuantity": 0,
+      "sourceFreshnessAsReported": "opened primary page; tool crawl last week",
+      "method": "primary distributor page open",
+      "status": "displayed-zero; current-inventory-unconfirmed",
+      "notes": "Minimum1/multiple1; manufacturer reel3000. No positive exact-MPN quantity established.",
+      "reviewedAtUtc": "2026-12-16T08:27:50.839948+00:00",
+      "stockReserved": false,
+      "currentGuaranteedQuantity": null
+    },
+    {
+      "reference": "Q_CARRIER_DISCHARGE",
+      "mpn": "DMN2053UW-7",
+      "supplier": "Mouser",
+      "sku": "621-DMN2053UW-7",
+      "url": "https://www.mouser.com/en/ProductDetail/Diodes-Incorporated/DMN2053UW-7?qs=bZr6mbWTK5kcXj%252BYR7cMRg%3D%3D",
+      "reportedQuantity": 43594,
+      "sourceFreshnessAsReported": "Wed, 16 Dec 2026 08:26:52 GMT",
+      "method": "ordinary anonymous HTTP GET200; exact-MPN-bound Product/Offer JSON-LD",
+      "status": "fresh-distributor-display-positive; not-reserved",
+      "notes": "Date header and no-cache/no-store response recorded in primary-product-receipts.json. Age absent. Public listing at response time; not a reservation, checkout validation or future fulfillment guarantee.",
+      "reviewedAtUtc": "2026-12-16T08:27:50.839948+00:00",
+      "stockReserved": false,
+      "currentGuaranteedQuantity": null,
+      "observedAtUtc": "2026-12-16T08:26:52.776728+00:00"
+    },
+    {
+      "reference": "U_EXTRST",
+      "mpn": "TPS3808G01DBVR",
+      "supplier": "Mouser",
+      "sku": "595-TPS3808G01DBVR",
+      "url": "https://www.mouser.com/en/ProductDetail/Texas-Instruments/TPS3808G01DBVR?qs=zwk82MlA57ZFbh4v6Meb8A%3D%3D",
+      "reportedQuantity": 11426,
+      "sourceFreshnessAsReported": "Wed, 16 Dec 2026 08:26:54 GMT",
+      "method": "ordinary anonymous HTTP GET200; exact-MPN-bound Product/Offer JSON-LD",
+      "status": "fresh-distributor-display-positive; not-reserved",
+      "notes": "Date header and no-cache/no-store response recorded in primary-product-receipts.json. Age absent. Public listing at response time; not a reservation, checkout validation or future fulfillment guarantee.",
+      "reviewedAtUtc": "2026-12-16T08:27:50.839948+00:00",
+      "stockReserved": false,
+      "currentGuaranteedQuantity": null,
+      "observedAtUtc": "2026-12-16T08:26:54.564024+00:00"
+    }
+  ],
+  "unadoptedAlternative": {
+    "reference": "U_EXTRST",
+    "selectedMpn": "TPS3808G01DBVR",
+    "candidateMpn": "TPS3808G01DBVT",
+    "adopted": false,
+    "bomChanged": false,
+    "engineeringCandidateStatus": "APPROVED engineering candidate: manufacturer same-device/carrier-only proof; not canonically adopted or procured",
+    "reason": "Manufacturer explicitly groups the two as same device with different carrier quantities; electrically/package equivalent candidate only, pending reviewed sourcing manifest and factory acceptance.",
+    "manufacturerURLs": [
+      "https://www.ti.com/product/TPS3808/part-details/TPS3808G01DBVR",
+      "https://www.ti.com/product/TPS3808/part-details/TPS3808G01DBVT",
+      "https://www.ti.com/lit/ds/symlink/tps3808.pdf"
+    ],
+    "evidence": {
+      "datasheetRevision": "SBVS050N revised August2026",
+      "orderableAddendumPage": 19,
+      "packageBoth": "DBV6 SOT-23",
+      "deviceFunction": "TPS3808G01 adjustable0.405V",
+      "pinsBoth": {
+        "1": "RESET",
+        "2": "GND",
+        "3": "MR",
+        "4": "CT",
+        "5": "SENSE",
+        "6": "VDD"
+      },
+      "packageQuantity": {
+        "DBVR": 3000,
+        "DBVT": 250
+      },
+      "markingBoth": "AVW",
+      "temperatureBothC": [
+        -40,
+        125
+      ],
+      "leadFinishCaveat": "DBVR table allowsNiPdAu orSn; DBVTNiPdAu. Actual lot/finish and reel/feeder approval still required."
+    },
+    "stockStatus": "TI public page today out-of-stock/login; TME different cached extracts289(one-month) vs780(1.1years) conflict; no current positive quantity confirmed.",
+    "candidateSupplierURL": "https://www.tme.com/us/en-us/details/tps3808g01dbvt/watchdog-and-reset-circuits/texas-instruments/",
+    "noOtherSubstitutesSelected": true
+  },
+  "consignment": {
+    "assembler": "JLCPCB",
+    "reviewedAtUtc": "2026-12-16T08:27:50.839948+00:00",
+    "generalRouteAvailable": true,
+    "jobSpecificAcceptance": false,
+    "partsAccepted": false,
+    "URLs": [
+      "https://jlcpcb.com/help/article/consignment-part-terms-conditions",
+      "https://jlcpcb.com/help/article/how-to-use-my-own-parts-for-pcb-assembly-order",
+      "https://jlcpcb.com/help/article/important-note-before-you-consign-the-part-to-jlcpcb"
+    ],
+    "summary": [
+      "Consignment/global-sourcing is a published route; exact part must be registered/approved, received in My Parts Lib, then matched to BOM/CPL for this job. An LCSC code alone does not prove accepted consignment.",
+      "For the same part, consignment and global-sourcing stock can combine; public/pre-order stock is a separate pool.",
+      "Supply assembly attrition above fitted quantities; exact required allowance depends on job and packaging. Prefer taped/reel material; loose handling and overseas customs costs can apply.",
+      "No acceptance of these exact lots, prices, shipping, customs or assembly coverage is established."
+    ]
+  },
+  "actions": {
+    "vendorContact": false,
+    "login": false,
+    "upload": false,
+    "quote": false,
+    "order": false,
+    "reservation": false,
+    "payment": false,
+    "canonicalChanges": false,
+    "manufacturingApproval": false
+  },
+  "residual": [
+    "Both exact selected MPNs have fresh positive Mouser listing evidence. Allocation, destination eligibility, delivery and assembler acceptance remain unverified; no guaranteed quantity or reservation.",
+    "After a build quantity exists, reconfirm actual stock/packaging/attrition and accepted assembler route before purchasing; this packet authorizes no transaction."
+  ]
+}

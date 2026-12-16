@@ -22,6 +22,8 @@ The [official stencil page](https://jlcpcb.com/capabilities/pcb-stencil-manufact
 
 ## Exact parts: routes, not reserved inventory
 
+**Later observation, 2026-12-16:** the [manufacturer-review sourcing receipts](../manufacturer-review/evidence/procurement/README.md) supersede the current-stock uncertainty below: ordinary anonymous exact-MPN Mouser responses list43,594 DMN2053UW-7 and11,426 TPS3808G01DBVR at08:26:52/54UTC. The table below preserves the earlier search/crawl evidence. Neither observation reserves stock or establishes accepted factory sourcing.
+
 | Ref / selected MPN | Existing LCSC code | Additional exact-MPN route and status |
 |---|---|---|
 | Q_CARRIER_DISCHARGE / DMN2053UW-7 | C2960346 | [DigiKey31-DMN2053UW-7CT-ND](https://www.digikey.com/en/products/detail/diodes-incorporated/DMN2053UW-7/10706892); distributor search snapshots report stock, but direct live confirmation was unavailable. |
@@ -36,3 +38,5 @@ The retained LCSC zero-stock observations are preserved. External exact-part rou
 3. Confirm exact-part inventory and accepted procurement/consignment route. Catalogue identities are already resolved.
 
 These are prototype order-packet decisions. Formal full-EM/compliance is not a universal prerequisite for the requested nominal feasibility assessment. No contact, design upload, quote request or order was performed; manufacturing approval remains false.
+
+[New reviewed factory package](../manufacturer-review/README.md) includes a concrete all-via fill/cap proposal, measured printing tradeoffs, all265 placement witnesses and an unsent technical review request. No geometry, part selection or native CPL angle changed.

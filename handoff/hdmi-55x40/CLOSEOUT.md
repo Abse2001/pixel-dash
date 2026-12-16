@@ -16,10 +16,14 @@
 | Item | Minimum exit |
 |---|---|
 | **Fab/assembly process — before prototype order** | Reviewed six-layer/drill/plating and filled/capped via-in-pad process; controlled stencil plan for small apertures and80.09697% connector paste; carrier mating clearance. Verify print/joints on first articles. |
-| **Parts/CPL — before prototype order** | Exact parts available or explicitly reviewed substitutions, and factory pin-1/rotation conventions confirmed. Two corrected references previously showed zero stock; catalogue identity is already resolved. |
+| **Parts/CPL — before prototype order** | Exact-part routes identified: fresh Mouser listings show both previously missing selected MPNs. No reservation or factory sourcing acceptance. All265 placements now match native data; factory pin-1/library-zero translation still requires the assembler's returned preview. |
 | **Power guarantee — still open** | Keep both600mA-each targets. Establish the intended workload/current bound and each input contact's≤0.3A limit with sharing/uncertainty. A protected/current-limited prototype can measure this. The declared stress lower bound≥1.84681A exceeds the necessary1.8A aggregate limit; it is **not a measured normal-workload failure** or a selected PCB fix. |
 
 [Concrete fabrication/procurement sheet](original-ms-order-packet/README.md) · [Prototype/bench matrix](original-ms-preorder-decision/README.md)
+
+## Manufacturer review prepared
+
+[Single reproducible review package and unsent request](manufacturer-review/README.md) now bind the unchanged Gerbers/BOM/CPL to all265 placement witnesses, the official CM4IO numbered connector array, an all1027-via nominal cap-clearance check and actual-paste stencil measurements. The package supplies an explicit filled/capped process and a qualified-printing proposal; it does not claim the factory has accepted either. A broad step near J2 is not a supported shortcut. Both exact sourcing gaps have fresh positive distributor listings; no parts were reserved or substituted. No factory contact, upload or order occurred.
 
 ## After a prototype exists
 
