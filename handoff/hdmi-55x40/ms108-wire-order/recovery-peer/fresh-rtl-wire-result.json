@@ -1,0 +1,127 @@
+{
+  "scope": "Exact public reference wire replay and actual shell command bytes. No device register-field semantics, physical ACK, HDMI sampling window, hardware boot or compliance demonstrated.",
+  "referenceFiles": [
+    {
+      "filename": "ccank-ms72xx_ctl.v",
+      "url": "https://api.github.com/repos/ccank/dynamic_vision_720p/git/blobs/c66bf24331f952a84e4a8c1d5dda7eb8f61d6b17",
+      "gitBlobSha1": "c66bf24331f952a84e4a8c1d5dda7eb8f61d6b17",
+      "sha256": "7fc4eaed75ac1e9719e751f3b978673bea5a796504658b4c4dbacbc708db1189",
+      "bytes": 2988,
+      "origin": "explicit local bytes rehashed against pinned public blob"
+    },
+    {
+      "filename": "ccank-i2c_dri.v",
+      "url": "https://api.github.com/repos/ccank/dynamic_vision_720p/git/blobs/6622358e6cba7371eb6b5611d426659dd75b7402",
+      "gitBlobSha1": "6622358e6cba7371eb6b5611d426659dd75b7402",
+      "sha256": "56e38c2cba0b7e581b2f8cb516107cc5cfeedd1e7374809192ddfae154cc7e40",
+      "bytes": 24309,
+      "origin": "explicit local bytes rehashed against pinned public blob"
+    },
+    {
+      "filename": "ccank-i2c_ms7210_cfg.v",
+      "url": "https://api.github.com/repos/ccank/dynamic_vision_720p/git/blobs/91ef3d71764258261a0398c8d8a7feede9623afe",
+      "gitBlobSha1": "91ef3d71764258261a0398c8d8a7feede9623afe",
+      "sha256": "9f9ca7c4c78a5fa816c4ba89c0695a3527ecf370c1fd9c7a58093affa5646a44",
+      "bytes": 6621,
+      "origin": "explicit local bytes rehashed against pinned public blob"
+    }
+  ],
+  "testbenchSha256": "929bf030caf3e85a6f90c0f3964312d4d48d3f2782373d7715c96c3d6944d84c",
+  "referenceInitializationAssumptions": [
+    "Only rstn_1ms power-up state initialized to zero because reference gates its reset clock; original RTL bytes unchanged.",
+    "ACK responder pulls SDA low while master releases it; no device register model."
+  ],
+  "referenceCompiled": true,
+  "actualBusWaveformsDecoded": true,
+  "completeTransactions": 50,
+  "comparison": {
+    "old": {
+      "sourceSha256": "acab8012a402c0418e12675111b25e45e6a925b5a87899f25cd830b84ee5c289",
+      "actualEntryPointExitCode": 0,
+      "registerTuplesUnchanged": true,
+      "writesCompared": 50,
+      "mismatchedWriteIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "wireBytesAt1281": [
+        86,
+        18,
+        129,
+        4
+      ]
+    },
+    "fixed": {
+      "sourceSha256": "3c58b3f8f61f79929bf7269f57570825d7b844a9699e08f0456021a8a45aeace",
+      "actualEntryPointExitCode": 0,
+      "registerTuplesUnchanged": true,
+      "writesCompared": 50,
+      "mismatchedWriteIndices": [],
+      "wireBytesAt1281": [
+        86,
+        129,
+        18,
+        4
+      ]
+    }
+  },
+  "referenceWireAt1281": [
+    86,
+    129,
+    18,
+    4
+  ],
+  "iverilogSha256": "3ba69369338077f5bfab2dfc6fda91fc8a172628bea0f4d6598108bd5f2c8f0d",
+  "vvpSha256": "c93ec3bb6627508dc87f71b0208026b596e357fa7e9af38cca732bf62f281b53",
+  "physicalTested": false,
+  "nativeChanged": false,
+  "passed": true
+}

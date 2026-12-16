@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "referenceSources": {
+    "ccank-ms72xx_ctl.v": {
+      "gitBlob": "c66bf24331f952a84e4a8c1d5dda7eb8f61d6b17",
+      "sha256": "7fc4eaed75ac1e9719e751f3b978673bea5a796504658b4c4dbacbc708db1189"
+    },
+    "ccank-i2c_dri.v": {
+      "gitBlob": "6622358e6cba7371eb6b5611d426659dd75b7402",
+      "sha256": "56e38c2cba0b7e581b2f8cb516107cc5cfeedd1e7374809192ddfae154cc7e40"
+    },
+    "ccank-i2c_ms7210_cfg.v": {
+      "gitBlob": "91ef3d71764258261a0398c8d8a7feede9623afe",
+      "sha256": "9f9ca7c4c78a5fa816c4ba89c0695a3527ecf370c1fd9c7a58093affa5646a44"
+    }
+  },
+  "wrapperSwapsLogicalRegisterBytes": true,
+  "latchedDriverAddressNotShiftedOrRewrittenDuringTransfer": true,
+  "actualDriverAddressSerialBitOrder": [
+    15,
+    14,
+    13,
+    12,
+    11,
+    10,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+  ],
+  "referenceWirePayloadOrder": "slaveW0x56, REGLOW, REGHIGH, VALUE",
+  "all50LogicalTuplesUnchanged": true,
+  "oldActualShellPayloadMatchesReference": false,
+  "fixedActualShellPayloadAll50MatchReference": true,
+  "oldMismatchingWrites": 50,
+  "exampleRegister0x1281": {
+    "referenceWire": [
+      86,
+      129,
+      18,
+      4
+    ],
+    "oldWire": [
+      86,
+      18,
+      129,
+      4
+    ],
+    "fixedWire": [
+      86,
+      129,
+      18,
+      4
+    ]
+  },
+  "oldScriptSha256": "acab8012a402c0418e12675111b25e45e6a925b5a87899f25cd830b84ee5c289",
+  "fixedScriptSha256": "3c58b3f8f61f79929bf7269f57570825d7b844a9699e08f0456021a8a45aeace",
+  "oldDryRunSha256": "572a2d42c71a17041c2db5f46fbf2554739a32cba35feb2f3cf62d320fecee6c",
+  "fixedDryRunSha256": "1b0505c323908912ae70cb06a664587f491929d6f72641873ce9df6ed76d1c9a",
+  "noHardwareI2COrNativeOrImageWrites": true,
+  "RTLNotResimulatedByThisReviewer": true,
+  "physicalDeviceOrRegisterMeaningQualified": false,
+  "reviewerSha256": "0a8e971b24a6b2db726c639bfe28a4b71eb449c9afe49275ebdbafdef43a4d93"
+}

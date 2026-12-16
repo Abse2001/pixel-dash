@@ -1,0 +1,95 @@
+From: HDMI engineering <engineering@localhost>
+Subject: [PATCH] drm/tilcdc: honor panel bridge pixel and sync launch edges
+
+panel-dpi parses pixelclk-active and its inherited syncclk-active into
+connector bus flags, but tilcdc's bridge path always uses panel_info_default.
+Honor explicit bridge launch edges while retaining legacy panel defaults
+when no edge flag is set. On the MS7210 board this makes the existing DT's
+falling-drive/rising-sample selection reach RASTER_TIMING_2.
+
+This corrects configuration propagation; it does not establish receiver
+voltage, package/return-path timing or mounted electrical qualification.
+
+---
+--- a/drivers/gpu/drm/tilcdc/tilcdc_crtc.c
++++ b/drivers/gpu/drm/tilcdc/tilcdc_crtc.c
+@@ -12,6 +12,7 @@
+ #include <drm/drm_atomic.h>
+ #include <drm/drm_atomic_helper.h>
+ #include <drm/drm_crtc.h>
++#include <drm/drm_connector.h>
+ #include <drm/drm_fb_dma_helper.h>
+ #include <drm/drm_fourcc.h>
+ #include <drm/drm_framebuffer.h>
+@@ -270,6 +271,39 @@
+ 			      mode->clock);
+ }
+ 
++/* Panel bridges describe launch edges in connector bus flags.  Keep the
++ * legacy panel-info defaults when no explicit edge was supplied.
++ */
++static u32 tilcdc_panel_bus_polarity(const struct tilcdc_panel_info *info,
++                                   u32 bus_flags)
++{
++	u32 polarity = (info->invert_pxl_clk ? LCDC_INVERT_PIXEL_CLOCK : 0) |
++		       (info->sync_ctrl ? LCDC_SYNC_CTRL : 0) |
++		       (info->sync_edge ? LCDC_SYNC_EDGE : 0);
++
++	switch (bus_flags & (DRM_BUS_FLAG_PIXDATA_DRIVE_POSEDGE |
++			   DRM_BUS_FLAG_PIXDATA_DRIVE_NEGEDGE)) {
++	case DRM_BUS_FLAG_PIXDATA_DRIVE_POSEDGE:
++		polarity &= ~LCDC_INVERT_PIXEL_CLOCK;
++		break;
++	case DRM_BUS_FLAG_PIXDATA_DRIVE_NEGEDGE:
++		polarity |= LCDC_INVERT_PIXEL_CLOCK;
++		break;
++	}
++
++	switch (bus_flags & (DRM_BUS_FLAG_SYNC_DRIVE_POSEDGE |
++			   DRM_BUS_FLAG_SYNC_DRIVE_NEGEDGE)) {
++	case DRM_BUS_FLAG_SYNC_DRIVE_POSEDGE:
++		polarity = (polarity | LCDC_SYNC_CTRL) & ~LCDC_SYNC_EDGE;
++		break;
++	case DRM_BUS_FLAG_SYNC_DRIVE_NEGEDGE:
++		polarity |= LCDC_SYNC_CTRL | LCDC_SYNC_EDGE;
++		break;
++	}
++
++	return polarity;
++}
++
+ static void tilcdc_crtc_set_mode(struct drm_crtc *crtc)
+ {
+ 	struct tilcdc_crtc *tilcdc_crtc = to_tilcdc_crtc(crtc);
+@@ -277,6 +311,9 @@
+ 	struct tilcdc_drm_private *priv = dev->dev_private;
+ 	const struct tilcdc_panel_info *info = tilcdc_crtc->info;
+ 	uint32_t reg, hbp, hfp, hsw, vbp, vfp, vsw;
++	u32 bus_flags = priv->external_connector ?
++		priv->external_connector->display_info.bus_flags : 0;
++	u32 polarity;
+ 	struct drm_display_mode *mode = &crtc->state->adjusted_mode;
+ 	struct drm_framebuffer *fb = crtc->primary->state->fb;
+ 
+@@ -398,17 +435,18 @@
+ 	reg |= info->fdd << 12;
+ 	tilcdc_write(dev, LCDC_RASTER_CTRL_REG, reg);
+ 
+-	if (info->invert_pxl_clk)
++	polarity = tilcdc_panel_bus_polarity(info, bus_flags);
++	if (polarity & LCDC_INVERT_PIXEL_CLOCK)
+ 		tilcdc_set(dev, LCDC_RASTER_TIMING_2_REG, LCDC_INVERT_PIXEL_CLOCK);
+ 	else
+ 		tilcdc_clear(dev, LCDC_RASTER_TIMING_2_REG, LCDC_INVERT_PIXEL_CLOCK);
+ 
+-	if (info->sync_ctrl)
++	if (polarity & LCDC_SYNC_CTRL)
+ 		tilcdc_set(dev, LCDC_RASTER_TIMING_2_REG, LCDC_SYNC_CTRL);
+ 	else
+ 		tilcdc_clear(dev, LCDC_RASTER_TIMING_2_REG, LCDC_SYNC_CTRL);
+ 
+-	if (info->sync_edge)
++	if (polarity & LCDC_SYNC_EDGE)
+ 		tilcdc_set(dev, LCDC_RASTER_TIMING_2_REG, LCDC_SYNC_EDGE);
+ 	else
+ 		tilcdc_clear(dev, LCDC_RASTER_TIMING_2_REG, LCDC_SYNC_EDGE);

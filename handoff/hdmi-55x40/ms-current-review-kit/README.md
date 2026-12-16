@@ -10,12 +10,14 @@ This snapshot indexes the current 55 × 40 mm board and its tested engineering o
 
 The current revision changes only the width/height fields of 200 J1/J2 paste records from the repaired parent. Its copper, lands, source components and all other records equal that parent. The parent contains the reviewed local repairs; it is not silently relabeled as the recovered original.
 
+**Current software: MS108,110static checks,19canonical sources.** The actual initializer now emits register LOW,HIGH,VALUE, matching the executable authored reference. The older MS107 image had a real HIGH,LOW transport defect despite passing its earlier static checks. The board/HDMI architecture and native4f are unchanged. [Wire-order evidence](../ms-i2c-wire-order/README.md).
+
 ## Verify and restore
 
 From a complete repository checkout root, check the 42 pinned files, including all 17 canonical inputs read by the actual MS107 build:
 
 ```sh
-sha256sum -c handoff/hdmi-55x40/ms-current-review-kit/SHA256SUMS
+sha256sum -c handoff/hdmi-55x40/ms-current-review-kit/SHA256SUMS-MS108
 python3 handoff/hdmi-55x40/ms-connector-paste/build-proposal.py \
   handoff/hdmi-55x40/ms7210-minimal-clearance/held-native.circuit.json.gz \
   source/pipeline/module/hdmi/prepare-pclk-assembly.py \
@@ -25,11 +27,13 @@ gzip -dc /absolute/new-ms-review-output/candidate.circuit.json.gz | sha256sum
 
 The last digest must equal the current revision above. The pinned generator is used only for its reviewed paste operation; this does not adopt its historical clock-fitting proposals. Use a fresh output directory. SHA checks verify identity, not electrical performance. The final native is reproduced without requiring access to the old cloud workspace.
 
+The new current checksum set is `SHA256SUMS-MS108` (49files). The original42-file `SHA256SUMS` is BYTE-UNCHANGED and historical. After this deliberate source update, verify it using `python3 handoff/hdmi-55x40/ms-current-review-kit/verify-historical-ms107.py`: it resolves exactly17old canonical source files to [explicit snapshots](historical-ms107/source-snapshot.json), retaining the other25original artifacts. Do not interpret the historical107checker as validating corrected transport.
+
 ## Completed evidence
 
 - [Actual production export](../ms-connector-paste/actual-export-4f2e/README.md): real entry point exits zero; gateVersion3 passes 19 checks, including 206 connected nets, zero opens/shorts, source/body/native and actual CAM checks. The engineering Gerber ZIP is pinned. Its BOM/CPL retain their original review status.
 - [Separate exact-sourcing overlay](../ms7210-minimal-clearance/exact-sourcing/assembly-overlay-replay/replay-receipt.json): resolves the two corrected catalogue identities without overwriting the original export. Both captured catalogue stock levels were zero; availability and assembly acceptance are open.
-- [Matching falling-drive image](../ms-clock-polarity/README.md): actual `build.sh` completed, 107 checks pass, and compiled ARM driver/image/source hashes are retained. This fixes propagation of the existing requested clock polarity. No hardware boot is claimed; independent byte-identical rebuilds have not been established.
+- [Current corrected-wire MS108 image](../ms108-wire-order/README.md): actual `build.sh` completed with110checks and19source inputs. The register-address byte order now matches all50 executable-reference transactions. The falling-drive kernel/DTB/bootloader are unchanged fromMS107. [Independent streamed image/rootfs readback](../ms108-wire-order/recovery-peer/README.md) verifies the actual embedded init. No hardware boot or independent byte-identical rebuild is claimed. MS107/its107checks remain historical with the known wrong I2C byte order.
 - [DDR configuration and 200 cases](../ms-ddr-configuration/README.md): actual MLO settings and declared load/termination cases are bound to the retained image and native. All 200 requested static analytical cases pass. [52 additional DQS cases](../ms-ddr-phy-and-dqs/README.md) pass for matched-route templates only. Neither suite establishes paired DQ/DQS setup/hold, dynamic ODT transitions, package/PVT limits or mounted calibration. The [compiled EMIF command review](../ms107-emif-timing/recovery-peer/README.md) verifies nominal command/refresh values and reference-consistent reserved programming; extended-temperature self-refresh remains unqualified.
 - [Accepted TX2 pilot](../continuation/TX2-PILOT-USER-ACCEPTANCE.md): −44.76 dB is a solver global-energy residual, not HDMI signal loss. −50 dB is not required. Its acceptance does not substitute for settled, calibrated full-board HDMI evidence. Current HDMI model/run evidence is in [new-dut-fixture](../new-dut-fixture/). The first common whole-board coarse operator is [rejected by numerical topology](../new-dut-fixture/common-whole-board/coarse-aabb-outcome/README.md). The [targeted mesh repair](../new-dut-fixture/common-whole-board/mesh-repair1/recovery-peer/README.md) independently passes13target graph checks; bounded throughput/field tests remain separate from HDMI qualification and native board connectivity.
 

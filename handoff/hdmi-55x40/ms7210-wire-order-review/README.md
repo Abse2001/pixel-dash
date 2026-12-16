@@ -1,0 +1,5 @@
+# Independent wire-order source and shell peer
+
+Three raw authored-reference HDL files are pinned by Git blob SHA1 and SHA256. The controller swaps the logical register bytes; the driver latches that value unchanged and sends address bits15..8 followed by7..0. Therefore the wire payload is LOW,HIGH,VALUE. Actual old/fixed shell dry runs preserve all50logical tuples but old50/50payloads differ and fixed50/50match. Example0x1281=04: old56 12 81 04; reference/fixed56 81 12 04.
+
+The two small gzip inputs preserve authored project init scripts for explicit historical/candidate comparison; they do not modify the canonical source. No vendor RTL is republished. Supply the exact rehashed public reference files from the executable-reference packet to replay `review.py --reference-dir ... --output /new/output`. This source/shell check launches no RTL or EM solver and accesses no hardware I2C. The separately compiled RTL and actual MS108 image review provide the stronger executable/artifact checks. No register-field meaning, physical ACK, clock window, hardware boot or HDMI compliance is asserted.
