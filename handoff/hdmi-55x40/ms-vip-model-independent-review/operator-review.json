@@ -1,0 +1,886 @@
+{
+  "passed": true,
+  "scope": "IndependentVTK coefficient/localcap-openreadback only; no marching or factory claim.",
+  "operatorSha256": "d7bf83a0ae0145d969628b122919ccc98f89e44140b4dc4553522384fea47f1c",
+  "vtkVersion": "9.3.1",
+  "runtimeInputsRehashed": {
+    "solverSha256": "1f0f69ddea3e21d1e58de6785893481cab98543ba6b55068b2b69b5e63fa4455",
+    "originalCSXCADSha256": "526ece6519dcc520404b72506ab0b5e8c0c003d30cbd6be058835aeef63487ed",
+    "aabbShimSha256": "a10a7a8170c55dc0e4009587bf3520eb45a407eedf134228bc7db744516f011d",
+    "launcherSha256": "17c8bad6d96fb689a1d3c1824eeb29cc0b08e84655f25017ca1ca54076c18632",
+    "deckRecipeLoaderSha256": "6574d7d9e1a9d4d0b722a30e12c18bd687412ed6961850b654975eae3e524413"
+  },
+  "preprocessFilesRehashed": [
+    "preprocess.log",
+    "plan.json",
+    "process.contract.json",
+    "et",
+    "ht",
+    "receipt.json",
+    "operator_dump.vtr",
+    "cpu-profile.json",
+    "semantic-check.json",
+    "manufacturing.recipe.json"
+  ],
+  "criticalProbes": [
+    {
+      "viaId": "m_via_775",
+      "class": "both-face-cappedVIP",
+      "checks": [
+        {
+          "axis": 0,
+          "strictInteriorMidpointSamples": 72,
+          "PECsamples": 72,
+          "bothEndpointsStrictInteriorXYedgeCount": 24,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            0.49870000000000003,
+            -0.49870000000000003
+          ],
+          "firstYeeIndexXY": [
+            31,
+            196
+          ],
+          "firstMidpointMm": [
+            -21.039972,
+            -12.122469999999996
+          ]
+        },
+        {
+          "axis": 1,
+          "strictInteriorMidpointSamples": 66,
+          "PECsamples": 66,
+          "bothEndpointsStrictInteriorXYedgeCount": 30,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            0.49870000000000003,
+            -0.49870000000000003
+          ],
+          "firstYeeIndexXY": [
+            31,
+            196
+          ],
+          "firstMidpointMm": [
+            -21.054972,
+            -12.111837499999996
+          ]
+        }
+      ]
+    },
+    {
+      "viaId": "m_via_778",
+      "class": "both-face-cappedVIP",
+      "checks": [
+        {
+          "axis": 0,
+          "strictInteriorMidpointSamples": 34,
+          "PECsamples": 34,
+          "bothEndpointsStrictInteriorXYedgeCount": 12,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            0.49870000000000003,
+            -0.49870000000000003
+          ],
+          "firstYeeIndexXY": [
+            30,
+            135
+          ],
+          "firstMidpointMm": [
+            -21.072479,
+            -14.164999999999996
+          ]
+        },
+        {
+          "axis": 1,
+          "strictInteriorMidpointSamples": 38,
+          "PECsamples": 38,
+          "bothEndpointsStrictInteriorXYedgeCount": 13,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            0.49870000000000003,
+            -0.49870000000000003
+          ],
+          "firstYeeIndexXY": [
+            32,
+            134
+          ],
+          "firstMidpointMm": [
+            -21.024971999999998,
+            -14.196249999999996
+          ]
+        }
+      ]
+    },
+    {
+      "viaId": "m_via_779",
+      "class": "both-face-cappedVIP",
+      "checks": [
+        {
+          "axis": 0,
+          "strictInteriorMidpointSamples": 56,
+          "PECsamples": 56,
+          "bothEndpointsStrictInteriorXYedgeCount": 19,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            0.49870000000000003,
+            -0.49870000000000003
+          ],
+          "firstYeeIndexXY": [
+            31,
+            122
+          ],
+          "firstMidpointMm": [
+            -21.039972,
+            -14.622530999999999
+          ]
+        },
+        {
+          "axis": 1,
+          "strictInteriorMidpointSamples": 52,
+          "PECsamples": 52,
+          "bothEndpointsStrictInteriorXYedgeCount": 23,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            0.49870000000000003,
+            -0.49870000000000003
+          ],
+          "firstYeeIndexXY": [
+            31,
+            122
+          ],
+          "firstMidpointMm": [
+            -21.054972,
+            -14.61191375
+          ]
+        }
+      ]
+    },
+    {
+      "viaId": "m_via_780",
+      "class": "both-face-cappedVIP",
+      "checks": [
+        {
+          "axis": 0,
+          "strictInteriorMidpointSamples": 72,
+          "PECsamples": 72,
+          "bothEndpointsStrictInteriorXYedgeCount": 24,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            0.49870000000000003,
+            -0.49870000000000003
+          ],
+          "firstYeeIndexXY": [
+            31,
+            100
+          ],
+          "firstMidpointMm": [
+            -21.039972,
+            -15.122466999999997
+          ]
+        },
+        {
+          "axis": 1,
+          "strictInteriorMidpointSamples": 66,
+          "PECsamples": 66,
+          "bothEndpointsStrictInteriorXYedgeCount": 30,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            0.49870000000000003,
+            -0.49870000000000003
+          ],
+          "firstYeeIndexXY": [
+            31,
+            100
+          ],
+          "firstMidpointMm": [
+            -21.054972,
+            -15.111833749999999
+          ]
+        }
+      ]
+    },
+    {
+      "viaId": "m_via_781",
+      "class": "both-face-cappedVIP",
+      "checks": [
+        {
+          "axis": 0,
+          "strictInteriorMidpointSamples": 72,
+          "PECsamples": 72,
+          "bothEndpointsStrictInteriorXYedgeCount": 24,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            0.49870000000000003,
+            -0.49870000000000003
+          ],
+          "firstYeeIndexXY": [
+            31,
+            80
+          ],
+          "firstMidpointMm": [
+            -21.039972,
+            -16.122465999999996
+          ]
+        },
+        {
+          "axis": 1,
+          "strictInteriorMidpointSamples": 66,
+          "PECsamples": 66,
+          "bothEndpointsStrictInteriorXYedgeCount": 30,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            0.49870000000000003,
+            -0.49870000000000003
+          ],
+          "firstYeeIndexXY": [
+            31,
+            80
+          ],
+          "firstMidpointMm": [
+            -21.054972,
+            -16.1118325
+          ]
+        }
+      ]
+    },
+    {
+      "viaId": "m_via_782",
+      "class": "both-face-cappedVIP",
+      "checks": [
+        {
+          "axis": 0,
+          "strictInteriorMidpointSamples": 56,
+          "PECsamples": 56,
+          "bothEndpointsStrictInteriorXYedgeCount": 19,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            0.49870000000000003,
+            -0.49870000000000003
+          ],
+          "firstYeeIndexXY": [
+            31,
+            60
+          ],
+          "firstMidpointMm": [
+            -21.039972,
+            -16.622529
+          ]
+        },
+        {
+          "axis": 1,
+          "strictInteriorMidpointSamples": 52,
+          "PECsamples": 52,
+          "bothEndpointsStrictInteriorXYedgeCount": 23,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            0.49870000000000003,
+            -0.49870000000000003
+          ],
+          "firstYeeIndexXY": [
+            31,
+            60
+          ],
+          "firstMidpointMm": [
+            -21.054972,
+            -16.61191125
+          ]
+        }
+      ]
+    },
+    {
+      "viaId": "m_via_801",
+      "class": "both-face-cappedVIP",
+      "checks": [
+        {
+          "axis": 0,
+          "strictInteriorMidpointSamples": 28,
+          "PECsamples": 28,
+          "bothEndpointsStrictInteriorXYedgeCount": 11,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            0.49870000000000003,
+            -0.49870000000000003
+          ],
+          "firstYeeIndexXY": [
+            140,
+            40
+          ],
+          "firstMidpointMm": [
+            -9.915,
+            -18.38
+          ]
+        },
+        {
+          "axis": 1,
+          "strictInteriorMidpointSamples": 28,
+          "PECsamples": 28,
+          "bothEndpointsStrictInteriorXYedgeCount": 11,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            0.49870000000000003,
+            -0.49870000000000003
+          ],
+          "firstYeeIndexXY": [
+            140,
+            40
+          ],
+          "firstMidpointMm": [
+            -9.929999999999998,
+            -18.3625
+          ]
+        }
+      ]
+    },
+    {
+      "viaId": "m_via_802",
+      "class": "both-face-cappedVIP",
+      "checks": [
+        {
+          "axis": 0,
+          "strictInteriorMidpointSamples": 34,
+          "PECsamples": 34,
+          "bothEndpointsStrictInteriorXYedgeCount": 11,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            0.49870000000000003,
+            -0.49870000000000003
+          ],
+          "firstYeeIndexXY": [
+            128,
+            40
+          ],
+          "firstMidpointMm": [
+            -10.315000000000001,
+            -18.38
+          ]
+        },
+        {
+          "axis": 1,
+          "strictInteriorMidpointSamples": 30,
+          "PECsamples": 30,
+          "bothEndpointsStrictInteriorXYedgeCount": 11,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            0.49870000000000003,
+            -0.49870000000000003
+          ],
+          "firstYeeIndexXY": [
+            128,
+            40
+          ],
+          "firstMidpointMm": [
+            -10.33,
+            -18.3625
+          ]
+        }
+      ]
+    },
+    {
+      "viaId": "m_via_803",
+      "class": "both-face-cappedVIP",
+      "checks": [
+        {
+          "axis": 0,
+          "strictInteriorMidpointSamples": 34,
+          "PECsamples": 34,
+          "bothEndpointsStrictInteriorXYedgeCount": 11,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            0.49870000000000003,
+            -0.49870000000000003
+          ],
+          "firstYeeIndexXY": [
+            168,
+            40
+          ],
+          "firstMidpointMm": [
+            -8.715,
+            -18.38
+          ]
+        },
+        {
+          "axis": 1,
+          "strictInteriorMidpointSamples": 30,
+          "PECsamples": 30,
+          "bothEndpointsStrictInteriorXYedgeCount": 11,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            0.49870000000000003,
+            -0.49870000000000003
+          ],
+          "firstYeeIndexXY": [
+            167,
+            40
+          ],
+          "firstMidpointMm": [
+            -8.749999999999995,
+            -18.3625
+          ]
+        }
+      ]
+    },
+    {
+      "viaId": "m_via_804",
+      "class": "both-face-cappedVIP",
+      "checks": [
+        {
+          "axis": 0,
+          "strictInteriorMidpointSamples": 28,
+          "PECsamples": 28,
+          "bothEndpointsStrictInteriorXYedgeCount": 11,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            0.49870000000000003,
+            -0.49870000000000003
+          ],
+          "firstYeeIndexXY": [
+            156,
+            40
+          ],
+          "firstMidpointMm": [
+            -9.115000000000002,
+            -18.38
+          ]
+        },
+        {
+          "axis": 1,
+          "strictInteriorMidpointSamples": 28,
+          "PECsamples": 28,
+          "bothEndpointsStrictInteriorXYedgeCount": 11,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            0.49870000000000003,
+            -0.49870000000000003
+          ],
+          "firstYeeIndexXY": [
+            156,
+            40
+          ],
+          "firstMidpointMm": [
+            -9.13,
+            -18.3625
+          ]
+        }
+      ]
+    },
+    {
+      "viaId": "m_via_805",
+      "class": "both-face-cappedVIP",
+      "checks": [
+        {
+          "axis": 0,
+          "strictInteriorMidpointSamples": 28,
+          "PECsamples": 28,
+          "bothEndpointsStrictInteriorXYedgeCount": 8,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            0.49870000000000003,
+            -0.49870000000000003
+          ],
+          "firstYeeIndexXY": [
+            194,
+            40
+          ],
+          "firstMidpointMm": [
+            -7.515000000000001,
+            -18.38
+          ]
+        },
+        {
+          "axis": 1,
+          "strictInteriorMidpointSamples": 24,
+          "PECsamples": 24,
+          "bothEndpointsStrictInteriorXYedgeCount": 9,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            0.49870000000000003,
+            -0.49870000000000003
+          ],
+          "firstYeeIndexXY": [
+            194,
+            40
+          ],
+          "firstMidpointMm": [
+            -7.53,
+            -18.3625
+          ]
+        }
+      ]
+    },
+    {
+      "viaId": "m_via_806",
+      "class": "both-face-cappedVIP",
+      "checks": [
+        {
+          "axis": 0,
+          "strictInteriorMidpointSamples": 28,
+          "PECsamples": 28,
+          "bothEndpointsStrictInteriorXYedgeCount": 11,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            0.49870000000000003,
+            -0.49870000000000003
+          ],
+          "firstYeeIndexXY": [
+            186,
+            40
+          ],
+          "firstMidpointMm": [
+            -7.915000000000001,
+            -18.38
+          ]
+        },
+        {
+          "axis": 1,
+          "strictInteriorMidpointSamples": 28,
+          "PECsamples": 28,
+          "bothEndpointsStrictInteriorXYedgeCount": 11,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            0.49870000000000003,
+            -0.49870000000000003
+          ],
+          "firstYeeIndexXY": [
+            186,
+            40
+          ],
+          "firstMidpointMm": [
+            -7.9300000000000015,
+            -18.3625
+          ]
+        }
+      ]
+    },
+    {
+      "viaId": "m_via_807",
+      "class": "both-face-cappedVIP",
+      "checks": [
+        {
+          "axis": 0,
+          "strictInteriorMidpointSamples": 34,
+          "PECsamples": 34,
+          "bothEndpointsStrictInteriorXYedgeCount": 11,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            0.49870000000000003,
+            -0.49870000000000003
+          ],
+          "firstYeeIndexXY": [
+            220,
+            40
+          ],
+          "firstMidpointMm": [
+            -6.315000000000001,
+            -18.38
+          ]
+        },
+        {
+          "axis": 1,
+          "strictInteriorMidpointSamples": 30,
+          "PECsamples": 30,
+          "bothEndpointsStrictInteriorXYedgeCount": 11,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            0.49870000000000003,
+            -0.49870000000000003
+          ],
+          "firstYeeIndexXY": [
+            220,
+            40
+          ],
+          "firstMidpointMm": [
+            -6.330000000000002,
+            -18.3625
+          ]
+        }
+      ]
+    },
+    {
+      "viaId": "m_via_808",
+      "class": "both-face-cappedVIP",
+      "checks": [
+        {
+          "axis": 0,
+          "strictInteriorMidpointSamples": 34,
+          "PECsamples": 34,
+          "bothEndpointsStrictInteriorXYedgeCount": 11,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            0.49870000000000003,
+            -0.49870000000000003
+          ],
+          "firstYeeIndexXY": [
+            212,
+            40
+          ],
+          "firstMidpointMm": [
+            -6.715,
+            -18.38
+          ]
+        },
+        {
+          "axis": 1,
+          "strictInteriorMidpointSamples": 30,
+          "PECsamples": 30,
+          "bothEndpointsStrictInteriorXYedgeCount": 11,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            0.49870000000000003,
+            -0.49870000000000003
+          ],
+          "firstYeeIndexXY": [
+            211,
+            40
+          ],
+          "firstMidpointMm": [
+            -6.749999999999993,
+            -18.3625
+          ]
+        }
+      ]
+    },
+    {
+      "viaId": "m_via_776",
+      "class": "open-PTH",
+      "checks": [
+        {
+          "axis": 0,
+          "strictInteriorMidpointSamples": 273,
+          "PECsamples": 0,
+          "bothEndpointsStrictInteriorXYedgeCount": 0,
+          "bothEndpointsSubsetStatus": "UNSAMPLEABLE-not-a-pass",
+          "sampledZmm": [
+            -0.5162,
+            -0.49870000000000003,
+            -0.48119999999999996,
+            -0.44806666666666667,
+            -0.4149333333333334,
+            -0.3818,
+            -0.3742,
+            -0.3666,
+            -0.3308857142857143,
+            -0.2951714285714286,
+            -0.25945714285714283,
+            -0.22374285714285713,
+            -0.18802857142857146,
+            -0.1523142857142857,
+            -0.1166,
+            -0.10900000000000001,
+            -0.10140000000000002,
+            -0.0676,
+            -0.0338,
+            1.3877787807814457e-17,
+            0.03380000000000001,
+            0.06760000000000001,
+            0.10140000000000002,
+            0.10900000000000001,
+            0.1166,
+            0.1523142857142857,
+            0.18802857142857146,
+            0.22374285714285713,
+            0.25945714285714283,
+            0.2951714285714286,
+            0.3308857142857143,
+            0.3666,
+            0.3742,
+            0.3818,
+            0.4149333333333334,
+            0.44806666666666667,
+            0.48119999999999996,
+            0.49870000000000003,
+            0.5162
+          ],
+          "firstYeeIndexXY": [
+            25,
+            177
+          ],
+          "firstMidpointMm": [
+            -21.437499999999996,
+            -12.6012995
+          ]
+        },
+        {
+          "axis": 1,
+          "strictInteriorMidpointSamples": 312,
+          "PECsamples": 0,
+          "bothEndpointsStrictInteriorXYedgeCount": 6,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            -0.5162,
+            -0.49870000000000003,
+            -0.48119999999999996,
+            -0.44806666666666667,
+            -0.4149333333333334,
+            -0.3818,
+            -0.3742,
+            -0.3666,
+            -0.3308857142857143,
+            -0.2951714285714286,
+            -0.25945714285714283,
+            -0.22374285714285713,
+            -0.18802857142857146,
+            -0.1523142857142857,
+            -0.1166,
+            -0.10900000000000001,
+            -0.10140000000000002,
+            -0.0676,
+            -0.0338,
+            1.3877787807814457e-17,
+            0.03380000000000001,
+            0.06760000000000001,
+            0.10140000000000002,
+            0.10900000000000001,
+            0.1166,
+            0.1523142857142857,
+            0.18802857142857146,
+            0.22374285714285713,
+            0.25945714285714283,
+            0.2951714285714286,
+            0.3308857142857143,
+            0.3666,
+            0.3742,
+            0.3818,
+            0.4149333333333334,
+            0.44806666666666667,
+            0.48119999999999996,
+            0.49870000000000003,
+            0.5162
+          ],
+          "firstYeeIndexXY": [
+            25,
+            176
+          ],
+          "firstMidpointMm": [
+            -21.499999999999996,
+            -12.611916249999998
+          ]
+        }
+      ]
+    },
+    {
+      "viaId": "m_via_777",
+      "class": "open-PTH",
+      "checks": [
+        {
+          "axis": 0,
+          "strictInteriorMidpointSamples": 273,
+          "PECsamples": 0,
+          "bothEndpointsStrictInteriorXYedgeCount": 0,
+          "bothEndpointsSubsetStatus": "UNSAMPLEABLE-not-a-pass",
+          "sampledZmm": [
+            -0.5162,
+            -0.49870000000000003,
+            -0.48119999999999996,
+            -0.44806666666666667,
+            -0.4149333333333334,
+            -0.3818,
+            -0.3742,
+            -0.3666,
+            -0.3308857142857143,
+            -0.2951714285714286,
+            -0.25945714285714283,
+            -0.22374285714285713,
+            -0.18802857142857146,
+            -0.1523142857142857,
+            -0.1166,
+            -0.10900000000000001,
+            -0.10140000000000002,
+            -0.0676,
+            -0.0338,
+            1.3877787807814457e-17,
+            0.03380000000000001,
+            0.06760000000000001,
+            0.10140000000000002,
+            0.10900000000000001,
+            0.1166,
+            0.1523142857142857,
+            0.18802857142857146,
+            0.22374285714285713,
+            0.25945714285714283,
+            0.2951714285714286,
+            0.3308857142857143,
+            0.3666,
+            0.3742,
+            0.3818,
+            0.4149333333333334,
+            0.44806666666666667,
+            0.48119999999999996,
+            0.49870000000000003,
+            0.5162
+          ],
+          "firstYeeIndexXY": [
+            25,
+            159
+          ],
+          "firstMidpointMm": [
+            -21.437499999999996,
+            -13.601298
+          ]
+        },
+        {
+          "axis": 1,
+          "strictInteriorMidpointSamples": 312,
+          "PECsamples": 0,
+          "bothEndpointsStrictInteriorXYedgeCount": 6,
+          "bothEndpointsSubsetStatus": "sampled",
+          "sampledZmm": [
+            -0.5162,
+            -0.49870000000000003,
+            -0.48119999999999996,
+            -0.44806666666666667,
+            -0.4149333333333334,
+            -0.3818,
+            -0.3742,
+            -0.3666,
+            -0.3308857142857143,
+            -0.2951714285714286,
+            -0.25945714285714283,
+            -0.22374285714285713,
+            -0.18802857142857146,
+            -0.1523142857142857,
+            -0.1166,
+            -0.10900000000000001,
+            -0.10140000000000002,
+            -0.0676,
+            -0.0338,
+            1.3877787807814457e-17,
+            0.03380000000000001,
+            0.06760000000000001,
+            0.10140000000000002,
+            0.10900000000000001,
+            0.1166,
+            0.1523142857142857,
+            0.18802857142857146,
+            0.22374285714285713,
+            0.25945714285714283,
+            0.2951714285714286,
+            0.3308857142857143,
+            0.3666,
+            0.3742,
+            0.3818,
+            0.4149333333333334,
+            0.44806666666666667,
+            0.48119999999999996,
+            0.49870000000000003,
+            0.5162
+          ],
+          "firstYeeIndexXY": [
+            25,
+            158
+          ],
+          "firstMidpointMm": [
+            -21.499999999999996,
+            -13.611915
+          ]
+        }
+      ]
+    }
+  ],
+  "all14VIPBothFaceMidpointSamplesPEC": true,
+  "bothOpenAllZCoreMidpointSamplesNonPEC": true,
+  "strictEntireEdgeSubsetMayBeUnsampleable": true,
+  "factoryAcceptance": false,
+  "nativeOrSoftwareChanged": false,
+  "entireEdgeStrictCriterionFullySampled": false,
+  "operatorPointSamplePassNotWholeShapeGuarantee": true
+}

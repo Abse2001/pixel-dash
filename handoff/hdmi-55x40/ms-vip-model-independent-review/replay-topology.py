@@ -1,0 +1,4 @@
+import os,resource,sys,hashlib
+os.environ['OPENBLAS_NUM_THREADS']='1';os.environ['OMP_NUM_THREADS']='1';resource.setrlimit(resource.RLIMIT_AS,(5*2**30,5*2**30));sys.path.insert(0,'/workspace/hdmi-ms-dut-fixture')
+from pathlib import Path
+p=Path('/workspace/hdmi-ms-dut-fixture/audit-vip-topology.py');s=p.read_text();assert hashlib.sha256(p.read_bytes()).hexdigest()=='dff9f4e4d8acabef1f086ef5f0cb1033b5433ddfaae25c6409d2656386f9e89f';needle="(p/'pec-topology.json').write_text";assert s.count(needle)==1;s=s.replace(needle,"pathlib.Path('/workspace/hdmi-vip-independent/replayed-topology.json').write_text");Path('/workspace/hdmi-vip-independent/topology-replay-source-sha256.txt').write_text(hashlib.sha256(p.read_bytes()).hexdigest()+'\n');sys.argv=[str(p),'/workspace/hdmi-ms-common4f-vip699','/workspace/hdmi-ms-common4f-context/ALL.json.gz'];exec(compile(s,str(p),'exec'))
