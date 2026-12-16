@@ -13,3 +13,5 @@ Raised PEC returns (about4.5mm at source), reference/deembedding planes, finite 
 Generated full-report SHA values identify the particular run, not golden byte equality: unordered layer/net or polygon serialization can change byte order while independently checked geometry/counts remain equal. No field solve, S-parameter pass, manufacturing approval or hardware validation is inferred.
 
 Reproduce with the printed script positional arguments; use the pinned final native gzip, regenerated whole context and frozen EP XML. These large reconstructible model files remain local, while exact builders and identities are preserved in the parent folder.
+
+A separate actual XML port-frame readback also verifies every R box against its native terminal/star, all16 voltage/current probe coordinates and weights, and exactly two driven-leg boxes/vectors with the declared5GHz/5GHz Gaussian. Native H-current orientation/calibration is still an operator/waveform requirement.

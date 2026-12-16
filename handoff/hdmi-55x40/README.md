@@ -1,5 +1,7 @@
 # HDMI 55 × 40 mm engineering checkpoint
 
+Start with the [current MS7210 review kit](ms-current-review-kit/README.md): one42-file checksum index, native reconstruction command, completed evidence and five remaining release actions.
+
 **Active held board: original MS7210 minimal-repair/paste revision `4f2e744a`**, derived from the preserved routed `957df71c`. The [actual final-paste engineering export](ms-connector-paste/actual-export-4f2e/README.md) passes276/276 source placement,206 nets with zero opens/shorts, R6 body clearance with zero unknown/conflicting bodies, actual geometry/CAM checks and all200 approved80.09697% connector apertures. [Current release matrix](release-gate-v2/CURRENT-RELEASE-MATRIX.md). Factory/process, sourcing/CPL and electrical/physical approval remain on hold. The [matching107-check falling-drive image](ms-clock-polarity/README.md) is built and independently verified against all17 current canonical source files and the actual ARM driver object. The old103-check image remains separately preserved. Hardware boot remains unverified.
 
 The [five-part,274-pin placement atlas and reference-angle proposal](ms-final-assembly-review/README.md) makes MS/TPS native-versus-primary offsets explicit without changing any CPL angle. Header manufacturer/library zero angles remain unverified. [Assembly/process and bench actions](ms-final-assembly-review/README.md#actionable-assembly-and-bench-handoff) preserve stencil/VIP, incoming inspection and actual timing holds.
