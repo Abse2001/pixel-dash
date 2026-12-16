@@ -1,0 +1,427 @@
+{
+  "scope": "Actual20k-step finite operator/FDTD/probe parity only (~.3604ns). Nonzero source/received pulses sampled; no fieldtail/settling/compliance claim. AIR prefix equality rebinds existing calibration input identity, not new complete calibration. No AIR errorbox transferred to DUT.",
+  "comparisons": [
+    {
+      "name": "concave-paired20k",
+      "originalDirectory": "/workspace/hdmi-ms-aabb-runtime/short-original",
+      "newDirectory": "/workspace/hdmi-ms-aabb-runtime/short-patched",
+      "comparisonIsPrefixOnly": false,
+      "oldCap": "20000",
+      "newCap": "20000",
+      "sameSourceMeshContactsMaterialsProbesAndExcitationAfterCapUndo": true,
+      "actual20000Iterations": true,
+      "sourceAndLoadBothNonzero": true,
+      "voltagePeakEvidence": {
+        "source_P_ut": 0.000148162201185,
+        "source_N_ut": 0.000148162434016,
+        "load_P_ut": 0.000146337296428,
+        "load_N_ut": 0.00014633754472
+      },
+      "probeAndStimulusComparisons": [
+        {
+          "file": "source_P_ut",
+          "samples": 29,
+          "firstAndLastTimeSeconds": [
+            0.0,
+            3.49664854366e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 28,
+          "peakAbsValue": 0.000148162201185,
+          "numericPayloadSha256": "45a98e771b68aafe70efcc69b581d6c7ae8f7de32e3e92d4a88974b5a8d76824"
+        },
+        {
+          "file": "source_P_it",
+          "samples": 29,
+          "firstAndLastTimeSeconds": [
+            9.01012302531e-15,
+            3.49673864489e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 28,
+          "peakAbsValue": 2.92603954222e-06,
+          "numericPayloadSha256": "f67a9070f8961d002beb7d0e534c414dc7614dd732a15c737093fce10c16ca6c"
+        },
+        {
+          "file": "source_N_ut",
+          "samples": 29,
+          "firstAndLastTimeSeconds": [
+            0.0,
+            3.49664854366e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 28,
+          "peakAbsValue": 0.000148162434016,
+          "numericPayloadSha256": "afe89ed0d7f7acf12be73f1571c0672c4bee1ac3a306b95507a2bc3925c158f6"
+        },
+        {
+          "file": "source_N_it",
+          "samples": 29,
+          "firstAndLastTimeSeconds": [
+            9.01012302531e-15,
+            3.49673864489e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 28,
+          "peakAbsValue": 2.92598087981e-06,
+          "numericPayloadSha256": "0565b13f3a94dd2e86360e3749f76ab6f268c85b09150c02aeb344d0939dca0b"
+        },
+        {
+          "file": "load_P_ut",
+          "samples": 29,
+          "firstAndLastTimeSeconds": [
+            0.0,
+            3.49664854366e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 28,
+          "peakAbsValue": 0.000146337296428,
+          "numericPayloadSha256": "3689fb8651f1d56f676fe5aa36e91f17b938d0ab6a023bc10a7f1cc7194571e9"
+        },
+        {
+          "file": "load_P_it",
+          "samples": 29,
+          "firstAndLastTimeSeconds": [
+            9.01012302531e-15,
+            3.49673864489e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 28,
+          "peakAbsValue": 2.92681829706e-06,
+          "numericPayloadSha256": "7a67905142e12113b6e1ee2cc13a6a4bc9349771301514b0306b5508f5fa3ac7"
+        },
+        {
+          "file": "load_N_ut",
+          "samples": 29,
+          "firstAndLastTimeSeconds": [
+            0.0,
+            3.49664854366e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 28,
+          "peakAbsValue": 0.00014633754472,
+          "numericPayloadSha256": "22537a8ce0bffd2885fdf73fdc8b1330ecfaf3db59bccdf4983a50d8fd26e650"
+        },
+        {
+          "file": "load_N_it",
+          "samples": 29,
+          "firstAndLastTimeSeconds": [
+            9.01012302531e-15,
+            3.49673864489e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 28,
+          "peakAbsValue": 2.92676759273e-06,
+          "numericPayloadSha256": "b4c8a58f68d27c7cc351cae453849272e4c30b189a421e408150601e3608153c"
+        },
+        {
+          "file": "et",
+          "samples": 20000,
+          "firstAndLastTimeSeconds": [
+            0.0,
+            3.60387e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 20000,
+          "peakAbsValue": 1.0,
+          "numericPayloadSha256": "eb55fda0ae5b032e3cf6611ed912d0d426fc5a86fbe199d0fd928a414c29f3d3"
+        },
+        {
+          "file": "ht",
+          "samples": 20000,
+          "firstAndLastTimeSeconds": [
+            9.01012e-15,
+            3.60396e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 20000,
+          "peakAbsValue": 1.0,
+          "numericPayloadSha256": "afe162e6c061f888607449dfbe703b4811ec4f9e95066290d97a345560a961b0"
+        }
+      ],
+      "newRunReceiptSha256": "6f087b143c7c86de537099d61054ad34653e9e3eb13f615eb955ed9f06ea9d22"
+    },
+    {
+      "name": "AIR-diff-prefix",
+      "originalDirectory": "/workspace/hdmi-ms-grounded-air100-diff",
+      "newDirectory": "/workspace/hdmi-ms-aabb-runtime/air-diff-patched",
+      "comparisonIsPrefixOnly": true,
+      "oldCap": "80000",
+      "newCap": "20000",
+      "sameSourceMeshContactsMaterialsProbesAndExcitationAfterCapUndo": true,
+      "actual20000Iterations": true,
+      "sourceAndLoadBothNonzero": true,
+      "voltagePeakEvidence": {
+        "source_P_ut": 0.000148162339428,
+        "source_N_ut": 0.00014816235398,
+        "load_P_ut": 0.000146337406477,
+        "load_N_ut": 0.000146337408296
+      },
+      "probeAndStimulusComparisons": [
+        {
+          "file": "source_P_ut",
+          "samples": 29,
+          "firstAndLastTimeSeconds": [
+            0.0,
+            3.49664854366e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 28,
+          "peakAbsValue": 0.000148162339428,
+          "numericPayloadSha256": "66c3d6fa2c1383b75587efe2c12cf7d677cd1e56330324a1ee00a5d5f208536f"
+        },
+        {
+          "file": "source_P_it",
+          "samples": 29,
+          "firstAndLastTimeSeconds": [
+            9.01012302531e-15,
+            3.49673864489e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 28,
+          "peakAbsValue": 2.92603658636e-06,
+          "numericPayloadSha256": "570e7a59067749087a1a3418946e1e7b5c035bcda95c19d062f1c749da085ddb"
+        },
+        {
+          "file": "source_N_ut",
+          "samples": 29,
+          "firstAndLastTimeSeconds": [
+            0.0,
+            3.49664854366e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 28,
+          "peakAbsValue": 0.00014816235398,
+          "numericPayloadSha256": "9f114c972138ecbe6d4ddeab7bcf13aa76e6ae2a958a1c7a54b5835d7c7aa71c"
+        },
+        {
+          "file": "source_N_it",
+          "samples": 29,
+          "firstAndLastTimeSeconds": [
+            9.01012302531e-15,
+            3.49673864489e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 28,
+          "peakAbsValue": 2.92598247142e-06,
+          "numericPayloadSha256": "4c8f650b3d248c86ff4da2df07c9b19d95ccf2c4a487c5bb501935387ba5c5ae"
+        },
+        {
+          "file": "load_P_ut",
+          "samples": 29,
+          "firstAndLastTimeSeconds": [
+            0.0,
+            3.49664854366e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 28,
+          "peakAbsValue": 0.000146337406477,
+          "numericPayloadSha256": "0a8c359756728bc8695897275eb33437301b34c8d2deedd91dee8da27af96cd8"
+        },
+        {
+          "file": "load_P_it",
+          "samples": 29,
+          "firstAndLastTimeSeconds": [
+            9.01012302531e-15,
+            3.49673864489e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 28,
+          "peakAbsValue": 2.92682125291e-06,
+          "numericPayloadSha256": "0836363c7405ac73e53425117de43afda5b8a7a71190b9b2a29ad1d5b555329d"
+        },
+        {
+          "file": "load_N_ut",
+          "samples": 29,
+          "firstAndLastTimeSeconds": [
+            0.0,
+            3.49664854366e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 28,
+          "peakAbsValue": 0.000146337408296,
+          "numericPayloadSha256": "a71ad540e960a5fffd2936b5ee338c6868988e7515321803e154e6b428fb1809"
+        },
+        {
+          "file": "load_N_it",
+          "samples": 29,
+          "firstAndLastTimeSeconds": [
+            9.01012302531e-15,
+            3.49673864489e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 28,
+          "peakAbsValue": 2.92676463687e-06,
+          "numericPayloadSha256": "81e6973b4795cb250b7398ac17bb0cebb8983e68d60b8f0a72562ff5ff32be96"
+        },
+        {
+          "file": "et",
+          "samples": 20000,
+          "firstAndLastTimeSeconds": [
+            0.0,
+            3.60387e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 20000,
+          "peakAbsValue": 1.0,
+          "numericPayloadSha256": "eb55fda0ae5b032e3cf6611ed912d0d426fc5a86fbe199d0fd928a414c29f3d3"
+        },
+        {
+          "file": "ht",
+          "samples": 20000,
+          "firstAndLastTimeSeconds": [
+            9.01012e-15,
+            3.60396e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 20000,
+          "peakAbsValue": 1.0,
+          "numericPayloadSha256": "afe162e6c061f888607449dfbe703b4811ec4f9e95066290d97a345560a961b0"
+        }
+      ],
+      "newRunReceiptSha256": "0990ebed48137d6bdf2086e4bdc91c8ec4fd8d210f4fe5e8cd96e409889e43a1"
+    },
+    {
+      "name": "AIR-common-prefix",
+      "originalDirectory": "/workspace/hdmi-ms-grounded-air100-common",
+      "newDirectory": "/workspace/hdmi-ms-aabb-runtime/air-common-patched",
+      "comparisonIsPrefixOnly": true,
+      "oldCap": "80000",
+      "newCap": "20000",
+      "sameSourceMeshContactsMaterialsProbesAndExcitationAfterCapUndo": true,
+      "actual20000Iterations": true,
+      "sourceAndLoadBothNonzero": true,
+      "voltagePeakEvidence": {
+        "source_P_ut": 0.000148835108121,
+        "source_N_ut": 0.00014883510903,
+        "load_P_ut": 0.000145402181261,
+        "load_N_ut": 0.000145402129419
+      },
+      "probeAndStimulusComparisons": [
+        {
+          "file": "source_P_ut",
+          "samples": 29,
+          "firstAndLastTimeSeconds": [
+            0.0,
+            3.49664854366e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 28,
+          "peakAbsValue": 0.000148835108121,
+          "numericPayloadSha256": "c02863e5387eb704c54ac54c780919f88a130aee1170899fae2b38556b471098"
+        },
+        {
+          "file": "source_P_it",
+          "samples": 29,
+          "firstAndLastTimeSeconds": [
+            9.01012302531e-15,
+            3.49673864489e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 28,
+          "peakAbsValue": 2.91250034934e-06,
+          "numericPayloadSha256": "2b21cbf6a6f1be957af309010dda894f5bef684e13fcbc896b4157a6f8baa736"
+        },
+        {
+          "file": "source_N_ut",
+          "samples": 29,
+          "firstAndLastTimeSeconds": [
+            0.0,
+            3.49664854366e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 28,
+          "peakAbsValue": 0.00014883510903,
+          "numericPayloadSha256": "8bb153c3a24c0ce31f5d8b4f6989c6d915f024828e7cdb0c08f82853703b9b9a"
+        },
+        {
+          "file": "source_N_it",
+          "samples": 29,
+          "firstAndLastTimeSeconds": [
+            9.01012302531e-15,
+            3.49673864489e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 28,
+          "peakAbsValue": 2.91268702313e-06,
+          "numericPayloadSha256": "c25b7be3ca63d183d89354fc4d586c1d715b2ce1ca9da446373488bcfb2b0e33"
+        },
+        {
+          "file": "load_P_ut",
+          "samples": 29,
+          "firstAndLastTimeSeconds": [
+            0.0,
+            3.49664854366e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 28,
+          "peakAbsValue": 0.000145402181261,
+          "numericPayloadSha256": "747feac4fe17ed7ad8243d0e566a62aa9b8874c9ab371442b077c0049a4d3039"
+        },
+        {
+          "file": "load_P_it",
+          "samples": 29,
+          "firstAndLastTimeSeconds": [
+            9.01012302531e-15,
+            3.49673864489e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 28,
+          "peakAbsValue": 2.90787488666e-06,
+          "numericPayloadSha256": "787f5f8cd38017ffe81d4942920021b1f631d34f7021b9db8c67b6fca583cfaa"
+        },
+        {
+          "file": "load_N_ut",
+          "samples": 29,
+          "firstAndLastTimeSeconds": [
+            0.0,
+            3.49664854366e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 28,
+          "peakAbsValue": 0.000145402129419,
+          "numericPayloadSha256": "1f27d7bfa8e1f6f7c79f7799fc2e13a562f4f34d555a125d58cc083a6475640c"
+        },
+        {
+          "file": "load_N_it",
+          "samples": 29,
+          "firstAndLastTimeSeconds": [
+            9.01012302531e-15,
+            3.49673864489e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 28,
+          "peakAbsValue": 2.90775915346e-06,
+          "numericPayloadSha256": "25e3d3b483685da4f4d7eaa317423e3ce1d4690a383c48d06100496dd9888d45"
+        },
+        {
+          "file": "et",
+          "samples": 20000,
+          "firstAndLastTimeSeconds": [
+            0.0,
+            3.60387e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 20000,
+          "peakAbsValue": 1.0,
+          "numericPayloadSha256": "eb55fda0ae5b032e3cf6611ed912d0d426fc5a86fbe199d0fd928a414c29f3d3"
+        },
+        {
+          "file": "ht",
+          "samples": 20000,
+          "firstAndLastTimeSeconds": [
+            9.01012e-15,
+            3.60396e-10
+          ],
+          "allTimeAndValueSamplesByteEqual": true,
+          "nonzeroValues": 20000,
+          "peakAbsValue": 1.0,
+          "numericPayloadSha256": "afe162e6c061f888607449dfbe703b4811ec4f9e95066290d97a345560a961b0"
+        }
+      ],
+      "newRunReceiptSha256": "d22201ac456070e85a4db29a8418277a54f74120d7f296b5d323e8554039d9ab"
+    }
+  ],
+  "allTimeVectorsAndValuesExactlyEqual": true,
+  "boardQualified": false
+}

@@ -1,0 +1,133 @@
+{
+  "sourceSha256": "a4fc0cb4bb22fba85682641a4fa2c78916a40645494ac4bc2ad3fa5aa1dd317b",
+  "moduleSha256": "a10a7a8170c55dc0e4009587bf3520eb45a407eedf134228bc7db744516f011d",
+  "compilerPath": "/usr/bin/x86_64-linux-gnu-g++-14",
+  "compilerSha256": "6b3696e4dcb85e1c949c732a02befa50e3983ecf94ce7e8e58d9d503b954b79d",
+  "compilerVersion": "g++ (Debian 14.2.0-19) 14.2.0\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+  "command": [
+    "g++",
+    "-O2",
+    "-std=c++11",
+    "-fPIC",
+    "-shared",
+    "-Iinclude",
+    "aabb-cull.cpp",
+    "-o",
+    "libcsxcad_aabb_cull.so",
+    "-ldl"
+  ],
+  "originalSolverSha256": "1f0f69ddea3e21d1e58de6785893481cab98543ba6b55068b2b69b5e63fa4455",
+  "originalCSXCADSha256": "526ece6519dcc520404b72506ab0b5e8c0c003d30cbd6be058835aeef63487ed",
+  "mechanism": "Separate LD_PRELOAD interposition only for CSPrimLinPoly::Update; original library remains untouched. OriginalUpdatecalledfirst, returnpreserved; conservativecachedAABBflag enabled only underexact provenenclosure. No solvermath/winding/tolerancechange.",
+  "license": "LGPL-3.0-or-later inherited from CSXCAD interfaces; original copyright notices/source archive preserved.",
+  "cases": {
+    "operator-original": {
+      "archiveSha256": "b82295182b39e77fb2853811256286fce2f6e8775e3a5ee7f073e477cc1dfcd9",
+      "rawFiles": {
+        "ground-path-proof.json": "7649e7fbcde25a37b2716f4c4366e608235f9fc6f80863c53b1e7653b1c1e9ec",
+        "input.json": "7977188be1f8ec7d943a843e1b727119b5a57e5f3ec48463ca9f7e387d015d27",
+        "et": "ddd48740ee8d67537c1e510a87fcfb84ebdc6153da498674563d61d455d1f09c",
+        "solver.log": "8050691d9b760e3c0f77e1d1b189a1647c8f1f480db00dd87791d753378bd880",
+        "ht": "41a0892157fa0d3509c6f7fa6cfb5d5b996607c12104d3473847ee8d76e36057",
+        "run.json": "df3968109c855b8dac2352ce09583a506613e184d0195bcbaa2bc30d6433a743",
+        "deck.xml": "afa83dcbbe155c68b4e74e2c2fffc05ce2145d6ff768188d4521f881c4ec9ed5",
+        "operator_dump.vtr": "9c365edd5ffbc18eff852fb3db1ed6b68911b37732ff20bd1915ac9eb1a5a271",
+        "pec-network-readback.json": "698d09d9834c659263ee78d5cbd83a157f28241f37abd47a1e28797bceb15766"
+      }
+    },
+    "operator-patched": {
+      "archiveSha256": "c381972b0b712b87b95adec5bf1326a55b3b20bc29c4933e9687e6ca6a52cd89",
+      "rawFiles": {
+        "ground-path-proof.json": "71088a1cb69375cf7e34f81045ac80f3883a48450c3759b7a446a0a4e954ffb9",
+        "input.json": "459ddccb84be0298d247a54e17324ae9bfec4b5ce9399f55d3c5109fa80eea99",
+        "et": "ddd48740ee8d67537c1e510a87fcfb84ebdc6153da498674563d61d455d1f09c",
+        "solver.log": "adc255bcf69cacb097c9e10c2161a8b56cc293b4bee2377c0824e056859feca7",
+        "ht": "41a0892157fa0d3509c6f7fa6cfb5d5b996607c12104d3473847ee8d76e36057",
+        "run.json": "474e1e74896f69f2c2b215e4b176cf81c73d1bd14363a3fa14b4a2782cbbddab",
+        "deck.xml": "afa83dcbbe155c68b4e74e2c2fffc05ce2145d6ff768188d4521f881c4ec9ed5",
+        "operator_dump.vtr": "a0cdce20ef36ca108124c7b7be36e9cbe37daf58c0e10ecd0d2516a438b94c1f",
+        "pec-network-readback.json": "d028da602c1541f8331cb270caae4c9ebdc60ae7db831024429d4139504201dc"
+      }
+    },
+    "short-original": {
+      "archiveSha256": "435c5a1e2b1e770910802a8b641e1a5d88c04a8009277545889578553166260f",
+      "rawFiles": {
+        "input.json": "83c4b47dc9d66fac9ab2d2f7839237e0347f936f072c1e40d7306ace376c1fc5",
+        "load_P_it": "0be8162dff90e8c5f96ff65b797a5e037202cc54e59c0f4a882f7d85c732be3a",
+        "et": "97d2ba76c0f5fab96cea405265adc88249afd7d3441fde3de48b69396cca40e1",
+        "solver.log": "a7633dcfd97b9e5b7ed4fe778c19780b312f521e28e514edc318804ec53e4337",
+        "load_N_it": "1121e67affdb42badf174de8d2f2951f0a51baf8c458bc313ced661010bab05f",
+        "source_N_ut": "ab08b516cb3b71c43f34b5077202bdf8faf576d66089db17c7116d0aa42d705c",
+        "load_P_ut": "e83aa1060514c045f56a4f37b50a107a067a8d47c8381564101204f66f874582",
+        "ht": "d7200027e105e278fe8e8a91be2e6b99090e62df40aff243bd4f60aa3a7495c1",
+        "source_P_it": "e8f8620f3edc5a19ff7ea83753d52bde93f171f257c12958107e149b73eb6036",
+        "run.json": "c0a3c4ca1a30195b9047838374c10e06fe8caa8367645ca5a9452d65b99eef47",
+        "load_N_ut": "72b96a5f013d2a0d855a1ca56c91f2b0576694a306987d499e001f26fd102358",
+        "deck.xml": "3869e72279675ae571dedf24d73270b4bd31087a431bfe2ab1c69c12e40289bd",
+        "operator_dump.vtr": "a552a0b6e55b55f67479a25ae3b12876e35ef8b1a9150aeea612999c9b4cd019",
+        "source_P_ut": "7a22bb1959518ec2517db0168e62d496ae2c9a260167e4eff4be72e870c7ceae",
+        "source_N_it": "84b1b25bb85e001254cb17f08016b07e68608d1b15a7feeb2aa52e22ad2f85e1"
+      }
+    },
+    "short-patched": {
+      "archiveSha256": "8497568844e4c5d5b3fcc70f9159f12d22e76f259b11b9c123db6a180c4c3b0e",
+      "rawFiles": {
+        "input.json": "9a0e35f737949b62a1c3bbb76053f2290ff3ce3b74ac4a2a620d5c7d335137b6",
+        "load_P_it": "ce51438c2a51f107ff5c98760115d1092149d580e0bc3f2deccb3029a56a21ef",
+        "et": "97d2ba76c0f5fab96cea405265adc88249afd7d3441fde3de48b69396cca40e1",
+        "solver.log": "277dcb95f87c0de60892f9618fa1d4a7cb7317d0edd94fe52cf3c0658438f856",
+        "load_N_it": "6efa59a5a6137b2325c5948ff1c23bbb89a36e92b5cf399b356c44ae138f6982",
+        "source_N_ut": "f9222c0e7ba298e1efcbf9d9843ecd60d41f934a8d8683eadefccb9b569b814b",
+        "load_P_ut": "9619b0f70533331ca923a0fc7a3412d17e39d0422c23f0b02f6b91781e5b969e",
+        "ht": "d7200027e105e278fe8e8a91be2e6b99090e62df40aff243bd4f60aa3a7495c1",
+        "source_P_it": "773094b02bf05fbe3b0db176d80f20cf4217149ffa5f66d4c4e8fac5934aa48f",
+        "run.json": "6f087b143c7c86de537099d61054ad34653e9e3eb13f615eb955ed9f06ea9d22",
+        "load_N_ut": "5aa3a559bfadba3418f9ce2531533b2c9d6135fda4652f21edd9f43073dc11b1",
+        "deck.xml": "3869e72279675ae571dedf24d73270b4bd31087a431bfe2ab1c69c12e40289bd",
+        "operator_dump.vtr": "41b554e4531e90092703c26cc815f1e0d918c5c68465ed236e1df76c41f1218e",
+        "source_P_ut": "7e08986cb520874eadfc62c67d3be7b253f1f285ec0842a97b15216bfebe94a1",
+        "source_N_it": "adb02c989056a271977279811415dde03bdf8c424559f845fa0aadbe3d25e29c"
+      }
+    },
+    "air-diff-patched": {
+      "archiveSha256": "0a02ee9f8f88569578706765b93bf0f4846ee526524b545269ea2c0feedf3bc7",
+      "rawFiles": {
+        "input.json": "4503055dc35086799d954e2c7dbea074e09652d650a246cff19224fa2be51995",
+        "load_P_it": "d7fe5e82d7fe654357e0f389118febf826c88ec06074a0591aad02726a203e82",
+        "et": "97d2ba76c0f5fab96cea405265adc88249afd7d3441fde3de48b69396cca40e1",
+        "solver.log": "bb5b610aa048b830d9e4799c9afdd7be716b260622c01eacee0418a67d740446",
+        "load_N_it": "3505df4a25b10ca7769949386c413d837a4080f41745b19d8d7f4978acec17af",
+        "source_N_ut": "6a56a959bcec9d1f2ff053971bf5c7c0737906457d73c481f3eaf2c4e63adaf9",
+        "load_P_ut": "f7a408fbe43686a5bf963ba98034c150d1e4515f54acd18fae0208b3e4c209e7",
+        "ht": "d7200027e105e278fe8e8a91be2e6b99090e62df40aff243bd4f60aa3a7495c1",
+        "source_P_it": "2e2d6e88745994d1a5398aeaec53b3d66b2349a376af23fad7ba8a90903f7eb0",
+        "run.json": "0990ebed48137d6bdf2086e4bdc91c8ec4fd8d210f4fe5e8cd96e409889e43a1",
+        "load_N_ut": "085b417dde6756cf94c1ecc3eb8a10641ecc5b8c2db31c99dabf0bc868805be2",
+        "deck.xml": "30520a2cf8d23c176b8a431ee4c1132739b4890915f0d8edec1ae26ff864ee8d",
+        "operator_dump.vtr": "74bac4fb4569d1d8abe927d9bcfe9c3a3e516636e4ee61a26821c2564ca295cf",
+        "source_P_ut": "cce5e714d6149ed15eb54aefac3a5de38676dcb8d15352698bf17ca215ff52fc",
+        "source_N_it": "568984bf4c62f71fe05bbb66bf4e9e5d1e1e9f921b7e1a467427cfa65eba20fa"
+      }
+    },
+    "air-common-patched": {
+      "archiveSha256": "ef1684bb9fe1d8fc7430450462872d64624c65a069a63a7fe68b809df8ade08b",
+      "rawFiles": {
+        "input.json": "1d1754465101cfb4293b2a2c2fb851ad77ddcb3e3d51d5ca525ac8fc64d2d5d0",
+        "load_P_it": "0c257350519fc9c445b54bca0c5dffbe652a64764376568a1caa3385208d9fa8",
+        "et": "97d2ba76c0f5fab96cea405265adc88249afd7d3441fde3de48b69396cca40e1",
+        "solver.log": "348dfc6031e072fc7d3bee9e78b43a781c86b10a88e086d8e988c16f4415377f",
+        "load_N_it": "7a554c9cbdb44097577aefc0e8d6f9f50d9c891d443983d9087edfc60caf35f8",
+        "source_N_ut": "2745a50d92376fc94ca4f7807dca50d15b9f7b7b3f768eebf5a70bac3879cc55",
+        "load_P_ut": "559bd21dad73add45ce0ff91c4754eef3c9c5cf7f4b794b1950fe6a5000f13c5",
+        "ht": "d7200027e105e278fe8e8a91be2e6b99090e62df40aff243bd4f60aa3a7495c1",
+        "source_P_it": "f78b4be0348d757a15ded9939e0b103ec62553887b32d785737eaf6f498b11eb",
+        "run.json": "d22201ac456070e85a4db29a8418277a54f74120d7f296b5d323e8554039d9ab",
+        "load_N_ut": "1a2d1da1cd5e5e616a6eecdf313216733f42e0830550021345574b5d54d9d3a4",
+        "deck.xml": "b6eddc8092505246dd53a65f12f66275dfbe8643a2eea96fc9456e789e852ed9",
+        "operator_dump.vtr": "b94a2916a93a3a63d4a87009243412c49071000fb2bee1835b753751dab89bb0",
+        "source_P_ut": "6306caddcda84fcdf7648e30dbed62f6a638c33d3de582aaee8f4822bbd1bea2",
+        "source_N_it": "af88caa249593c7557ab77268d51ebbf9cc3ead8755c968844b5d76375299853"
+      }
+    }
+  }
+}

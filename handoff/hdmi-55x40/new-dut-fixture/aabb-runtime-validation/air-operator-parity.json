@@ -1,0 +1,142 @@
+{
+  "scope": "AIR pipeline identity and existing-calibration rebind only.20kprefix doesnot claim new80kcalibration, settling or DUT transfer.",
+  "cases": [
+    {
+      "mode": "diff",
+      "operatorArrays": [
+        {
+          "name": "exc_volt",
+          "type": "Float32",
+          "bytes": 1259040,
+          "sha256": "7d36e5f187d15d3137305dc5c51649f38a08a80973abe229eb62c69135b12f50",
+          "exactlyEqual": true
+        },
+        {
+          "name": "vv",
+          "type": "Float32",
+          "bytes": 1259040,
+          "sha256": "5640c6916287edaf4129c583515c167f0878b73dc095a7b58c42642116d106a2",
+          "exactlyEqual": true
+        },
+        {
+          "name": "vi",
+          "type": "Float32",
+          "bytes": 1259040,
+          "sha256": "b57eb0b9da6b9c23d61f412d07833c6aa350fbcf5c30ba158a98e1f88beb7b4a",
+          "exactlyEqual": true
+        },
+        {
+          "name": "iv",
+          "type": "Float32",
+          "bytes": 1259040,
+          "sha256": "fed55044814e579ec02c93a1ae91d58372a4d75474409dd503ea06299b7479cd",
+          "exactlyEqual": true
+        },
+        {
+          "name": "ii",
+          "type": "Float32",
+          "bytes": 1259040,
+          "sha256": "590220762190130ac2a7bac9f4f3ad79fe14b1f5feb66daeaf1609da8972eec2",
+          "exactlyEqual": true
+        },
+        {
+          "name": "coordinate_0",
+          "type": "Float64",
+          "bytes": 344,
+          "sha256": "3c831a85a661032119dc64d67fefdcf5df9970b860a535cd672c9ae7a66f33b3",
+          "exactlyEqual": true
+        },
+        {
+          "name": "coordinate_1",
+          "type": "Float64",
+          "bytes": 488,
+          "sha256": "dac753938b9623f509ca4da9a5f080396b5bab4931d0f0c0abb087f04824d3f7",
+          "exactlyEqual": true
+        },
+        {
+          "name": "coordinate_2",
+          "type": "Float64",
+          "bytes": 320,
+          "sha256": "2ff7e77ad32d45649f38dd90f2207d0ff23328939f08aa8b39d23df6c3c58eaa",
+          "exactlyEqual": true
+        }
+      ],
+      "all5VectorAnd3CoordinateArraysByteEqual": true,
+      "patchUpdateCounts": [
+        0,
+        0
+      ],
+      "noLinPolysInInput": true
+    },
+    {
+      "mode": "common",
+      "operatorArrays": [
+        {
+          "name": "exc_volt",
+          "type": "Float32",
+          "bytes": 1259040,
+          "sha256": "54e28408774a95b5a00313140a75068a1b882c10afb3fcd9cb3fae90a8c15b8a",
+          "exactlyEqual": true
+        },
+        {
+          "name": "vv",
+          "type": "Float32",
+          "bytes": 1259040,
+          "sha256": "5640c6916287edaf4129c583515c167f0878b73dc095a7b58c42642116d106a2",
+          "exactlyEqual": true
+        },
+        {
+          "name": "vi",
+          "type": "Float32",
+          "bytes": 1259040,
+          "sha256": "b57eb0b9da6b9c23d61f412d07833c6aa350fbcf5c30ba158a98e1f88beb7b4a",
+          "exactlyEqual": true
+        },
+        {
+          "name": "iv",
+          "type": "Float32",
+          "bytes": 1259040,
+          "sha256": "fed55044814e579ec02c93a1ae91d58372a4d75474409dd503ea06299b7479cd",
+          "exactlyEqual": true
+        },
+        {
+          "name": "ii",
+          "type": "Float32",
+          "bytes": 1259040,
+          "sha256": "590220762190130ac2a7bac9f4f3ad79fe14b1f5feb66daeaf1609da8972eec2",
+          "exactlyEqual": true
+        },
+        {
+          "name": "coordinate_0",
+          "type": "Float64",
+          "bytes": 344,
+          "sha256": "3c831a85a661032119dc64d67fefdcf5df9970b860a535cd672c9ae7a66f33b3",
+          "exactlyEqual": true
+        },
+        {
+          "name": "coordinate_1",
+          "type": "Float64",
+          "bytes": 488,
+          "sha256": "dac753938b9623f509ca4da9a5f080396b5bab4931d0f0c0abb087f04824d3f7",
+          "exactlyEqual": true
+        },
+        {
+          "name": "coordinate_2",
+          "type": "Float64",
+          "bytes": 320,
+          "sha256": "2ff7e77ad32d45649f38dd90f2207d0ff23328939f08aa8b39d23df6c3c58eaa",
+          "exactlyEqual": true
+        }
+      ],
+      "all5VectorAnd3CoordinateArraysByteEqual": true,
+      "patchUpdateCounts": [
+        0,
+        0
+      ],
+      "noLinPolysInInput": true
+    }
+  ],
+  "fieldParityReceiptSha256": "10092f0e660343c012f50c16f81679293e47613a45d368b6ea6b2bbc72d5b797",
+  "groundedCalibrationStillOriginalUnmodified": true,
+  "boardQualified": false
+}
