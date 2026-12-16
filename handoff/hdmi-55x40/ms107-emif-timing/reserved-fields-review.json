@@ -1,0 +1,43 @@
+{
+  "scope": "Reserved-field programming provenance, not a new silicon bit-function guarantee. No firmware/native changes.",
+  "pinnedReferencePath": "U-Boot2025.01 arch/arm/include/asm/arch-am33xx/ddr_defs.h",
+  "referenceSha256": "4660616ba33ce503b7d0ab5afeeae849961049fbf52c48d842481df7265c3b27",
+  "authorshipHeader": "Copyright(C)2011 Texas Instruments Incorporated; AM335X EMIF register values.",
+  "referenceValues": {
+    "MT41K256M16HA125E_EMIF_TIM2": "0x266b7fda",
+    "MT41K256M16HA125E_EMIF_TIM3": "0x501f867f"
+  },
+  "actualValues": [
+    "0x268f7fda",
+    "0x501f88bf"
+  ],
+  "reservedMasks": [
+    "0x8e000000",
+    "0xfe06000"
+  ],
+  "reservedPatternByteEquivalentToReference": true,
+  "actualTIM2reserved27to25": 3,
+  "TRMresetTIM2reserved27to25": 2,
+  "actualTIM3reserved27to24_23to21_14to13": [
+    0,
+    0,
+    0
+  ],
+  "TRMresetTIM3reserved27to24_23to21_14to13": [
+    0,
+    7,
+    3
+  ],
+  "matchesTRMReset": false,
+  "mustPreserveInstructionInTables7_230_7_232": false,
+  "TIM2ReferenceDeltaOnlyDefinedXSNR": true,
+  "TIM3ReferenceDeltaOnlyDefinedRFC": true,
+  "TRMRevisionHistory": "2016Jan04 changes record TIM2[27:25] and shadow changed to Reserved.",
+  "conclusion": "Matches pinned TI-authored reference reserved programming; not evidence of a current unsupported-write violation. No basis for a reserved-bit-only cleanup. Bit-function guarantee remains unspecified.",
+  "freshTIPublicCgitFetch": {
+    "url": "https://git.ti.com/cgit/ti-u-boot/ti-u-boot/plain/arch/arm/include/asm/arch-am33xx/ddr_defs.h?h=ti-u-boot-2025.01",
+    "HTTPstatus": 403,
+    "usedAsEvidence": false
+  },
+  "canonicalSoftwareOrImageChanged": false
+}
