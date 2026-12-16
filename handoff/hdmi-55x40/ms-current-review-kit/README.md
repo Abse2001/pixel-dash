@@ -49,6 +49,8 @@ The [five-power-IC pin review](../original-ms-power-pin-review/README.md) indepe
 
 The [populated supplier-identity review](../ms-populated-supplier-identity/README.md) now independently binds all53catalogue codes and265populated native/BOM references with literal MPN equality; availability and factory acceptance remain separate. The [CPU/TwinDie ball review](../original-ms-bga-orientation-review/README.md) checks420land coordinates,52CPU DDR roles,96RAM roles and50model endpoint labels. Its inherited lower-byte DQ3/DQ7 swap is consistent with the cited TI-family guidance and preserves primeDQ0/DQ8; no boot or timing result is inferred.
 
+The [remaining10active-part/67-pin review](../original-ms-active67-pin-review/README.md) and [LCD/RGB565 default-path review](../original-ms-lcd-format-review/README.md) retain actual pin/net and compiled-artifact bindings. The [233typed passive nominal check](../ms-populated-supplier-identity/README.md#nominal-passive-metadata-cross-check) independently matches catalogue metadata, with two custom untyped records explicit. These checks do not establish electrical tolerance, timing, process or physical performance. The VIP model now also has a [fresh committed-loader staging proof](../new-dut-fixture/vip699-process-model/recovery-peer/fresh-loader-chain.json); actual capture interpretation remains pending.
+
 ## Remaining release work
 
 1. Complete source/return-verified full-board HDMI captures, mesh/window checks and justified source/receiver/material assumptions for TX0/TX1/TX2/CLK. A calibrated AIR fixture or completed isolated TX2 diagnostic alone does not qualify that path.

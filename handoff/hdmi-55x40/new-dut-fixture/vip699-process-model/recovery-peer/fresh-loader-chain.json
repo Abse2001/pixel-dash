@@ -1,0 +1,75 @@
+{
+  "passed": true,
+  "scope": "Fresh committed stdlib loader chain with explicit retained parentEP gzip input. Path-only recipe relocalization, not native/mesh/material/timecap changes or full native-to-EP builder replay. No solver/current-run writes.",
+  "declaredParentGzipSha256": "339cc7def5aadf0f140b93128f9091ecb2aa39187bc2eefd47c31bead9238c8f",
+  "parentInput": "/workspace/hdmi-ms-common4f-grounded-ep-full/deck.xml.gz",
+  "stagedInput": "/workspace/hdmi-vip699-fresh-committed-chain/base/deck.xml.gz",
+  "committedModuleSha256": {
+    "deck_recipe.py": "6574d7d9e1a9d4d0b722a30e12c18bd687412ed6961850b654975eae3e524413",
+    "manufacturing_deck.py": "736ca9fe5b71b63901b2922e8dc23d8b2c60a7c618efffe3f4b451ed948c3a8f",
+    "runtime_deck.py": "1087a461f250008bf9bb8de80aa44dc7e57b95defe3758463ddecab96b7241d0"
+  },
+  "pathOnlyRecipeRelocations": [
+    {
+      "sourceRepositoryPath": "handoff/hdmi-55x40/new-dut-fixture/common-whole-board/mesh-repair1/deck.recipe.json",
+      "originalRecipeSha256": "02096ee96cc75ce6ddbe658612d4b284a468705357367b2017b465f8dd5ef9b1",
+      "stagedRecipeSha256": "d8667bef2e8670efe7fcdfee522d45f90cff24fb3ee9f58a73a483d09100d36e",
+      "onlyChangedKeys": [
+        "baseCompressedDeckPath"
+      ],
+      "oldValues": {
+        "baseCompressedDeckPath": "/workspace/hdmi-ms-common4f-grounded-ep-full/deck.xml.gz"
+      },
+      "newValues": {
+        "baseCompressedDeckPath": "/workspace/hdmi-vip699-fresh-committed-chain/base/deck.xml.gz"
+      }
+    },
+    {
+      "sourceRepositoryPath": "handoff/hdmi-55x40/new-dut-fixture/vip699-process-model/manufacturing.recipe.json",
+      "originalRecipeSha256": "97bd55d1388d0b5f2fc402d64786f8db006683a3681645ac6519520b1ce46da8",
+      "stagedRecipeSha256": "204d607b66eae0348e172a3d4a7b6efdf925a7b7c8c5cd1e1799145783bd763e",
+      "onlyChangedKeys": [
+        "baseMeshModelDirectory",
+        "processContractPath"
+      ],
+      "oldValues": {
+        "baseMeshModelDirectory": "/workspace/hdmi-ms-common4f-mesh-repair1",
+        "processContractPath": "/workspace/hdmi-ms-common4f-vip699/process.contract.json"
+      },
+      "newValues": {
+        "baseMeshModelDirectory": "/workspace/hdmi-vip699-fresh-committed-chain/mesh",
+        "processContractPath": "/workspace/hdmi-vip699-fresh-committed-chain/model/process.contract.json"
+      }
+    },
+    {
+      "sourceRepositoryPath": "handoff/hdmi-55x40/new-dut-fixture/vip699-process-model/active-forward-input/runtime.recipe.json",
+      "originalRecipeSha256": "8adcb4e27f5aa6a153ccaa668c30c91141b10113179984e2dbc2bbd0380af7d7",
+      "stagedRecipeSha256": "7ba23aa7c1252302d0db6985d8952c3d2c5af0e78f0a246f3c266edeb425cadf",
+      "onlyChangedKeys": [
+        "modelDirectory"
+      ],
+      "oldValues": {
+        "modelDirectory": "/workspace/hdmi-ms-common4f-vip699"
+      },
+      "newValues": {
+        "modelDirectory": "/workspace/hdmi-vip699-fresh-committed-chain/model"
+      }
+    }
+  ],
+  "freshIsolatedResult": {
+    "passed": true,
+    "modelDeckSha256": "28a4d36e98362e7ab5bacf34033a7fd869188814992860e30410d420707bfef8",
+    "runDeckSha256": "348a1c5ca1a305332f9acfba3833751db6413b53a2eb327ef64a6e63b2fa99de",
+    "actualImports": {
+      "deck_recipe": "/workspace/hdmi-vip699-fresh-committed-chain/modules/deck_recipe.py",
+      "manufacturing_deck": "/workspace/hdmi-vip699-fresh-committed-chain/modules/manufacturing_deck.py",
+      "runtime_deck": "/workspace/hdmi-vip699-fresh-committed-chain/modules/runtime_deck.py"
+    },
+    "externalWorkspaceReadPaths": [],
+    "allModelDataReadsInsideFreshStage": true,
+    "isolatedPythonFlag": true,
+    "noSolverLaunched": true,
+    "peakRssBytes": 1061048320
+  },
+  "reviewerSha256": "339e0f1e45f775e80f404c6874d3c219b9b549e30b25d06c3c9935052ef237f8"
+}

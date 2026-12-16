@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "bomSha256": "fde5bc230da9ff4c07848cad46c8a2231bfc7b4e3b187a34322d77c840529c33",
+  "typedNominalCount": 233,
+  "all233DimensionStrictDecimalComparisonsMatch": true,
+  "upstreamReplayReportFieldsEqual": true,
+  "customUntypedReferences": [
+    "C_CARRIER_HOLD",
+    "R_CARRIER_DUMP"
+  ],
+  "floatingFormattingAllowanceRelative": "1e-12, solely decimal/binary metadata formatting; not electrical tolerance",
+  "controls": [
+    {
+      "value": "1uH",
+      "expectedField": "capacitance",
+      "rejected": true
+    },
+    {
+      "value": "1..0uF",
+      "expectedField": "capacitance",
+      "rejected": true
+    },
+    {
+      "value": "10kF",
+      "expectedField": "resistance",
+      "rejected": true
+    }
+  ],
+  "scope": "Catalogue nominal consistency only; no dielectric/bias/thermal/current/pulse/ESR/tolerance qualification or source edits.",
+  "reviewerSha256": "62c9bc473c9ea9b1a8ef0865414ba6156a8ab598ebc248f84d0c9ea0efe09d72"
+}
