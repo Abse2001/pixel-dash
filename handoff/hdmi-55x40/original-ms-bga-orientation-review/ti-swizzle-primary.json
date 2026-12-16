@@ -1,0 +1,33 @@
+{
+  "url": "https://www.ti.com/lit/ug/tidu832b/tidu832b.pdf",
+  "pdfSha256": "59f12b8e24e624dc416042a833c0f7836bfcd397cc2009eba00b4648b4b14194",
+  "localPdf": "/workspace/hdmi-ms-bga-review/tidu832b.pdf",
+  "document": "TIDU832B March2015/revisedJuly2017",
+  "referenceDesign": "AM3359-basedTIDA-00204, copiesTMDSICE3359DDRlayout",
+  "section": "2.3.1.2.5 DDR3RAM",
+  "page": 17,
+  "shortQuote": "For the data net class within a byte lane, the data bits can be swapped to simplify routing.",
+  "scope": "TI AM335x-family DDR3 reference-design guidance, not this board PHY/boot or all clauses of that different topology approved.",
+  "micronRestrictions": {
+    "sourcePdfSha256": "55bb327511103b8af777740587172255fd70908cd29bf36fde5c8f05a359e852",
+    "writeLevelPage": 127,
+    "MPRpage": 147,
+    "primeDQ": "x8DQ0; x16lowerDQ0/upperDQ8. OtherDQmayLOW forprime-onlyfeedback/MPR; MPRalsoallowsalldataoutput.",
+    "actualMappingKeepsDQ0andDQ8": true,
+    "DQSAndDMByteGroupsUnchanged": true
+  },
+  "currentBootModeScope": {
+    "trmSha256": "4c069cba3fe69df2f4873dad424536d27cc49450429d23120dad383f1d832c07",
+    "TRMpages": [
+      921,
+      922
+    ],
+    "TRMsection": "7.3.3.6.2",
+    "MR3initialization": 0,
+    "MR1compiled": 4,
+    "MR1writeLevelBit7": 0,
+    "actualTrainingExecutedOnHardware": false,
+    "scope": "EMIFinitializationsequenceMR3zero(normalarray/noMPR),MR1writeleveldisabled; laterdiagnostics/trainingmustrespectprimeDQ/ODT/modeentryexitrequirements."
+  },
+  "noNativeOrFirmwareChange": true
+}
