@@ -1,0 +1,27 @@
+{
+  "sourceSha256": {
+    "/workspace/hdmi-release-build/output/build/uboot-2025.01/arch/arm/mach-omap2/am33xx/ddr.c": "eb4908aec03cabd8c12850835da70ad112e8072a65919e4d0066354b53ef8d17",
+    "/workspace/hdmi-release-build/output/build/uboot-2025.01/arch/arm/mach-omap2/am33xx/emif4.c": "1454c2e00e813b541cbe72c0e56a555819697b1dcfb9e50243d597122a4500d9",
+    "/workspace/hdmi-release-build/output/build/uboot-2025.01/.config": "58ef0d4ad2753be6ed0acbdcfbcec22b36906ec4351f0a22ae779a41c87aa105",
+    "/workspace/hdmi-release-build/output/build/linux-6.12.117/.config": "9f0d11d28e064c8e8eed196808c0f57cd76287b8a43280f65119b8ee9e32fae7",
+    "/workspace/hdmi-release-build/output/build/linux-6.12.117/arch/arm/mach-omap2/Makefile": "a548076571cd8358acbe8bb71f4a7c4a28b012838ae3715ad6071c3c8c93b4e7"
+  },
+  "linuxConfigRequiredLines": [
+    "# CONFIG_CPU_IDLE is not set",
+    "# CONFIG_SUSPEND is not set",
+    "# CONFIG_TI_EMIF is not set",
+    "CONFIG_PM=y"
+  ],
+  "actualReplayedCompiledReceiptByteIdentical": true,
+  "bootPowerManagement": {
+    "4DPath": "config_sdram does not write PWR_MGMT_CTRL; documented reset is0, LP_MODE0. No runtime readback performed.",
+    "4D5Path": "config_sdram_emif4d5 writes0xA0, LP_MODE0 (automatic low-power disabled).",
+    "neitherBranchSelectsAutomaticSelfRefresh": true
+  },
+  "kernelPrimarySourcesFromPinnedArchive": {
+    "arch/arm/mach-omap2/pm33xx-core.c": "de8e5472ed108325cc7985cca5190cd6d8f45efb7f0c39b5de97c470f6154d73",
+    "arch/arm/mach-omap2/sleep33xx.S": "c142646993b81ceb2fc165febe9248a20e459a09dad8dfccf7b6702f146aa452",
+    "drivers/soc/ti/pm33xx.c": "2f6c2951b95f5537f97c52ba323fdfdfbad6a21697d7a45259ccbf91ed768013"
+  },
+  "noRuntimeHardwareReadback": true
+}

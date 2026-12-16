@@ -1,0 +1,119 @@
+
+/workspace/hdmi-release-build/output/build/uboot-2025.01/spl/u-boot-spl:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+402f0844 <config_sdram_emif4d5>:
+402f0844:	b570      	push	{r4, r5, r6, lr}
+402f0846:	4604      	mov	r4, r0
+402f0848:	460e      	mov	r6, r1
+402f084a:	f3bf 8f5f 	dmb	sy
+402f084e:	4a53      	ldr	r2, [pc, #332]	@ (402f099c <config_sdram_emif4d5+0x158>)
+402f0850:	f852 3021 	ldr.w	r3, [r2, r1, lsl #2]
+402f0854:	21a0      	movs	r1, #160	@ 0xa0
+402f0856:	6399      	str	r1, [r3, #56]	@ 0x38
+402f0858:	f3bf 8f5f 	dmb	sy
+402f085c:	63d9      	str	r1, [r3, #60]	@ 0x3c
+402f085e:	6ac1      	ldr	r1, [r0, #44]	@ 0x2c
+402f0860:	f3bf 8f5f 	dmb	sy
+402f0864:	f8c3 10c8 	str.w	r1, [r3, #200]	@ 0xc8
+402f0868:	6b01      	ldr	r1, [r0, #48]	@ 0x30
+402f086a:	f3bf 8f5f 	dmb	sy
+402f086e:	f8c3 10cc 	str.w	r1, [r3, #204]	@ 0xcc
+402f0872:	6d01      	ldr	r1, [r0, #80]	@ 0x50
+402f0874:	f3bf 8f5f 	dmb	sy
+402f0878:	f8c3 10d4 	str.w	r1, [r3, #212]	@ 0xd4
+402f087c:	6d41      	ldr	r1, [r0, #84]	@ 0x54
+402f087e:	f3bf 8f5f 	dmb	sy
+402f0882:	f8c3 10d8 	str.w	r1, [r3, #216]	@ 0xd8
+402f0886:	6d81      	ldr	r1, [r0, #88]	@ 0x58
+402f0888:	f3bf 8f5f 	dmb	sy
+402f088c:	f8c3 10dc 	str.w	r1, [r3, #220]	@ 0xdc
+402f0890:	6dc1      	ldr	r1, [r0, #92]	@ 0x5c
+402f0892:	f3bf 8f5f 	dmb	sy
+402f0896:	f8c3 1120 	str.w	r1, [r3, #288]	@ 0x120
+402f089a:	6ec1      	ldr	r1, [r0, #108]	@ 0x6c
+402f089c:	b199      	cbz	r1, 402f08c6 <config_sdram_emif4d5+0x82>
+402f089e:	6e01      	ldr	r1, [r0, #96]	@ 0x60
+402f08a0:	f3bf 8f5f 	dmb	sy
+402f08a4:	f8c3 1100 	str.w	r1, [r3, #256]	@ 0x100
+402f08a8:	6e41      	ldr	r1, [r0, #100]	@ 0x64
+402f08aa:	f3bf 8f5f 	dmb	sy
+402f08ae:	f8c3 1104 	str.w	r1, [r3, #260]	@ 0x104
+402f08b2:	6e81      	ldr	r1, [r0, #104]	@ 0x68
+402f08b4:	f3bf 8f5f 	dmb	sy
+402f08b8:	f8c3 1108 	str.w	r1, [r3, #264]	@ 0x108
+402f08bc:	6ec1      	ldr	r1, [r0, #108]	@ 0x6c
+402f08be:	f3bf 8f5f 	dmb	sy
+402f08c2:	f8c3 1124 	str.w	r1, [r3, #292]	@ 0x124
+402f08c6:	f3bf 8f5f 	dmb	sy
+402f08ca:	f242 0311 	movw	r3, #8209	@ 0x2011
+402f08ce:	f852 5026 	ldr.w	r5, [r2, r6, lsl #2]
+402f08d2:	662b      	str	r3, [r5, #96]	@ 0x60
+402f08d4:	f3bf 8f5f 	dmb	sy
+402f08d8:	f242 4211 	movw	r2, #9233	@ 0x2411
+402f08dc:	662a      	str	r2, [r5, #96]	@ 0x60
+402f08de:	f3bf 8f5f 	dmb	sy
+402f08e2:	662b      	str	r3, [r5, #96]	@ 0x60
+402f08e4:	692b      	ldr	r3, [r5, #16]
+402f08e6:	f023 4300 	bic.w	r3, r3, #2147483648	@ 0x80000000
+402f08ea:	612b      	str	r3, [r5, #16]
+402f08ec:	68a3      	ldr	r3, [r4, #8]
+402f08ee:	f3bf 8f5f 	dmb	sy
+402f08f2:	60ab      	str	r3, [r5, #8]
+402f08f4:	68a2      	ldr	r2, [r4, #8]
+402f08f6:	f3bf 8f5f 	dmb	sy
+402f08fa:	4b29      	ldr	r3, [pc, #164]	@ (402f09a0 <config_sdram_emif4d5+0x15c>)
+402f08fc:	f44f 707a 	mov.w	r0, #1000	@ 0x3e8
+402f0900:	681b      	ldr	r3, [r3, #0]
+402f0902:	f8c3 2110 	str.w	r2, [r3, #272]	@ 0x110
+402f0906:	f004 fad9 	bl	402f4ebc <udelay>
+402f090a:	6923      	ldr	r3, [r4, #16]
+402f090c:	f3bf 8f5f 	dmb	sy
+402f0910:	612b      	str	r3, [r5, #16]
+402f0912:	6923      	ldr	r3, [r4, #16]
+402f0914:	f3bf 8f5f 	dmb	sy
+402f0918:	616b      	str	r3, [r5, #20]
+402f091a:	68a3      	ldr	r3, [r4, #8]
+402f091c:	0f5b      	lsrs	r3, r3, #29
+402f091e:	2b03      	cmp	r3, #3
+402f0920:	d132      	bne.n	402f0988 <config_sdram_emif4d5+0x144>
+402f0922:	f8d5 3318 	ldr.w	r3, [r5, #792]	@ 0x318
+402f0926:	f3bf 8f5f 	dmb	sy
+402f092a:	f443 7380 	orr.w	r3, r3, #256	@ 0x100
+402f092e:	f3bf 8f5f 	dmb	sy
+402f0932:	f8c5 3318 	str.w	r3, [r5, #792]	@ 0x318
+402f0936:	f8d5 331c 	ldr.w	r3, [r5, #796]	@ 0x31c
+402f093a:	f3bf 8f5f 	dmb	sy
+402f093e:	f443 7380 	orr.w	r3, r3, #256	@ 0x100
+402f0942:	f3bf 8f5f 	dmb	sy
+402f0946:	f8c5 331c 	str.w	r3, [r5, #796]	@ 0x31c
+402f094a:	f3bf 8f5f 	dmb	sy
+402f094e:	f04f 4300 	mov.w	r3, #2147483648	@ 0x80000000
+402f0952:	f8c5 30d8 	str.w	r3, [r5, #216]	@ 0xd8
+402f0956:	f3bf 8f5f 	dmb	sy
+402f095a:	f44f 707a 	mov.w	r0, #1000	@ 0x3e8
+402f095e:	f8c5 30dc 	str.w	r3, [r5, #220]	@ 0xdc
+402f0962:	f004 faab 	bl	402f4ebc <udelay>
+402f0966:	f8d5 30dc 	ldr.w	r3, [r5, #220]	@ 0xdc
+402f096a:	f3bf 8f5f 	dmb	sy
+402f096e:	2b00      	cmp	r3, #0
+402f0970:	dbf9      	blt.n	402f0966 <config_sdram_emif4d5+0x122>
+402f0972:	686b      	ldr	r3, [r5, #4]
+402f0974:	f3bf 8f5f 	dmb	sy
+402f0978:	f013 0f70 	tst.w	r3, #112	@ 0x70
+402f097c:	d00d      	beq.n	402f099a <config_sdram_emif4d5+0x156>
+402f097e:	e8bd 4070 	ldmia.w	sp!, {r4, r5, r6, lr}
+402f0982:	4808      	ldr	r0, [pc, #32]	@ (402f09a4 <config_sdram_emif4d5+0x160>)
+402f0984:	f001 bbc0 	b.w	402f2108 <puts>
+402f0988:	2100      	movs	r1, #0
+402f098a:	4630      	mov	r0, r6
+402f098c:	f7ff ff16 	bl	402f07bc <configure_mr>
+402f0990:	e8bd 4070 	ldmia.w	sp!, {r4, r5, r6, lr}
+402f0994:	2101      	movs	r1, #1
+402f0996:	f7ff bf11 	b.w	402f07bc <configure_mr>
+402f099a:	bd70      	pop	{r4, r5, r6, pc}
+402f099c:	40300770 	.word	0x40300770
+402f09a0:	4030397c 	.word	0x4030397c
+402f09a4:	403010dc 	.word	0x403010dc

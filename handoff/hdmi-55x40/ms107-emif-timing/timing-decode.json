@@ -1,0 +1,195 @@
+{
+  "scope": "Compiled literal/command timing decode at ideal 400MHz; not measured DDR PHY or setup/hold qualification.",
+  "compiledReceiptSha256": "e59fe6658cd4e8df194524920ffb14442ba0584b0938b29f87a9e786f25ace0c",
+  "MLOsha256": "b32ea3c2a8fa7d1680aca0cd61140a97522297aa05bff5cbd0b3771d68b592b6",
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "rows": [
+    {
+      "parameter": "tRP",
+      "register": "sdram_tim1",
+      "raw": 5,
+      "cycles": 6,
+      "nanoseconds": 15.0,
+      "minimum": 13.91,
+      "minimumUnit": "ns",
+      "meetsMinimum": true
+    },
+    {
+      "parameter": "tRCD",
+      "register": "sdram_tim1",
+      "raw": 5,
+      "cycles": 6,
+      "nanoseconds": 15.0,
+      "minimum": 13.91,
+      "minimumUnit": "ns",
+      "meetsMinimum": true
+    },
+    {
+      "parameter": "tWR",
+      "register": "sdram_tim1",
+      "raw": 5,
+      "cycles": 6,
+      "nanoseconds": 15.0,
+      "minimum": 15,
+      "minimumUnit": "ns",
+      "meetsMinimum": true
+    },
+    {
+      "parameter": "tRAS",
+      "register": "sdram_tim1",
+      "raw": 13,
+      "cycles": 14,
+      "nanoseconds": 35.0,
+      "minimum": 34,
+      "minimumUnit": "ns",
+      "meetsMinimum": true
+    },
+    {
+      "parameter": "tRC",
+      "register": "sdram_tim1",
+      "raw": 19,
+      "cycles": 20,
+      "nanoseconds": 50.0,
+      "minimum": 47.91,
+      "minimumUnit": "ns",
+      "meetsMinimum": true
+    },
+    {
+      "parameter": "tFAW/4 pacing",
+      "register": "sdram_tim1",
+      "raw": 3,
+      "cycles": 4,
+      "nanoseconds": 10.0,
+      "minimum": 7.5,
+      "minimumUnit": "ns",
+      "meetsMinimum": true
+    },
+    {
+      "parameter": "tWTR",
+      "register": "sdram_tim1",
+      "raw": 3,
+      "cycles": 4,
+      "nanoseconds": 10.0,
+      "minimum": 10,
+      "minimumUnit": "ns",
+      "meetsMinimum": true
+    },
+    {
+      "parameter": "tXP",
+      "register": "sdram_tim2",
+      "raw": 2,
+      "cycles": 3,
+      "nanoseconds": 7.5,
+      "minimum": 7.5,
+      "minimumUnit": "ns",
+      "meetsMinimum": true
+    },
+    {
+      "parameter": "tXSNR",
+      "register": "sdram_tim2",
+      "raw": 143,
+      "cycles": 144,
+      "nanoseconds": 360.0,
+      "minimum": 270,
+      "minimumUnit": "ns",
+      "meetsMinimum": true
+    },
+    {
+      "parameter": "tXSRD",
+      "register": "sdram_tim2",
+      "raw": 511,
+      "cycles": 512,
+      "nanoseconds": 1280.0,
+      "minimum": 512,
+      "minimumUnit": "cycles",
+      "meetsMinimum": true
+    },
+    {
+      "parameter": "tRTP",
+      "register": "sdram_tim2",
+      "raw": 3,
+      "cycles": 4,
+      "nanoseconds": 10.0,
+      "minimum": 10,
+      "minimumUnit": "ns",
+      "meetsMinimum": true
+    },
+    {
+      "parameter": "tCKE",
+      "register": "sdram_tim2",
+      "raw": 2,
+      "cycles": 3,
+      "nanoseconds": 7.5,
+      "minimum": 7.5,
+      "minimumUnit": "ns",
+      "meetsMinimum": true
+    },
+    {
+      "parameter": "tRFC",
+      "register": "sdram_tim3",
+      "raw": 139,
+      "cycles": 140,
+      "nanoseconds": 350.0,
+      "minimum": 260,
+      "minimumUnit": "ns",
+      "meetsMinimum": true
+    },
+    {
+      "parameter": "tZQCS",
+      "register": "sdram_tim3",
+      "raw": 63,
+      "cycles": 64,
+      "nanoseconds": 160.0,
+      "minimum": 64,
+      "minimumUnit": "cycles",
+      "meetsMinimum": true
+    },
+    {
+      "parameter": "PHY DLL unlock",
+      "register": "sdram_tim3",
+      "raw": 5,
+      "cycles": 640,
+      "nanoseconds": 1600.0,
+      "minimum": 0,
+      "minimumUnit": "ns",
+      "meetsMinimum": true
+    }
+  ],
+  "clockNs": 2.5,
+  "CL": 6,
+  "CWL": 5,
+  "CLtimeNs": 15,
+  "allowedCL6CWL5clockNs": [
+    2.5,
+    3.3
+  ],
+  "commandTimingMinimumsPass": true,
+  "tFAWscheduledNs": 40.0,
+  "tRASmaxField": 15,
+  "refreshIntervalNs": 3900.0,
+  "refreshMinimumClampCycles": 1142,
+  "SRT": 0,
+  "ASR": 0,
+  "MR2hex": "0x400",
+  "extendedTemperatureSelfRefreshEnabled": false,
+  "ZQ": {
+    "CS0enabled": true,
+    "CS1enabled": false,
+    "exitZQCLenabled": true,
+    "dualCalibration": false,
+    "shortCycles": 64,
+    "longCycles": 256,
+    "initCycles": 512,
+    "periodRefreshCount": 19428,
+    "periodMilliseconds": 75.7692
+  },
+  "reservedFields": {
+    "TIM2bits27to25": 3,
+    "TIM3bits27to24": 0,
+    "TIM3bits23to21": 0,
+    "TIM3bits14to13": 0
+  },
+  "reservedFieldValidityEstablished": false,
+  "hardwareReadback": false,
+  "firmwareChanged": false
+}

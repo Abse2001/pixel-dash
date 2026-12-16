@@ -1,0 +1,52 @@
+
+/workspace/hdmi-release-build/output/build/uboot-2025.01/spl/u-boot-spl:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+402f09a8 <config_sdram>:
+402f09a8:	b5f8      	push	{r3, r4, r5, r6, r7, lr}
+402f09aa:	6ac3      	ldr	r3, [r0, #44]	@ 0x2c
+402f09ac:	4604      	mov	r4, r0
+402f09ae:	460e      	mov	r6, r1
+402f09b0:	4f1b      	ldr	r7, [pc, #108]	@ (402f0a20 <config_sdram+0x78>)
+402f09b2:	b30b      	cbz	r3, 402f09f8 <config_sdram+0x50>
+402f09b4:	f3bf 8f5f 	dmb	sy
+402f09b8:	f857 5021 	ldr.w	r5, [r7, r1, lsl #2]
+402f09bc:	f8c5 30c8 	str.w	r3, [r5, #200]	@ 0xc8
+402f09c0:	6882      	ldr	r2, [r0, #8]
+402f09c2:	f3bf 8f5f 	dmb	sy
+402f09c6:	4b17      	ldr	r3, [pc, #92]	@ (402f0a24 <config_sdram+0x7c>)
+402f09c8:	681b      	ldr	r3, [r3, #0]
+402f09ca:	f8c3 2110 	str.w	r2, [r3, #272]	@ 0x110
+402f09ce:	6883      	ldr	r3, [r0, #8]
+402f09d0:	f3bf 8f5f 	dmb	sy
+402f09d4:	60ab      	str	r3, [r5, #8]
+402f09d6:	f3bf 8f5f 	dmb	sy
+402f09da:	f44f 5344 	mov.w	r3, #12544	@ 0x3100
+402f09de:	f44f 707a 	mov.w	r0, #1000	@ 0x3e8
+402f09e2:	612b      	str	r3, [r5, #16]
+402f09e4:	f004 fa6a 	bl	402f4ebc <udelay>
+402f09e8:	6923      	ldr	r3, [r4, #16]
+402f09ea:	f3bf 8f5f 	dmb	sy
+402f09ee:	612b      	str	r3, [r5, #16]
+402f09f0:	6923      	ldr	r3, [r4, #16]
+402f09f2:	f3bf 8f5f 	dmb	sy
+402f09f6:	616b      	str	r3, [r5, #20]
+402f09f8:	6922      	ldr	r2, [r4, #16]
+402f09fa:	f3bf 8f5f 	dmb	sy
+402f09fe:	f857 3026 	ldr.w	r3, [r7, r6, lsl #2]
+402f0a02:	611a      	str	r2, [r3, #16]
+402f0a04:	6922      	ldr	r2, [r4, #16]
+402f0a06:	f3bf 8f5f 	dmb	sy
+402f0a0a:	615a      	str	r2, [r3, #20]
+402f0a0c:	68a2      	ldr	r2, [r4, #8]
+402f0a0e:	f3bf 8f5f 	dmb	sy
+402f0a12:	609a      	str	r2, [r3, #8]
+402f0a14:	6a62      	ldr	r2, [r4, #36]	@ 0x24
+402f0a16:	b112      	cbz	r2, 402f0a1e <config_sdram+0x76>
+402f0a18:	f3bf 8f5f 	dmb	sy
+402f0a1c:	655a      	str	r2, [r3, #84]	@ 0x54
+402f0a1e:	bdf8      	pop	{r3, r4, r5, r6, r7, pc}
+402f0a20:	40300770 	.word	0x40300770
+402f0a24:	4030397c 	.word	0x4030397c

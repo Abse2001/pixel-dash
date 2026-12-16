@@ -1,0 +1,29 @@
+
+/workspace/hdmi-release-build/output/build/uboot-2025.01/spl/u-boot-spl:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+402f0a28 <set_sdram_timings>:
+402f0a28:	6982      	ldr	r2, [r0, #24]
+402f0a2a:	f3bf 8f5f 	dmb	sy
+402f0a2e:	4b0c      	ldr	r3, [pc, #48]	@ (402f0a60 <set_sdram_timings+0x38>)
+402f0a30:	f853 3021 	ldr.w	r3, [r3, r1, lsl #2]
+402f0a34:	619a      	str	r2, [r3, #24]
+402f0a36:	6982      	ldr	r2, [r0, #24]
+402f0a38:	f3bf 8f5f 	dmb	sy
+402f0a3c:	61da      	str	r2, [r3, #28]
+402f0a3e:	69c2      	ldr	r2, [r0, #28]
+402f0a40:	f3bf 8f5f 	dmb	sy
+402f0a44:	621a      	str	r2, [r3, #32]
+402f0a46:	69c2      	ldr	r2, [r0, #28]
+402f0a48:	f3bf 8f5f 	dmb	sy
+402f0a4c:	625a      	str	r2, [r3, #36]	@ 0x24
+402f0a4e:	6a02      	ldr	r2, [r0, #32]
+402f0a50:	f3bf 8f5f 	dmb	sy
+402f0a54:	629a      	str	r2, [r3, #40]	@ 0x28
+402f0a56:	6a02      	ldr	r2, [r0, #32]
+402f0a58:	f3bf 8f5f 	dmb	sy
+402f0a5c:	62da      	str	r2, [r3, #44]	@ 0x2c
+402f0a5e:	4770      	bx	lr
+402f0a60:	40300770 	.word	0x40300770
