@@ -123,7 +123,7 @@ try:
    need(sha(target)==sha(images/name),'FAT contains exact '+name)
  root=o/'target';need(any(line.startswith('ttyS0::respawn:') for line in (root/'etc/inittab').read_text().splitlines()),'Active rootfs UART0 login')
  debugfs=o/'host/sbin/debugfs'
- for name in ['etc/inittab','etc/init.d/S40usbnet']:
+ for name in ['etc/inittab','etc/init.d/S40usbnet','usr/sbin/ms7210-init','etc/init.d/S60ms7210']:
   actual=subprocess.run([str(debugfs),'-R','cat /'+name,str(images/'rootfs.ext4')],check=True,capture_output=True).stdout
   need(actual==(root/name).read_bytes(),'On-image '+name+' matches finalized rootfs')
  need((root/'etc/init.d/S40usbnet').read_bytes()==(board/'overlay/etc/init.d/S40usbnet').read_bytes(),'USB gadget startup installed')
@@ -132,6 +132,9 @@ try:
  for name in ['usr/sbin/ms7210-init','etc/init.d/S60ms7210']:
   need((root/name).read_bytes()==(board/'overlay'/name).read_bytes() and (root/name).stat().st_mode&0o111,'MS7210 HDMI init installed: '+name)
  need(all((root/name).exists() for name in ['usr/sbin/i2ctransfer','usr/bin/gpiofind','usr/bin/gpioset','bin/usleep']),'Tools used by ms7210-init installed')
+ wire_run=subprocess.run([sys.executable,str(board/'verify-ms7210-wire-order.py'),'--script',str(root/'usr/sbin/ms7210-init')],capture_output=True,text=True)
+ wire=json.loads(wire_run.stdout) if wire_run.returncode==0 else {}
+ need(wire_run.returncode==0 and wire.get('passed') and wire.get('writesCompared')==50 and wire.get('oldHighLowNegativeRejected'),'Actual installed MS7210 init sends all50 reference writes LOW,HIGH,VALUE; previous HIGH,LOW negative rejected')
 except Exception as exc:
  if not checks or checks[-1]['passed']:checks.append(dict(passed=False,check=str(exc)))
 passed=all(x['passed'] for x in checks)

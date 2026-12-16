@@ -60,12 +60,12 @@ run() {
 	if [ "$DRY" = 1 ]; then echo "$*"; else "$@"; fi
 }
 
-# write REG16 VALUE
+# write REG16 VALUE; authored reference sends register LOW byte before HIGH.
 w() {
 	reg=$1; val=$2
 	hi=$(printf '0x%02x' $(( (reg >> 8) & 0xff )))
 	lo=$(printf '0x%02x' $(( reg & 0xff )))
-	run i2ctransfer -y "$BUS" "w3@$ADDR" "$hi" "$lo" "$val" ||
+	run i2ctransfer -y "$BUS" "w3@$ADDR" "$lo" "$hi" "$val" ||
 		die "write $(printf '0x%04x' "$reg") = $val failed (no ACK from 0x2b on bus $BUS)"
 	[ "$DRY" = 1 ] || usleep 20
 }
