@@ -1,0 +1,93 @@
+{
+  "scope": "Source/build policy and isolated native source-array controls only. No Debian bug, field equivalence, global arithmetic error bound, board qualification or adopted runtime change claimed.",
+  "sourceRecords": [
+    {
+      "archiveSha256": "72dced308943e121c4a9e111656f28871049d98260ceddc6ffd1bebecd8ec885",
+      "member": "openems-0.0.35+git20190103.6a75e98+dfsg.1/openEMS/FDTD/engine_sse.cpp",
+      "memberSha256": "6f468a3921292073d4a49712fb44e0722ecc26bab596442bd7d615fdba891370",
+      "relevantLines": [
+        {
+          "line": 18,
+          "text": "#ifndef SSE_CORRECT_DENORMALS"
+        },
+        {
+          "line": 43,
+          "text": "#ifndef SSE_CORRECT_DENORMALS"
+        },
+        {
+          "line": 45,
+          "text": "unsigned int newMXCSR = oldMXCSR | 0x8040; // set DAZ and FZ bits"
+        },
+        {
+          "line": 46,
+          "text": "_mm_setcsr( newMXCSR ); //write the new MXCSR setting to the MXCSR"
+        },
+        {
+          "line": 52,
+          "text": "//_mm_setcsr( oldMXCSR ); // restore old setting"
+        }
+      ]
+    },
+    {
+      "archiveSha256": "72dced308943e121c4a9e111656f28871049d98260ceddc6ffd1bebecd8ec885",
+      "member": "openems-0.0.35+git20190103.6a75e98+dfsg.1/openEMS/FDTD/engine_multithread.cpp",
+      "memberSha256": "71db0fbeefc32dacc85ec1285fc1db94e17c0a5b80e18a44eb26cb975b2a5c89",
+      "relevantLines": [
+        {
+          "line": 36,
+          "text": "#ifndef SSE_CORRECT_DENORMALS"
+        },
+        {
+          "line": 259,
+          "text": "#ifndef SSE_CORRECT_DENORMALS"
+        },
+        {
+          "line": 261,
+          "text": "unsigned int newMXCSR = oldMXCSR | 0x8040; // set DAZ and FZ bits"
+        },
+        {
+          "line": 262,
+          "text": "_mm_setcsr( newMXCSR ); //write the new MXCSR setting to the MXCSR"
+        }
+      ]
+    },
+    {
+      "archiveSha256": "b164b1b7da9e3c9955f9f6d6478e13f2b528f6f62ce53fd2f086ace54ce7972c",
+      "member": "debian/rules",
+      "memberSha256": "ab34e6a334f34a5dfb905e653fcd03d3abebcff7de5f4fc721f79fad08a6bd52",
+      "relevantLines": [
+        {
+          "line": 24,
+          "text": "export CXXFLAGS := $(CXXFLAGS) -DSSE_CORRECT_DENORMALS=0"
+        }
+      ]
+    }
+  ],
+  "nativeDisassembly": [
+    {
+      "fileName": "libopenEMS.so.0.0.35",
+      "sha256": "ab9981423700d01568c94f05319d38c42b133d74cbfcecdd7ed6e0f656c53292",
+      "explicitMxcsrInstructions": []
+    },
+    {
+      "fileName": "openEMS",
+      "sha256": "1f0f69ddea3e21d1e58de6785893481cab98543ba6b55068b2b69b5e63fa4455",
+      "explicitMxcsrInstructions": []
+    }
+  ],
+  "candidateSourceSha256": "a40fb48f2aa2e4ec1718f6686da09c09a12be8553280256d53524b9e92648d21",
+  "candidateBinarySha256": "107c5525d8e77822327cb18b6f36968824fd6bd531674cdf36bb7c925d3ec84c",
+  "candidateCompressedBinarySha256": "3160ac3c7e5539e8e1eef6216408db21945a5bc2d193cab6882e42d33e536537",
+  "compilerCommand": [
+    "gcc",
+    "-O2",
+    "-fPIC",
+    "-shared",
+    "upstream-ftz.c",
+    "-o",
+    "libupstream_ftz.so"
+  ],
+  "compilerVersion": "gcc (Debian 14.2.0-19) 14.2.0",
+  "candidateDefaultAdopted": false,
+  "boardOrFirmwareChanged": false
+}
