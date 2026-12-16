@@ -1,6 +1,8 @@
 # MS7210 — normal CM4-size single-board order packet
 
-**Default deliverable: one 55 ×40 mm board, the normal CM4 outline.** No customer panel, extra board area, rails, fiducials or tooling holes have been added to this board. Use JLC's normal panel/rail tool during ordering if needed for their assembly handling. The original routed MS7210 and native4f2e744a remain unchanged.
+**Live order status: NOT yet cleared for payment.** The files below passed engineering checks; actual JLC Gerber processing, parts matching/availability and placement preview have not been completed. See [live-order-status.json](live-order-status.json). No files have been uploaded; explicit upload approval is pending. This corrects the earlier overbroad “ready to order” statement.
+
+**Default deliverable: one 55 ×40 mm board, the normal CM4 outline.** No customer panel, extra board area, rails, fiducials or tooling holes have been added to this board. Assembly handling remains unverified in the live order flow; the automatic editor currently exposes V-CUT only, not a verified routed option. The original routed MS7210 and native4f2e744a remain unchanged.
 
 The [passing readiness/readback result](order-readiness.json) verifies this **single-board** packet. It is prepared for a protected first engineering prototype. Physical HDMI/PCLK, power/contact/thermal and boot/DDR performance—and the full 600 mA-each guarantee—still require first-hardware qualification. No order, payment, factory contact or upload occurred.
 
@@ -28,7 +30,7 @@ Two optional legacy Fab drawing files are excluded from the production ZIP; they
 
 Use six layers, nominal1.0 mm, ENIG, retained JLC06101H-3313 stack and all 1027 Ø0.150 mm vias epoxy-filled/copper-capped within existing lands; keep the four Ø2.700 mm NPTH open. Select Standard double-sided assembly and the published 80 µm framed stencil process. Connector paste volume is two-thirds of the same apertures at Hirose's recommended 120 µm; this is an explicit first-prototype process choice with first-article SPI/fillet inspection, not a qualified production-yield claim. [Published-rule process decision](evidence/process/DECISION.md).
 
-For assembly, use **JLC's panel/rail tool if needed** to meet handling dimensions while retaining 55 ×40 mm finished units. Use routed/tab handling, not a default V-score through the unit borders: the existing copper meets the 0.2 mm routed-edge rule but some pours are closer than the 0.4 mm V-score requirement. Do not resize the unit board to solve a handling issue. This is a normal order-tool setting, not a reason for a separate factory email or more custom-panel design.
+Assembly handling is still a live order check. The automatic JLC panel editor currently shows **V-CUT only**, with zero spacing disabled; a routed option was not visible. That default is unsuitable for existing close-edge copper. Keep the finished units55 ×40 mm and use a supported routed/tab handling path; independently checked optional customer-panel files already exist if needed. Do not resize or reroute the unit just to fit the automatic editor. No handling path has yet been accepted in a live assembly quote.
 
 At the ordinary order preview, match exact parts and pin1/A1/polarity against the supplied witnesses; raw CAD angles do not assert every factory library has the same zero. Apply receiving/MSL, controlled TCA occupied-envelope, paste/joint/X-ray and paired-header mating checks during the build. Use protected bring-up and measure the full requested power/HDMI/boot/thermal envelope on first hardware. [Bench matrix](../original-ms-preorder-decision/README.md).
 

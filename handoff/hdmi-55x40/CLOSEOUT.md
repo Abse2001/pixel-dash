@@ -1,6 +1,8 @@
-# MS7210 — normal CM4-size board ready for a first prototype order
+# MS7210 — engineering files checked; assembly order not cleared
 
-**The default board is the normal 55 × 40 mm CM4 outline, fully routed with the original MS7210.** No rails, panel, extra fiducials or tooling holes were added to the unit board. Use the [single-board order packet](prototype-order/README.md), [passing readiness result](prototype-order/order-readiness.json) and [normal order settings](prototype-order/ORDER-SETTINGS.md). JLC's normal panel/rail tool can handle assembly if needed; custom panel work is optional and parked.
+**Readiness correction:** actual JLC Gerber processing, parts availability/matching and final placement preview are still unverified. The engineering-file pass does not clear a complete assembled order for payment. [Live status](prototype-order/live-order-status.json). No upload or order occurred; upload approval is pending.
+
+**The default board is the normal 55 × 40 mm CM4 outline, fully routed with the original MS7210.** No rails, panel, extra fiducials or tooling holes were added to the unit board. Use the [single-board order packet](prototype-order/README.md), [passing readiness result](prototype-order/order-readiness.json) and [normal order settings](prototype-order/ORDER-SETTINGS.md). The live automatic editor currently shows V-CUT-only; a compliant routed assembly handling path is not yet accepted in a live quote. Custom panel work remains optional and parked.
 
 The native remains **4f2e744a**. All 13 production Gerber geometry files, including the exact outline, are **byte-identical to the reviewed original export**. Both drill files retain all 1,027 via and four mounting-hole tool/coordinate commands; only absolute-mode header placement was normalized. The clean ZIP excludes two optional legacy drawing files. The single-board BOM/CPL contains 265 original references and 53 selected MPN/code pairs, with no panel suffixes or coordinate offsets.
 
@@ -15,7 +17,7 @@ The native remains **4f2e744a**. All 13 production Gerber geometry files, includ
 
 ## Normal order flow and first hardware
 
-Match actual quantities/attrition/stock and inspect the normal placement/CAM preview against the supplied pin1/A1/outline witnesses when an order is separately authorized. Use JLC's handling tool if needed while retaining 55 × 40 mm finished units; use routed/tab handling rather than a V-score through existing close-edge copper. No advance supplier email or additional custom-panel design is required.
+Match actual quantities/attrition/stock and inspect the normal placement/CAM preview against the supplied pin1/A1/outline witnesses when an order is separately authorized. The automatic editor's visible V-CUT-only mode is unsuitable for the close-edge copper; a routed handling path still needs to be selected in the actual order, keeping each unit55 ×40 mm. No advance supplier email or additional custom-panel design is required.
 
 Protected first hardware must establish actual HDMI/PCLK, boot/DDR, power/contact sharing and thermal/transient behavior. **The full 600 mA-each output guarantee remains unproven.** The retained internal stress assumptions exceed the necessary 1.8 A aggregate input-contact limit even ideally; they are not measured normal consumption. Do not exceed 0.300 A per contact or silently waive the target. [Power/bench matrix](original-ms-preorder-decision/README.md).
 

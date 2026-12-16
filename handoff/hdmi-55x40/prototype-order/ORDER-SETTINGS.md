@@ -10,7 +10,7 @@ Primary files: `single-board/MS7210-CM4-55x40-gerbers.zip`, `single-board/BOM.cs
 | NPTH | FourØ2.700 mm unit mounting holes, open/unplated |
 | Population |265 placements,53 selected MPN/code pairs; two DNPs and TP metadata excluded |
 | Assembly | Standard, both sides; Economic is unsuitable for the double-sided0201 population |
-| Assembly handling | JLC's normal panel/rail tool as needed to meet its≥70 ×70 mm handling rule. Keep each finished board55 ×40 mm. Use routed/tab handling,≥2 mm gaps and≥5 mm rails/fiducials per its published rules; **do not choose V-score through the original unit borders**. No separate factory email or custom-panel redesign is required. |
+| Assembly handling | Handling remains an order check: the live automatic editor currently shows V-CUT only, with zero row/column spacing disabled. **Do not use that default on the original unit borders.** Keep finished units55 ×40 mm. Published routed/tab handling is required; an independently checked optional customer-panel archive already exists, but no handling path has been accepted in a live assembly quote. |
 | Stencil | Separate TOP/BOTTOM80 µm framed laser/electropolished foil, supplied fitted apertures unchanged. Fine-powder/qualified printing with SPI; no broad step or assumed jet service |
 | Procurement overlay | U_PMIC uses TPS65217DRSLT/C544571, manufacturer-proven identical TPS65217D/RSL48 device with different reel quantity. Never label the R-part codeC702315 as T. All other selected parts unchanged. |
 | CPL frame | Global board TOP, X right/Y up, millimeters, origin at board center; raw native CCW angles, Top/Bottom labels, no mirrored bottom coordinates |
