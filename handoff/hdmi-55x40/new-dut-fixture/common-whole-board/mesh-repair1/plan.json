@@ -1,0 +1,81 @@
+{
+  "constraints": {
+    "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+    "parentDeckSha256": "8e8766cecfd99d4bc028bbc78255bfc3e9d2011c606da832678e7f06b3697673",
+    "witnessOperatorSha256": "9ea74ea9997523126f5fdb51fc18cd445f37142be6d6207f863f4396546e523b",
+    "additionalCoordinatesMm": {
+      "X": [],
+      "Y": [
+        -18.945,
+        -18.885,
+        -18.725,
+        -19.475
+      ],
+      "Z": []
+    },
+    "evidence": [
+      "REC actualnativegap crosssections at TX1P/N andTX0P/SDA require edge midpointsinside gap; -18.945/-18.885 create two gap edges around retainedairnode-18.915",
+      "Release actualsource_trace997_2/999_2 horizontal.12mm widths require Ycenterplanes-18.725/-19.475; allcriticalviasalreadyconducting38Zintervals"
+    ],
+    "scope": "First targeted numerical repair, not physicalCu modification or topology pass."
+  },
+  "axes": [
+    {
+      "axis": "X",
+      "beforeNodes": 296,
+      "afterNodes": 296,
+      "explicitAddedCoordinatesMm": [],
+      "gradingAddedCoordinatesMm": [],
+      "minimumStepMm": 0.019999999999993356,
+      "maximumStepMm": 0.7000000000000028
+    },
+    {
+      "axis": "Y",
+      "beforeNodes": 274,
+      "afterNodes": 281,
+      "explicitAddedCoordinatesMm": [
+        -18.945,
+        -18.885,
+        -18.725,
+        -19.475
+      ],
+      "gradingAddedCoordinatesMm": [
+        -18.9925,
+        -18.8375,
+        -18.602499999999996
+      ],
+      "minimumStepMm": 0.009932000000002716,
+      "maximumStepMm": 0.7000000000000028
+    },
+    {
+      "axis": "Z",
+      "beforeNodes": 78,
+      "afterNodes": 78,
+      "explicitAddedCoordinatesMm": [],
+      "gradingAddedCoordinatesMm": [],
+      "minimumStepMm": 0.007599999999999996,
+      "maximumStepMm": 0.23380000000000134
+    }
+  ],
+  "nodes": 6487728,
+  "parentNodes": 6326112,
+  "nodeIncreaseFraction": 0.025547445255474477,
+  "estimatedNativePeakAtMeasured338BytesPerNode": 2192852064,
+  "allNativeCuMaterialsSourcesLoadsFixturesByteEqual": true,
+  "newOperatorNotYetBuilt": true,
+  "minimumStepsCourantBoundFor1p2ns": 62260,
+  "pmlInnerBoxMm": [
+    [
+      -28.899999999999977,
+      29.22500000000001
+    ],
+    [
+      -21.400000000000006,
+      24.87509999999996
+    ],
+    [
+      -1.8000000000000007,
+      1.8000000000000003
+    ]
+  ]
+}
