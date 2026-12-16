@@ -1,0 +1,8381 @@
+{
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "exactParts": {
+    "U1": "AM3354BZCZD80",
+    "U_DDR": "MT41K512M16VRP-107 IT:P"
+  },
+  "placements": {
+    "U1": {
+      "type": "pcb_component",
+      "pcb_component_id": "pcb_component_0",
+      "footprint_origin": {
+        "x": 5.400000000000006,
+        "y": -1.8499999999999996
+      },
+      "center": {
+        "x": 5.400000000000005,
+        "y": -1.85
+      },
+      "width": 13.960170199999999,
+      "height": 13.9601702,
+      "layer": "top",
+      "rotation": 0,
+      "source_component_id": "source_component_0",
+      "subcircuit_id": "subcircuit_source_group_1",
+      "do_not_place": false,
+      "obstructs_within_bounds": true,
+      "is_allowed_to_be_off_board": false,
+      "pcb_group_id": "pcb_group_0",
+      "position_mode": "relative_to_group_anchor",
+      "positioned_relative_to_pcb_group_id": "pcb_group_0",
+      "display_offset_x": "-44.8mm",
+      "display_offset_y": "15.15mm",
+      "pin1_location": "leftside_top"
+    },
+    "U_DDR": {
+      "type": "pcb_component",
+      "pcb_component_id": "pcb_component_1",
+      "footprint_origin": {
+        "x": -19.799999999999997,
+        "y": -1.8499999999999996
+      },
+      "center": {
+        "x": -19.799999999999997,
+        "y": -1.8499999999999996
+      },
+      "width": 12.393980800000003,
+      "height": 6.7937888000000015,
+      "layer": "top",
+      "rotation": 270,
+      "source_component_id": "source_component_1",
+      "subcircuit_id": "subcircuit_source_group_1",
+      "do_not_place": false,
+      "obstructs_within_bounds": true,
+      "is_allowed_to_be_off_board": false,
+      "pcb_group_id": "pcb_group_0",
+      "position_mode": "relative_to_group_anchor",
+      "positioned_relative_to_pcb_group_id": "pcb_group_0",
+      "display_offset_x": "-70mm",
+      "display_offset_y": "15.15mm",
+      "pin1_location": "leftside_top"
+    }
+  },
+  "cpuPrimaryZCZDDRRowsMatched": 52,
+  "ramPrimary96BallRoleAudit": [
+    {
+      "ball": "A1",
+      "primaryFunction": "VDDQ",
+      "sourcePortId": "source_port_324",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net51",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR"
+      ]
+    },
+    {
+      "ball": "A2",
+      "primaryFunction": "DQ13",
+      "sourcePortId": "source_port_340",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net0",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_D13"
+      ]
+    },
+    {
+      "ball": "A3",
+      "primaryFunction": "DQ15",
+      "sourcePortId": "source_port_356",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net1",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_D15"
+      ]
+    },
+    {
+      "ball": "A7",
+      "primaryFunction": "DQ12",
+      "sourcePortId": "source_port_372",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net2",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_D12"
+      ]
+    },
+    {
+      "ball": "A8",
+      "primaryFunction": "VDDQ",
+      "sourcePortId": "source_port_388",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net51",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR"
+      ]
+    },
+    {
+      "ball": "A9",
+      "primaryFunction": "VSS",
+      "sourcePortId": "source_port_404",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VSS",
+        "VSS",
+        "VSS_RTC",
+        "VREFN",
+        "RTC_KALDO_ENn",
+        "VSSA_ADC",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS_OSC",
+        "VSS"
+      ]
+    },
+    {
+      "ball": "B1",
+      "primaryFunction": "VSSQ",
+      "sourcePortId": "source_port_325",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VSS",
+        "VSS",
+        "VSS_RTC",
+        "VREFN",
+        "RTC_KALDO_ENn",
+        "VSSA_ADC",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS_OSC",
+        "VSS"
+      ]
+    },
+    {
+      "ball": "B2",
+      "primaryFunction": "VDD",
+      "sourcePortId": "source_port_341",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net51",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR"
+      ]
+    },
+    {
+      "ball": "B3",
+      "primaryFunction": "VSS",
+      "sourcePortId": "source_port_357",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VSS",
+        "VSS",
+        "VSS_RTC",
+        "VREFN",
+        "RTC_KALDO_ENn",
+        "VSSA_ADC",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS_OSC",
+        "VSS"
+      ]
+    },
+    {
+      "ball": "B7",
+      "primaryFunction": "UDQS#",
+      "sourcePortId": "source_port_373",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net3",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_DQSn1"
+      ]
+    },
+    {
+      "ball": "B8",
+      "primaryFunction": "DQ14",
+      "sourcePortId": "source_port_389",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net4",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_D14"
+      ]
+    },
+    {
+      "ball": "B9",
+      "primaryFunction": "VSSQ",
+      "sourcePortId": "source_port_405",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VSS",
+        "VSS",
+        "VSS_RTC",
+        "VREFN",
+        "RTC_KALDO_ENn",
+        "VSSA_ADC",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS_OSC",
+        "VSS"
+      ]
+    },
+    {
+      "ball": "C1",
+      "primaryFunction": "VDDQ",
+      "sourcePortId": "source_port_326",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net51",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR"
+      ]
+    },
+    {
+      "ball": "C2",
+      "primaryFunction": "DQ11",
+      "sourcePortId": "source_port_342",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net5",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_D11"
+      ]
+    },
+    {
+      "ball": "C3",
+      "primaryFunction": "DQ9",
+      "sourcePortId": "source_port_358",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net6",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_D9"
+      ]
+    },
+    {
+      "ball": "C7",
+      "primaryFunction": "UDQS",
+      "sourcePortId": "source_port_374",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net7",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_DQS1"
+      ]
+    },
+    {
+      "ball": "C8",
+      "primaryFunction": "DQ10",
+      "sourcePortId": "source_port_390",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net8",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_D10"
+      ]
+    },
+    {
+      "ball": "C9",
+      "primaryFunction": "VDDQ",
+      "sourcePortId": "source_port_406",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net51",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR"
+      ]
+    },
+    {
+      "ball": "D1",
+      "primaryFunction": "VSSQ",
+      "sourcePortId": "source_port_327",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VSS",
+        "VSS",
+        "VSS_RTC",
+        "VREFN",
+        "RTC_KALDO_ENn",
+        "VSSA_ADC",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS_OSC",
+        "VSS"
+      ]
+    },
+    {
+      "ball": "D2",
+      "primaryFunction": "VDDQ",
+      "sourcePortId": "source_port_343",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net51",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR"
+      ]
+    },
+    {
+      "ball": "D3",
+      "primaryFunction": "UDM",
+      "sourcePortId": "source_port_359",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net9",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_DQM1"
+      ]
+    },
+    {
+      "ball": "D7",
+      "primaryFunction": "DQ8",
+      "sourcePortId": "source_port_375",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net10",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_D8"
+      ]
+    },
+    {
+      "ball": "D8",
+      "primaryFunction": "VSSQ",
+      "sourcePortId": "source_port_391",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VSS",
+        "VSS",
+        "VSS_RTC",
+        "VREFN",
+        "RTC_KALDO_ENn",
+        "VSSA_ADC",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS_OSC",
+        "VSS"
+      ]
+    },
+    {
+      "ball": "D9",
+      "primaryFunction": "VDD",
+      "sourcePortId": "source_port_407",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net51",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR"
+      ]
+    },
+    {
+      "ball": "E1",
+      "primaryFunction": "VSS",
+      "sourcePortId": "source_port_328",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VSS",
+        "VSS",
+        "VSS_RTC",
+        "VREFN",
+        "RTC_KALDO_ENn",
+        "VSSA_ADC",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS_OSC",
+        "VSS"
+      ]
+    },
+    {
+      "ball": "E2",
+      "primaryFunction": "VSSQ",
+      "sourcePortId": "source_port_344",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VSS",
+        "VSS",
+        "VSS_RTC",
+        "VREFN",
+        "RTC_KALDO_ENn",
+        "VSSA_ADC",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS_OSC",
+        "VSS"
+      ]
+    },
+    {
+      "ball": "E3",
+      "primaryFunction": "DQ0",
+      "sourcePortId": "source_port_360",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net11",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_D0"
+      ]
+    },
+    {
+      "ball": "E7",
+      "primaryFunction": "LDM",
+      "sourcePortId": "source_port_376",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net12",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_DQM0"
+      ]
+    },
+    {
+      "ball": "E8",
+      "primaryFunction": "VSSQ",
+      "sourcePortId": "source_port_392",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VSS",
+        "VSS",
+        "VSS_RTC",
+        "VREFN",
+        "RTC_KALDO_ENn",
+        "VSSA_ADC",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS_OSC",
+        "VSS"
+      ]
+    },
+    {
+      "ball": "E9",
+      "primaryFunction": "VDDQ",
+      "sourcePortId": "source_port_408",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net51",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR"
+      ]
+    },
+    {
+      "ball": "F1",
+      "primaryFunction": "VDDQ",
+      "sourcePortId": "source_port_329",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net51",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR"
+      ]
+    },
+    {
+      "ball": "F2",
+      "primaryFunction": "DQ2",
+      "sourcePortId": "source_port_345",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net13",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_D2"
+      ]
+    },
+    {
+      "ball": "F3",
+      "primaryFunction": "LDQS",
+      "sourcePortId": "source_port_361",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net14",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_DQS0"
+      ]
+    },
+    {
+      "ball": "F7",
+      "primaryFunction": "DQ1",
+      "sourcePortId": "source_port_377",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net15",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_D1"
+      ]
+    },
+    {
+      "ball": "F8",
+      "primaryFunction": "DQ3",
+      "sourcePortId": "source_port_393",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net16",
+      "roleMatched": false,
+      "actualCpuFunctionsOnNet": [
+        "DDR_D7"
+      ]
+    },
+    {
+      "ball": "F9",
+      "primaryFunction": "VSSQ",
+      "sourcePortId": "source_port_409",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VSS",
+        "VSS",
+        "VSS_RTC",
+        "VREFN",
+        "RTC_KALDO_ENn",
+        "VSSA_ADC",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS_OSC",
+        "VSS"
+      ]
+    },
+    {
+      "ball": "G1",
+      "primaryFunction": "VSSQ",
+      "sourcePortId": "source_port_330",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VSS",
+        "VSS",
+        "VSS_RTC",
+        "VREFN",
+        "RTC_KALDO_ENn",
+        "VSSA_ADC",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS_OSC",
+        "VSS"
+      ]
+    },
+    {
+      "ball": "G2",
+      "primaryFunction": "DQ6",
+      "sourcePortId": "source_port_346",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net17",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_D6"
+      ]
+    },
+    {
+      "ball": "G3",
+      "primaryFunction": "LDQS#",
+      "sourcePortId": "source_port_362",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net18",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_DQSn0"
+      ]
+    },
+    {
+      "ball": "G7",
+      "primaryFunction": "VDD",
+      "sourcePortId": "source_port_378",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net51",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR"
+      ]
+    },
+    {
+      "ball": "G8",
+      "primaryFunction": "VSS",
+      "sourcePortId": "source_port_394",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VSS",
+        "VSS",
+        "VSS_RTC",
+        "VREFN",
+        "RTC_KALDO_ENn",
+        "VSSA_ADC",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS_OSC",
+        "VSS"
+      ]
+    },
+    {
+      "ball": "G9",
+      "primaryFunction": "VSSQ",
+      "sourcePortId": "source_port_410",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VSS",
+        "VSS",
+        "VSS_RTC",
+        "VREFN",
+        "RTC_KALDO_ENn",
+        "VSSA_ADC",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS_OSC",
+        "VSS"
+      ]
+    },
+    {
+      "ball": "H1",
+      "primaryFunction": "VREFDQ",
+      "sourcePortId": "source_port_331",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net65",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_VREF"
+      ]
+    },
+    {
+      "ball": "H2",
+      "primaryFunction": "VDDQ",
+      "sourcePortId": "source_port_347",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net51",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR"
+      ]
+    },
+    {
+      "ball": "H3",
+      "primaryFunction": "DQ4",
+      "sourcePortId": "source_port_363",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net19",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_D4"
+      ]
+    },
+    {
+      "ball": "H7",
+      "primaryFunction": "DQ7",
+      "sourcePortId": "source_port_379",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net20",
+      "roleMatched": false,
+      "actualCpuFunctionsOnNet": [
+        "DDR_D3"
+      ]
+    },
+    {
+      "ball": "H8",
+      "primaryFunction": "DQ5",
+      "sourcePortId": "source_port_395",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net21",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_D5"
+      ]
+    },
+    {
+      "ball": "H9",
+      "primaryFunction": "VDDQ",
+      "sourcePortId": "source_port_411",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net51",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR"
+      ]
+    },
+    {
+      "ball": "J1",
+      "primaryFunction": "NC",
+      "sourcePortId": "source_port_332",
+      "netKey": null,
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": []
+    },
+    {
+      "ball": "J2",
+      "primaryFunction": "VSS",
+      "sourcePortId": "source_port_348",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VSS",
+        "VSS",
+        "VSS_RTC",
+        "VREFN",
+        "RTC_KALDO_ENn",
+        "VSSA_ADC",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS_OSC",
+        "VSS"
+      ]
+    },
+    {
+      "ball": "J3",
+      "primaryFunction": "RAS#",
+      "sourcePortId": "source_port_364",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net22",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_RASn"
+      ]
+    },
+    {
+      "ball": "J7",
+      "primaryFunction": "CK",
+      "sourcePortId": "source_port_380",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net23",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_CK"
+      ]
+    },
+    {
+      "ball": "J8",
+      "primaryFunction": "VSS",
+      "sourcePortId": "source_port_396",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VSS",
+        "VSS",
+        "VSS_RTC",
+        "VREFN",
+        "RTC_KALDO_ENn",
+        "VSSA_ADC",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS_OSC",
+        "VSS"
+      ]
+    },
+    {
+      "ball": "J9",
+      "primaryFunction": "NC",
+      "sourcePortId": "source_port_412",
+      "netKey": null,
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": []
+    },
+    {
+      "ball": "K1",
+      "primaryFunction": "ODT",
+      "sourcePortId": "source_port_333",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net24",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_ODT"
+      ]
+    },
+    {
+      "ball": "K2",
+      "primaryFunction": "VDD",
+      "sourcePortId": "source_port_349",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net51",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR"
+      ]
+    },
+    {
+      "ball": "K3",
+      "primaryFunction": "CAS#",
+      "sourcePortId": "source_port_365",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net25",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_CASn"
+      ]
+    },
+    {
+      "ball": "K7",
+      "primaryFunction": "CK#",
+      "sourcePortId": "source_port_381",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net26",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_CKn"
+      ]
+    },
+    {
+      "ball": "K8",
+      "primaryFunction": "VDD",
+      "sourcePortId": "source_port_397",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net51",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR"
+      ]
+    },
+    {
+      "ball": "K9",
+      "primaryFunction": "CKE",
+      "sourcePortId": "source_port_413",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net27",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_CKE"
+      ]
+    },
+    {
+      "ball": "L1",
+      "primaryFunction": "NC",
+      "sourcePortId": "source_port_334",
+      "netKey": null,
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": []
+    },
+    {
+      "ball": "L2",
+      "primaryFunction": "CS#",
+      "sourcePortId": "source_port_350",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net28",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_CSn0"
+      ]
+    },
+    {
+      "ball": "L3",
+      "primaryFunction": "WE#",
+      "sourcePortId": "source_port_366",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net29",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_WEn"
+      ]
+    },
+    {
+      "ball": "L7",
+      "primaryFunction": "A10/AP",
+      "sourcePortId": "source_port_382",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net30",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_A10"
+      ]
+    },
+    {
+      "ball": "L8",
+      "primaryFunction": "ZQ",
+      "sourcePortId": "source_port_398",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net67",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": []
+    },
+    {
+      "ball": "L9",
+      "primaryFunction": "NC",
+      "sourcePortId": "source_port_414",
+      "netKey": null,
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": []
+    },
+    {
+      "ball": "M1",
+      "primaryFunction": "VSS",
+      "sourcePortId": "source_port_335",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VSS",
+        "VSS",
+        "VSS_RTC",
+        "VREFN",
+        "RTC_KALDO_ENn",
+        "VSSA_ADC",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS_OSC",
+        "VSS"
+      ]
+    },
+    {
+      "ball": "M2",
+      "primaryFunction": "BA0",
+      "sourcePortId": "source_port_351",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net31",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_BA0"
+      ]
+    },
+    {
+      "ball": "M3",
+      "primaryFunction": "BA2",
+      "sourcePortId": "source_port_367",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net32",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_BA2"
+      ]
+    },
+    {
+      "ball": "M7",
+      "primaryFunction": "A15",
+      "sourcePortId": "source_port_383",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net33",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_A15"
+      ]
+    },
+    {
+      "ball": "M8",
+      "primaryFunction": "VREFCA",
+      "sourcePortId": "source_port_399",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net65",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_VREF"
+      ]
+    },
+    {
+      "ball": "M9",
+      "primaryFunction": "VSS",
+      "sourcePortId": "source_port_415",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VSS",
+        "VSS",
+        "VSS_RTC",
+        "VREFN",
+        "RTC_KALDO_ENn",
+        "VSSA_ADC",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS_OSC",
+        "VSS"
+      ]
+    },
+    {
+      "ball": "N1",
+      "primaryFunction": "VDD",
+      "sourcePortId": "source_port_336",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net51",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR"
+      ]
+    },
+    {
+      "ball": "N2",
+      "primaryFunction": "A3",
+      "sourcePortId": "source_port_352",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net34",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_A3"
+      ]
+    },
+    {
+      "ball": "N3",
+      "primaryFunction": "A0",
+      "sourcePortId": "source_port_368",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net35",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_A0"
+      ]
+    },
+    {
+      "ball": "N7",
+      "primaryFunction": "A12/BC#",
+      "sourcePortId": "source_port_384",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net36",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_A12"
+      ]
+    },
+    {
+      "ball": "N8",
+      "primaryFunction": "BA1",
+      "sourcePortId": "source_port_400",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net37",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_BA1"
+      ]
+    },
+    {
+      "ball": "N9",
+      "primaryFunction": "VDD",
+      "sourcePortId": "source_port_416",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net51",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR"
+      ]
+    },
+    {
+      "ball": "P1",
+      "primaryFunction": "VSS",
+      "sourcePortId": "source_port_337",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VSS",
+        "VSS",
+        "VSS_RTC",
+        "VREFN",
+        "RTC_KALDO_ENn",
+        "VSSA_ADC",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS_OSC",
+        "VSS"
+      ]
+    },
+    {
+      "ball": "P2",
+      "primaryFunction": "A5",
+      "sourcePortId": "source_port_353",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net38",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_A5"
+      ]
+    },
+    {
+      "ball": "P3",
+      "primaryFunction": "A2",
+      "sourcePortId": "source_port_369",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net39",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_A2"
+      ]
+    },
+    {
+      "ball": "P7",
+      "primaryFunction": "A1",
+      "sourcePortId": "source_port_385",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net40",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_A1"
+      ]
+    },
+    {
+      "ball": "P8",
+      "primaryFunction": "A4",
+      "sourcePortId": "source_port_401",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net41",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_A4"
+      ]
+    },
+    {
+      "ball": "P9",
+      "primaryFunction": "VSS",
+      "sourcePortId": "source_port_417",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VSS",
+        "VSS",
+        "VSS_RTC",
+        "VREFN",
+        "RTC_KALDO_ENn",
+        "VSSA_ADC",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS_OSC",
+        "VSS"
+      ]
+    },
+    {
+      "ball": "R1",
+      "primaryFunction": "VDD",
+      "sourcePortId": "source_port_338",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net51",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR"
+      ]
+    },
+    {
+      "ball": "R2",
+      "primaryFunction": "A7",
+      "sourcePortId": "source_port_354",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net42",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_A7"
+      ]
+    },
+    {
+      "ball": "R3",
+      "primaryFunction": "A9",
+      "sourcePortId": "source_port_370",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net43",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_A9"
+      ]
+    },
+    {
+      "ball": "R7",
+      "primaryFunction": "A11",
+      "sourcePortId": "source_port_386",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net44",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_A11"
+      ]
+    },
+    {
+      "ball": "R8",
+      "primaryFunction": "A6",
+      "sourcePortId": "source_port_402",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net45",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_A6"
+      ]
+    },
+    {
+      "ball": "R9",
+      "primaryFunction": "VDD",
+      "sourcePortId": "source_port_418",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net51",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR",
+        "VDDS_DDR"
+      ]
+    },
+    {
+      "ball": "T1",
+      "primaryFunction": "VSS",
+      "sourcePortId": "source_port_339",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VSS",
+        "VSS",
+        "VSS_RTC",
+        "VREFN",
+        "RTC_KALDO_ENn",
+        "VSSA_ADC",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS_OSC",
+        "VSS"
+      ]
+    },
+    {
+      "ball": "T2",
+      "primaryFunction": "RESET#",
+      "sourcePortId": "source_port_355",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net49",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_RESETn"
+      ]
+    },
+    {
+      "ball": "T3",
+      "primaryFunction": "A13",
+      "sourcePortId": "source_port_371",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net46",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_A13"
+      ]
+    },
+    {
+      "ball": "T7",
+      "primaryFunction": "A14",
+      "sourcePortId": "source_port_387",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net47",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_A14"
+      ]
+    },
+    {
+      "ball": "T8",
+      "primaryFunction": "A8",
+      "sourcePortId": "source_port_403",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net48",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "DDR_A8"
+      ]
+    },
+    {
+      "ball": "T9",
+      "primaryFunction": "VSS",
+      "sourcePortId": "source_port_419",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+      "roleMatched": true,
+      "actualCpuFunctionsOnNet": [
+        "VSS",
+        "VSS",
+        "VSS_RTC",
+        "VREFN",
+        "RTC_KALDO_ENn",
+        "VSSA_ADC",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSS",
+        "VSSA_USB",
+        "VSS",
+        "VSS",
+        "VSS_OSC",
+        "VSS"
+      ]
+    }
+  ],
+  "literalFunctionIndexMatches": 94,
+  "explicitInheritedWithinByteDQswizzle": [
+    {
+      "ball": "F8",
+      "primaryFunction": "DQ3",
+      "sourcePortId": "source_port_393",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net16",
+      "roleMatched": false,
+      "actualCpuFunctionsOnNet": [
+        "DDR_D7"
+      ]
+    },
+    {
+      "ball": "H7",
+      "primaryFunction": "DQ7",
+      "sourcePortId": "source_port_379",
+      "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net20",
+      "roleMatched": false,
+      "actualCpuFunctionsOnNet": [
+        "DDR_D3"
+      ]
+    }
+  ],
+  "all65536WordPermutationRoundtripsPass": true,
+  "maskedByteMembershipPreserved": true,
+  "all420PadCoordinatesAndSourceNamesMatched": [
+    {
+      "ref": "U1",
+      "ball": "A1",
+      "expectedRelativeXYmm": [
+        -6.800000000000001,
+        6.800000000000001
+      ],
+      "actualXYmm": [
+        -1.400087999999994,
+        4.950088
+      ],
+      "errorMm": 0.00012445079348738673,
+      "sourcePortId": "source_port_0",
+      "padId": "pcb_smtpad_0"
+    },
+    {
+      "ref": "U1",
+      "ball": "B1",
+      "expectedRelativeXYmm": [
+        -6.800000000000001,
+        6.0
+      ],
+      "actualXYmm": [
+        -1.400087999999994,
+        4.1499880000000005
+      ],
+      "errorMm": 8.881441324279181e-05,
+      "sourcePortId": "source_port_1",
+      "padId": "pcb_smtpad_1"
+    },
+    {
+      "ref": "U1",
+      "ball": "C1",
+      "expectedRelativeXYmm": [
+        -6.800000000000001,
+        5.2
+      ],
+      "actualXYmm": [
+        -1.400087999999994,
+        3.349888
+      ],
+      "errorMm": 0.00014243595051737583,
+      "sourcePortId": "source_port_2",
+      "padId": "pcb_smtpad_2"
+    },
+    {
+      "ref": "U1",
+      "ball": "D1",
+      "expectedRelativeXYmm": [
+        -6.800000000000001,
+        4.4
+      ],
+      "actualXYmm": [
+        -1.400087999999994,
+        2.5500420000000004
+      ],
+      "errorMm": 9.750897394450044e-05,
+      "sourcePortId": "source_port_3",
+      "padId": "pcb_smtpad_3"
+    },
+    {
+      "ref": "U1",
+      "ball": "E1",
+      "expectedRelativeXYmm": [
+        -6.800000000000001,
+        3.6
+      ],
+      "actualXYmm": [
+        -1.400087999999994,
+        1.7499420000000003
+      ],
+      "errorMm": 0.00010539449700826615,
+      "sourcePortId": "source_port_4",
+      "padId": "pcb_smtpad_4"
+    },
+    {
+      "ref": "U1",
+      "ball": "F1",
+      "expectedRelativeXYmm": [
+        -6.800000000000001,
+        2.8000000000000003
+      ],
+      "actualXYmm": [
+        -1.400087999999994,
+        0.9500960000000003
+      ],
+      "errorMm": 0.00013023056476757752,
+      "sourcePortId": "source_port_5",
+      "padId": "pcb_smtpad_5"
+    },
+    {
+      "ref": "U1",
+      "ball": "G1",
+      "expectedRelativeXYmm": [
+        -6.800000000000001,
+        2.0
+      ],
+      "actualXYmm": [
+        -1.400087999999994,
+        0.14999600000000046
+      ],
+      "errorMm": 8.809086218024752e-05,
+      "sourcePortId": "source_port_6",
+      "padId": "pcb_smtpad_6"
+    },
+    {
+      "ref": "U1",
+      "ball": "H1",
+      "expectedRelativeXYmm": [
+        -6.800000000000001,
+        1.2000000000000002
+      ],
+      "actualXYmm": [
+        -1.400087999999994,
+        -0.6501039999999996
+      ],
+      "errorMm": 0.0001362350909259176,
+      "sourcePortId": "source_port_7",
+      "padId": "pcb_smtpad_7"
+    },
+    {
+      "ref": "U1",
+      "ball": "J1",
+      "expectedRelativeXYmm": [
+        -6.800000000000001,
+        0.4
+      ],
+      "actualXYmm": [
+        -1.400087999999994,
+        -1.4499499999999996
+      ],
+      "errorMm": 0.00010121264742959562,
+      "sourcePortId": "source_port_8",
+      "padId": "pcb_smtpad_8"
+    },
+    {
+      "ref": "U1",
+      "ball": "K1",
+      "expectedRelativeXYmm": [
+        -6.800000000000001,
+        -0.4
+      ],
+      "actualXYmm": [
+        -1.400087999999994,
+        -2.25005
+      ],
+      "errorMm": 0.00010121264742926655,
+      "sourcePortId": "source_port_9",
+      "padId": "pcb_smtpad_9"
+    },
+    {
+      "ref": "U1",
+      "ball": "L1",
+      "expectedRelativeXYmm": [
+        -6.800000000000001,
+        -1.2000000000000002
+      ],
+      "actualXYmm": [
+        -1.400087999999994,
+        -3.0498959999999995
+      ],
+      "errorMm": 0.00013623509092676513,
+      "sourcePortId": "source_port_10",
+      "padId": "pcb_smtpad_10"
+    },
+    {
+      "ref": "U1",
+      "ball": "M1",
+      "expectedRelativeXYmm": [
+        -6.800000000000001,
+        -2.0
+      ],
+      "actualXYmm": [
+        -1.400087999999994,
+        -3.849996
+      ],
+      "errorMm": 8.809086218027777e-05,
+      "sourcePortId": "source_port_11",
+      "padId": "pcb_smtpad_11"
+    },
+    {
+      "ref": "U1",
+      "ball": "N1",
+      "expectedRelativeXYmm": [
+        -6.800000000000001,
+        -2.8000000000000003
+      ],
+      "actualXYmm": [
+        -1.400087999999994,
+        -4.650096
+      ],
+      "errorMm": 0.0001302305647669228,
+      "sourcePortId": "source_port_12",
+      "padId": "pcb_smtpad_12"
+    },
+    {
+      "ref": "U1",
+      "ball": "P1",
+      "expectedRelativeXYmm": [
+        -6.800000000000001,
+        -3.6
+      ],
+      "actualXYmm": [
+        -1.400087999999994,
+        -5.449942
+      ],
+      "errorMm": 0.00010539449700851055,
+      "sourcePortId": "source_port_13",
+      "padId": "pcb_smtpad_13"
+    },
+    {
+      "ref": "U1",
+      "ball": "R1",
+      "expectedRelativeXYmm": [
+        -6.800000000000001,
+        -4.4
+      ],
+      "actualXYmm": [
+        -1.400087999999994,
+        -6.250042
+      ],
+      "errorMm": 9.750897394373531e-05,
+      "sourcePortId": "source_port_14",
+      "padId": "pcb_smtpad_14"
+    },
+    {
+      "ref": "U1",
+      "ball": "T1",
+      "expectedRelativeXYmm": [
+        -6.800000000000001,
+        -5.2
+      ],
+      "actualXYmm": [
+        -1.400087999999994,
+        -7.049887999999999
+      ],
+      "errorMm": 0.00014243595051737583,
+      "sourcePortId": "source_port_15",
+      "padId": "pcb_smtpad_15"
+    },
+    {
+      "ref": "U1",
+      "ball": "U1",
+      "expectedRelativeXYmm": [
+        -6.800000000000001,
+        -6.0
+      ],
+      "actualXYmm": [
+        -1.400087999999994,
+        -7.849988
+      ],
+      "errorMm": 8.881441324279181e-05,
+      "sourcePortId": "source_port_16",
+      "padId": "pcb_smtpad_16"
+    },
+    {
+      "ref": "U1",
+      "ball": "V1",
+      "expectedRelativeXYmm": [
+        -6.800000000000001,
+        -6.800000000000001
+      ],
+      "actualXYmm": [
+        -1.400087999999994,
+        -8.650088
+      ],
+      "errorMm": 0.00012445079348738673,
+      "sourcePortId": "source_port_17",
+      "padId": "pcb_smtpad_17"
+    },
+    {
+      "ref": "U1",
+      "ball": "A2",
+      "expectedRelativeXYmm": [
+        -6.0,
+        6.800000000000001
+      ],
+      "actualXYmm": [
+        -0.5999879999999944,
+        4.950088
+      ],
+      "errorMm": 8.881441324467189e-05,
+      "sourcePortId": "source_port_18",
+      "padId": "pcb_smtpad_18"
+    },
+    {
+      "ref": "U1",
+      "ball": "B2",
+      "expectedRelativeXYmm": [
+        -6.0,
+        6.0
+      ],
+      "actualXYmm": [
+        -0.5999879999999944,
+        4.1499880000000005
+      ],
+      "errorMm": 1.697056274896514e-05,
+      "sourcePortId": "source_port_19",
+      "padId": "pcb_smtpad_19"
+    },
+    {
+      "ref": "U1",
+      "ball": "C2",
+      "expectedRelativeXYmm": [
+        -6.0,
+        5.2
+      ],
+      "actualXYmm": [
+        -0.5999879999999944,
+        3.349888
+      ],
+      "errorMm": 0.0001126410227232668,
+      "sourcePortId": "source_port_20",
+      "padId": "pcb_smtpad_20"
+    },
+    {
+      "ref": "U1",
+      "ball": "D2",
+      "expectedRelativeXYmm": [
+        -6.0,
+        4.4
+      ],
+      "actualXYmm": [
+        -0.5999879999999944,
+        2.5500420000000004
+      ],
+      "errorMm": 4.3680659336420675e-05,
+      "sourcePortId": "source_port_21",
+      "padId": "pcb_smtpad_21"
+    },
+    {
+      "ref": "U1",
+      "ball": "E2",
+      "expectedRelativeXYmm": [
+        -6.0,
+        3.6
+      ],
+      "actualXYmm": [
+        -0.5999879999999944,
+        1.7499420000000003
+      ],
+      "errorMm": 5.922837157967956e-05,
+      "sourcePortId": "source_port_22",
+      "padId": "pcb_smtpad_22"
+    },
+    {
+      "ref": "U1",
+      "ball": "F2",
+      "expectedRelativeXYmm": [
+        -6.0,
+        2.8000000000000003
+      ],
+      "actualXYmm": [
+        -0.5999879999999944,
+        0.9500960000000003
+      ],
+      "errorMm": 9.674709297977575e-05,
+      "sourcePortId": "source_port_23",
+      "padId": "pcb_smtpad_23"
+    },
+    {
+      "ref": "U1",
+      "ball": "G2",
+      "expectedRelativeXYmm": [
+        -6.0,
+        2.0
+      ],
+      "actualXYmm": [
+        -0.5999879999999944,
+        0.14999600000000046
+      ],
+      "errorMm": 1.2649110641247902e-05,
+      "sourcePortId": "source_port_24",
+      "padId": "pcb_smtpad_24"
+    },
+    {
+      "ref": "U1",
+      "ball": "H2",
+      "expectedRelativeXYmm": [
+        -6.0,
+        1.2000000000000002
+      ],
+      "actualXYmm": [
+        -0.5999879999999944,
+        -0.6501039999999996
+      ],
+      "errorMm": 0.00010469001862617183,
+      "sourcePortId": "source_port_25",
+      "padId": "pcb_smtpad_25"
+    },
+    {
+      "ref": "U1",
+      "ball": "J2",
+      "expectedRelativeXYmm": [
+        -6.0,
+        0.4
+      ],
+      "actualXYmm": [
+        -0.5999879999999944,
+        -1.4499499999999996
+      ],
+      "errorMm": 5.14198405293404e-05,
+      "sourcePortId": "source_port_26",
+      "padId": "pcb_smtpad_26"
+    },
+    {
+      "ref": "U1",
+      "ball": "K2",
+      "expectedRelativeXYmm": [
+        -6.0,
+        -0.4
+      ],
+      "actualXYmm": [
+        -0.5999879999999944,
+        -2.25005
+      ],
+      "errorMm": 5.1419840528692664e-05,
+      "sourcePortId": "source_port_27",
+      "padId": "pcb_smtpad_27"
+    },
+    {
+      "ref": "U1",
+      "ball": "L2",
+      "expectedRelativeXYmm": [
+        -6.0,
+        -1.2000000000000002
+      ],
+      "actualXYmm": [
+        -0.5999879999999944,
+        -3.0498959999999995
+      ],
+      "errorMm": 0.00010469001862727473,
+      "sourcePortId": "source_port_28",
+      "padId": "pcb_smtpad_28"
+    },
+    {
+      "ref": "U1",
+      "ball": "M2",
+      "expectedRelativeXYmm": [
+        -6.0,
+        -2.0
+      ],
+      "actualXYmm": [
+        -0.5999879999999944,
+        -3.849996
+      ],
+      "errorMm": 1.264911064145855e-05,
+      "sourcePortId": "source_port_29",
+      "padId": "pcb_smtpad_29"
+    },
+    {
+      "ref": "U1",
+      "ball": "N2",
+      "expectedRelativeXYmm": [
+        -6.0,
+        -2.8000000000000003
+      ],
+      "actualXYmm": [
+        -0.5999879999999944,
+        -4.650096
+      ],
+      "errorMm": 9.674709297889443e-05,
+      "sourcePortId": "source_port_30",
+      "padId": "pcb_smtpad_30"
+    },
+    {
+      "ref": "U1",
+      "ball": "P2",
+      "expectedRelativeXYmm": [
+        -6.0,
+        -3.6
+      ],
+      "actualXYmm": [
+        -0.5999879999999944,
+        -5.449942
+      ],
+      "errorMm": 5.922837158011444e-05,
+      "sourcePortId": "source_port_31",
+      "padId": "pcb_smtpad_31"
+    },
+    {
+      "ref": "U1",
+      "ball": "R2",
+      "expectedRelativeXYmm": [
+        -6.0,
+        -4.4
+      ],
+      "actualXYmm": [
+        -0.5999879999999944,
+        -6.250042
+      ],
+      "errorMm": 4.368065933471266e-05,
+      "sourcePortId": "source_port_32",
+      "padId": "pcb_smtpad_32"
+    },
+    {
+      "ref": "U1",
+      "ball": "T2",
+      "expectedRelativeXYmm": [
+        -6.0,
+        -5.2
+      ],
+      "actualXYmm": [
+        -0.5999879999999944,
+        -7.049887999999999
+      ],
+      "errorMm": 0.0001126410227232668,
+      "sourcePortId": "source_port_33",
+      "padId": "pcb_smtpad_33"
+    },
+    {
+      "ref": "U1",
+      "ball": "U2",
+      "expectedRelativeXYmm": [
+        -6.0,
+        -6.0
+      ],
+      "actualXYmm": [
+        -0.5999879999999944,
+        -7.849988
+      ],
+      "errorMm": 1.697056274896514e-05,
+      "sourcePortId": "source_port_34",
+      "padId": "pcb_smtpad_34"
+    },
+    {
+      "ref": "U1",
+      "ball": "V2",
+      "expectedRelativeXYmm": [
+        -6.0,
+        -6.800000000000001
+      ],
+      "actualXYmm": [
+        -0.5999879999999944,
+        -8.650088
+      ],
+      "errorMm": 8.881441324467189e-05,
+      "sourcePortId": "source_port_35",
+      "padId": "pcb_smtpad_35"
+    },
+    {
+      "ref": "U1",
+      "ball": "A3",
+      "expectedRelativeXYmm": [
+        -5.2,
+        6.800000000000001
+      ],
+      "actualXYmm": [
+        0.20011200000000606,
+        4.950088
+      ],
+      "errorMm": 0.0001424359505191717,
+      "sourcePortId": "source_port_36",
+      "padId": "pcb_smtpad_36"
+    },
+    {
+      "ref": "U1",
+      "ball": "B3",
+      "expectedRelativeXYmm": [
+        -5.2,
+        6.0
+      ],
+      "actualXYmm": [
+        0.20011200000000606,
+        4.1499880000000005
+      ],
+      "errorMm": 0.0001126410227240553,
+      "sourcePortId": "source_port_37",
+      "padId": "pcb_smtpad_37"
+    },
+    {
+      "ref": "U1",
+      "ball": "C3",
+      "expectedRelativeXYmm": [
+        -5.2,
+        5.2
+      ],
+      "actualXYmm": [
+        0.20011200000000606,
+        3.349888
+      ],
+      "errorMm": 0.00015839191898720114,
+      "sourcePortId": "source_port_38",
+      "padId": "pcb_smtpad_38"
+    },
+    {
+      "ref": "U1",
+      "ball": "D3",
+      "expectedRelativeXYmm": [
+        -5.2,
+        4.4
+      ],
+      "actualXYmm": [
+        0.20011200000000606,
+        2.5500420000000004
+      ],
+      "errorMm": 0.00011961605243598793,
+      "sourcePortId": "source_port_39",
+      "padId": "pcb_smtpad_39"
+    },
+    {
+      "ref": "U1",
+      "ball": "E3",
+      "expectedRelativeXYmm": [
+        -5.2,
+        3.6
+      ],
+      "actualXYmm": [
+        0.20011200000000606,
+        1.7499420000000003
+      ],
+      "errorMm": 0.000126126920204551,
+      "sourcePortId": "source_port_40",
+      "padId": "pcb_smtpad_40"
+    },
+    {
+      "ref": "U1",
+      "ball": "F3",
+      "expectedRelativeXYmm": [
+        -5.2,
+        2.8000000000000003
+      ],
+      "actualXYmm": [
+        0.20011200000000606,
+        0.9500960000000003
+      ],
+      "errorMm": 0.00014751271131784526,
+      "sourcePortId": "source_port_41",
+      "padId": "pcb_smtpad_41"
+    },
+    {
+      "ref": "U1",
+      "ball": "G3",
+      "expectedRelativeXYmm": [
+        -5.2,
+        2.0
+      ],
+      "actualXYmm": [
+        0.20011200000000606,
+        0.14999600000000046
+      ],
+      "errorMm": 0.00011207140581039888,
+      "sourcePortId": "source_port_42",
+      "padId": "pcb_smtpad_42"
+    },
+    {
+      "ref": "U1",
+      "ball": "H3",
+      "expectedRelativeXYmm": [
+        -5.2,
+        1.2000000000000002
+      ],
+      "actualXYmm": [
+        0.20011200000000606,
+        -0.6501039999999996
+      ],
+      "errorMm": 0.00015283978539716936,
+      "sourcePortId": "source_port_43",
+      "padId": "pcb_smtpad_43"
+    },
+    {
+      "ref": "U1",
+      "ball": "J3",
+      "expectedRelativeXYmm": [
+        -5.2,
+        0.4
+      ],
+      "actualXYmm": [
+        0.20011200000000606,
+        -1.4499499999999996
+      ],
+      "errorMm": 0.00012265398485319332,
+      "sourcePortId": "source_port_44",
+      "padId": "pcb_smtpad_44"
+    },
+    {
+      "ref": "U1",
+      "ball": "K3",
+      "expectedRelativeXYmm": [
+        -5.2,
+        -0.4
+      ],
+      "actualXYmm": [
+        0.20011200000000606,
+        -2.25005
+      ],
+      "errorMm": 0.00012265398485292178,
+      "sourcePortId": "source_port_45",
+      "padId": "pcb_smtpad_45"
+    },
+    {
+      "ref": "U1",
+      "ball": "L3",
+      "expectedRelativeXYmm": [
+        -5.2,
+        -1.2000000000000002
+      ],
+      "actualXYmm": [
+        0.20011200000000606,
+        -3.0498959999999995
+      ],
+      "errorMm": 0.0001528397853979248,
+      "sourcePortId": "source_port_46",
+      "padId": "pcb_smtpad_46"
+    },
+    {
+      "ref": "U1",
+      "ball": "M3",
+      "expectedRelativeXYmm": [
+        -5.2,
+        -2.0
+      ],
+      "actualXYmm": [
+        0.20011200000000606,
+        -3.849996
+      ],
+      "errorMm": 0.00011207140581042266,
+      "sourcePortId": "source_port_47",
+      "padId": "pcb_smtpad_47"
+    },
+    {
+      "ref": "U1",
+      "ball": "N3",
+      "expectedRelativeXYmm": [
+        -5.2,
+        -2.8000000000000003
+      ],
+      "actualXYmm": [
+        0.20011200000000606,
+        -4.650096
+      ],
+      "errorMm": 0.00014751271131726725,
+      "sourcePortId": "source_port_48",
+      "padId": "pcb_smtpad_48"
+    },
+    {
+      "ref": "U1",
+      "ball": "P3",
+      "expectedRelativeXYmm": [
+        -5.2,
+        -3.6
+      ],
+      "actualXYmm": [
+        0.20011200000000606,
+        -5.449942
+      ],
+      "errorMm": 0.0001261269202047552,
+      "sourcePortId": "source_port_49",
+      "padId": "pcb_smtpad_49"
+    },
+    {
+      "ref": "U1",
+      "ball": "R3",
+      "expectedRelativeXYmm": [
+        -5.2,
+        -4.4
+      ],
+      "actualXYmm": [
+        0.20011200000000606,
+        -6.250042
+      ],
+      "errorMm": 0.00011961605243536421,
+      "sourcePortId": "source_port_50",
+      "padId": "pcb_smtpad_50"
+    },
+    {
+      "ref": "U1",
+      "ball": "T3",
+      "expectedRelativeXYmm": [
+        -5.2,
+        -5.2
+      ],
+      "actualXYmm": [
+        0.20011200000000606,
+        -7.049887999999999
+      ],
+      "errorMm": 0.00015839191898720114,
+      "sourcePortId": "source_port_51",
+      "padId": "pcb_smtpad_51"
+    },
+    {
+      "ref": "U1",
+      "ball": "U3",
+      "expectedRelativeXYmm": [
+        -5.2,
+        -6.0
+      ],
+      "actualXYmm": [
+        0.20011200000000606,
+        -7.849988
+      ],
+      "errorMm": 0.0001126410227240553,
+      "sourcePortId": "source_port_52",
+      "padId": "pcb_smtpad_52"
+    },
+    {
+      "ref": "U1",
+      "ball": "V3",
+      "expectedRelativeXYmm": [
+        -5.2,
+        -6.800000000000001
+      ],
+      "actualXYmm": [
+        0.20011200000000606,
+        -8.650088
+      ],
+      "errorMm": 0.0001424359505191717,
+      "sourcePortId": "source_port_53",
+      "padId": "pcb_smtpad_53"
+    },
+    {
+      "ref": "U1",
+      "ball": "A4",
+      "expectedRelativeXYmm": [
+        -4.4,
+        6.800000000000001
+      ],
+      "actualXYmm": [
+        0.9999580000000057,
+        4.950088
+      ],
+      "errorMm": 9.750897394533844e-05,
+      "sourcePortId": "source_port_54",
+      "padId": "pcb_smtpad_54"
+    },
+    {
+      "ref": "U1",
+      "ball": "B4",
+      "expectedRelativeXYmm": [
+        -4.4,
+        6.0
+      ],
+      "actualXYmm": [
+        0.9999580000000057,
+        4.1499880000000005
+      ],
+      "errorMm": 4.3680659334468663e-05,
+      "sourcePortId": "source_port_55",
+      "padId": "pcb_smtpad_55"
+    },
+    {
+      "ref": "U1",
+      "ball": "C4",
+      "expectedRelativeXYmm": [
+        -4.4,
+        5.2
+      ],
+      "actualXYmm": [
+        0.9999580000000057,
+        3.349888
+      ],
+      "errorMm": 0.00011961605243453257,
+      "sourcePortId": "source_port_56",
+      "padId": "pcb_smtpad_56"
+    },
+    {
+      "ref": "U1",
+      "ball": "D4",
+      "expectedRelativeXYmm": [
+        -4.4,
+        4.4
+      ],
+      "actualXYmm": [
+        0.9999580000000057,
+        2.5500420000000004
+      ],
+      "errorMm": 5.939696961917986e-05,
+      "sourcePortId": "source_port_57",
+      "padId": "pcb_smtpad_57"
+    },
+    {
+      "ref": "U1",
+      "ball": "E4",
+      "expectedRelativeXYmm": [
+        -4.4,
+        3.6
+      ],
+      "actualXYmm": [
+        0.9999580000000057,
+        1.7499420000000003
+      ],
+      "errorMm": 7.161005515888069e-05,
+      "sourcePortId": "source_port_58",
+      "padId": "pcb_smtpad_58"
+    },
+    {
+      "ref": "U1",
+      "ball": "F4",
+      "expectedRelativeXYmm": [
+        -4.4,
+        2.8000000000000003
+      ],
+      "actualXYmm": [
+        0.9999580000000057,
+        0.9500960000000003
+      ],
+      "errorMm": 0.00010478549517903092,
+      "sourcePortId": "source_port_59",
+      "padId": "pcb_smtpad_59"
+    },
+    {
+      "ref": "U1",
+      "ball": "G4",
+      "expectedRelativeXYmm": [
+        -4.4,
+        2.0
+      ],
+      "actualXYmm": [
+        0.9999580000000057,
+        0.14999600000000046
+      ],
+      "errorMm": 4.219004621817653e-05,
+      "sourcePortId": "source_port_60",
+      "padId": "pcb_smtpad_60"
+    },
+    {
+      "ref": "U1",
+      "ball": "H4",
+      "expectedRelativeXYmm": [
+        -4.4,
+        1.2000000000000002
+      ],
+      "actualXYmm": [
+        0.9999580000000057,
+        -0.6501039999999996
+      ],
+      "errorMm": 0.00011216059914170192,
+      "sourcePortId": "source_port_61",
+      "padId": "pcb_smtpad_61"
+    },
+    {
+      "ref": "U1",
+      "ball": "J4",
+      "expectedRelativeXYmm": [
+        -4.4,
+        0.4
+      ],
+      "actualXYmm": [
+        0.9999580000000057,
+        -1.4499499999999996
+      ],
+      "errorMm": 6.529931086879967e-05,
+      "sourcePortId": "source_port_62",
+      "padId": "pcb_smtpad_62"
+    },
+    {
+      "ref": "U1",
+      "ball": "K4",
+      "expectedRelativeXYmm": [
+        -4.4,
+        -0.4
+      ],
+      "actualXYmm": [
+        0.9999580000000057,
+        -2.25005
+      ],
+      "errorMm": 6.52993108682896e-05,
+      "sourcePortId": "source_port_63",
+      "padId": "pcb_smtpad_63"
+    },
+    {
+      "ref": "U1",
+      "ball": "L4",
+      "expectedRelativeXYmm": [
+        -4.4,
+        -1.2000000000000002
+      ],
+      "actualXYmm": [
+        0.9999580000000057,
+        -3.0498959999999995
+      ],
+      "errorMm": 0.00011216059914273136,
+      "sourcePortId": "source_port_64",
+      "padId": "pcb_smtpad_64"
+    },
+    {
+      "ref": "U1",
+      "ball": "M4",
+      "expectedRelativeXYmm": [
+        -4.4,
+        -2.0
+      ],
+      "actualXYmm": [
+        0.9999580000000057,
+        -3.849996
+      ],
+      "errorMm": 4.2190046218239686e-05,
+      "sourcePortId": "source_port_65",
+      "padId": "pcb_smtpad_65"
+    },
+    {
+      "ref": "U1",
+      "ball": "N4",
+      "expectedRelativeXYmm": [
+        -4.4,
+        -2.8000000000000003
+      ],
+      "actualXYmm": [
+        0.9999580000000057,
+        -4.650096
+      ],
+      "errorMm": 0.00010478549517821722,
+      "sourcePortId": "source_port_66",
+      "padId": "pcb_smtpad_66"
+    },
+    {
+      "ref": "U1",
+      "ball": "P4",
+      "expectedRelativeXYmm": [
+        -4.4,
+        -3.6
+      ],
+      "actualXYmm": [
+        0.9999580000000057,
+        -5.449942
+      ],
+      "errorMm": 7.161005515924038e-05,
+      "sourcePortId": "source_port_67",
+      "padId": "pcb_smtpad_67"
+    },
+    {
+      "ref": "U1",
+      "ball": "R4",
+      "expectedRelativeXYmm": [
+        -4.4,
+        -4.4
+      ],
+      "actualXYmm": [
+        0.9999580000000057,
+        -6.250042
+      ],
+      "errorMm": 5.9396969617923785e-05,
+      "sourcePortId": "source_port_68",
+      "padId": "pcb_smtpad_68"
+    },
+    {
+      "ref": "U1",
+      "ball": "T4",
+      "expectedRelativeXYmm": [
+        -4.4,
+        -5.2
+      ],
+      "actualXYmm": [
+        0.9999580000000057,
+        -7.049887999999999
+      ],
+      "errorMm": 0.00011961605243453257,
+      "sourcePortId": "source_port_69",
+      "padId": "pcb_smtpad_69"
+    },
+    {
+      "ref": "U1",
+      "ball": "U4",
+      "expectedRelativeXYmm": [
+        -4.4,
+        -6.0
+      ],
+      "actualXYmm": [
+        0.9999580000000057,
+        -7.849988
+      ],
+      "errorMm": 4.3680659334468663e-05,
+      "sourcePortId": "source_port_70",
+      "padId": "pcb_smtpad_70"
+    },
+    {
+      "ref": "U1",
+      "ball": "V4",
+      "expectedRelativeXYmm": [
+        -4.4,
+        -6.800000000000001
+      ],
+      "actualXYmm": [
+        0.9999580000000057,
+        -8.650088
+      ],
+      "errorMm": 9.750897394533844e-05,
+      "sourcePortId": "source_port_71",
+      "padId": "pcb_smtpad_71"
+    },
+    {
+      "ref": "U1",
+      "ball": "A5",
+      "expectedRelativeXYmm": [
+        -3.6,
+        6.800000000000001
+      ],
+      "actualXYmm": [
+        1.8000580000000057,
+        4.950088
+      ],
+      "errorMm": 0.00010539449701048251,
+      "sourcePortId": "source_port_72",
+      "padId": "pcb_smtpad_72"
+    },
+    {
+      "ref": "U1",
+      "ball": "B5",
+      "expectedRelativeXYmm": [
+        -3.6,
+        6.0
+      ],
+      "actualXYmm": [
+        1.8000580000000057,
+        4.1499880000000005
+      ],
+      "errorMm": 5.922837158080425e-05,
+      "sourcePortId": "source_port_73",
+      "padId": "pcb_smtpad_73"
+    },
+    {
+      "ref": "U1",
+      "ball": "C5",
+      "expectedRelativeXYmm": [
+        -3.6,
+        5.2
+      ],
+      "actualXYmm": [
+        1.8000580000000057,
+        3.349888
+      ],
+      "errorMm": 0.00012612692020437494,
+      "sourcePortId": "source_port_74",
+      "padId": "pcb_smtpad_74"
+    },
+    {
+      "ref": "U1",
+      "ball": "D5",
+      "expectedRelativeXYmm": [
+        -3.6,
+        4.4
+      ],
+      "actualXYmm": [
+        1.8000580000000057,
+        2.5500420000000004
+      ],
+      "errorMm": 7.16100551610016e-05,
+      "sourcePortId": "source_port_75",
+      "padId": "pcb_smtpad_75"
+    },
+    {
+      "ref": "U1",
+      "ball": "E5",
+      "expectedRelativeXYmm": [
+        -3.6,
+        3.6
+      ],
+      "actualXYmm": [
+        1.8000580000000057,
+        1.7499420000000003
+      ],
+      "errorMm": 8.202438661811407e-05,
+      "sourcePortId": "source_port_76",
+      "padId": "pcb_smtpad_76"
+    },
+    {
+      "ref": "U1",
+      "ball": "F5",
+      "expectedRelativeXYmm": [
+        -3.6,
+        2.8000000000000003
+      ],
+      "actualXYmm": [
+        1.8000580000000057,
+        0.9500960000000003
+      ],
+      "errorMm": 0.00011216059914307979,
+      "sourcePortId": "source_port_77",
+      "padId": "pcb_smtpad_77"
+    },
+    {
+      "ref": "U1",
+      "ball": "G5",
+      "expectedRelativeXYmm": [
+        -3.6,
+        2.0
+      ],
+      "actualXYmm": [
+        1.8000580000000057,
+        0.14999600000000046
+      ],
+      "errorMm": 5.813776741595593e-05,
+      "sourcePortId": "source_port_78",
+      "padId": "pcb_smtpad_78"
+    },
+    {
+      "ref": "U1",
+      "ball": "H5",
+      "expectedRelativeXYmm": [
+        -3.6,
+        1.2000000000000002
+      ],
+      "actualXYmm": [
+        1.8000580000000057,
+        -0.6501039999999996
+      ],
+      "errorMm": 0.00011907980517302445,
+      "sourcePortId": "source_port_79",
+      "padId": "pcb_smtpad_79"
+    },
+    {
+      "ref": "U1",
+      "ball": "J5",
+      "expectedRelativeXYmm": [
+        -3.6,
+        0.4
+      ],
+      "actualXYmm": [
+        1.8000580000000057,
+        -1.4499499999999996
+      ],
+      "errorMm": 7.657675887735164e-05,
+      "sourcePortId": "source_port_80",
+      "padId": "pcb_smtpad_80"
+    },
+    {
+      "ref": "U1",
+      "ball": "K5",
+      "expectedRelativeXYmm": [
+        -3.6,
+        -0.4
+      ],
+      "actualXYmm": [
+        1.8000580000000057,
+        -2.25005
+      ],
+      "errorMm": 7.65767588769167e-05,
+      "sourcePortId": "source_port_81",
+      "padId": "pcb_smtpad_81"
+    },
+    {
+      "ref": "U1",
+      "ball": "L5",
+      "expectedRelativeXYmm": [
+        -3.6,
+        -1.2000000000000002
+      ],
+      "actualXYmm": [
+        1.8000580000000057,
+        -3.0498959999999995
+      ],
+      "errorMm": 0.00011907980517399408,
+      "sourcePortId": "source_port_82",
+      "padId": "pcb_smtpad_82"
+    },
+    {
+      "ref": "U1",
+      "ball": "M5",
+      "expectedRelativeXYmm": [
+        -3.6,
+        -2.0
+      ],
+      "actualXYmm": [
+        1.8000580000000057,
+        -3.849996
+      ],
+      "errorMm": 5.813776741600177e-05,
+      "sourcePortId": "source_port_83",
+      "padId": "pcb_smtpad_83"
+    },
+    {
+      "ref": "U1",
+      "ball": "N5",
+      "expectedRelativeXYmm": [
+        -3.6,
+        -2.8000000000000003
+      ],
+      "actualXYmm": [
+        1.8000580000000057,
+        -4.650096
+      ],
+      "errorMm": 0.00011216059914231958,
+      "sourcePortId": "source_port_84",
+      "padId": "pcb_smtpad_84"
+    },
+    {
+      "ref": "U1",
+      "ball": "P5",
+      "expectedRelativeXYmm": [
+        -3.6,
+        -3.6
+      ],
+      "actualXYmm": [
+        1.8000580000000057,
+        -5.449942
+      ],
+      "errorMm": 8.202438661842808e-05,
+      "sourcePortId": "source_port_85",
+      "padId": "pcb_smtpad_85"
+    },
+    {
+      "ref": "U1",
+      "ball": "R5",
+      "expectedRelativeXYmm": [
+        -3.6,
+        -4.4
+      ],
+      "actualXYmm": [
+        1.8000580000000057,
+        -6.250042
+      ],
+      "errorMm": 7.161005515995974e-05,
+      "sourcePortId": "source_port_86",
+      "padId": "pcb_smtpad_86"
+    },
+    {
+      "ref": "U1",
+      "ball": "T5",
+      "expectedRelativeXYmm": [
+        -3.6,
+        -5.2
+      ],
+      "actualXYmm": [
+        1.8000580000000057,
+        -7.049887999999999
+      ],
+      "errorMm": 0.00012612692020437494,
+      "sourcePortId": "source_port_87",
+      "padId": "pcb_smtpad_87"
+    },
+    {
+      "ref": "U1",
+      "ball": "U5",
+      "expectedRelativeXYmm": [
+        -3.6,
+        -6.0
+      ],
+      "actualXYmm": [
+        1.8000580000000057,
+        -7.849988
+      ],
+      "errorMm": 5.922837158080425e-05,
+      "sourcePortId": "source_port_88",
+      "padId": "pcb_smtpad_88"
+    },
+    {
+      "ref": "U1",
+      "ball": "V5",
+      "expectedRelativeXYmm": [
+        -3.6,
+        -6.800000000000001
+      ],
+      "actualXYmm": [
+        1.8000580000000057,
+        -8.650088
+      ],
+      "errorMm": 0.00010539449701048251,
+      "sourcePortId": "source_port_89",
+      "padId": "pcb_smtpad_89"
+    },
+    {
+      "ref": "U1",
+      "ball": "A6",
+      "expectedRelativeXYmm": [
+        -2.8000000000000003,
+        6.800000000000001
+      ],
+      "actualXYmm": [
+        2.5999040000000058,
+        4.950088
+      ],
+      "errorMm": 0.00013023056476779577,
+      "sourcePortId": "source_port_90",
+      "padId": "pcb_smtpad_90"
+    },
+    {
+      "ref": "U1",
+      "ball": "B6",
+      "expectedRelativeXYmm": [
+        -2.8000000000000003,
+        6.0
+      ],
+      "actualXYmm": [
+        2.5999040000000058,
+        4.1499880000000005
+      ],
+      "errorMm": 9.67470929783436e-05,
+      "sourcePortId": "source_port_91",
+      "padId": "pcb_smtpad_91"
+    },
+    {
+      "ref": "U1",
+      "ball": "C6",
+      "expectedRelativeXYmm": [
+        -2.8000000000000003,
+        5.2
+      ],
+      "actualXYmm": [
+        2.5999040000000058,
+        3.349888
+      ],
+      "errorMm": 0.00014751271131630388,
+      "sourcePortId": "source_port_92",
+      "padId": "pcb_smtpad_92"
+    },
+    {
+      "ref": "U1",
+      "ball": "D6",
+      "expectedRelativeXYmm": [
+        -2.8000000000000003,
+        4.4
+      ],
+      "actualXYmm": [
+        2.5999040000000058,
+        2.5500420000000004
+      ],
+      "errorMm": 0.00010478549517852237,
+      "sourcePortId": "source_port_93",
+      "padId": "pcb_smtpad_93"
+    },
+    {
+      "ref": "U1",
+      "ball": "E6",
+      "expectedRelativeXYmm": [
+        -2.8000000000000003,
+        3.6
+      ],
+      "actualXYmm": [
+        2.5999040000000058,
+        1.7499420000000003
+      ],
+      "errorMm": 0.00011216059914125054,
+      "sourcePortId": "source_port_94",
+      "padId": "pcb_smtpad_94"
+    },
+    {
+      "ref": "U1",
+      "ball": "F6",
+      "expectedRelativeXYmm": [
+        -2.8000000000000003,
+        2.8000000000000003
+      ],
+      "actualXYmm": [
+        2.5999040000000058,
+        0.9500960000000003
+      ],
+      "errorMm": 0.00013576450198701085,
+      "sourcePortId": "source_port_95",
+      "padId": "pcb_smtpad_95"
+    },
+    {
+      "ref": "U1",
+      "ball": "G6",
+      "expectedRelativeXYmm": [
+        -2.8000000000000003,
+        2.0
+      ],
+      "actualXYmm": [
+        2.5999040000000058,
+        0.14999600000000046
+      ],
+      "errorMm": 9.608329719445638e-05,
+      "sourcePortId": "source_port_96",
+      "padId": "pcb_smtpad_96"
+    },
+    {
+      "ref": "U1",
+      "ball": "H6",
+      "expectedRelativeXYmm": [
+        -2.8000000000000003,
+        1.2000000000000002
+      ],
+      "actualXYmm": [
+        2.5999040000000058,
+        -0.6501039999999996
+      ],
+      "errorMm": 0.00014153444810254464,
+      "sourcePortId": "source_port_97",
+      "padId": "pcb_smtpad_97"
+    },
+    {
+      "ref": "U1",
+      "ball": "J6",
+      "expectedRelativeXYmm": [
+        -2.8000000000000003,
+        0.4
+      ],
+      "actualXYmm": [
+        2.5999040000000058,
+        -1.4499499999999996
+      ],
+      "errorMm": 0.00010824047302098461,
+      "sourcePortId": "source_port_98",
+      "padId": "pcb_smtpad_98"
+    },
+    {
+      "ref": "U1",
+      "ball": "K6",
+      "expectedRelativeXYmm": [
+        -2.8000000000000003,
+        -0.4
+      ],
+      "actualXYmm": [
+        2.5999040000000058,
+        -2.25005
+      ],
+      "errorMm": 0.0001082404730206769,
+      "sourcePortId": "source_port_99",
+      "padId": "pcb_smtpad_99"
+    },
+    {
+      "ref": "U1",
+      "ball": "L6",
+      "expectedRelativeXYmm": [
+        -2.8000000000000003,
+        -1.2000000000000002
+      ],
+      "actualXYmm": [
+        2.5999040000000058,
+        -3.0498959999999995
+      ],
+      "errorMm": 0.00014153444810336042,
+      "sourcePortId": "source_port_100",
+      "padId": "pcb_smtpad_100"
+    },
+    {
+      "ref": "U1",
+      "ball": "M6",
+      "expectedRelativeXYmm": [
+        -2.8000000000000003,
+        -2.0
+      ],
+      "actualXYmm": [
+        2.5999040000000058,
+        -3.849996
+      ],
+      "errorMm": 9.608329719448412e-05,
+      "sourcePortId": "source_port_101",
+      "padId": "pcb_smtpad_101"
+    },
+    {
+      "ref": "U1",
+      "ball": "N6",
+      "expectedRelativeXYmm": [
+        -2.8000000000000003,
+        -2.8000000000000003
+      ],
+      "actualXYmm": [
+        2.5999040000000058,
+        -4.650096
+      ],
+      "errorMm": 0.0001357645019863828,
+      "sourcePortId": "source_port_102",
+      "padId": "pcb_smtpad_102"
+    },
+    {
+      "ref": "U1",
+      "ball": "P6",
+      "expectedRelativeXYmm": [
+        -2.8000000000000003,
+        -3.6
+      ],
+      "actualXYmm": [
+        2.5999040000000058,
+        -5.449942
+      ],
+      "errorMm": 0.00011216059914148019,
+      "sourcePortId": "source_port_103",
+      "padId": "pcb_smtpad_103"
+    },
+    {
+      "ref": "U1",
+      "ball": "R6",
+      "expectedRelativeXYmm": [
+        -2.8000000000000003,
+        -4.4
+      ],
+      "actualXYmm": [
+        2.5999040000000058,
+        -6.250042
+      ],
+      "errorMm": 0.00010478549517781037,
+      "sourcePortId": "source_port_104",
+      "padId": "pcb_smtpad_104"
+    },
+    {
+      "ref": "U1",
+      "ball": "T6",
+      "expectedRelativeXYmm": [
+        -2.8000000000000003,
+        -5.2
+      ],
+      "actualXYmm": [
+        2.5999040000000058,
+        -7.049887999999999
+      ],
+      "errorMm": 0.00014751271131630388,
+      "sourcePortId": "source_port_105",
+      "padId": "pcb_smtpad_105"
+    },
+    {
+      "ref": "U1",
+      "ball": "U6",
+      "expectedRelativeXYmm": [
+        -2.8000000000000003,
+        -6.0
+      ],
+      "actualXYmm": [
+        2.5999040000000058,
+        -7.849988
+      ],
+      "errorMm": 9.67470929783436e-05,
+      "sourcePortId": "source_port_106",
+      "padId": "pcb_smtpad_106"
+    },
+    {
+      "ref": "U1",
+      "ball": "V6",
+      "expectedRelativeXYmm": [
+        -2.8000000000000003,
+        -6.800000000000001
+      ],
+      "actualXYmm": [
+        2.5999040000000058,
+        -8.650088
+      ],
+      "errorMm": 0.00013023056476779577,
+      "sourcePortId": "source_port_107",
+      "padId": "pcb_smtpad_107"
+    },
+    {
+      "ref": "U1",
+      "ball": "A7",
+      "expectedRelativeXYmm": [
+        -2.0,
+        6.800000000000001
+      ],
+      "actualXYmm": [
+        3.4000040000000054,
+        4.950088
+      ],
+      "errorMm": 8.809086218207245e-05,
+      "sourcePortId": "source_port_108",
+      "padId": "pcb_smtpad_108"
+    },
+    {
+      "ref": "U1",
+      "ball": "B7",
+      "expectedRelativeXYmm": [
+        -2.0,
+        6.0
+      ],
+      "actualXYmm": [
+        3.4000040000000054,
+        4.1499880000000005
+      ],
+      "errorMm": 1.2649110640756384e-05,
+      "sourcePortId": "source_port_109",
+      "padId": "pcb_smtpad_109"
+    },
+    {
+      "ref": "U1",
+      "ball": "C7",
+      "expectedRelativeXYmm": [
+        -2.0,
+        5.2
+      ],
+      "actualXYmm": [
+        3.4000040000000054,
+        3.349888
+      ],
+      "errorMm": 0.0001120714058095509,
+      "sourcePortId": "source_port_110",
+      "padId": "pcb_smtpad_110"
+    },
+    {
+      "ref": "U1",
+      "ball": "D7",
+      "expectedRelativeXYmm": [
+        -2.0,
+        4.4
+      ],
+      "actualXYmm": [
+        3.4000040000000054,
+        2.5500420000000004
+      ],
+      "errorMm": 4.219004622005015e-05,
+      "sourcePortId": "source_port_111",
+      "padId": "pcb_smtpad_111"
+    },
+    {
+      "ref": "U1",
+      "ball": "E7",
+      "expectedRelativeXYmm": [
+        -2.0,
+        3.6
+      ],
+      "actualXYmm": [
+        3.4000040000000054,
+        1.7499420000000003
+      ],
+      "errorMm": 5.813776741470321e-05,
+      "sourcePortId": "source_port_112",
+      "padId": "pcb_smtpad_112"
+    },
+    {
+      "ref": "U1",
+      "ball": "F7",
+      "expectedRelativeXYmm": [
+        -2.0,
+        2.8000000000000003
+      ],
+      "actualXYmm": [
+        3.4000040000000054,
+        0.9500960000000003
+      ],
+      "errorMm": 9.60832971958337e-05,
+      "sourcePortId": "source_port_113",
+      "padId": "pcb_smtpad_113"
+    },
+    {
+      "ref": "U1",
+      "ball": "G7",
+      "expectedRelativeXYmm": [
+        -2.0,
+        2.0
+      ],
+      "actualXYmm": [
+        3.4000040000000054,
+        0.14999600000000046
+      ],
+      "errorMm": 5.656854249498038e-06,
+      "sourcePortId": "source_port_114",
+      "padId": "pcb_smtpad_114"
+    },
+    {
+      "ref": "U1",
+      "ball": "H7",
+      "expectedRelativeXYmm": [
+        -2.0,
+        1.2000000000000002
+      ],
+      "actualXYmm": [
+        3.4000040000000054,
+        -0.6501039999999996
+      ],
+      "errorMm": 0.00010407689464974316,
+      "sourcePortId": "source_port_115",
+      "padId": "pcb_smtpad_115"
+    },
+    {
+      "ref": "U1",
+      "ball": "J7",
+      "expectedRelativeXYmm": [
+        -2.0,
+        0.4
+      ],
+      "actualXYmm": [
+        3.4000040000000054,
+        -1.4499499999999996
+      ],
+      "errorMm": 5.0159744816419585e-05,
+      "sourcePortId": "source_port_116",
+      "padId": "pcb_smtpad_116"
+    },
+    {
+      "ref": "U1",
+      "ball": "K7",
+      "expectedRelativeXYmm": [
+        -2.0,
+        -0.4
+      ],
+      "actualXYmm": [
+        3.4000040000000054,
+        -2.25005
+      ],
+      "errorMm": 5.015974481575557e-05,
+      "sourcePortId": "source_port_117",
+      "padId": "pcb_smtpad_117"
+    },
+    {
+      "ref": "U1",
+      "ball": "L7",
+      "expectedRelativeXYmm": [
+        -2.0,
+        -1.2000000000000002
+      ],
+      "actualXYmm": [
+        3.4000040000000054,
+        -3.0498959999999995
+      ],
+      "errorMm": 0.00010407689465085256,
+      "sourcePortId": "source_port_118",
+      "padId": "pcb_smtpad_118"
+    },
+    {
+      "ref": "U1",
+      "ball": "M7",
+      "expectedRelativeXYmm": [
+        -2.0,
+        -2.0
+      ],
+      "actualXYmm": [
+        3.4000040000000054,
+        -3.849996
+      ],
+      "errorMm": 5.656854249969065e-06,
+      "sourcePortId": "source_port_119",
+      "padId": "pcb_smtpad_119"
+    },
+    {
+      "ref": "U1",
+      "ball": "N7",
+      "expectedRelativeXYmm": [
+        -2.0,
+        -2.8000000000000003
+      ],
+      "actualXYmm": [
+        3.4000040000000054,
+        -4.650096
+      ],
+      "errorMm": 9.60832971949463e-05,
+      "sourcePortId": "source_port_120",
+      "padId": "pcb_smtpad_120"
+    },
+    {
+      "ref": "U1",
+      "ball": "P7",
+      "expectedRelativeXYmm": [
+        -2.0,
+        -3.6
+      ],
+      "actualXYmm": [
+        3.4000040000000054,
+        -5.449942
+      ],
+      "errorMm": 5.813776741514625e-05,
+      "sourcePortId": "source_port_121",
+      "padId": "pcb_smtpad_121"
+    },
+    {
+      "ref": "U1",
+      "ball": "R7",
+      "expectedRelativeXYmm": [
+        -2.0,
+        -4.4
+      ],
+      "actualXYmm": [
+        3.4000040000000054,
+        -6.250042
+      ],
+      "errorMm": 4.219004621828179e-05,
+      "sourcePortId": "source_port_122",
+      "padId": "pcb_smtpad_122"
+    },
+    {
+      "ref": "U1",
+      "ball": "T7",
+      "expectedRelativeXYmm": [
+        -2.0,
+        -5.2
+      ],
+      "actualXYmm": [
+        3.4000040000000054,
+        -7.049887999999999
+      ],
+      "errorMm": 0.0001120714058095509,
+      "sourcePortId": "source_port_123",
+      "padId": "pcb_smtpad_123"
+    },
+    {
+      "ref": "U1",
+      "ball": "U7",
+      "expectedRelativeXYmm": [
+        -2.0,
+        -6.0
+      ],
+      "actualXYmm": [
+        3.4000040000000054,
+        -7.849988
+      ],
+      "errorMm": 1.2649110640756384e-05,
+      "sourcePortId": "source_port_124",
+      "padId": "pcb_smtpad_124"
+    },
+    {
+      "ref": "U1",
+      "ball": "V7",
+      "expectedRelativeXYmm": [
+        -2.0,
+        -6.800000000000001
+      ],
+      "actualXYmm": [
+        3.4000040000000054,
+        -8.650088
+      ],
+      "errorMm": 8.809086218207245e-05,
+      "sourcePortId": "source_port_125",
+      "padId": "pcb_smtpad_125"
+    },
+    {
+      "ref": "U1",
+      "ball": "A8",
+      "expectedRelativeXYmm": [
+        -1.2000000000000002,
+        6.800000000000001
+      ],
+      "actualXYmm": [
+        4.200104000000006,
+        4.950088
+      ],
+      "errorMm": 0.00013623509092825157,
+      "sourcePortId": "source_port_126",
+      "padId": "pcb_smtpad_126"
+    },
+    {
+      "ref": "U1",
+      "ball": "B8",
+      "expectedRelativeXYmm": [
+        -1.2000000000000002,
+        6.0
+      ],
+      "actualXYmm": [
+        4.200104000000006,
+        4.1499880000000005
+      ],
+      "errorMm": 0.00010469001862761409,
+      "sourcePortId": "source_port_127",
+      "padId": "pcb_smtpad_127"
+    },
+    {
+      "ref": "U1",
+      "ball": "C8",
+      "expectedRelativeXYmm": [
+        -1.2000000000000002,
+        5.2
+      ],
+      "actualXYmm": [
+        4.200104000000006,
+        3.349888
+      ],
+      "errorMm": 0.00015283978539757612,
+      "sourcePortId": "source_port_128",
+      "padId": "pcb_smtpad_128"
+    },
+    {
+      "ref": "U1",
+      "ball": "D8",
+      "expectedRelativeXYmm": [
+        -1.2000000000000002,
+        4.4
+      ],
+      "actualXYmm": [
+        4.200104000000006,
+        2.5500420000000004
+      ],
+      "errorMm": 0.00011216059914380832,
+      "sourcePortId": "source_port_129",
+      "padId": "pcb_smtpad_129"
+    },
+    {
+      "ref": "U1",
+      "ball": "E8",
+      "expectedRelativeXYmm": [
+        -1.2000000000000002,
+        3.6
+      ],
+      "actualXYmm": [
+        4.200104000000006,
+        1.7499420000000003
+      ],
+      "errorMm": 0.00011907980517373303,
+      "sourcePortId": "source_port_130",
+      "padId": "pcb_smtpad_130"
+    },
+    {
+      "ref": "U1",
+      "ball": "F8",
+      "expectedRelativeXYmm": [
+        -1.2000000000000002,
+        2.8000000000000003
+      ],
+      "actualXYmm": [
+        4.200104000000006,
+        0.9500960000000003
+      ],
+      "errorMm": 0.0001415344481045904,
+      "sourcePortId": "source_port_131",
+      "padId": "pcb_smtpad_131"
+    },
+    {
+      "ref": "U1",
+      "ball": "G8",
+      "expectedRelativeXYmm": [
+        -1.2000000000000002,
+        2.0
+      ],
+      "actualXYmm": [
+        4.200104000000006,
+        0.14999600000000046
+      ],
+      "errorMm": 0.00010407689465125366,
+      "sourcePortId": "source_port_132",
+      "padId": "pcb_smtpad_132"
+    },
+    {
+      "ref": "U1",
+      "ball": "H8",
+      "expectedRelativeXYmm": [
+        -1.2000000000000002,
+        1.2000000000000002
+      ],
+      "actualXYmm": [
+        4.200104000000006,
+        -0.6501039999999996
+      ],
+      "errorMm": 0.00014707821048742,
+      "sourcePortId": "source_port_133",
+      "padId": "pcb_smtpad_133"
+    },
+    {
+      "ref": "U1",
+      "ball": "J8",
+      "expectedRelativeXYmm": [
+        -1.2000000000000002,
+        0.4
+      ],
+      "actualXYmm": [
+        4.200104000000006,
+        -1.4499499999999996
+      ],
+      "errorMm": 0.00011539497389529762,
+      "sourcePortId": "source_port_134",
+      "padId": "pcb_smtpad_134"
+    },
+    {
+      "ref": "U1",
+      "ball": "K8",
+      "expectedRelativeXYmm": [
+        -1.2000000000000002,
+        -0.4
+      ],
+      "actualXYmm": [
+        4.200104000000006,
+        -2.25005
+      ],
+      "errorMm": 0.00011539497389500899,
+      "sourcePortId": "source_port_135",
+      "padId": "pcb_smtpad_135"
+    },
+    {
+      "ref": "U1",
+      "ball": "L8",
+      "expectedRelativeXYmm": [
+        -1.2000000000000002,
+        -1.2000000000000002
+      ],
+      "actualXYmm": [
+        4.200104000000006,
+        -3.0498959999999995
+      ],
+      "errorMm": 0.00014707821048820505,
+      "sourcePortId": "source_port_136",
+      "padId": "pcb_smtpad_136"
+    },
+    {
+      "ref": "U1",
+      "ball": "M8",
+      "expectedRelativeXYmm": [
+        -1.2000000000000002,
+        -2.0
+      ],
+      "actualXYmm": [
+        4.200104000000006,
+        -3.849996
+      ],
+      "errorMm": 0.00010407689465127926,
+      "sourcePortId": "source_port_137",
+      "padId": "pcb_smtpad_137"
+    },
+    {
+      "ref": "U1",
+      "ball": "N8",
+      "expectedRelativeXYmm": [
+        -1.2000000000000002,
+        -2.8000000000000003
+      ],
+      "actualXYmm": [
+        4.200104000000006,
+        -4.650096
+      ],
+      "errorMm": 0.00014153444810398796,
+      "sourcePortId": "source_port_138",
+      "padId": "pcb_smtpad_138"
+    },
+    {
+      "ref": "U1",
+      "ball": "P8",
+      "expectedRelativeXYmm": [
+        -1.2000000000000002,
+        -3.6
+      ],
+      "actualXYmm": [
+        4.200104000000006,
+        -5.449942
+      ],
+      "errorMm": 0.00011907980517394933,
+      "sourcePortId": "source_port_139",
+      "padId": "pcb_smtpad_139"
+    },
+    {
+      "ref": "U1",
+      "ball": "R8",
+      "expectedRelativeXYmm": [
+        -1.2000000000000002,
+        -4.4
+      ],
+      "actualXYmm": [
+        4.200104000000006,
+        -6.250042
+      ],
+      "errorMm": 0.00011216059914314314,
+      "sourcePortId": "source_port_140",
+      "padId": "pcb_smtpad_140"
+    },
+    {
+      "ref": "U1",
+      "ball": "T8",
+      "expectedRelativeXYmm": [
+        -1.2000000000000002,
+        -5.2
+      ],
+      "actualXYmm": [
+        4.200104000000006,
+        -7.049887999999999
+      ],
+      "errorMm": 0.00015283978539757612,
+      "sourcePortId": "source_port_141",
+      "padId": "pcb_smtpad_141"
+    },
+    {
+      "ref": "U1",
+      "ball": "U8",
+      "expectedRelativeXYmm": [
+        -1.2000000000000002,
+        -6.0
+      ],
+      "actualXYmm": [
+        4.200104000000006,
+        -7.849988
+      ],
+      "errorMm": 0.00010469001862761409,
+      "sourcePortId": "source_port_142",
+      "padId": "pcb_smtpad_142"
+    },
+    {
+      "ref": "U1",
+      "ball": "V8",
+      "expectedRelativeXYmm": [
+        -1.2000000000000002,
+        -6.800000000000001
+      ],
+      "actualXYmm": [
+        4.200104000000006,
+        -8.650088
+      ],
+      "errorMm": 0.00013623509092825157,
+      "sourcePortId": "source_port_143",
+      "padId": "pcb_smtpad_143"
+    },
+    {
+      "ref": "U1",
+      "ball": "A9",
+      "expectedRelativeXYmm": [
+        -0.4,
+        6.800000000000001
+      ],
+      "actualXYmm": [
+        4.9999500000000054,
+        4.950088
+      ],
+      "errorMm": 0.00010121264743059162,
+      "sourcePortId": "source_port_144",
+      "padId": "pcb_smtpad_144"
+    },
+    {
+      "ref": "U1",
+      "ball": "B9",
+      "expectedRelativeXYmm": [
+        -0.4,
+        6.0
+      ],
+      "actualXYmm": [
+        4.9999500000000054,
+        4.1499880000000005
+      ],
+      "errorMm": 5.141984052805356e-05,
+      "sourcePortId": "source_port_145",
+      "padId": "pcb_smtpad_145"
+    },
+    {
+      "ref": "U1",
+      "ball": "C9",
+      "expectedRelativeXYmm": [
+        -0.4,
+        5.2
+      ],
+      "actualXYmm": [
+        4.9999500000000054,
+        3.349888
+      ],
+      "errorMm": 0.0001226539848519297,
+      "sourcePortId": "source_port_146",
+      "padId": "pcb_smtpad_146"
+    },
+    {
+      "ref": "U1",
+      "ball": "D9",
+      "expectedRelativeXYmm": [
+        -0.4,
+        4.4
+      ],
+      "actualXYmm": [
+        4.9999500000000054,
+        2.5500420000000004
+      ],
+      "errorMm": 6.52993108690921e-05,
+      "sourcePortId": "source_port_147",
+      "padId": "pcb_smtpad_147"
+    },
+    {
+      "ref": "U1",
+      "ball": "E9",
+      "expectedRelativeXYmm": [
+        -0.4,
+        3.6
+      ],
+      "actualXYmm": [
+        4.9999500000000054,
+        1.7499420000000003
+      ],
+      "errorMm": 7.657675887561767e-05,
+      "sourcePortId": "source_port_148",
+      "padId": "pcb_smtpad_148"
+    },
+    {
+      "ref": "U1",
+      "ball": "F9",
+      "expectedRelativeXYmm": [
+        -0.4,
+        2.8000000000000003
+      ],
+      "actualXYmm": [
+        4.9999500000000054,
+        0.9500960000000003
+      ],
+      "errorMm": 0.00010824047302165336,
+      "sourcePortId": "source_port_149",
+      "padId": "pcb_smtpad_149"
+    },
+    {
+      "ref": "U1",
+      "ball": "G9",
+      "expectedRelativeXYmm": [
+        -0.4,
+        2.0
+      ],
+      "actualXYmm": [
+        4.9999500000000054,
+        0.14999600000000046
+      ],
+      "errorMm": 5.015974481522436e-05,
+      "sourcePortId": "source_port_150",
+      "padId": "pcb_smtpad_150"
+    },
+    {
+      "ref": "U1",
+      "ball": "H9",
+      "expectedRelativeXYmm": [
+        -0.4,
+        1.2000000000000002
+      ],
+      "actualXYmm": [
+        4.9999500000000054,
+        -0.6501039999999996
+      ],
+      "errorMm": 0.00011539497389341574,
+      "sourcePortId": "source_port_151",
+      "padId": "pcb_smtpad_151"
+    },
+    {
+      "ref": "U1",
+      "ball": "J9",
+      "expectedRelativeXYmm": [
+        -0.4,
+        0.4
+      ],
+      "actualXYmm": [
+        4.9999500000000054,
+        -1.4499499999999996
+      ],
+      "errorMm": 7.071067811848996e-05,
+      "sourcePortId": "source_port_152",
+      "padId": "pcb_smtpad_152"
+    },
+    {
+      "ref": "U1",
+      "ball": "K9",
+      "expectedRelativeXYmm": [
+        -0.4,
+        -0.4
+      ],
+      "actualXYmm": [
+        4.9999500000000054,
+        -2.25005
+      ],
+      "errorMm": 7.071067811801892e-05,
+      "sourcePortId": "source_port_153",
+      "padId": "pcb_smtpad_153"
+    },
+    {
+      "ref": "U1",
+      "ball": "L9",
+      "expectedRelativeXYmm": [
+        -0.4,
+        -1.2000000000000002
+      ],
+      "actualXYmm": [
+        4.9999500000000054,
+        -3.0498959999999995
+      ],
+      "errorMm": 0.00011539497389441632,
+      "sourcePortId": "source_port_154",
+      "padId": "pcb_smtpad_154"
+    },
+    {
+      "ref": "U1",
+      "ball": "M9",
+      "expectedRelativeXYmm": [
+        -0.4,
+        -2.0
+      ],
+      "actualXYmm": [
+        4.9999500000000054,
+        -3.849996
+      ],
+      "errorMm": 5.015974481527748e-05,
+      "sourcePortId": "source_port_155",
+      "padId": "pcb_smtpad_155"
+    },
+    {
+      "ref": "U1",
+      "ball": "N9",
+      "expectedRelativeXYmm": [
+        -0.4,
+        -2.8000000000000003
+      ],
+      "actualXYmm": [
+        4.9999500000000054,
+        -4.650096
+      ],
+      "errorMm": 0.00010824047302086562,
+      "sourcePortId": "source_port_156",
+      "padId": "pcb_smtpad_156"
+    },
+    {
+      "ref": "U1",
+      "ball": "P9",
+      "expectedRelativeXYmm": [
+        -0.4,
+        -3.6
+      ],
+      "actualXYmm": [
+        4.9999500000000054,
+        -5.449942
+      ],
+      "errorMm": 7.657675887595403e-05,
+      "sourcePortId": "source_port_157",
+      "padId": "pcb_smtpad_157"
+    },
+    {
+      "ref": "U1",
+      "ball": "R9",
+      "expectedRelativeXYmm": [
+        -0.4,
+        -4.4
+      ],
+      "actualXYmm": [
+        4.9999500000000054,
+        -6.250042
+      ],
+      "errorMm": 6.529931086794957e-05,
+      "sourcePortId": "source_port_158",
+      "padId": "pcb_smtpad_158"
+    },
+    {
+      "ref": "U1",
+      "ball": "T9",
+      "expectedRelativeXYmm": [
+        -0.4,
+        -5.2
+      ],
+      "actualXYmm": [
+        4.9999500000000054,
+        -7.049887999999999
+      ],
+      "errorMm": 0.0001226539848519297,
+      "sourcePortId": "source_port_159",
+      "padId": "pcb_smtpad_159"
+    },
+    {
+      "ref": "U1",
+      "ball": "U9",
+      "expectedRelativeXYmm": [
+        -0.4,
+        -6.0
+      ],
+      "actualXYmm": [
+        4.9999500000000054,
+        -7.849988
+      ],
+      "errorMm": 5.141984052805356e-05,
+      "sourcePortId": "source_port_160",
+      "padId": "pcb_smtpad_160"
+    },
+    {
+      "ref": "U1",
+      "ball": "V9",
+      "expectedRelativeXYmm": [
+        -0.4,
+        -6.800000000000001
+      ],
+      "actualXYmm": [
+        4.9999500000000054,
+        -8.650088
+      ],
+      "errorMm": 0.00010121264743059162,
+      "sourcePortId": "source_port_161",
+      "padId": "pcb_smtpad_161"
+    },
+    {
+      "ref": "U1",
+      "ball": "A10",
+      "expectedRelativeXYmm": [
+        0.4,
+        6.800000000000001
+      ],
+      "actualXYmm": [
+        5.800050000000006,
+        4.950088
+      ],
+      "errorMm": 0.00010121264743146916,
+      "sourcePortId": "source_port_162",
+      "padId": "pcb_smtpad_162"
+    },
+    {
+      "ref": "U1",
+      "ball": "B10",
+      "expectedRelativeXYmm": [
+        0.4,
+        6.0
+      ],
+      "actualXYmm": [
+        5.800050000000006,
+        4.1499880000000005
+      ],
+      "errorMm": 5.1419840529780865e-05,
+      "sourcePortId": "source_port_163",
+      "padId": "pcb_smtpad_163"
+    },
+    {
+      "ref": "U1",
+      "ball": "C10",
+      "expectedRelativeXYmm": [
+        0.4,
+        5.2
+      ],
+      "actualXYmm": [
+        5.800050000000006,
+        3.349888
+      ],
+      "errorMm": 0.00012265398485265385,
+      "sourcePortId": "source_port_164",
+      "padId": "pcb_smtpad_164"
+    },
+    {
+      "ref": "U1",
+      "ball": "D10",
+      "expectedRelativeXYmm": [
+        0.4,
+        4.4
+      ],
+      "actualXYmm": [
+        5.800050000000006,
+        2.5500420000000004
+      ],
+      "errorMm": 6.529931087045228e-05,
+      "sourcePortId": "source_port_165",
+      "padId": "pcb_smtpad_165"
+    },
+    {
+      "ref": "U1",
+      "ball": "E10",
+      "expectedRelativeXYmm": [
+        0.4,
+        3.6
+      ],
+      "actualXYmm": [
+        5.800050000000006,
+        1.7499420000000003
+      ],
+      "errorMm": 7.657675887677752e-05,
+      "sourcePortId": "source_port_166",
+      "padId": "pcb_smtpad_166"
+    },
+    {
+      "ref": "U1",
+      "ball": "F10",
+      "expectedRelativeXYmm": [
+        0.4,
+        2.8000000000000003
+      ],
+      "actualXYmm": [
+        5.800050000000006,
+        0.9500960000000003
+      ],
+      "errorMm": 0.00010824047302247393,
+      "sourcePortId": "source_port_167",
+      "padId": "pcb_smtpad_167"
+    },
+    {
+      "ref": "U1",
+      "ball": "G10",
+      "expectedRelativeXYmm": [
+        0.4,
+        2.0
+      ],
+      "actualXYmm": [
+        5.800050000000006,
+        0.14999600000000046
+      ],
+      "errorMm": 5.015974481699506e-05,
+      "sourcePortId": "source_port_168",
+      "padId": "pcb_smtpad_168"
+    },
+    {
+      "ref": "U1",
+      "ball": "H10",
+      "expectedRelativeXYmm": [
+        0.4,
+        1.2000000000000002
+      ],
+      "actualXYmm": [
+        5.800050000000006,
+        -0.6501039999999996
+      ],
+      "errorMm": 0.00011539497389418542,
+      "sourcePortId": "source_port_169",
+      "padId": "pcb_smtpad_169"
+    },
+    {
+      "ref": "U1",
+      "ball": "J10",
+      "expectedRelativeXYmm": [
+        0.4,
+        0.4
+      ],
+      "actualXYmm": [
+        5.800050000000006,
+        -1.4499499999999996
+      ],
+      "errorMm": 7.071067811974603e-05,
+      "sourcePortId": "source_port_170",
+      "padId": "pcb_smtpad_170"
+    },
+    {
+      "ref": "U1",
+      "ball": "K10",
+      "expectedRelativeXYmm": [
+        0.4,
+        -0.4
+      ],
+      "actualXYmm": [
+        5.800050000000006,
+        -2.25005
+      ],
+      "errorMm": 7.0710678119275e-05,
+      "sourcePortId": "source_port_171",
+      "padId": "pcb_smtpad_171"
+    },
+    {
+      "ref": "U1",
+      "ball": "L10",
+      "expectedRelativeXYmm": [
+        0.4,
+        -1.2000000000000002
+      ],
+      "actualXYmm": [
+        5.800050000000006,
+        -3.0498959999999995
+      ],
+      "errorMm": 0.00011539497389518601,
+      "sourcePortId": "source_port_172",
+      "padId": "pcb_smtpad_172"
+    },
+    {
+      "ref": "U1",
+      "ball": "M10",
+      "expectedRelativeXYmm": [
+        0.4,
+        -2.0
+      ],
+      "actualXYmm": [
+        5.800050000000006,
+        -3.849996
+      ],
+      "errorMm": 5.015974481704818e-05,
+      "sourcePortId": "source_port_173",
+      "padId": "pcb_smtpad_173"
+    },
+    {
+      "ref": "U1",
+      "ball": "N10",
+      "expectedRelativeXYmm": [
+        0.4,
+        -2.8000000000000003
+      ],
+      "actualXYmm": [
+        5.800050000000006,
+        -4.650096
+      ],
+      "errorMm": 0.00010824047302168619,
+      "sourcePortId": "source_port_174",
+      "padId": "pcb_smtpad_174"
+    },
+    {
+      "ref": "U1",
+      "ball": "P10",
+      "expectedRelativeXYmm": [
+        0.4,
+        -3.6
+      ],
+      "actualXYmm": [
+        5.800050000000006,
+        -5.449942
+      ],
+      "errorMm": 7.657675887711388e-05,
+      "sourcePortId": "source_port_175",
+      "padId": "pcb_smtpad_175"
+    },
+    {
+      "ref": "U1",
+      "ball": "R10",
+      "expectedRelativeXYmm": [
+        0.4,
+        -4.4
+      ],
+      "actualXYmm": [
+        5.800050000000006,
+        -6.250042
+      ],
+      "errorMm": 6.529931086930973e-05,
+      "sourcePortId": "source_port_176",
+      "padId": "pcb_smtpad_176"
+    },
+    {
+      "ref": "U1",
+      "ball": "T10",
+      "expectedRelativeXYmm": [
+        0.4,
+        -5.2
+      ],
+      "actualXYmm": [
+        5.800050000000006,
+        -7.049887999999999
+      ],
+      "errorMm": 0.00012265398485265385,
+      "sourcePortId": "source_port_177",
+      "padId": "pcb_smtpad_177"
+    },
+    {
+      "ref": "U1",
+      "ball": "U10",
+      "expectedRelativeXYmm": [
+        0.4,
+        -6.0
+      ],
+      "actualXYmm": [
+        5.800050000000006,
+        -7.849988
+      ],
+      "errorMm": 5.1419840529780865e-05,
+      "sourcePortId": "source_port_178",
+      "padId": "pcb_smtpad_178"
+    },
+    {
+      "ref": "U1",
+      "ball": "V10",
+      "expectedRelativeXYmm": [
+        0.4,
+        -6.800000000000001
+      ],
+      "actualXYmm": [
+        5.800050000000006,
+        -8.650088
+      ],
+      "errorMm": 0.00010121264743146916,
+      "sourcePortId": "source_port_179",
+      "padId": "pcb_smtpad_179"
+    },
+    {
+      "ref": "U1",
+      "ball": "A11",
+      "expectedRelativeXYmm": [
+        1.2000000000000002,
+        6.800000000000001
+      ],
+      "actualXYmm": [
+        6.5998960000000055,
+        4.950088
+      ],
+      "errorMm": 0.0001362350909268955,
+      "sourcePortId": "source_port_180",
+      "padId": "pcb_smtpad_180"
+    },
+    {
+      "ref": "U1",
+      "ball": "B11",
+      "expectedRelativeXYmm": [
+        1.2000000000000002,
+        6.0
+      ],
+      "actualXYmm": [
+        6.5998960000000055,
+        4.1499880000000005
+      ],
+      "errorMm": 0.00010469001862584944,
+      "sourcePortId": "source_port_181",
+      "padId": "pcb_smtpad_181"
+    },
+    {
+      "ref": "U1",
+      "ball": "C11",
+      "expectedRelativeXYmm": [
+        1.2000000000000002,
+        5.2
+      ],
+      "actualXYmm": [
+        6.5998960000000055,
+        3.349888
+      ],
+      "errorMm": 0.0001528397853963674,
+      "sourcePortId": "source_port_182",
+      "padId": "pcb_smtpad_182"
+    },
+    {
+      "ref": "U1",
+      "ball": "D11",
+      "expectedRelativeXYmm": [
+        1.2000000000000002,
+        4.4
+      ],
+      "actualXYmm": [
+        6.5998960000000055,
+        2.5500420000000004
+      ],
+      "errorMm": 0.0001121605991421612,
+      "sourcePortId": "source_port_183",
+      "padId": "pcb_smtpad_183"
+    },
+    {
+      "ref": "U1",
+      "ball": "E11",
+      "expectedRelativeXYmm": [
+        1.2000000000000002,
+        3.6
+      ],
+      "actualXYmm": [
+        6.5998960000000055,
+        1.7499420000000003
+      ],
+      "errorMm": 0.00011907980517218162,
+      "sourcePortId": "source_port_184",
+      "padId": "pcb_smtpad_184"
+    },
+    {
+      "ref": "U1",
+      "ball": "F11",
+      "expectedRelativeXYmm": [
+        1.2000000000000002,
+        2.8000000000000003
+      ],
+      "actualXYmm": [
+        6.5998960000000055,
+        0.9500960000000003
+      ],
+      "errorMm": 0.00014153444810328513,
+      "sourcePortId": "source_port_185",
+      "padId": "pcb_smtpad_185"
+    },
+    {
+      "ref": "U1",
+      "ball": "G11",
+      "expectedRelativeXYmm": [
+        1.2000000000000002,
+        2.0
+      ],
+      "actualXYmm": [
+        6.5998960000000055,
+        0.14999600000000046
+      ],
+      "errorMm": 0.00010407689464947862,
+      "sourcePortId": "source_port_186",
+      "padId": "pcb_smtpad_186"
+    },
+    {
+      "ref": "U1",
+      "ball": "H11",
+      "expectedRelativeXYmm": [
+        1.2000000000000002,
+        1.2000000000000002
+      ],
+      "actualXYmm": [
+        6.5998960000000055,
+        -0.6501039999999996
+      ],
+      "errorMm": 0.00014707821048616393,
+      "sourcePortId": "source_port_187",
+      "padId": "pcb_smtpad_187"
+    },
+    {
+      "ref": "U1",
+      "ball": "J11",
+      "expectedRelativeXYmm": [
+        1.2000000000000002,
+        0.4
+      ],
+      "actualXYmm": [
+        6.5998960000000055,
+        -1.4499499999999996
+      ],
+      "errorMm": 0.00011539497389369667,
+      "sourcePortId": "source_port_188",
+      "padId": "pcb_smtpad_188"
+    },
+    {
+      "ref": "U1",
+      "ball": "K11",
+      "expectedRelativeXYmm": [
+        1.2000000000000002,
+        -0.4
+      ],
+      "actualXYmm": [
+        6.5998960000000055,
+        -2.25005
+      ],
+      "errorMm": 0.00011539497389340804,
+      "sourcePortId": "source_port_189",
+      "padId": "pcb_smtpad_189"
+    },
+    {
+      "ref": "U1",
+      "ball": "L11",
+      "expectedRelativeXYmm": [
+        1.2000000000000002,
+        -1.2000000000000002
+      ],
+      "actualXYmm": [
+        6.5998960000000055,
+        -3.0498959999999995
+      ],
+      "errorMm": 0.00014707821048694897,
+      "sourcePortId": "source_port_190",
+      "padId": "pcb_smtpad_190"
+    },
+    {
+      "ref": "U1",
+      "ball": "M11",
+      "expectedRelativeXYmm": [
+        1.2000000000000002,
+        -2.0
+      ],
+      "actualXYmm": [
+        6.5998960000000055,
+        -3.849996
+      ],
+      "errorMm": 0.00010407689464950422,
+      "sourcePortId": "source_port_191",
+      "padId": "pcb_smtpad_191"
+    },
+    {
+      "ref": "U1",
+      "ball": "N11",
+      "expectedRelativeXYmm": [
+        1.2000000000000002,
+        -2.8000000000000003
+      ],
+      "actualXYmm": [
+        6.5998960000000055,
+        -4.650096
+      ],
+      "errorMm": 0.0001415344481026827,
+      "sourcePortId": "source_port_192",
+      "padId": "pcb_smtpad_192"
+    },
+    {
+      "ref": "U1",
+      "ball": "P11",
+      "expectedRelativeXYmm": [
+        1.2000000000000002,
+        -3.6
+      ],
+      "actualXYmm": [
+        6.5998960000000055,
+        -5.449942
+      ],
+      "errorMm": 0.00011907980517239792,
+      "sourcePortId": "source_port_193",
+      "padId": "pcb_smtpad_193"
+    },
+    {
+      "ref": "U1",
+      "ball": "R11",
+      "expectedRelativeXYmm": [
+        1.2000000000000002,
+        -4.4
+      ],
+      "actualXYmm": [
+        6.5998960000000055,
+        -6.250042
+      ],
+      "errorMm": 0.00011216059914149603,
+      "sourcePortId": "source_port_194",
+      "padId": "pcb_smtpad_194"
+    },
+    {
+      "ref": "U1",
+      "ball": "T11",
+      "expectedRelativeXYmm": [
+        1.2000000000000002,
+        -5.2
+      ],
+      "actualXYmm": [
+        6.5998960000000055,
+        -7.049887999999999
+      ],
+      "errorMm": 0.0001528397853963674,
+      "sourcePortId": "source_port_195",
+      "padId": "pcb_smtpad_195"
+    },
+    {
+      "ref": "U1",
+      "ball": "U11",
+      "expectedRelativeXYmm": [
+        1.2000000000000002,
+        -6.0
+      ],
+      "actualXYmm": [
+        6.5998960000000055,
+        -7.849988
+      ],
+      "errorMm": 0.00010469001862584944,
+      "sourcePortId": "source_port_196",
+      "padId": "pcb_smtpad_196"
+    },
+    {
+      "ref": "U1",
+      "ball": "V11",
+      "expectedRelativeXYmm": [
+        1.2000000000000002,
+        -6.800000000000001
+      ],
+      "actualXYmm": [
+        6.5998960000000055,
+        -8.650088
+      ],
+      "errorMm": 0.0001362350909268955,
+      "sourcePortId": "source_port_197",
+      "padId": "pcb_smtpad_197"
+    },
+    {
+      "ref": "U1",
+      "ball": "A12",
+      "expectedRelativeXYmm": [
+        2.0,
+        6.800000000000001
+      ],
+      "actualXYmm": [
+        7.399996000000006,
+        4.950088
+      ],
+      "errorMm": 8.80908621819918e-05,
+      "sourcePortId": "source_port_198",
+      "padId": "pcb_smtpad_198"
+    },
+    {
+      "ref": "U1",
+      "ball": "B12",
+      "expectedRelativeXYmm": [
+        2.0,
+        6.0
+      ],
+      "actualXYmm": [
+        7.399996000000006,
+        4.1499880000000005
+      ],
+      "errorMm": 1.264911064019465e-05,
+      "sourcePortId": "source_port_199",
+      "padId": "pcb_smtpad_199"
+    },
+    {
+      "ref": "U1",
+      "ball": "C12",
+      "expectedRelativeXYmm": [
+        2.0,
+        5.2
+      ],
+      "actualXYmm": [
+        7.399996000000006,
+        3.349888
+      ],
+      "errorMm": 0.0001120714058094875,
+      "sourcePortId": "source_port_200",
+      "padId": "pcb_smtpad_200"
+    },
+    {
+      "ref": "U1",
+      "ball": "D12",
+      "expectedRelativeXYmm": [
+        2.0,
+        4.4
+      ],
+      "actualXYmm": [
+        7.399996000000006,
+        2.5500420000000004
+      ],
+      "errorMm": 4.219004621988173e-05,
+      "sourcePortId": "source_port_201",
+      "padId": "pcb_smtpad_201"
+    },
+    {
+      "ref": "U1",
+      "ball": "E12",
+      "expectedRelativeXYmm": [
+        2.0,
+        3.6
+      ],
+      "actualXYmm": [
+        7.399996000000006,
+        1.7499420000000003
+      ],
+      "errorMm": 5.8137767414580995e-05,
+      "sourcePortId": "source_port_202",
+      "padId": "pcb_smtpad_202"
+    },
+    {
+      "ref": "U1",
+      "ball": "F12",
+      "expectedRelativeXYmm": [
+        2.0,
+        2.8000000000000003
+      ],
+      "actualXYmm": [
+        7.399996000000006,
+        0.9500960000000003
+      ],
+      "errorMm": 9.608329719575976e-05,
+      "sourcePortId": "source_port_203",
+      "padId": "pcb_smtpad_203"
+    },
+    {
+      "ref": "U1",
+      "ball": "G12",
+      "expectedRelativeXYmm": [
+        2.0,
+        2.0
+      ],
+      "actualXYmm": [
+        7.399996000000006,
+        0.14999600000000046
+      ],
+      "errorMm": 5.6568542482419635e-06,
+      "sourcePortId": "source_port_204",
+      "padId": "pcb_smtpad_204"
+    },
+    {
+      "ref": "U1",
+      "ball": "H12",
+      "expectedRelativeXYmm": [
+        2.0,
+        1.2000000000000002
+      ],
+      "actualXYmm": [
+        7.399996000000006,
+        -0.6501039999999996
+      ],
+      "errorMm": 0.00010407689464967488,
+      "sourcePortId": "source_port_205",
+      "padId": "pcb_smtpad_205"
+    },
+    {
+      "ref": "U1",
+      "ball": "J12",
+      "expectedRelativeXYmm": [
+        2.0,
+        0.4
+      ],
+      "actualXYmm": [
+        7.399996000000006,
+        -1.4499499999999996
+      ],
+      "errorMm": 5.015974481627793e-05,
+      "sourcePortId": "source_port_206",
+      "padId": "pcb_smtpad_206"
+    },
+    {
+      "ref": "U1",
+      "ball": "K12",
+      "expectedRelativeXYmm": [
+        2.0,
+        -0.4
+      ],
+      "actualXYmm": [
+        7.399996000000006,
+        -2.25005
+      ],
+      "errorMm": 5.0159744815613914e-05,
+      "sourcePortId": "source_port_207",
+      "padId": "pcb_smtpad_207"
+    },
+    {
+      "ref": "U1",
+      "ball": "L12",
+      "expectedRelativeXYmm": [
+        2.0,
+        -1.2000000000000002
+      ],
+      "actualXYmm": [
+        7.399996000000006,
+        -3.0498959999999995
+      ],
+      "errorMm": 0.0001040768946507843,
+      "sourcePortId": "source_port_208",
+      "padId": "pcb_smtpad_208"
+    },
+    {
+      "ref": "U1",
+      "ball": "M12",
+      "expectedRelativeXYmm": [
+        2.0,
+        -2.0
+      ],
+      "actualXYmm": [
+        7.399996000000006,
+        -3.849996
+      ],
+      "errorMm": 5.656854248712992e-06,
+      "sourcePortId": "source_port_209",
+      "padId": "pcb_smtpad_209"
+    },
+    {
+      "ref": "U1",
+      "ball": "N12",
+      "expectedRelativeXYmm": [
+        2.0,
+        -2.8000000000000003
+      ],
+      "actualXYmm": [
+        7.399996000000006,
+        -4.650096
+      ],
+      "errorMm": 9.608329719487236e-05,
+      "sourcePortId": "source_port_210",
+      "padId": "pcb_smtpad_210"
+    },
+    {
+      "ref": "U1",
+      "ball": "P12",
+      "expectedRelativeXYmm": [
+        2.0,
+        -3.6
+      ],
+      "actualXYmm": [
+        7.399996000000006,
+        -5.449942
+      ],
+      "errorMm": 5.813776741502403e-05,
+      "sourcePortId": "source_port_211",
+      "padId": "pcb_smtpad_211"
+    },
+    {
+      "ref": "U1",
+      "ball": "R12",
+      "expectedRelativeXYmm": [
+        2.0,
+        -4.4
+      ],
+      "actualXYmm": [
+        7.399996000000006,
+        -6.250042
+      ],
+      "errorMm": 4.2190046218113376e-05,
+      "sourcePortId": "source_port_212",
+      "padId": "pcb_smtpad_212"
+    },
+    {
+      "ref": "U1",
+      "ball": "T12",
+      "expectedRelativeXYmm": [
+        2.0,
+        -5.2
+      ],
+      "actualXYmm": [
+        7.399996000000006,
+        -7.049887999999999
+      ],
+      "errorMm": 0.0001120714058094875,
+      "sourcePortId": "source_port_213",
+      "padId": "pcb_smtpad_213"
+    },
+    {
+      "ref": "U1",
+      "ball": "U12",
+      "expectedRelativeXYmm": [
+        2.0,
+        -6.0
+      ],
+      "actualXYmm": [
+        7.399996000000006,
+        -7.849988
+      ],
+      "errorMm": 1.264911064019465e-05,
+      "sourcePortId": "source_port_214",
+      "padId": "pcb_smtpad_214"
+    },
+    {
+      "ref": "U1",
+      "ball": "V12",
+      "expectedRelativeXYmm": [
+        2.0,
+        -6.800000000000001
+      ],
+      "actualXYmm": [
+        7.399996000000006,
+        -8.650088
+      ],
+      "errorMm": 8.80908621819918e-05,
+      "sourcePortId": "source_port_215",
+      "padId": "pcb_smtpad_215"
+    },
+    {
+      "ref": "U1",
+      "ball": "A13",
+      "expectedRelativeXYmm": [
+        2.8000000000000003,
+        6.800000000000001
+      ],
+      "actualXYmm": [
+        8.200096000000006,
+        4.950088
+      ],
+      "errorMm": 0.0001302305647691052,
+      "sourcePortId": "source_port_216",
+      "padId": "pcb_smtpad_216"
+    },
+    {
+      "ref": "U1",
+      "ball": "B13",
+      "expectedRelativeXYmm": [
+        2.8000000000000003,
+        6.0
+      ],
+      "actualXYmm": [
+        8.200096000000006,
+        4.1499880000000005
+      ],
+      "errorMm": 9.674709298010624e-05,
+      "sourcePortId": "source_port_217",
+      "padId": "pcb_smtpad_217"
+    },
+    {
+      "ref": "U1",
+      "ball": "C13",
+      "expectedRelativeXYmm": [
+        2.8000000000000003,
+        5.2
+      ],
+      "actualXYmm": [
+        8.200096000000006,
+        3.349888
+      ],
+      "errorMm": 0.0001475127113174599,
+      "sourcePortId": "source_port_218",
+      "padId": "pcb_smtpad_218"
+    },
+    {
+      "ref": "U1",
+      "ball": "D13",
+      "expectedRelativeXYmm": [
+        2.8000000000000003,
+        4.4
+      ],
+      "actualXYmm": [
+        8.200096000000006,
+        2.5500420000000004
+      ],
+      "errorMm": 0.00010478549518014978,
+      "sourcePortId": "source_port_219",
+      "padId": "pcb_smtpad_219"
+    },
+    {
+      "ref": "U1",
+      "ball": "E13",
+      "expectedRelativeXYmm": [
+        2.8000000000000003,
+        3.6
+      ],
+      "actualXYmm": [
+        8.200096000000006,
+        1.7499420000000003
+      ],
+      "errorMm": 0.00011216059914277096,
+      "sourcePortId": "source_port_220",
+      "padId": "pcb_smtpad_220"
+    },
+    {
+      "ref": "U1",
+      "ball": "F13",
+      "expectedRelativeXYmm": [
+        2.8000000000000003,
+        2.8000000000000003
+      ],
+      "actualXYmm": [
+        8.200096000000006,
+        0.9500960000000003
+      ],
+      "errorMm": 0.00013576450198826692,
+      "sourcePortId": "source_port_221",
+      "padId": "pcb_smtpad_221"
+    },
+    {
+      "ref": "U1",
+      "ball": "G13",
+      "expectedRelativeXYmm": [
+        2.8000000000000003,
+        2.0
+      ],
+      "actualXYmm": [
+        8.200096000000006,
+        0.14999600000000046
+      ],
+      "errorMm": 9.60832971962312e-05,
+      "sourcePortId": "source_port_222",
+      "padId": "pcb_smtpad_222"
+    },
+    {
+      "ref": "U1",
+      "ball": "H13",
+      "expectedRelativeXYmm": [
+        2.8000000000000003,
+        1.2000000000000002
+      ],
+      "actualXYmm": [
+        8.200096000000006,
+        -0.6501039999999996
+      ],
+      "errorMm": 0.00014153444810374952,
+      "sourcePortId": "source_port_223",
+      "padId": "pcb_smtpad_223"
+    },
+    {
+      "ref": "U1",
+      "ball": "J13",
+      "expectedRelativeXYmm": [
+        2.8000000000000003,
+        0.4
+      ],
+      "actualXYmm": [
+        8.200096000000006,
+        -1.4499499999999996
+      ],
+      "errorMm": 0.00010824047302256008,
+      "sourcePortId": "source_port_224",
+      "padId": "pcb_smtpad_224"
+    },
+    {
+      "ref": "U1",
+      "ball": "K13",
+      "expectedRelativeXYmm": [
+        2.8000000000000003,
+        -0.4
+      ],
+      "actualXYmm": [
+        8.200096000000006,
+        -2.25005
+      ],
+      "errorMm": 0.00010824047302225237,
+      "sourcePortId": "source_port_225",
+      "padId": "pcb_smtpad_225"
+    },
+    {
+      "ref": "U1",
+      "ball": "L13",
+      "expectedRelativeXYmm": [
+        2.8000000000000003,
+        -1.2000000000000002
+      ],
+      "actualXYmm": [
+        8.200096000000006,
+        -3.0498959999999995
+      ],
+      "errorMm": 0.0001415344481045653,
+      "sourcePortId": "source_port_226",
+      "padId": "pcb_smtpad_226"
+    },
+    {
+      "ref": "U1",
+      "ball": "M13",
+      "expectedRelativeXYmm": [
+        2.8000000000000003,
+        -2.0
+      ],
+      "actualXYmm": [
+        8.200096000000006,
+        -3.849996
+      ],
+      "errorMm": 9.608329719625893e-05,
+      "sourcePortId": "source_port_227",
+      "padId": "pcb_smtpad_227"
+    },
+    {
+      "ref": "U1",
+      "ball": "N13",
+      "expectedRelativeXYmm": [
+        2.8000000000000003,
+        -2.8000000000000003
+      ],
+      "actualXYmm": [
+        8.200096000000006,
+        -4.650096
+      ],
+      "errorMm": 0.00013576450198763887,
+      "sourcePortId": "source_port_228",
+      "padId": "pcb_smtpad_228"
+    },
+    {
+      "ref": "U1",
+      "ball": "P13",
+      "expectedRelativeXYmm": [
+        2.8000000000000003,
+        -3.6
+      ],
+      "actualXYmm": [
+        8.200096000000006,
+        -5.449942
+      ],
+      "errorMm": 0.0001121605991430006,
+      "sourcePortId": "source_port_229",
+      "padId": "pcb_smtpad_229"
+    },
+    {
+      "ref": "U1",
+      "ball": "R13",
+      "expectedRelativeXYmm": [
+        2.8000000000000003,
+        -4.4
+      ],
+      "actualXYmm": [
+        8.200096000000006,
+        -6.250042
+      ],
+      "errorMm": 0.00010478549517943779,
+      "sourcePortId": "source_port_230",
+      "padId": "pcb_smtpad_230"
+    },
+    {
+      "ref": "U1",
+      "ball": "T13",
+      "expectedRelativeXYmm": [
+        2.8000000000000003,
+        -5.2
+      ],
+      "actualXYmm": [
+        8.200096000000006,
+        -7.049887999999999
+      ],
+      "errorMm": 0.0001475127113174599,
+      "sourcePortId": "source_port_231",
+      "padId": "pcb_smtpad_231"
+    },
+    {
+      "ref": "U1",
+      "ball": "U13",
+      "expectedRelativeXYmm": [
+        2.8000000000000003,
+        -6.0
+      ],
+      "actualXYmm": [
+        8.200096000000006,
+        -7.849988
+      ],
+      "errorMm": 9.674709298010624e-05,
+      "sourcePortId": "source_port_232",
+      "padId": "pcb_smtpad_232"
+    },
+    {
+      "ref": "U1",
+      "ball": "V13",
+      "expectedRelativeXYmm": [
+        2.8000000000000003,
+        -6.800000000000001
+      ],
+      "actualXYmm": [
+        8.200096000000006,
+        -8.650088
+      ],
+      "errorMm": 0.0001302305647691052,
+      "sourcePortId": "source_port_233",
+      "padId": "pcb_smtpad_233"
+    },
+    {
+      "ref": "U1",
+      "ball": "A14",
+      "expectedRelativeXYmm": [
+        3.6,
+        6.800000000000001
+      ],
+      "actualXYmm": [
+        8.999942000000006,
+        4.950088
+      ],
+      "errorMm": 0.00010539449700926057,
+      "sourcePortId": "source_port_234",
+      "padId": "pcb_smtpad_234"
+    },
+    {
+      "ref": "U1",
+      "ball": "B14",
+      "expectedRelativeXYmm": [
+        3.6,
+        6.0
+      ],
+      "actualXYmm": [
+        8.999942000000006,
+        4.1499880000000005
+      ],
+      "errorMm": 5.9228371578629854e-05,
+      "sourcePortId": "source_port_235",
+      "padId": "pcb_smtpad_235"
+    },
+    {
+      "ref": "U1",
+      "ball": "C14",
+      "expectedRelativeXYmm": [
+        3.6,
+        5.2
+      ],
+      "actualXYmm": [
+        8.999942000000006,
+        3.349888
+      ],
+      "errorMm": 0.00012612692020335387,
+      "sourcePortId": "source_port_236",
+      "padId": "pcb_smtpad_236"
+    },
+    {
+      "ref": "U1",
+      "ball": "D14",
+      "expectedRelativeXYmm": [
+        3.6,
+        4.4
+      ],
+      "actualXYmm": [
+        8.999942000000006,
+        2.5500420000000004
+      ],
+      "errorMm": 7.161005515920316e-05,
+      "sourcePortId": "source_port_237",
+      "padId": "pcb_smtpad_237"
+    },
+    {
+      "ref": "U1",
+      "ball": "E14",
+      "expectedRelativeXYmm": [
+        3.6,
+        3.6
+      ],
+      "actualXYmm": [
+        8.999942000000006,
+        1.7499420000000003
+      ],
+      "errorMm": 8.202438661654398e-05,
+      "sourcePortId": "source_port_238",
+      "padId": "pcb_smtpad_238"
+    },
+    {
+      "ref": "U1",
+      "ball": "F14",
+      "expectedRelativeXYmm": [
+        3.6,
+        2.8000000000000003
+      ],
+      "actualXYmm": [
+        8.999942000000006,
+        0.9500960000000003
+      ],
+      "errorMm": 0.00011216059914193155,
+      "sourcePortId": "source_port_239",
+      "padId": "pcb_smtpad_239"
+    },
+    {
+      "ref": "U1",
+      "ball": "G14",
+      "expectedRelativeXYmm": [
+        3.6,
+        2.0
+      ],
+      "actualXYmm": [
+        8.999942000000006,
+        0.14999600000000046
+      ],
+      "errorMm": 5.813776741374075e-05,
+      "sourcePortId": "source_port_240",
+      "padId": "pcb_smtpad_240"
+    },
+    {
+      "ref": "U1",
+      "ball": "H14",
+      "expectedRelativeXYmm": [
+        3.6,
+        1.2000000000000002
+      ],
+      "actualXYmm": [
+        8.999942000000006,
+        -0.6501039999999996
+      ],
+      "errorMm": 0.00011907980517194294,
+      "sourcePortId": "source_port_241",
+      "padId": "pcb_smtpad_241"
+    },
+    {
+      "ref": "U1",
+      "ball": "J14",
+      "expectedRelativeXYmm": [
+        3.6,
+        0.4
+      ],
+      "actualXYmm": [
+        8.999942000000006,
+        -1.4499499999999996
+      ],
+      "errorMm": 7.657675887566986e-05,
+      "sourcePortId": "source_port_242",
+      "padId": "pcb_smtpad_242"
+    },
+    {
+      "ref": "U1",
+      "ball": "K14",
+      "expectedRelativeXYmm": [
+        3.6,
+        -0.4
+      ],
+      "actualXYmm": [
+        8.999942000000006,
+        -2.25005
+      ],
+      "errorMm": 7.657675887523492e-05,
+      "sourcePortId": "source_port_243",
+      "padId": "pcb_smtpad_243"
+    },
+    {
+      "ref": "U1",
+      "ball": "L14",
+      "expectedRelativeXYmm": [
+        3.6,
+        -1.2000000000000002
+      ],
+      "actualXYmm": [
+        8.999942000000006,
+        -3.0498959999999995
+      ],
+      "errorMm": 0.00011907980517291257,
+      "sourcePortId": "source_port_244",
+      "padId": "pcb_smtpad_244"
+    },
+    {
+      "ref": "U1",
+      "ball": "M14",
+      "expectedRelativeXYmm": [
+        3.6,
+        -2.0
+      ],
+      "actualXYmm": [
+        8.999942000000006,
+        -3.849996
+      ],
+      "errorMm": 5.813776741378658e-05,
+      "sourcePortId": "source_port_245",
+      "padId": "pcb_smtpad_245"
+    },
+    {
+      "ref": "U1",
+      "ball": "N14",
+      "expectedRelativeXYmm": [
+        3.6,
+        -2.8000000000000003
+      ],
+      "actualXYmm": [
+        8.999942000000006,
+        -4.650096
+      ],
+      "errorMm": 0.00011216059914117135,
+      "sourcePortId": "source_port_246",
+      "padId": "pcb_smtpad_246"
+    },
+    {
+      "ref": "U1",
+      "ball": "P14",
+      "expectedRelativeXYmm": [
+        3.6,
+        -3.6
+      ],
+      "actualXYmm": [
+        8.999942000000006,
+        -5.449942
+      ],
+      "errorMm": 8.2024386616858e-05,
+      "sourcePortId": "source_port_247",
+      "padId": "pcb_smtpad_247"
+    },
+    {
+      "ref": "U1",
+      "ball": "R14",
+      "expectedRelativeXYmm": [
+        3.6,
+        -4.4
+      ],
+      "actualXYmm": [
+        8.999942000000006,
+        -6.250042
+      ],
+      "errorMm": 7.161005515816131e-05,
+      "sourcePortId": "source_port_248",
+      "padId": "pcb_smtpad_248"
+    },
+    {
+      "ref": "U1",
+      "ball": "T14",
+      "expectedRelativeXYmm": [
+        3.6,
+        -5.2
+      ],
+      "actualXYmm": [
+        8.999942000000006,
+        -7.049887999999999
+      ],
+      "errorMm": 0.00012612692020335387,
+      "sourcePortId": "source_port_249",
+      "padId": "pcb_smtpad_249"
+    },
+    {
+      "ref": "U1",
+      "ball": "U14",
+      "expectedRelativeXYmm": [
+        3.6,
+        -6.0
+      ],
+      "actualXYmm": [
+        8.999942000000006,
+        -7.849988
+      ],
+      "errorMm": 5.9228371578629854e-05,
+      "sourcePortId": "source_port_250",
+      "padId": "pcb_smtpad_250"
+    },
+    {
+      "ref": "U1",
+      "ball": "V14",
+      "expectedRelativeXYmm": [
+        3.6,
+        -6.800000000000001
+      ],
+      "actualXYmm": [
+        8.999942000000006,
+        -8.650088
+      ],
+      "errorMm": 0.00010539449700926057,
+      "sourcePortId": "source_port_251",
+      "padId": "pcb_smtpad_251"
+    },
+    {
+      "ref": "U1",
+      "ball": "A15",
+      "expectedRelativeXYmm": [
+        4.4,
+        6.800000000000001
+      ],
+      "actualXYmm": [
+        9.800042000000005,
+        4.950088
+      ],
+      "errorMm": 9.7508973945721e-05,
+      "sourcePortId": "source_port_252",
+      "padId": "pcb_smtpad_252"
+    },
+    {
+      "ref": "U1",
+      "ball": "B15",
+      "expectedRelativeXYmm": [
+        4.4,
+        6.0
+      ],
+      "actualXYmm": [
+        9.800042000000005,
+        4.1499880000000005
+      ],
+      "errorMm": 4.368065933532267e-05,
+      "sourcePortId": "source_port_253",
+      "padId": "pcb_smtpad_253"
+    },
+    {
+      "ref": "U1",
+      "ball": "C15",
+      "expectedRelativeXYmm": [
+        4.4,
+        5.2
+      ],
+      "actualXYmm": [
+        9.800042000000005,
+        3.349888
+      ],
+      "errorMm": 0.00011961605243484443,
+      "sourcePortId": "source_port_254",
+      "padId": "pcb_smtpad_254"
+    },
+    {
+      "ref": "U1",
+      "ball": "D15",
+      "expectedRelativeXYmm": [
+        4.4,
+        4.4
+      ],
+      "actualXYmm": [
+        9.800042000000005,
+        2.5500420000000004
+      ],
+      "errorMm": 5.93969696198079e-05,
+      "sourcePortId": "source_port_255",
+      "padId": "pcb_smtpad_255"
+    },
+    {
+      "ref": "U1",
+      "ball": "E15",
+      "expectedRelativeXYmm": [
+        4.4,
+        3.6
+      ],
+      "actualXYmm": [
+        9.800042000000005,
+        1.7499420000000003
+      ],
+      "errorMm": 7.161005515940161e-05,
+      "sourcePortId": "source_port_256",
+      "padId": "pcb_smtpad_256"
+    },
+    {
+      "ref": "U1",
+      "ball": "F15",
+      "expectedRelativeXYmm": [
+        4.4,
+        2.8000000000000003
+      ],
+      "actualXYmm": [
+        9.800042000000005,
+        0.9500960000000003
+      ],
+      "errorMm": 0.00010478549517938694,
+      "sourcePortId": "source_port_257",
+      "padId": "pcb_smtpad_257"
+    },
+    {
+      "ref": "U1",
+      "ball": "G15",
+      "expectedRelativeXYmm": [
+        4.4,
+        2.0
+      ],
+      "actualXYmm": [
+        9.800042000000005,
+        0.14999600000000046
+      ],
+      "errorMm": 4.219004621906071e-05,
+      "sourcePortId": "source_port_258",
+      "padId": "pcb_smtpad_258"
+    },
+    {
+      "ref": "U1",
+      "ball": "H15",
+      "expectedRelativeXYmm": [
+        4.4,
+        1.2000000000000002
+      ],
+      "actualXYmm": [
+        9.800042000000005,
+        -0.6501039999999996
+      ],
+      "errorMm": 0.0001121605991420345,
+      "sourcePortId": "source_port_259",
+      "padId": "pcb_smtpad_259"
+    },
+    {
+      "ref": "U1",
+      "ball": "J15",
+      "expectedRelativeXYmm": [
+        4.4,
+        0.4
+      ],
+      "actualXYmm": [
+        9.800042000000005,
+        -1.4499499999999996
+      ],
+      "errorMm": 6.529931086937095e-05,
+      "sourcePortId": "source_port_260",
+      "padId": "pcb_smtpad_260"
+    },
+    {
+      "ref": "U1",
+      "ball": "K15",
+      "expectedRelativeXYmm": [
+        4.4,
+        -0.4
+      ],
+      "actualXYmm": [
+        9.800042000000005,
+        -2.25005
+      ],
+      "errorMm": 6.529931086886089e-05,
+      "sourcePortId": "source_port_261",
+      "padId": "pcb_smtpad_261"
+    },
+    {
+      "ref": "U1",
+      "ball": "L15",
+      "expectedRelativeXYmm": [
+        4.4,
+        -1.2000000000000002
+      ],
+      "actualXYmm": [
+        9.800042000000005,
+        -3.0498959999999995
+      ],
+      "errorMm": 0.00011216059914306395,
+      "sourcePortId": "source_port_262",
+      "padId": "pcb_smtpad_262"
+    },
+    {
+      "ref": "U1",
+      "ball": "M15",
+      "expectedRelativeXYmm": [
+        4.4,
+        -2.0
+      ],
+      "actualXYmm": [
+        9.800042000000005,
+        -3.849996
+      ],
+      "errorMm": 4.2190046219123866e-05,
+      "sourcePortId": "source_port_263",
+      "padId": "pcb_smtpad_263"
+    },
+    {
+      "ref": "U1",
+      "ball": "N15",
+      "expectedRelativeXYmm": [
+        4.4,
+        -2.8000000000000003
+      ],
+      "actualXYmm": [
+        9.800042000000005,
+        -4.650096
+      ],
+      "errorMm": 0.00010478549517857322,
+      "sourcePortId": "source_port_264",
+      "padId": "pcb_smtpad_264"
+    },
+    {
+      "ref": "U1",
+      "ball": "P15",
+      "expectedRelativeXYmm": [
+        4.4,
+        -3.6
+      ],
+      "actualXYmm": [
+        9.800042000000005,
+        -5.449942
+      ],
+      "errorMm": 7.16100551597613e-05,
+      "sourcePortId": "source_port_265",
+      "padId": "pcb_smtpad_265"
+    },
+    {
+      "ref": "U1",
+      "ball": "R15",
+      "expectedRelativeXYmm": [
+        4.4,
+        -4.4
+      ],
+      "actualXYmm": [
+        9.800042000000005,
+        -6.250042
+      ],
+      "errorMm": 5.939696961855182e-05,
+      "sourcePortId": "source_port_266",
+      "padId": "pcb_smtpad_266"
+    },
+    {
+      "ref": "U1",
+      "ball": "T15",
+      "expectedRelativeXYmm": [
+        4.4,
+        -5.2
+      ],
+      "actualXYmm": [
+        9.800042000000005,
+        -7.049887999999999
+      ],
+      "errorMm": 0.00011961605243484443,
+      "sourcePortId": "source_port_267",
+      "padId": "pcb_smtpad_267"
+    },
+    {
+      "ref": "U1",
+      "ball": "U15",
+      "expectedRelativeXYmm": [
+        4.4,
+        -6.0
+      ],
+      "actualXYmm": [
+        9.800042000000005,
+        -7.849988
+      ],
+      "errorMm": 4.368065933532267e-05,
+      "sourcePortId": "source_port_268",
+      "padId": "pcb_smtpad_268"
+    },
+    {
+      "ref": "U1",
+      "ball": "V15",
+      "expectedRelativeXYmm": [
+        4.4,
+        -6.800000000000001
+      ],
+      "actualXYmm": [
+        9.800042000000005,
+        -8.650088
+      ],
+      "errorMm": 9.7508973945721e-05,
+      "sourcePortId": "source_port_269",
+      "padId": "pcb_smtpad_269"
+    },
+    {
+      "ref": "U1",
+      "ball": "A16",
+      "expectedRelativeXYmm": [
+        5.2,
+        6.800000000000001
+      ],
+      "actualXYmm": [
+        10.599888000000005,
+        4.950088
+      ],
+      "errorMm": 0.00014243595051777492,
+      "sourcePortId": "source_port_270",
+      "padId": "pcb_smtpad_270"
+    },
+    {
+      "ref": "U1",
+      "ball": "B16",
+      "expectedRelativeXYmm": [
+        5.2,
+        6.0
+      ],
+      "actualXYmm": [
+        10.599888000000005,
+        4.1499880000000005
+      ],
+      "errorMm": 0.00011264102272228905,
+      "sourcePortId": "source_port_271",
+      "padId": "pcb_smtpad_271"
+    },
+    {
+      "ref": "U1",
+      "ball": "C16",
+      "expectedRelativeXYmm": [
+        5.2,
+        5.2
+      ],
+      "actualXYmm": [
+        10.599888000000005,
+        3.349888
+      ],
+      "errorMm": 0.00015839191898594506,
+      "sourcePortId": "source_port_272",
+      "padId": "pcb_smtpad_272"
+    },
+    {
+      "ref": "U1",
+      "ball": "D16",
+      "expectedRelativeXYmm": [
+        5.2,
+        4.4
+      ],
+      "actualXYmm": [
+        10.599888000000005,
+        2.5500420000000004
+      ],
+      "errorMm": 0.00011961605243432467,
+      "sourcePortId": "source_port_273",
+      "padId": "pcb_smtpad_273"
+    },
+    {
+      "ref": "U1",
+      "ball": "E16",
+      "expectedRelativeXYmm": [
+        5.2,
+        3.6
+      ],
+      "actualXYmm": [
+        10.599888000000005,
+        1.7499420000000003
+      ],
+      "errorMm": 0.00012612692020297359,
+      "sourcePortId": "source_port_274",
+      "padId": "pcb_smtpad_274"
+    },
+    {
+      "ref": "U1",
+      "ball": "F16",
+      "expectedRelativeXYmm": [
+        5.2,
+        2.8000000000000003
+      ],
+      "actualXYmm": [
+        10.599888000000005,
+        0.9500960000000003
+      ],
+      "errorMm": 0.00014751271131649654,
+      "sourcePortId": "source_port_275",
+      "padId": "pcb_smtpad_275"
+    },
+    {
+      "ref": "U1",
+      "ball": "G16",
+      "expectedRelativeXYmm": [
+        5.2,
+        2.0
+      ],
+      "actualXYmm": [
+        10.599888000000005,
+        0.14999600000000046
+      ],
+      "errorMm": 0.00011207140580862366,
+      "sourcePortId": "source_port_276",
+      "padId": "pcb_smtpad_276"
+    },
+    {
+      "ref": "U1",
+      "ball": "H16",
+      "expectedRelativeXYmm": [
+        5.2,
+        1.2000000000000002
+      ],
+      "actualXYmm": [
+        10.599888000000005,
+        -0.6501039999999996
+      ],
+      "errorMm": 0.00015283978539586764,
+      "sourcePortId": "source_port_277",
+      "padId": "pcb_smtpad_277"
+    },
+    {
+      "ref": "U1",
+      "ball": "J16",
+      "expectedRelativeXYmm": [
+        5.2,
+        0.4
+      ],
+      "actualXYmm": [
+        10.599888000000005,
+        -1.4499499999999996
+      ],
+      "errorMm": 0.00012265398485157127,
+      "sourcePortId": "source_port_278",
+      "padId": "pcb_smtpad_278"
+    },
+    {
+      "ref": "U1",
+      "ball": "K16",
+      "expectedRelativeXYmm": [
+        5.2,
+        -0.4
+      ],
+      "actualXYmm": [
+        10.599888000000005,
+        -2.25005
+      ],
+      "errorMm": 0.0001226539848512997,
+      "sourcePortId": "source_port_279",
+      "padId": "pcb_smtpad_279"
+    },
+    {
+      "ref": "U1",
+      "ball": "L16",
+      "expectedRelativeXYmm": [
+        5.2,
+        -1.2000000000000002
+      ],
+      "actualXYmm": [
+        10.599888000000005,
+        -3.0498959999999995
+      ],
+      "errorMm": 0.0001528397853966231,
+      "sourcePortId": "source_port_280",
+      "padId": "pcb_smtpad_280"
+    },
+    {
+      "ref": "U1",
+      "ball": "M16",
+      "expectedRelativeXYmm": [
+        5.2,
+        -2.0
+      ],
+      "actualXYmm": [
+        10.599888000000005,
+        -3.849996
+      ],
+      "errorMm": 0.00011207140580864743,
+      "sourcePortId": "source_port_281",
+      "padId": "pcb_smtpad_281"
+    },
+    {
+      "ref": "U1",
+      "ball": "N16",
+      "expectedRelativeXYmm": [
+        5.2,
+        -2.8000000000000003
+      ],
+      "actualXYmm": [
+        10.599888000000005,
+        -4.650096
+      ],
+      "errorMm": 0.00014751271131591853,
+      "sourcePortId": "source_port_282",
+      "padId": "pcb_smtpad_282"
+    },
+    {
+      "ref": "U1",
+      "ball": "P16",
+      "expectedRelativeXYmm": [
+        5.2,
+        -3.6
+      ],
+      "actualXYmm": [
+        10.599888000000005,
+        -5.449942
+      ],
+      "errorMm": 0.0001261269202031778,
+      "sourcePortId": "source_port_283",
+      "padId": "pcb_smtpad_283"
+    },
+    {
+      "ref": "U1",
+      "ball": "R16",
+      "expectedRelativeXYmm": [
+        5.2,
+        -4.4
+      ],
+      "actualXYmm": [
+        10.599888000000005,
+        -6.250042
+      ],
+      "errorMm": 0.00011961605243370095,
+      "sourcePortId": "source_port_284",
+      "padId": "pcb_smtpad_284"
+    },
+    {
+      "ref": "U1",
+      "ball": "T16",
+      "expectedRelativeXYmm": [
+        5.2,
+        -5.2
+      ],
+      "actualXYmm": [
+        10.599888000000005,
+        -7.049887999999999
+      ],
+      "errorMm": 0.00015839191898594506,
+      "sourcePortId": "source_port_285",
+      "padId": "pcb_smtpad_285"
+    },
+    {
+      "ref": "U1",
+      "ball": "U16",
+      "expectedRelativeXYmm": [
+        5.2,
+        -6.0
+      ],
+      "actualXYmm": [
+        10.599888000000005,
+        -7.849988
+      ],
+      "errorMm": 0.00011264102272228905,
+      "sourcePortId": "source_port_286",
+      "padId": "pcb_smtpad_286"
+    },
+    {
+      "ref": "U1",
+      "ball": "V16",
+      "expectedRelativeXYmm": [
+        5.2,
+        -6.800000000000001
+      ],
+      "actualXYmm": [
+        10.599888000000005,
+        -8.650088
+      ],
+      "errorMm": 0.00014243595051777492,
+      "sourcePortId": "source_port_287",
+      "padId": "pcb_smtpad_287"
+    },
+    {
+      "ref": "U1",
+      "ball": "A17",
+      "expectedRelativeXYmm": [
+        6.0,
+        6.800000000000001
+      ],
+      "actualXYmm": [
+        11.399988000000006,
+        4.950088
+      ],
+      "errorMm": 8.881441324443187e-05,
+      "sourcePortId": "source_port_288",
+      "padId": "pcb_smtpad_288"
+    },
+    {
+      "ref": "U1",
+      "ball": "B17",
+      "expectedRelativeXYmm": [
+        6.0,
+        6.0
+      ],
+      "actualXYmm": [
+        11.399988000000006,
+        4.1499880000000005
+      ],
+      "errorMm": 1.6970562747709067e-05,
+      "sourcePortId": "source_port_289",
+      "padId": "pcb_smtpad_289"
+    },
+    {
+      "ref": "U1",
+      "ball": "C17",
+      "expectedRelativeXYmm": [
+        6.0,
+        5.2
+      ],
+      "actualXYmm": [
+        11.399988000000006,
+        3.349888
+      ],
+      "errorMm": 0.00011264102272307755,
+      "sourcePortId": "source_port_290",
+      "padId": "pcb_smtpad_290"
+    },
+    {
+      "ref": "U1",
+      "ball": "D17",
+      "expectedRelativeXYmm": [
+        6.0,
+        4.4
+      ],
+      "actualXYmm": [
+        11.399988000000006,
+        2.5500420000000004
+      ],
+      "errorMm": 4.368065933593267e-05,
+      "sourcePortId": "source_port_291",
+      "padId": "pcb_smtpad_291"
+    },
+    {
+      "ref": "U1",
+      "ball": "E17",
+      "expectedRelativeXYmm": [
+        6.0,
+        3.6
+      ],
+      "actualXYmm": [
+        11.399988000000006,
+        1.7499420000000003
+      ],
+      "errorMm": 5.922837157931966e-05,
+      "sourcePortId": "source_port_292",
+      "padId": "pcb_smtpad_292"
+    },
+    {
+      "ref": "U1",
+      "ball": "F17",
+      "expectedRelativeXYmm": [
+        6.0,
+        2.8000000000000003
+      ],
+      "actualXYmm": [
+        11.399988000000006,
+        0.9500960000000003
+      ],
+      "errorMm": 9.674709297955541e-05,
+      "sourcePortId": "source_port_293",
+      "padId": "pcb_smtpad_293"
+    },
+    {
+      "ref": "U1",
+      "ball": "G17",
+      "expectedRelativeXYmm": [
+        6.0,
+        2.0
+      ],
+      "actualXYmm": [
+        11.399988000000006,
+        0.14999600000000046
+      ],
+      "errorMm": 1.26491106395627e-05,
+      "sourcePortId": "source_port_294",
+      "padId": "pcb_smtpad_294"
+    },
+    {
+      "ref": "U1",
+      "ball": "H17",
+      "expectedRelativeXYmm": [
+        6.0,
+        1.2000000000000002
+      ],
+      "actualXYmm": [
+        11.399988000000006,
+        -0.6501039999999996
+      ],
+      "errorMm": 0.00010469001862596822,
+      "sourcePortId": "source_port_295",
+      "padId": "pcb_smtpad_295"
+    },
+    {
+      "ref": "U1",
+      "ball": "J17",
+      "expectedRelativeXYmm": [
+        6.0,
+        0.4
+      ],
+      "actualXYmm": [
+        11.399988000000006,
+        -1.4499499999999996
+      ],
+      "errorMm": 5.141984052892585e-05,
+      "sourcePortId": "source_port_296",
+      "padId": "pcb_smtpad_296"
+    },
+    {
+      "ref": "U1",
+      "ball": "K17",
+      "expectedRelativeXYmm": [
+        6.0,
+        -0.4
+      ],
+      "actualXYmm": [
+        11.399988000000006,
+        -2.25005
+      ],
+      "errorMm": 5.141984052827811e-05,
+      "sourcePortId": "source_port_297",
+      "padId": "pcb_smtpad_297"
+    },
+    {
+      "ref": "U1",
+      "ball": "L17",
+      "expectedRelativeXYmm": [
+        6.0,
+        -1.2000000000000002
+      ],
+      "actualXYmm": [
+        11.399988000000006,
+        -3.0498959999999995
+      ],
+      "errorMm": 0.00010469001862707112,
+      "sourcePortId": "source_port_298",
+      "padId": "pcb_smtpad_298"
+    },
+    {
+      "ref": "U1",
+      "ball": "M17",
+      "expectedRelativeXYmm": [
+        6.0,
+        -2.0
+      ],
+      "actualXYmm": [
+        11.399988000000006,
+        -3.849996
+      ],
+      "errorMm": 1.2649110639773351e-05,
+      "sourcePortId": "source_port_299",
+      "padId": "pcb_smtpad_299"
+    },
+    {
+      "ref": "U1",
+      "ball": "N17",
+      "expectedRelativeXYmm": [
+        6.0,
+        -2.8000000000000003
+      ],
+      "actualXYmm": [
+        11.399988000000006,
+        -4.650096
+      ],
+      "errorMm": 9.674709297867409e-05,
+      "sourcePortId": "source_port_300",
+      "padId": "pcb_smtpad_300"
+    },
+    {
+      "ref": "U1",
+      "ball": "P17",
+      "expectedRelativeXYmm": [
+        6.0,
+        -3.6
+      ],
+      "actualXYmm": [
+        11.399988000000006,
+        -5.449942
+      ],
+      "errorMm": 5.922837157975454e-05,
+      "sourcePortId": "source_port_301",
+      "padId": "pcb_smtpad_301"
+    },
+    {
+      "ref": "U1",
+      "ball": "R17",
+      "expectedRelativeXYmm": [
+        6.0,
+        -4.4
+      ],
+      "actualXYmm": [
+        11.399988000000006,
+        -6.250042
+      ],
+      "errorMm": 4.3680659334224664e-05,
+      "sourcePortId": "source_port_302",
+      "padId": "pcb_smtpad_302"
+    },
+    {
+      "ref": "U1",
+      "ball": "T17",
+      "expectedRelativeXYmm": [
+        6.0,
+        -5.2
+      ],
+      "actualXYmm": [
+        11.399988000000006,
+        -7.049887999999999
+      ],
+      "errorMm": 0.00011264102272307755,
+      "sourcePortId": "source_port_303",
+      "padId": "pcb_smtpad_303"
+    },
+    {
+      "ref": "U1",
+      "ball": "U17",
+      "expectedRelativeXYmm": [
+        6.0,
+        -6.0
+      ],
+      "actualXYmm": [
+        11.399988000000006,
+        -7.849988
+      ],
+      "errorMm": 1.6970562747709067e-05,
+      "sourcePortId": "source_port_304",
+      "padId": "pcb_smtpad_304"
+    },
+    {
+      "ref": "U1",
+      "ball": "V17",
+      "expectedRelativeXYmm": [
+        6.0,
+        -6.800000000000001
+      ],
+      "actualXYmm": [
+        11.399988000000006,
+        -8.650088
+      ],
+      "errorMm": 8.881441324443187e-05,
+      "sourcePortId": "source_port_305",
+      "padId": "pcb_smtpad_305"
+    },
+    {
+      "ref": "U1",
+      "ball": "A18",
+      "expectedRelativeXYmm": [
+        6.800000000000001,
+        6.800000000000001
+      ],
+      "actualXYmm": [
+        12.200088000000004,
+        4.950088
+      ],
+      "errorMm": 0.00012445079348801476,
+      "sourcePortId": "source_port_306",
+      "padId": "pcb_smtpad_306"
+    },
+    {
+      "ref": "U1",
+      "ball": "B18",
+      "expectedRelativeXYmm": [
+        6.800000000000001,
+        6.0
+      ],
+      "actualXYmm": [
+        12.200088000000004,
+        4.1499880000000005
+      ],
+      "errorMm": 8.881441324367185e-05,
+      "sourcePortId": "source_port_307",
+      "padId": "pcb_smtpad_307"
+    },
+    {
+      "ref": "U1",
+      "ball": "C18",
+      "expectedRelativeXYmm": [
+        6.800000000000001,
+        5.2
+      ],
+      "actualXYmm": [
+        12.200088000000004,
+        3.349888
+      ],
+      "errorMm": 0.00014243595051792457,
+      "sourcePortId": "source_port_308",
+      "padId": "pcb_smtpad_308"
+    },
+    {
+      "ref": "U1",
+      "ball": "D18",
+      "expectedRelativeXYmm": [
+        6.800000000000001,
+        4.4
+      ],
+      "actualXYmm": [
+        12.200088000000004,
+        2.5500420000000004
+      ],
+      "errorMm": 9.7508973945302e-05,
+      "sourcePortId": "source_port_309",
+      "padId": "pcb_smtpad_309"
+    },
+    {
+      "ref": "U1",
+      "ball": "E18",
+      "expectedRelativeXYmm": [
+        6.800000000000001,
+        3.6
+      ],
+      "actualXYmm": [
+        12.200088000000004,
+        1.7499420000000003
+      ],
+      "errorMm": 0.00010539449700900775,
+      "sourcePortId": "source_port_310",
+      "padId": "pcb_smtpad_310"
+    },
+    {
+      "ref": "U1",
+      "ball": "F18",
+      "expectedRelativeXYmm": [
+        6.800000000000001,
+        2.8000000000000003
+      ],
+      "actualXYmm": [
+        12.200088000000004,
+        0.9500960000000003
+      ],
+      "errorMm": 0.00013023056476817768,
+      "sourcePortId": "source_port_311",
+      "padId": "pcb_smtpad_311"
+    },
+    {
+      "ref": "U1",
+      "ball": "G18",
+      "expectedRelativeXYmm": [
+        6.800000000000001,
+        2.0
+      ],
+      "actualXYmm": [
+        12.200088000000004,
+        0.14999600000000046
+      ],
+      "errorMm": 8.809086218113477e-05,
+      "sourcePortId": "source_port_312",
+      "padId": "pcb_smtpad_312"
+    },
+    {
+      "ref": "U1",
+      "ball": "H18",
+      "expectedRelativeXYmm": [
+        6.800000000000001,
+        1.2000000000000002
+      ],
+      "actualXYmm": [
+        12.200088000000004,
+        -0.6501039999999996
+      ],
+      "errorMm": 0.0001362350909264913,
+      "sourcePortId": "source_port_313",
+      "padId": "pcb_smtpad_313"
+    },
+    {
+      "ref": "U1",
+      "ball": "J18",
+      "expectedRelativeXYmm": [
+        6.800000000000001,
+        0.4
+      ],
+      "actualXYmm": [
+        12.200088000000004,
+        -1.4499499999999996
+      ],
+      "errorMm": 0.00010121264743036785,
+      "sourcePortId": "source_port_314",
+      "padId": "pcb_smtpad_314"
+    },
+    {
+      "ref": "U1",
+      "ball": "K18",
+      "expectedRelativeXYmm": [
+        6.800000000000001,
+        -0.4
+      ],
+      "actualXYmm": [
+        12.200088000000004,
+        -2.25005
+      ],
+      "errorMm": 0.00010121264743003877,
+      "sourcePortId": "source_port_315",
+      "padId": "pcb_smtpad_315"
+    },
+    {
+      "ref": "U1",
+      "ball": "L18",
+      "expectedRelativeXYmm": [
+        6.800000000000001,
+        -1.2000000000000002
+      ],
+      "actualXYmm": [
+        12.200088000000004,
+        -3.0498959999999995
+      ],
+      "errorMm": 0.00013623509092733883,
+      "sourcePortId": "source_port_316",
+      "padId": "pcb_smtpad_316"
+    },
+    {
+      "ref": "U1",
+      "ball": "M18",
+      "expectedRelativeXYmm": [
+        6.800000000000001,
+        -2.0
+      ],
+      "actualXYmm": [
+        12.200088000000004,
+        -3.849996
+      ],
+      "errorMm": 8.809086218116502e-05,
+      "sourcePortId": "source_port_317",
+      "padId": "pcb_smtpad_317"
+    },
+    {
+      "ref": "U1",
+      "ball": "N18",
+      "expectedRelativeXYmm": [
+        6.800000000000001,
+        -2.8000000000000003
+      ],
+      "actualXYmm": [
+        12.200088000000004,
+        -4.650096
+      ],
+      "errorMm": 0.00013023056476752295,
+      "sourcePortId": "source_port_318",
+      "padId": "pcb_smtpad_318"
+    },
+    {
+      "ref": "U1",
+      "ball": "P18",
+      "expectedRelativeXYmm": [
+        6.800000000000001,
+        -3.6
+      ],
+      "actualXYmm": [
+        12.200088000000004,
+        -5.449942
+      ],
+      "errorMm": 0.00010539449700925214,
+      "sourcePortId": "source_port_319",
+      "padId": "pcb_smtpad_319"
+    },
+    {
+      "ref": "U1",
+      "ball": "R18",
+      "expectedRelativeXYmm": [
+        6.800000000000001,
+        -4.4
+      ],
+      "actualXYmm": [
+        12.200088000000004,
+        -6.250042
+      ],
+      "errorMm": 9.750897394453688e-05,
+      "sourcePortId": "source_port_320",
+      "padId": "pcb_smtpad_320"
+    },
+    {
+      "ref": "U1",
+      "ball": "T18",
+      "expectedRelativeXYmm": [
+        6.800000000000001,
+        -5.2
+      ],
+      "actualXYmm": [
+        12.200088000000004,
+        -7.049887999999999
+      ],
+      "errorMm": 0.00014243595051792457,
+      "sourcePortId": "source_port_321",
+      "padId": "pcb_smtpad_321"
+    },
+    {
+      "ref": "U1",
+      "ball": "U18",
+      "expectedRelativeXYmm": [
+        6.800000000000001,
+        -6.0
+      ],
+      "actualXYmm": [
+        12.200088000000004,
+        -7.849988
+      ],
+      "errorMm": 8.881441324367185e-05,
+      "sourcePortId": "source_port_322",
+      "padId": "pcb_smtpad_322"
+    },
+    {
+      "ref": "U1",
+      "ball": "V18",
+      "expectedRelativeXYmm": [
+        6.800000000000001,
+        -6.800000000000001
+      ],
+      "actualXYmm": [
+        12.200088000000004,
+        -8.650088
+      ],
+      "errorMm": 0.00012445079348801476,
+      "sourcePortId": "source_port_323",
+      "padId": "pcb_smtpad_323"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "A1",
+      "expectedRelativeXYmm": [
+        6.0,
+        3.2
+      ],
+      "actualXYmm": [
+        -13.800011999999995,
+        1.3498919999999996
+      ],
+      "errorMm": 0.00010866462165832165,
+      "sourcePortId": "source_port_324",
+      "padId": "pcb_smtpad_324"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "B1",
+      "expectedRelativeXYmm": [
+        5.2,
+        3.2
+      ],
+      "actualXYmm": [
+        -14.600111999999996,
+        1.3498919999999996
+      ],
+      "errorMm": 0.00015558920270994982,
+      "sourcePortId": "source_port_325",
+      "padId": "pcb_smtpad_325"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "C1",
+      "expectedRelativeXYmm": [
+        4.4,
+        3.2
+      ],
+      "actualXYmm": [
+        -15.399957999999996,
+        1.3498919999999996
+      ],
+      "errorMm": 0.00011587924749598908,
+      "sourcePortId": "source_port_326",
+      "padId": "pcb_smtpad_326"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "D1",
+      "expectedRelativeXYmm": [
+        3.6,
+        3.2
+      ],
+      "actualXYmm": [
+        -16.200058,
+        1.349892
+      ],
+      "errorMm": 0.00012258874336684827,
+      "sourcePortId": "source_port_327",
+      "padId": "pcb_smtpad_327"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "E1",
+      "expectedRelativeXYmm": [
+        2.8000000000000003,
+        3.2
+      ],
+      "actualXYmm": [
+        -16.999903999999997,
+        1.349892
+      ],
+      "errorMm": 0.00014449913494560596,
+      "sourcePortId": "source_port_328",
+      "padId": "pcb_smtpad_328"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "F1",
+      "expectedRelativeXYmm": [
+        2.0,
+        3.2
+      ],
+      "actualXYmm": [
+        -17.800003999999998,
+        1.349892
+      ],
+      "errorMm": 0.00010807404868931184,
+      "sourcePortId": "source_port_329",
+      "padId": "pcb_smtpad_329"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "G1",
+      "expectedRelativeXYmm": [
+        1.2000000000000002,
+        3.2
+      ],
+      "actualXYmm": [
+        -18.600103999999995,
+        1.3498920000000005
+      ],
+      "errorMm": 0.00014993331851030625,
+      "sourcePortId": "source_port_330",
+      "padId": "pcb_smtpad_330"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "H1",
+      "expectedRelativeXYmm": [
+        0.4,
+        3.2
+      ],
+      "actualXYmm": [
+        -19.399949999999997,
+        1.3498920000000005
+      ],
+      "errorMm": 0.00011901260437458296,
+      "sourcePortId": "source_port_331",
+      "padId": "pcb_smtpad_331"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "J1",
+      "expectedRelativeXYmm": [
+        -0.4,
+        3.2
+      ],
+      "actualXYmm": [
+        -20.200049999999997,
+        1.3498920000000005
+      ],
+      "errorMm": 0.00011901260437458296,
+      "sourcePortId": "source_port_332",
+      "padId": "pcb_smtpad_332"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "K1",
+      "expectedRelativeXYmm": [
+        -1.2000000000000002,
+        3.2
+      ],
+      "actualXYmm": [
+        -20.999895999999996,
+        1.3498920000000005
+      ],
+      "errorMm": 0.00014993331851277056,
+      "sourcePortId": "source_port_333",
+      "padId": "pcb_smtpad_333"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "L1",
+      "expectedRelativeXYmm": [
+        -2.0,
+        3.2
+      ],
+      "actualXYmm": [
+        -21.799995999999997,
+        1.349892000000001
+      ],
+      "errorMm": 0.00010807404868842426,
+      "sourcePortId": "source_port_334",
+      "padId": "pcb_smtpad_334"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "M1",
+      "expectedRelativeXYmm": [
+        -2.8000000000000003,
+        3.2
+      ],
+      "actualXYmm": [
+        -22.600095999999997,
+        1.349892000000001
+      ],
+      "errorMm": 0.00014449913494494213,
+      "sourcePortId": "source_port_335",
+      "padId": "pcb_smtpad_335"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "N1",
+      "expectedRelativeXYmm": [
+        -3.6,
+        3.2
+      ],
+      "actualXYmm": [
+        -23.399941999999996,
+        1.349892000000001
+      ],
+      "errorMm": 0.00012258874336606578,
+      "sourcePortId": "source_port_336",
+      "padId": "pcb_smtpad_336"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "P1",
+      "expectedRelativeXYmm": [
+        -4.4,
+        3.2
+      ],
+      "actualXYmm": [
+        -24.200041999999996,
+        1.3498920000000014
+      ],
+      "errorMm": 0.00011587924749368967,
+      "sourcePortId": "source_port_337",
+      "padId": "pcb_smtpad_337"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "R1",
+      "expectedRelativeXYmm": [
+        -5.2,
+        3.2
+      ],
+      "actualXYmm": [
+        -24.999887999999995,
+        1.3498920000000014
+      ],
+      "errorMm": 0.0001555892027112742,
+      "sourcePortId": "source_port_338",
+      "padId": "pcb_smtpad_338"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "T1",
+      "expectedRelativeXYmm": [
+        -6.0,
+        3.2
+      ],
+      "actualXYmm": [
+        -25.799987999999995,
+        1.3498920000000014
+      ],
+      "errorMm": 0.0001086646216569485,
+      "sourcePortId": "source_port_339",
+      "padId": "pcb_smtpad_339"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "A2",
+      "expectedRelativeXYmm": [
+        6.0,
+        2.4000000000000004
+      ],
+      "actualXYmm": [
+        -13.800011999999997,
+        0.5500459999999996
+      ],
+      "errorMm": 4.753945729491039e-05,
+      "sourcePortId": "source_port_340",
+      "padId": "pcb_smtpad_340"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "B2",
+      "expectedRelativeXYmm": [
+        5.2,
+        2.4000000000000004
+      ],
+      "actualXYmm": [
+        -14.600111999999998,
+        0.5500459999999996
+      ],
+      "errorMm": 0.00012107848694141148,
+      "sourcePortId": "source_port_341",
+      "padId": "pcb_smtpad_341"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "C2",
+      "expectedRelativeXYmm": [
+        4.4,
+        2.4000000000000004
+      ],
+      "actualXYmm": [
+        -15.399957999999998,
+        0.5500459999999996
+      ],
+      "errorMm": 6.228964600793028e-05,
+      "sourcePortId": "source_port_342",
+      "padId": "pcb_smtpad_342"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "D2",
+      "expectedRelativeXYmm": [
+        3.6,
+        2.4000000000000004
+      ],
+      "actualXYmm": [
+        -16.200058,
+        0.550046
+      ],
+      "errorMm": 7.402702209399992e-05,
+      "sourcePortId": "source_port_343",
+      "padId": "pcb_smtpad_343"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "E2",
+      "expectedRelativeXYmm": [
+        2.8000000000000003,
+        2.4000000000000004
+      ],
+      "actualXYmm": [
+        -16.999903999999997,
+        0.550046
+      ],
+      "errorMm": 0.00010645186705676425,
+      "sourcePortId": "source_port_344",
+      "padId": "pcb_smtpad_344"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "F2",
+      "expectedRelativeXYmm": [
+        2.0,
+        2.4000000000000004
+      ],
+      "actualXYmm": [
+        -17.800003999999998,
+        0.550046
+      ],
+      "errorMm": 4.6173585521836115e-05,
+      "sourcePortId": "source_port_345",
+      "padId": "pcb_smtpad_345"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "G2",
+      "expectedRelativeXYmm": [
+        1.2000000000000002,
+        2.4000000000000004
+      ],
+      "actualXYmm": [
+        -18.600103999999998,
+        0.5500460000000005
+      ],
+      "errorMm": 0.00011371895180765279,
+      "sourcePortId": "source_port_346",
+      "padId": "pcb_smtpad_346"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "H2",
+      "expectedRelativeXYmm": [
+        0.4,
+        2.4000000000000004
+      ],
+      "actualXYmm": [
+        -19.399949999999997,
+        0.5500460000000005
+      ],
+      "errorMm": 6.79411510058547e-05,
+      "sourcePortId": "source_port_347",
+      "padId": "pcb_smtpad_347"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "J2",
+      "expectedRelativeXYmm": [
+        -0.4,
+        2.4000000000000004
+      ],
+      "actualXYmm": [
+        -20.200049999999997,
+        0.5500460000000005
+      ],
+      "errorMm": 6.79411510058547e-05,
+      "sourcePortId": "source_port_348",
+      "padId": "pcb_smtpad_348"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "K2",
+      "expectedRelativeXYmm": [
+        -1.2000000000000002,
+        2.4000000000000004
+      ],
+      "actualXYmm": [
+        -20.999895999999996,
+        0.5500460000000005
+      ],
+      "errorMm": 0.00011371895180765279,
+      "sourcePortId": "source_port_349",
+      "padId": "pcb_smtpad_349"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "L2",
+      "expectedRelativeXYmm": [
+        -2.0,
+        2.4000000000000004
+      ],
+      "actualXYmm": [
+        -21.799995999999997,
+        0.5500460000000009
+      ],
+      "errorMm": 4.617358552272096e-05,
+      "sourcePortId": "source_port_350",
+      "padId": "pcb_smtpad_350"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "M2",
+      "expectedRelativeXYmm": [
+        -2.8000000000000003,
+        2.4000000000000004
+      ],
+      "actualXYmm": [
+        -22.600095999999997,
+        0.5500460000000009
+      ],
+      "errorMm": 0.00010645186705714805,
+      "sourcePortId": "source_port_351",
+      "padId": "pcb_smtpad_351"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "N2",
+      "expectedRelativeXYmm": [
+        -3.6,
+        2.4000000000000004
+      ],
+      "actualXYmm": [
+        -23.399941999999996,
+        0.5500460000000009
+      ],
+      "errorMm": 7.402702209455183e-05,
+      "sourcePortId": "source_port_352",
+      "padId": "pcb_smtpad_352"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "P2",
+      "expectedRelativeXYmm": [
+        -4.4,
+        2.4000000000000004
+      ],
+      "actualXYmm": [
+        -24.200041999999996,
+        0.5500460000000014
+      ],
+      "errorMm": 6.22896460092421e-05,
+      "sourcePortId": "source_port_353",
+      "padId": "pcb_smtpad_353"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "R2",
+      "expectedRelativeXYmm": [
+        -5.2,
+        2.4000000000000004
+      ],
+      "actualXYmm": [
+        -24.999888,
+        0.5500460000000014
+      ],
+      "errorMm": 0.00012107848694044319,
+      "sourcePortId": "source_port_354",
+      "padId": "pcb_smtpad_354"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "T2",
+      "expectedRelativeXYmm": [
+        -6.0,
+        2.4000000000000004
+      ],
+      "actualXYmm": [
+        -25.799988,
+        0.5500460000000014
+      ],
+      "errorMm": 4.753945729618083e-05,
+      "sourcePortId": "source_port_355",
+      "padId": "pcb_smtpad_355"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "A3",
+      "expectedRelativeXYmm": [
+        6.0,
+        1.6
+      ],
+      "actualXYmm": [
+        -13.800011999999997,
+        -0.25005400000000066
+      ],
+      "errorMm": 5.531726674481816e-05,
+      "sourcePortId": "source_port_356",
+      "padId": "pcb_smtpad_356"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "B3",
+      "expectedRelativeXYmm": [
+        5.2,
+        1.6
+      ],
+      "actualXYmm": [
+        -14.600111999999998,
+        -0.25005400000000044
+      ],
+      "errorMm": 0.0001243382483398424,
+      "sourcePortId": "source_port_357",
+      "padId": "pcb_smtpad_357"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "C3",
+      "expectedRelativeXYmm": [
+        4.4,
+        1.6
+      ],
+      "actualXYmm": [
+        -15.399957999999998,
+        -0.25005400000000044
+      ],
+      "errorMm": 6.841052550589011e-05,
+      "sourcePortId": "source_port_358",
+      "padId": "pcb_smtpad_358"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "D3",
+      "expectedRelativeXYmm": [
+        3.6,
+        1.6
+      ],
+      "actualXYmm": [
+        -16.200058,
+        -0.2500540000000002
+      ],
+      "errorMm": 7.924645102614684e-05,
+      "sourcePortId": "source_port_359",
+      "padId": "pcb_smtpad_359"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "E3",
+      "expectedRelativeXYmm": [
+        2.8000000000000003,
+        1.6
+      ],
+      "actualXYmm": [
+        -16.999903999999997,
+        -0.250054
+      ],
+      "errorMm": 0.00011014535850402852,
+      "sourcePortId": "source_port_360",
+      "padId": "pcb_smtpad_360"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "F3",
+      "expectedRelativeXYmm": [
+        2.0,
+        1.6
+      ],
+      "actualXYmm": [
+        -17.800003999999998,
+        -0.250054
+      ],
+      "errorMm": 5.414794548320621e-05,
+      "sourcePortId": "source_port_361",
+      "padId": "pcb_smtpad_361"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "G3",
+      "expectedRelativeXYmm": [
+        1.2000000000000002,
+        1.6
+      ],
+      "actualXYmm": [
+        -18.600103999999998,
+        -0.2500539999999998
+      ],
+      "errorMm": 0.00011718361660350127,
+      "sourcePortId": "source_port_362",
+      "padId": "pcb_smtpad_362"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "H3",
+      "expectedRelativeXYmm": [
+        0.4,
+        1.6
+      ],
+      "actualXYmm": [
+        -19.399949999999997,
+        -0.25005399999999955
+      ],
+      "errorMm": 7.359347797204241e-05,
+      "sourcePortId": "source_port_363",
+      "padId": "pcb_smtpad_363"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "J3",
+      "expectedRelativeXYmm": [
+        -0.4,
+        1.6
+      ],
+      "actualXYmm": [
+        -20.200049999999997,
+        -0.25005399999999955
+      ],
+      "errorMm": 7.359347797204241e-05,
+      "sourcePortId": "source_port_364",
+      "padId": "pcb_smtpad_364"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "K3",
+      "expectedRelativeXYmm": [
+        -1.2000000000000002,
+        1.6
+      ],
+      "actualXYmm": [
+        -20.999895999999996,
+        -0.25005399999999933
+      ],
+      "errorMm": 0.00011718361660329663,
+      "sourcePortId": "source_port_365",
+      "padId": "pcb_smtpad_365"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "L3",
+      "expectedRelativeXYmm": [
+        -2.0,
+        1.6
+      ],
+      "actualXYmm": [
+        -21.799995999999997,
+        -0.2500539999999991
+      ],
+      "errorMm": 5.4147945482320455e-05,
+      "sourcePortId": "source_port_366",
+      "padId": "pcb_smtpad_366"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "M3",
+      "expectedRelativeXYmm": [
+        -2.8000000000000003,
+        1.6
+      ],
+      "actualXYmm": [
+        -22.600095999999997,
+        -0.2500539999999991
+      ],
+      "errorMm": 0.00011014535850359307,
+      "sourcePortId": "source_port_367",
+      "padId": "pcb_smtpad_367"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "N3",
+      "expectedRelativeXYmm": [
+        -3.6,
+        1.6
+      ],
+      "actualXYmm": [
+        -23.399941999999996,
+        -0.2500539999999989
+      ],
+      "errorMm": 7.924645102523901e-05,
+      "sourcePortId": "source_port_368",
+      "padId": "pcb_smtpad_368"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "P3",
+      "expectedRelativeXYmm": [
+        -4.4,
+        1.6
+      ],
+      "actualXYmm": [
+        -24.200041999999996,
+        -0.25005399999999867
+      ],
+      "errorMm": 6.841052550448794e-05,
+      "sourcePortId": "source_port_369",
+      "padId": "pcb_smtpad_369"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "R3",
+      "expectedRelativeXYmm": [
+        -5.2,
+        1.6
+      ],
+      "actualXYmm": [
+        -24.999888,
+        -0.25005399999999867
+      ],
+      "errorMm": 0.00012433824833747085,
+      "sourcePortId": "source_port_370",
+      "padId": "pcb_smtpad_370"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "T3",
+      "expectedRelativeXYmm": [
+        -6.0,
+        1.6
+      ],
+      "actualXYmm": [
+        -25.799988,
+        -0.25005399999999844
+      ],
+      "errorMm": 5.5317266742265245e-05,
+      "sourcePortId": "source_port_371",
+      "padId": "pcb_smtpad_371"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "A7",
+      "expectedRelativeXYmm": [
+        6.0,
+        -1.6
+      ],
+      "actualXYmm": [
+        -13.800011999999997,
+        -3.4499460000000006
+      ],
+      "errorMm": 5.531726674286734e-05,
+      "sourcePortId": "source_port_372",
+      "padId": "pcb_smtpad_372"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "B7",
+      "expectedRelativeXYmm": [
+        5.2,
+        -1.6
+      ],
+      "actualXYmm": [
+        -14.600111999999998,
+        -3.4499460000000006
+      ],
+      "errorMm": 0.00012433824833907095,
+      "sourcePortId": "source_port_373",
+      "padId": "pcb_smtpad_373"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "C7",
+      "expectedRelativeXYmm": [
+        4.4,
+        -1.6
+      ],
+      "actualXYmm": [
+        -15.399957999999998,
+        -3.4499460000000006
+      ],
+      "errorMm": 6.841052550448794e-05,
+      "sourcePortId": "source_port_374",
+      "padId": "pcb_smtpad_374"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "D7",
+      "expectedRelativeXYmm": [
+        3.6,
+        -1.6
+      ],
+      "actualXYmm": [
+        -16.200058,
+        -3.4499460000000006
+      ],
+      "errorMm": 7.924645102508771e-05,
+      "sourcePortId": "source_port_375",
+      "padId": "pcb_smtpad_375"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "E7",
+      "expectedRelativeXYmm": [
+        2.8000000000000003,
+        -1.6
+      ],
+      "actualXYmm": [
+        -16.999903999999997,
+        -3.449946
+      ],
+      "errorMm": 0.00011014535850359307,
+      "sourcePortId": "source_port_376",
+      "padId": "pcb_smtpad_376"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "F7",
+      "expectedRelativeXYmm": [
+        2.0,
+        -1.6
+      ],
+      "actualXYmm": [
+        -17.800003999999998,
+        -3.449946
+      ],
+      "errorMm": 5.4147945482320455e-05,
+      "sourcePortId": "source_port_377",
+      "padId": "pcb_smtpad_377"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "G7",
+      "expectedRelativeXYmm": [
+        1.2000000000000002,
+        -1.6
+      ],
+      "actualXYmm": [
+        -18.600103999999998,
+        -3.4499459999999997
+      ],
+      "errorMm": 0.00011718361660339895,
+      "sourcePortId": "source_port_378",
+      "padId": "pcb_smtpad_378"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "H7",
+      "expectedRelativeXYmm": [
+        0.4,
+        -1.6
+      ],
+      "actualXYmm": [
+        -19.399949999999997,
+        -3.4499459999999997
+      ],
+      "errorMm": 7.359347797204241e-05,
+      "sourcePortId": "source_port_379",
+      "padId": "pcb_smtpad_379"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "J7",
+      "expectedRelativeXYmm": [
+        -0.4,
+        -1.6
+      ],
+      "actualXYmm": [
+        -20.200049999999997,
+        -3.4499459999999997
+      ],
+      "errorMm": 7.359347797204241e-05,
+      "sourcePortId": "source_port_380",
+      "padId": "pcb_smtpad_380"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "K7",
+      "expectedRelativeXYmm": [
+        -1.2000000000000002,
+        -1.6
+      ],
+      "actualXYmm": [
+        -20.999895999999996,
+        -3.4499459999999997
+      ],
+      "errorMm": 0.00011718361660339895,
+      "sourcePortId": "source_port_381",
+      "padId": "pcb_smtpad_381"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "L7",
+      "expectedRelativeXYmm": [
+        -2.0,
+        -1.6
+      ],
+      "actualXYmm": [
+        -21.799995999999997,
+        -3.4499459999999993
+      ],
+      "errorMm": 5.414794548320621e-05,
+      "sourcePortId": "source_port_382",
+      "padId": "pcb_smtpad_382"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "M7",
+      "expectedRelativeXYmm": [
+        -2.8000000000000003,
+        -1.6
+      ],
+      "actualXYmm": [
+        -22.600095999999997,
+        -3.4499459999999993
+      ],
+      "errorMm": 0.00011014535850402852,
+      "sourcePortId": "source_port_383",
+      "padId": "pcb_smtpad_383"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "N7",
+      "expectedRelativeXYmm": [
+        -3.6,
+        -1.6
+      ],
+      "actualXYmm": [
+        -23.399941999999996,
+        -3.449945999999999
+      ],
+      "errorMm": 7.924645102629816e-05,
+      "sourcePortId": "source_port_384",
+      "padId": "pcb_smtpad_384"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "P7",
+      "expectedRelativeXYmm": [
+        -4.4,
+        -1.6
+      ],
+      "actualXYmm": [
+        -24.200041999999996,
+        -3.449945999999999
+      ],
+      "errorMm": 6.841052550589011e-05,
+      "sourcePortId": "source_port_385",
+      "padId": "pcb_smtpad_385"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "R7",
+      "expectedRelativeXYmm": [
+        -5.2,
+        -1.6
+      ],
+      "actualXYmm": [
+        -24.999888,
+        -3.449945999999999
+      ],
+      "errorMm": 0.00012433824833824235,
+      "sourcePortId": "source_port_386",
+      "padId": "pcb_smtpad_386"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "T7",
+      "expectedRelativeXYmm": [
+        -6.0,
+        -1.6
+      ],
+      "actualXYmm": [
+        -25.799988,
+        -3.449945999999999
+      ],
+      "errorMm": 5.5317266744216056e-05,
+      "sourcePortId": "source_port_387",
+      "padId": "pcb_smtpad_387"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "A8",
+      "expectedRelativeXYmm": [
+        6.0,
+        -2.4000000000000004
+      ],
+      "actualXYmm": [
+        -13.800011999999997,
+        -4.250046000000001
+      ],
+      "errorMm": 4.753945729705893e-05,
+      "sourcePortId": "source_port_388",
+      "padId": "pcb_smtpad_388"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "B8",
+      "expectedRelativeXYmm": [
+        5.2,
+        -2.4000000000000004
+      ],
+      "actualXYmm": [
+        -14.600111999999998,
+        -4.250046000000001
+      ],
+      "errorMm": 0.00012107848694225507,
+      "sourcePortId": "source_port_389",
+      "padId": "pcb_smtpad_389"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "C8",
+      "expectedRelativeXYmm": [
+        4.4,
+        -2.4000000000000004
+      ],
+      "actualXYmm": [
+        -15.399957999999998,
+        -4.250046000000001
+      ],
+      "errorMm": 6.228964600957006e-05,
+      "sourcePortId": "source_port_390",
+      "padId": "pcb_smtpad_390"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "D8",
+      "expectedRelativeXYmm": [
+        3.6,
+        -2.4000000000000004
+      ],
+      "actualXYmm": [
+        -16.200058,
+        -4.250046
+      ],
+      "errorMm": 7.402702209455183e-05,
+      "sourcePortId": "source_port_391",
+      "padId": "pcb_smtpad_391"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "E8",
+      "expectedRelativeXYmm": [
+        2.8000000000000003,
+        -2.4000000000000004
+      ],
+      "actualXYmm": [
+        -16.999903999999997,
+        -4.250046
+      ],
+      "errorMm": 0.00010645186705714805,
+      "sourcePortId": "source_port_392",
+      "padId": "pcb_smtpad_392"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "F8",
+      "expectedRelativeXYmm": [
+        2.0,
+        -2.4000000000000004
+      ],
+      "actualXYmm": [
+        -17.800003999999998,
+        -4.250046
+      ],
+      "errorMm": 4.617358552272096e-05,
+      "sourcePortId": "source_port_393",
+      "padId": "pcb_smtpad_393"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "G8",
+      "expectedRelativeXYmm": [
+        1.2000000000000002,
+        -2.4000000000000004
+      ],
+      "actualXYmm": [
+        -18.600103999999998,
+        -4.250045999999999
+      ],
+      "errorMm": 0.00011371895180747315,
+      "sourcePortId": "source_port_394",
+      "padId": "pcb_smtpad_394"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "H8",
+      "expectedRelativeXYmm": [
+        0.4,
+        -2.4000000000000004
+      ],
+      "actualXYmm": [
+        -19.399949999999997,
+        -4.250045999999999
+      ],
+      "errorMm": 6.794115100555403e-05,
+      "sourcePortId": "source_port_395",
+      "padId": "pcb_smtpad_395"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "J8",
+      "expectedRelativeXYmm": [
+        -0.4,
+        -2.4000000000000004
+      ],
+      "actualXYmm": [
+        -20.200049999999997,
+        -4.250045999999999
+      ],
+      "errorMm": 6.794115100555403e-05,
+      "sourcePortId": "source_port_396",
+      "padId": "pcb_smtpad_396"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "K8",
+      "expectedRelativeXYmm": [
+        -1.2000000000000002,
+        -2.4000000000000004
+      ],
+      "actualXYmm": [
+        -20.999895999999996,
+        -4.250045999999999
+      ],
+      "errorMm": 0.00011371895180747315,
+      "sourcePortId": "source_port_397",
+      "padId": "pcb_smtpad_397"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "L8",
+      "expectedRelativeXYmm": [
+        -2.0,
+        -2.4000000000000004
+      ],
+      "actualXYmm": [
+        -21.799995999999997,
+        -4.250045999999999
+      ],
+      "errorMm": 4.6173585521836115e-05,
+      "sourcePortId": "source_port_398",
+      "padId": "pcb_smtpad_398"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "M8",
+      "expectedRelativeXYmm": [
+        -2.8000000000000003,
+        -2.4000000000000004
+      ],
+      "actualXYmm": [
+        -22.600095999999997,
+        -4.250045999999999
+      ],
+      "errorMm": 0.00010645186705676425,
+      "sourcePortId": "source_port_399",
+      "padId": "pcb_smtpad_399"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "N8",
+      "expectedRelativeXYmm": [
+        -3.6,
+        -2.4000000000000004
+      ],
+      "actualXYmm": [
+        -23.399941999999996,
+        -4.250045999999999
+      ],
+      "errorMm": 7.402702209399992e-05,
+      "sourcePortId": "source_port_400",
+      "padId": "pcb_smtpad_400"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "P8",
+      "expectedRelativeXYmm": [
+        -4.4,
+        -2.4000000000000004
+      ],
+      "actualXYmm": [
+        -24.200041999999996,
+        -4.250045999999999
+      ],
+      "errorMm": 6.228964600825824e-05,
+      "sourcePortId": "source_port_401",
+      "padId": "pcb_smtpad_401"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "R8",
+      "expectedRelativeXYmm": [
+        -5.2,
+        -2.4000000000000004
+      ],
+      "actualXYmm": [
+        -24.999888,
+        -4.250045999999999
+      ],
+      "errorMm": 0.00012107848693993703,
+      "sourcePortId": "source_port_402",
+      "padId": "pcb_smtpad_402"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "T8",
+      "expectedRelativeXYmm": [
+        -6.0,
+        -2.4000000000000004
+      ],
+      "actualXYmm": [
+        -25.799988,
+        -4.250045999999999
+      ],
+      "errorMm": 4.7539457294891705e-05,
+      "sourcePortId": "source_port_403",
+      "padId": "pcb_smtpad_403"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "A9",
+      "expectedRelativeXYmm": [
+        6.0,
+        -3.2
+      ],
+      "actualXYmm": [
+        -13.800011999999999,
+        -5.049892000000001
+      ],
+      "errorMm": 0.0001086646216569485,
+      "sourcePortId": "source_port_404",
+      "padId": "pcb_smtpad_404"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "B9",
+      "expectedRelativeXYmm": [
+        5.2,
+        -3.2
+      ],
+      "actualXYmm": [
+        -14.600112,
+        -5.049892000000001
+      ],
+      "errorMm": 0.0001555892027112742,
+      "sourcePortId": "source_port_405",
+      "padId": "pcb_smtpad_405"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "C9",
+      "expectedRelativeXYmm": [
+        4.4,
+        -3.2
+      ],
+      "actualXYmm": [
+        -15.399957999999998,
+        -5.049892000000001
+      ],
+      "errorMm": 0.00011587924749368967,
+      "sourcePortId": "source_port_406",
+      "padId": "pcb_smtpad_406"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "D9",
+      "expectedRelativeXYmm": [
+        3.6,
+        -3.2
+      ],
+      "actualXYmm": [
+        -16.200058,
+        -5.049892
+      ],
+      "errorMm": 0.000122588743366457,
+      "sourcePortId": "source_port_407",
+      "padId": "pcb_smtpad_407"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "E9",
+      "expectedRelativeXYmm": [
+        2.8000000000000003,
+        -3.2
+      ],
+      "actualXYmm": [
+        -16.999903999999997,
+        -5.049892
+      ],
+      "errorMm": 0.00014449913494527403,
+      "sourcePortId": "source_port_408",
+      "padId": "pcb_smtpad_408"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "F9",
+      "expectedRelativeXYmm": [
+        2.0,
+        -3.2
+      ],
+      "actualXYmm": [
+        -17.800003999999998,
+        -5.049892
+      ],
+      "errorMm": 0.00010807404868886805,
+      "sourcePortId": "source_port_409",
+      "padId": "pcb_smtpad_409"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "G9",
+      "expectedRelativeXYmm": [
+        1.2000000000000002,
+        -3.2
+      ],
+      "actualXYmm": [
+        -18.600103999999998,
+        -5.049892
+      ],
+      "errorMm": 0.00014993331851277056,
+      "sourcePortId": "source_port_410",
+      "padId": "pcb_smtpad_410"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "H9",
+      "expectedRelativeXYmm": [
+        0.4,
+        -3.2
+      ],
+      "actualXYmm": [
+        -19.399949999999997,
+        -5.049892
+      ],
+      "errorMm": 0.00011901260437458296,
+      "sourcePortId": "source_port_411",
+      "padId": "pcb_smtpad_411"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "J9",
+      "expectedRelativeXYmm": [
+        -0.4,
+        -3.2
+      ],
+      "actualXYmm": [
+        -20.200049999999997,
+        -5.049892
+      ],
+      "errorMm": 0.00011901260437458296,
+      "sourcePortId": "source_port_412",
+      "padId": "pcb_smtpad_412"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "K9",
+      "expectedRelativeXYmm": [
+        -1.2000000000000002,
+        -3.2
+      ],
+      "actualXYmm": [
+        -20.999896,
+        -5.049892
+      ],
+      "errorMm": 0.00014993331851030625,
+      "sourcePortId": "source_port_413",
+      "padId": "pcb_smtpad_413"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "L9",
+      "expectedRelativeXYmm": [
+        -2.0,
+        -3.2
+      ],
+      "actualXYmm": [
+        -21.799995999999997,
+        -5.049892
+      ],
+      "errorMm": 0.00010807404868886805,
+      "sourcePortId": "source_port_414",
+      "padId": "pcb_smtpad_414"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "M9",
+      "expectedRelativeXYmm": [
+        -2.8000000000000003,
+        -3.2
+      ],
+      "actualXYmm": [
+        -22.600095999999997,
+        -5.049892
+      ],
+      "errorMm": 0.00014449913494527403,
+      "sourcePortId": "source_port_415",
+      "padId": "pcb_smtpad_415"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "N9",
+      "expectedRelativeXYmm": [
+        -3.6,
+        -3.2
+      ],
+      "actualXYmm": [
+        -23.399941999999996,
+        -5.049892
+      ],
+      "errorMm": 0.000122588743366457,
+      "sourcePortId": "source_port_416",
+      "padId": "pcb_smtpad_416"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "P9",
+      "expectedRelativeXYmm": [
+        -4.4,
+        -3.2
+      ],
+      "actualXYmm": [
+        -24.200041999999996,
+        -5.049891999999999
+      ],
+      "errorMm": 0.00011587924749534524,
+      "sourcePortId": "source_port_417",
+      "padId": "pcb_smtpad_417"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "R9",
+      "expectedRelativeXYmm": [
+        -5.2,
+        -3.2
+      ],
+      "actualXYmm": [
+        -24.999888,
+        -5.049891999999999
+      ],
+      "errorMm": 0.00015558920270994982,
+      "sourcePortId": "source_port_418",
+      "padId": "pcb_smtpad_418"
+    },
+    {
+      "ref": "U_DDR",
+      "ball": "T9",
+      "expectedRelativeXYmm": [
+        -6.0,
+        -3.2
+      ],
+      "actualXYmm": [
+        -25.799988,
+        -5.049891999999999
+      ],
+      "errorMm": 0.00010866462165832165,
+      "sourcePortId": "source_port_419",
+      "padId": "pcb_smtpad_419"
+    }
+  ],
+  "cpuA1NativeCorner": "NW",
+  "ramA1NativeCorner": "NE",
+  "nativeTopBoth": true,
+  "nativeOrCplChanged": false,
+  "factoryLibraryZeroAngleKnown": false,
+  "physicalAssemblyQualified": false
+}

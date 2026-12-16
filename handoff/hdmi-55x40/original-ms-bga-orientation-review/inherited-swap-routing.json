@@ -1,0 +1,56 @@
+{
+  "sourcePath": "source/pipeline/module/ddr/ddr-cpu-ram.routed.json",
+  "sourceSha256": "09fd4ae8e3576e8f91df137a2935ea65a7adbab35bd43a0753491e4327753866",
+  "connections": [
+    {
+      "name": "channel_source_trace_16",
+      "source_trace_id": "channel_source_trace_16",
+      "nominalTraceWidth": 0.102,
+      "width": 0.102,
+      "pointsToConnect": [
+        {
+          "x": -49.200041999999996,
+          "y": 11.550058,
+          "layer": "top",
+          "pointId": "channel_pcb_port_67",
+          "pcb_port_id": "channel_pcb_port_67",
+          "port_selector": "U1.P4"
+        },
+        {
+          "x": -68.000004,
+          "y": 12.749954,
+          "layer": "top",
+          "pointId": "channel_pcb_port_393",
+          "pcb_port_id": "channel_pcb_port_393",
+          "port_selector": "U_DDR.F8"
+        }
+      ]
+    },
+    {
+      "name": "channel_source_trace_20",
+      "source_trace_id": "channel_source_trace_20",
+      "nominalTraceWidth": 0.102,
+      "width": 0.102,
+      "pointsToConnect": [
+        {
+          "x": -50.799988,
+          "y": 12.349904,
+          "layer": "top",
+          "pointId": "channel_pcb_port_30",
+          "pcb_port_id": "channel_pcb_port_30",
+          "port_selector": "U1.N2"
+        },
+        {
+          "x": -69.59995,
+          "y": 13.550054,
+          "layer": "top",
+          "pointId": "channel_pcb_port_379",
+          "pcb_port_id": "channel_pcb_port_379",
+          "port_selector": "U_DDR.H7"
+        }
+      ]
+    }
+  ],
+  "declaredIntentCommentFound": false,
+  "scope": "Routing endpoint provenance only; confirms this is inherited, not new native or audit mutation."
+}
