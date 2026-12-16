@@ -1,0 +1,70 @@
+{
+  "scope": "Actual source/compiled/MLO-bound initial PHY programming. Tap-equivalent shifts, not pad-level calibrated phase or setup/hold proof.",
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "MS107MloSha256": "b32ea3c2a8fa7d1680aca0cd61140a97522297aa05bff5cbd0b3771d68b592b6",
+  "compiledDataWords": [
+    56,
+    68,
+    0,
+    0,
+    148,
+    125
+  ],
+  "sourceWritesToBothDataMacros": true,
+  "sourceConfigWriterSha256": "eb4908aec03cabd8c12850835da70ad112e8072a65919e4d0066354b53ef8d17",
+  "sourceMacroHeaderSha256": "9d4bb526f098f70982d3a3ae3191eafb163d89eea71fac87f94ec5ebeac46ec0",
+  "clockMHz": 400,
+  "clockCyclePs": 2500,
+  "unitsPerCycle": 256,
+  "tapEquivalentPs": 9.765625,
+  "readDqs": {
+    "hex": "0x38",
+    "ratio": 56,
+    "idealShiftPs": 546.875,
+    "trmPage": 975,
+    "table": "7-264"
+  },
+  "writeDqs": {
+    "hex": "0x44",
+    "ratio": 68,
+    "idealShiftPs": 664.0625,
+    "trmPage": 976,
+    "table": "7-266"
+  },
+  "writeData": {
+    "hex": "0x7d",
+    "ratio": 125,
+    "idealShiftPs": 1220.703125,
+    "trmPage": 979,
+    "table": "7-272"
+  },
+  "writeDataMinusWriteDqsIdealPs": 556.640625,
+  "readDqsGate": {
+    "hex": "0x94",
+    "ratio": 148,
+    "trmPage": 978,
+    "table": "7-271",
+    "numericUnitNotSeparatelyEstablishedByThisTable": true
+  },
+  "phyCtrl1": {
+    "hex": "0x100007",
+    "readLocalOdtBits": 0,
+    "readLocalOdt": "off",
+    "writeLocalOdtBits": 0,
+    "idleLocalOdtBits": 0,
+    "readLatencyField": 7,
+    "encodedRequiredLatencyCycles": 8,
+    "dynamicReceiverPowerdown": true,
+    "trmPages": [
+      964,
+      965
+    ]
+  },
+  "ratioRegistersListedWriteOnly": true,
+  "genericMmioreadbackNotAssumed": true,
+  "absolutePadLaunchOrCapturePhaseBound": false,
+  "pairedDqDqsSetupHoldQualified": false,
+  "whyNot": "Master/slave DLL and mux/base-clock phase, die/package delays, DQS gating, DRAM DQS-to-DQ skew/jitter and board calibration are not bounded by register fractions alone. Stockflight-only judgement does not apply these ratios.",
+  "firmwareChanged": false,
+  "hardwareTested": false
+}

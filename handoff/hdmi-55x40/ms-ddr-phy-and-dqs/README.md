@@ -1,0 +1,27 @@
+# Compiled PHY phase facts and periodic DQS analog templates
+
+No native, image, ratio, regulator or device change is made. Current context is originalMS native4f and the107-check image. `compiled-phy-phase.json` extends the source/object/linkedELF/bareSPL/MLO binding in the preceding `ms-ddr-configuration` packet.
+
+The actual data object is[0x38,0x44,0,0,0x94,0x7d]. The compiled writer applies it to both byte macros. TI TRM7-264/266/272 pp975/976/979 defines READ_DQS,WRITE_DQS andWRITE_DATA shift units as1/256 clock cycle. At400MHz, ideal tap-equivalents are546.875ps,664.0625ps and1220.703125ps; WRITE_DATA minusWRITE_DQS is556.640625ps. These register fractions do **not** establish absolute launch/capture phase at package balls: mux/base clocks, master/slave DLLs, gating, package paths, device skew and calibration remain. DQS gate0x94 is recorded without inventing a separately specified unit. The ratio registers are listed write-only; no blind readback/MMIO procedure is proposed.
+
+PHY_CTRL1=0x00100007 has read-localODT00, explicitly off in TRM7-254 pp964–965. Write/idlelocalODT are also00. Its read-latency field7 encodes required latency8 cycles, distinct from DRAMCL6. Dynamic receiver powerdown is enabled. These are configured intentions, not actual board readback or timing measurements.
+
+The completed200-case packet's worst AC160 crossings were write350ps/read307ps versus its stock1000ps threshold criterion. That flight-only judge does not use the above PHY phases, so those comparisons do not close setup/hold. This packet does not subtract a tap-equivalent from a simulated crossing and relabel it measured margin.
+
+## Separate DQS analog screen
+
+The driver imports the exact unchanged stock `simulate` and field model; stockmodule SHAda98d729e865eba63b7d137c24b7fdaf2f91dcef81e764c2799ecbf61c4e7772, final50wire projection1feea06015cd320fe32955e70a5880e8a7c3ee425aae9f98678f7fb4932821b9. All four actual DQS0/n0/1/n1 segmented routes are used independently. Because the stock function has one geometry shared by its channels, each leg forms a separately labeled geometrically-matched pair template; this is not a joint reconstruction of unequal physical legs. Layer/nearest-gap/via inputs come from that leg, with reversed traversal for read.
+
+52 full80-half-period periodic cases completed58.01s/one thread/368MB peakRSS under2GiB disk/8GiB address-space guards. All52 pass the declared screen:48write (three conditionalRon values43.21204272/43.912/44.61722672, DRAM Cdie2.3/3.7pF and staticODT120/60) and4read (DRAMRon40, CPU Cdie2.5pF assumption, source-backed localODToff). DRAM whole-package capacitance is not mislabeled as CPU receiver capacitance. Fixed source package capacitance/receiver0.5pF/1.5nH partition remains an assumption.
+
+Write threshold±0.32V follows Micron4Gb baseTable24 p48 using AC160, plus modeled single-endedVREF±0.16. For the CPU read endpoint,±0.32V is an explicit engineering comparison, not a claimed TI AC differential specification. The instantaneous±0.4V over/under screen is inherited as an engineering criterion, not a complete vendor overshoot-area test. Source ramps remain assumed200ps write/150ps read; the Slow selector does not guarantee them.
+
+After20 warmup half-periods, the evaluated20..77 half-periods settle within each1250ps interval: worst write threshold327ps, minimum settled tail923ps; read264ps/tail986ps. No threshold recrossing was observed in these templates. Read maximum over/under0.04208V; write peaks remain below the nominal rails. These tail durations are not receiver setup/hold margins.
+
+`run-status.json` and `summary.json` report separate completion and model verdicts. Raw logSHA98bb725eabf41fea3415102eb3b77937658e0704f1d1600524028de2c71cad01. The source-pinned coverage checker requires the exact52-record Cartesian matrix and contract, full80-bit setting, source/metadata/log/verdict agreement; seven controls include coupled-contract shrinkage and false-PASS rejection. Exit0 alone is not accepted. No burst preamble/postamble, gating, dynamic-ODT transition, external aggressor, actual nonlinearPVT or correlatedDQ/DQS phase qualification is claimed.
+
+`restore-replay.py <empty-directory> --python <Python-with-Numpy/SciPy>` restores inputs from the preceding committed capsule and copies the exact reviewed driver. It stages only; running the printed bounded command is explicit. The interpreter-path replacement changes the runner only, not numerical functions. Both source and input hashes remain pinned. No duplicate solver is launched by staging.
+
+## Physical/calibration closure
+
+Keep the current initial ratios unchanged until measured or vendor-supported calibration evidence exists. Record serial/native/image/fitting and supply/temperature/workload/instrument uncertainty. First confirm the compiled SPL walking-pattern/1GiB alias stop is not triggered and Linux reports the intended memory; stress the usable address range with HDMI/USB/SD activity. Then use the documented TI board-calibration workflow to characterize per-byte read/gate/write pass windows and their corners. Capture receiver-side DQS/DQ with calibrated loading and source/clock correlation; compare setup/hold using identified vendor AC/DC thresholds and slew derating. Record the actual selected phase/window before any reviewed firmware update. Periodic template pass, tap fractions and memory-test success alone are not full margin calibration.

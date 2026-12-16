@@ -1,0 +1,49 @@
+{
+  "differentialThresholdV": 0.32,
+  "evaluatedHalfPeriods": [
+    20,
+    78
+  ],
+  "halfPeriodPs": 1250,
+  "legs": [
+    "DDR_DQS0",
+    "DDR_DQSn0",
+    "DDR_DQS1",
+    "DDR_DQSn1"
+  ],
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "notModeled": [
+    "DQ/DQScorrelatedlaunchphase",
+    "burstpreamble/postamble/gating",
+    "ODTswitching/turnaround",
+    "jointasymmetricpairgeometry",
+    "PVTdriverIVandcalibratedSlowwaveforms",
+    "externalaggressors"
+  ],
+  "overshootScope": "Same instantaneousengineeringbound asstock, notfullvendorACovershootareaqualification",
+  "overshootUnderLimitV": 0.4,
+  "periodicBits": 80,
+  "readCpuCdiePf": 2.5,
+  "readRonOhm": 40.0,
+  "readRtt": "off (actualPHY_CTRL1localODTbits00)",
+  "scope": "Each actualDQSleg segmentedroute is a separately labeled geometrically-matched two-channel template. It is NOT a jointly reconstructed unequal-leg physical pair.",
+  "sourceAndReceiverPackageScope": "Stockfixedsource1pF/receiver0.5pF+1.5nH/Cdiepartition unchanged; CPUreadload2.5pF assumed. Does not claimwholeDRAMcap describesCPUreceiver.",
+  "sourceRampsPs": {
+    "read": 150,
+    "write": 200
+  },
+  "thresholdScope": "Write: MicronTable24p48 2*AC160; read: explicitengineeringcomparison, notTIguaranteedACdifflevel. Also check modeledsingleendedVREF\u00b1.16.",
+  "writeCdiePf": [
+    2.3,
+    3.7
+  ],
+  "writeRonOhm": [
+    43.21204272,
+    43.912,
+    44.61722672
+  ],
+  "writeStaticRttOhm": [
+    120.0,
+    60.0
+  ]
+}
