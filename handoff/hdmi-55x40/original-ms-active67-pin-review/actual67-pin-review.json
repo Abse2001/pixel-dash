@@ -1,0 +1,1476 @@
+{
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "componentCount": 10,
+  "physicalPinsChecked": 67,
+  "allPinFunctionsAndAuthoredNetsMatched": true,
+  "parts": [
+    {
+      "reference": "U_LS",
+      "source": {
+        "type": "source_component",
+        "source_component_id": "source_component_22",
+        "ftype": "simple_chip",
+        "name": "U_LS",
+        "manufacturer_part_number": "TPS22918DBVR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C131941"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "placement": {
+        "type": "pcb_component",
+        "pcb_component_id": "pcb_component_22",
+        "footprint_origin": {
+          "x": 20.800000000000004,
+          "y": 8.399999999999999
+        },
+        "center": {
+          "x": 20.800000000000004,
+          "y": 8.399999999999999
+        },
+        "width": 3.8000000000000043,
+        "height": 2.5,
+        "layer": "top",
+        "rotation": 0,
+        "source_component_id": "source_component_22",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "do_not_place": false,
+        "obstructs_within_bounds": true,
+        "is_allowed_to_be_off_board": false,
+        "pcb_group_id": "pcb_group_0",
+        "position_mode": "relative_to_group_anchor",
+        "positioned_relative_to_pcb_group_id": "pcb_group_0",
+        "display_offset_x": "-29.4mm",
+        "display_offset_y": "25.4mm",
+        "pin1_location": "rightside_bottom"
+      },
+      "pins": [
+        {
+          "pin": 1,
+          "primaryFunction": "VIN",
+          "actualNetNames": [
+            "VIN_5V"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net133",
+          "sourcePortId": "source_port_705",
+          "pcbPortId": "pcb_port_705",
+          "padId": "pcb_smtpad_713",
+          "XYmm": [
+            22.150000000000006,
+            7.449999999999998
+          ]
+        },
+        {
+          "pin": 2,
+          "primaryFunction": "GND",
+          "actualNetNames": [
+            "GND"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "sourcePortId": "source_port_706",
+          "pcbPortId": "pcb_port_706",
+          "padId": "pcb_smtpad_714",
+          "XYmm": [
+            22.150000000000006,
+            8.399999999999999
+          ]
+        },
+        {
+          "pin": 3,
+          "primaryFunction": "ON",
+          "actualNetNames": [
+            "GLOBAL_EN"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net150",
+          "sourcePortId": "source_port_707",
+          "pcbPortId": "pcb_port_707",
+          "padId": "pcb_smtpad_715",
+          "XYmm": [
+            22.150000000000006,
+            9.349999999999998
+          ]
+        },
+        {
+          "pin": 4,
+          "primaryFunction": "CT",
+          "actualNetNames": [
+            "PMIC_LSCT"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net151",
+          "sourcePortId": "source_port_708",
+          "pcbPortId": "pcb_port_708",
+          "padId": "pcb_smtpad_716",
+          "XYmm": [
+            19.450000000000003,
+            9.349999999999998
+          ]
+        },
+        {
+          "pin": 5,
+          "primaryFunction": "QOD",
+          "actualNetNames": [
+            "PMIC_AC"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net143",
+          "sourcePortId": "source_port_709",
+          "pcbPortId": "pcb_port_709",
+          "padId": "pcb_smtpad_717",
+          "XYmm": [
+            19.450000000000003,
+            8.399999999999999
+          ]
+        },
+        {
+          "pin": 6,
+          "primaryFunction": "VOUT",
+          "actualNetNames": [
+            "PMIC_AC"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net143",
+          "sourcePortId": "source_port_710",
+          "pcbPortId": "pcb_port_710",
+          "padId": "pcb_smtpad_718",
+          "XYmm": [
+            19.450000000000003,
+            7.449999999999998
+          ]
+        }
+      ],
+      "primaryTopReferenceToFootprintZeroOffsetDeg": 180,
+      "mirroringRequired": false,
+      "factoryLibraryZeroAngleQualified": false
+    },
+    {
+      "reference": "U_RUNPG",
+      "source": {
+        "type": "source_component",
+        "source_component_id": "source_component_32",
+        "ftype": "simple_chip",
+        "name": "U_RUNPG",
+        "manufacturer_part_number": "SN74LVC1G07DBVR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C7829"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "placement": {
+        "type": "pcb_component",
+        "pcb_component_id": "pcb_component_32",
+        "footprint_origin": {
+          "x": 18.1,
+          "y": -7.5
+        },
+        "center": {
+          "x": 18.1,
+          "y": -7.5
+        },
+        "width": 2.5,
+        "height": 3.7002000000000015,
+        "layer": "top",
+        "rotation": 90,
+        "source_component_id": "source_component_32",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "do_not_place": false,
+        "obstructs_within_bounds": true,
+        "is_allowed_to_be_off_board": false,
+        "pcb_group_id": "pcb_group_0",
+        "position_mode": "relative_to_group_anchor",
+        "positioned_relative_to_pcb_group_id": "pcb_group_0",
+        "display_offset_x": "-32.1mm",
+        "display_offset_y": "9.5mm",
+        "pin1_location": "rightside_bottom"
+      },
+      "pins": [
+        {
+          "pin": 1,
+          "primaryFunction": "NC",
+          "actualNetNames": [],
+          "netKey": null,
+          "sourcePortId": "source_port_729",
+          "pcbPortId": "pcb_port_729",
+          "padId": "pcb_smtpad_737",
+          "XYmm": [
+            19.05,
+            -6.1998999999999995
+          ]
+        },
+        {
+          "pin": 2,
+          "primaryFunction": "A",
+          "actualNetNames": [
+            "PMIC_PGOOD"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net146",
+          "sourcePortId": "source_port_730",
+          "pcbPortId": "pcb_port_730",
+          "padId": "pcb_smtpad_738",
+          "XYmm": [
+            18.1,
+            -6.1998999999999995
+          ]
+        },
+        {
+          "pin": 3,
+          "primaryFunction": "GND",
+          "actualNetNames": [
+            "GND"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "sourcePortId": "source_port_731",
+          "pcbPortId": "pcb_port_731",
+          "padId": "pcb_smtpad_739",
+          "XYmm": [
+            17.150000000000002,
+            -6.1998999999999995
+          ]
+        },
+        {
+          "pin": 4,
+          "primaryFunction": "Y-open-drain",
+          "actualNetNames": [
+            "RUN_PG"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net152",
+          "sourcePortId": "source_port_732",
+          "pcbPortId": "pcb_port_732",
+          "padId": "pcb_smtpad_740",
+          "XYmm": [
+            17.150000000000002,
+            -8.8001
+          ]
+        },
+        {
+          "pin": 5,
+          "primaryFunction": "VCC",
+          "actualNetNames": [
+            "VDDS_RTC"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net56",
+          "sourcePortId": "source_port_733",
+          "pcbPortId": "pcb_port_733",
+          "padId": "pcb_smtpad_741",
+          "XYmm": [
+            19.05,
+            -8.8001
+          ]
+        }
+      ],
+      "primaryTopReferenceToFootprintZeroOffsetDeg": 180,
+      "mirroringRequired": false,
+      "factoryLibraryZeroAngleQualified": false
+    },
+    {
+      "reference": "U_CPU_COLD",
+      "source": {
+        "type": "source_component",
+        "source_component_id": "source_component_198",
+        "ftype": "simple_chip",
+        "name": "U_CPU_COLD",
+        "manufacturer_part_number": "SN74LVC1G07DBVR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C7829"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "placement": {
+        "type": "pcb_component",
+        "pcb_component_id": "pcb_component_198",
+        "footprint_origin": {
+          "x": 1.4000000000000057,
+          "y": -15.1
+        },
+        "center": {
+          "x": 1.4000000000000057,
+          "y": -15.099999999999998
+        },
+        "width": 2.5,
+        "height": 3.7002000000000006,
+        "layer": "top",
+        "rotation": 90,
+        "source_component_id": "source_component_198",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "do_not_place": false,
+        "obstructs_within_bounds": true,
+        "is_allowed_to_be_off_board": false,
+        "pcb_group_id": "pcb_group_0",
+        "position_mode": "relative_to_group_anchor",
+        "positioned_relative_to_pcb_group_id": "pcb_group_0",
+        "display_offset_x": "-48.8mm",
+        "display_offset_y": "1.9mm",
+        "pin1_location": "rightside_bottom"
+      },
+      "pins": [
+        {
+          "pin": 1,
+          "primaryFunction": "NC",
+          "actualNetNames": [],
+          "netKey": null,
+          "sourcePortId": "source_port_1099",
+          "pcbPortId": "pcb_port_1099",
+          "padId": "pcb_smtpad_1107",
+          "XYmm": [
+            2.350000000000006,
+            -13.7999
+          ]
+        },
+        {
+          "pin": 2,
+          "primaryFunction": "A",
+          "actualNetNames": [
+            "RUN_PG"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net152",
+          "sourcePortId": "source_port_1100",
+          "pcbPortId": "pcb_port_1100",
+          "padId": "pcb_smtpad_1108",
+          "XYmm": [
+            1.4000000000000057,
+            -13.7999
+          ]
+        },
+        {
+          "pin": 3,
+          "primaryFunction": "GND",
+          "actualNetNames": [
+            "GND"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "sourcePortId": "source_port_1101",
+          "pcbPortId": "pcb_port_1101",
+          "padId": "pcb_smtpad_1109",
+          "XYmm": [
+            0.45000000000000584,
+            -13.7999
+          ]
+        },
+        {
+          "pin": 4,
+          "primaryFunction": "Y-open-drain",
+          "actualNetNames": [
+            "CPU_PORZ"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net120",
+          "sourcePortId": "source_port_1102",
+          "pcbPortId": "pcb_port_1102",
+          "padId": "pcb_smtpad_1110",
+          "XYmm": [
+            0.4500000000000056,
+            -16.4001
+          ]
+        },
+        {
+          "pin": 5,
+          "primaryFunction": "VCC",
+          "actualNetNames": [
+            "GPIO_IO"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net52",
+          "sourcePortId": "source_port_1103",
+          "pcbPortId": "pcb_port_1103",
+          "padId": "pcb_smtpad_1111",
+          "XYmm": [
+            2.3500000000000054,
+            -16.4001
+          ]
+        }
+      ],
+      "primaryTopReferenceToFootprintZeroOffsetDeg": 180,
+      "mirroringRequired": false,
+      "factoryLibraryZeroAngleQualified": false
+    },
+    {
+      "reference": "U_CPU_WARM",
+      "source": {
+        "type": "source_component",
+        "source_component_id": "source_component_201",
+        "ftype": "simple_chip",
+        "name": "U_CPU_WARM",
+        "manufacturer_part_number": "SN74LVC1G07DCKR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C7830"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "placement": {
+        "type": "pcb_component",
+        "pcb_component_id": "pcb_component_201",
+        "footprint_origin": {
+          "x": 14.5,
+          "y": 11.8
+        },
+        "center": {
+          "x": 14.5,
+          "y": 11.8
+        },
+        "width": 1.6999999999999993,
+        "height": 3.1499999999999986,
+        "layer": "top",
+        "rotation": 90,
+        "source_component_id": "source_component_201",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "do_not_place": false,
+        "obstructs_within_bounds": true,
+        "is_allowed_to_be_off_board": false,
+        "pcb_group_id": "pcb_group_0",
+        "position_mode": "relative_to_group_anchor",
+        "positioned_relative_to_pcb_group_id": "pcb_group_0",
+        "display_offset_x": "-35.7mm",
+        "display_offset_y": "28.8mm",
+        "pin1_location": "leftside_top"
+      },
+      "pins": [
+        {
+          "pin": 1,
+          "primaryFunction": "NC",
+          "actualNetNames": [],
+          "netKey": null,
+          "sourcePortId": "source_port_1108",
+          "pcbPortId": "pcb_port_1108",
+          "padId": "pcb_smtpad_1116",
+          "XYmm": [
+            13.85,
+            10.700000000000001
+          ]
+        },
+        {
+          "pin": 2,
+          "primaryFunction": "A",
+          "actualNetNames": [
+            "NEXTRST"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net117",
+          "sourcePortId": "source_port_1109",
+          "pcbPortId": "pcb_port_1109",
+          "padId": "pcb_smtpad_1117",
+          "XYmm": [
+            14.5,
+            10.700000000000001
+          ]
+        },
+        {
+          "pin": 3,
+          "primaryFunction": "GND",
+          "actualNetNames": [
+            "GND"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "sourcePortId": "source_port_1110",
+          "pcbPortId": "pcb_port_1110",
+          "padId": "pcb_smtpad_1118",
+          "XYmm": [
+            15.15,
+            10.700000000000001
+          ]
+        },
+        {
+          "pin": 4,
+          "primaryFunction": "Y-open-drain",
+          "actualNetNames": [
+            "NEXTRST_MR"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net164",
+          "sourcePortId": "source_port_1111",
+          "pcbPortId": "pcb_port_1111",
+          "padId": "pcb_smtpad_1119",
+          "XYmm": [
+            15.15,
+            12.9
+          ]
+        },
+        {
+          "pin": 5,
+          "primaryFunction": "VCC",
+          "actualNetNames": [
+            "GPIO_IO"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net52",
+          "sourcePortId": "source_port_1112",
+          "pcbPortId": "pcb_port_1112",
+          "padId": "pcb_smtpad_1120",
+          "XYmm": [
+            13.85,
+            12.9
+          ]
+        }
+      ],
+      "primaryTopReferenceToFootprintZeroOffsetDeg": 0,
+      "mirroringRequired": false,
+      "factoryLibraryZeroAngleQualified": false
+    },
+    {
+      "reference": "U_CARRIER_DISCHARGE",
+      "source": {
+        "type": "source_component",
+        "source_component_id": "source_component_207",
+        "ftype": "simple_chip",
+        "name": "U_CARRIER_DISCHARGE",
+        "manufacturer_part_number": "SN74LVC1G04DCKR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C8207"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "placement": {
+        "type": "pcb_component",
+        "pcb_component_id": "pcb_component_207",
+        "footprint_origin": {
+          "x": 11.200000000000003,
+          "y": 18
+        },
+        "center": {
+          "x": 11.200000000000003,
+          "y": 18
+        },
+        "width": 1.6999999999999993,
+        "height": 3.1500000000000057,
+        "layer": "top",
+        "rotation": 90,
+        "source_component_id": "source_component_207",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "do_not_place": false,
+        "obstructs_within_bounds": true,
+        "is_allowed_to_be_off_board": false,
+        "pcb_group_id": "pcb_group_0",
+        "position_mode": "relative_to_group_anchor",
+        "positioned_relative_to_pcb_group_id": "pcb_group_0",
+        "display_offset_x": "-39mm",
+        "display_offset_y": "35mm",
+        "pin1_location": "leftside_top"
+      },
+      "pins": [
+        {
+          "pin": 1,
+          "primaryFunction": "NC",
+          "actualNetNames": [],
+          "netKey": null,
+          "sourcePortId": "source_port_1121",
+          "pcbPortId": "pcb_port_1121",
+          "padId": "pcb_smtpad_1129",
+          "XYmm": [
+            10.550000000000002,
+            16.9
+          ]
+        },
+        {
+          "pin": 2,
+          "primaryFunction": "A",
+          "actualNetNames": [
+            "CM4_EN1V8"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net156",
+          "sourcePortId": "source_port_1122",
+          "pcbPortId": "pcb_port_1122",
+          "padId": "pcb_smtpad_1130",
+          "XYmm": [
+            11.200000000000003,
+            16.9
+          ]
+        },
+        {
+          "pin": 3,
+          "primaryFunction": "GND",
+          "actualNetNames": [
+            "GND"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "sourcePortId": "source_port_1123",
+          "pcbPortId": "pcb_port_1123",
+          "padId": "pcb_smtpad_1131",
+          "XYmm": [
+            11.850000000000003,
+            16.9
+          ]
+        },
+        {
+          "pin": 4,
+          "primaryFunction": "Y-inverting-push-pull",
+          "actualNetNames": [
+            "CM4_DUMP_GATE"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net161",
+          "sourcePortId": "source_port_1124",
+          "pcbPortId": "pcb_port_1124",
+          "padId": "pcb_smtpad_1132",
+          "XYmm": [
+            11.850000000000003,
+            19.1
+          ]
+        },
+        {
+          "pin": 5,
+          "primaryFunction": "VCC",
+          "actualNetNames": [
+            "CM4_3V3"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net155",
+          "sourcePortId": "source_port_1125",
+          "pcbPortId": "pcb_port_1125",
+          "padId": "pcb_smtpad_1133",
+          "XYmm": [
+            10.550000000000002,
+            19.1
+          ]
+        }
+      ],
+      "primaryTopReferenceToFootprintZeroOffsetDeg": 0,
+      "mirroringRequired": false,
+      "factoryLibraryZeroAngleQualified": false
+    },
+    {
+      "reference": "U_CARRIER_LEVEL",
+      "source": {
+        "type": "source_component",
+        "source_component_id": "source_component_173",
+        "ftype": "simple_chip",
+        "name": "U_CARRIER_LEVEL",
+        "manufacturer_part_number": "TXU0104PWR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C2938871"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "placement": {
+        "type": "pcb_component",
+        "pcb_component_id": "pcb_component_173",
+        "footprint_origin": {
+          "x": 17.200000000000003,
+          "y": -17
+        },
+        "center": {
+          "x": 17.200000000000003,
+          "y": -17
+        },
+        "width": 7.299999999999999,
+        "height": 4.35,
+        "layer": "top",
+        "rotation": 0,
+        "source_component_id": "source_component_173",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "do_not_place": false,
+        "obstructs_within_bounds": true,
+        "is_allowed_to_be_off_board": false,
+        "pcb_group_id": "pcb_group_0",
+        "position_mode": "relative_to_group_anchor",
+        "positioned_relative_to_pcb_group_id": "pcb_group_0",
+        "display_offset_x": "-33mm",
+        "display_offset_y": "0mm",
+        "pin1_location": "leftside_top"
+      },
+      "pins": [
+        {
+          "pin": 1,
+          "primaryFunction": "VCCA",
+          "actualNetNames": [
+            "GPIO_IO"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net52",
+          "sourcePortId": "source_port_1024",
+          "pcbPortId": "pcb_port_1024",
+          "padId": "pcb_smtpad_1032",
+          "XYmm": [
+            14.300000000000002,
+            -15.05
+          ]
+        },
+        {
+          "pin": 2,
+          "primaryFunction": "A1-input",
+          "actualNetNames": [
+            "PI_NLED_ACTIVITY"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net119",
+          "sourcePortId": "source_port_1025",
+          "pcbPortId": "pcb_port_1025",
+          "padId": "pcb_smtpad_1033",
+          "XYmm": [
+            14.300000000000002,
+            -15.7
+          ]
+        },
+        {
+          "pin": 3,
+          "primaryFunction": "A2-input",
+          "actualNetNames": [
+            "PI_LED_NPWR"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net118",
+          "sourcePortId": "source_port_1026",
+          "pcbPortId": "pcb_port_1026",
+          "padId": "pcb_smtpad_1034",
+          "XYmm": [
+            14.300000000000002,
+            -16.35
+          ]
+        },
+        {
+          "pin": 4,
+          "primaryFunction": "A3-input",
+          "actualNetNames": [
+            "CAMERA_GPIO"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net88",
+          "sourcePortId": "source_port_1027",
+          "pcbPortId": "pcb_port_1027",
+          "padId": "pcb_smtpad_1035",
+          "XYmm": [
+            14.300000000000002,
+            -17
+          ]
+        },
+        {
+          "pin": 5,
+          "primaryFunction": "A4-input",
+          "actualNetNames": [
+            "SD_PWR_ON"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net129",
+          "sourcePortId": "source_port_1028",
+          "pcbPortId": "pcb_port_1028",
+          "padId": "pcb_smtpad_1036",
+          "XYmm": [
+            14.300000000000002,
+            -17.65
+          ]
+        },
+        {
+          "pin": 6,
+          "primaryFunction": "NC",
+          "actualNetNames": [],
+          "netKey": null,
+          "sourcePortId": "source_port_1029",
+          "pcbPortId": "pcb_port_1029",
+          "padId": "pcb_smtpad_1037",
+          "XYmm": [
+            14.300000000000002,
+            -18.3
+          ]
+        },
+        {
+          "pin": 7,
+          "primaryFunction": "GND",
+          "actualNetNames": [
+            "GND"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "sourcePortId": "source_port_1030",
+          "pcbPortId": "pcb_port_1030",
+          "padId": "pcb_smtpad_1038",
+          "XYmm": [
+            14.300000000000002,
+            -18.95
+          ]
+        },
+        {
+          "pin": 8,
+          "primaryFunction": "OE-active-high",
+          "actualNetNames": [
+            "RUN_PG"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net152",
+          "sourcePortId": "source_port_1031",
+          "pcbPortId": "pcb_port_1031",
+          "padId": "pcb_smtpad_1039",
+          "XYmm": [
+            20.1,
+            -18.95
+          ]
+        },
+        {
+          "pin": 9,
+          "primaryFunction": "NC",
+          "actualNetNames": [],
+          "netKey": null,
+          "sourcePortId": "source_port_1032",
+          "pcbPortId": "pcb_port_1032",
+          "padId": "pcb_smtpad_1040",
+          "XYmm": [
+            20.1,
+            -18.3
+          ]
+        },
+        {
+          "pin": 10,
+          "primaryFunction": "B4Y-output",
+          "actualNetNames": [
+            "SD_PWR_ON_OUT"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net166",
+          "sourcePortId": "source_port_1033",
+          "pcbPortId": "pcb_port_1033",
+          "padId": "pcb_smtpad_1041",
+          "XYmm": [
+            20.1,
+            -17.65
+          ]
+        },
+        {
+          "pin": 11,
+          "primaryFunction": "B3Y-output",
+          "actualNetNames": [
+            "CAMERA_GPIO_OUT"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net167",
+          "sourcePortId": "source_port_1034",
+          "pcbPortId": "pcb_port_1034",
+          "padId": "pcb_smtpad_1042",
+          "XYmm": [
+            20.1,
+            -17
+          ]
+        },
+        {
+          "pin": 12,
+          "primaryFunction": "B2Y-output",
+          "actualNetNames": [
+            "PI_LED_NPWR_OUT"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net168",
+          "sourcePortId": "source_port_1035",
+          "pcbPortId": "pcb_port_1035",
+          "padId": "pcb_smtpad_1043",
+          "XYmm": [
+            20.1,
+            -16.35
+          ]
+        },
+        {
+          "pin": 13,
+          "primaryFunction": "B1Y-output",
+          "actualNetNames": [
+            "PI_NLED_ACTIVITY_OUT"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net169",
+          "sourcePortId": "source_port_1036",
+          "pcbPortId": "pcb_port_1036",
+          "padId": "pcb_smtpad_1044",
+          "XYmm": [
+            20.1,
+            -15.7
+          ]
+        },
+        {
+          "pin": 14,
+          "primaryFunction": "VCCB",
+          "actualNetNames": [
+            "CM4_3V3"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net155",
+          "sourcePortId": "source_port_1037",
+          "pcbPortId": "pcb_port_1037",
+          "padId": "pcb_smtpad_1045",
+          "XYmm": [
+            20.1,
+            -15.05
+          ]
+        }
+      ],
+      "primaryTopReferenceToFootprintZeroOffsetDeg": 0,
+      "mirroringRequired": false,
+      "factoryLibraryZeroAngleQualified": false
+    },
+    {
+      "reference": "U_CARRIER_I2C",
+      "source": {
+        "type": "source_component",
+        "source_component_id": "source_component_174",
+        "ftype": "simple_chip",
+        "name": "U_CARRIER_I2C",
+        "manufacturer_part_number": "TCA9517DR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C182421"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "placement": {
+        "type": "pcb_component",
+        "pcb_component_id": "pcb_component_174",
+        "footprint_origin": {
+          "x": 23.6,
+          "y": -11
+        },
+        "center": {
+          "x": 23.6,
+          "y": -11
+        },
+        "width": 6.949999999999996,
+        "height": 4.41,
+        "layer": "top",
+        "rotation": 0,
+        "source_component_id": "source_component_174",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "do_not_place": false,
+        "obstructs_within_bounds": true,
+        "is_allowed_to_be_off_board": false,
+        "pcb_group_id": "pcb_group_0",
+        "position_mode": "relative_to_group_anchor",
+        "positioned_relative_to_pcb_group_id": "pcb_group_0",
+        "display_offset_x": "-26.6mm",
+        "display_offset_y": "6mm",
+        "pin1_location": "leftside_top"
+      },
+      "pins": [
+        {
+          "pin": 1,
+          "primaryFunction": "VCCA",
+          "actualNetNames": [
+            "GPIO_IO"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net52",
+          "sourcePortId": "source_port_1038",
+          "pcbPortId": "pcb_port_1038",
+          "padId": "pcb_smtpad_1046",
+          "XYmm": [
+            20.900000000000002,
+            -9.095
+          ]
+        },
+        {
+          "pin": 2,
+          "primaryFunction": "SCLA",
+          "actualNetNames": [
+            "SCL0"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net121",
+          "sourcePortId": "source_port_1039",
+          "pcbPortId": "pcb_port_1039",
+          "padId": "pcb_smtpad_1047",
+          "XYmm": [
+            20.900000000000002,
+            -10.365
+          ]
+        },
+        {
+          "pin": 3,
+          "primaryFunction": "SDAA",
+          "actualNetNames": [
+            "SDA0"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net122",
+          "sourcePortId": "source_port_1040",
+          "pcbPortId": "pcb_port_1040",
+          "padId": "pcb_smtpad_1048",
+          "XYmm": [
+            20.900000000000002,
+            -11.635
+          ]
+        },
+        {
+          "pin": 4,
+          "primaryFunction": "GND",
+          "actualNetNames": [
+            "GND"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "sourcePortId": "source_port_1041",
+          "pcbPortId": "pcb_port_1041",
+          "padId": "pcb_smtpad_1049",
+          "XYmm": [
+            20.900000000000002,
+            -12.905
+          ]
+        },
+        {
+          "pin": 5,
+          "primaryFunction": "EN-active-high",
+          "actualNetNames": [
+            "RUN_PG"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net152",
+          "sourcePortId": "source_port_1042",
+          "pcbPortId": "pcb_port_1042",
+          "padId": "pcb_smtpad_1050",
+          "XYmm": [
+            26.3,
+            -12.905
+          ]
+        },
+        {
+          "pin": 6,
+          "primaryFunction": "SDAB",
+          "actualNetNames": [
+            "SDA0_OUT"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net170",
+          "sourcePortId": "source_port_1043",
+          "pcbPortId": "pcb_port_1043",
+          "padId": "pcb_smtpad_1051",
+          "XYmm": [
+            26.3,
+            -11.635
+          ]
+        },
+        {
+          "pin": 7,
+          "primaryFunction": "SCLB",
+          "actualNetNames": [
+            "SCL0_OUT"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net171",
+          "sourcePortId": "source_port_1044",
+          "pcbPortId": "pcb_port_1044",
+          "padId": "pcb_smtpad_1052",
+          "XYmm": [
+            26.3,
+            -10.365
+          ]
+        },
+        {
+          "pin": 8,
+          "primaryFunction": "VCCB",
+          "actualNetNames": [
+            "CM4_3V3"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net155",
+          "sourcePortId": "source_port_1045",
+          "pcbPortId": "pcb_port_1045",
+          "padId": "pcb_smtpad_1053",
+          "XYmm": [
+            26.3,
+            -9.095
+          ]
+        }
+      ],
+      "primaryTopReferenceToFootprintZeroOffsetDeg": 0,
+      "mirroringRequired": false,
+      "factoryLibraryZeroAngleQualified": false
+    },
+    {
+      "reference": "U_CM4_PG3",
+      "source": {
+        "type": "source_component",
+        "source_component_id": "source_component_188",
+        "ftype": "simple_chip",
+        "name": "U_CM4_PG3",
+        "manufacturer_part_number": "TPS3808G33DBVR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C43698"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "placement": {
+        "type": "pcb_component",
+        "pcb_component_id": "pcb_component_188",
+        "footprint_origin": {
+          "x": 24.200000000000003,
+          "y": 12
+        },
+        "center": {
+          "x": 24.200000000000003,
+          "y": 12
+        },
+        "width": 3.8000000000000043,
+        "height": 2.5,
+        "layer": "top",
+        "rotation": 0,
+        "source_component_id": "source_component_188",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "do_not_place": false,
+        "obstructs_within_bounds": true,
+        "is_allowed_to_be_off_board": false,
+        "pcb_group_id": "pcb_group_0",
+        "position_mode": "relative_to_group_anchor",
+        "positioned_relative_to_pcb_group_id": "pcb_group_0",
+        "display_offset_x": "-26mm",
+        "display_offset_y": "29mm",
+        "pin1_location": "rightside_bottom"
+      },
+      "pins": [
+        {
+          "pin": 1,
+          "primaryFunction": "RESET-open-drain-active-low",
+          "actualNetNames": [
+            "CM4_EN1V8"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net156",
+          "sourcePortId": "source_port_1066",
+          "pcbPortId": "pcb_port_1066",
+          "padId": "pcb_smtpad_1074",
+          "XYmm": [
+            25.550000000000004,
+            11.05
+          ]
+        },
+        {
+          "pin": 2,
+          "primaryFunction": "GND",
+          "actualNetNames": [
+            "GND"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "sourcePortId": "source_port_1067",
+          "pcbPortId": "pcb_port_1067",
+          "padId": "pcb_smtpad_1075",
+          "XYmm": [
+            25.550000000000004,
+            12
+          ]
+        },
+        {
+          "pin": 3,
+          "primaryFunction": "MR-active-low",
+          "actualNetNames": [
+            "VDDS_RTC"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net56",
+          "sourcePortId": "source_port_1068",
+          "pcbPortId": "pcb_port_1068",
+          "padId": "pcb_smtpad_1076",
+          "XYmm": [
+            25.550000000000004,
+            12.95
+          ]
+        },
+        {
+          "pin": 4,
+          "primaryFunction": "CT",
+          "actualNetNames": [],
+          "netKey": null,
+          "sourcePortId": "source_port_1069",
+          "pcbPortId": "pcb_port_1069",
+          "padId": "pcb_smtpad_1077",
+          "XYmm": [
+            22.85,
+            12.95
+          ]
+        },
+        {
+          "pin": 5,
+          "primaryFunction": "SENSE",
+          "actualNetNames": [
+            "CM4_3V3"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net155",
+          "sourcePortId": "source_port_1070",
+          "pcbPortId": "pcb_port_1070",
+          "padId": "pcb_smtpad_1078",
+          "XYmm": [
+            22.85,
+            12
+          ]
+        },
+        {
+          "pin": 6,
+          "primaryFunction": "VDD",
+          "actualNetNames": [
+            "VDDS_RTC"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net56",
+          "sourcePortId": "source_port_1071",
+          "pcbPortId": "pcb_port_1071",
+          "padId": "pcb_smtpad_1079",
+          "XYmm": [
+            22.85,
+            11.05
+          ]
+        }
+      ],
+      "primaryTopReferenceToFootprintZeroOffsetDeg": 180,
+      "mirroringRequired": false,
+      "factoryLibraryZeroAngleQualified": false
+    },
+    {
+      "reference": "U_CM4_PG1",
+      "source": {
+        "type": "source_component",
+        "source_component_id": "source_component_190",
+        "ftype": "simple_chip",
+        "name": "U_CM4_PG1",
+        "manufacturer_part_number": "TPS3808G18DBVR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C129330"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "placement": {
+        "type": "pcb_component",
+        "pcb_component_id": "pcb_component_190",
+        "footprint_origin": {
+          "x": -9.799999999999997,
+          "y": -15.6
+        },
+        "center": {
+          "x": -9.799999999999997,
+          "y": -15.6
+        },
+        "width": 2.5,
+        "height": 3.8000000000000007,
+        "layer": "top",
+        "rotation": 90,
+        "source_component_id": "source_component_190",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "do_not_place": false,
+        "obstructs_within_bounds": true,
+        "is_allowed_to_be_off_board": false,
+        "pcb_group_id": "pcb_group_0",
+        "position_mode": "relative_to_group_anchor",
+        "positioned_relative_to_pcb_group_id": "pcb_group_0",
+        "display_offset_x": "-60mm",
+        "display_offset_y": "1.4mm",
+        "pin1_location": "rightside_bottom"
+      },
+      "pins": [
+        {
+          "pin": 1,
+          "primaryFunction": "RESET-open-drain-active-low",
+          "actualNetNames": [
+            "RUN_PG"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net152",
+          "sourcePortId": "source_port_1074",
+          "pcbPortId": "pcb_port_1074",
+          "padId": "pcb_smtpad_1082",
+          "XYmm": [
+            -8.849999999999998,
+            -14.25
+          ]
+        },
+        {
+          "pin": 2,
+          "primaryFunction": "GND",
+          "actualNetNames": [
+            "GND"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "sourcePortId": "source_port_1075",
+          "pcbPortId": "pcb_port_1075",
+          "padId": "pcb_smtpad_1083",
+          "XYmm": [
+            -9.799999999999997,
+            -14.25
+          ]
+        },
+        {
+          "pin": 3,
+          "primaryFunction": "MR-active-low",
+          "actualNetNames": [
+            "VDDS_RTC"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net56",
+          "sourcePortId": "source_port_1076",
+          "pcbPortId": "pcb_port_1076",
+          "padId": "pcb_smtpad_1084",
+          "XYmm": [
+            -10.749999999999996,
+            -14.25
+          ]
+        },
+        {
+          "pin": 4,
+          "primaryFunction": "CT",
+          "actualNetNames": [],
+          "netKey": null,
+          "sourcePortId": "source_port_1077",
+          "pcbPortId": "pcb_port_1077",
+          "padId": "pcb_smtpad_1085",
+          "XYmm": [
+            -10.749999999999996,
+            -16.95
+          ]
+        },
+        {
+          "pin": 5,
+          "primaryFunction": "SENSE",
+          "actualNetNames": [
+            "CM4_1V8"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net159",
+          "sourcePortId": "source_port_1078",
+          "pcbPortId": "pcb_port_1078",
+          "padId": "pcb_smtpad_1086",
+          "XYmm": [
+            -9.799999999999997,
+            -16.95
+          ]
+        },
+        {
+          "pin": 6,
+          "primaryFunction": "VDD",
+          "actualNetNames": [
+            "VDDS_RTC"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net56",
+          "sourcePortId": "source_port_1079",
+          "pcbPortId": "pcb_port_1079",
+          "padId": "pcb_smtpad_1087",
+          "XYmm": [
+            -8.849999999999998,
+            -16.95
+          ]
+        }
+      ],
+      "primaryTopReferenceToFootprintZeroOffsetDeg": 180,
+      "mirroringRequired": false,
+      "factoryLibraryZeroAngleQualified": false
+    },
+    {
+      "reference": "U_GPIO_1V8",
+      "source": {
+        "type": "source_component",
+        "source_component_id": "source_component_192",
+        "ftype": "simple_chip",
+        "name": "U_GPIO_1V8",
+        "manufacturer_part_number": "TLV75518PDRVR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C2868686"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "placement": {
+        "type": "pcb_component",
+        "pcb_component_id": "pcb_component_192",
+        "footprint_origin": {
+          "x": -5.799999999999997,
+          "y": -16.9
+        },
+        "center": {
+          "x": -5.799999999999997,
+          "y": -16.9
+        },
+        "width": 2.3999999999999986,
+        "height": 1.6000000000000014,
+        "layer": "top",
+        "rotation": 0,
+        "source_component_id": "source_component_192",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "do_not_place": false,
+        "obstructs_within_bounds": true,
+        "is_allowed_to_be_off_board": false,
+        "pcb_group_id": "pcb_group_0",
+        "position_mode": "relative_to_group_anchor",
+        "positioned_relative_to_pcb_group_id": "pcb_group_0",
+        "display_offset_x": "-56mm",
+        "display_offset_y": "0.1mm",
+        "pin1_location": "leftside_top"
+      },
+      "pins": [
+        {
+          "pin": 1,
+          "primaryFunction": "OUT",
+          "actualNetNames": [
+            "GPIO_1V8"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net172",
+          "sourcePortId": "source_port_1082",
+          "pcbPortId": "pcb_port_1082",
+          "padId": "pcb_smtpad_1090",
+          "XYmm": [
+            -6.774999999999997,
+            -16.25
+          ]
+        },
+        {
+          "pin": 2,
+          "primaryFunction": "NC",
+          "actualNetNames": [],
+          "netKey": null,
+          "sourcePortId": "source_port_1083",
+          "pcbPortId": "pcb_port_1083",
+          "padId": "pcb_smtpad_1091",
+          "XYmm": [
+            -6.774999999999997,
+            -16.9
+          ]
+        },
+        {
+          "pin": 3,
+          "primaryFunction": "GND",
+          "actualNetNames": [
+            "GND"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "sourcePortId": "source_port_1084",
+          "pcbPortId": "pcb_port_1084",
+          "padId": "pcb_smtpad_1092",
+          "XYmm": [
+            -6.774999999999997,
+            -17.549999999999997
+          ]
+        },
+        {
+          "pin": 4,
+          "primaryFunction": "EN",
+          "actualNetNames": [
+            "VDD_3V3"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net59",
+          "sourcePortId": "source_port_1085",
+          "pcbPortId": "pcb_port_1085",
+          "padId": "pcb_smtpad_1093",
+          "XYmm": [
+            -4.8249999999999975,
+            -17.549999999999997
+          ]
+        },
+        {
+          "pin": 5,
+          "primaryFunction": "NC",
+          "actualNetNames": [],
+          "netKey": null,
+          "sourcePortId": "source_port_1086",
+          "pcbPortId": "pcb_port_1086",
+          "padId": "pcb_smtpad_1094",
+          "XYmm": [
+            -4.8249999999999975,
+            -16.9
+          ]
+        },
+        {
+          "pin": 6,
+          "primaryFunction": "IN",
+          "actualNetNames": [
+            "VDD_3V3"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net59",
+          "sourcePortId": "source_port_1087",
+          "pcbPortId": "pcb_port_1087",
+          "padId": "pcb_smtpad_1095",
+          "XYmm": [
+            -4.8249999999999975,
+            -16.25
+          ]
+        },
+        {
+          "pin": 7,
+          "primaryFunction": "EP-GND",
+          "actualNetNames": [
+            "GND"
+          ],
+          "netKey": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50",
+          "sourcePortId": "source_port_1088",
+          "pcbPortId": "pcb_port_1088",
+          "padId": "pcb_smtpad_1096",
+          "XYmm": [
+            -5.799999999999997,
+            -16.9
+          ]
+        }
+      ],
+      "primaryTopReferenceToFootprintZeroOffsetDeg": 0,
+      "mirroringRequired": false,
+      "factoryLibraryZeroAngleQualified": false
+    }
+  ],
+  "TXU0104Direction": "FOUR A-to-B, notTXU0304 3+1",
+  "nativeOrCplChanged": false,
+  "fullElectricalOrAssemblyQualification": false
+}
