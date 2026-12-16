@@ -1,5 +1,7 @@
 # HDMI 55 × 40 mm engineering checkpoint
 
+**Start here: [one-page closeout and minimum next steps](CLOSEOUT.md).**
+
 Start with the [current MS7210 review kit](ms-current-review-kit/README.md): one49-file current MS108 checksum index with the historical42-file MS107 set preserved, native reconstruction command, completed evidence and five remaining release actions.
 
 **Active held board: original MS7210 minimal-repair/paste revision `4f2e744a`**, derived from the preserved routed `957df71c`. The [actual final-paste engineering export](ms-connector-paste/actual-export-4f2e/README.md) passes276/276 source placement,206 nets with zero opens/shorts, R6 body clearance with zero unknown/conflicting bodies, actual geometry/CAM checks and all200 approved80.09697% connector apertures. [Current release matrix](release-gate-v2/CURRENT-RELEASE-MATRIX.md). Factory/process, sourcing/CPL and electrical/physical approval remain on hold. The [current MS108 engineering image](ms108-wire-order/README.md) passes110checks against19canonical source files. Its actual initializer fixes the register LOW/HIGH wire order and matches all50 executable-reference transactions; the falling-drive kernel/DTB/bootloader are unchanged. MS107/its42-input set and the older103image remain historical; MS107 had the now-corrected byte-order defect. Hardware boot remains unverified.

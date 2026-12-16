@@ -1,5 +1,7 @@
 # Current original MS7210 review kit — manufacturing hold
 
+**Current user scope: [quick engineering feasibility](../CLOSEOUT.md).** Full formal simulation/qualification is separate; completing the long EM case is not a universal prerequisite for an initial prototype decision. Existing receipts below remain preserved.
+
 This snapshot indexes the current 55 × 40 mm board and its tested engineering outputs. It retains the original MS7210 architecture. It is an integrity/review index, not an additional fabrication or physical qualification gate. Later evidence may be added alongside it without changing these archived receipts.
 
 | Identity | SHA-256 |
