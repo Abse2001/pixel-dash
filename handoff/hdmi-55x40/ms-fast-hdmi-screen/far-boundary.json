@@ -1,0 +1,26 @@
+{
+  "lane": "TX2",
+  "purpose": "Far-box numerical sensitivity only. Ground intervals remain exact earlier +/-2mm slice; added far space has no invented native metal.",
+  "sourcePrefixTransformSha256": "790e0a98e2946920e19059c2dc1cf547fc4d0b5879941eb368726f2e5f35592e",
+  "old5um": {
+    "stepMm": 0.005,
+    "nodes": 272000,
+    "CdiffPfPerM": 62.88035178482621,
+    "CvacPfPerM": 16.224915143138265,
+    "ZdiffOhm": 104.4312794093512,
+    "delayPsPerMm": 6.566675586599481,
+    "model": "Actual slice GND pours+GND traces only; other nets omitted, finite groundedfarbox, no pad/via/launch/longitudinal changes or receiver. Nominal dielectric; not controlled-impedance certification."
+  },
+  "largerBox5um": {
+    "stepMm": 0.005,
+    "nodes": 720000,
+    "CdiffPfPerM": 62.67037225675144,
+    "CvacPfPerM": 16.146536934513794,
+    "ZdiffOhm": 104.85966470713055,
+    "delayPsPerMm": 6.571594221914013,
+    "model": "Actual slice GND pours+GND traces only; other nets omitted, finite groundedfarbox, no pad/via/launch/longitudinal changes or receiver. Nominal dielectric; not controlled-impedance certification."
+  },
+  "halfSpanMm": 3,
+  "halfHeightMm": 1.5,
+  "wallSeconds": 45.72472644699883
+}

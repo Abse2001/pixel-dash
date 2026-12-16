@@ -1,0 +1,117 @@
+{
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "assessment": "The bare-board TMDS routing looks likely to work at720p60/742.5Mb/s; moderate confidence as a qualitative PCB-only screen, not a guarantee of the complete MS7210 system. No obvious routing showstopper found by this screen.",
+  "basis": [
+    "All4routes short14.1\u201318.3mm;2vias perleg.",
+    "Trace-onlypair mismatch upperEr4.7 equivalent0.93\u20137.66ps, below0.57% of1346.8psdataUI; this ratio is descriptive, not a waived HDMI limit.",
+    "Four actual representative straight crosssections near100ohm: nominal projected differential approximations94.6\u2013107.5ohm atfinest sampledgrids.",
+    "All57 native TMDS trace/via records unchanged fromoriginal957; actualadmitted3Doperator has all8signalcomponents distinct/continuous and commonGND/16R50 semantics, but no completed RFcapture."
+  ],
+  "rows": [
+    {
+      "lane": "TX0",
+      "PTraceLengthMm": 16.26481135066491,
+      "NTraceLengthMm": 16.136831245764306,
+      "traceLengthMismatchMm": 0.12798010490060463,
+      "mismatchPsAtEr4p7": 0.9254877780394424,
+      "mismatchFractionOfDataUI": 0.0006871746751942859,
+      "mainLayer": "inner3",
+      "representativePairGapMm": 0.14000316344229213,
+      "viasPerLeg": [
+        2,
+        2
+      ],
+      "representativeNominalZdiffOhm": 107.53213705270032,
+      "ZmodelIsApproximateProjectionNotEigenmodeOrGuarantee": true,
+      "representativeDelayPsPerMm": 6.923130946154903,
+      "approximateMeanDelayIncluding0p9974mmVerticalPs": 119.00297091237103
+    },
+    {
+      "lane": "TX1",
+      "PTraceLengthMm": 15.903888515867044,
+      "NTraceLengthMm": 15.469052139341638,
+      "traceLengthMismatchMm": 0.4348363765254053,
+      "mismatchPsAtEr4p7": 3.144518065786633,
+      "mismatchFractionOfDataUI": 0.002334804663846575,
+      "mainLayer": "inner1",
+      "representativePairGapMm": 0.10999835754551499,
+      "viasPerLeg": [
+        2,
+        2
+      ],
+      "representativeNominalZdiffOhm": 94.64885343761213,
+      "ZmodelIsApproximateProjectionNotEigenmodeOrGuarantee": true,
+      "representativeDelayPsPerMm": 6.675085893190086,
+      "approximateMeanDelayIncluding0p9974mmVerticalPs": 111.55110042731262
+    },
+    {
+      "lane": "TX2",
+      "PTraceLengthMm": 18.323562399819124,
+      "NTraceLengthMm": 18.032762558679472,
+      "traceLengthMismatchMm": 0.29079984113965196,
+      "mismatchPsAtEr4p7": 2.102918254673878,
+      "mismatchFractionOfDataUI": 0.0015614168040953543,
+      "mainLayer": "inner1",
+      "representativePairGapMm": 0.10999999999999843,
+      "viasPerLeg": [
+        2,
+        2
+      ],
+      "representativeNominalZdiffOhm": 103.589913481497,
+      "ZmodelIsApproximateProjectionNotEigenmodeOrGuarantee": true,
+      "representativeDelayPsPerMm": 6.551664081496997,
+      "approximateMeanDelayIncluding0p9974mmVerticalPs": 125.93977781249006
+    },
+    {
+      "lane": "CLK",
+      "PTraceLengthMm": 15.171703852725704,
+      "NTraceLengthMm": 14.112248087653468,
+      "traceLengthMismatchMm": 1.0594557650722365,
+      "mismatchPsAtEr4p7": 7.66145146317308,
+      "mismatchFractionOfDataUI": 0.005688627711406011,
+      "mainLayer": "inner3",
+      "representativePairGapMm": 0.14000316344229213,
+      "viasPerLeg": [
+        2,
+        2
+      ],
+      "representativeNominalZdiffOhm": 107.45351432159558,
+      "ZmodelIsApproximateProjectionNotEigenmodeOrGuarantee": true,
+      "representativeDelayPsPerMm": 6.923607131989657,
+      "approximateMeanDelayIncluding0p9974mmVerticalPs": 108.21785288320183
+    }
+  ],
+  "dataUIps": 1346.8013468013469,
+  "engineeringDielectricScenarioEr": [
+    3.8,
+    4.7
+  ],
+  "scenarioIsNotManufacturerTolerance": true,
+  "nominalPreset": "JLC06101H-3313:dielectric intervals.0994/.25/.2028/.25/.0994mm,Er4.1/4.23/4.4/4.23/4.1;15.2uminnerCu,35umouterCu",
+  "manufacturingImpedanceAndMaterialCornerNotCertified": true,
+  "numericalScreenEvidence": {
+    "gridStepsMm": [
+      0.01,
+      0.005,
+      0.0025
+    ],
+    "twoInner1_5to2p5umZChangeOhm": {
+      "TX1": 1.3951547556793145,
+      "TX2": 0.8413659278541985
+    },
+    "TX2LargerFarBoxZChangeOhm": 0.428385297779343,
+    "wholeRouteZOr3DDiscontinuitiesNotSolved": true
+  },
+  "unknowns": [
+    "ActualMS7210sourceedge/swing/package/control/PCLKandreceiver/cablemodels.",
+    "Manufacturedstack/etch/copperroughness/lossandcontrolled-impedancecoupon.",
+    "Longitudinalreturncurrentandlaunch/commonmodediscontinuities: nearestsourceGNDvia1.22\u20131.75mm versusreceiver~.44mm; geometricdistanceonly.",
+    "Crosssectionomitsforeignnetmetal andpad/via/launchgeometry, usesfinitegroundedfarboxandfixed\u00b1.5Vprojection inasymmetricground; not exactmixedmodeeigenvalue.",
+    "Noeye/BER/EMI/hardware/electricalcompliancepass."
+  ],
+  "historicalEnergyResidualDb": -44.76,
+  "historicalEnergyResidualIsNotHDMIInsertionLoss": true,
+  "longCaptureIntentionallyStoppedByUser": true,
+  "noNewFDTDOrPCBChanges": true,
+  "qualified": false
+}
