@@ -1,0 +1,21 @@
+# CM4 output limits and voltage reference planes
+
+**There is no primary basis here for changing the CM4 output requirement from ±2.5% to ±5%.** The retained Raspberry Pi RP-008168-DS-4, build30June2026, explicitly gives3.3V±2.5% on output pins84/86 and1.8V±2.5% on88/90. Each output contact is limited to300mA, with600mA total **per rail**. Section5.4 explicitly says each rail can supply600mA. The5V main-input range4.75..5.25V is a different interface; it does not set a±5% output limit. Neither do an AM3354 GPIO-bank supply range or an unspecified carrier consumer's input tolerance.
+
+[Primary manufacturer PDF](https://pip-assets.raspberrypi.com/categories/634-raspberry-pi-compute-module-4/documents/RP-008168-DS-4-cm4-datasheet.pdf), SHA256 `d6946f8bb3e0276defa95b99b9d402a01a4805d3de02d53f835e93044ea7af97`. PhysicalPDFpages19/20/26 (printed18/19/25) were independently rendered/read. A fresh direct byte fetch returned403 and the web reader could not open it; the retained binary is therefore not mislabeled a fresh download. The public publisher search index still exposes the same “each600mA” section. The full PDF is retained locally, not republished here.
+
+The primary pin table identifies **module output pins**, but does not define a separate remote-carrier load point or detailed Kelvin/mated-connector measurement fixture. It does not promise the same voltage at an arbitrary downstream consumer after carrier trace/contact loss. Conversely, this wording is not proof that an unlocated connector loss may be ignored. The existing DC result is explicitly at the modeled **module connector solder lands**, and excludes contact resistance/transient ripple. Its relation to the chosen physical module-pin measurement must be stated and bounded.
+
+## Concrete comparison without changing a gate
+
+The retained actual035 copper result, applicable to4f through the separately preserved copper-equality proof, gives3.218379768V at its modeled module-land plane for the600mA3.3V case. The3.217500V lower screen leaves **0.879768mV**. This is a narrow static modeled margin, not a physical ripple/contact budget or measured failure.
+
+An *illustrative* additional27mV path loss would leave3.191379768V:26.120232mV below that same±2.5% floor. If—and only if—a named downstream consumer independently permits3.135V (±5%), that example instead has56.379768mV before other carrier drop/transients/error. No such consumer requirement is adopted here; the27mV is not a new measured contact drop or construction guarantee. This comparison separates two acceptance metrics rather than moving the module's specification.
+
+A practical closure is to record three explicit locations: modeled module solder land, actual module output terminal, and carrier consumer supply. Allocate each verified conductor/contact drop once, and capture both sides under the intended load with uncertainty. Compare the module output against its selected CM4 interface requirement and the consumer against its **own** guaranteed datasheet range. Do not impose a second±2.5% consumer requirement merely because it receives a CM4 output, or silently substitute±5% without that consumer evidence. If±2.5% after the mated path is an actual project requirement, retain it and solve that stricter budget explicitly.
+
+## Current and historical scope
+
+The frozen checker uses nominal×.975/1.025 and tests600mA on one selected carrier rail; its comment calling600mA a combined CM4 limit is not the manufacturer's wording. The current bench matrix already identifies the module-output reference plane and requires separate contact/sharing/transient observations. All cited source/report/bench hashes and arithmetic are in `review.json`. The old selected-one-rail cases do not establish both rails simultaneously supplying600mA. Input/contact/current and power-conversion budgets remain separate; no current limit is relaxed or simultaneous rating invented.
+
+No native, source, image, voltage gate or test threshold changed. This review does not remove the actual small static margin or confer power/factory qualification. It closes the specification interpretation and identifies the consumer/reference-plane evidence needed to decide whether the stricter downstream screen is necessary.

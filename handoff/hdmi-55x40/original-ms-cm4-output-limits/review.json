@@ -1,0 +1,52 @@
+{
+  "scope": "Primary CM4 interface requirements/reference-plane evidence and conditional arithmetic; no adopted tolerance/current/rating changes.",
+  "primary": {
+    "url": "https://pip-assets.raspberrypi.com/categories/634-raspberry-pi-compute-module-4/documents/RP-008168-DS-4-cm4-datasheet.pdf",
+    "retainedPdfSha256": "d6946f8bb3e0276defa95b99b9d402a01a4805d3de02d53f835e93044ea7af97",
+    "buildDate": "30/06/2026",
+    "physicalPdfPages": [
+      19,
+      20,
+      26
+    ],
+    "printedPages": [
+      18,
+      19,
+      25
+    ],
+    "sections": "Pin84/86/88/90 and5.4",
+    "outputToleranceFraction": 0.025,
+    "maximumEachOutputContactA": 0.3,
+    "maximumEachOutputRailA": 0.6,
+    "combined600mALimitSupported": false,
+    "5VInputRangeV": [
+      4.75,
+      5.25
+    ],
+    "output5percentToleranceSupported": false,
+    "referencePlane": "Named CM4 module output pins. No separate remote carrier-consumer voltage or Kelvin/mated-contact test fixture is defined in the cited table.",
+    "visualReviewPerformed": true
+  },
+  "retainedHistorySha256": {
+    "source/pipeline/module/check-rail-drop.py": "c951b00b37210bb6f7155f341dc458cc76a6d91ff24816aeeec37c514b50947e",
+    "handoff/hdmi-55x40/ms107-bench-matrix/README.md": "767c4292cefd22976e47319c6e4909189eb223a41cc049d8303b647531a8ceda",
+    "handoff/hdmi-55x40/original-ms-release-audit/OPERATING-ENVELOPE.md": "7d133023389806b9d20608257cfe7fb3955805cb80dff9c856d6ebab352c4bff"
+  },
+  "currentRaw035DcReportSha256": "8a879dfeadbc7d98bb2e2e231c343e6693c07a65a932e9143b30f0d165cc6b14",
+  "sameCopper4fIdentityProofSeparate": true,
+  "modeledModuleLandLowV": 3.218379768412792,
+  "moduleOutputLowerBoundV": 3.2175,
+  "modeledModuleLandLowMarginMv": 0.879768412792,
+  "illustrativeAdditionalPathDropV": 0.027,
+  "afterIllustrativeDropV": 3.191379768412792,
+  "afterDropMarginAgainstSame2_5percentFloorMv": -26.120231587208,
+  "hypotheticalConsumer5percentLowerV": 3.135,
+  "afterDropMarginAgainstHypotheticalConsumerFloorMv": 56.379768412792,
+  "consumer5percentLimitAdopted": false,
+  "contactDropIsIllustrationNotMeasuredOrNewManufacturerGuarantee": true,
+  "doNotDoubleCountOrEraseUnlocatedContactLoss": true,
+  "oldSolverSingleRail600CaseNotBothRails600Qualification": true,
+  "nativeSourceImageOrAnyGateChanged": false,
+  "factoryOrPhysicalPowerQualified": false,
+  "reviewerSha256": "7b3bb0886067a45a0e832dcb1bb454ba5b1b1f346a4223183713a97a795c1f04"
+}

@@ -51,6 +51,8 @@ The [populated supplier-identity review](../ms-populated-supplier-identity/READM
 
 The [remaining10active-part/67-pin review](../original-ms-active67-pin-review/README.md) and [LCD/RGB565 default-path review](../original-ms-lcd-format-review/README.md) retain actual pin/net and compiled-artifact bindings. The [233typed passive nominal check](../ms-populated-supplier-identity/README.md#nominal-passive-metadata-cross-check) independently matches catalogue metadata, with two custom untyped records explicit. These checks do not establish electrical tolerance, timing, process or physical performance. The VIP model now also has a [fresh committed-loader staging proof](../new-dut-fixture/vip699-process-model/recovery-peer/fresh-loader-chain.json); actual capture interpretation remains pending.
 
+The [CM4 output-limit review](../original-ms-cm4-output-limits/README.md) preserves the primary±2.5% output specification and600mAper-rail target. It separates the modeled module-land point from the actual module terminal/carrier consumer and explicitly does not adopt a±5% output waiver or ignore contact loss.
+
 ## Remaining release work
 
 1. Complete source/return-verified full-board HDMI captures, mesh/window checks and justified source/receiver/material assumptions for TX0/TX1/TX2/CLK. A calibrated AIR fixture or completed isolated TX2 diagnostic alone does not qualify that path.
