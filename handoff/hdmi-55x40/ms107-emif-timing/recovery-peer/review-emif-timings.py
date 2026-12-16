@@ -1,0 +1,23 @@
+#!/usr/bin/env python3
+"""Independent frozen EMIF command decode/source/tamper review; no build/hardware."""
+import argparse,pathlib,json,hashlib,subprocess,sys,tempfile,copy
+from decimal import Decimal as D
+p=argparse.ArgumentParser();p.add_argument('packet',type=pathlib.Path);p.add_argument('output',type=pathlib.Path);a=p.parse_args();d=a.packet;H=lambda b:hashlib.sha256(b).hexdigest()
+for n,q in json.loads((d/'manifest.json').read_text()).items():assert H((d/n).read_bytes())==q['sha256'] and len((d/n).read_bytes())==q['bytes']
+compiled=d.parent/'ms-ddr-configuration/compiled-configuration.json';b=compiled.read_bytes();assert H(b)=='e59fe6658cd4e8df194524920ffb14442ba0584b0938b29f87a9e786f25ace0c';c=json.loads(b);f={k:int(v,16) for k,v in c['emifFields'].items()};t=json.loads((d/'timing-decode.json').read_text());expected={'tRP':6,'tRCD':6,'tWR':6,'tRAS':14,'tRC':20,'tFAW/4 pacing':4,'tWTR':4,'tXP':3,'tXSNR':144,'tXSRD':512,'tRTP':4,'tCKE':3,'tRFC':140,'tZQCS':64,'PHY DLL unlock':640};assert {q['parameter']:q['cycles'] for q in t['rows']}==expected
+for q in t['rows']:assert D(str(q['nanoseconds']))==D(q['cycles'])*D('2.5')
+assert t['SRT']==((int(c['modeRegisters']['MR2hex'],16)>>7)&1)==0;assert t['ASR']==((int(c['modeRegisters']['MR2hex'],16)>>6)&1)==0;assert f['ref_ctrl']==1560 and t['refreshIntervalNs']==3900 and D(32000000)/8192==D('3906.25');assert t['ZQ']['shortCycles']==64 and t['ZQ']['longCycles']==256 and t['ZQ']['initCycles']==512;assert D(t['ZQ']['periodRefreshCount'])*D('3900')/1000000==D(str(t['ZQ']['periodMilliseconds']))
+runtime=json.loads((d/'runtime-path-evidence.json').read_text())
+for n,h in runtime['sourceSha256'].items():assert H(pathlib.Path(n).read_bytes())==h
+cfg=pathlib.Path('/workspace/hdmi-release-build/output/build/linux-6.12.117/.config').read_text();assert all(line in cfg.splitlines() for line in runtime['linuxConfigRequiredLines']);source=pathlib.Path('/workspace/hdmi-release-build/output/build/uboot-2025.01/arch/arm/mach-omap2/am33xx/ddr.c').read_text();fn=source.split('void config_sdram(const',1)[1].split('\n/**',1)[0];assert 'emif_pwr_mgmt_ctrl' not in fn;assert 'writel(0xA0, &emif_reg[nr]->emif_pwr_mgmt_ctrl)' in source;assert (0xa0>>8)&7==0
+reference=(d/'pinned-ti-authored-ddr_defs.h').read_bytes();assert H(reference)=='4660616ba33ce503b7d0ab5afeeae849961049fbf52c48d842481df7265c3b27';assert reference==pathlib.Path('/workspace/hdmi-release-build/output/build/uboot-2025.01/arch/arm/include/asm/arch-am33xx/ddr_defs.h').read_bytes()
+import re
+refs={k:int(re.search(r'#define\s+MT41K256M16HA125E_EMIF_'+k+r'\s+(0x[0-9a-fA-F]+)',reference.decode())[1],16) for k in ['TIM2','TIM3']};assert (f['sdram_tim2']&0x8e000000)==(refs['TIM2']&0x8e000000);assert (f['sdram_tim3']&0x0fe06000)==(refs['TIM3']&0x0fe06000);assert ((f['sdram_tim2']^refs['TIM2'])&~(0x1ff<<16))==0 and ((f['sdram_tim3']^refs['TIM3'])&~(0x1ff<<4))==0
+actual=subprocess.check_output([sys.executable,str(d/'decode-timings.py')]);assert actual==(d/'timing-decode.json').read_bytes();controls=[]
+with tempfile.TemporaryDirectory() as td:
+ for key in ['literal','clock']:
+  bad=copy.deepcopy(c)
+  if key=='literal':bad['emifFields']['sdram_tim1']='0x0'
+  else:bad['clock']['DDRclockMHz']=399
+  path=pathlib.Path(td)/(key+'.json');path.write_text(json.dumps(bad));q=subprocess.run([sys.executable,str(d/'decode-timings.py'),'--compiled',str(path)],capture_output=True,text=True);assert q.returncode!=0;controls.append({'case':key,'rejected':True})
+q={'reviewerSha256':H(pathlib.Path(__file__).read_bytes()),'compiledReceiptSha256':H(b),'timingDecodeByteEqual':True,'allPacketArtifactHashesVerified':True,'runtimeSourceAndConfigurationHashesVerified':True,'independentlyRecomputedCycles':expected,'refreshNominalNs':3900,'rolling32ms8192ReferenceNs':3906.25,'refreshNominalPerPeriodDifferenceNs':6.25,'MR2SRT':0,'MR2ASR':0,'highTemperatureSelfRefreshQualified':False,'actualRuntimeReadbackPerformed':False,'bootFunctionsDoNotSelectAutomaticSelfRefresh':True,'linuxSuspendCpuIdleTiEmifDisabled':True,'negativeControls':controls,'reservedTIM2bits27to25':(f['sdram_tim2']>>25)&7,'reservedFieldValidityEstablished':False,'reservedPatternsMatchPinnedTiAuthoredReference':True,'referenceHeaderMatchesActualRetainedBuildInput':True,'timingDifferencesOnlyDefinedXsnrRfcFields':True,'reservedWriteViolationDemonstrated':False,'phyDllUnlockIndependentMinimumEstablished':False,'canonicalFirmwareChanged':False,'scope':'Nominal400MHz command minima only. No oscillator/jitter, DLL calibration, PHY eye/setuphold, runtime self-refresh, wholetemperature or hardware qualification. Reserved fields are not automatically rewritten based on reset differences.'};a.output.write_text(json.dumps(q,indent=2)+'\n');print(json.dumps(q,indent=2))

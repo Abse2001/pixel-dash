@@ -1,0 +1,52 @@
+{
+  "reviewerSha256": "b6529b33c8b08cbbf8376b41133be861e8e8e25a7830fe2a270b199b484b2229",
+  "compiledReceiptSha256": "e59fe6658cd4e8df194524920ffb14442ba0584b0938b29f87a9e786f25ace0c",
+  "timingDecodeByteEqual": true,
+  "allPacketArtifactHashesVerified": true,
+  "runtimeSourceAndConfigurationHashesVerified": true,
+  "independentlyRecomputedCycles": {
+    "tRP": 6,
+    "tRCD": 6,
+    "tWR": 6,
+    "tRAS": 14,
+    "tRC": 20,
+    "tFAW/4 pacing": 4,
+    "tWTR": 4,
+    "tXP": 3,
+    "tXSNR": 144,
+    "tXSRD": 512,
+    "tRTP": 4,
+    "tCKE": 3,
+    "tRFC": 140,
+    "tZQCS": 64,
+    "PHY DLL unlock": 640
+  },
+  "refreshNominalNs": 3900,
+  "rolling32ms8192ReferenceNs": 3906.25,
+  "refreshNominalPerPeriodDifferenceNs": 6.25,
+  "MR2SRT": 0,
+  "MR2ASR": 0,
+  "highTemperatureSelfRefreshQualified": false,
+  "actualRuntimeReadbackPerformed": false,
+  "bootFunctionsDoNotSelectAutomaticSelfRefresh": true,
+  "linuxSuspendCpuIdleTiEmifDisabled": true,
+  "negativeControls": [
+    {
+      "case": "literal",
+      "rejected": true
+    },
+    {
+      "case": "clock",
+      "rejected": true
+    }
+  ],
+  "reservedTIM2bits27to25": 3,
+  "reservedFieldValidityEstablished": false,
+  "reservedPatternsMatchPinnedTiAuthoredReference": true,
+  "referenceHeaderMatchesActualRetainedBuildInput": true,
+  "timingDifferencesOnlyDefinedXsnrRfcFields": true,
+  "reservedWriteViolationDemonstrated": false,
+  "phyDllUnlockIndependentMinimumEstablished": false,
+  "canonicalFirmwareChanged": false,
+  "scope": "Nominal400MHz command minima only. No oscillator/jitter, DLL calibration, PHY eye/setuphold, runtime self-refresh, wholetemperature or hardware qualification. Reserved fields are not automatically rewritten based on reset differences."
+}
