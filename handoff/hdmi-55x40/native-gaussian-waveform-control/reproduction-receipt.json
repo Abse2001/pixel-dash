@@ -1,0 +1,72 @@
+{
+  "passed": true,
+  "sourceTarSha256": "72dced308943e121c4a9e111656f28871049d98260ceddc6ffd1bebecd8ec885",
+  "nativeLibrarySha256": "ab9981423700d01568c94f05319d38c42b133d74cbfcecdd7ed6e0f656c53292",
+  "extractedSourceMembers": [
+    {
+      "archiveMember": "openems-0.0.35+git20190103.6a75e98+dfsg.1/openEMS/FDTD/excitation.h",
+      "sha256": "50d48ca9e544e845c8c6607c558128553ae2691dfd0f33acc135521ff40fe05a"
+    },
+    {
+      "archiveMember": "openems-0.0.35+git20190103.6a75e98+dfsg.1/openEMS/tools/constants.h",
+      "sha256": "4e8c88922cde6ba575f4938b29b9828b525969fca7c2ff8864978368352864e3"
+    },
+    {
+      "archiveMember": "openems-0.0.35+git20190103.6a75e98+dfsg.1/openEMS/FDTD/excitation.cpp",
+      "sha256": "d118a0d909f44a5228447011983d16a164417eaf6828befa503aea0f9685e60c"
+    }
+  ],
+  "commands": [
+    {
+      "argv": [
+        "g++",
+        "-std=c++17",
+        "-O2",
+        "-I",
+        "/workspace/hdmi-ms-native-waveform-fresh-proof",
+        "/workspace/hdmi-ms-native-waveform-fresh-proof/native-waveform.cpp",
+        "-L",
+        "/workspace/hdmi-ms-em-runtime/root/usr/lib/x86_64-linux-gnu",
+        "-Wl,-rpath,/workspace/hdmi-ms-em-runtime/root/usr/lib/x86_64-linux-gnu",
+        "-l:libopenEMS.so.0.0.35",
+        "-o",
+        "/workspace/hdmi-ms-native-waveform-fresh-proof/native-waveform"
+      ],
+      "exitCode": 0
+    },
+    {
+      "argv": [
+        "/workspace/hdmi-ms-native-waveform-fresh-proof/native-waveform",
+        "5000000000",
+        "5000000000",
+        "1.263777315682e-14",
+        "/workspace/hdmi-ms-native-waveform-fresh-proof/old"
+      ],
+      "exitCode": 0
+    },
+    {
+      "argv": [
+        "/workspace/hdmi-ms-native-waveform-fresh-proof/native-waveform",
+        "0",
+        "10000000000",
+        "1.263777315682e-14",
+        "/workspace/hdmi-ms-native-waveform-fresh-proof/baseband"
+      ],
+      "exitCode": 0
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "/workspace/hdmi-ms-native-waveform-fresh-proof/audit-waveforms.py",
+        "--directory",
+        "/workspace/hdmi-ms-native-waveform-fresh-proof",
+        "--native-library",
+        "/workspace/hdmi-ms-em-runtime/root/usr/lib/x86_64-linux-gnu/libopenEMS.so.0.0.35"
+      ],
+      "exitCode": 0
+    }
+  ],
+  "noPreload": true,
+  "noFDTDFieldSolver": true,
+  "nativeOrBoardChanged": false
+}

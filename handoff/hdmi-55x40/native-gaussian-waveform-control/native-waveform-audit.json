@@ -1,0 +1,180 @@
+{
+  "scope": "Actual installed native Excitation class only, no FDTD field solve, PCB/fixture change, calibration transfer, port-voltage/current claim or settling/compliance result. Native voltage/current excitation arrays are not measured port V/I.",
+  "sourceTarSha256": "72dced308943e121c4a9e111656f28871049d98260ceddc6ffd1bebecd8ec885",
+  "exactSourceCppSha256": "d118a0d909f44a5228447011983d16a164417eaf6828befa503aea0f9685e60c",
+  "exactSourceHeaderSha256": "50d48ca9e544e845c8c6607c558128553ae2691dfd0f33acc135521ff40fe05a",
+  "nativeLibrarySha256": "ab9981423700d01568c94f05319d38c42b133d74cbfcecdd7ed6e0f656c53292",
+  "helperSha256": "17274e598329f4a034c1587c4eb815dc63413ac5a3eb7ad343b498595782af13",
+  "nativeHelperBinarySha256": "ec18f408498f5edf324aeb5375e5e53b33a9a450a0bd13e8f98e95908be5b711",
+  "rows": [
+    {
+      "name": "old",
+      "nativeMetadata": {
+        "length": 45337,
+        "dtSeconds": 1.263777315682e-14,
+        "f0Hz": 5000000000,
+        "fcHz": 5000000000,
+        "fmaxHz": 10000000000,
+        "nyquistSteps": 3956,
+        "peakStep": 22668
+      },
+      "pulseCenterSeconds": 2.864788975654116e-10,
+      "fullNativeSignalDurationSeconds": 5.729587216107483e-10,
+      "arrayChecks": [
+        {
+          "array": "voltageExcitation",
+          "maxAbsoluteNativeVsPinnedFormulaError": 0.0,
+          "sha256": "a7eeffbed201c222d353c3f8c0220358b3b92047fde1e0c3feffa85c65203cf5"
+        },
+        {
+          "array": "currentExcitation",
+          "maxAbsoluteNativeVsPinnedFormulaError": 0.0,
+          "sha256": "28ab8ca22647721ca6368f6c9cda99231c461a7c2557678dfeafdc81031df248"
+        }
+      ],
+      "spectralRows": [
+        {
+          "frequencyHz": 0.0,
+          "absoluteVoltageWaveformIntegralSeconds": 1.7842963568478937e-11,
+          "amplitudeOverMaximumReportedBand": 0.21082094482448466
+        },
+        {
+          "frequencyHz": 74250000.0,
+          "absoluteVoltageWaveformIntegralSeconds": 1.7873908020215828e-11,
+          "amplitudeOverMaximumReportedBand": 0.2111865645001181
+        },
+        {
+          "frequencyHz": 371250000.0,
+          "absoluteVoltageWaveformIntegralSeconds": 1.8614950408914017e-11,
+          "amplitudeOverMaximumReportedBand": 0.21994224322695996
+        },
+        {
+          "frequencyHz": 742500000.0,
+          "absoluteVoltageWaveformIntegralSeconds": 2.0910141370784326e-11,
+          "amplitudeOverMaximumReportedBand": 0.2470607387211121
+        },
+        {
+          "frequencyHz": 1485000000.0,
+          "absoluteVoltageWaveformIntegralSeconds": 2.9753841044877736e-11,
+          "amplitudeOverMaximumReportedBand": 0.3515521879067194
+        },
+        {
+          "frequencyHz": 2970000000.0,
+          "absoluteVoltageWaveformIntegralSeconds": 5.868527049964766e-11,
+          "amplitudeOverMaximumReportedBand": 0.6933872911040675
+        },
+        {
+          "frequencyHz": 4000000000.0,
+          "absoluteVoltageWaveformIntegralSeconds": 7.740343223989976e-11,
+          "amplitudeOverMaximumReportedBand": 0.9145490128277346
+        },
+        {
+          "frequencyHz": 5000000000.0,
+          "absoluteVoltageWaveformIntegralSeconds": 8.463563040823002e-11,
+          "amplitudeOverMaximumReportedBand": 1.0
+        },
+        {
+          "frequencyHz": 8000000000.0,
+          "absoluteVoltageWaveformIntegralSeconds": 3.76453828455095e-11,
+          "amplitudeOverMaximumReportedBand": 0.4447935540142067
+        },
+        {
+          "frequencyHz": 10000000000.0,
+          "absoluteVoltageWaveformIntegralSeconds": 8.922526692408721e-12,
+          "amplitudeOverMaximumReportedBand": 0.10542281837297084
+        }
+      ],
+      "minimumAmplitudeOverMaximumReportedBand": 0.10542281837297084,
+      "waveformV2IntegralSeconds": 6.050611911487863e-11,
+      "lastNativeSampleAbsolute": 0.00011250644456595182
+    },
+    {
+      "name": "baseband",
+      "nativeMetadata": {
+        "length": 22669,
+        "dtSeconds": 1.263777315682e-14,
+        "f0Hz": 0,
+        "fcHz": 10000000000,
+        "fmaxHz": 10000000000,
+        "nyquistSteps": 3956,
+        "peakStep": 11334
+      },
+      "pulseCenterSeconds": 1.432394487827058e-10,
+      "fullNativeSignalDurationSeconds": 2.8648567969195256e-10,
+      "arrayChecks": [
+        {
+          "array": "voltageExcitation",
+          "maxAbsoluteNativeVsPinnedFormulaError": 0.0,
+          "sha256": "da074883057a2dad8a769a89506920eb7aef5e1dee75be692b5b2201a8e3f813"
+        },
+        {
+          "array": "currentExcitation",
+          "maxAbsoluteNativeVsPinnedFormulaError": 0.0,
+          "sha256": "3c3058222a9c8a9ddd3705bde3b5144593d7435e65fcb644ad1cc9ac7ed3c50b"
+        }
+      ],
+      "spectralRows": [
+        {
+          "frequencyHz": 0.0,
+          "absoluteVoltageWaveformIntegralSeconds": 8.462656731883117e-11,
+          "amplitudeOverMaximumReportedBand": 1.0
+        },
+        {
+          "frequencyHz": 74250000.0,
+          "absoluteVoltageWaveformIntegralSeconds": 8.461607494500091e-11,
+          "amplitudeOverMaximumReportedBand": 0.999876015604051
+        },
+        {
+          "frequencyHz": 371250000.0,
+          "absoluteVoltageWaveformIntegralSeconds": 8.436464705762985e-11,
+          "amplitudeOverMaximumReportedBand": 0.9969049877656678
+        },
+        {
+          "frequencyHz": 742500000.0,
+          "absoluteVoltageWaveformIntegralSeconds": 8.358373015661237e-11,
+          "amplitudeOverMaximumReportedBand": 0.9876771893832123
+        },
+        {
+          "frequencyHz": 1485000000.0,
+          "absoluteVoltageWaveformIntegralSeconds": 8.053154269067373e-11,
+          "amplitudeOverMaximumReportedBand": 0.9516106494934456
+        },
+        {
+          "frequencyHz": 2970000000.0,
+          "absoluteVoltageWaveformIntegralSeconds": 6.939573076428304e-11,
+          "amplitudeOverMaximumReportedBand": 0.8200229899770619
+        },
+        {
+          "frequencyHz": 4000000000.0,
+          "absoluteVoltageWaveformIntegralSeconds": 5.904473598100732e-11,
+          "amplitudeOverMaximumReportedBand": 0.6977092165224648
+        },
+        {
+          "frequencyHz": 5000000000.0,
+          "absoluteVoltageWaveformIntegralSeconds": 4.821980778569501e-11,
+          "amplitudeOverMaximumReportedBand": 0.5697951519648263
+        },
+        {
+          "frequencyHz": 8000000000.0,
+          "absoluteVoltageWaveformIntegralSeconds": 2.005030174986105e-11,
+          "amplitudeOverMaximumReportedBand": 0.23692679952764006
+        },
+        {
+          "frequencyHz": 10000000000.0,
+          "absoluteVoltageWaveformIntegralSeconds": 8.92148179103363e-12,
+          "amplitudeOverMaximumReportedBand": 0.10542176143600256
+        }
+      ],
+      "minimumAmplitudeOverMaximumReportedBand": 0.10542176143600256,
+      "waveformV2IntegralSeconds": 5.984134194548066e-11,
+      "lastNativeSampleAbsolute": 0.00012350064935162663
+    }
+  ],
+  "candidatePulseCenterAdvanceSeconds": 1.432394487827058e-10,
+  "candidateCenterAdvanceSteps": 11334.231672405542,
+  "equivalentCenterHistoryOnlyWallSavingsAtPoint0665SecondsPerStep": 753.7264062149686,
+  "interpretation": "Both builtin Gaussian cases retain solver fmax10GHz and Nyquist3956; baseband halves pulse length and advances center by143ps. This modest center advance does not establish shorter required response horizon or settled victim/common modes. Source spectra need native AIR checks before any board interpretation. No loss tuning or geometry change.",
+  "physicalTested": false,
+  "boardQualified": false,
+  "passed": true
+}
