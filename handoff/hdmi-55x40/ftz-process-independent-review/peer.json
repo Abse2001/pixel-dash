@@ -1,0 +1,115 @@
+{
+  "scope": "Static package/source/ELF plus frozenmicrotest/source-array review only. No newnativeprocess,fieldsolver,benchmark,operatororDUTtest performed.",
+  "sourceSha256": "a40fb48f2aa2e4ec1718f6686da09c09a12be8553280256d53524b9e92648d21",
+  "shimSha256": "107c5525d8e77822327cb18b6f36968824fd6bd531674cdf36bb7c925d3ec84c",
+  "debianArchiveSha256": "b164b1b7da9e3c9955f9f6d6478e13f2b528f6f62ce53fd2f086ace54ce7972c",
+  "rulesSha256": "ab34e6a334f34a5dfb905e653fcd03d3abebcff7de5f4fc721f79fad08a6bd52",
+  "upstreamBlocks": [
+    {
+      "member": "openems-0.0.35+git20190103.6a75e98+dfsg.1/openEMS/FDTD/engine_sse.cpp",
+      "sha256": "6f468a3921292073d4a49712fb44e0722ecc26bab596442bd7d615fdba891370",
+      "guardedBlockSha256": "e953e0d405cba014f60ca438b68cb5aa18a0731f25ae6c370fbb79300f7a3fef",
+      "compileGuardIsIfndef": true
+    },
+    {
+      "member": "openems-0.0.35+git20190103.6a75e98+dfsg.1/openEMS/FDTD/engine_multithread.cpp",
+      "sha256": "71db0fbeefc32dacc85ec1285fc1db94e17c0a5b80e18a44eb26cb975b2a5c89",
+      "guardedBlockSha256": "e953e0d405cba014f60ca438b68cb5aa18a0731f25ae6c370fbb79300f7a3fef",
+      "compileGuardIsIfndef": true
+    }
+  ],
+  "actualNativeBinariesNoExplicitMxcsrSetup": [
+    {
+      "file": "/workspace/hdmi-ms-em-runtime/root/usr/bin/openEMS",
+      "sha256": "1f0f69ddea3e21d1e58de6785893481cab98543ba6b55068b2b69b5e63fa4455",
+      "explicitMxcsrInstructions": 0
+    },
+    {
+      "file": "/workspace/hdmi-ms-em-runtime/root/usr/lib/x86_64-linux-gnu/libopenEMS.so.0.0.35",
+      "sha256": "ab9981423700d01568c94f05319d38c42b133d74cbfcecdd7ed6e0f656c53292",
+      "explicitMxcsrInstructions": 0
+    }
+  ],
+  "shimConstructorDisassembly": "\n/workspace/hdmi-ms-waveform-review/libupstream_ftz.so:     file format elf64-x86-64\n\n\nDisassembly of section .init:\n\nDisassembly of section .plt:\n\nDisassembly of section .plt.got:\n\nDisassembly of section .text:\n\n0000000000001050 <upstream_default_denormal_mode>:\n    1050:\t0f ae 5c 24 f4       \tstmxcsr -0xc(%rsp)\n    1055:\t8b 54 24 f4          \tmov    -0xc(%rsp),%edx\n    1059:\t89 d0                \tmov    %edx,%eax\n    105b:\t0d 40 80 00 00       \tor     $0x8040,%eax\n    1060:\t89 44 24 f4          \tmov    %eax,-0xc(%rsp)\n    1064:\t0f ae 54 24 f4       \tldmxcsr -0xc(%rsp)\n    1069:\t0f ae 5c 24 f4       \tstmxcsr -0xc(%rsp)\n    106e:\t48 8b 05 6b 2f 00 00 \tmov    0x2f6b(%rip),%rax        # 3fe0 <stderr@GLIBC_2.2.5>\n    1075:\t8b 4c 24 f4          \tmov    -0xc(%rsp),%ecx\n    1079:\t48 8d 35 80 0f 00 00 \tlea    0xf80(%rip),%rsi        # 2000 <_fini+0xeb4>\n    1080:\t48 8b 38             \tmov    (%rax),%rdi\n    1083:\t31 c0                \txor    %eax,%eax\n    1085:\te9 a6 ff ff ff       \tjmp    1030 <fprintf@plt>\n\nDisassembly of section .fini:\n",
+  "undefinedSymbols": [
+    "     0: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT  UND ",
+    "     1: 0000000000000000     0 NOTYPE  WEAK   DEFAULT  UND _ITM_deregisterTMCloneTable",
+    "     2: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND fprintf@GLIBC_2.2.5 (2)",
+    "     3: 0000000000000000     0 NOTYPE  WEAK   DEFAULT  UND __gmon_start__",
+    "     4: 0000000000000000     0 NOTYPE  WEAK   DEFAULT  UND _ITM_registerTMCloneTable",
+    "     5: 0000000000000000     0 FUNC    WEAK   DEFAULT  UND __cxa_finalize@GLIBC_2.2.5 (2)",
+    "     6: 0000000000000000     0 OBJECT  GLOBAL DEFAULT  UND stderr@GLIBC_2.2.5 (2)",
+    "     0: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT  UND ",
+    "    21: 0000000000000000     0 NOTYPE  WEAK   DEFAULT  UND _ITM_deregisterTMCloneTable",
+    "    22: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND fprintf@GLIBC_2.2.5",
+    "    23: 0000000000000000     0 NOTYPE  WEAK   DEFAULT  UND __gmon_start__",
+    "    24: 0000000000000000     0 NOTYPE  WEAK   DEFAULT  UND _ITM_registerTMCloneTable",
+    "    25: 0000000000000000     0 FUNC    WEAK   DEFAULT  UND __cxa_finalize@GLIBC_2.2.5",
+    "    26: 0000000000000000     0 OBJECT  GLOBAL DEFAULT  UND stderr@GLIBC_2.2.5"
+  ],
+  "allOther16bitMxcsrBitsPreservedByOr": true,
+  "arrays": [
+    {
+      "case": "old",
+      "type": "V",
+      "sha256": "a7eeffbed201c222d353c3f8c0220358b3b92047fde1e0c3feffa85c65203cf5",
+      "byteIdentical": true
+    },
+    {
+      "case": "old",
+      "type": "I",
+      "sha256": "28ab8ca22647721ca6368f6c9cda99231c461a7c2557678dfeafdc81031df248",
+      "byteIdentical": true
+    },
+    {
+      "case": "baseband",
+      "type": "V",
+      "sha256": "da074883057a2dad8a769a89506920eb7aef5e1dee75be692b5b2201a8e3f813",
+      "byteIdentical": true
+    },
+    {
+      "case": "baseband",
+      "type": "I",
+      "sha256": "3c3058222a9c8a9ddd3705bde3b5144593d7435e65fcb644ad1cc9ac7ed3c50b",
+      "byteIdentical": true
+    }
+  ],
+  "metadataBothByteIdentical": true,
+  "microtestMainAndPthreadBefore": [
+    {
+      "csr": 8066,
+      "subnormalResult": 3.587324068671532e-43,
+      "normalResult": 1.9999999494757503e-05
+    },
+    {
+      "csr": 8066,
+      "subnormalResult": 3.587324068671532e-43,
+      "normalResult": 1.9999999494757503e-05
+    }
+  ],
+  "microtestMainAndPthreadAfter": [
+    {
+      "csr": 40896,
+      "subnormalResult": 0.0,
+      "normalResult": 1.9999999494757503e-05
+    },
+    {
+      "csr": 40896,
+      "subnormalResult": 0.0,
+      "normalResult": 1.9999999494757503e-05
+    }
+  ],
+  "thresholds": {
+    "float32MinNormal": 1.1754943508222875e-38,
+    "float32MinSubnormal": 1.401298464324817e-45,
+    "float64MinNormal": 2.2250738585072014e-308,
+    "float64MinSubnormal": 5e-324
+  },
+  "threadScope": "MXCSR isthreadlocal; constructor setsmain beforemain; subsequentpthread inheritance demonstrated only byfrozenmicrotest. Actualengineworkers/any earlierconstructor threads requireseparatecoverage.",
+  "broaderTimingScope": "Constructor changesFPmode beforegeometry/operatorloading, earlierthanupstreamengine/workerblocks; affectsallSSE/SSE2operations inchild, notonlyenginekernel.",
+  "noGlobalNumericalErrorBound": true,
+  "actualPairedFieldParityPending": true,
+  "performanceGainEstablished": false,
+  "debianBugClaim": false,
+  "boardQualified": false
+}
