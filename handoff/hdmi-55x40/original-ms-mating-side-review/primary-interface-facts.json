@@ -1,0 +1,47 @@
+{
+  "scope": "Exact original4f side/height and connector mating options; no universal carrier fit approval.",
+  "TI": {
+    "part": "TCA9517DR",
+    "document": "SCPS242D, revised2017July",
+    "url": "https://www.ti.com/lit/ds/symlink/tca9517.pdf",
+    "retainedPdfSha256": "3affd28ba6c0ba3abf3bc58481efcd6518738b2d3d3547e1267508747b1681cd",
+    "drawing": "D0008A SOIC",
+    "maximumHeightMm": 1.75,
+    "actualNativeSide": "top",
+    "doesNotOccupyModuleUndersideMatingGap": true
+  },
+  "Hirose": {
+    "plug": "DF40C-100DP-0.4V(51)",
+    "plugProductUrl": "https://www.hirose.com/en/product/p/CL0684-4032-1-51",
+    "plugDrawingSha256": "25ef53c679a47f157c0e8eeb4d1b59348152e5494b559794084c9798e4546ee0",
+    "plugMaximumStandaloneHeightMm": 1.29,
+    "observedMatingOptions": [
+      {
+        "receptacle": "DF40C-100DS-0.4V(51)",
+        "productUrl": "https://www.hirose.com/en/product/p/CL0684-4033-4-51",
+        "publishedMatedHeightMm": 1.5
+      },
+      {
+        "receptacle": "DF40HC(3.0)-100DS-0.4V(51)",
+        "productUrl": "https://www.hirose.com/en/product/p/CL0684-4151-0-51",
+        "publishedMatedHeightMm": 3.0
+      }
+    ],
+    "publishedMatedHeightNotToleranceStackGuarantee": true,
+    "standalonePlugHeightNotSubtractedFromBoardToBoardSpacing": true
+  },
+  "publicProductPagesObserved": "2026-12-16",
+  "RPiFullPdfDirectRetrieval": "HTTP403; no entire-current-CM4-drawing claim based on failed download. Hirose primary product pages independently establish1.5/3mm exact mating options.",
+  "matingRequiresActualCarrier": {
+    "carrierPartAndGeometrySuppliedAndVerified": false,
+    "condition": "Under each populated underside occupied region, guaranteed minimum board separation minus local opposing component height, package mounted height, assembly/warp/compression allowances must remain positive. Cutouts only help where actually present and dimensioned.",
+    "nominalArithmeticOnly": {
+      "1.5mmMinusKnown0.9mm": 0.6,
+      "3mmMinusKnown0.9mm": 2.1
+    },
+    "unknown73HeightsResolved": false
+  },
+  "guaranteedCollisionFound": false,
+  "allMatingQualified": false,
+  "nativeOrFootprintChange": false
+}

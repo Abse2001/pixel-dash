@@ -1,0 +1,2352 @@
+{
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "catalogueSha256": "08e91abd66e193cf6f3b6d933f9eb5f89f2e5219ad70b8c129503bba97f18cac",
+  "boundRecords": {
+    "J1": {
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_2",
+        "ftype": "simple_chip",
+        "name": "J1",
+        "manufacturer_part_number": "DF40C-100DP-0.4V(51)",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C531031"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "pcbComponent": {
+        "type": "pcb_component",
+        "pcb_component_id": "pcb_component_2",
+        "footprint_origin": {
+          "x": -2.5,
+          "y": 16.96
+        },
+        "center": {
+          "x": -2.5000000000000004,
+          "y": 16.96
+        },
+        "width": 20.900000000000006,
+        "height": 3.369999999999999,
+        "layer": "bottom",
+        "rotation": 0,
+        "source_component_id": "source_component_2",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "do_not_place": false,
+        "obstructs_within_bounds": true,
+        "is_allowed_to_be_off_board": false,
+        "pcb_group_id": "pcb_group_0",
+        "position_mode": "relative_to_group_anchor",
+        "positioned_relative_to_pcb_group_id": "pcb_group_0",
+        "display_offset_x": "-52.7mm",
+        "display_offset_y": "33.96mm",
+        "pin1_location": "bottomside_right"
+      },
+      "sourceFullRowSha256": "25cd7aa09a5a481aded2e62b84844eded36210bfa386b6e1db9c18515fce8d7f",
+      "pcbFullRowSha256": "15a40f844bc7370d03d5a24030a2b289a0aed096251e1c0afded07c801f57147",
+      "catalogueProfile": {
+        "bodyMaxMm": [
+          21.72,
+          2.05
+        ],
+        "occupiedLeadEnvelopeMaxMm": [
+          21.72,
+          3.17
+        ],
+        "heightMaxMm": 1.29,
+        "bodyView": "Resin rectangle; separate occupied lead rectangle is not treated as resin body",
+        "basis": "Reviewed primary exact Hirose drawing",
+        "primarySource": {
+          "factsPath": "handoff/hdmi-55x40/connector-body-review/primary-facts.json",
+          "factsSha256": "95caf85c14db26ef5e8bef315874def1bf654559428bb0544fe8d2b36c88e6d4",
+          "url": "https://www.hirose.com/en/product/p/CL0684-4032-1-51/documents?path=%2Fapi%2Fv1%2Fproducts%2FCL0684-4032-1-51%2Fdocuments%2Fdrawing_2d%2Fcontent%3Flang%3DEN",
+          "pdfSha256": "25ef53c679a47f157c0e8eeb4d1b59348152e5494b559794084c9798e4546ee0",
+          "page": 1
+        },
+        "limitations": [
+          "Overall occupied rectangle is conservative; terminals do not occupy every XY point in the rectangle",
+          "Bounding-box overlap is not a measured physical collision",
+          "Body/metal widths are kept distinct; no lead envelope mislabeled as resin body",
+          "Placement tolerance, carrier mating interference, flash not separately limited by this excerpt, board warp and factory assembly are not qualified"
+        ]
+      }
+    },
+    "J2": {
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_3",
+        "ftype": "simple_chip",
+        "name": "J2",
+        "manufacturer_part_number": "DF40C-100DP-0.4V(51)",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C531031"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "pcbComponent": {
+        "type": "pcb_component",
+        "pcb_component_id": "pcb_component_3",
+        "footprint_origin": {
+          "x": -2.5,
+          "y": -16.96
+        },
+        "center": {
+          "x": -2.5000000000000004,
+          "y": -16.96
+        },
+        "width": 20.900000000000006,
+        "height": 3.369999999999999,
+        "layer": "bottom",
+        "rotation": 0,
+        "source_component_id": "source_component_3",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "do_not_place": false,
+        "obstructs_within_bounds": true,
+        "is_allowed_to_be_off_board": false,
+        "pcb_group_id": "pcb_group_0",
+        "position_mode": "relative_to_group_anchor",
+        "positioned_relative_to_pcb_group_id": "pcb_group_0",
+        "display_offset_x": "-52.7mm",
+        "display_offset_y": "0.040000000000000036mm",
+        "pin1_location": "bottomside_right"
+      },
+      "sourceFullRowSha256": "84c12520a10c784217f35c5e82fe2f417b02bb2bae50af0a5e57ef4869ca1407",
+      "pcbFullRowSha256": "d9ad442d6a8b9ee3055a5c712884d64c142a5365caaca20e61a4e134ab4b1250",
+      "catalogueProfile": {
+        "bodyMaxMm": [
+          21.72,
+          2.05
+        ],
+        "occupiedLeadEnvelopeMaxMm": [
+          21.72,
+          3.17
+        ],
+        "heightMaxMm": 1.29,
+        "bodyView": "Resin rectangle; separate occupied lead rectangle is not treated as resin body",
+        "basis": "Reviewed primary exact Hirose drawing",
+        "primarySource": {
+          "factsPath": "handoff/hdmi-55x40/connector-body-review/primary-facts.json",
+          "factsSha256": "95caf85c14db26ef5e8bef315874def1bf654559428bb0544fe8d2b36c88e6d4",
+          "url": "https://www.hirose.com/en/product/p/CL0684-4032-1-51/documents?path=%2Fapi%2Fv1%2Fproducts%2FCL0684-4032-1-51%2Fdocuments%2Fdrawing_2d%2Fcontent%3Flang%3DEN",
+          "pdfSha256": "25ef53c679a47f157c0e8eeb4d1b59348152e5494b559794084c9798e4546ee0",
+          "page": 1
+        },
+        "limitations": [
+          "Overall occupied rectangle is conservative; terminals do not occupy every XY point in the rectangle",
+          "Bounding-box overlap is not a measured physical collision",
+          "Body/metal widths are kept distinct; no lead envelope mislabeled as resin body",
+          "Placement tolerance, carrier mating interference, flash not separately limited by this excerpt, board warp and factory assembly are not qualified"
+        ]
+      }
+    },
+    "U_CARRIER_I2C": {
+      "sourceComponent": {
+        "type": "source_component",
+        "source_component_id": "source_component_174",
+        "ftype": "simple_chip",
+        "name": "U_CARRIER_I2C",
+        "manufacturer_part_number": "TCA9517DR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C182421"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "pcbComponent": {
+        "type": "pcb_component",
+        "pcb_component_id": "pcb_component_174",
+        "footprint_origin": {
+          "x": 23.6,
+          "y": -11
+        },
+        "center": {
+          "x": 23.6,
+          "y": -11
+        },
+        "width": 6.949999999999996,
+        "height": 4.41,
+        "layer": "top",
+        "rotation": 0,
+        "source_component_id": "source_component_174",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "do_not_place": false,
+        "obstructs_within_bounds": true,
+        "is_allowed_to_be_off_board": false,
+        "pcb_group_id": "pcb_group_0",
+        "position_mode": "relative_to_group_anchor",
+        "positioned_relative_to_pcb_group_id": "pcb_group_0",
+        "display_offset_x": "-26.6mm",
+        "display_offset_y": "6mm",
+        "pin1_location": "leftside_top"
+      },
+      "sourceFullRowSha256": "a3a7fad18d9df3f45cf7cedd6565285fb2f55b87b7ab03d0556b6424a2fb7803",
+      "pcbFullRowSha256": "cceccf66b5595ad0157abfdc3d90fb29e5d47a31b8eb315cdb8bd860291ae18d",
+      "catalogueProfile": {
+        "profileKind": "conditional-package-occupied-envelope",
+        "reviewedEnvelopeContractId": "TI-D0008A-occupied-inspection-20261215",
+        "bodyMaxMm": [
+          6.2,
+          5.3086
+        ],
+        "heightMaxMm": 1.75,
+        "bodyView": "Controlled package-OCCUPIED envelope including leads, conditional incoming limit; not manufacturer universal resin/flash bound",
+        "basis": "Independent peer accepts conservative package envelope with explicit incoming-process hold",
+        "expectedSourcePinCount": 8,
+        "expectedSourceFtype": "simple_chip",
+        "axisRule": {
+          "pinNumbers": [
+            1,
+            4
+          ],
+          "canonicalAxisDirection": [
+            0,
+            1
+          ],
+          "axisSineTolerance": 1e-06
+        },
+        "incomingInspectionRequired": true,
+        "manufacturerUniversalBodyMaximumClaim": false
+      }
+    }
+  },
+  "bottomComponentCount": 152,
+  "heightKnownCount": 79,
+  "heightMissingCount": 73,
+  "noBottomICReferences": true,
+  "knownBottomNonConnectorMaximumMm": 0.9,
+  "allBottomRows": [
+    {
+      "ref": "J1",
+      "mpn": "DF40C-100DP-0.4V(51)",
+      "sourceFtype": "simple_chip",
+      "pcbComponentId": "pcb_component_2",
+      "centerMm": {
+        "x": -2.5000000000000004,
+        "y": 16.96
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 1.29,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "J2",
+      "mpn": "DF40C-100DP-0.4V(51)",
+      "sourceFtype": "simple_chip",
+      "pcbComponentId": "pcb_component_3",
+      "centerMm": {
+        "x": -2.5000000000000004,
+        "y": -16.96
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 1.29,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_PMIC_IN2",
+      "mpn": "CL10A106KP8NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_9",
+      "centerMm": {
+        "x": 16.900000000000006,
+        "y": -0.1999999999999993
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.9,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_PMIC_SYS2",
+      "mpn": "CL10A106KP8NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_19",
+      "centerMm": {
+        "x": 21.250000000000004,
+        "y": 5.600000000000001
+      },
+      "rotationDeg": 270,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.9,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_PMIC_LDO2",
+      "mpn": "CL05A225MQ5NSNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_31",
+      "centerMm": {
+        "x": 24.299900000000004,
+        "y": 4.157499999999999
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_SRAM_CORE",
+      "mpn": "CL05A105KA5NQNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_57",
+      "centerMm": {
+        "x": 4.600000000000001,
+        "y": 2.1499999999999986
+      },
+      "rotationDeg": 45.00909999999999,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_CAP_RTC",
+      "mpn": "CL05A105KA5NQNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_58",
+      "centerMm": {
+        "x": 2.8198000000000008,
+        "y": 2.7449000000000012
+      },
+      "rotationDeg": 221.54810000000003,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_VBB_MPU",
+      "mpn": "CL05A105KA5NQNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_59",
+      "centerMm": {
+        "x": 5.994900000000001,
+        "y": 3.6448
+      },
+      "rotationDeg": 236.5431,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_SRAM_MPU",
+      "mpn": "CL05A105KA5NQNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_60",
+      "centerMm": {
+        "x": 6.894800000000004,
+        "y": 2.7449000000000012
+      },
+      "rotationDeg": 213.4578,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "R_ZQ",
+      "mpn": "RC0201FR-07240RL",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_61",
+      "centerMm": {
+        "x": -21.700000000000003,
+        "y": -5.25
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "R_VTP",
+      "mpn": "0402WGF499JTCE",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_62",
+      "centerMm": {
+        "x": -3.299899999999994,
+        "y": -7.050000000000001
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.4,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_VDDS_RTC",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_63",
+      "centerMm": {
+        "x": -2.75,
+        "y": 9
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_VREF_CPU",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_64",
+      "centerMm": {
+        "x": -4.399999999999999,
+        "y": -5.75
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_VREF_DQ",
+      "mpn": "TMK063ABJ104KP-F",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_65",
+      "centerMm": {
+        "x": -19,
+        "y": 1.3499000000000017
+      },
+      "rotationDeg": 180,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_VREF_CA",
+      "mpn": "TMK063ABJ104KP-F",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_66",
+      "centerMm": {
+        "x": -22.600099999999998,
+        "y": -4.65
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_N15",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_67",
+      "centerMm": {
+        "x": 9.400000000000006,
+        "y": -4.6501
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_P7",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_68",
+      "centerMm": {
+        "x": 3.4000000000000057,
+        "y": -5.050000000000001
+      },
+      "rotationDeg": 270,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_P10",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_69",
+      "centerMm": {
+        "x": 5.8001000000000005,
+        "y": -5.050000000000001
+      },
+      "rotationDeg": 270,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_P11",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_70",
+      "centerMm": {
+        "x": 6.599900000000005,
+        "y": -5.050000000000001
+      },
+      "rotationDeg": 270,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_L14",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_71",
+      "centerMm": {
+        "x": 8.999900000000004,
+        "y": -3.4498999999999995
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_F7",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_72",
+      "centerMm": {
+        "x": 3.8001000000000005,
+        "y": 0.9500999999999991
+      },
+      "rotationDeg": 180,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_F9",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_73",
+      "centerMm": {
+        "x": 5,
+        "y": 0.5500000000000007
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_F11",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_74",
+      "centerMm": {
+        "x": 6.599900000000005,
+        "y": 0.5500000000000007
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_F12",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_75",
+      "centerMm": {
+        "x": 7.400000000000006,
+        "y": 0.5500000000000007
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_N6",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_76",
+      "centerMm": {
+        "x": 2.599900000000005,
+        "y": -4.25
+      },
+      "rotationDeg": 270,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_N8",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_77",
+      "centerMm": {
+        "x": 4.200100000000006,
+        "y": -4.25
+      },
+      "rotationDeg": 270,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_N9",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_78",
+      "centerMm": {
+        "x": 5,
+        "y": -4.25
+      },
+      "rotationDeg": 270,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_N12",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_79",
+      "centerMm": {
+        "x": 7.400000000000006,
+        "y": -4.25
+      },
+      "rotationDeg": 270,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_G6",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_80",
+      "centerMm": {
+        "x": 2.599900000000005,
+        "y": -0.25009999999999977
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_K6",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_81",
+      "centerMm": {
+        "x": 2.599900000000005,
+        "y": -1.8499999999999996
+      },
+      "rotationDeg": 270,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_H13",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_82",
+      "centerMm": {
+        "x": 7.800000000000004,
+        "y": -0.6500999999999983
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_K13",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_83",
+      "centerMm": {
+        "x": 8.200100000000006,
+        "y": -2.6500000000000004
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_G7",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_84",
+      "centerMm": {
+        "x": 3.4000000000000057,
+        "y": -0.25009999999999977
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_L7",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_85",
+      "centerMm": {
+        "x": 3.4000000000000057,
+        "y": -2.6500000000000004
+      },
+      "rotationDeg": 270,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_G10",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_86",
+      "centerMm": {
+        "x": 5.8001000000000005,
+        "y": -0.25009999999999977
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_J12",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_87",
+      "centerMm": {
+        "x": 6.999900000000004,
+        "y": -1.4498999999999995
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_B9",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_88",
+      "centerMm": {
+        "x": 5,
+        "y": 4.550000000000001
+      },
+      "rotationDeg": 270,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_R10",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_89",
+      "centerMm": {
+        "x": 5.994900000000001,
+        "y": -6.7552
+      },
+      "rotationDeg": 111.09619999999995,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_R11",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_90",
+      "centerMm": {
+        "x": 6.794800000000002,
+        "y": -6.7552
+      },
+      "rotationDeg": 111.09890000000001,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_H15",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_91",
+      "centerMm": {
+        "x": 9.994900000000001,
+        "y": -0.9552000000000014
+      },
+      "rotationDeg": 122.56810000000002,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_N16",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_92",
+      "centerMm": {
+        "x": 10.794800000000002,
+        "y": -4.155200000000001
+      },
+      "rotationDeg": 248.50399999999996,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_HS_RAM_K8",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_93",
+      "centerMm": {
+        "x": -20.599999999999994,
+        "y": -4.25
+      },
+      "rotationDeg": 180,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_HS_RAM_H2",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_94",
+      "centerMm": {
+        "x": -19.799999999999997,
+        "y": 0.5500000000000007
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_HS_RAM_R1",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_95",
+      "centerMm": {
+        "x": -24.599999999999994,
+        "y": 1.3499000000000017
+      },
+      "rotationDeg": 180,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_HS_RAM_R9",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_96",
+      "centerMm": {
+        "x": -25.399900000000002,
+        "y": -5.049899999999999
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_HS_RAM_G7",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_97",
+      "centerMm": {
+        "x": -18.600099999999998,
+        "y": -3.8499999999999996
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_HS_RAM_N1",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_98",
+      "centerMm": {
+        "x": -23,
+        "y": 1.3499000000000017
+      },
+      "rotationDeg": 180,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_HS_RAM_D2",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_99",
+      "centerMm": {
+        "x": -16.599999999999994,
+        "y": 0.5500000000000007
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_HS_RAM_N9",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_100",
+      "centerMm": {
+        "x": -23.799999999999997,
+        "y": -5.049899999999999
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_HS_RAM_D9",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_101",
+      "centerMm": {
+        "x": -16.599999999999994,
+        "y": -4.65
+      },
+      "rotationDeg": 315,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_HS_RAM_A8",
+      "mpn": "TMK063ABJ104KP-F",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_102",
+      "centerMm": {
+        "x": -13.799999999999997,
+        "y": -4.65
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_HS_RAM_F1",
+      "mpn": "TMK063ABJ104KP-F",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_103",
+      "centerMm": {
+        "x": -17.39999999999999,
+        "y": 1.3499000000000017
+      },
+      "rotationDeg": 180,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_HS_RAM_H9",
+      "mpn": "TMK063ABJ104KP-F",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_104",
+      "centerMm": {
+        "x": -19,
+        "y": -5.049899999999999
+      },
+      "rotationDeg": 180,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_HS_CPU_U1",
+      "mpn": "TMK063ABJ104KP-F",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_105",
+      "centerMm": {
+        "x": 4.431600000000003,
+        "y": -0.7937000000000012
+      },
+      "rotationDeg": 148.19209999999998,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_HS_CPU_U2",
+      "mpn": "TMK063ABJ104KP-F",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_106",
+      "centerMm": {
+        "x": 4.431600000000003,
+        "y": -1.5935000000000006
+      },
+      "rotationDeg": 148.19619999999998,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_HS_CPU_U3",
+      "mpn": "TMK063ABJ104KP-F",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_107",
+      "centerMm": {
+        "x": 5.181400000000004,
+        "y": -2.0435999999999996
+      },
+      "rotationDeg": 228.68709999999996,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_HS_CPU_X4",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_108",
+      "centerMm": {
+        "x": -3.1999999999999957,
+        "y": -9.3
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_BULK_DDR_CPU1",
+      "mpn": "CL10A106KP8NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_109",
+      "centerMm": {
+        "x": -2.6999999999999957,
+        "y": 10.8
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.9,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_BULK_DDR_CPU2",
+      "mpn": "CL10A106KP8NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_110",
+      "centerMm": {
+        "x": -0.2999999999999971,
+        "y": -11.5
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.9,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_BULK_DDR_RAM1",
+      "mpn": "CL10A106KP8NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_111",
+      "centerMm": {
+        "x": -22.5,
+        "y": 7.199999999999999
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.9,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_BULK_DDR_RAM2",
+      "mpn": "CL10A106KP8NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_112",
+      "centerMm": {
+        "x": -19.700000000000003,
+        "y": -8
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.9,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_BULK_CORE2",
+      "mpn": "CL10A106KP8NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_114",
+      "centerMm": {
+        "x": 15.900000000000006,
+        "y": 6.800000000000001
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.9,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_BULK_MPU",
+      "mpn": "CL10A106KP8NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_115",
+      "centerMm": {
+        "x": 17.900000000000006,
+        "y": 3.8999999999999986
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.9,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "R_VREF_TOP",
+      "mpn": "0402WGF1001TCE",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_118",
+      "centerMm": {
+        "x": -7.799999999999997,
+        "y": -11.5
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.4,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "R_VREF_BOT",
+      "mpn": "0402WGF1001TCE",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_119",
+      "centerMm": {
+        "x": -7.799999999999997,
+        "y": -12.3
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.4,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_VREF_DIV",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_120",
+      "centerMm": {
+        "x": -7.799999999999997,
+        "y": -10.7
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_HS_CPU_U4",
+      "mpn": "TMK063ABJ104KP-F",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_121",
+      "centerMm": {
+        "x": 5.981500000000004,
+        "y": -2.843400000000001
+      },
+      "rotationDeg": 228.68339999999998,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_HS_CPU_U5",
+      "mpn": "TMK063ABJ104KP-F",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_122",
+      "centerMm": {
+        "x": 6.006500000000003,
+        "y": -3.6685
+      },
+      "rotationDeg": 221.30870000000002,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_HS_CPU_U6",
+      "mpn": "TMK063ABJ104KP-F",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_123",
+      "centerMm": {
+        "x": 6.8063,
+        "y": -2.4185999999999996
+      },
+      "rotationDeg": 140.77549999999997,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_HS_CPU_U7",
+      "mpn": "TMK063ABJ104KP-F",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_124",
+      "centerMm": {
+        "x": -1.6685999999999979,
+        "y": -8.5936
+      },
+      "rotationDeg": 348.13059999999996,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_HS_CPU_U8",
+      "mpn": "TMK063ABJ104KP-F",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_125",
+      "centerMm": {
+        "x": 6.406300000000002,
+        "y": -8.8436
+      },
+      "rotationDeg": 45.00119999999998,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_HS_CPU_T10",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_126",
+      "centerMm": {
+        "x": 2.6000000000000014,
+        "y": -6.550000000000001
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_HS_CPU_T11",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_127",
+      "centerMm": {
+        "x": 2.700000000000003,
+        "y": -7.449999999999999
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_HS_CPU_T12",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_128",
+      "centerMm": {
+        "x": 4.300000000000004,
+        "y": -7.449999999999999
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_HS_CPU_T13",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_129",
+      "centerMm": {
+        "x": 1.9000000000000057,
+        "y": -8.25
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_HS_CPU_T14",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_130",
+      "centerMm": {
+        "x": 3.5,
+        "y": -8.25
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_HS_CPU_T15",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_131",
+      "centerMm": {
+        "x": 1.9000000000000057,
+        "y": -9.05
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_HS_CPU_T16",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_132",
+      "centerMm": {
+        "x": 5.100000000000001,
+        "y": -8.25
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_HS_CPU_T17",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_133",
+      "centerMm": {
+        "x": 3.5,
+        "y": -9.05
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_HS_CPU_T18",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_134",
+      "centerMm": {
+        "x": 0.20000000000000284,
+        "y": -9.75
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_HS_CPU_T19",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_135",
+      "centerMm": {
+        "x": 1.8000000000000043,
+        "y": -9.85
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_HS_CPU_T20",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_136",
+      "centerMm": {
+        "x": 3.4000000000000057,
+        "y": -9.85
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_BULK_1V8_2",
+      "mpn": "CL10A106KP8NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_137",
+      "centerMm": {
+        "x": 12.500100000000003,
+        "y": 9.399999999999999
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.9,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_X_MPU_1",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_138",
+      "centerMm": {
+        "x": 13.950100000000006,
+        "y": -2.6500000000000004
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_X_MPU_2",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_139",
+      "centerMm": {
+        "x": 14.700100000000006,
+        "y": -0.5500000000000007
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_X_1V8_1",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_140",
+      "centerMm": {
+        "x": 13.700000000000003,
+        "y": -4.2501
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_X_1V8_2",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_141",
+      "centerMm": {
+        "x": 12.800000000000004,
+        "y": -5.600099999999999
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_X_1V8_3",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_142",
+      "centerMm": {
+        "x": 7.799900000000001,
+        "y": -6.4
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_X_3V3_1",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_143",
+      "centerMm": {
+        "x": 8.150000000000006,
+        "y": -8.1499
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_X_3V3_2",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_144",
+      "centerMm": {
+        "x": 4.400000000000006,
+        "y": -6.649900000000001
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_X_3V3_3",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_145",
+      "centerMm": {
+        "x": 14.950000000000003,
+        "y": 2.9999000000000002
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_RETURN_DDR_1",
+      "mpn": "TMK063ABJ104KP-F",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_146",
+      "centerMm": {
+        "x": -4.250099999999996,
+        "y": 4.350000000000001
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_RETURN_DDR_2",
+      "mpn": "TMK063ABJ104KP-F",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_147",
+      "centerMm": {
+        "x": -13.8001,
+        "y": 0.9499999999999993
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_RETURN_DDR_3",
+      "mpn": "TMK063ABJ104KP-F",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_148",
+      "centerMm": {
+        "x": -3.500099999999996,
+        "y": -7.75
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "R_SYSBOOT0",
+      "mpn": "RC0201FR-071K8L",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_149",
+      "centerMm": {
+        "x": -4.3001000000000005,
+        "y": -9.05
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "R_SYSBOOT1",
+      "mpn": "RC0201FR-071K8L",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_150",
+      "centerMm": {
+        "x": -3.1999999999999957,
+        "y": -10.05
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "R_SYSBOOT2",
+      "mpn": "RC0201FR-071K8L",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_151",
+      "centerMm": {
+        "x": 2.700000000000003,
+        "y": -14.1
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "R_SYSBOOT3",
+      "mpn": "RC0201FR-071K8L",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_152",
+      "centerMm": {
+        "x": -6.25,
+        "y": -12.4
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "R_SYSBOOT4",
+      "mpn": "RC0201FR-071K8L",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_153",
+      "centerMm": {
+        "x": -4.900099999999995,
+        "y": -9.049900000000001
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "R_SYSBOOT5",
+      "mpn": "RC0201FR-071K8L",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_154",
+      "centerMm": {
+        "x": -2.299999999999997,
+        "y": -11.2499
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "R_SYSBOOT6",
+      "mpn": "RC0201FR-071K8L",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_155",
+      "centerMm": {
+        "x": -4.75,
+        "y": -12.4
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "R_SYSBOOT7",
+      "mpn": "RC0201FR-071K8L",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_156",
+      "centerMm": {
+        "x": -5.5,
+        "y": -11.4
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "R_SYSBOOT8",
+      "mpn": "RC0201FR-071K8L",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_157",
+      "centerMm": {
+        "x": -3.200099999999999,
+        "y": -10.85
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "R_SYSBOOT9",
+      "mpn": "RC0201FR-071K8L",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_158",
+      "centerMm": {
+        "x": -4,
+        "y": -10.25
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "R_SYSBOOT10",
+      "mpn": "RC0201FR-071K8L",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_159",
+      "centerMm": {
+        "x": -14.450000000000003,
+        "y": -17.15
+      },
+      "rotationDeg": 180,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "R_SYSBOOT11",
+      "mpn": "RC0201FR-071K8L",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_160",
+      "centerMm": {
+        "x": -4,
+        "y": -12.4
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "R_SYSBOOT12",
+      "mpn": "RC0201FR-071K8L",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_161",
+      "centerMm": {
+        "x": -19.299999999999997,
+        "y": -19.3
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "R_SYSBOOT13",
+      "mpn": "RC0201FR-071K8L",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_162",
+      "centerMm": {
+        "x": -4.049999999999997,
+        "y": -11.15
+      },
+      "rotationDeg": 180,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "R_SYSBOOT14",
+      "mpn": "RC0201FR-071K8L",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_163",
+      "centerMm": {
+        "x": -5.25,
+        "y": -10.65
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "R_SYSBOOT15",
+      "mpn": "RC0201FR-071K8L",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_164",
+      "centerMm": {
+        "x": -6.5,
+        "y": -14.15
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "TP_WARM_RESET",
+      "mpn": null,
+      "sourceFtype": "simple_chip",
+      "pcbComponentId": "pcb_component_172",
+      "centerMm": {
+        "x": -10.699999999999996,
+        "y": 14.899999999999999
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "TP_RAW_PI_LED_NPWR",
+      "mpn": null,
+      "sourceFtype": "simple_chip",
+      "pcbComponentId": "pcb_component_183",
+      "centerMm": {
+        "x": 8.600000000000001,
+        "y": 16.200000000000003
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "TP_RAW_CAMERA_GPIO",
+      "mpn": null,
+      "sourceFtype": "simple_chip",
+      "pcbComponentId": "pcb_component_184",
+      "centerMm": {
+        "x": 5.300000000000004,
+        "y": 18.9
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "TP_RAW_SCL0",
+      "mpn": null,
+      "sourceFtype": "simple_chip",
+      "pcbComponentId": "pcb_component_186",
+      "centerMm": {
+        "x": -6.699999999999996,
+        "y": 14.899999999999999
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_BANK2_BULK",
+      "mpn": "CL10A106KP8NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_197",
+      "centerMm": {
+        "x": 5.25,
+        "y": -13.95
+      },
+      "rotationDeg": 180,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.9,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_HDMI_1V2_OUT",
+      "mpn": "CL05A225MQ5NSNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_214",
+      "centerMm": {
+        "x": -19,
+        "y": -11.4
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_HDMI_P1",
+      "mpn": "TMK063ABJ104KP-F",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_215",
+      "centerMm": {
+        "x": -12.689999999999998,
+        "y": -8.97
+      },
+      "rotationDeg": 270,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_HDMI_P8",
+      "mpn": "TMK063ABJ104KP-F",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_216",
+      "centerMm": {
+        "x": -16.64999999999999,
+        "y": -10.3
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_HDMI_P13",
+      "mpn": "TMK063ABJ104KP-F",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_217",
+      "centerMm": {
+        "x": -12.674999999999997,
+        "y": -10.600100000000001
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_HDMI_P18",
+      "mpn": "TMK063ABJ104KP-F",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_218",
+      "centerMm": {
+        "x": -13.5,
+        "y": -9.225
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_HDMI_P19",
+      "mpn": "TMK063ABJ104KP-F",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_219",
+      "centerMm": {
+        "x": -13.5,
+        "y": -10.8
+      },
+      "rotationDeg": 180,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_HDMI_P23",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_220",
+      "centerMm": {
+        "x": -13.9499,
+        "y": -9.925
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_HDMI_P28",
+      "mpn": "CL05B104KO5NNNC",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_221",
+      "centerMm": {
+        "x": -18.3001,
+        "y": -10.125
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.55,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "C_HDMI_P34",
+      "mpn": "TMK063ABJ104KP-F",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_222",
+      "centerMm": {
+        "x": -19.799999999999997,
+        "y": -17.8
+      },
+      "rotationDeg": 180,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_HDMI_P35",
+      "mpn": "TMK063ABJ104KP-F",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_223",
+      "centerMm": {
+        "x": -21.625,
+        "y": -11.149899999999999
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "R_HDMI_REXT",
+      "mpn": "0402WGF5601TCE",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_224",
+      "centerMm": {
+        "x": -13.950000000000003,
+        "y": -15.85
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.4,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "D_HDMI_SCL",
+      "mpn": "PESD5V0S1UL,315",
+      "sourceFtype": "simple_chip",
+      "pcbComponentId": "pcb_component_225",
+      "centerMm": {
+        "x": -12.349999999999994,
+        "y": -19.1
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "D_HDMI_SDA",
+      "mpn": "PESD5V0S1UL,315",
+      "sourceFtype": "simple_chip",
+      "pcbComponentId": "pcb_component_226",
+      "centerMm": {
+        "x": -11.699999999999996,
+        "y": -14.8
+      },
+      "rotationDeg": 180,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "D_HDMI_HPD",
+      "mpn": "PESD5V0S1UL,315",
+      "sourceFtype": "simple_chip",
+      "pcbComponentId": "pcb_component_227",
+      "centerMm": {
+        "x": -4.75,
+        "y": -14.55
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "R_HDMI_SCL_PU",
+      "mpn": "0402WGF1801TCE",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_229",
+      "centerMm": {
+        "x": -13.5,
+        "y": -18.65
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.4,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "R_HDMI_SDA_PU",
+      "mpn": "0402WGF1801TCE",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_230",
+      "centerMm": {
+        "x": -10.799999999999997,
+        "y": -12.15
+      },
+      "rotationDeg": 180,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.4,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "R_HDMI_HPD_PD",
+      "mpn": "0402WGF1003TCE",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_231",
+      "centerMm": {
+        "x": -5.5,
+        "y": -14.3
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": 0.4,
+      "heightProofPresentInThisCatalog": true
+    },
+    {
+      "ref": "R_LCD_TERM8",
+      "mpn": "RC0201FR-07240RL",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_236",
+      "centerMm": {
+        "x": -14.375,
+        "y": -18.815
+      },
+      "rotationDeg": 180,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_HDMI_AVDD12_28",
+      "mpn": "TMK063ABJ104KP-F",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_237",
+      "centerMm": {
+        "x": -20.205,
+        "y": -15.65
+      },
+      "rotationDeg": 180,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_HDMI_AVDD12_23",
+      "mpn": "TMK063ABJ104KP-F",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_238",
+      "centerMm": {
+        "x": -19.819999999999993,
+        "y": -13.375
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "FB_HDMI_AVDD12",
+      "mpn": "MPZ1005S900HT000",
+      "sourceFtype": "simple_chip",
+      "pcbComponentId": "pcb_component_240",
+      "centerMm": {
+        "x": -20.450000000000003,
+        "y": -13.125
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "R_LCD_RC9",
+      "mpn": "RC0201FR-0733RL",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_250",
+      "centerMm": {
+        "x": -2.2249999999999943,
+        "y": -13.7
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_LCD_RC9",
+      "mpn": "0402CG150F500NT",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_251",
+      "centerMm": {
+        "x": 0.24500000000000452,
+        "y": -14.415
+      },
+      "rotationDeg": 180,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "R_LCD_RC15",
+      "mpn": "RC0201FR-0733RL",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_252",
+      "centerMm": {
+        "x": -7.184999999999995,
+        "y": -12.975
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_LCD_RC15",
+      "mpn": "CC0402JRNPO9BN270",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_253",
+      "centerMm": {
+        "x": -9.384999999999998,
+        "y": -14.205
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "R_LCD_RC11",
+      "mpn": "RC0201FR-0733RL",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_256",
+      "centerMm": {
+        "x": -21.674999999999997,
+        "y": -18.405
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_LCD_RC11",
+      "mpn": "0402CG150F500NT",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_257",
+      "centerMm": {
+        "x": -21.674999999999997,
+        "y": -19.165
+      },
+      "rotationDeg": 180,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "R_LCD_HSYNC_RC",
+      "mpn": "RC0201FR-0733RL",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_259",
+      "centerMm": {
+        "x": -12.574999999999996,
+        "y": -11.425
+      },
+      "rotationDeg": 0,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_LCD_HSYNC_RC",
+      "mpn": "0402CG150F500NT",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_260",
+      "centerMm": {
+        "x": -12.574999999999996,
+        "y": -12.184999999999999
+      },
+      "rotationDeg": 180,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_LCD_DE_DAMP",
+      "mpn": "GRM0335C1H200JA01D",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_261",
+      "centerMm": {
+        "x": 4.616,
+        "y": -5.9239999999999995
+      },
+      "rotationDeg": 180,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_SYSBOOT0_DAMP",
+      "mpn": "CC0402JRNPO9BN270",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_264",
+      "centerMm": {
+        "x": -5.391999999999996,
+        "y": -7.396000000000001
+      },
+      "rotationDeg": 180,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_SYSBOOT4_DAMP",
+      "mpn": "0402CG220J500NT",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_265",
+      "centerMm": {
+        "x": -9.391999999999996,
+        "y": -11.315999999999999
+      },
+      "rotationDeg": 180,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "R_LCD_DE_DAMP",
+      "mpn": "RC0201FR-0733RL",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_267",
+      "centerMm": {
+        "x": 6.420000000000002,
+        "y": -7.960000000000001
+      },
+      "rotationDeg": 180,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "R_SYSBOOT3_DAMP",
+      "mpn": "RC0201FR-0733RL",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_268",
+      "centerMm": {
+        "x": -7.692,
+        "y": -14.509
+      },
+      "rotationDeg": 270,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_SYSBOOT3_DAMP",
+      "mpn": "GRM0335C1H200JA01D",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_269",
+      "centerMm": {
+        "x": -8.372,
+        "y": -14.509
+      },
+      "rotationDeg": 90,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "R_SYSBOOT7_DAMP",
+      "mpn": "RC0201FR-0733RL",
+      "sourceFtype": "simple_resistor",
+      "pcbComponentId": "pcb_component_274",
+      "centerMm": {
+        "x": -2.0629999999999953,
+        "y": -9.474
+      },
+      "rotationDeg": 270,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    },
+    {
+      "ref": "C_SYSBOOT7_DAMP",
+      "mpn": "GRM0335C1H200JA01D",
+      "sourceFtype": "simple_capacitor",
+      "pcbComponentId": "pcb_component_275",
+      "centerMm": {
+        "x": -2.503,
+        "y": -8.374
+      },
+      "rotationDeg": 270,
+      "doNotPlace": false,
+      "heightMaxMmFromExactMpnCatalogue": null,
+      "heightProofPresentInThisCatalog": false
+    }
+  ],
+  "completeHeightQualification": false
+}
