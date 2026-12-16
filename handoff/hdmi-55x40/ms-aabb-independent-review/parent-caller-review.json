@@ -1,0 +1,39 @@
+{
+  "scope": "Independent source caller inventory only, no new runtime or operator qualification.",
+  "archiveSha256": "72dced308943e121c4a9e111656f28871049d98260ceddc6ffd1bebecd8ec885",
+  "sourceFilesScanned": 272,
+  "matchingFiles": [
+    {
+      "member": "openems-0.0.35+git20190103.6a75e98+dfsg.1/CSXCAD/src/CSPrimitives.cpp",
+      "sha256": "0ad6386bc9c21e37bfe6e8e363f55c4c4f18bde2d63e307fd8c87e9fd1277460",
+      "occurrences": [
+        {
+          "line": 150,
+          "text": "int CSPrimitives::IsInsideBox(const double *boundbox)"
+        }
+      ]
+    },
+    {
+      "member": "openems-0.0.35+git20190103.6a75e98+dfsg.1/CSXCAD/src/CSPrimitives.h",
+      "sha256": "b2fdb686b1a7a3d9ef1fae38fb1fa91b493fc09a40d581fc0215752d3469ef29",
+      "occurrences": [
+        {
+          "line": 115,
+          "text": "virtual int IsInsideBox(const double*  boundbox);"
+        }
+      ]
+    },
+    {
+      "member": "openems-0.0.35+git20190103.6a75e98+dfsg.1/CSXCAD/src/ContinuousStructure.cpp",
+      "sha256": "e4351eb0f268cf77046d8b0afd800a528705024874c285fd335748bf8f48e4b9",
+      "occurrences": [
+        {
+          "line": 205,
+          "text": "if (prims.at(j)->IsInsideBox(boundbox)>=0)"
+        }
+      ]
+    }
+  ],
+  "callerMeaning": "ContinuousStructure retains primitive when IsInsideBox>=0; negative means definitely disjoint. Positive does not bypass IsInside winding.",
+  "transformedOrUnprovenGeometryMustRetainFallback": true
+}

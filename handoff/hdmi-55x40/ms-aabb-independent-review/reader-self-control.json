@@ -1,0 +1,95 @@
+{
+  "passed": true,
+  "scope": "Every decoded native Float32 operator-array byte and Float64 coordinate byte; no EM/field result claim.",
+  "vtkVersion": "9.3.1",
+  "files": {
+    "/workspace/hdmi-ms-grounded-air100-diff/operator_dump.vtr": "42db9c722a154b1e6a587588d72fccc49fca58b30c0b76d7fb8370d9793cb0af"
+  },
+  "allDecodedOperatorAndCoordinateBytesEqual": true,
+  "operator": {
+    "extent": [
+      0,
+      42,
+      0,
+      60,
+      0,
+      39
+    ],
+    "dimensions": [
+      43,
+      61,
+      40
+    ],
+    "points": 104920,
+    "arrays": {
+      "exc_volt": {
+        "type": "float32",
+        "shape": [
+          104920,
+          3
+        ],
+        "bytes": 1259040,
+        "sha256": "7d36e5f187d15d3137305dc5c51649f38a08a80973abe229eb62c69135b12f50"
+      },
+      "vv": {
+        "type": "float32",
+        "shape": [
+          104920,
+          3
+        ],
+        "bytes": 1259040,
+        "sha256": "5640c6916287edaf4129c583515c167f0878b73dc095a7b58c42642116d106a2"
+      },
+      "vi": {
+        "type": "float32",
+        "shape": [
+          104920,
+          3
+        ],
+        "bytes": 1259040,
+        "sha256": "b57eb0b9da6b9c23d61f412d07833c6aa350fbcf5c30ba158a98e1f88beb7b4a"
+      },
+      "iv": {
+        "type": "float32",
+        "shape": [
+          104920,
+          3
+        ],
+        "bytes": 1259040,
+        "sha256": "fed55044814e579ec02c93a1ae91d58372a4d75474409dd503ea06299b7479cd"
+      },
+      "ii": {
+        "type": "float32",
+        "shape": [
+          104920,
+          3
+        ],
+        "bytes": 1259040,
+        "sha256": "590220762190130ac2a7bac9f4f3ad79fe14b1f5feb66daeaf1609da8972eec2"
+      }
+    },
+    "coordinates": {
+      "x": {
+        "type": "float64",
+        "shape": [
+          43
+        ],
+        "sha256": "3c831a85a661032119dc64d67fefdcf5df9970b860a535cd672c9ae7a66f33b3"
+      },
+      "y": {
+        "type": "float64",
+        "shape": [
+          61
+        ],
+        "sha256": "dac753938b9623f509ca4da9a5f080396b5bab4931d0f0c0abb087f04824d3f7"
+      },
+      "z": {
+        "type": "float64",
+        "shape": [
+          40
+        ],
+        "sha256": "2ff7e77ad32d45649f38dd90f2207d0ff23328939f08aa8b39d23df6c3c58eaa"
+      }
+    }
+  }
+}

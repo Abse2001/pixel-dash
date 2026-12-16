@@ -1,0 +1,219 @@
+{
+  "passed": true,
+  "scope": "Finite independent native operator/control/runtime binding review; no EM or PCB qualification.",
+  "allRunReceiptFilesRehashed": [
+    "/workspace/hdmi-ms-aabb-runtime/operator-original/input.json",
+    "/workspace/hdmi-ms-aabb-runtime/operator-original/et",
+    "/workspace/hdmi-ms-aabb-runtime/operator-original/solver.log",
+    "/workspace/hdmi-ms-aabb-runtime/operator-original/ht",
+    "/workspace/hdmi-ms-aabb-runtime/operator-original/deck.xml",
+    "/workspace/hdmi-ms-aabb-runtime/operator-original/operator_dump.vtr",
+    "/workspace/hdmi-ms-aabb-runtime/operator-patched/input.json",
+    "/workspace/hdmi-ms-aabb-runtime/operator-patched/et",
+    "/workspace/hdmi-ms-aabb-runtime/operator-patched/solver.log",
+    "/workspace/hdmi-ms-aabb-runtime/operator-patched/ht",
+    "/workspace/hdmi-ms-aabb-runtime/operator-patched/deck.xml",
+    "/workspace/hdmi-ms-aabb-runtime/operator-patched/operator_dump.vtr"
+  ],
+  "runtimeSha256": {
+    "solverSha256": "1f0f69ddea3e21d1e58de6785893481cab98543ba6b55068b2b69b5e63fa4455",
+    "originalCSXCADSha256": "526ece6519dcc520404b72506ab0b5e8c0c003d30cbd6be058835aeef63487ed",
+    "preloadSha256": "a10a7a8170c55dc0e4009587bf3520eb45a407eedf134228bc7db744516f011d",
+    "launcherSha256": "9340c2bd9e27af67bb5b5d2902cfb35d9ab655c54a12927870a358f2fb74ec7a"
+  },
+  "shimSourceSha256": "a4fc0cb4bb22fba85682641a4fa2c78916a40645494ac4bc2ad3fa5aa1dd317b",
+  "pinnedArchiveSha256": "72dced308943e121c4a9e111656f28871049d98260ceddc6ffd1bebecd8ec885",
+  "pinnedHeadersRehashed": 40,
+  "identicalDeckSha256": "afa83dcbbe155c68b4e74e2c2fffc05ce2145d6ff768188d4521f881c4ec9ed5",
+  "resistorProbeExcitationSubtrees": {
+    "LumpedElement": [
+      {
+        "name": "source_P_R",
+        "attributes": {
+          "Name": "source_P_R",
+          "ID": "3",
+          "Direction": "1",
+          "Caps": "1",
+          "R": "50.0"
+        },
+        "fullSubtreeSha256": "fce39fe581e8bbf1e8baa0980d3fd1026b26c2633608a130c1966b5253cf20e2"
+      },
+      {
+        "name": "source_N_R",
+        "attributes": {
+          "Name": "source_N_R",
+          "ID": "7",
+          "Direction": "1",
+          "Caps": "1",
+          "R": "50.0"
+        },
+        "fullSubtreeSha256": "7f52aedb8be7056e41f5f64f1cf046dc12cc7c3cf64d40588a336516411cc763"
+      },
+      {
+        "name": "load_P_R",
+        "attributes": {
+          "Name": "load_P_R",
+          "ID": "11",
+          "Direction": "1",
+          "Caps": "1",
+          "R": "50.0"
+        },
+        "fullSubtreeSha256": "dee9a3c39f1cbc1af9dddce121f7c0ecbe72c3c7bd8c0e499e3f1b49842d3575"
+      },
+      {
+        "name": "load_N_R",
+        "attributes": {
+          "Name": "load_N_R",
+          "ID": "14",
+          "Direction": "1",
+          "Caps": "1",
+          "R": "50.0"
+        },
+        "fullSubtreeSha256": "19101c1034dc0d5de71647d3514849a1728d1e11bef3719cf1467f9d75ee1410"
+      }
+    ],
+    "Excitation": [
+      {
+        "name": "source_P_excite",
+        "attributes": {
+          "Name": "source_P_excite",
+          "ID": "4",
+          "Type": "0",
+          "Excite": "0,1,0"
+        },
+        "fullSubtreeSha256": "8671cd6d263f995583d04d266c11fd2b83816cd35f76aef590745aac43ef03b4"
+      },
+      {
+        "name": "source_N_excite",
+        "attributes": {
+          "Name": "source_N_excite",
+          "ID": "8",
+          "Type": "0",
+          "Excite": "0,1,0"
+        },
+        "fullSubtreeSha256": "2905970f191665fe320aad3dfc70f6af6ff1fa2f06e4484c64234886b3cb55ec"
+      }
+    ],
+    "ProbeBox": [
+      {
+        "name": "source_P_ut",
+        "attributes": {
+          "Name": "source_P_ut",
+          "ID": "5",
+          "Type": "0",
+          "Weight": "1",
+          "NormDir": "-1"
+        },
+        "fullSubtreeSha256": "aa66b0f165c142f8355d5e11683bf1b8c332fd89e3ebff070d7c298e3ad7fefe"
+      },
+      {
+        "name": "source_P_it",
+        "attributes": {
+          "Name": "source_P_it",
+          "ID": "6",
+          "Type": "1",
+          "Weight": "1",
+          "NormDir": "1"
+        },
+        "fullSubtreeSha256": "ff649170e84bb1e462017548334049edf9ad026ad8a921520f3de644bcb0b3aa"
+      },
+      {
+        "name": "source_N_ut",
+        "attributes": {
+          "Name": "source_N_ut",
+          "ID": "9",
+          "Type": "0",
+          "Weight": "-1",
+          "NormDir": "-1"
+        },
+        "fullSubtreeSha256": "e1a880ba39be0e0d807fabb4517a6c4601d590d4cf5cf12e5b0b7c356d8c4f8c"
+      },
+      {
+        "name": "source_N_it",
+        "attributes": {
+          "Name": "source_N_it",
+          "ID": "10",
+          "Type": "1",
+          "Weight": "-1",
+          "NormDir": "1"
+        },
+        "fullSubtreeSha256": "34ab5f7b271f1f8a5f5c13319c432fcfcc1437020f673f1519cfa385c56f1073"
+      },
+      {
+        "name": "load_P_ut",
+        "attributes": {
+          "Name": "load_P_ut",
+          "ID": "12",
+          "Type": "0",
+          "Weight": "1",
+          "NormDir": "-1"
+        },
+        "fullSubtreeSha256": "4c0a36f9fbde43781c04c5dff0726b53984ee4e87aa7aa83f650d284ba572485"
+      },
+      {
+        "name": "load_P_it",
+        "attributes": {
+          "Name": "load_P_it",
+          "ID": "13",
+          "Type": "1",
+          "Weight": "1",
+          "NormDir": "1"
+        },
+        "fullSubtreeSha256": "d3dab751c47e2a35e4b77c4b92f11bb40ac705403a02d56f2e3eb3e651901936"
+      },
+      {
+        "name": "load_N_ut",
+        "attributes": {
+          "Name": "load_N_ut",
+          "ID": "15",
+          "Type": "0",
+          "Weight": "-1",
+          "NormDir": "-1"
+        },
+        "fullSubtreeSha256": "b1cd9e438b6150d09e493f08ec98f31d35e780110d06bbce793b186185d68567"
+      },
+      {
+        "name": "load_N_it",
+        "attributes": {
+          "Name": "load_N_it",
+          "ID": "16",
+          "Type": "1",
+          "Weight": "-1",
+          "NormDir": "1"
+        },
+        "fullSubtreeSha256": "216d02bdfea4d26369d18d13b1e9c438cfc0652e3acd26e6a1a71517b0e1e912"
+      }
+    ]
+  },
+  "etHtBytesIdentical": true,
+  "representativeControls": {
+    "axisSignedConcaveCohorts": [
+      "control_axis_0_False",
+      "control_axis_0_True",
+      "control_axis_1_False",
+      "control_axis_1_True",
+      "control_axis_2_False",
+      "control_axis_2_True"
+    ],
+    "ringDisjointRectanglePolygons": 4,
+    "largeNativeConcaveVertexCount": 6987,
+    "transformedFallbackPresent": true,
+    "actualSupportedUpdateCalls": 22,
+    "actualFallbackUpdateCalls": 2
+  },
+  "groundAndPecProofSha256": {
+    "ground-path-proof.json": {
+      "originalSha256": "7649e7fbcde25a37b2716f4c4366e608235f9fc6f80863c53b1e7653b1c1e9ec",
+      "patchedSha256": "71088a1cb69375cf7e34f81045ac80f3883a48450c3759b7a446a0a4e954ffb9",
+      "allContentExceptBoundActualVtrHashExactlyEqual": true
+    },
+    "pec-network-readback.json": {
+      "originalSha256": "698d09d9834c659263ee78d5cbd83a157f28241f37abd47a1e28797bceb15766",
+      "patchedSha256": "d028da602c1541f8331cb270caae4c9ebdc60ae7db831024429d4139504201dc",
+      "allContentExceptBoundActualVtrHashExactlyEqual": true
+    }
+  },
+  "operatorReaderComparisonSha256": "a121cc0e2ce9a8b97051326544fa60389432dfffc6be354efbfb737bd4dcfd78",
+  "actualFloat32MutationNegativeSha256": "38eeec1c7a4b64716181b6f5ed98d4b50c7d5bcf2a1858b62021a6b438d0588e",
+  "operatorOnlyExit1Explained": "--no-simulation logs demonstrate preprocessing/operator export then no march; not a field solve PASS."
+}
