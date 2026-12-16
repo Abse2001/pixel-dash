@@ -1,0 +1,32 @@
+{
+  "deckSha256": "243f8400cc3e41850d60b58a349ddd4c70f2b27eee01c41c211a9c16ce4a9311",
+  "generatorSha256": "65ffc46e216ed094b284b3e1d1e76f16b9bdf482661f8888fca1436e84696b2b",
+  "parentOutwardAirDeckSha256": "caf2f46ce3f1c6c91ee416d633800830fb29f66fa66f272a2a105b8ba2f15186",
+  "loadOhmDifferential": 200.0,
+  "loadOhmEachLeg": 100.0,
+  "sourceOhmEachLeg": 50,
+  "commonModeReferenceOhm": 25,
+  "drive": "diff",
+  "cells": 104920,
+  "dimensions": [
+    43,
+    61,
+    40
+  ],
+  "groundBladeYmm": -16.299995,
+  "groundPlaneZmm": 0,
+  "scope": "NEW isolated grounded AIR reference, no DUT calibration transfer. PEC ground plane/blade ties both resistor midpoints. Two50ohm source legs, each loadR/2. No device/board pass. Native PEC groundpath and resistor realization require operator proof.",
+  "boardQualified": false,
+  "parentDeckSha256": "66dd3446de62266d8a694f11a6eb6e9a8724ff16c92b3a7e417426bd5acede88",
+  "parentDirectory": "/workspace/hdmi-ms-grounded-air200-diff",
+  "sourceOnlyChange": {
+    "oldF0Hz": 5000000000.0,
+    "oldFcHz": 5000000000.0,
+    "newF0Hz": 0,
+    "newFcHz": 10000000000.0,
+    "unchangedFmaxHz": 10000000000.0,
+    "exactUndoRestoresAllParentBytes": true
+  },
+  "sourceOnlyGeneratorSha256": "63b4d6d1a6d57ceb991d6867bfe75c15559d235023957dd4b52b77fc896012ae",
+  "notDUTCalibration": true
+}

@@ -1,0 +1,6 @@
+"""Coefficient/coordinate equality for source/probe-only AIR variants."""
+import ast,pathlib,json,hashlib,numpy as np,struct,base64,zlib,sys
+from xml.etree import ElementTree as E
+p=pathlib.Path(sys.argv[1]);m=json.loads((p/'input.json').read_bytes());parent=pathlib.Path(m['parentDirectory']);decoder=pathlib.Path('/workspace/hdmi-ms-aabb-runtime/compare-operators.py');tree=ast.parse(decoder.read_text());ns=dict(E=E,struct=struct,base64=base64,zlib=zlib,np=np);exec(compile(ast.Module(body=[q for q in tree.body if isinstance(q,ast.FunctionDef)],type_ignores=[]),'<validated-decoder>','exec'),ns);_,a=ns['arrays'](parent);_,b=ns['arrays'](p);assert a.keys()==b.keys();rows=[]
+for n,v in a.items():assert v['bytes']==b[n]['bytes'] and v['type']==b[n]['type'];rows.append({'name':n,'type':v['type'],'bytes':len(v['bytes']),'sha256':hashlib.sha256(v['bytes']).hexdigest(),'equal':True})
+r={'parentDirectory':str(parent),'actualOperatorSha256':hashlib.sha256((p/'operator_dump.vtr').read_bytes()).hexdigest(),'parentOperatorSha256':hashlib.sha256((parent/'operator_dump.vtr').read_bytes()).hexdigest(),'all5VectorAnd3CoordinateArraysExactlyEqual':True,'arrays':rows,'noDUTCalibrationTransfer':True};(p/'operator-parity.json').write_text(json.dumps(r,indent=2)+'\n');print('all8operatorarrays exactly equal')

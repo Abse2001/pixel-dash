@@ -1,0 +1,7 @@
+"""Source-only 0/10GHz Gaussian AIR controls; same physical geometry/mesh/reference."""
+import pathlib,json,hashlib,xml.etree.ElementTree as E
+sha=lambda b:hashlib.sha256(b).hexdigest();base=pathlib.Path('/workspace/hdmi-ms-baseband-air');assert not base.exists();base.mkdir();rows=[]
+for name in ['100-diff','100-common','200-diff']:
+ old=pathlib.Path('/workspace/hdmi-ms-grounded-air'+name);raw=(old/'deck.xml').read_bytes();meta=json.loads((old/'input.json').read_bytes());assert sha(raw)==meta['deckSha256'];before=b'<Excitation Type="0" f0="5000000000" fc="5000000000" />';after=b'<Excitation Type="0" f0="0" fc="10000000000" />';assert raw.count(before)==1;new=raw.replace(before,after,1);assert new.replace(after,before,1)==raw
+ d=base/name;d.mkdir();(d/'deck.xml').write_bytes(new);meta.update({'deckSha256':sha(new),'parentDeckSha256':sha(raw),'parentDirectory':str(old),'sourceOnlyChange':{'oldF0Hz':5e9,'oldFcHz':5e9,'newF0Hz':0,'newFcHz':10e9,'unchangedFmaxHz':10e9,'exactUndoRestoresAllParentBytes':True},'sourceOnlyGeneratorSha256':sha(pathlib.Path(__file__).read_bytes()),'notDUTCalibration':True});(d/'input.json').write_text(json.dumps(meta,indent=2)+'\n');rows.append({'case':name,'inputSha256':sha((d/'input.json').read_bytes()),'deckSha256':sha(new)})
+(base/'frozen-inputs.json').write_text(json.dumps({'cases':rows,'scope':'New source Gaussian0/10GHz AIR controls only; no PCB/mesh/R/material/return changes; normal80kcap remains. No DUT transfer or longlaunch.'},indent=2)+'\n');print(json.dumps(rows))
