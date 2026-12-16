@@ -5,7 +5,7 @@ not buck-output power, and must not also be added to GPIO_IO.
 from pathlib import Path
 import argparse,json,hashlib,copy,math
 p=argparse.ArgumentParser();p.add_argument('--idle-input-a',type=float,required=True);p.add_argument('--output',type=Path,required=True);a=p.parse_args();assert math.isfinite(a.idle_input_a) and a.idle_input_a>=0
-root=Path(__file__).resolve().parents[1];old=root/'original-ms-source-power-binding/binding-and-coupled-budget.json';raw=old.read_bytes();base=json.loads(raw);r=copy.deepcopy(base);iq=a.idle_input_a
+root=Path(__file__).resolve().parents[1];old=root/'original-ms-source-power-binding/binding-and-coupled-budget.json';raw=old.read_bytes();assert hashlib.sha256(raw).hexdigest()=='4b44ec2e6190e3a5dedc41b280d646ad8de4f25b48636e7d9f01e7bff6c39b98','archived coupled base changed';base=json.loads(raw);r=copy.deepcopy(base);iq=a.idle_input_a
 for c in r['cases']:
  c['ldoPassCurrentA']+=iq;c['minimumCommonEfficiencyAt4_65Vand10mAReserve']=c['buckOutputPowerNominalW']/(4.65*(c['maximumPmicInputForAggregate1_8A']-c['ldoPassCurrentA']-.01))
  for s in c['sensitivities']:
