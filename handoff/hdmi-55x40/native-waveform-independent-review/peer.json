@@ -1,0 +1,310 @@
+{
+  "scope": "Independent source-law/nativearray/nativemetadata/quadrature review only. No nativehelper execution, FDTD field solve, PCB/model adoption, port V/I claim, settling or physical qualification.",
+  "inputsSha256": {
+    "excitation.cpp": "d118a0d909f44a5228447011983d16a164417eaf6828befa503aea0f9685e60c",
+    "excitation.h": "50d48ca9e544e845c8c6607c558128553ae2691dfd0f33acc135521ff40fe05a",
+    "native-waveform.cpp": "17274e598329f4a034c1587c4eb815dc63413ac5a3eb7ad343b498595782af13",
+    "native-waveform": "ec18f408498f5edf324aeb5375e5e53b33a9a450a0bd13e8f98e95908be5b711",
+    "native-waveform-audit.json": "79563d7d9636bb9600de380242a5af4df12ebb995a31db7f2c4aad39300479e3",
+    "old.json": "77de9c090ba9044ec41e214cdf564bf8acc695389652c70aa3dfde4c712a7163",
+    "baseband.json": "2df7292d58f2fedc5cc717f50a2260da1336545aba8226acb9f290b0dad034e7"
+  },
+  "nativeLibrarySha256": "ab9981423700d01568c94f05319d38c42b133d74cbfcecdd7ed6e0f656c53292",
+  "cases": [
+    {
+      "name": "old",
+      "actualMetadata": {
+        "length": 45337,
+        "dtSeconds": 1.263777315682e-14,
+        "f0Hz": 5000000000,
+        "fcHz": 5000000000,
+        "fmaxHz": 10000000000,
+        "nyquistSteps": 3956,
+        "peakStep": 22668
+      },
+      "pulseCenterSeconds": 2.864788975654116e-10,
+      "lastStoredVoltageSampleSeconds": 5.729460838375915e-10,
+      "lastStoredCurrentSampleSeconds": 5.7295240272417e-10,
+      "float32ArrayLawChecks": [
+        {
+          "array": "V",
+          "sha256": "a7eeffbed201c222d353c3f8c0220358b3b92047fde1e0c3feffa85c65203cf5",
+          "maximumFloat32LawError": 0.0,
+          "wrongZeroHalfstepError": null
+        },
+        {
+          "array": "I",
+          "sha256": "28ab8ca22647721ca6368f6c9cda99231c461a7c2557678dfeafdc81031df248",
+          "maximumFloat32LawError": 0.0,
+          "wrongZeroHalfstepError": 0.00017434358596801758
+        }
+      ],
+      "spectral": [
+        {
+          "frequencyHz": 0.0,
+          "integralRealImagSeconds": [
+            1.7842963568478934e-11,
+            -0.0
+          ],
+          "integralAbsSeconds": 1.7842963568478934e-11,
+          "amplitudeRelativeToReportedPeak": 0.2108209448244846
+        },
+        {
+          "frequencyHz": 74250000.0,
+          "integralRealImagSeconds": [
+            1.7714510721353188e-11,
+            -2.3817426011638154e-12
+          ],
+          "integralAbsSeconds": 1.7873908020215825e-11,
+          "amplitudeRelativeToReportedPeak": 0.21118656450011808
+        },
+        {
+          "frequencyHz": 371250000.0,
+          "integralRealImagSeconds": [
+            1.4611007923328628e-11,
+            -1.153407240270132e-11
+          ],
+          "integralAbsSeconds": 1.8614950408914017e-11,
+          "amplitudeRelativeToReportedPeak": 0.21994224322695996
+        },
+        {
+          "frequencyHz": 742500000.0,
+          "integralRealImagSeconds": [
+            4.854467811653189e-12,
+            -2.033883365416536e-11
+          ],
+          "integralAbsSeconds": 2.091014137078433e-11,
+          "amplitudeRelativeToReportedPeak": 0.24706073872111212
+        },
+        {
+          "frequencyHz": 1485000000.0,
+          "integralRealImagSeconds": [
+            -2.654651925991363e-11,
+            -1.3437759192175084e-11
+          ],
+          "integralAbsSeconds": 2.975384104487774e-11,
+          "amplitudeRelativeToReportedPeak": 0.3515521879067195
+        },
+        {
+          "frequencyHz": 2970000000.0,
+          "integralRealImagSeconds": [
+            3.474512490320219e-11,
+            4.7294156817493805e-11
+          ],
+          "integralAbsSeconds": 5.868527049964766e-11,
+          "amplitudeRelativeToReportedPeak": 0.6933872911040675
+        },
+        {
+          "frequencyHz": 4000000000.0,
+          "integralRealImagSeconds": [
+            4.7088478931217156e-11,
+            -6.143261734991496e-11
+          ],
+          "integralAbsSeconds": 7.740343223989976e-11,
+          "amplitudeRelativeToReportedPeak": 0.9145490128277346
+        },
+        {
+          "frequencyHz": 5000000000.0,
+          "integralRealImagSeconds": [
+            -7.711408431878001e-11,
+            -3.487990731459297e-11
+          ],
+          "integralAbsSeconds": 8.463563040823002e-11,
+          "amplitudeRelativeToReportedPeak": 1.0
+        },
+        {
+          "frequencyHz": 8000000000.0,
+          "integralRealImagSeconds": [
+            -9.780925082923713e-12,
+            -3.6352556362754104e-11
+          ],
+          "integralAbsSeconds": 3.764538284550949e-11,
+          "amplitudeRelativeToReportedPeak": 0.44479355401420667
+        },
+        {
+          "frequencyHz": 10000000000.0,
+          "integralRealImagSeconds": [
+            5.891692723767063e-12,
+            6.700704397707474e-12
+          ],
+          "integralAbsSeconds": 8.922526692408718e-12,
+          "amplitudeRelativeToReportedPeak": 0.1054228183729708
+        }
+      ],
+      "minReportedBandRelativeSpectrum": 0.1054228183729708,
+      "maximumIntegralMagnitudeDifferenceFromRootAuditSeconds": 6.462348535570529e-27
+    },
+    {
+      "name": "baseband",
+      "actualMetadata": {
+        "length": 22669,
+        "dtSeconds": 1.263777315682e-14,
+        "f0Hz": 0,
+        "fcHz": 10000000000,
+        "fmaxHz": 10000000000,
+        "nyquistSteps": 3956,
+        "peakStep": 11334
+      },
+      "pulseCenterSeconds": 1.432394487827058e-10,
+      "lastStoredVoltageSampleSeconds": 2.8647304191879576e-10,
+      "lastStoredCurrentSampleSeconds": 2.8647936080537414e-10,
+      "float32ArrayLawChecks": [
+        {
+          "array": "V",
+          "sha256": "da074883057a2dad8a769a89506920eb7aef5e1dee75be692b5b2201a8e3f813",
+          "maximumFloat32LawError": 0.0,
+          "wrongZeroHalfstepError": null
+        },
+        {
+          "array": "I",
+          "sha256": "3c3058222a9c8a9ddd3705bde3b5144593d7435e65fcb644ad1cc9ac7ed3c50b",
+          "maximumFloat32LawError": 0.0,
+          "wrongZeroHalfstepError": 0.00011354684829711914
+        }
+      ],
+      "spectral": [
+        {
+          "frequencyHz": 0.0,
+          "integralRealImagSeconds": [
+            8.462656731883117e-11,
+            -0.0
+          ],
+          "integralAbsSeconds": 8.462656731883117e-11,
+          "amplitudeRelativeToReportedPeak": 1.0
+        },
+        {
+          "frequencyHz": 74250000.0,
+          "integralRealImagSeconds": [
+            8.442721529216399e-11,
+            -5.650261684966785e-12
+          ],
+          "integralAbsSeconds": 8.461607494500092e-11,
+          "amplitudeRelativeToReportedPeak": 0.9998760156040511
+        },
+        {
+          "frequencyHz": 371250000.0,
+          "integralRealImagSeconds": [
+            7.969908145686125e-11,
+            -2.766676866009204e-11
+          ],
+          "integralAbsSeconds": 8.436464705762986e-11,
+          "amplitudeRelativeToReportedPeak": 0.9969049877656679
+        },
+        {
+          "frequencyHz": 742500000.0,
+          "integralRealImagSeconds": [
+            6.56054710922614e-11,
+            -5.17895946079504e-11
+          ],
+          "integralAbsSeconds": 8.358373015661236e-11,
+          "amplitudeRelativeToReportedPeak": 0.9876771893832121
+        },
+        {
+          "frequencyHz": 1485000000.0,
+          "integralRealImagSeconds": [
+            1.8696090538255138e-11,
+            -7.83312553628829e-11
+          ],
+          "integralAbsSeconds": 8.053154269067373e-11,
+          "amplitudeRelativeToReportedPeak": 0.9516106494934456
+        },
+        {
+          "frequencyHz": 2970000000.0,
+          "integralRealImagSeconds": [
+            -6.19152020634652e-11,
+            -3.1341269944741125e-11
+          ],
+          "integralAbsSeconds": 6.939573076428303e-11,
+          "amplitudeRelativeToReportedPeak": 0.8200229899770617
+        },
+        {
+          "frequencyHz": 4000000000.0,
+          "integralRealImagSeconds": [
+            -5.2948863788117446e-11,
+            2.612850303048845e-11
+          ],
+          "integralAbsSeconds": 5.90447359810073e-11,
+          "amplitudeRelativeToReportedPeak": 0.6977092165224646
+        },
+        {
+          "frequencyHz": 5000000000.0,
+          "integralRealImagSeconds": [
+            -1.0164532235886361e-11,
+            4.713631452834429e-11
+          ],
+          "integralAbsSeconds": 4.821980778569502e-11,
+          "amplitudeRelativeToReportedPeak": 0.5697951519648264
+        },
+        {
+          "frequencyHz": 8000000000.0,
+          "integralRealImagSeconds": [
+            1.2197627878606015e-11,
+            -1.5913279812644987e-11
+          ],
+          "integralAbsSeconds": 2.0050301749861052e-11,
+          "amplitudeRelativeToReportedPeak": 0.23692679952764012
+        },
+        {
+          "frequencyHz": 10000000000.0,
+          "integralRealImagSeconds": [
+            -8.12863191875259e-12,
+            -3.676707831359622e-12
+          ],
+          "integralAbsSeconds": 8.921481791033628e-12,
+          "amplitudeRelativeToReportedPeak": 0.10542176143600253
+        }
+      ],
+      "minReportedBandRelativeSpectrum": 0.10542176143600253,
+      "maximumIntegralMagnitudeDifferenceFromRootAuditSeconds": 1.2924697071141057e-26
+    }
+  ],
+  "centerAdvanceSeconds": 1.432394487827058e-10,
+  "centerAdvanceSteps": 11334.231672405542,
+  "hypotheticalCenterHistorySavingsMinutesAtPoint0665SecondsPerStep": 12.562106770249477,
+  "amplitudeRatios": [
+    {
+      "frequencyHz": 0.0,
+      "basebandOverOldIntegralAmplitude": 4.74285378625841
+    },
+    {
+      "frequencyHz": 74250000.0,
+      "basebandOverOldIntegralAmplitude": 4.734055632897857
+    },
+    {
+      "frequencyHz": 371250000.0,
+      "basebandOverOldIntegralAmplitude": 4.532090884176125
+    },
+    {
+      "frequencyHz": 742500000.0,
+      "basebandOverOldIntegralAmplitude": 3.9972819252860545
+    },
+    {
+      "frequencyHz": 1485000000.0,
+      "basebandOverOldIntegralAmplitude": 2.7065931611722984
+    },
+    {
+      "frequencyHz": 2970000000.0,
+      "basebandOverOldIntegralAmplitude": 1.1825067887298855
+    },
+    {
+      "frequencyHz": 4000000000.0,
+      "basebandOverOldIntegralAmplitude": 0.762818059514563
+    },
+    {
+      "frequencyHz": 5000000000.0,
+      "basebandOverOldIntegralAmplitude": 0.5697341362392226
+    },
+    {
+      "frequencyHz": 8000000000.0,
+      "basebandOverOldIntegralAmplitude": 0.5326098510445283
+    },
+    {
+      "frequencyHz": 10000000000.0,
+      "basebandOverOldIntegralAmplitude": 0.9998828917624893
+    }
+  ],
+  "unchangedFmaxAndNyquist": true,
+  "sourceSpectrumIsNotMeasuredDrivenPortSpectrum": true,
+  "requiredResponseHorizonNotEstablished": true,
+  "boardQualified": false
+}
