@@ -1,0 +1,85 @@
+{
+  "staged": true,
+  "copiedFiles": [
+    {
+      "path": "tools/measurement_deck.py",
+      "source": "handoff/hdmi-55x40/new-dut-fixture/baseband-post-plane/measurement_deck.py",
+      "sha256": "75881932152c39c1bf24778a91d61021fccaaf4ac75d5673218f371fdf3d7b1d"
+    },
+    {
+      "path": "tools/manufacturing_deck.py",
+      "source": "handoff/hdmi-55x40/new-dut-fixture/baseband-post-plane/manufacturing_deck.py",
+      "sha256": "736ca9fe5b71b63901b2922e8dc23d8b2c60a7c618efffe3f4b451ed948c3a8f"
+    },
+    {
+      "path": "tools/deck_recipe.py",
+      "source": "handoff/hdmi-55x40/new-dut-fixture/baseband-post-plane/deck_recipe.py",
+      "sha256": "6574d7d9e1a9d4d0b722a30e12c18bd687412ed6961850b654975eae3e524413"
+    },
+    {
+      "path": "tools/run-post-throughput-detached.py",
+      "source": "handoff/hdmi-55x40/new-dut-fixture/post-plane-native-admission/run-post-throughput-detached.py",
+      "sha256": "c3001bcac783b34a45d2cd2cd9753919a147474d8a81608d37a65bef144977e7"
+    },
+    {
+      "path": "model/receipt.json",
+      "source": "handoff/hdmi-55x40/new-dut-fixture/post-plane-native-admission/receipt.json",
+      "sha256": "50437aa8c54c6c0d221523a56b9d5993f84981255f62c41bb43d06659b7e88f9"
+    },
+    {
+      "path": "model/operator-parity.json",
+      "source": "handoff/hdmi-55x40/new-dut-fixture/post-plane-native-admission/operator-parity.json",
+      "sha256": "75f7b2715205519f9e8956985f0e45ec8042649e41076c90773030af60971b2f"
+    },
+    {
+      "path": "admission.json",
+      "source": "handoff/hdmi-55x40/new-dut-fixture/post-plane-native-admission/throughput-admission.json",
+      "sha256": "087ba1f6afd8a4e1c15aa85d7622126a8348ca83fddeed281d2c75c742f7175d"
+    }
+  ],
+  "pathOnlyRecipeChanges": [
+    {
+      "path": "mesh/deck.recipe.json",
+      "originalSha256": "02096ee96cc75ce6ddbe658612d4b284a468705357367b2017b465f8dd5ef9b1",
+      "stagedSha256": "02096ee96cc75ce6ddbe658612d4b284a468705357367b2017b465f8dd5ef9b1",
+      "onlyPathFieldsChanged": [
+        "baseCompressedDeckPath"
+      ]
+    },
+    {
+      "path": "vip/manufacturing.recipe.json",
+      "originalSha256": "97bd55d1388d0b5f2fc402d64786f8db006683a3681645ac6519520b1ce46da8",
+      "stagedSha256": "fe14898913d940942859d78082d4f851f60c21d3154e25f20ada394522d9e161",
+      "onlyPathFieldsChanged": [
+        "baseMeshModelDirectory",
+        "processContractPath"
+      ]
+    },
+    {
+      "path": "model/measurement.recipe.json",
+      "originalSha256": "e0b9bfdb2d86d6666ade7ef85e005981917c66370e59b86f097e3b2da03289c0",
+      "stagedSha256": "442aaa09f258b2b2a2fd013785772ae0e6c0f8b4d394f4756fa9447460e72166",
+      "onlyPathFieldsChanged": [
+        "baseModelDirectory"
+      ]
+    }
+  ],
+  "externalEP": {
+    "path": "/workspace/hdmi-ms-common4f-grounded-ep-full/deck.xml.gz",
+    "sha256": "339cc7def5aadf0f140b93128f9091ecb2aa39187bc2eefd47c31bead9238c8f"
+  },
+  "externalOperator": {
+    "path": "/workspace/hdmi-ms-common4f-post-plane-memfd-v3/operator_dump.vtr",
+    "sha256": "e9aca56888ab7dfa009a5625a5864c8b5ea935b808942d572cace228395e7edf"
+  },
+  "committedProcessContractSymlink": "/workspace/hdmi-baseline/handoff/hdmi-55x40/new-dut-fixture/vip699-process-model/process.contract.json",
+  "topologyGzipRestored": true,
+  "loaderImportsPassed": true,
+  "fullXmlReconstructed": false,
+  "solverOrRunnerExecuted": false,
+  "gitOnlyModelRebuildClaimed": false,
+  "nativeOrFirmwareChanged": false,
+  "runtimeConstraint": "Frozen runner still requires the pinned native runtime/AABB installation at its documented /workspace paths. This stager does not install binaries or launch any process.",
+  "admissionSha256": "087ba1f6afd8a4e1c15aa85d7622126a8348ca83fddeed281d2c75c742f7175d",
+  "informationalOldPeerPathNotDereferencedByRunner": true
+}
