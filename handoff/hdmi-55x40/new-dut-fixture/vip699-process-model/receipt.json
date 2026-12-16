@@ -1,0 +1,693 @@
+{
+  "scope": "NEW preliminary passive fixture. Not historical954455; not a board/electrical pass.",
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "contextSha256": "3ef6c35a97954a011dcdc3f4c10eeee4eecfba746458b4d6007050f857cd3559",
+  "generatorSha256": "baad3d5c469cb166bf74cf2bd603f724100dc1f3a125551354fd48dc605cbb97",
+  "lane": "ALL",
+  "sourceAndReceiverPorts": [
+    {
+      "name": "source_TX0",
+      "side": "source",
+      "lane": "TX0",
+      "ref": "U_HDMI",
+      "PxyMm": [
+        -21.024971999999998,
+        -14.049936
+      ],
+      "NxyMm": [
+        -21.024971999999998,
+        -13.550064
+      ],
+      "axis": 1,
+      "nativeVoltageDirection": "Positive V(P)-V(N); sortedintegrationaxis Weight=sign(N-P)",
+      "surfaceLayer": "top",
+      "fixtureZmm": 0.8,
+      "Rohm": 100,
+      "PsourcePortId": "source_port_1156",
+      "NsourcePortId": "source_port_1155",
+      "PpcbPortId": "pcb_port_1156",
+      "NpcbPortId": "pcb_port_1155",
+      "groundContactXyMm": [
+        -16.550254,
+        -13.8
+      ],
+      "groundAnchorPad": {
+        "type": "pcb_smtpad",
+        "pcb_smtpad_id": "pcb_smtpad_1156",
+        "pcb_component_id": "pcb_component_211",
+        "pcb_port_id": "pcb_port_1196",
+        "layer": "top",
+        "shape": "rect",
+        "width": 7.200011,
+        "height": 7.200011,
+        "port_hints": [
+          "pin65"
+        ],
+        "is_covered_with_solder_mask": false,
+        "x": -16.550254,
+        "y": -13.8,
+        "subcircuit_id": "subcircuit_source_group_1",
+        "pcb_group_id": "pcb_group_0"
+      },
+      "groundAnchorSourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1196",
+        "name": "E_PAD",
+        "pin_number": 65,
+        "port_hints": [
+          "E_PAD",
+          "pin65",
+          "65"
+        ],
+        "source_component_id": "source_component_211",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+      },
+      "groundDetourOtherCoordinateMm": -16.550254,
+      "groundReturnScope": "Virtual raised PEC star-to-nativeGND pad connection. Sourcecontact lands on actualMS E_PAD65 nativeGND using a raisedzero-Y capplane return; its~4.5mmfixtureinductance is not deembedded or an idealdeviceground guarantee. Receiver adjacent J2 GND pad. Fixture return inductance/deembedding sensitivity required."
+    },
+    {
+      "name": "receiver_TX0",
+      "side": "receiver",
+      "lane": "TX0",
+      "ref": "J2",
+      "PxyMm": [
+        -8.7,
+        -18.315
+      ],
+      "NxyMm": [
+        -9.100000000000001,
+        -18.315
+      ],
+      "axis": 0,
+      "nativeVoltageDirection": "Positive V(P)-V(N); sortedintegrationaxis Weight=sign(N-P)",
+      "surfaceLayer": "bottom",
+      "fixtureZmm": -0.8,
+      "Rohm": 100,
+      "PsourcePortId": "source_port_601",
+      "NsourcePortId": "source_port_603",
+      "PpcbPortId": "pcb_port_601",
+      "NpcbPortId": "pcb_port_603",
+      "groundContactXyMm": [
+        -8.3,
+        -18.315
+      ],
+      "groundAnchorPad": {
+        "type": "pcb_smtpad",
+        "pcb_smtpad_id": "pcb_smtpad_603",
+        "pcb_component_id": "pcb_component_3",
+        "pcb_port_id": "pcb_port_599",
+        "layer": "bottom",
+        "shape": "rect",
+        "width": 0.25,
+        "height": 0.66,
+        "port_hints": [
+          "pin80"
+        ],
+        "is_covered_with_solder_mask": false,
+        "x": -8.3,
+        "y": -18.315,
+        "subcircuit_id": "subcircuit_source_group_1",
+        "pcb_group_id": "pcb_group_0"
+      },
+      "groundAnchorSourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_599",
+        "name": "pin80",
+        "pin_number": 80,
+        "port_hints": [
+          "pin80",
+          "80"
+        ],
+        "source_component_id": "source_component_3",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+      },
+      "groundDetourOtherCoordinateMm": -19.2,
+      "groundReturnScope": "Virtual raised PEC star-to-nativeGND pad connection. Sourcecontact lands on actualMS E_PAD65 nativeGND using a raisedzero-Y capplane return; its~4.5mmfixtureinductance is not deembedded or an idealdeviceground guarantee. Receiver adjacent J2 GND pad. Fixture return inductance/deembedding sensitivity required."
+    },
+    {
+      "name": "source_TX1",
+      "side": "source",
+      "lane": "TX1",
+      "ref": "U_HDMI",
+      "PxyMm": [
+        -21.024971999999998,
+        -15.049934
+      ],
+      "NxyMm": [
+        -21.024971999999998,
+        -14.550062
+      ],
+      "axis": 1,
+      "nativeVoltageDirection": "Positive V(P)-V(N); sortedintegrationaxis Weight=sign(N-P)",
+      "surfaceLayer": "top",
+      "fixtureZmm": 0.8,
+      "Rohm": 100,
+      "PsourcePortId": "source_port_1158",
+      "NsourcePortId": "source_port_1157",
+      "PpcbPortId": "pcb_port_1158",
+      "NpcbPortId": "pcb_port_1157",
+      "groundContactXyMm": [
+        -16.550254,
+        -14.799998
+      ],
+      "groundAnchorPad": {
+        "type": "pcb_smtpad",
+        "pcb_smtpad_id": "pcb_smtpad_1156",
+        "pcb_component_id": "pcb_component_211",
+        "pcb_port_id": "pcb_port_1196",
+        "layer": "top",
+        "shape": "rect",
+        "width": 7.200011,
+        "height": 7.200011,
+        "port_hints": [
+          "pin65"
+        ],
+        "is_covered_with_solder_mask": false,
+        "x": -16.550254,
+        "y": -13.8,
+        "subcircuit_id": "subcircuit_source_group_1",
+        "pcb_group_id": "pcb_group_0"
+      },
+      "groundAnchorSourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1196",
+        "name": "E_PAD",
+        "pin_number": 65,
+        "port_hints": [
+          "E_PAD",
+          "pin65",
+          "65"
+        ],
+        "source_component_id": "source_component_211",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+      },
+      "groundDetourOtherCoordinateMm": -16.550254,
+      "groundReturnScope": "Virtual raised PEC star-to-nativeGND pad connection. Sourcecontact lands on actualMS E_PAD65 nativeGND using a raisedzero-Y capplane return; its~4.5mmfixtureinductance is not deembedded or an idealdeviceground guarantee. Receiver adjacent J2 GND pad. Fixture return inductance/deembedding sensitivity required."
+    },
+    {
+      "name": "receiver_TX1",
+      "side": "receiver",
+      "lane": "TX1",
+      "ref": "J2",
+      "PxyMm": [
+        -7.5,
+        -18.315
+      ],
+      "NxyMm": [
+        -7.9,
+        -18.315
+      ],
+      "axis": 0,
+      "nativeVoltageDirection": "Positive V(P)-V(N); sortedintegrationaxis Weight=sign(N-P)",
+      "surfaceLayer": "bottom",
+      "fixtureZmm": -0.8,
+      "Rohm": 100,
+      "PsourcePortId": "source_port_595",
+      "NsourcePortId": "source_port_597",
+      "PpcbPortId": "pcb_port_595",
+      "NpcbPortId": "pcb_port_597",
+      "groundContactXyMm": [
+        -7.1,
+        -18.315
+      ],
+      "groundAnchorPad": {
+        "type": "pcb_smtpad",
+        "pcb_smtpad_id": "pcb_smtpad_597",
+        "pcb_component_id": "pcb_component_3",
+        "pcb_port_id": "pcb_port_593",
+        "layer": "bottom",
+        "shape": "rect",
+        "width": 0.25,
+        "height": 0.66,
+        "port_hints": [
+          "pin74"
+        ],
+        "is_covered_with_solder_mask": false,
+        "x": -7.1,
+        "y": -18.315,
+        "subcircuit_id": "subcircuit_source_group_1",
+        "pcb_group_id": "pcb_group_0"
+      },
+      "groundAnchorSourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_593",
+        "name": "pin74",
+        "pin_number": 74,
+        "port_hints": [
+          "pin74",
+          "74"
+        ],
+        "source_component_id": "source_component_3",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+      },
+      "groundDetourOtherCoordinateMm": -19.2,
+      "groundReturnScope": "Virtual raised PEC star-to-nativeGND pad connection. Sourcecontact lands on actualMS E_PAD65 nativeGND using a raisedzero-Y capplane return; its~4.5mmfixtureinductance is not deembedded or an idealdeviceground guarantee. Receiver adjacent J2 GND pad. Fixture return inductance/deembedding sensitivity required."
+    },
+    {
+      "name": "source_TX2",
+      "side": "source",
+      "lane": "TX2",
+      "ref": "U_HDMI",
+      "PxyMm": [
+        -21.024971999999998,
+        -16.550058
+      ],
+      "NxyMm": [
+        -21.024971999999998,
+        -16.049932
+      ],
+      "axis": 1,
+      "nativeVoltageDirection": "Positive V(P)-V(N); sortedintegrationaxis Weight=sign(N-P)",
+      "surfaceLayer": "top",
+      "fixtureZmm": 0.8,
+      "Rohm": 100,
+      "PsourcePortId": "source_port_1161",
+      "NsourcePortId": "source_port_1160",
+      "PpcbPortId": "pcb_port_1161",
+      "NpcbPortId": "pcb_port_1160",
+      "groundContactXyMm": [
+        -16.550254,
+        -16.299995
+      ],
+      "groundAnchorPad": {
+        "type": "pcb_smtpad",
+        "pcb_smtpad_id": "pcb_smtpad_1156",
+        "pcb_component_id": "pcb_component_211",
+        "pcb_port_id": "pcb_port_1196",
+        "layer": "top",
+        "shape": "rect",
+        "width": 7.200011,
+        "height": 7.200011,
+        "port_hints": [
+          "pin65"
+        ],
+        "is_covered_with_solder_mask": false,
+        "x": -16.550254,
+        "y": -13.8,
+        "subcircuit_id": "subcircuit_source_group_1",
+        "pcb_group_id": "pcb_group_0"
+      },
+      "groundAnchorSourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1196",
+        "name": "E_PAD",
+        "pin_number": 65,
+        "port_hints": [
+          "E_PAD",
+          "pin65",
+          "65"
+        ],
+        "source_component_id": "source_component_211",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+      },
+      "groundDetourOtherCoordinateMm": -16.550254,
+      "groundReturnScope": "Virtual raised PEC star-to-nativeGND pad connection. Sourcecontact lands on actualMS E_PAD65 nativeGND using a raisedzero-Y capplane return; its~4.5mmfixtureinductance is not deembedded or an idealdeviceground guarantee. Receiver adjacent J2 GND pad. Fixture return inductance/deembedding sensitivity required."
+    },
+    {
+      "name": "receiver_TX2",
+      "side": "receiver",
+      "lane": "TX2",
+      "ref": "J2",
+      "PxyMm": [
+        -6.300000000000001,
+        -18.315
+      ],
+      "NxyMm": [
+        -6.699999999999999,
+        -18.315
+      ],
+      "axis": 0,
+      "nativeVoltageDirection": "Positive V(P)-V(N); sortedintegrationaxis Weight=sign(N-P)",
+      "surfaceLayer": "bottom",
+      "fixtureZmm": -0.8,
+      "Rohm": 100,
+      "PsourcePortId": "source_port_589",
+      "NsourcePortId": "source_port_591",
+      "PpcbPortId": "pcb_port_589",
+      "NpcbPortId": "pcb_port_591",
+      "groundContactXyMm": [
+        -5.9,
+        -18.315
+      ],
+      "groundAnchorPad": {
+        "type": "pcb_smtpad",
+        "pcb_smtpad_id": "pcb_smtpad_591",
+        "pcb_component_id": "pcb_component_3",
+        "pcb_port_id": "pcb_port_587",
+        "layer": "bottom",
+        "shape": "rect",
+        "width": 0.25,
+        "height": 0.66,
+        "port_hints": [
+          "pin68"
+        ],
+        "is_covered_with_solder_mask": false,
+        "x": -5.9,
+        "y": -18.315,
+        "subcircuit_id": "subcircuit_source_group_1",
+        "pcb_group_id": "pcb_group_0"
+      },
+      "groundAnchorSourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_587",
+        "name": "pin68",
+        "pin_number": 68,
+        "port_hints": [
+          "pin68",
+          "68"
+        ],
+        "source_component_id": "source_component_3",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+      },
+      "groundDetourOtherCoordinateMm": -19.2,
+      "groundReturnScope": "Virtual raised PEC star-to-nativeGND pad connection. Sourcecontact lands on actualMS E_PAD65 nativeGND using a raisedzero-Y capplane return; its~4.5mmfixtureinductance is not deembedded or an idealdeviceground guarantee. Receiver adjacent J2 GND pad. Fixture return inductance/deembedding sensitivity required."
+    },
+    {
+      "name": "source_CLK",
+      "side": "source",
+      "lane": "CLK",
+      "ref": "U_HDMI",
+      "PxyMm": [
+        -21.024971999999998,
+        -12.550066000000001
+      ],
+      "NxyMm": [
+        -21.024971999999998,
+        -12.04994
+      ],
+      "axis": 1,
+      "nativeVoltageDirection": "Positive V(P)-V(N); sortedintegrationaxis Weight=sign(N-P)",
+      "surfaceLayer": "top",
+      "fixtureZmm": 0.8,
+      "Rohm": 100,
+      "PsourcePortId": "source_port_1153",
+      "NsourcePortId": "source_port_1152",
+      "PpcbPortId": "pcb_port_1153",
+      "NpcbPortId": "pcb_port_1152",
+      "groundContactXyMm": [
+        -16.550254,
+        -12.300003
+      ],
+      "groundAnchorPad": {
+        "type": "pcb_smtpad",
+        "pcb_smtpad_id": "pcb_smtpad_1156",
+        "pcb_component_id": "pcb_component_211",
+        "pcb_port_id": "pcb_port_1196",
+        "layer": "top",
+        "shape": "rect",
+        "width": 7.200011,
+        "height": 7.200011,
+        "port_hints": [
+          "pin65"
+        ],
+        "is_covered_with_solder_mask": false,
+        "x": -16.550254,
+        "y": -13.8,
+        "subcircuit_id": "subcircuit_source_group_1",
+        "pcb_group_id": "pcb_group_0"
+      },
+      "groundAnchorSourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1196",
+        "name": "E_PAD",
+        "pin_number": 65,
+        "port_hints": [
+          "E_PAD",
+          "pin65",
+          "65"
+        ],
+        "source_component_id": "source_component_211",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+      },
+      "groundDetourOtherCoordinateMm": -16.550254,
+      "groundReturnScope": "Virtual raised PEC star-to-nativeGND pad connection. Sourcecontact lands on actualMS E_PAD65 nativeGND using a raisedzero-Y capplane return; its~4.5mmfixtureinductance is not deembedded or an idealdeviceground guarantee. Receiver adjacent J2 GND pad. Fixture return inductance/deembedding sensitivity required."
+    },
+    {
+      "name": "receiver_CLK",
+      "side": "receiver",
+      "lane": "CLK",
+      "ref": "J2",
+      "PxyMm": [
+        -9.899999999999999,
+        -18.315
+      ],
+      "NxyMm": [
+        -10.3,
+        -18.315
+      ],
+      "axis": 0,
+      "nativeVoltageDirection": "Positive V(P)-V(N); sortedintegrationaxis Weight=sign(N-P)",
+      "surfaceLayer": "bottom",
+      "fixtureZmm": -0.8,
+      "Rohm": 100,
+      "PsourcePortId": "source_port_607",
+      "NsourcePortId": "source_port_609",
+      "PpcbPortId": "pcb_port_607",
+      "NpcbPortId": "pcb_port_609",
+      "groundContactXyMm": [
+        -9.5,
+        -18.315
+      ],
+      "groundAnchorPad": {
+        "type": "pcb_smtpad",
+        "pcb_smtpad_id": "pcb_smtpad_609",
+        "pcb_component_id": "pcb_component_3",
+        "pcb_port_id": "pcb_port_605",
+        "layer": "bottom",
+        "shape": "rect",
+        "width": 0.25,
+        "height": 0.66,
+        "port_hints": [
+          "pin86"
+        ],
+        "is_covered_with_solder_mask": false,
+        "x": -9.5,
+        "y": -18.315,
+        "subcircuit_id": "subcircuit_source_group_1",
+        "pcb_group_id": "pcb_group_0"
+      },
+      "groundAnchorSourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_605",
+        "name": "pin86",
+        "pin_number": 86,
+        "port_hints": [
+          "pin86",
+          "86"
+        ],
+        "source_component_id": "source_component_3",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+      },
+      "groundDetourOtherCoordinateMm": -19.2,
+      "groundReturnScope": "Virtual raised PEC star-to-nativeGND pad connection. Sourcecontact lands on actualMS E_PAD65 nativeGND using a raisedzero-Y capplane return; its~4.5mmfixtureinductance is not deembedded or an idealdeviceground guarantee. Receiver adjacent J2 GND pad. Fixture return inductance/deembedding sensitivity required."
+    }
+  ],
+  "portFiles": {
+    "source_TX0": {
+      "P": {
+        "voltage": "source_TX0_P_ut",
+        "current": "source_TX0_P_it"
+      },
+      "N": {
+        "voltage": "source_TX0_N_ut",
+        "current": "source_TX0_N_it"
+      }
+    },
+    "receiver_TX0": {
+      "P": {
+        "voltage": "receiver_TX0_P_ut",
+        "current": "receiver_TX0_P_it"
+      },
+      "N": {
+        "voltage": "receiver_TX0_N_ut",
+        "current": "receiver_TX0_N_it"
+      }
+    },
+    "source_TX1": {
+      "P": {
+        "voltage": "source_TX1_P_ut",
+        "current": "source_TX1_P_it"
+      },
+      "N": {
+        "voltage": "source_TX1_N_ut",
+        "current": "source_TX1_N_it"
+      }
+    },
+    "receiver_TX1": {
+      "P": {
+        "voltage": "receiver_TX1_P_ut",
+        "current": "receiver_TX1_P_it"
+      },
+      "N": {
+        "voltage": "receiver_TX1_N_ut",
+        "current": "receiver_TX1_N_it"
+      }
+    },
+    "source_TX2": {
+      "P": {
+        "voltage": "source_TX2_P_ut",
+        "current": "source_TX2_P_it"
+      },
+      "N": {
+        "voltage": "source_TX2_N_ut",
+        "current": "source_TX2_N_it"
+      }
+    },
+    "receiver_TX2": {
+      "P": {
+        "voltage": "receiver_TX2_P_ut",
+        "current": "receiver_TX2_P_it"
+      },
+      "N": {
+        "voltage": "receiver_TX2_N_ut",
+        "current": "receiver_TX2_N_it"
+      }
+    },
+    "source_CLK": {
+      "P": {
+        "voltage": "source_CLK_P_ut",
+        "current": "source_CLK_P_it"
+      },
+      "N": {
+        "voltage": "source_CLK_N_ut",
+        "current": "source_CLK_N_it"
+      }
+    },
+    "receiver_CLK": {
+      "P": {
+        "voltage": "receiver_CLK_P_ut",
+        "current": "receiver_CLK_P_it"
+      },
+      "N": {
+        "voltage": "receiver_CLK_N_ut",
+        "current": "receiver_CLK_N_it"
+      }
+    }
+  },
+  "pmlInnerBoxMm": [
+    [
+      -28.899999999999977,
+      29.22500000000001
+    ],
+    [
+      -21.400000000000006,
+      24.87509999999996
+    ],
+    [
+      -1.8000000000000007,
+      1.8000000000000003
+    ]
+  ],
+  "declaredDomainPolicy": "Whole55x40nativeCu preserved. OffRFROI XYcoarse.7mm<=lambda/20inEr4.4at10GHz, farairZ.15mm; source/capcoordinates pinned andRFtarget.125mm preserved. Midpointgrading2.01 avoids pathological global1.8-ratio binaryoverrefinement. OffROI topology/model/boundaryconvergence NOTyetqualified.",
+  "mesh": {
+    "dimensions": [
+      296,
+      281,
+      78
+    ],
+    "cells": 6487728,
+    "minimumGridStepMm": [
+      0.019999999999993356,
+      0.009932000000002716,
+      0.007599999999999996
+    ],
+    "vacuumCourantUpperBoundSeconds": 1.927426580259162e-14,
+    "approximateMinimumStepsFor1p2ns": 62260,
+    "estimatedFieldOperatorBytesAt120PerCell": 759133440,
+    "fineStepMm": 0.125,
+    "criticalContactAndCapCoordinatesPinned": true,
+    "staircaseCopperRealizationNotYetVerified": true,
+    "intervalCells": 6360200
+  },
+  "assumptions": {
+    "stack": {
+      "copperConductivitySPerM": null,
+      "dielectricIntervalsMm": [
+        0.0994,
+        0.25,
+        0.2028,
+        0.25,
+        0.0994
+      ],
+      "innerCopperMm": 0.0152,
+      "manufacturingTolerancesNotQualified": true,
+      "name": "JLC06101H-3313 nominal documented preset",
+      "outerCopperMm": 0.035,
+      "relativePermittivity": [
+        4.1,
+        4.23,
+        4.4,
+        4.23,
+        4.1
+      ],
+      "tanDelta": null
+    },
+    "boardNativeThicknessMm": 1,
+    "namedPresetPhysicalThicknessMm": 1.0324,
+    "copperModel": "PEC",
+    "viaWallEngineeringAssumptionMm": 0.025,
+    "tanDeltaAtReference": 0.0,
+    "lossReferenceHz": 3000000000.0,
+    "receiverCdiffF": 0,
+    "outerCopperBackground": "air, soldermask not modeled; mask/material corner required",
+    "actualMS7210OutputModel": false,
+    "actualReceiverModel": false,
+    "cableModel": false,
+    "RsourceAndRloadAreEngineeringDifferentialReferences": true,
+    "commonModeLoad": "All8ports use2x50ohm-to-native-local-GND engineering references (diff100/CM25). RaisedPEC returns/actualdriver/sink unknown; fixture deembedding and groundpath proofs required. Floating100 model is sensitivity only.",
+    "allEightDifferentialPortsTerminated": true,
+    "allDrivesMustUseSameContextMeshAndAllOtherProperties": true
+  },
+  "calibration": {
+    "idealTEMPreviouslyCheckedButNotTransferred": true,
+    "sameSourceFixtureStandardsRequired": true,
+    "sourceCurrentOperatorReadbackRequired": true,
+    "signedNativeContourToIncidentWaveNotEstablished": true,
+    "deembeddingPlanes": "Native U_HDMI P/N and native J2 P/N land centers; raised fixture parasitics must be removed using matching reference/thru.",
+    "applied": false
+  },
+  "excitedPort": "source_TX2",
+  "bothExcitationDirectionsRequiredForTwoPortS": true,
+  "emptyOperator": false,
+  "boardQualified": false,
+  "fixtureReference": "Grounded2x50 nominal engineering reference; P/N voltage to star; current sign -nativeH intoDUT. Vdiff=VP-VN,Idiff=(IP-IN)/2,Vcm=(VP+VN)/2,Icm=IP+IN. No device/compliance claim.",
+  "fixedHorizonSentinel": "1e-100 disables practical earlystop withNrTS hardcap; not physical residual criterion. Accepted-44.76 applies aftercapture separately.",
+  "deckSha256": "28a4d36e98362e7ab5bacf34033a7fd869188814992860e30410d420707bfef8",
+  "uncompressedDeckBytes": 158309237,
+  "propertyCount": 1418,
+  "exactPartitionFallbacks": [
+    {
+      "property": "cu_inner2_PI_NLED_ACTIVITY_OUT",
+      "areaMm2": 0.7132958830824643,
+      "holes": 2,
+      "triangles": 429
+    }
+  ],
+  "elapsedBuildSeconds": 103.36155101400072,
+  "preprocessingRan": false,
+  "marchingRan": false,
+  "launchAllowed": false,
+  "meshParentDeckSha256": "8e8766cecfd99d4bc028bbc78255bfc3e9d2011c606da832678e7f06b3697673",
+  "meshRecipeSha256": "02096ee96cc75ce6ddbe658612d4b284a468705357367b2017b465f8dd5ef9b1",
+  "meshConstraintsSha256": "3658cae64e52346b58a7792e7b3544c9dc0ed2b03f7c7f4cf15a559417c7590b",
+  "meshTransformProducerSha256": "b7157894fa74c7d6cc562938f7868f4c9d0a8118bf1f206d896fbff92f4d1c2d",
+  "serializedGeometryAndFixturesByteEqualToParent": true,
+  "deckStoredAsRecipeOnly": true,
+  "manufacturingScenario": "HELD_NOMINAL_699_BOTH_FACE_VIP_328_OPEN_PTH",
+  "manufacturingRecipeSha256": "97bd55d1388d0b5f2fc402d64786f8db006683a3681645ac6519520b1ce46da8",
+  "manufacturingContractSha256": "c41d85e505cd2788603be3224206374491d95a27f79a80c4d55db60082162404",
+  "nativeCadUnchanged": true,
+  "rawCadCopperPrimitivesUnchanged": true,
+  "conditionalManufacturingInterpretation": true,
+  "fillMaterialKnown": false,
+  "factoryAcceptance": false,
+  "physicalBoardQualified": false
+}
