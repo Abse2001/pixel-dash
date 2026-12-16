@@ -39,6 +39,12 @@ The actual final4f native contains **1,027 through vias, all with 0.150 mm holes
 
 The board's 0.100 mm minimum-via-rule field is a capability floor, not an actual drill tool. Older non-HDMI prototype documentation and historical handoff paragraphs describing 0.100 mm drills do not define this assembly. Preserve the current [filled-and-capped via-in-pad requirement](../ms-final-assembly-review/README.md#actionable-assembly-and-bench-handoff); tenting or plugging alone is not automatically equivalent. Exact layer table, cap/fill construction and factory process acceptance remain required. These measured file identities are not a factory approval or a claim that a board has been made.
 
+## Independently reviewed model and height update
+
+The [conditional VIP/open-via model](../new-dut-fixture/vip699-process-model/recovery-peer/README.md) preserves all native copper while modeling 699 both-face capped vias and 328 open vias. Static selection, actual cap/open samples and all 13 topology targets pass. One frozen 95,934-step TX2 capture is running; no completed response or HDMI qualification is claimed. Actual manufacturing construction and acceptance remain open.
+
+The [exact underside-height review](../original-ms-bottom-height-closure/README.md) now binds 148 physical BOTTOM components and separates four virtual routing anchors. The maximum nonconnector package is 0.90 mm. Nominal remaining budget is 0.60 mm with a 1.5 mm mate, before carrier occupancy, seating, tolerances, warp and assembly allowance. This is not guaranteed mating clearance or probe access. [Pre-Linux bench staging](../ms107-bench-matrix/BOOT-STAGING.md) is bound to the actual U-Boot configuration; it has not been exercised on hardware.
+
 ## Remaining release work
 
 1. Complete source/return-verified full-board HDMI captures, mesh/window checks and justified source/receiver/material assumptions for TX0/TX1/TX2/CLK. A calibrated AIR fixture or completed isolated TX2 diagnostic alone does not qualify that path.

@@ -21,9 +21,11 @@ The exact4f2e paste-only record comparison proves all copper, source, port, land
 
 The [independent EP static review](../new-dut-fixture/common-whole-board/recovery-peer/README.md) verifies continuous serialized copper and port/ground contacts. The [actual coarse whole-board operator](../new-dut-fixture/common-whole-board/coarse-aabb-outcome/README.md) completes preprocessing and realizes all16 nominal50Ω resistors, but **fails numerical topology admission**: TX1P/N merge, TX0P/SDA alias and TX0P/CLKP numerical opens. [Exact native-gap witnesses](../new-dut-fixture/common-whole-board/false-bridge-recovery-peer/README.md) and [missing trace-plane witnesses](../ms-coarse-grid-open-witness/README.md) guide SI's mesh repair. These are rejected EM-grid artifacts; the unchanged physical board remains206connected/0open/0short. The [targeted mesh repair and independent replay](../new-dut-fixture/common-whole-board/mesh-repair1/recovery-peer/README.md) now pass all13target topology checks with only7Y-plane additions (+2.55%nodes), no non-grid XML changes, all8signals continuous/distinct/ground-isolated and all16nominal50Ω legs without PEC bypass. This admits bounded numerical tests; no full-board AC/window/mesh convergence or fixture deembedding is claimed.
 
+The [conditional 699-VIP/328-open model and independent selection replay](../new-dut-fixture/vip699-process-model/recovery-peer/README.md) now pass static and actual sampled cap/open admission, all13topology targets and16nominal50ohm legs. One frozen95,934-step TX2 forward capture is running with all32leg probes. This process scenario is not factory acceptance; no completed response, convergence or whole-board HDMI pass is claimed. The [underside-height closure](../original-ms-bottom-height-closure/README.md) binds148physical bottom components and4virtual anchors, with0.90mm maximum nonconnector package height; carrier/tolerance/assembly clearance remains open.
+
 ## Archived revision history
 
-The table below preserves earlier revisions and their gate versions. Older “current” references describe their dated checkpoint, not the active r5 result above.
+The table below preserves earlier revisions and their gate versions. Older “current” references describe their dated checkpoint, not the active original-MS result above.
 
 | Revision or evidence | Actual result | Remaining hold |
 | --- | --- | --- |
@@ -40,7 +42,7 @@ The table below preserves earlier revisions and their gate versions. Older “cu
 | Firmware | Canonical MS103-check image and separate ADV124-check diagnostic image are preserved. ADV has no video-enable opt-in. | No hardware boot; no proof of physical OE state, interlock, clock, DDR or HDMI performance. |
 | Frozen MS evidence inventory |32 pinned artifacts match; nine required external evidence classes remain missing. | This inventory covers the MS identities, not an ADV release or a v2 fabrication pass. |
 
-The exact processor is AM3354BZCZD80:90°C maximum junction. The85°C copper-resistivity or hypothetical LDO-ambient screens do not establish a system ambient rating. Height checks must use actual native side/placement: C_CARRIER_HOLD is TOP in v29; no underside conflict is inferred from its generic height. The old bottom TCA DR1.75mm versus nominal1.5mm issue motivated DGKR1.1mm, whose actual mating clearance is still unqualified.
+The exact processor is AM3354BZCZD80:90°C maximum junction. The85°C copper-resistivity or hypothetical LDO-ambient screens do not establish a system ambient rating. Height checks must use actual native side/placement: C_CARRIER_HOLD is TOP in v29; no underside conflict is inferred from its generic height. Archived ADV trials discussed bottom TCA package options. Actual original-MS4f TCA9517DR is TOP; it is not an underside collision. The current height review binds all148 physical BOTTOM packages and distinguishes four landless anchors; actual mating/tolerance/probe access remain unqualified.
 
 Receiver limits, calibrated full-path HDMI/TMDS, mounted PCLK, source/return load distribution, hot/aged effective capacitance, thermal margins, startup/brownout and full DDR/hardware tests remain open on one common final revision. The intended SW/HW OE split is not implemented merely by compiling an optional kernel hook. The unchanged native shared10k OE cannot borrow the corrected proposal's reset margin.
 
