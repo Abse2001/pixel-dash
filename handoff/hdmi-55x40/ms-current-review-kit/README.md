@@ -14,7 +14,7 @@ The current revision changes only the width/height fields of 200 J1/J2 paste rec
 
 ## Verify and restore
 
-From a complete repository checkout root, check the 42 pinned files, including all 17 canonical inputs read by the actual MS107 build:
+From a complete repository checkout root, check the 49 current pinned files, including all 19 canonical inputs read by the actual MS108 build:
 
 ```sh
 sha256sum -c handoff/hdmi-55x40/ms-current-review-kit/SHA256SUMS-MS108
@@ -61,7 +61,7 @@ The [CM4 output-limit review](../original-ms-cm4-output-limits/README.md) preser
 
 1. Complete source/return-verified full-board HDMI captures, mesh/window checks and justified source/receiver/material assumptions for TX0/TX1/TX2/CLK. A calibrated AIR fixture or completed isolated TX2 diagnostic alone does not qualify that path.
 2. Capture actual clock register state and mounted pin51/data timing referenced to EP65, with probe/loading uncertainty. Pin52 is a grounded data input, not the die VSS reference. Verify the initialization's actual sampling behavior. The [bounded exact-register lookup](../ms7210-register-map-lookup/README.md) confirms sequence lineage but retrieves no verified sampling field definition. [Clock procedure](../ms-clock-polarity/ON-TARGET-CLOCK-READBACK.md).
-3. Establish power/contact sharing, transient, effective-capacitance and thermal margins at the intended simultaneous loads. The declared 1.835354 A VIN stress exceeds six 0.3 A contacts' aggregate 1.8 A; the nominal DC subset does not resolve this. No load derating or ambient guarantee is silently adopted.
+3. Establish power/contact sharing, transient, effective-capacitance and thermal margins at the intended simultaneous loads. The [source-bound coupled budget](../original-ms-source-power-binding/binding-and-coupled-budget.json) retains the older1.835354 A independent stress as historical. Simultaneous600 mA on each carrier rail plus the stated internal loads requires at least1.846810 A at4.75 V even at ideal conversion, above six0.3 A contacts' aggregate1.8 A. A stated85% conversion/150 mV system-path/10 mA reserve example requires2.078990 A. These are explicit stress assumptions, not a measured normal workload or guaranteed efficiency. No load derating or ambient guarantee is silently adopted.
 4. Review factory/library placement angles, exact sourcing, conditional TCA incoming envelope, via-in-pad construction, mating and stencil/print/fillet process. Connector apertures meet their nominal area target; uniform 120 µm paste transfer for the board is not established. [Assembly and bench handoff](../ms-final-assembly-review/README.md#actionable-assembly-and-bench-handoff).
 5. Perform actual first-power/startup/brownout, hardware boot, 1 GiB memory alias/stress and DDR calibration, then HDMI sink/eye and operating thermal checks on the recorded fitted revision.
 
