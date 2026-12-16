@@ -1,0 +1,27 @@
+#!/usr/bin/env python3
+"""Bounded empty-mesh/no-march admission only. Never accepts full DUT or field dumps."""
+import pathlib,json,gzip,hashlib,subprocess,os,shutil,time,resource,sys,re
+from xml.etree import ElementTree as E
+p=pathlib.Path(sys.argv[1]).resolve();rt=pathlib.Path('/workspace/hdmi-ms-em-runtime/root/usr');r=json.loads((p/'receipt.json').read_bytes());raw=gzip.decompress((p/'deck.xml.gz').read_bytes());sha=lambda b:hashlib.sha256(b).hexdigest()
+assert not r['emptyOperator'] and sha(raw)==r['deckSha256'];t=E.fromstring(raw);assert t.find('FDTD').get('NumberOfTimesteps')=='1' and not any('dump' in q.tag.lower() for q in t.iter())
+assert r['mesh']['cells']<=8000000 and not (p/'preprocess.json').exists() and shutil.disk_usage(p).free>2**31
+assert not any(f.read_text().strip().lower()=='openems' for f in pathlib.Path('/proc').glob('[0-9]*/comm') if f.exists())
+fd=os.memfd_create('verified-empty-mesh');os.write(fd,raw);os.lseek(fd,0,0);maxrss=0;cause=None;start=time.monotonic();last_profile=-10;profile=[]
+with (p/'preprocess.log').open('wb') as log:
+ q=subprocess.Popen([str(rt/'bin/openEMS'),f'/proc/self/fd/{fd}','--no-simulation','--debug-operator','--disable-dumps','--engine=multithreaded','--numThreads=3'],cwd=p,pass_fds=[fd],env=dict(os.environ,LD_LIBRARY_PATH=str(rt/'lib/x86_64-linux-gnu'),OMP_NUM_THREADS='3',OPENBLAS_NUM_THREADS='1'),stdout=log,stderr=subprocess.STDOUT,preexec_fn=lambda:resource.setrlimit(resource.RLIMIT_FSIZE,(64*2**20,64*2**20)))
+ while q.poll() is None:
+  try:
+   m=re.search(r'VmRSS:\s+(\d+)',pathlib.Path('/proc',str(q.pid),'status').read_text());rss=int(m[1])*1024 if m else 0
+  except FileNotFoundError:rss=0
+  maxrss=max(maxrss,rss)
+  if time.monotonic()-start-last_profile>=5:
+   last_profile=time.monotonic()-start
+   try:
+    st=pathlib.Path('/proc',str(q.pid),'stat').read_text().split();status=pathlib.Path('/proc',str(q.pid),'status').read_text();threads=re.search(r'Threads:\s+(\d+)',status);profile.append({'elapsedSeconds':last_profile,'rssBytes':rss,'processCpuSeconds':(int(st[13])+int(st[14]))/os.sysconf('SC_CLK_TCK'),'threads':int(threads[1]) if threads else None,'freeDiskBytes':shutil.disk_usage(p).free});(p/'cpu-profile.json').write_text(json.dumps(profile,indent=2)+'\n')
+   except FileNotFoundError:pass
+  if rss>4096*2**20 or shutil.disk_usage(p).free<2**31 or time.monotonic()-start>900:
+   cause='RSS' if rss>4096*2**20 else ('disk reserve' if shutil.disk_usage(p).free<2**31 else '900s wall');q.terminate();q.wait(timeout=2);break
+  time.sleep(.05)
+os.close(fd);log=(p/'preprocess.log').read_text();success=q.returncode in (0,1) and 'preprocessing only' in log and 'FDTD timestep is:' in log and 'Running FDTD engine'not in log and cause is None
+files={f.name:sha(f.read_bytes()) for f in p.iterdir() if f.is_file()}
+report={'launcherSha256':sha(pathlib.Path(__file__).read_bytes()),'deckSha256':r['deckSha256'],'nativeSha256':r['nativeSha256'],'solverSha256':sha((rt/'bin/openEMS').read_bytes()),'emptyOnly':False,'marchingRan':False,'dutPreprocessCompletedWithinBudget':success,'exitCode':q.returncode,'guardStop':cause,'peakObservedRssBytes':maxrss,'wallSeconds':time.monotonic()-start,'filesSha256':files,'scope':'BoundedWHOLEboardgrounded8port preprocessing only. 4GiB measured-resourcebudget within16GiB VM; no fieldmarching. No field marching; completion is not source/port calibration or board qualification.'};(p/'preprocess.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report,indent=2));sys.exit(0 if success else 1)

@@ -1,0 +1,27 @@
+{
+  "strictGeneratorSha256": "727b9413ce4793c24ab8fd08cc3dcf726adbed50770d71d7ea34d3f65a2e1aa7",
+  "cases": [
+    {
+      "name": "finite-cu",
+      "expectedRejection": "GLOBAL_FINITE_CU_UNSUPPORTED",
+      "exit": 1,
+      "outputDirectoryCreated": false,
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/hdmi-ms-dut-fixture/build-common-dut-grounded-ep-strict.py\", line 15, in <module>\n    assert a.copper=='PEC', 'GLOBAL_FINITE_CU_UNSUPPORTED: via barrels are PEC; hybrid model not qualified'\n           ^^^^^^^^^^^^^^^\nAssertionError: GLOBAL_FINITE_CU_UNSUPPORTED: via barrels are PEC; hybrid model not qualified\n"
+    },
+    {
+      "name": "nonzero-cdiff",
+      "expectedRejection": "NONZERO_CDIFF_UNSUPPORTED",
+      "exit": 1,
+      "outputDirectoryCreated": false,
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/hdmi-ms-dut-fixture/build-common-dut-grounded-ep-strict.py\", line 16, in <module>\n    assert a.receiver_cdiff_f==0, 'NONZERO_CDIFF_UNSUPPORTED: no differential-capacitor element emitted in this grounded fixture'\n           ^^^^^^^^^^^^^^^^^^^^^\nAssertionError: NONZERO_CDIFF_UNSUPPORTED: no differential-capacitor element emitted in this grounded fixture\n"
+    },
+    {
+      "name": "nonzero-loss",
+      "expectedRejection": "NONZERO_LOSS_UNQUALIFIED",
+      "exit": 1,
+      "outputDirectoryCreated": false,
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/hdmi-ms-dut-fixture/build-common-dut-grounded-ep-strict.py\", line 17, in <module>\n    assert a.tan_delta==0, 'NONZERO_LOSS_UNQUALIFIED: only lossless control is admitted by this producer'\n           ^^^^^^^^^^^^^^\nAssertionError: NONZERO_LOSS_UNQUALIFIED: only lossless control is admitted by this producer\n"
+    }
+  ],
+  "allRejectedBeforeNativeOrContextReadAndBeforeOutput": true
+}
