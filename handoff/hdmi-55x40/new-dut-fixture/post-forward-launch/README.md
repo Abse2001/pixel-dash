@@ -1,0 +1,1 @@
+ONE fixed95934 TX2 3T raw diagnostic launched under separate dbeaa authorization after context peer clear. These immutable dispatch/input/identity files prove start only; no completed, settled or qualified result. Active output remains workspace-local; actual completion and all88 reductions required.
