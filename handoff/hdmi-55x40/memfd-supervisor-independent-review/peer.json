@@ -1,0 +1,157 @@
+{
+  "observedOpenEmsPids": [
+    4507
+  ],
+  "atMostOneOpenEmsObserved": true,
+  "scope": "Read-only lifecycle/safety snapshot duringactivev3; notwriterfailure claim, notnativeoperatoradmission orqualification.",
+  "observedUtc": "2026-12-16T03:52:40.355449+00:00",
+  "runnerSha256": "18f45f67942b6e07f93a4054061aba97a043fd1481d9501188c4fa80da560d5c",
+  "runnerFrozenAndUnmodified": true,
+  "guardConstantsBytes": {
+    "FLOOR": 2147483648,
+    "HEADROOM": 134217728,
+    "OUTPUTCAP": 67108864,
+    "CGCAP": 13958643712,
+    "RSSCAP": 4294967296,
+    "COPYMARGIN": 33554432
+  },
+  "identities": [
+    {
+      "recorded": {
+        "pid": 4506,
+        "startTicks": 370441,
+        "bootId": "3805c224-6337-4663-b521-b6f52a62cf45",
+        "sessionId": 4506,
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "identityFileSha256": "0c87543d303c8f01871efdc05e0d7484c69d5ef6f65be76256738323db962aed",
+      "liveIdentityMatches": true,
+      "livePpid": 1,
+      "actualCommand": [
+        "/workspace/hdmi-exact/venv/bin/python",
+        "/workspace/hdmi-ms-dut-fixture/preprocess-post-plane-memfd-v3.py",
+        "/workspace/hdmi-ms-common4f-post-plane-memfd-v3"
+      ]
+    },
+    {
+      "recorded": {
+        "pid": 4507,
+        "startTicks": 371649,
+        "bootId": "3805c224-6337-4663-b521-b6f52a62cf45",
+        "sessionId": 4506,
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "identityFileSha256": "f571e5230b8c626be0854c2d4ce553407f30c2139cbf8031e358602003b04260",
+      "liveIdentityMatches": true,
+      "livePpid": 4506,
+      "actualCommand": [
+        "/workspace/hdmi-ms-em-runtime/root/usr/bin/openEMS",
+        "/proc/self/fd/3",
+        "--no-simulation",
+        "--debug-operator",
+        "--disable-dumps",
+        "--engine=multithreaded",
+        "--numThreads=3"
+      ]
+    }
+  ],
+  "memfdStart": {
+    "inputFdDevice": 1,
+    "outputFdDevice": 1,
+    "workspaceDevice": 27,
+    "outputFileCapBytes": 67108864,
+    "workspaceFloorBytes": 2147483648,
+    "prelaunchHeadroomBytes": 134217728,
+    "nativeFPRuntime": "original defaultFP +AABB only; FTZ notadopted"
+  },
+  "latestAtomicProfileSnapshot": {
+    "elapsedSeconds": 266.60183621299984,
+    "rssBytes": 2270093312,
+    "cgroupMemoryBytes": 3857801216,
+    "workspaceFreeBytes": 2297700352,
+    "ramOutputBytes": 0,
+    "nativeRegularFileDescriptors": [
+      {
+        "fd": 1,
+        "target": "/workspace/hdmi-ms-common4f-post-plane-memfd-v3/preprocess.log",
+        "bytes": 799,
+        "allocatedBytes": 4096,
+        "device": 27,
+        "sameWorkspaceDevice": true,
+        "links": 1
+      },
+      {
+        "fd": 2,
+        "target": "/workspace/hdmi-ms-common4f-post-plane-memfd-v3/preprocess.log",
+        "bytes": 799,
+        "allocatedBytes": 4096,
+        "device": 27,
+        "sameWorkspaceDevice": true,
+        "links": 1
+      },
+      {
+        "fd": 3,
+        "target": "/memfd:HDMI-verified-XML-input (deleted)",
+        "bytes": 169020605,
+        "allocatedBytes": 169021440,
+        "device": 1,
+        "sameWorkspaceDevice": false,
+        "links": 0
+      },
+      {
+        "fd": 4,
+        "target": "/memfd:HDMI-operator-output-whole (deleted)",
+        "bytes": 0,
+        "allocatedBytes": 0,
+        "device": 1,
+        "sameWorkspaceDevice": false,
+        "links": 0
+      }
+    ],
+    "workingDirectoryAllocatedOnWorkspaceDeviceBytes": 163840,
+    "privateTmpAllocatedOnWorkspaceDeviceBytes": 0
+  },
+  "finalReceiptPresentAtRead": false,
+  "tinyControlSha256": "8b7417e578a083b17f673e93c8ed52b230c01f7bd7311f115ce40336853793b8",
+  "tinyAll8ParityReceiptSha256": "10cd707b4bdd33376f0a0b4615ef045a02714c13d2935fd06fe0a77035ec51a7",
+  "detachDemoSha256": "097b7fd79bba8ff8899b69a9b061ac3657e7a126521ca76c74558db4237b8f1e",
+  "diskVsRamAccounting": "FDdev1 isanonymousRAM, workspace27separatelyguarded; parentcopyonlyafterchildexit/free\u2212outputsize>2GiB+32MiB;64MiB RLIMITisfilecap, notworkspacequotanorRAMtotal.",
+  "receiptHashLifecycle": "supervisor.stdout excluded; profile/log/IOfilesfinalizedbeforehashlist; preprocess.jsoncreatedafterlist, so no self-reference; ownstdoutprintoccurslaterandisexcluded.",
+  "requiredIndependentAdmission": "All5vectors+3coordinates decoded/equal and13topology/R checks required separately; nativeOKstage isprovisionalonly.",
+  "futureFindings": [
+    {
+      "id": "writer-completeness",
+      "condition": "HandledVTKwriteerror couldleavepartial<=64MiB file withacceptedexit1/logmarkers; v3doesnotdecodethestream.",
+      "status": "Potentialreceiptgap, NOTobservedfailure",
+      "resolution": "Futureseparaterunner mustrejectVTKerrors/incompleteoutput orrequireexplicitindependentall8decode/topologycompletiongate beforeadmission."
+    },
+    {
+      "id": "late-stop",
+      "condition": "requestedStop checkedbeforelaunch/inloop; signalafterchildexitnotrecheckedbeforecopy/nativeOK/finalsuccess.",
+      "status": "Potentialreceiptgap, NOTobservedsignal",
+      "resolution": "Futureseparateversion checkrequestedStop postexit/prepersist/prefinalsuccess; do noteditliverunner."
+    }
+  ],
+  "previousFailure": {
+    "receiptSha256": "797675967e4af2a005842b44863969cc037519bc1120e3e81dc1bcabf857b541",
+    "success": false,
+    "guardStop": "disk reserve",
+    "recordedMutableStdoutHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "actualStdoutHash": "797675967e4af2a005842b44863969cc037519bc1120e3e81dc1bcabf857b541",
+    "reason": "Oldreceipt hashedstdoutbeforeprintingitself; mismatchpreservedasadynamic-outputprovenancefinding,notrepairedhistorically."
+  },
+  "noNewSolverNoSignalsNoXmlRebuild": true,
+  "boardQualified": false
+}
