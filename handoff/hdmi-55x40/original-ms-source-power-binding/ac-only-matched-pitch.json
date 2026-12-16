@@ -1,0 +1,65 @@
+{
+  "mode": "3.3",
+  "carrierLoadRail": "3.3",
+  "scope": "PMIC_AC",
+  "pitchMm": 0.025,
+  "copperTemperatureC": 85.0,
+  "selectorMpn": "PT0402-R-070RL",
+  "selectorMaxResistanceOhm": 0.011,
+  "solverSha256": "80e0a85082a57345f86697c542382af17c02bcea5a818d4c584a5d36cfe9ee01",
+  "padGeometrySha256": "ab0420bd220a04041d5684c25c743d108a51a6606f5f919f66fe449e71c5257c",
+  "circuitSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+  "planSha256": "b0393d7c68e435f758eb5387bf2e8c0320c92bb07fe9b54624edc90a1580dda2",
+  "assumptions": "85.0 C copper, nominal 15.2 um inner/35 um outer, 18 um via plating; DC only; 1.25 A PMIC input stress; 600 mA on one carrier output; approximate layer depths. Regulator feedback references included. Main LDO corners conservatively combine 2% accuracy, 1% line, 1% load; GPIO LDO uses 2%. Excludes connector contact resistance and transient ripple. HDMI uses the JLC06101H-3313 copper stackup and includes MS7210 table 9.2 1080p60 maximum domain currents apportioned across the corresponding pins, both DDC and host I2C pull-ups low, and a 1 mA TLV755P ground-current allowance. HDMI 1.2 V regulator accuracy and load regulation use a combined 2% DC estimate. Selected AC-only input: pin10=1.25A,pin12=0. Old split not used. Current density is diagnostic only.",
+  "originalSolverSha256": "c951b00b37210bb6f7155f341dc458cc76a6d91ff24816aeeec37c514b50947e",
+  "pmicInputSelection": "AC_ONLY",
+  "rails": {
+    "PMIC_AC": {
+      "copperLossMw": 10.65473148944977,
+      "kclResidualA": 3.197442310920451e-14,
+      "currentA": 1.25,
+      "worstDcDropMv": 8.523785191553813,
+      "maxSinkDeltaMv": -4.9643980460062584,
+      "source": "U_LS.pin6",
+      "feedbackReference": null,
+      "pitchMm": 0.025,
+      "loadPointDeltaMv": {
+        "U_PMIC.pin10": -8.523785191553813,
+        "U_PMIC.pin12": -4.9643980460062584
+      },
+      "worstLoadPoints": [
+        {
+          "name": "U_PMIC.pin10",
+          "deltaMv": -8.523785191553813
+        },
+        {
+          "name": "U_PMIC.pin12",
+          "deltaMv": -4.9643980460062584
+        }
+      ],
+      "meshInPlaneCurrentDensityEngineeringOnly": [
+        {
+          "layer": "top",
+          "direction": "y",
+          "peakInPlaneCellAperMm2": 431.9577948133886,
+          "atMm": [
+            -29.987499999999997,
+            20.9125
+          ]
+        },
+        {
+          "layer": "top",
+          "direction": "x",
+          "peakInPlaneCellAperMm2": 380.5953375730512,
+          "atMm": [
+            -30.762500000000003,
+            24.462500000000002
+          ]
+        }
+      ],
+      "currentDensityScope": "50um raster-cell cross-section; no thermal/current-rating criterion, corner/cell sensitivity not qualified; via plating legacy conservative area unchanged.",
+      "maximumDistributionDropMv": 100.0
+    }
+  },
+  "dcFailures": []
+}
