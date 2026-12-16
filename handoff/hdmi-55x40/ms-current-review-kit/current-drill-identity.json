@@ -1,0 +1,41 @@
+{
+  "scope": "Actual final4f Excellon identity/count check; no CAM regeneration or geometry change.",
+  "zipSha256": "20440176411668adb043c991ee05dbdd0152232e2d82d7c59cec68e7001e1cf3",
+  "drillFiles": [
+    {
+      "file": "drill-L1-L6.drl",
+      "sha256": "1166e2f472d080d4537577049d5799520e533d8e1f4e94eb5705f53e854d9540",
+      "tools": [
+        "T10C0.150000"
+      ],
+      "coordinateRows": 1027
+    },
+    {
+      "file": "drill_npth.drl",
+      "sha256": "8b9b71e526057d30107a7c69d4d40bfbe93d4e7a3459642938f2779fe95b9a7c",
+      "tools": [
+        "T10C2.700000"
+      ],
+      "coordinateRows": 4
+    }
+  ],
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "nativeViaCount": 1027,
+  "nativeViaDiametersMm": [
+    {
+      "hole": 0.15,
+      "outer": 0.25,
+      "count": 1015
+    },
+    {
+      "hole": 0.15,
+      "outer": 0.3,
+      "count": 12
+    }
+  ],
+  "nativeNominalBoardThicknessMm": 1.0,
+  "boardRuleMinViaHoleMm": 0.1,
+  "ruleMinimumIsNotAnActualDrillTool": true,
+  "factoryJobAccepted": false,
+  "manufacturingApproval": false
+}
