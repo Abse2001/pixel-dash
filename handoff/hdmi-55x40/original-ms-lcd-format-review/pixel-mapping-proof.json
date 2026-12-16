@@ -1,0 +1,27 @@
+{
+  "all65536InputWordsMatchPhysicalZeroFilledRGB565Expansion": true,
+  "colorExamples": {
+    "red": {
+      "rgb565Word": "0xf800",
+      "wireExpanded24bit": "0xf80000"
+    },
+    "green": {
+      "rgb565Word": "0x7e0",
+      "wireExpanded24bit": "0xfc00"
+    },
+    "blue": {
+      "rgb565Word": "0x1f",
+      "wireExpanded24bit": "0xf8"
+    },
+    "white": {
+      "rgb565Word": "0xffff",
+      "wireExpanded24bit": "0xf8fcf8"
+    },
+    "black": {
+      "rgb565Word": "0x0",
+      "wireExpanded24bit": "0x0"
+    }
+  },
+  "notBitReplicatedRGB888FullScale": true,
+  "scope": "Static bit wiring/memory-format algebra only; no physical pixel/sample qualification."
+}
