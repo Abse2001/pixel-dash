@@ -45,6 +45,8 @@ The [conditional VIP/open-via model](../new-dut-fixture/vip699-process-model/rec
 
 The [exact underside-height review](../original-ms-bottom-height-closure/README.md) now binds 148 physical BOTTOM components and separates four virtual routing anchors. The maximum nonconnector package is 0.90 mm. Nominal remaining budget is 0.60 mm with a 1.5 mm mate, before carrier occupancy, seating, tolerances, warp and assembly allowance. This is not guaranteed mating clearance or probe access. [Pre-Linux bench staging](../ms107-bench-matrix/BOOT-STAGING.md) is bound to the actual U-Boot configuration; it has not been exercised on hardware.
 
+The [five-power-IC pin review](../original-ms-power-pin-review/README.md) independently binds all71 numbered lands to TI functions and actual source cohorts. Four real-record mutation controls reject pin/port, mirror, EP and function errors. No mismatch was found in this scope; factory-library zero angles, solder/process and full application/physical qualification remain separate.
+
 ## Remaining release work
 
 1. Complete source/return-verified full-board HDMI captures, mesh/window checks and justified source/receiver/material assumptions for TX0/TX1/TX2/CLK. A calibrated AIR fixture or completed isolated TX2 diagnostic alone does not qualify that path.
