@@ -1,0 +1,18 @@
+# Populated BOM supplier identity snapshot
+
+All **53 unique LCSC codes**, covering **265 populated references**, match the declared manufacturer part numbers in the current exact-catalogue-overlay BOM. The check accepts only case and whitespace formatting differences; it does not remove order-code suffixes, change packages or treat other manufacturers' parts as aliases. No BOM, source component, footprint, copper, image or supplier selection was changed.
+
+`summary.json` pins the actual BOM SHA256 `fde5bc230da9ff4c07848cad46c8a2231bfc7b4e3b187a34322d77c840529c33`, every reference/code/expected-MPN pair and each retained public Product schema. The source BOM is [the real same-native assembly-overlay replay](../ms7210-minimal-clearance/exact-sourcing/assembly-overlay-replay/replay-receipt.json), bound to native4f. The original full fabrication export remains archived independently.
+
+51 public pages were freshly read; the two already verified corrected TI/Diodes records reuse their explicitly dated prior snapshots. Each record distinguishes its evidence origin and observation time. Complete public HTML is not retained; its hash is recorded, while the extracted Product schema is retained. No signed-in account, order, reservation or vendor message was used.
+
+Verify the retained inputs from this directory with `sha256sum -c SHA256SUMS`. To read fresh catalogue identities into a **new output directory** from a complete repository root:
+
+```sh
+python3 handoff/hdmi-55x40/ms-populated-supplier-identity/check-public-catalogue.py \
+  --bom handoff/hdmi-55x40/ms7210-minimal-clearance/exact-sourcing/assembly-overlay-replay/bom.csv \
+  --prior-evidence handoff/hdmi-55x40/ms7210-minimal-clearance/exact-sourcing \
+  --output /absolute/new-public-catalogue-review
+```
+
+The reader uses three bounded public requests at a time, preserves errors and never rewrites a BOM. Future snapshots may differ. Catalogue identity is not proof of authenticity, package/pin compatibility, current inventory, delivery, consignment, placement orientation or factory acceptance. Public offer/stock fields are incidental captured data and are not availability guarantees. All factory acceptance and manufacturing approval flags remain false.
