@@ -1,0 +1,29 @@
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version v0.0.35
+ | (C) 2010-2018 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: v0.6.2
+		hdf5   -- Version: 1.10.8
+		          compiled against: HDF5 library version: 1.10.8
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_74
+		vtk -- Version: 9.1.0
+		       compiled against: 9.1.0
+
+openEMS - disabling simulation => preprocessing only
+openEMS - dumping operator to 'operator_dump.vtk'
+openEMS - disabling all field dumps
+openEMS - enabled multithreading
+openEMS - fixed number of threads: 3
+Create FDTD operator (compressed SSE + multi-threading)
+Operator: Dumping FDTD operator information to vtk file: operator_dump ...Operator::CalcGaussianPulsExcitation: Requested excitation pusle would be 45337 timesteps or 5.72959e-10 s long. Cutting to max number of timesteps!
+FDTD simulation size: 296x274x78 --> 6.32611e+06 FDTD cells 
+FDTD timestep is: 1.26378e-14 s; Nyquist rate: 3956 timesteps @1.0001e+10 Hz
+openEMS::SetupFDTD: Warning, the timestep seems to be very small --> long simulation. Check your mesh!?
+Excitation signal length is: 1 timesteps (1.26378e-14s)
+Max. number of timesteps: 1 ( --> 1 * Excitation signal length)
+openEMS::SetupFDTD: Warning, max. number of timesteps is smaller than three times the excitation. 
+	You may want to choose a higher number of max. timesteps... 
+AABB_CULL_UPDATE_RECEIPT supported=35004 fallback=0

@@ -1,0 +1,20 @@
+{
+  "pid": 63426,
+  "ppid": 63402,
+  "command": [
+    "/workspace/hdmi-ms-em-runtime/root/usr/bin/openEMS",
+    "/proc/self/fd/3",
+    "--no-simulation",
+    "--debug-operator",
+    "--disable-dumps",
+    "--engine=multithreaded",
+    "--numThreads=3"
+  ],
+  "parentCommand": "/workspace/hdmi-exact/venv/bin/python /workspace/hdmi-ms-dut-fixture/preprocess-common-operator.py /workspace/hdmi-ms-common4f-grounded-ep-tile4 ",
+  "reason": "Coordinator authorized explicit cancellation to validate source-backed broad-phase repair; not timeout or electrical failure.",
+  "attribution": "Exact solver/parent command, parent model directory, pinned on-disk binary SHA; kernel denies /proc PID cwd/exe inspection, so those are not asserted.",
+  "nativeFieldMarchingRan": false,
+  "operatorDumpAvailableBeforeCancel": false,
+  "processStatusBeforeCancel": "Name:\topenEMS\nUmask:\t0077\nState:\tS (sleeping)\nTgid:\t63426\nNgid:\t0\nPid:\t63426\nPPid:\t63402\nTracerPid:\t0\nUid:\t1000\t1000\t1000\t1000\nGid:\t1000\t1000\t1000\t1000\nFDSize:\t64\nGroups:\t \nNStgid:\t63426\nNSpid:\t63426\nNSpgid:\t63398\nNSsid:\t63398\nKthread:\t0\nVmPeak:\t 2703628 kB\nVmSize:\t 2507020 kB\nVmLck:\t       0 kB\nVmPin:\t       0 kB\nVmHWM:\t 2105564 kB\nVmRSS:\t 2103620 kB\nRssAnon:\t 2082728 kB\nRssFile:\t   20892 kB\nRssShmem:\t       0 kB\nVmData:\t 2231388 kB\nVmStk:\t     132 kB\nVmExe:\t       4 kB\nVmLib:\t   48788 kB\nVmPTE:\t    4524 kB\nVmSwap:\t       0 kB\nHugetlbPages:\t       0 kB\nCoreDumping:\t0\nTHP_enabled:\t1\nuntag_mask:\t0xffffffffffffffff\nThreads:\t4\nSigQ:\t0/71955\nSigPnd:\t0000000000000000\nShdPnd:\t0000000000000000\nSigBlk:\t0000000000000000\nSigIgn:\t0000000000000000\nSigCgt:\t0000000100000000\nCapInh:\t0000000000000000\nCapPrm:\t0000000000000000\nCapEff:\t0000000000000000\nCapBnd:\t0000000000000000\nCapAmb:\t0000000000000000\nNoNewPrivs:\t1\nSeccomp:\t2\nSeccomp_filters:\t2\nSpeculation_Store_Bypass:\tvulnerable\nSpeculationIndirectBranch:\talways enabled\nCpus_allowed:\t1f\nCpus_allowed_list:\t0-4\nMems_allowed:\t00000000,00000001\nMems_allowed_list:\t0\nvoluntary_ctxt_switches:\t66\nnonvoluntary_ctxt_switches:\t491\n",
+  "signal": "SIGTERM"
+}
