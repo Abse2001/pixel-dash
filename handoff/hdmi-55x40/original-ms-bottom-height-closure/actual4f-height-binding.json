@@ -1,0 +1,1682 @@
+{
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "factsSha256": "80f9d28b3d625f5154d753da8b3a62036079f69db889fc447b139fd1aaebdd15",
+  "bottomRecordCount": 152,
+  "physicalBottomRecordsBound": 148,
+  "previouslyHeightMissingPhysicalRecordsClosed": 69,
+  "newExactMpnHeightFacts": 12,
+  "nonPhysicalMetadataAnchors": [
+    {
+      "ref": "TP_WARM_RESET",
+      "metadataAnchorHashesMatchR6": true,
+      "sourceAndPcbRecordsRetained": true,
+      "manufacturedSmtLandCount": 0,
+      "stencilOpeningCount": 0,
+      "addedPopulatedHeightMm": 0,
+      "notAQualifiedProbeContact": true
+    },
+    {
+      "ref": "TP_RAW_PI_LED_NPWR",
+      "metadataAnchorHashesMatchR6": true,
+      "sourceAndPcbRecordsRetained": true,
+      "manufacturedSmtLandCount": 0,
+      "stencilOpeningCount": 0,
+      "addedPopulatedHeightMm": 0,
+      "notAQualifiedProbeContact": true
+    },
+    {
+      "ref": "TP_RAW_CAMERA_GPIO",
+      "metadataAnchorHashesMatchR6": true,
+      "sourceAndPcbRecordsRetained": true,
+      "manufacturedSmtLandCount": 0,
+      "stencilOpeningCount": 0,
+      "addedPopulatedHeightMm": 0,
+      "notAQualifiedProbeContact": true
+    },
+    {
+      "ref": "TP_RAW_SCL0",
+      "metadataAnchorHashesMatchR6": true,
+      "sourceAndPcbRecordsRetained": true,
+      "manufacturedSmtLandCount": 0,
+      "stencilOpeningCount": 0,
+      "addedPopulatedHeightMm": 0,
+      "notAQualifiedProbeContact": true
+    }
+  ],
+  "packageHeightFactsCompleteForThese148Records": true,
+  "physicalRows": [
+    {
+      "ref": "J1",
+      "mpn": "DF40C-100DP-0.4V(51)",
+      "packageHeightMaxMm": 1.29,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": -2.5000000000000004,
+        "y": 16.96
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "J2",
+      "mpn": "DF40C-100DP-0.4V(51)",
+      "packageHeightMaxMm": 1.29,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": -2.5000000000000004,
+        "y": -16.96
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_PMIC_IN2",
+      "mpn": "CL10A106KP8NNNC",
+      "packageHeightMaxMm": 0.9,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 16.900000000000006,
+        "y": -0.1999999999999993
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_PMIC_SYS2",
+      "mpn": "CL10A106KP8NNNC",
+      "packageHeightMaxMm": 0.9,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 21.250000000000004,
+        "y": 5.600000000000001
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_PMIC_LDO2",
+      "mpn": "CL05A225MQ5NSNC",
+      "packageHeightMaxMm": 0.57,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": 24.299900000000004,
+        "y": 4.157499999999999
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_SRAM_CORE",
+      "mpn": "CL05A105KA5NQNC",
+      "packageHeightMaxMm": 0.6,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": 4.600000000000001,
+        "y": 2.1499999999999986
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_CAP_RTC",
+      "mpn": "CL05A105KA5NQNC",
+      "packageHeightMaxMm": 0.6,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": 2.8198000000000008,
+        "y": 2.7449000000000012
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_VBB_MPU",
+      "mpn": "CL05A105KA5NQNC",
+      "packageHeightMaxMm": 0.6,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": 5.994900000000001,
+        "y": 3.6448
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_SRAM_MPU",
+      "mpn": "CL05A105KA5NQNC",
+      "packageHeightMaxMm": 0.6,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": 6.894800000000004,
+        "y": 2.7449000000000012
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_ZQ",
+      "mpn": "RC0201FR-07240RL",
+      "packageHeightMaxMm": 0.26,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -21.700000000000003,
+        "y": -5.25
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_VTP",
+      "mpn": "0402WGF499JTCE",
+      "packageHeightMaxMm": 0.4,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": -3.299899999999994,
+        "y": -7.050000000000001
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_VDDS_RTC",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": -2.75,
+        "y": 9
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_VREF_CPU",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": -4.399999999999999,
+        "y": -5.75
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_VREF_DQ",
+      "mpn": "TMK063ABJ104KP-F",
+      "packageHeightMaxMm": 0.35,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -19,
+        "y": 1.3499000000000017
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_VREF_CA",
+      "mpn": "TMK063ABJ104KP-F",
+      "packageHeightMaxMm": 0.35,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -22.600099999999998,
+        "y": -4.65
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_N15",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 9.400000000000006,
+        "y": -4.6501
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_P7",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 3.4000000000000057,
+        "y": -5.050000000000001
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_P10",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 5.8001000000000005,
+        "y": -5.050000000000001
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_P11",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 6.599900000000005,
+        "y": -5.050000000000001
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_L14",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 8.999900000000004,
+        "y": -3.4498999999999995
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_F7",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 3.8001000000000005,
+        "y": 0.9500999999999991
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_F9",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 5,
+        "y": 0.5500000000000007
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_F11",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 6.599900000000005,
+        "y": 0.5500000000000007
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_F12",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 7.400000000000006,
+        "y": 0.5500000000000007
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_N6",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 2.599900000000005,
+        "y": -4.25
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_N8",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 4.200100000000006,
+        "y": -4.25
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_N9",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 5,
+        "y": -4.25
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_N12",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 7.400000000000006,
+        "y": -4.25
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_G6",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 2.599900000000005,
+        "y": -0.25009999999999977
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_K6",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 2.599900000000005,
+        "y": -1.8499999999999996
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_H13",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 7.800000000000004,
+        "y": -0.6500999999999983
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_K13",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 8.200100000000006,
+        "y": -2.6500000000000004
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_G7",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 3.4000000000000057,
+        "y": -0.25009999999999977
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_L7",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 3.4000000000000057,
+        "y": -2.6500000000000004
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_G10",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 5.8001000000000005,
+        "y": -0.25009999999999977
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_J12",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 6.999900000000004,
+        "y": -1.4498999999999995
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_B9",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 5,
+        "y": 4.550000000000001
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_R10",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 5.994900000000001,
+        "y": -6.7552
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_R11",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 6.794800000000002,
+        "y": -6.7552
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_H15",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 9.994900000000001,
+        "y": -0.9552000000000014
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_N16",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 10.794800000000002,
+        "y": -4.155200000000001
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_RAM_K8",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": -20.599999999999994,
+        "y": -4.25
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_RAM_H2",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": -19.799999999999997,
+        "y": 0.5500000000000007
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_RAM_R1",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": -24.599999999999994,
+        "y": 1.3499000000000017
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_RAM_R9",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": -25.399900000000002,
+        "y": -5.049899999999999
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_RAM_G7",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": -18.600099999999998,
+        "y": -3.8499999999999996
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_RAM_N1",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": -23,
+        "y": 1.3499000000000017
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_RAM_D2",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": -16.599999999999994,
+        "y": 0.5500000000000007
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_RAM_N9",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": -23.799999999999997,
+        "y": -5.049899999999999
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_RAM_D9",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": -16.599999999999994,
+        "y": -4.65
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_RAM_A8",
+      "mpn": "TMK063ABJ104KP-F",
+      "packageHeightMaxMm": 0.35,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -13.799999999999997,
+        "y": -4.65
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_RAM_F1",
+      "mpn": "TMK063ABJ104KP-F",
+      "packageHeightMaxMm": 0.35,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -17.39999999999999,
+        "y": 1.3499000000000017
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_RAM_H9",
+      "mpn": "TMK063ABJ104KP-F",
+      "packageHeightMaxMm": 0.35,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -19,
+        "y": -5.049899999999999
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_CPU_U1",
+      "mpn": "TMK063ABJ104KP-F",
+      "packageHeightMaxMm": 0.35,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": 4.431600000000003,
+        "y": -0.7937000000000012
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_CPU_U2",
+      "mpn": "TMK063ABJ104KP-F",
+      "packageHeightMaxMm": 0.35,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": 4.431600000000003,
+        "y": -1.5935000000000006
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_CPU_U3",
+      "mpn": "TMK063ABJ104KP-F",
+      "packageHeightMaxMm": 0.35,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": 5.181400000000004,
+        "y": -2.0435999999999996
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_CPU_X4",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": -3.1999999999999957,
+        "y": -9.3
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_BULK_DDR_CPU1",
+      "mpn": "CL10A106KP8NNNC",
+      "packageHeightMaxMm": 0.9,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": -2.6999999999999957,
+        "y": 10.8
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_BULK_DDR_CPU2",
+      "mpn": "CL10A106KP8NNNC",
+      "packageHeightMaxMm": 0.9,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": -0.2999999999999971,
+        "y": -11.5
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_BULK_DDR_RAM1",
+      "mpn": "CL10A106KP8NNNC",
+      "packageHeightMaxMm": 0.9,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": -22.5,
+        "y": 7.199999999999999
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_BULK_DDR_RAM2",
+      "mpn": "CL10A106KP8NNNC",
+      "packageHeightMaxMm": 0.9,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": -19.700000000000003,
+        "y": -8
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_BULK_CORE2",
+      "mpn": "CL10A106KP8NNNC",
+      "packageHeightMaxMm": 0.9,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 15.900000000000006,
+        "y": 6.800000000000001
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_BULK_MPU",
+      "mpn": "CL10A106KP8NNNC",
+      "packageHeightMaxMm": 0.9,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 17.900000000000006,
+        "y": 3.8999999999999986
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_VREF_TOP",
+      "mpn": "0402WGF1001TCE",
+      "packageHeightMaxMm": 0.4,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": -7.799999999999997,
+        "y": -11.5
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_VREF_BOT",
+      "mpn": "0402WGF1001TCE",
+      "packageHeightMaxMm": 0.4,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": -7.799999999999997,
+        "y": -12.3
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_VREF_DIV",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": -7.799999999999997,
+        "y": -10.7
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_CPU_U4",
+      "mpn": "TMK063ABJ104KP-F",
+      "packageHeightMaxMm": 0.35,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": 5.981500000000004,
+        "y": -2.843400000000001
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_CPU_U5",
+      "mpn": "TMK063ABJ104KP-F",
+      "packageHeightMaxMm": 0.35,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": 6.006500000000003,
+        "y": -3.6685
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_CPU_U6",
+      "mpn": "TMK063ABJ104KP-F",
+      "packageHeightMaxMm": 0.35,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": 6.8063,
+        "y": -2.4185999999999996
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_CPU_U7",
+      "mpn": "TMK063ABJ104KP-F",
+      "packageHeightMaxMm": 0.35,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -1.6685999999999979,
+        "y": -8.5936
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_CPU_U8",
+      "mpn": "TMK063ABJ104KP-F",
+      "packageHeightMaxMm": 0.35,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": 6.406300000000002,
+        "y": -8.8436
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_CPU_T10",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 2.6000000000000014,
+        "y": -6.550000000000001
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_CPU_T11",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 2.700000000000003,
+        "y": -7.449999999999999
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_CPU_T12",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 4.300000000000004,
+        "y": -7.449999999999999
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_CPU_T13",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 1.9000000000000057,
+        "y": -8.25
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_CPU_T14",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 3.5,
+        "y": -8.25
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_CPU_T15",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 1.9000000000000057,
+        "y": -9.05
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_CPU_T16",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 5.100000000000001,
+        "y": -8.25
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_CPU_T17",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 3.5,
+        "y": -9.05
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_CPU_T18",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 0.20000000000000284,
+        "y": -9.75
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_CPU_T19",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 1.8000000000000043,
+        "y": -9.85
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HS_CPU_T20",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 3.4000000000000057,
+        "y": -9.85
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_BULK_1V8_2",
+      "mpn": "CL10A106KP8NNNC",
+      "packageHeightMaxMm": 0.9,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 12.500100000000003,
+        "y": 9.399999999999999
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_X_MPU_1",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 13.950100000000006,
+        "y": -2.6500000000000004
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_X_MPU_2",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 14.700100000000006,
+        "y": -0.5500000000000007
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_X_1V8_1",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 13.700000000000003,
+        "y": -4.2501
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_X_1V8_2",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 12.800000000000004,
+        "y": -5.600099999999999
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_X_1V8_3",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 7.799900000000001,
+        "y": -6.4
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_X_3V3_1",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 8.150000000000006,
+        "y": -8.1499
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_X_3V3_2",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 4.400000000000006,
+        "y": -6.649900000000001
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_X_3V3_3",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 14.950000000000003,
+        "y": 2.9999000000000002
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_RETURN_DDR_1",
+      "mpn": "TMK063ABJ104KP-F",
+      "packageHeightMaxMm": 0.35,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -4.250099999999996,
+        "y": 4.350000000000001
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_RETURN_DDR_2",
+      "mpn": "TMK063ABJ104KP-F",
+      "packageHeightMaxMm": 0.35,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -13.8001,
+        "y": 0.9499999999999993
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_RETURN_DDR_3",
+      "mpn": "TMK063ABJ104KP-F",
+      "packageHeightMaxMm": 0.35,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -3.500099999999996,
+        "y": -7.75
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_SYSBOOT0",
+      "mpn": "RC0201FR-071K8L",
+      "packageHeightMaxMm": 0.26,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -4.3001000000000005,
+        "y": -9.05
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_SYSBOOT1",
+      "mpn": "RC0201FR-071K8L",
+      "packageHeightMaxMm": 0.26,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -3.1999999999999957,
+        "y": -10.05
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_SYSBOOT2",
+      "mpn": "RC0201FR-071K8L",
+      "packageHeightMaxMm": 0.26,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": 2.700000000000003,
+        "y": -14.1
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_SYSBOOT3",
+      "mpn": "RC0201FR-071K8L",
+      "packageHeightMaxMm": 0.26,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -6.25,
+        "y": -12.4
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_SYSBOOT4",
+      "mpn": "RC0201FR-071K8L",
+      "packageHeightMaxMm": 0.26,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -4.900099999999995,
+        "y": -9.049900000000001
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_SYSBOOT5",
+      "mpn": "RC0201FR-071K8L",
+      "packageHeightMaxMm": 0.26,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -2.299999999999997,
+        "y": -11.2499
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_SYSBOOT6",
+      "mpn": "RC0201FR-071K8L",
+      "packageHeightMaxMm": 0.26,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -4.75,
+        "y": -12.4
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_SYSBOOT7",
+      "mpn": "RC0201FR-071K8L",
+      "packageHeightMaxMm": 0.26,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -5.5,
+        "y": -11.4
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_SYSBOOT8",
+      "mpn": "RC0201FR-071K8L",
+      "packageHeightMaxMm": 0.26,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -3.200099999999999,
+        "y": -10.85
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_SYSBOOT9",
+      "mpn": "RC0201FR-071K8L",
+      "packageHeightMaxMm": 0.26,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -4,
+        "y": -10.25
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_SYSBOOT10",
+      "mpn": "RC0201FR-071K8L",
+      "packageHeightMaxMm": 0.26,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -14.450000000000003,
+        "y": -17.15
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_SYSBOOT11",
+      "mpn": "RC0201FR-071K8L",
+      "packageHeightMaxMm": 0.26,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -4,
+        "y": -12.4
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_SYSBOOT12",
+      "mpn": "RC0201FR-071K8L",
+      "packageHeightMaxMm": 0.26,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -19.299999999999997,
+        "y": -19.3
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_SYSBOOT13",
+      "mpn": "RC0201FR-071K8L",
+      "packageHeightMaxMm": 0.26,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -4.049999999999997,
+        "y": -11.15
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_SYSBOOT14",
+      "mpn": "RC0201FR-071K8L",
+      "packageHeightMaxMm": 0.26,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -5.25,
+        "y": -10.65
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_SYSBOOT15",
+      "mpn": "RC0201FR-071K8L",
+      "packageHeightMaxMm": 0.26,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -6.5,
+        "y": -14.15
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_BANK2_BULK",
+      "mpn": "CL10A106KP8NNNC",
+      "packageHeightMaxMm": 0.9,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": 5.25,
+        "y": -13.95
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HDMI_1V2_OUT",
+      "mpn": "CL05A225MQ5NSNC",
+      "packageHeightMaxMm": 0.57,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -19,
+        "y": -11.4
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HDMI_P1",
+      "mpn": "TMK063ABJ104KP-F",
+      "packageHeightMaxMm": 0.35,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -12.689999999999998,
+        "y": -8.97
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HDMI_P8",
+      "mpn": "TMK063ABJ104KP-F",
+      "packageHeightMaxMm": 0.35,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -16.64999999999999,
+        "y": -10.3
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HDMI_P13",
+      "mpn": "TMK063ABJ104KP-F",
+      "packageHeightMaxMm": 0.35,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -12.674999999999997,
+        "y": -10.600100000000001
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HDMI_P18",
+      "mpn": "TMK063ABJ104KP-F",
+      "packageHeightMaxMm": 0.35,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -13.5,
+        "y": -9.225
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HDMI_P19",
+      "mpn": "TMK063ABJ104KP-F",
+      "packageHeightMaxMm": 0.35,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -13.5,
+        "y": -10.8
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HDMI_P23",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": -13.9499,
+        "y": -9.925
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HDMI_P28",
+      "mpn": "CL05B104KO5NNNC",
+      "packageHeightMaxMm": 0.55,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": -18.3001,
+        "y": -10.125
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HDMI_P34",
+      "mpn": "TMK063ABJ104KP-F",
+      "packageHeightMaxMm": 0.35,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -19.799999999999997,
+        "y": -17.8
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HDMI_P35",
+      "mpn": "TMK063ABJ104KP-F",
+      "packageHeightMaxMm": 0.35,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -21.625,
+        "y": -11.149899999999999
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_HDMI_REXT",
+      "mpn": "0402WGF5601TCE",
+      "packageHeightMaxMm": 0.4,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": -13.950000000000003,
+        "y": -15.85
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "D_HDMI_SCL",
+      "mpn": "PESD5V0S1UL,315",
+      "packageHeightMaxMm": 0.5,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -12.349999999999994,
+        "y": -19.1
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "D_HDMI_SDA",
+      "mpn": "PESD5V0S1UL,315",
+      "packageHeightMaxMm": 0.5,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -11.699999999999996,
+        "y": -14.8
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "D_HDMI_HPD",
+      "mpn": "PESD5V0S1UL,315",
+      "packageHeightMaxMm": 0.5,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -4.75,
+        "y": -14.55
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_HDMI_SCL_PU",
+      "mpn": "0402WGF1801TCE",
+      "packageHeightMaxMm": 0.4,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": -13.5,
+        "y": -18.65
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_HDMI_SDA_PU",
+      "mpn": "0402WGF1801TCE",
+      "packageHeightMaxMm": 0.4,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": -10.799999999999997,
+        "y": -12.15
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_HDMI_HPD_PD",
+      "mpn": "0402WGF1003TCE",
+      "packageHeightMaxMm": 0.4,
+      "source": "existing exact-MPN R6 height profile",
+      "centerMm": {
+        "x": -5.5,
+        "y": -14.3
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_LCD_TERM8",
+      "mpn": "RC0201FR-07240RL",
+      "packageHeightMaxMm": 0.26,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -14.375,
+        "y": -18.815
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HDMI_AVDD12_28",
+      "mpn": "TMK063ABJ104KP-F",
+      "packageHeightMaxMm": 0.35,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -20.205,
+        "y": -15.65
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_HDMI_AVDD12_23",
+      "mpn": "TMK063ABJ104KP-F",
+      "packageHeightMaxMm": 0.35,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -19.819999999999993,
+        "y": -13.375
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "FB_HDMI_AVDD12",
+      "mpn": "MPZ1005S900HT000",
+      "packageHeightMaxMm": 0.55,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -20.450000000000003,
+        "y": -13.125
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_LCD_RC9",
+      "mpn": "RC0201FR-0733RL",
+      "packageHeightMaxMm": 0.26,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -2.2249999999999943,
+        "y": -13.7
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_LCD_RC9",
+      "mpn": "0402CG150F500NT",
+      "packageHeightMaxMm": 0.55,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": 0.24500000000000452,
+        "y": -14.415
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_LCD_RC15",
+      "mpn": "RC0201FR-0733RL",
+      "packageHeightMaxMm": 0.26,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -7.184999999999995,
+        "y": -12.975
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_LCD_RC15",
+      "mpn": "CC0402JRNPO9BN270",
+      "packageHeightMaxMm": 0.55,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -9.384999999999998,
+        "y": -14.205
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_LCD_RC11",
+      "mpn": "RC0201FR-0733RL",
+      "packageHeightMaxMm": 0.26,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -21.674999999999997,
+        "y": -18.405
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_LCD_RC11",
+      "mpn": "0402CG150F500NT",
+      "packageHeightMaxMm": 0.55,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -21.674999999999997,
+        "y": -19.165
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_LCD_HSYNC_RC",
+      "mpn": "RC0201FR-0733RL",
+      "packageHeightMaxMm": 0.26,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -12.574999999999996,
+        "y": -11.425
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_LCD_HSYNC_RC",
+      "mpn": "0402CG150F500NT",
+      "packageHeightMaxMm": 0.55,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -12.574999999999996,
+        "y": -12.184999999999999
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_LCD_DE_DAMP",
+      "mpn": "GRM0335C1H200JA01D",
+      "packageHeightMaxMm": 0.33,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": 4.616,
+        "y": -5.9239999999999995
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_SYSBOOT0_DAMP",
+      "mpn": "CC0402JRNPO9BN270",
+      "packageHeightMaxMm": 0.55,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -5.391999999999996,
+        "y": -7.396000000000001
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_SYSBOOT4_DAMP",
+      "mpn": "0402CG220J500NT",
+      "packageHeightMaxMm": 0.55,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -9.391999999999996,
+        "y": -11.315999999999999
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_LCD_DE_DAMP",
+      "mpn": "RC0201FR-0733RL",
+      "packageHeightMaxMm": 0.26,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": 6.420000000000002,
+        "y": -7.960000000000001
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_SYSBOOT3_DAMP",
+      "mpn": "RC0201FR-0733RL",
+      "packageHeightMaxMm": 0.26,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -7.692,
+        "y": -14.509
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_SYSBOOT3_DAMP",
+      "mpn": "GRM0335C1H200JA01D",
+      "packageHeightMaxMm": 0.33,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -8.372,
+        "y": -14.509
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "R_SYSBOOT7_DAMP",
+      "mpn": "RC0201FR-0733RL",
+      "packageHeightMaxMm": 0.26,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -2.0629999999999953,
+        "y": -9.474
+      },
+      "solderSeatingWarpExcluded": true
+    },
+    {
+      "ref": "C_SYSBOOT7_DAMP",
+      "mpn": "GRM0335C1H200JA01D",
+      "packageHeightMaxMm": 0.33,
+      "source": "new exact-MPN primary height fact",
+      "centerMm": {
+        "x": -2.503,
+        "y": -8.374
+      },
+      "solderSeatingWarpExcluded": true
+    }
+  ],
+  "knownBottomNonConnectorPackageMaximumMm": 0.9,
+  "nominalPlanarCarrier1_5mmRemainingBeforeOtherTolerancesMm": 0.6,
+  "universalCarrierFitQualified": false,
+  "actualMountedSolderHeightMeasured": false,
+  "nativeChanged": false
+}

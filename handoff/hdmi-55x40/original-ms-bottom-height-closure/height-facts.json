@@ -1,0 +1,155 @@
+{
+  "scope": "Source-only exact retained-part package-height facts, no productioncatalogue/native/source17/kit42 changes or assembly process approval.",
+  "byMpn": {
+    "TMK063ABJ104KP-F": {
+      "packageHeightMaxMm": 0.35,
+      "source": "taiyo",
+      "heightIncludes": "Published overall component thickness/height and termination system; extra solder seating/lift and boardwarp remain separate."
+    },
+    "RC0201FR-071K8L": {
+      "packageHeightMaxMm": 0.26,
+      "source": "yageoR",
+      "heightIncludes": "Published overall component thickness/height and termination system; extra solder seating/lift and boardwarp remain separate."
+    },
+    "RC0201FR-0733RL": {
+      "packageHeightMaxMm": 0.26,
+      "source": "yageoR",
+      "heightIncludes": "Published overall component thickness/height and termination system; extra solder seating/lift and boardwarp remain separate."
+    },
+    "RC0201FR-07240RL": {
+      "packageHeightMaxMm": 0.26,
+      "source": "yageoR",
+      "heightIncludes": "Published overall component thickness/height and termination system; extra solder seating/lift and boardwarp remain separate."
+    },
+    "CL05A105KA5NQNC": {
+      "packageHeightMaxMm": 0.6,
+      "source": "samsung1",
+      "heightIncludes": "Published overall component thickness/height and termination system; extra solder seating/lift and boardwarp remain separate."
+    },
+    "CL05A225MQ5NSNC": {
+      "packageHeightMaxMm": 0.57,
+      "source": "samsung2",
+      "heightIncludes": "Published overall component thickness/height and termination system; extra solder seating/lift and boardwarp remain separate."
+    },
+    "PESD5V0S1UL,315": {
+      "packageHeightMaxMm": 0.5,
+      "source": "nexperia",
+      "heightIncludes": "Published overall component thickness/height and termination system; extra solder seating/lift and boardwarp remain separate."
+    },
+    "0402CG150F500NT": {
+      "packageHeightMaxMm": 0.55,
+      "source": "fenghua",
+      "heightIncludes": "Published overall component thickness/height and termination system; extra solder seating/lift and boardwarp remain separate."
+    },
+    "0402CG220J500NT": {
+      "packageHeightMaxMm": 0.55,
+      "source": "fenghua",
+      "heightIncludes": "Published overall component thickness/height and termination system; extra solder seating/lift and boardwarp remain separate."
+    },
+    "GRM0335C1H200JA01D": {
+      "packageHeightMaxMm": 0.33,
+      "source": "murata",
+      "heightIncludes": "Published overall component thickness/height and termination system; extra solder seating/lift and boardwarp remain separate."
+    },
+    "CC0402JRNPO9BN270": {
+      "packageHeightMaxMm": 0.55,
+      "source": "yageoC",
+      "heightIncludes": "Published overall component thickness/height and termination system; extra solder seating/lift and boardwarp remain separate."
+    },
+    "MPZ1005S900HT000": {
+      "packageHeightMaxMm": 0.55,
+      "source": "tdk",
+      "heightIncludes": "Published overall component thickness/height and termination system; extra solder seating/lift and boardwarp remain separate."
+    }
+  },
+  "sources": {
+    "samsung1": {
+      "url": "https://product.samsungsem.com/part/download.do",
+      "method": "POST masterKey=CL05A105KA5NQN&type=specsheet",
+      "file": "/workspace/hdmi-ms-mating-review/CL05A105KA5NQN.pdf",
+      "sha256": "eaaa2ae5df290bfca19194d397ac340184813405c6082ddba41faefa30ab812c",
+      "page": 1,
+      "fact": "Exact CL05A105KA5NQNC thickness0.50\u00b10.10mm"
+    },
+    "samsung2": {
+      "url": "https://product.samsungsem.com/part/download.do",
+      "method": "POST masterKey=CL05A225MQ5NSN&type=specsheet",
+      "file": "/workspace/hdmi-ms-mating-review/CL05A225MQ5NSN.pdf",
+      "sha256": "e1a5b596479998684c8e4e50fbc1953915195e09af7291e96ecd06e4fabbe642",
+      "page": 1,
+      "fact": "Exact CL05A225MQ5NSNC thickness0.50\u00b10.07mm"
+    },
+    "yageoR": {
+      "url": "https://yageogroup.com/content/datasheet/asset/file/PYu-RC_Group_51_RoHS_L",
+      "file": "/workspace/hdmi-ms-mating-review/rc-current.download",
+      "sha256": "7b6f0ae72708ca4b38126f84b5407a3e970a94cb60bc1a0afdaeb25a23d839bb",
+      "document": "RC_L V14,2025Nov14",
+      "pages": [
+        2,
+        4
+      ],
+      "fact": "RC0201 H0.23\u00b10.03mm; exact F/R/-/07/value/L order structure includes all three retained resistances"
+    },
+    "yageoC": {
+      "url": "https://yageogroup.com/content/datasheet/asset/file/UPY-GP_NP0_16V-to-250V",
+      "file": "/workspace/hdmi-ms-mating-review/yageo-cc.download",
+      "sha256": "fab457c0c995f44e07c258ed96f7fef55aff3112de8edf3905d2e2a8abbb63c8",
+      "document": "NP0general V22,2025Nov25",
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "fact": "CC0402JRNPO9BN270:0402/\u00b15%/Rreel/NPO/9=50V/270=27pF; Table2 exact27p50V thickness0.50\u00b10.05"
+    },
+    "tdk": {
+      "url": "https://product.tdk.com/system/files/dam/doc/product/emc/emc/beads/catalog/beads_commercial_power_mpz1005-h_en.pdf",
+      "file": "/workspace/hdmi-ms-mating-review/tdk.download",
+      "sha256": "dd20248b1ea95dae48a8dca45985e790a66972f757b44d123615920f9d2055a3",
+      "pages": [
+        1,
+        3
+      ],
+      "fact": "MPZ1005S900HT000 exact electricaltable row; MPZ1005-H drawing H0.50\u00b10.05mm"
+    },
+    "murata": {
+      "url": "https://robu-prod-media.s3.ap-south-1.amazonaws.com/uploads/2024/06/C76923-1.pdf",
+      "sourceClass": "Manufacturer-authored exact reference sheet on public distributor mirror",
+      "file": "/workspace/hdmi-ms-mating-review/murata-exact.pdf",
+      "sha256": "1788949b4c216e8a700e25acda228e1680dd7cb674dccf154f8b8e1926525e53",
+      "document": "GRM0335C1H200JA01-01A,2017Nov20",
+      "page": 1,
+      "fact": "Exact GRM0335C1H200JA01_; D is listed paper-reel packaging; T0.30\u00b10.03mm. Reference/approval-sheet qualification remains explicit."
+    },
+    "taiyo": {
+      "url": "https://ds.yuden.co.jp/TYCOMPAS/ut/sm/detail?pn=MSAST063AB5104KFNA01&u=M",
+      "sourceClass": "Current manufacturer page explicitly names previous part TMK063ABJ104KP-F",
+      "file": "/workspace/hdmi-ms-mating-review/taiyo-page.download",
+      "sha256": "732bede608064d5f6d83c562bbf4439bf6157a8cc0245d12bac748dfb424a6a5",
+      "fact": "PreviousPartNumberTMK063ABJ104KP-F; DimensionT0.30\u00b10.05mm; no source-order substitution"
+    },
+    "fenghua": {
+      "sourceClass": "Previously independently retrieved manufacturer GeneralA0006 primary",
+      "file": "/workspace/hdmi-ms-six-identity/fenghua-general.pdf",
+      "sha256": "fcbcad908c6c321869c5ef7948315c2fe84700c50cf2e2e415e12de023482b2a",
+      "pages": [
+        3,
+        4,
+        6
+      ],
+      "fact": "Ordering0402/CG/C0G/150=15pF or220=22pF/F orJ/500=50V/N/T; C0G50V table maps both to CA; CA T0.50\u00b10.05mm",
+      "url": "http://www.china-fenghua.com/uploads/20260922/110408_%E9%80%9A%E7%94%A8%E5%9E%8B%E7%B3%BB%E5%88%97%E5%A4%9A%E5%B1%82%E7%89%87%E5%BC%8F%E9%99%B6%E7%93%B7%E7%94%B5%E5%AE%B9%E5%99%A8-A0006.pdf"
+    },
+    "nexperia": {
+      "url": "https://assets.nexperia.com/documents/data-sheet/PESD5V0S1UL.pdf",
+      "sourceClass": "Manufacturer PDF retrieved as cached public web text; shell file downloadHTTP403",
+      "document": "PESD5V0S1UL v5,2025Dec1",
+      "page": 8,
+      "pdfBytesSha256": null,
+      "fact": "SOD882 outline Amax0.50mm including plating thickness, not headline0.48nominal. Exact315 order-package relation manufacturer chemical-content page.",
+      "orderUrl": "https://www.nexperia.com/chemical-content/PESD5V0S1UL.html",
+      "limitation": "No local full-PDF binary hash obtained. Peer must inspect the cached/primary page; do not assert a fabricated PDF digest."
+    }
+  },
+  "overallMountedHeightGuaranteed": false
+}

@@ -21,3 +21,5 @@ Actionable closure is to bind the intended carrier's actual mating receptacle, o
 No guaranteed physical collision was demonstrated by this review. Full mating is still unqualified, with the above specific finite inputs outstanding. The existing265known/0XY-findings body result is an XY/axis gate, not complete height qualification. Current source/footprint/copper and original MS architecture remain unchanged.
 
 Primary provenance and exact URLs are in `primary-interface-facts.json`. The retained TI PDF SHA3affd28b… identifies SCPS242D/D0008A; the Hirose drawing SHA25ef53c6… is already preserved by the connector body review. Current Hirose primary pages were observed2026-12-16. No hardware was measured or vendor contacted.
+
+The subsequent [exact-part height closure](../original-ms-bottom-height-closure/README.md) resolves the12MPNs and classifies all4TPrecords as landless virtual anchors. The earlier73-missing-height count above is the preserved initial inventory, not the latest completion status. No mechanical fit approval follows.
