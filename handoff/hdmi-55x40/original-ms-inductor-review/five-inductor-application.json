@@ -1,0 +1,846 @@
+{
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "inductors": [
+    {
+      "type": "source_component",
+      "source_component_id": "source_component_10",
+      "name": "L_PMIC1",
+      "ftype": "simple_inductor",
+      "inductance": "2.2uH",
+      "display_inductance": "2.2\u00b5H",
+      "supplier_part_numbers": {
+        "jlcpcb": [
+          "C86092"
+        ]
+      },
+      "manufacturer_part_number": "LQM2HPN2R2MG0L",
+      "are_pins_interchangeable": true,
+      "source_group_id": "source_group_0",
+      "pinBindings": [
+        {
+          "pin": 1,
+          "nets": [
+            "PMIC_SW1"
+          ]
+        },
+        {
+          "pin": 2,
+          "nets": [
+            "VDDS_DDR"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "source_component",
+      "source_component_id": "source_component_12",
+      "name": "L_PMIC2",
+      "ftype": "simple_inductor",
+      "inductance": "2.2uH",
+      "display_inductance": "2.2\u00b5H",
+      "supplier_part_numbers": {
+        "jlcpcb": [
+          "C86092"
+        ]
+      },
+      "manufacturer_part_number": "LQM2HPN2R2MG0L",
+      "are_pins_interchangeable": true,
+      "source_group_id": "source_group_0",
+      "pinBindings": [
+        {
+          "pin": 1,
+          "nets": [
+            "PMIC_SW2"
+          ]
+        },
+        {
+          "pin": 2,
+          "nets": [
+            "VDD_MPU"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "source_component",
+      "source_component_id": "source_component_15",
+      "name": "L_PMIC3",
+      "ftype": "simple_inductor",
+      "inductance": "2.2uH",
+      "display_inductance": "2.2\u00b5H",
+      "supplier_part_numbers": {
+        "jlcpcb": [
+          "C86092"
+        ]
+      },
+      "manufacturer_part_number": "LQM2HPN2R2MG0L",
+      "are_pins_interchangeable": true,
+      "source_group_id": "source_group_0",
+      "pinBindings": [
+        {
+          "pin": 1,
+          "nets": [
+            "PMIC_SW3"
+          ]
+        },
+        {
+          "pin": 2,
+          "nets": [
+            "VDD_CORE"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "source_component",
+      "source_component_id": "source_component_35",
+      "name": "L_CM4_3V3",
+      "ftype": "simple_inductor",
+      "inductance": "2.2uH",
+      "display_inductance": "2.2\u00b5H",
+      "supplier_part_numbers": {
+        "jlcpcb": [
+          "C86092"
+        ]
+      },
+      "manufacturer_part_number": "LQM2HPN2R2MG0L",
+      "are_pins_interchangeable": true,
+      "source_group_id": "source_group_0",
+      "pinBindings": [
+        {
+          "pin": 1,
+          "nets": [
+            "CM4_SW3"
+          ]
+        },
+        {
+          "pin": 2,
+          "nets": [
+            "CM4_3V3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "source_component",
+      "source_component_id": "source_component_41",
+      "name": "L_CM4_1V8",
+      "ftype": "simple_inductor",
+      "inductance": "2.2uH",
+      "display_inductance": "2.2\u00b5H",
+      "supplier_part_numbers": {
+        "jlcpcb": [
+          "C86092"
+        ]
+      },
+      "manufacturer_part_number": "LQM2HPN2R2MG0L",
+      "are_pins_interchangeable": true,
+      "source_group_id": "source_group_0",
+      "pinBindings": [
+        {
+          "pin": 1,
+          "nets": [
+            "CM4_SW1"
+          ]
+        },
+        {
+          "pin": 2,
+          "nets": [
+            "CM4_1V8"
+          ]
+        }
+      ]
+    }
+  ],
+  "capacitorInventory": {
+    "VSYS": {
+      "directSameNetCaps": [
+        {
+          "ref": "C_PMIC_IN1",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_PMIC_IN2",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_PMIC_IN3",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_PMIC_SYS1",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_PMIC_SYS2",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_PMIC_LDOIN",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        }
+      ],
+      "nominalSumFarad": 6.000000000000001e-05,
+      "localityESLAndMountedEffectiveCapacitanceQualified": false
+    },
+    "VDDS_DDR": {
+      "directSameNetCaps": [
+        {
+          "ref": "C_PMIC_OUT1",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_RAM_K8",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_RAM_H2",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_RAM_R1",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_RAM_R9",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_RAM_G7",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_RAM_N1",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_RAM_D2",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_RAM_N9",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_RAM_D9",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_RAM_A8",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_RAM_F1",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_RAM_H9",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_CPU_U1",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_CPU_U2",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_CPU_U3",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_CPU_X4",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_BULK_DDR_CPU1",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_BULK_DDR_CPU2",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_BULK_DDR_RAM1",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_BULK_DDR_RAM2",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_CPU_U4",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_CPU_U5",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_CPU_U6",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_CPU_U7",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_CPU_U8",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_CPU_T10",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_CPU_T11",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_CPU_T12",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_CPU_T13",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_CPU_T14",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_CPU_T15",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_CPU_T16",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_CPU_T17",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_CPU_T18",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_CPU_T19",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HS_CPU_T20",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_RETURN_DDR_1",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_RETURN_DDR_2",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_RETURN_DDR_3",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        }
+      ],
+      "nominalSumFarad": 5.3500000000000006e-05,
+      "localityESLAndMountedEffectiveCapacitanceQualified": false
+    },
+    "VDD_MPU": {
+      "directSameNetCaps": [
+        {
+          "ref": "C_PMIC_OUT2",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_F11",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_F12",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_H13",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_BULK_MPU",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_X_MPU_1",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_X_MPU_2",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        }
+      ],
+      "nominalSumFarad": 2.05e-05,
+      "localityESLAndMountedEffectiveCapacitanceQualified": false
+    },
+    "VDD_CORE": {
+      "directSameNetCaps": [
+        {
+          "ref": "C_PMIC_OUT3",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_F7",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_N8",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_N9",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_N12",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_G6",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_K6",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_G7",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_L7",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_G10",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_J12",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_BULK_CORE1",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_BULK_CORE2",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        }
+      ],
+      "nominalSumFarad": 3.1e-05,
+      "localityESLAndMountedEffectiveCapacitanceQualified": false
+    },
+    "VIN_5V": {
+      "directSameNetCaps": [
+        {
+          "ref": "C_LS_IN",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_CM4_3V3_IN",
+          "mpn": "CL05A475MP5NRNC",
+          "nominalFarad": 4.7e-06,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_CM4_1V8_IN",
+          "mpn": "CL05A475MP5NRNC",
+          "nominalFarad": 4.7e-06,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_HDMI_3V3_IN",
+          "mpn": "CL05A225MQ5NSNC",
+          "nominalFarad": 2.2e-06,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        }
+      ],
+      "nominalSumFarad": 2.16e-05,
+      "localityESLAndMountedEffectiveCapacitanceQualified": false
+    },
+    "CM4_3V3": {
+      "directSameNetCaps": [
+        {
+          "ref": "C_CM4_3V3_OUT",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_CARRIER_HOLD",
+          "mpn": "CL21A226MAQNNNE",
+          "nominalFarad": 2.2e-05,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": true
+        },
+        {
+          "ref": "C_EXTRST",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_TX_B",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_I2C_B",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        },
+        {
+          "ref": "C_CARRIER_DISCHARGE",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        }
+      ],
+      "nominalSumFarad": 3.24e-05,
+      "localityESLAndMountedEffectiveCapacitanceQualified": false
+    },
+    "CM4_1V8": {
+      "directSameNetCaps": [
+        {
+          "ref": "C_CM4_1V8_OUT",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "nominalFromExactMpnBecauseSourceFieldAbsent": false
+        }
+      ],
+      "nominalSumFarad": 1e-05,
+      "localityESLAndMountedEffectiveCapacitanceQualified": false
+    }
+  },
+  "existingDcLoadReceiptBindings": {
+    "3.3": {
+      "sha256": "8a879dfeadbc7d98bb2e2e231c343e6693c07a65a932e9143b30f0d165cc6b14",
+      "nativeSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+      "scope": "Existing035modelstress\u2014not physicalcurrent nor fresh4fdynamicpass;4fpaste-onlychange leaves these electricalinputs unchanged."
+    },
+    "1.8": {
+      "sha256": "f07b49fc97796b924ff17636db565dec7df11f2bfc8a456ca420cc1d2cfb9310",
+      "nativeSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+      "scope": "Existing035modelstress\u2014not physicalcurrent nor fresh4fdynamicpass;4fpaste-onlychange leaves these electricalinputs unchanged."
+    }
+  },
+  "calculations": [
+    {
+      "ref": "L_PMIC1",
+      "rail": "VDDS_DDR",
+      "voltageNominalV": 1.35,
+      "case": "stated-frequency-screen",
+      "loadCurrentA": 0.6,
+      "loadSource": "Maxoftwoexplicitcarrier-loadstresscases; notsimultaneous600mA/railnorCPUMHzmeasuredcurrent",
+      "VinEngineeringUpperV": 5.5,
+      "effectiveLConditionalMinH": 1.5e-06,
+      "Lscope": "TI-TLVanticipated\u221230%LCmatrixsensitivity; notMurataLvsI/Tguarantee. PMICpublishedLmin1.5uH separately recorded.",
+      "frequencyHz": 1950000.0,
+      "frequencyScope": "PublishedPMICminimum; electricaltabledefaultVBAT3.6V\u00b15%/TJ27Cunlessnoted\u2014notinventedfullPVTguarantee",
+      "ripplePpA": 0.3482517482517482,
+      "peakStaticA": 0.7741258741258741,
+      "rmsCcmA": 0.6083638768697837,
+      "outputCapRippleRmsA": 0.10053162029945231,
+      "TLVrequiredIsatAt20percentMarginA": null,
+      "TLVrequiredIsatAt30percentMarginA": null,
+      "belowPrintedItemp1_3A85C": true,
+      "belowPrintedItemp0_97A125C": true,
+      "DCR0_1OhmReferenceLossW": 0.037010660668003334,
+      "guaranteedSaturationPass": false,
+      "CCMformulaNotPFMOrStartupOrTransientBound": true
+    },
+    {
+      "ref": "L_PMIC2",
+      "rail": "VDD_MPU",
+      "voltageNominalV": 1.1,
+      "case": "stated-frequency-screen",
+      "loadCurrentA": 1.0,
+      "loadSource": "Maxoftwoexplicitcarrier-loadstresscases; notsimultaneous600mA/railnorCPUMHzmeasuredcurrent",
+      "VinEngineeringUpperV": 5.5,
+      "effectiveLConditionalMinH": 1.5e-06,
+      "Lscope": "TI-TLVanticipated\u221230%LCmatrixsensitivity; notMurataLvsI/Tguarantee. PMICpublishedLmin1.5uH separately recorded.",
+      "frequencyHz": 1950000.0,
+      "frequencyScope": "samePMICfixture",
+      "ripplePpA": 0.30085470085470084,
+      "peakStaticA": 1.1504273504273503,
+      "rmsCcmA": 1.0037643129335014,
+      "outputCapRippleRmsA": 0.08684927126271294,
+      "TLVrequiredIsatAt20percentMarginA": null,
+      "TLVrequiredIsatAt30percentMarginA": null,
+      "belowPrintedItemp1_3A85C": true,
+      "belowPrintedItemp0_97A125C": false,
+      "DCR0_1OhmReferenceLossW": 0.10075427959188642,
+      "guaranteedSaturationPass": false,
+      "CCMformulaNotPFMOrStartupOrTransientBound": true
+    },
+    {
+      "ref": "L_PMIC3",
+      "rail": "VDD_CORE",
+      "voltageNominalV": 1.1,
+      "case": "stated-frequency-screen",
+      "loadCurrentA": 0.4,
+      "loadSource": "Maxoftwoexplicitcarrier-loadstresscases; notsimultaneous600mA/railnorCPUMHzmeasuredcurrent",
+      "VinEngineeringUpperV": 5.5,
+      "effectiveLConditionalMinH": 1.5e-06,
+      "Lscope": "TI-TLVanticipated\u221230%LCmatrixsensitivity; notMurataLvsI/Tguarantee. PMICpublishedLmin1.5uH separately recorded.",
+      "frequencyHz": 1950000.0,
+      "frequencyScope": "samePMICfixture",
+      "ripplePpA": 0.30085470085470084,
+      "peakStaticA": 0.5504273504273505,
+      "rmsCcmA": 0.40931991879074775,
+      "outputCapRippleRmsA": 0.08684927126271294,
+      "TLVrequiredIsatAt20percentMarginA": null,
+      "TLVrequiredIsatAt30percentMarginA": null,
+      "belowPrintedItemp1_3A85C": true,
+      "belowPrintedItemp0_97A125C": true,
+      "DCR0_1OhmReferenceLossW": 0.016754279591886436,
+      "guaranteedSaturationPass": false,
+      "CCMformulaNotPFMOrStartupOrTransientBound": true
+    },
+    {
+      "ref": "L_CM4_3V3",
+      "rail": "CM4_3V3",
+      "voltageNominalV": 3.3,
+      "case": "stated-frequency-screen",
+      "loadCurrentA": 0.6176887544483985,
+      "loadSource": "Maxoftwoexplicitcarrier-loadstresscases; notsimultaneous600mA/railnorCPUMHzmeasuredcurrent",
+      "VinEngineeringUpperV": 5.5,
+      "effectiveLConditionalMinH": 1.54e-06,
+      "Lscope": "TI-TLVanticipated\u221230%LCmatrixsensitivity; notMurataLvsI/Tguarantee. PMICpublishedLmin1.5uH separately recorded.",
+      "frequencyHz": 1500000.0,
+      "frequencyScope": "TLVtypicalonly; atVOUT2.5/TJ25Ctable\u2014notguaranteedfmin",
+      "ripplePpA": 0.5714285714285714,
+      "peakStaticA": 0.9034030401626842,
+      "rmsCcmA": 0.6393358129541591,
+      "outputCapRippleRmsA": 0.1649572197684645,
+      "TLVrequiredIsatAt20percentMarginA": 1.084083648195221,
+      "TLVrequiredIsatAt30percentMarginA": 1.1744239522114897,
+      "belowPrintedItemp1_3A85C": true,
+      "belowPrintedItemp0_97A125C": true,
+      "DCR0_1OhmReferenceLossW": 0.04087502817257555,
+      "guaranteedSaturationPass": false,
+      "CCMformulaNotPFMOrStartupOrTransientBound": true
+    },
+    {
+      "ref": "L_CM4_3V3",
+      "rail": "CM4_3V3",
+      "voltageNominalV": 3.3,
+      "case": "explicit1MHzsensitivity-not-guarantee",
+      "loadCurrentA": 0.6176887544483985,
+      "loadSource": "Maxoftwoexplicitcarrier-loadstresscases; notsimultaneous600mA/railnorCPUMHzmeasuredcurrent",
+      "VinEngineeringUpperV": 5.5,
+      "effectiveLConditionalMinH": 1.54e-06,
+      "Lscope": "TI-TLVanticipated\u221230%LCmatrixsensitivity; notMurataLvsI/Tguarantee. PMICpublishedLmin1.5uH separately recorded.",
+      "frequencyHz": 1000000.0,
+      "frequencyScope": "TLVtypicalonly; atVOUT2.5/TJ25Ctable\u2014notguaranteedfmin",
+      "ripplePpA": 0.8571428571428572,
+      "peakStaticA": 1.046260183019827,
+      "rmsCcmA": 0.665405054961211,
+      "outputCapRippleRmsA": 0.24743582965269678,
+      "TLVrequiredIsatAt20percentMarginA": 1.2555122196237924,
+      "TLVrequiredIsatAt30percentMarginA": 1.3601382379257752,
+      "belowPrintedItemp1_3A85C": true,
+      "belowPrintedItemp0_97A125C": true,
+      "DCR0_1OhmReferenceLossW": 0.044276388716793236,
+      "guaranteedSaturationPass": false,
+      "CCMformulaNotPFMOrStartupOrTransientBound": true
+    },
+    {
+      "ref": "L_CM4_1V8",
+      "rail": "CM4_1V8",
+      "voltageNominalV": 1.8,
+      "case": "stated-frequency-screen",
+      "loadCurrentA": 0.60061,
+      "loadSource": "Maxoftwoexplicitcarrier-loadstresscases; notsimultaneous600mA/railnorCPUMHzmeasuredcurrent",
+      "VinEngineeringUpperV": 5.5,
+      "effectiveLConditionalMinH": 1.54e-06,
+      "Lscope": "TI-TLVanticipated\u221230%LCmatrixsensitivity; notMurataLvsI/Tguarantee. PMICpublishedLmin1.5uH separately recorded.",
+      "frequencyHz": 1500000.0,
+      "frequencyScope": "TLVtypicalonly; atVOUT2.5/TJ25Ctable\u2014notguaranteedfmin",
+      "ripplePpA": 0.5242030696576151,
+      "peakStaticA": 0.8627115348288075,
+      "rmsCcmA": 0.6193798863539824,
+      "outputCapRippleRmsA": 0.15132439168842612,
+      "TLVrequiredIsatAt20percentMarginA": 1.035253841794569,
+      "TLVrequiredIsatAt30percentMarginA": 1.1215249952774498,
+      "belowPrintedItemp1_3A85C": true,
+      "belowPrintedItemp0_97A125C": true,
+      "DCR0_1OhmReferenceLossW": 0.03836314436198723,
+      "guaranteedSaturationPass": false,
+      "CCMformulaNotPFMOrStartupOrTransientBound": true
+    },
+    {
+      "ref": "L_CM4_1V8",
+      "rail": "CM4_1V8",
+      "voltageNominalV": 1.8,
+      "case": "explicit1MHzsensitivity-not-guarantee",
+      "loadCurrentA": 0.60061,
+      "loadSource": "Maxoftwoexplicitcarrier-loadstresscases; notsimultaneous600mA/railnorCPUMHzmeasuredcurrent",
+      "VinEngineeringUpperV": 5.5,
+      "effectiveLConditionalMinH": 1.54e-06,
+      "Lscope": "TI-TLVanticipated\u221230%LCmatrixsensitivity; notMurataLvsI/Tguarantee. PMICpublishedLmin1.5uH separately recorded.",
+      "frequencyHz": 1000000.0,
+      "frequencyScope": "TLVtypicalonly; atVOUT2.5/TJ25Ctable\u2014notguaranteedfmin",
+      "ripplePpA": 0.7863046044864227,
+      "peakStaticA": 0.9937623022432114,
+      "rmsCcmA": 0.6420710887586455,
+      "outputCapRippleRmsA": 0.2269865875326392,
+      "TLVrequiredIsatAt20percentMarginA": 1.1925147626918535,
+      "TLVrequiredIsatAt30percentMarginA": 1.2918909929161748,
+      "belowPrintedItemp1_3A85C": true,
+      "belowPrintedItemp0_97A125C": true,
+      "DCR0_1OhmReferenceLossW": 0.041225528301971244,
+      "guaranteedSaturationPass": false,
+      "CCMformulaNotPFMOrStartupOrTransientBound": true
+    }
+  ],
+  "MurataItempNotIsat": true,
+  "wholePowerOrPhysicalPass": false,
+  "nativeSoftwareKitChanged": false
+}

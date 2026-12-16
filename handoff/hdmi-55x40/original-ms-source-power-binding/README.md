@@ -1,0 +1,13 @@
+# Original MS107 supply binding and coupled-source diagnostic
+
+The actual MLO requires **DDR1.35V**, not1.5V. Its retained SPL reads TPS65217 DEFDCDC1(0x0e), masks0x3f, compares0x12 and hangs on mismatch. The disassembly is captured here; actual MLO contains the exact SPL binary at byte520. TPS65217 SLVSB64I Table5 assigns1.35V to D-variant DCDC1, and Table16 decodes0x12=1.35V. DCDC2/3 are separately programmed1.1V. Existing DC and DDR waveform math already use1.35V. No native, image or electrical-model voltage change is justified; any earlier1.5V summary is incorrect.
+
+`python check-binding.py` replays actual compiled/source checks and a compact source-current ledger. All source, ELF, SPL, MLO, primary and existing DC inputs are hashed. This adds a diagnostic and preserves the old independent stress receipts unchanged. No new copper solve or measurement is represented.
+
+The old1.25A PMIC input stress and1.281A independently assigned VSYS loads are not a current-conserving workload. The new ledger retains MPU1A,CORE.4A,DDR.6A and all modeled LDO outputs: nominal buck output2.35W and LDO pass current.615119991A. It adds explicit efficiency, VSYS-voltage and10mA quiescent sensitivities rather than claiming vendor minimum efficiency. Source-path drop, hot efficiency, actual workload, quiescent current and contact sharing remain to be established.
+
+For600mA external3.3V only, PMIC input must be≤1.214645635A to meet the necessary1.8A aggregate six-contact limit under the existing other-branch stress. At VSYS4.65V and10mA reserve this requires common PMIC buck efficiency≥85.72593%;85% sensitivity gives total1.805034761A,90% gives1.772003627A. These are conditional arithmetic, not operating ratings.
+
+The CM4 compatibility requirement is **600mA each rail**, not a combined600mA limit. An additional simultaneous case includes both output contracts plus internal loads(3.119470890W carrier-buck outputs). At VIN4.75V, even ideal100% converters and zero PMIC path loss require1.846809803A with the preserved PMIC output stress. At VIN4.75V,150mV system-path loss,85% common conversion efficiency and10mA reserve, total is2.078989634A. Therefore this joint stress cannot be labeled a connector-compliant guaranteed envelope. Lower measured workloads might support operation, but no workload reduction or output-rating downgrade is adopted here. The existing comment claiming a combined CM4 limit is incorrect. Each300mA contact, unequal sharing, actual contact temperature and return path still need their own checks; an aggregate pass alone would not suffice.
+
+Firmware is unchanged; no claim of hardware boot, regulator transient/thermal qualification or factory readiness is made.
