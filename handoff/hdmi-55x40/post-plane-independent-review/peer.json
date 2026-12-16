@@ -1,0 +1,788 @@
+{
+  "parentDeckSha256": "28a4d36e98362e7ab5bacf34033a7fd869188814992860e30410d420707bfef8",
+  "candidateDeckSha256": "fdc59a67158a6f2033fdad139089816cd5e5a9b7efa13d6c6bbb81d5796f86aa",
+  "receiptSha256": "ed73828bac797114eab804cb66ede921e747f1eed0c53b3dff08a51a856c10d0",
+  "recipeSha256": "e0b9bfdb2d86d6666ade7ef85e005981917c66370e59b86f097e3b2da03289c0",
+  "only56ProbeBoxesAndDeclaredSourceChange": true,
+  "allParentBytesRestoredAfterUndo": true,
+  "allNewNamesAndIdsUnique": true,
+  "voltagePathChecks": 16,
+  "groundReferencePathChecks": 8,
+  "currentContourChecks": [
+    {
+      "port": "source_TX0",
+      "leg": "P",
+      "observationZmm": 0.6,
+      "outwardNominalWeight": 1,
+      "contourBoundsMm": [
+        [
+          -21.089985999999996,
+          -14.122467999999998,
+          0.6
+        ],
+        [
+          -20.934985999999995,
+          -14.039999999999996,
+          0.6
+        ]
+      ],
+      "onlyEnclosedParentMetalBox": {
+        "name": "source_TX0_raised_contacts",
+        "lo": [
+          -21.054972,
+          -14.109936000000001,
+          0.5162
+        ],
+        "hi": [
+          -20.994971999999997,
+          -14.049936,
+          0.8
+        ]
+      },
+      "nominalGeometryOnly": true
+    },
+    {
+      "port": "source_TX0",
+      "leg": "N",
+      "observationZmm": 0.6,
+      "outwardNominalWeight": 1,
+      "contourBoundsMm": [
+        [
+          -21.089985999999996,
+          -13.565064,
+          0.6
+        ],
+        [
+          -20.934985999999995,
+          -13.467531999999999,
+          0.6
+        ]
+      ],
+      "onlyEnclosedParentMetalBox": {
+        "name": "source_TX0_raised_contacts",
+        "lo": [
+          -21.054972,
+          -13.550064,
+          0.5162
+        ],
+        "hi": [
+          -20.994971999999997,
+          -13.490064,
+          0.8
+        ]
+      },
+      "nominalGeometryOnly": true
+    },
+    {
+      "port": "source_TX0",
+      "leg": "ground",
+      "observationZmm": 0.6,
+      "outwardNominalWeight": 1,
+      "contourBoundsMm": [
+        [
+          -16.624999999999993,
+          -13.85125,
+          0.6
+        ],
+        [
+          -16.499999999999993,
+          -13.743749999999999,
+          0.6
+        ]
+      ],
+      "onlyEnclosedParentMetalBox": {
+        "name": "source_TX0_virtual_local_GND_return",
+        "lo": [
+          -16.580254,
+          -13.83,
+          0.5162
+        ],
+        "hi": [
+          -16.520253999999998,
+          -13.770000000000001,
+          0.8
+        ]
+      },
+      "nominalGeometryOnly": true
+    },
+    {
+      "port": "receiver_TX0",
+      "leg": "P",
+      "observationZmm": -0.7500000000000013,
+      "outwardNominalWeight": -1,
+      "contourBoundsMm": [
+        [
+          -8.729999999999999,
+          -18.38,
+          -0.7500000000000013
+        ],
+        [
+          -8.624999999999993,
+          -18.224999999999998,
+          -0.7500000000000013
+        ]
+      ],
+      "onlyEnclosedParentMetalBox": {
+        "name": "receiver_TX0_raised_contacts",
+        "lo": [
+          -8.7,
+          -18.345000000000002,
+          -0.8
+        ],
+        "hi": [
+          -8.639999999999999,
+          -18.285,
+          -0.5162
+        ]
+      },
+      "nominalGeometryOnly": true
+    },
+    {
+      "port": "receiver_TX0",
+      "leg": "N",
+      "observationZmm": -0.7500000000000013,
+      "outwardNominalWeight": -1,
+      "contourBoundsMm": [
+        [
+          -9.189999999999998,
+          -18.38,
+          -0.7500000000000013
+        ],
+        [
+          -9.070000000000002,
+          -18.224999999999998,
+          -0.7500000000000013
+        ]
+      ],
+      "onlyEnclosedParentMetalBox": {
+        "name": "receiver_TX0_raised_contacts",
+        "lo": [
+          -9.160000000000002,
+          -18.345000000000002,
+          -0.8
+        ],
+        "hi": [
+          -9.100000000000001,
+          -18.285,
+          -0.5162
+        ]
+      },
+      "nominalGeometryOnly": true
+    },
+    {
+      "port": "receiver_TX0",
+      "leg": "ground",
+      "observationZmm": -0.7500000000000013,
+      "outwardNominalWeight": -1,
+      "contourBoundsMm": [
+        [
+          -8.374999999999993,
+          -18.38,
+          -0.7500000000000013
+        ],
+        [
+          -8.249999999999993,
+          -18.224999999999998,
+          -0.7500000000000013
+        ]
+      ],
+      "onlyEnclosedParentMetalBox": {
+        "name": "receiver_TX0_virtual_local_GND_return",
+        "lo": [
+          -8.33,
+          -18.345000000000002,
+          -0.8
+        ],
+        "hi": [
+          -8.270000000000001,
+          -18.285,
+          -0.5162
+        ]
+      },
+      "nominalGeometryOnly": true
+    },
+    {
+      "port": "source_TX1",
+      "leg": "P",
+      "observationZmm": 0.6,
+      "outwardNominalWeight": 1,
+      "contourBoundsMm": [
+        [
+          -21.089985999999996,
+          -15.122466999999997,
+          0.6
+        ],
+        [
+          -20.934985999999995,
+          -15.039999999999996,
+          0.6
+        ]
+      ],
+      "onlyEnclosedParentMetalBox": {
+        "name": "source_TX1_raised_contacts",
+        "lo": [
+          -21.054972,
+          -15.109934,
+          0.5162
+        ],
+        "hi": [
+          -20.994971999999997,
+          -15.049934,
+          0.8
+        ]
+      },
+      "nominalGeometryOnly": true
+    },
+    {
+      "port": "source_TX1",
+      "leg": "N",
+      "observationZmm": 0.6,
+      "outwardNominalWeight": 1,
+      "contourBoundsMm": [
+        [
+          -21.089985999999996,
+          -14.565062000000001,
+          0.6
+        ],
+        [
+          -20.934985999999995,
+          -14.467530999999997,
+          0.6
+        ]
+      ],
+      "onlyEnclosedParentMetalBox": {
+        "name": "source_TX1_raised_contacts",
+        "lo": [
+          -21.054972,
+          -14.550062,
+          0.5162
+        ],
+        "hi": [
+          -20.994971999999997,
+          -14.490062,
+          0.8
+        ]
+      },
+      "nominalGeometryOnly": true
+    },
+    {
+      "port": "source_TX1",
+      "leg": "ground",
+      "observationZmm": 0.6,
+      "outwardNominalWeight": 1,
+      "contourBoundsMm": [
+        [
+          -16.624999999999993,
+          -14.851248499999999,
+          0.6
+        ],
+        [
+          -16.499999999999993,
+          -14.743748499999999,
+          0.6
+        ]
+      ],
+      "onlyEnclosedParentMetalBox": {
+        "name": "source_TX1_virtual_local_GND_return",
+        "lo": [
+          -16.580254,
+          -14.829998,
+          0.5162
+        ],
+        "hi": [
+          -16.520253999999998,
+          -14.769998000000001,
+          0.8
+        ]
+      },
+      "nominalGeometryOnly": true
+    },
+    {
+      "port": "receiver_TX1",
+      "leg": "P",
+      "observationZmm": -0.7500000000000013,
+      "outwardNominalWeight": -1,
+      "contourBoundsMm": [
+        [
+          -7.53,
+          -18.38,
+          -0.7500000000000013
+        ],
+        [
+          -7.422499999999996,
+          -18.224999999999998,
+          -0.7500000000000013
+        ]
+      ],
+      "onlyEnclosedParentMetalBox": {
+        "name": "receiver_TX1_raised_contacts",
+        "lo": [
+          -7.5,
+          -18.345000000000002,
+          -0.8
+        ],
+        "hi": [
+          -7.44,
+          -18.285,
+          -0.5162
+        ]
+      },
+      "nominalGeometryOnly": true
+    },
+    {
+      "port": "receiver_TX1",
+      "leg": "N",
+      "observationZmm": -0.7500000000000013,
+      "outwardNominalWeight": -1,
+      "contourBoundsMm": [
+        [
+          -7.964999999999996,
+          -18.38,
+          -0.7500000000000013
+        ],
+        [
+          -7.87,
+          -18.224999999999998,
+          -0.7500000000000013
+        ]
+      ],
+      "onlyEnclosedParentMetalBox": {
+        "name": "receiver_TX1_raised_contacts",
+        "lo": [
+          -7.96,
+          -18.345000000000002,
+          -0.8
+        ],
+        "hi": [
+          -7.9,
+          -18.285,
+          -0.5162
+        ]
+      },
+      "nominalGeometryOnly": true
+    },
+    {
+      "port": "receiver_TX1",
+      "leg": "ground",
+      "observationZmm": -0.7500000000000013,
+      "outwardNominalWeight": -1,
+      "contourBoundsMm": [
+        [
+          -7.189999999999996,
+          -18.38,
+          -0.7500000000000013
+        ],
+        [
+          -7.034999999999997,
+          -18.224999999999998,
+          -0.7500000000000013
+        ]
+      ],
+      "onlyEnclosedParentMetalBox": {
+        "name": "receiver_TX1_virtual_local_GND_return",
+        "lo": [
+          -7.13,
+          -18.345000000000002,
+          -0.8
+        ],
+        "hi": [
+          -7.069999999999999,
+          -18.285,
+          -0.5162
+        ]
+      },
+      "nominalGeometryOnly": true
+    },
+    {
+      "port": "source_TX2",
+      "leg": "P",
+      "observationZmm": 0.6,
+      "outwardNominalWeight": 1,
+      "contourBoundsMm": [
+        [
+          -21.089985999999996,
+          -16.622529,
+          0.6
+        ],
+        [
+          -20.934985999999995,
+          -16.539999999999996,
+          0.6
+        ]
+      ],
+      "onlyEnclosedParentMetalBox": {
+        "name": "source_TX2_raised_contacts",
+        "lo": [
+          -21.054972,
+          -16.610058,
+          0.5162
+        ],
+        "hi": [
+          -20.994971999999997,
+          -16.550058,
+          0.8
+        ]
+      },
+      "nominalGeometryOnly": true
+    },
+    {
+      "port": "source_TX2",
+      "leg": "N",
+      "observationZmm": 0.6,
+      "outwardNominalWeight": 1,
+      "contourBoundsMm": [
+        [
+          -21.089985999999996,
+          -16.064932,
+          0.6
+        ],
+        [
+          -20.934985999999995,
+          -15.967465999999996,
+          0.6
+        ]
+      ],
+      "onlyEnclosedParentMetalBox": {
+        "name": "source_TX2_raised_contacts",
+        "lo": [
+          -21.054972,
+          -16.049932,
+          0.5162
+        ],
+        "hi": [
+          -20.994971999999997,
+          -15.989931999999998,
+          0.8
+        ]
+      },
+      "nominalGeometryOnly": true
+    },
+    {
+      "port": "source_TX2",
+      "leg": "ground",
+      "observationZmm": 0.6,
+      "outwardNominalWeight": 1,
+      "contourBoundsMm": [
+        [
+          -16.624999999999993,
+          -16.35124625,
+          0.6
+        ],
+        [
+          -16.499999999999993,
+          -16.243746249999997,
+          0.6
+        ]
+      ],
+      "onlyEnclosedParentMetalBox": {
+        "name": "source_TX2_virtual_local_GND_return",
+        "lo": [
+          -16.580254,
+          -16.329995,
+          0.5162
+        ],
+        "hi": [
+          -16.520253999999998,
+          -16.269994999999998,
+          0.8
+        ]
+      },
+      "nominalGeometryOnly": true
+    },
+    {
+      "port": "receiver_TX2",
+      "leg": "P",
+      "observationZmm": -0.7500000000000013,
+      "outwardNominalWeight": -1,
+      "contourBoundsMm": [
+        [
+          -6.330000000000001,
+          -18.38,
+          -0.7500000000000013
+        ],
+        [
+          -6.218749999999993,
+          -18.224999999999998,
+          -0.7500000000000013
+        ]
+      ],
+      "onlyEnclosedParentMetalBox": {
+        "name": "receiver_TX2_raised_contacts",
+        "lo": [
+          -6.300000000000001,
+          -18.345000000000002,
+          -0.8
+        ],
+        "hi": [
+          -6.240000000000001,
+          -18.285,
+          -0.5162
+        ]
+      },
+      "nominalGeometryOnly": true
+    },
+    {
+      "port": "receiver_TX2",
+      "leg": "N",
+      "observationZmm": -0.7500000000000013,
+      "outwardNominalWeight": -1,
+      "contourBoundsMm": [
+        [
+          -6.781249999999993,
+          -18.38,
+          -0.7500000000000013
+        ],
+        [
+          -6.669999999999999,
+          -18.224999999999998,
+          -0.7500000000000013
+        ]
+      ],
+      "onlyEnclosedParentMetalBox": {
+        "name": "receiver_TX2_raised_contacts",
+        "lo": [
+          -6.759999999999999,
+          -18.345000000000002,
+          -0.8
+        ],
+        "hi": [
+          -6.699999999999999,
+          -18.285,
+          -0.5162
+        ]
+      },
+      "nominalGeometryOnly": true
+    },
+    {
+      "port": "receiver_TX2",
+      "leg": "ground",
+      "observationZmm": -0.7500000000000013,
+      "outwardNominalWeight": -1,
+      "contourBoundsMm": [
+        [
+          -5.964999999999996,
+          -18.38,
+          -0.7500000000000013
+        ],
+        [
+          -5.822499999999998,
+          -18.224999999999998,
+          -0.7500000000000013
+        ]
+      ],
+      "onlyEnclosedParentMetalBox": {
+        "name": "receiver_TX2_virtual_local_GND_return",
+        "lo": [
+          -5.930000000000001,
+          -18.345000000000002,
+          -0.8
+        ],
+        "hi": [
+          -5.87,
+          -18.285,
+          -0.5162
+        ]
+      },
+      "nominalGeometryOnly": true
+    },
+    {
+      "port": "source_CLK",
+      "leg": "P",
+      "observationZmm": 0.6,
+      "outwardNominalWeight": 1,
+      "contourBoundsMm": [
+        [
+          -21.089985999999996,
+          -12.622532999999997,
+          0.6
+        ],
+        [
+          -20.934985999999995,
+          -12.539999999999996,
+          0.6
+        ]
+      ],
+      "onlyEnclosedParentMetalBox": {
+        "name": "source_CLK_raised_contacts",
+        "lo": [
+          -21.054972,
+          -12.610066000000002,
+          0.5162
+        ],
+        "hi": [
+          -20.994971999999997,
+          -12.550066000000001,
+          0.8
+        ]
+      },
+      "nominalGeometryOnly": true
+    },
+    {
+      "port": "source_CLK",
+      "leg": "N",
+      "observationZmm": 0.6,
+      "outwardNominalWeight": 1,
+      "contourBoundsMm": [
+        [
+          -21.089985999999996,
+          -12.06494,
+          0.6
+        ],
+        [
+          -20.934985999999995,
+          -11.967469999999999,
+          0.6
+        ]
+      ],
+      "onlyEnclosedParentMetalBox": {
+        "name": "source_CLK_raised_contacts",
+        "lo": [
+          -21.054972,
+          -12.04994,
+          0.5162
+        ],
+        "hi": [
+          -20.994971999999997,
+          -11.989939999999999,
+          0.8
+        ]
+      },
+      "nominalGeometryOnly": true
+    },
+    {
+      "port": "source_CLK",
+      "leg": "ground",
+      "observationZmm": 0.6,
+      "outwardNominalWeight": 1,
+      "contourBoundsMm": [
+        [
+          -16.624999999999993,
+          -12.351252249999998,
+          0.6
+        ],
+        [
+          -16.499999999999993,
+          -12.24375225,
+          0.6
+        ]
+      ],
+      "onlyEnclosedParentMetalBox": {
+        "name": "source_CLK_virtual_local_GND_return",
+        "lo": [
+          -16.580254,
+          -12.330003,
+          0.5162
+        ],
+        "hi": [
+          -16.520253999999998,
+          -12.270003,
+          0.8
+        ]
+      },
+      "nominalGeometryOnly": true
+    },
+    {
+      "port": "receiver_CLK",
+      "leg": "P",
+      "observationZmm": -0.7500000000000013,
+      "outwardNominalWeight": -1,
+      "contourBoundsMm": [
+        [
+          -9.929999999999998,
+          -18.38,
+          -0.7500000000000013
+        ],
+        [
+          -9.809999999999995,
+          -18.224999999999998,
+          -0.7500000000000013
+        ]
+      ],
+      "onlyEnclosedParentMetalBox": {
+        "name": "receiver_CLK_raised_contacts",
+        "lo": [
+          -9.899999999999999,
+          -18.345000000000002,
+          -0.8
+        ],
+        "hi": [
+          -9.839999999999998,
+          -18.285,
+          -0.5162
+        ]
+      },
+      "nominalGeometryOnly": true
+    },
+    {
+      "port": "receiver_CLK",
+      "leg": "N",
+      "observationZmm": -0.7500000000000013,
+      "outwardNominalWeight": -1,
+      "contourBoundsMm": [
+        [
+          -10.374999999999993,
+          -18.38,
+          -0.7500000000000013
+        ],
+        [
+          -10.270000000000001,
+          -18.224999999999998,
+          -0.7500000000000013
+        ]
+      ],
+      "onlyEnclosedParentMetalBox": {
+        "name": "receiver_CLK_raised_contacts",
+        "lo": [
+          -10.360000000000001,
+          -18.345000000000002,
+          -0.8
+        ],
+        "hi": [
+          -10.3,
+          -18.285,
+          -0.5162
+        ]
+      },
+      "nominalGeometryOnly": true
+    },
+    {
+      "port": "receiver_CLK",
+      "leg": "ground",
+      "observationZmm": -0.7500000000000013,
+      "outwardNominalWeight": -1,
+      "contourBoundsMm": [
+        [
+          -9.577499999999997,
+          -18.38,
+          -0.7500000000000013
+        ],
+        [
+          -9.422499999999996,
+          -18.224999999999998,
+          -0.7500000000000013
+        ]
+      ],
+      "onlyEnclosedParentMetalBox": {
+        "name": "receiver_CLK_virtual_local_GND_return",
+        "lo": [
+          -9.53,
+          -18.345000000000002,
+          -0.8
+        ],
+        "hi": [
+          -9.47,
+          -18.285,
+          -0.5162
+        ]
+      },
+      "nominalGeometryOnly": true
+    }
+  ],
+  "gridUnchanged": true,
+  "topObservationZmm": 0.6,
+  "bottomObservationZmm": -0.7500000000000013,
+  "currentSignKnownStandardValidationPending": true,
+  "actualOperatorEqualityPending": true,
+  "scope": "Read-only nominalgeometry/probe-path/preexistingmesh audit. Current weights +TOP/-BOTTOM are outward convention pending nativeknownload signcontrol. No FDTD, channeldeembedding, physical referenceplane or boardqualification.",
+  "boardQualified": false
+}
