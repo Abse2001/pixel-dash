@@ -1,0 +1,39 @@
+{
+  "scope": "Actual operator DC resistor network with all transverse PEC edges contracted; isolatedAIRcoupon only, no AC/source incident calibration.",
+  "operatorSha256": "aa3d2b0dcb0df4d800c1335014e9ecfcc5d21f8317a026d6555d84c140476a5a",
+  "reports": [
+    {
+      "name": "source_P_R",
+      "xmlRohm": 50.0,
+      "equivalentOhmIncludingAllNativePECEdgeUnions": 50.00000068681321,
+      "resistorEdgesBypassedByNativePECPaths": 0,
+      "resistorEdgesRemaining": 30,
+      "otherResistorRemovedForThisDCReadback": true
+    },
+    {
+      "name": "source_N_R",
+      "xmlRohm": 50.0,
+      "equivalentOhmIncludingAllNativePECEdgeUnions": 50.000000686813216,
+      "resistorEdgesBypassedByNativePECPaths": 0,
+      "resistorEdgesRemaining": 30,
+      "otherResistorRemovedForThisDCReadback": true
+    },
+    {
+      "name": "load_P_R",
+      "xmlRohm": 200.0,
+      "equivalentOhmIncludingAllNativePECEdgeUnions": 199.99997036324368,
+      "resistorEdgesBypassedByNativePECPaths": 0,
+      "resistorEdgesRemaining": 90,
+      "otherResistorRemovedForThisDCReadback": true
+    },
+    {
+      "name": "load_N_R",
+      "xmlRohm": 200.0,
+      "equivalentOhmIncludingAllNativePECEdgeUnions": 199.99997036324368,
+      "resistorEdgesBypassedByNativePECPaths": 0,
+      "resistorEdgesRemaining": 90,
+      "otherResistorRemovedForThisDCReadback": true
+    }
+  ]
+}
+{"sourceAndLoadPContinuous": true, "sourceAndLoadNContinuous": true, "bothGroundCapsReachGroundPlane": true, "P_N_groundDistinct": true, "allLegsRealizeNominalWithin1ppmFloat32OperatorQuantization": true}

@@ -1,0 +1,1052 @@
+{
+  "scope": "Grounded AIR samefixture25/100/400 differential resistor standards and independent200holdout. Native resistor/groundpath verified. Not fullDUT/cable/device calibration; no gainfit hides topology error. Finitewindow frequency results need tail bounds.",
+  "cases": {
+    "25": {
+      "deckSha256": "6c2286d4622937e1cae7610ccd12fe710fe95cd7c4fa65e4de3b6e38ab210da5",
+      "runSha256": "04b0dafd016d4122efb08b5f5819fcb6d8d1d2131641c0b3d9c52aebc892d01e",
+      "nativeGroundProofSha256": "2962dbbb891b5e6c29f954615ec0c1f9844af648460bc6e3193e2ad14acc7e9b"
+    },
+    "100": {
+      "deckSha256": "d1f3feddbf57311d6be806ee65f5c160d176a900de87f2ebabfc63f0fadf53a8",
+      "runSha256": "c1bf164157b09b5bea3291794949dffeeb22e5ee5e40c8bdfb5e59200f179e19",
+      "nativeGroundProofSha256": "be36461928c4d18259bbe7b456d9d11289efacec647f7ddc1f06a2cd45958807"
+    },
+    "400": {
+      "deckSha256": "efe1d2e2e8fd5ec656603a75432831bdd4c299776c010339dcfff4a2ecf78546",
+      "runSha256": "cb0a1ef9f7882e9c9b51c015b8432175fe595cff6b2bc4ff65bc07fa0847e889",
+      "nativeGroundProofSha256": "d07aedd9ddf63398e344226a49f9fb92323a153615d5f343469b4a32f996114e"
+    },
+    "200": {
+      "deckSha256": "66dd3446de62266d8a694f11a6eb6e9a8724ff16c92b3a7e417426bd5acede88",
+      "runSha256": "a3b93d2dfaaae234e3ba8a507e57c573dd96fe2437094bf85fdf025b17dcc3e0",
+      "nativeGroundProofSha256": "8ef163a109874e4a6dd92189a27cb11454aee0d03cdfd4e868925208d521b528"
+    }
+  },
+  "allGeometryMeshContactsExceptKnownLoadRByteEqual": true,
+  "windowSeconds": [
+    9.01012302531e-15,
+    1.436123509e-09
+  ],
+  "modalConvention": "Vd=Vp-Vn,Id=(-Hp+Hn)/2 intoDUT; Vcm=(Vp+Vn)/2,Icm=-Hp-Hn. NativeHtimestamps honored. Differentialreference100\u03a9/common25\u03a9.",
+  "rows": [
+    {
+      "frequencyHz": 74250000.0,
+      "windows": [
+        {
+          "fraction": 0.8,
+          "endSeconds": 1.148900609224605e-09,
+          "independent200GammaRealImag": [
+            0.33333293611680276,
+            -4.8132704318143606e-08
+          ],
+          "independent200AbsoluteGammaError": 4.0012214306681613e-07,
+          "nortonHoldoutCurrentRelativeError": 1.0242241047126902e-07,
+          "apparentSourceZdiffOhmRealImag": [
+            100.0000120356858,
+            -0.0013148827891869685
+          ],
+          "loadCurrentConsistency": [
+            {
+              "RdiffOhm": 25,
+              "loadHvsVoverRRelativeComplexError": 8.406876557991166e-05,
+              "loadVcmOverVdiff": 1.1534980574693676e-08
+            },
+            {
+              "RdiffOhm": 100,
+              "loadHvsVoverRRelativeComplexError": 7.143065321997665e-06,
+              "loadVcmOverVdiff": 5.600832458491215e-08
+            },
+            {
+              "RdiffOhm": 400,
+              "loadHvsVoverRRelativeComplexError": 5.396295390742415e-05,
+              "loadVcmOverVdiff": 7.386537902206676e-09
+            },
+            {
+              "RdiffOhm": 200,
+              "loadHvsVoverRRelativeComplexError": 1.873855169976147e-05,
+              "loadVcmOverVdiff": 3.837446628264904e-08
+            }
+          ]
+        },
+        {
+          "fraction": 0.9,
+          "endSeconds": 1.2925120591123026e-09,
+          "independent200GammaRealImag": [
+            0.333332931948912,
+            -4.634834761644695e-08
+          ],
+          "independent200AbsoluteGammaError": 4.0405151032783097e-07,
+          "nortonHoldoutCurrentRelativeError": 1.0306756220046809e-07,
+          "apparentSourceZdiffOhmRealImag": [
+            100.00001206863088,
+            -0.0013162013973038503
+          ],
+          "loadCurrentConsistency": [
+            {
+              "RdiffOhm": 25,
+              "loadHvsVoverRRelativeComplexError": 8.413306391091739e-05,
+              "loadVcmOverVdiff": 1.1268581440451756e-08
+            },
+            {
+              "RdiffOhm": 100,
+              "loadHvsVoverRRelativeComplexError": 7.1515935725049225e-06,
+              "loadVcmOverVdiff": 5.5614274195102186e-08
+            },
+            {
+              "RdiffOhm": 400,
+              "loadHvsVoverRRelativeComplexError": 5.3998446876738346e-05,
+              "loadVcmOverVdiff": 7.81042805823273e-09
+            },
+            {
+              "RdiffOhm": 200,
+              "loadHvsVoverRRelativeComplexError": 1.8748220149633624e-05,
+              "loadVcmOverVdiff": 3.800303314774102e-08
+            }
+          ]
+        },
+        {
+          "fraction": 1.0,
+          "endSeconds": 1.436123509e-09,
+          "independent200GammaRealImag": [
+            0.33333293101724115,
+            -4.5939221768864425e-08
+          ],
+          "independent200AbsoluteGammaError": 4.049304262585829e-07,
+          "nortonHoldoutCurrentRelativeError": 1.0704557603739925e-07,
+          "apparentSourceZdiffOhmRealImag": [
+            100.00001168443573,
+            -0.0013173642055661551
+          ],
+          "loadCurrentConsistency": [
+            {
+              "RdiffOhm": 25,
+              "loadHvsVoverRRelativeComplexError": 8.419360072858596e-05,
+              "loadVcmOverVdiff": 1.1768315468536334e-08
+            },
+            {
+              "RdiffOhm": 100,
+              "loadHvsVoverRRelativeComplexError": 7.154409032869691e-06,
+              "loadVcmOverVdiff": 5.469912758496406e-08
+            },
+            {
+              "RdiffOhm": 400,
+              "loadHvsVoverRRelativeComplexError": 5.4041476818096433e-05,
+              "loadVcmOverVdiff": 7.2725850955025405e-09
+            },
+            {
+              "RdiffOhm": 200,
+              "loadHvsVoverRRelativeComplexError": 1.876831743877066e-05,
+              "loadVcmOverVdiff": 3.7725996872417924e-08
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "frequencyHz": 371250000.0,
+      "windows": [
+        {
+          "fraction": 0.8,
+          "endSeconds": 1.148900609224605e-09,
+          "independent200GammaRealImag": [
+            0.33333304876415676,
+            -2.1053003186541197e-07
+          ],
+          "independent200AbsoluteGammaError": 3.539809466103673e-07,
+          "nortonHoldoutCurrentRelativeError": 8.85033606470714e-08,
+          "apparentSourceZdiffOhmRealImag": [
+            99.99998284128701,
+            -0.006554694112154823
+          ],
+          "loadCurrentConsistency": [
+            {
+              "RdiffOhm": 25,
+              "loadHvsVoverRRelativeComplexError": 0.0004190284906914254,
+              "loadVcmOverVdiff": 1.0827181941550536e-08
+            },
+            {
+              "RdiffOhm": 100,
+              "loadHvsVoverRRelativeComplexError": 3.549152239696681e-05,
+              "loadVcmOverVdiff": 5.133475436732446e-08
+            },
+            {
+              "RdiffOhm": 400,
+              "loadHvsVoverRRelativeComplexError": 0.00026905200433375117,
+              "loadVcmOverVdiff": 2.2211990268481926e-08
+            },
+            {
+              "RdiffOhm": 200,
+              "loadHvsVoverRRelativeComplexError": 9.339820110620628e-05,
+              "loadVcmOverVdiff": 3.672222720819024e-08
+            }
+          ]
+        },
+        {
+          "fraction": 0.9,
+          "endSeconds": 1.2925120591123026e-09,
+          "independent200GammaRealImag": [
+            0.3333330517097081,
+            -2.0518083401163047e-07
+          ],
+          "independent200AbsoluteGammaError": 3.4844087147651993e-07,
+          "nortonHoldoutCurrentRelativeError": 8.84336114494526e-08,
+          "apparentSourceZdiffOhmRealImag": [
+            99.99997790407143,
+            -0.006551975253716913
+          ],
+          "loadCurrentConsistency": [
+            {
+              "RdiffOhm": 25,
+              "loadHvsVoverRRelativeComplexError": 0.00041881341839834774,
+              "loadVcmOverVdiff": 1.1134150087597334e-08
+            },
+            {
+              "RdiffOhm": 100,
+              "loadHvsVoverRRelativeComplexError": 3.547950873642597e-05,
+              "loadVcmOverVdiff": 5.1575424259065894e-08
+            },
+            {
+              "RdiffOhm": 400,
+              "loadHvsVoverRRelativeComplexError": 0.00026890305346756796,
+              "loadVcmOverVdiff": 2.1581178931817667e-08
+            },
+            {
+              "RdiffOhm": 200,
+              "loadHvsVoverRRelativeComplexError": 9.334306446806514e-05,
+              "loadVcmOverVdiff": 3.692601990019994e-08
+            }
+          ]
+        },
+        {
+          "fraction": 1.0,
+          "endSeconds": 1.436123509e-09,
+          "independent200GammaRealImag": [
+            0.3333330536886401,
+            -2.0326925857092972e-07
+          ],
+          "independent200AbsoluteGammaError": 3.457159902789598e-07,
+          "nortonHoldoutCurrentRelativeError": 8.550932503875306e-08,
+          "apparentSourceZdiffOhmRealImag": [
+            99.9999743634394,
+            -0.006547505496811177
+          ],
+          "loadCurrentConsistency": [
+            {
+              "RdiffOhm": 25,
+              "loadHvsVoverRRelativeComplexError": 0.00041851547504406507,
+              "loadVcmOverVdiff": 1.0615903635921515e-08
+            },
+            {
+              "RdiffOhm": 100,
+              "loadHvsVoverRRelativeComplexError": 3.545096614719935e-05,
+              "loadVcmOverVdiff": 5.2401438928922195e-08
+            },
+            {
+              "RdiffOhm": 400,
+              "loadHvsVoverRRelativeComplexError": 0.0002687146867100311,
+              "loadVcmOverVdiff": 2.2680681575484164e-08
+            },
+            {
+              "RdiffOhm": 200,
+              "loadHvsVoverRRelativeComplexError": 9.328360437446418e-05,
+              "loadVcmOverVdiff": 3.7162031811243064e-08
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "frequencyHz": 742500000.0,
+      "windows": [
+        {
+          "fraction": 0.8,
+          "endSeconds": 1.148900609224605e-09,
+          "independent200GammaRealImag": [
+            0.33333335258768054,
+            -3.0394926409873354e-07
+          ],
+          "independent200AbsoluteGammaError": 3.0455850839096104e-07,
+          "nortonHoldoutCurrentRelativeError": 7.311297825723304e-08,
+          "apparentSourceZdiffOhmRealImag": [
+            99.99996042465334,
+            -0.013064527472538678
+          ],
+          "loadCurrentConsistency": [
+            {
+              "RdiffOhm": 25,
+              "loadHvsVoverRRelativeComplexError": 0.0008349381222594902,
+              "loadVcmOverVdiff": 9.04186432754e-09
+            },
+            {
+              "RdiffOhm": 100,
+              "loadHvsVoverRRelativeComplexError": 7.053359394595731e-05,
+              "loadVcmOverVdiff": 4.504252692509106e-08
+            },
+            {
+              "RdiffOhm": 400,
+              "loadHvsVoverRRelativeComplexError": 0.0005363769585539826,
+              "loadVcmOverVdiff": 2.6792321779738223e-08
+            },
+            {
+              "RdiffOhm": 200,
+              "loadHvsVoverRRelativeComplexError": 0.0001862758909292616,
+              "loadVcmOverVdiff": 3.082597332262002e-08
+            }
+          ]
+        },
+        {
+          "fraction": 0.9,
+          "endSeconds": 1.2925120591123026e-09,
+          "independent200GammaRealImag": [
+            0.333333357102375,
+            -3.1306270513271036e-07
+          ],
+          "independent200AbsoluteGammaError": 3.139637314840111e-07,
+          "nortonHoldoutCurrentRelativeError": 7.234477924230186e-08,
+          "apparentSourceZdiffOhmRealImag": [
+            99.99996934131785,
+            -0.013060456782102972
+          ],
+          "loadCurrentConsistency": [
+            {
+              "RdiffOhm": 25,
+              "loadHvsVoverRRelativeComplexError": 0.0008347166672567314,
+              "loadVcmOverVdiff": 8.803098963367451e-09
+            },
+            {
+              "RdiffOhm": 100,
+              "loadHvsVoverRRelativeComplexError": 7.050870846805723e-05,
+              "loadVcmOverVdiff": 4.513290241654655e-08
+            },
+            {
+              "RdiffOhm": 400,
+              "loadHvsVoverRRelativeComplexError": 0.0005362497816285431,
+              "loadVcmOverVdiff": 2.6396008146814867e-08
+            },
+            {
+              "RdiffOhm": 200,
+              "loadHvsVoverRRelativeComplexError": 0.00018623576332178768,
+              "loadVcmOverVdiff": 3.099778578158101e-08
+            }
+          ]
+        },
+        {
+          "fraction": 1.0,
+          "endSeconds": 1.436123509e-09,
+          "independent200GammaRealImag": [
+            0.333333355467468,
+            -3.201241860966688e-07
+          ],
+          "independent200AbsoluteGammaError": 3.208884766435339e-07,
+          "nortonHoldoutCurrentRelativeError": 7.368339571451271e-08,
+          "apparentSourceZdiffOhmRealImag": [
+            99.99997893747438,
+            -0.013063115766758721
+          ],
+          "loadCurrentConsistency": [
+            {
+              "RdiffOhm": 25,
+              "loadHvsVoverRRelativeComplexError": 0.0008349106062710642,
+              "loadVcmOverVdiff": 9.16898696944863e-09
+            },
+            {
+              "RdiffOhm": 100,
+              "loadHvsVoverRRelativeComplexError": 7.052995337477172e-05,
+              "loadVcmOverVdiff": 4.477410289436789e-08
+            },
+            {
+              "RdiffOhm": 400,
+              "loadHvsVoverRRelativeComplexError": 0.0005363727117423695,
+              "loadVcmOverVdiff": 2.61037559831073e-08
+            },
+            {
+              "RdiffOhm": 200,
+              "loadHvsVoverRRelativeComplexError": 0.00018626978962300462,
+              "loadVcmOverVdiff": 3.095388229768762e-08
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "frequencyHz": 1485000000.0,
+      "windows": [
+        {
+          "fraction": 0.8,
+          "endSeconds": 1.148900609224605e-09,
+          "independent200GammaRealImag": [
+            0.33333392909972165,
+            -1.332582052213959e-07
+          ],
+          "independent200AbsoluteGammaError": 6.10487787533163e-07,
+          "nortonHoldoutCurrentRelativeError": 9.850229712159314e-08,
+          "apparentSourceZdiffOhmRealImag": [
+            99.9998768783041,
+            -0.02615255984027725
+          ],
+          "loadCurrentConsistency": [
+            {
+              "RdiffOhm": 25,
+              "loadHvsVoverRRelativeComplexError": 0.0016703345914712028,
+              "loadVcmOverVdiff": 7.457204140855522e-09
+            },
+            {
+              "RdiffOhm": 100,
+              "loadHvsVoverRRelativeComplexError": 0.00014062883722129631,
+              "loadVcmOverVdiff": 3.386433199841055e-08
+            },
+            {
+              "RdiffOhm": 400,
+              "loadHvsVoverRRelativeComplexError": 0.0010733158167753637,
+              "loadVcmOverVdiff": 1.3453818623001485e-08
+            },
+            {
+              "RdiffOhm": 200,
+              "loadHvsVoverRRelativeComplexError": 0.0003730635349737946,
+              "loadVcmOverVdiff": 1.9432941204059872e-08
+            }
+          ]
+        },
+        {
+          "fraction": 0.9,
+          "endSeconds": 1.2925120591123026e-09,
+          "independent200GammaRealImag": [
+            0.3333339434047798,
+            -1.1942316713464017e-07
+          ],
+          "independent200AbsoluteGammaError": 6.216502735853357e-07,
+          "nortonHoldoutCurrentRelativeError": 9.786749243260696e-08,
+          "apparentSourceZdiffOhmRealImag": [
+            99.99986765993872,
+            -0.026143340154419117
+          ],
+          "loadCurrentConsistency": [
+            {
+              "RdiffOhm": 25,
+              "loadHvsVoverRRelativeComplexError": 0.0016697127065877584,
+              "loadVcmOverVdiff": 7.651118839654043e-09
+            },
+            {
+              "RdiffOhm": 100,
+              "loadHvsVoverRRelativeComplexError": 0.00014057847065018582,
+              "loadVcmOverVdiff": 3.404651548337997e-08
+            },
+            {
+              "RdiffOhm": 400,
+              "loadHvsVoverRRelativeComplexError": 0.0010729047282013163,
+              "loadVcmOverVdiff": 1.3172840675872952e-08
+            },
+            {
+              "RdiffOhm": 200,
+              "loadHvsVoverRRelativeComplexError": 0.0003729210698295796,
+              "loadVcmOverVdiff": 1.9601127475063288e-08
+            }
+          ]
+        },
+        {
+          "fraction": 1.0,
+          "endSeconds": 1.436123509e-09,
+          "independent200GammaRealImag": [
+            0.333333958270681,
+            -1.2960614563599736e-07
+          ],
+          "independent200AbsoluteGammaError": 6.382354123221535e-07,
+          "nortonHoldoutCurrentRelativeError": 9.568546226487499e-08,
+          "apparentSourceZdiffOhmRealImag": [
+            99.99987478878707,
+            -0.026132172248846935
+          ],
+          "loadCurrentConsistency": [
+            {
+              "RdiffOhm": 25,
+              "loadHvsVoverRRelativeComplexError": 0.0016690222920719019,
+              "loadVcmOverVdiff": 7.659265270367387e-09
+            },
+            {
+              "RdiffOhm": 100,
+              "loadHvsVoverRRelativeComplexError": 0.000140522676222263,
+              "loadVcmOverVdiff": 3.4538033592064776e-08
+            },
+            {
+              "RdiffOhm": 400,
+              "loadHvsVoverRRelativeComplexError": 0.0010724630695155594,
+              "loadVcmOverVdiff": 1.3714656592394533e-08
+            },
+            {
+              "RdiffOhm": 200,
+              "loadHvsVoverRRelativeComplexError": 0.0003727639497678497,
+              "loadVcmOverVdiff": 1.97543297982774e-08
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "frequencyHz": 2970000000.0,
+      "windows": [
+        {
+          "fraction": 0.8,
+          "endSeconds": 1.148900609224605e-09,
+          "independent200GammaRealImag": [
+            0.3333349414018183,
+            5.009570410399865e-08
+          ],
+          "independent200AbsoluteGammaError": 1.608848604425271e-06,
+          "nortonHoldoutCurrentRelativeError": 8.463597793843734e-08,
+          "apparentSourceZdiffOhmRealImag": [
+            99.99948675422645,
+            -0.05228230159737633
+          ],
+          "loadCurrentConsistency": [
+            {
+              "RdiffOhm": 25,
+              "loadHvsVoverRRelativeComplexError": 0.0033376991896508904,
+              "loadVcmOverVdiff": 1.1756590562735724e-09
+            },
+            {
+              "RdiffOhm": 100,
+              "loadHvsVoverRRelativeComplexError": 0.00028069119130479315,
+              "loadVcmOverVdiff": 1.4016328521059863e-08
+            },
+            {
+              "RdiffOhm": 400,
+              "loadHvsVoverRRelativeComplexError": 0.0021452664238277674,
+              "loadVcmOverVdiff": 2.014338042996093e-08
+            },
+            {
+              "RdiffOhm": 200,
+              "loadHvsVoverRRelativeComplexError": 0.0007459319891117227,
+              "loadVcmOverVdiff": 1.0940300422868087e-08
+            }
+          ]
+        },
+        {
+          "fraction": 0.9,
+          "endSeconds": 1.2925120591123026e-09,
+          "independent200GammaRealImag": [
+            0.3333349379039707,
+            2.1422212642990128e-08
+          ],
+          "independent200AbsoluteGammaError": 1.6047136322314494e-06,
+          "nortonHoldoutCurrentRelativeError": 8.381359866770271e-08,
+          "apparentSourceZdiffOhmRealImag": [
+            99.99949709904719,
+            -0.05228268066511859
+          ],
+          "loadCurrentConsistency": [
+            {
+              "RdiffOhm": 25,
+              "loadHvsVoverRRelativeComplexError": 0.00333775210075786,
+              "loadVcmOverVdiff": 1.1537605345055019e-09
+            },
+            {
+              "RdiffOhm": 100,
+              "loadHvsVoverRRelativeComplexError": 0.0002806954092668337,
+              "loadVcmOverVdiff": 1.3978833617855837e-08
+            },
+            {
+              "RdiffOhm": 400,
+              "loadHvsVoverRRelativeComplexError": 0.002145322555329632,
+              "loadVcmOverVdiff": 2.000387213538307e-08
+            },
+            {
+              "RdiffOhm": 200,
+              "loadHvsVoverRRelativeComplexError": 0.0007459501601816134,
+              "loadVcmOverVdiff": 1.1003734522218209e-08
+            }
+          ]
+        },
+        {
+          "fraction": 1.0,
+          "endSeconds": 1.436123509e-09,
+          "independent200GammaRealImag": [
+            0.3333349290115583,
+            4.83312664153038e-08
+          ],
+          "independent200AbsoluteGammaError": 1.5964100065594345e-06,
+          "nortonHoldoutCurrentRelativeError": 8.459495558329175e-08,
+          "apparentSourceZdiffOhmRealImag": [
+            99.99948747098186,
+            -0.05228698878926393
+          ],
+          "loadCurrentConsistency": [
+            {
+              "RdiffOhm": 25,
+              "loadHvsVoverRRelativeComplexError": 0.003338000263168071,
+              "loadVcmOverVdiff": 9.610011078503022e-10
+            },
+            {
+              "RdiffOhm": 100,
+              "loadHvsVoverRRelativeComplexError": 0.00028071363314580074,
+              "loadVcmOverVdiff": 1.3958639116161486e-08
+            },
+            {
+              "RdiffOhm": 400,
+              "loadHvsVoverRRelativeComplexError": 0.0021454664554149258,
+              "loadVcmOverVdiff": 1.986820632976658e-08
+            },
+            {
+              "RdiffOhm": 200,
+              "loadHvsVoverRRelativeComplexError": 0.0007460041026675465,
+              "loadVcmOverVdiff": 1.0950792737109413e-08
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "frequencyHz": 4000000000.0,
+      "windows": [
+        {
+          "fraction": 0.8,
+          "endSeconds": 1.148900609224605e-09,
+          "independent200GammaRealImag": [
+            0.3333362473569807,
+            -1.3812388530957962e-07
+          ],
+          "independent200AbsoluteGammaError": 2.9172953270446574e-06,
+          "nortonHoldoutCurrentRelativeError": 4.95719940480804e-08,
+          "apparentSourceZdiffOhmRealImag": [
+            99.99908287180295,
+            -0.07042124655183599
+          ],
+          "loadCurrentConsistency": [
+            {
+              "RdiffOhm": 25,
+              "loadHvsVoverRRelativeComplexError": 0.004495225094963444,
+              "loadVcmOverVdiff": 3.961743249741274e-09
+            },
+            {
+              "RdiffOhm": 100,
+              "loadHvsVoverRRelativeComplexError": 0.0003783350186359093,
+              "loadVcmOverVdiff": 1.0693720164792003e-08
+            },
+            {
+              "RdiffOhm": 400,
+              "loadHvsVoverRRelativeComplexError": 0.0028896720758394136,
+              "loadVcmOverVdiff": 1.5155273264769162e-08
+            },
+            {
+              "RdiffOhm": 200,
+              "loadHvsVoverRRelativeComplexError": 0.0010047701751028349,
+              "loadVcmOverVdiff": 7.038611521174782e-09
+            }
+          ]
+        },
+        {
+          "fraction": 0.9,
+          "endSeconds": 1.2925120591123026e-09,
+          "independent200GammaRealImag": [
+            0.3333362505777589,
+            -1.6680832603250466e-07
+          ],
+          "independent200AbsoluteGammaError": 2.9220095920827058e-06,
+          "nortonHoldoutCurrentRelativeError": 4.794016795468698e-08,
+          "apparentSourceZdiffOhmRealImag": [
+            99.99909049335038,
+            -0.07041942025693074
+          ],
+          "loadCurrentConsistency": [
+            {
+              "RdiffOhm": 25,
+              "loadHvsVoverRRelativeComplexError": 0.004495131675713137,
+              "loadVcmOverVdiff": 4.076653031810834e-09
+            },
+            {
+              "RdiffOhm": 100,
+              "loadHvsVoverRRelativeComplexError": 0.0003783278248447371,
+              "loadVcmOverVdiff": 1.06767757457996e-08
+            },
+            {
+              "RdiffOhm": 400,
+              "loadHvsVoverRRelativeComplexError": 0.002889633716792988,
+              "loadVcmOverVdiff": 1.4881667419270928e-08
+            },
+            {
+              "RdiffOhm": 200,
+              "loadHvsVoverRRelativeComplexError": 0.0010047551488654256,
+              "loadVcmOverVdiff": 7.113148925883977e-09
+            }
+          ]
+        },
+        {
+          "fraction": 1.0,
+          "endSeconds": 1.436123509e-09,
+          "independent200GammaRealImag": [
+            0.3333362611405836,
+            -1.4009627282768094e-07
+          ],
+          "independent200AbsoluteGammaError": 2.9311571538586313e-06,
+          "nortonHoldoutCurrentRelativeError": 4.818426040536013e-08,
+          "apparentSourceZdiffOhmRealImag": [
+            99.99908270459053,
+            -0.07041755395540222
+          ],
+          "loadCurrentConsistency": [
+            {
+              "RdiffOhm": 25,
+              "loadHvsVoverRRelativeComplexError": 0.004494992799460904,
+              "loadVcmOverVdiff": 4.124811521654664e-09
+            },
+            {
+              "RdiffOhm": 100,
+              "loadHvsVoverRRelativeComplexError": 0.0003783139005232095,
+              "loadVcmOverVdiff": 1.0770456266797559e-08
+            },
+            {
+              "RdiffOhm": 400,
+              "loadHvsVoverRRelativeComplexError": 0.002889526509358044,
+              "loadVcmOverVdiff": 1.4812053984008699e-08
+            },
+            {
+              "RdiffOhm": 200,
+              "loadHvsVoverRRelativeComplexError": 0.0010047211126125819,
+              "loadVcmOverVdiff": 7.112694911462118e-09
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "frequencyHz": 5000000000.0,
+      "windows": [
+        {
+          "fraction": 0.8,
+          "endSeconds": 1.148900609224605e-09,
+          "independent200GammaRealImag": [
+            0.33333801222821197,
+            -1.8679978145937583e-07
+          ],
+          "independent200AbsoluteGammaError": 4.682622282847851e-06,
+          "nortonHoldoutCurrentRelativeError": 2.4082840718620873e-08,
+          "apparentSourceZdiffOhmRealImag": [
+            99.99857446417194,
+            -0.08802594787184989
+          ],
+          "loadCurrentConsistency": [
+            {
+              "RdiffOhm": 25,
+              "loadHvsVoverRRelativeComplexError": 0.005617607042720207,
+              "loadVcmOverVdiff": 6.954877082747346e-09
+            },
+            {
+              "RdiffOhm": 100,
+              "loadHvsVoverRRelativeComplexError": 0.00047297419828876055,
+              "loadVcmOverVdiff": 6.588018519899809e-09
+            },
+            {
+              "RdiffOhm": 400,
+              "loadHvsVoverRRelativeComplexError": 0.003612038225870403,
+              "loadVcmOverVdiff": 1.7054972245509337e-08
+            },
+            {
+              "RdiffOhm": 200,
+              "loadHvsVoverRRelativeComplexError": 0.0012561492262604828,
+              "loadVcmOverVdiff": 4.119135822912182e-09
+            }
+          ]
+        },
+        {
+          "fraction": 0.9,
+          "endSeconds": 1.2925120591123026e-09,
+          "independent200GammaRealImag": [
+            0.33333802520905204,
+            -2.0911043831689498e-07
+          ],
+          "independent200AbsoluteGammaError": 4.696533289069246e-06,
+          "nortonHoldoutCurrentRelativeError": 2.234710943092493e-08,
+          "apparentSourceZdiffOhmRealImag": [
+            99.9985788794028,
+            -0.08802234033856633
+          ],
+          "loadCurrentConsistency": [
+            {
+              "RdiffOhm": 25,
+              "loadHvsVoverRRelativeComplexError": 0.005617392215237273,
+              "loadVcmOverVdiff": 6.7583158009422305e-09
+            },
+            {
+              "RdiffOhm": 100,
+              "loadHvsVoverRRelativeComplexError": 0.00047295714035510875,
+              "loadVcmOverVdiff": 6.570609805765822e-09
+            },
+            {
+              "RdiffOhm": 400,
+              "loadHvsVoverRRelativeComplexError": 0.0036119176126328586,
+              "loadVcmOverVdiff": 1.6780923785327198e-08
+            },
+            {
+              "RdiffOhm": 200,
+              "loadHvsVoverRRelativeComplexError": 0.0012561060537717682,
+              "loadVcmOverVdiff": 4.213257319501853e-09
+            }
+          ]
+        },
+        {
+          "fraction": 1.0,
+          "endSeconds": 1.436123509e-09,
+          "independent200GammaRealImag": [
+            0.3333380450183472,
+            -1.9231941658591023e-07
+          ],
+          "independent200AbsoluteGammaError": 4.715608383646667e-06,
+          "nortonHoldoutCurrentRelativeError": 2.246921930545379e-08,
+          "apparentSourceZdiffOhmRealImag": [
+            99.99857434955838,
+            -0.08801860858464851
+          ],
+          "loadCurrentConsistency": [
+            {
+              "RdiffOhm": 25,
+              "loadHvsVoverRRelativeComplexError": 0.005617145811100505,
+              "loadVcmOverVdiff": 6.7429705854081e-09
+            },
+            {
+              "RdiffOhm": 100,
+              "loadHvsVoverRRelativeComplexError": 0.00047293488243671094,
+              "loadVcmOverVdiff": 6.674915139299317e-09
+            },
+            {
+              "RdiffOhm": 400,
+              "loadHvsVoverRRelativeComplexError": 0.003611746415923999,
+              "loadVcmOverVdiff": 1.6771812030613285e-08
+            },
+            {
+              "RdiffOhm": 200,
+              "loadHvsVoverRRelativeComplexError": 0.0012560485267885057,
+              "loadVcmOverVdiff": 4.238298502936363e-09
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "frequencyHz": 8000000000.0,
+      "windows": [
+        {
+          "fraction": 0.8,
+          "endSeconds": 1.148900609224605e-09,
+          "independent200GammaRealImag": [
+            0.3333450705184124,
+            -6.325758583044137e-07
+          ],
+          "independent200AbsoluteGammaError": 1.1754219063679504e-05,
+          "nortonHoldoutCurrentRelativeError": 9.925674723426294e-09,
+          "apparentSourceZdiffOhmRealImag": [
+            99.99636469004167,
+            -0.14085494463347914
+          ],
+          "loadCurrentConsistency": [
+            {
+              "RdiffOhm": 25,
+              "loadHvsVoverRRelativeComplexError": 0.008978484170645368,
+              "loadVcmOverVdiff": 3.1088056676868235e-08
+            },
+            {
+              "RdiffOhm": 100,
+              "loadHvsVoverRRelativeComplexError": 0.0007572692884918003,
+              "loadVcmOverVdiff": 1.9817386641474742e-08
+            },
+            {
+              "RdiffOhm": 400,
+              "loadHvsVoverRRelativeComplexError": 0.005778759169279076,
+              "loadVcmOverVdiff": 2.2736400042245382e-08
+            },
+            {
+              "RdiffOhm": 200,
+              "loadHvsVoverRRelativeComplexError": 0.0020109035941647977,
+              "loadVcmOverVdiff": 5.3450242450002874e-09
+            }
+          ]
+        },
+        {
+          "fraction": 0.9,
+          "endSeconds": 1.2925120591123026e-09,
+          "independent200GammaRealImag": [
+            0.3333450155268148,
+            -6.392436880458346e-07
+          ],
+          "independent200AbsoluteGammaError": 1.1699669953939363e-05,
+          "nortonHoldoutCurrentRelativeError": 1.5358420780008348e-08,
+          "apparentSourceZdiffOhmRealImag": [
+            99.99636770983551,
+            -0.1408616490354164
+          ],
+          "loadCurrentConsistency": [
+            {
+              "RdiffOhm": 25,
+              "loadHvsVoverRRelativeComplexError": 0.008978929170175506,
+              "loadVcmOverVdiff": 3.091737829871541e-08
+            },
+            {
+              "RdiffOhm": 100,
+              "loadHvsVoverRRelativeComplexError": 0.0007573057032416247,
+              "loadVcmOverVdiff": 1.9767985901732304e-08
+            },
+            {
+              "RdiffOhm": 400,
+              "loadHvsVoverRRelativeComplexError": 0.005779057081112019,
+              "loadVcmOverVdiff": 2.275402871896992e-08
+            },
+            {
+              "RdiffOhm": 200,
+              "loadHvsVoverRRelativeComplexError": 0.0020110097549795565,
+              "loadVcmOverVdiff": 5.073962759331144e-09
+            }
+          ]
+        },
+        {
+          "fraction": 1.0,
+          "endSeconds": 1.436123509e-09,
+          "independent200GammaRealImag": [
+            0.3333449780718366,
+            -6.016011459515722e-07
+          ],
+          "independent200AbsoluteGammaError": 1.1660268382367852e-05,
+          "nortonHoldoutCurrentRelativeError": 2.069974281198519e-08,
+          "apparentSourceZdiffOhmRealImag": [
+            99.99636441745987,
+            -0.14086788999653788
+          ],
+          "loadCurrentConsistency": [
+            {
+              "RdiffOhm": 25,
+              "loadHvsVoverRRelativeComplexError": 0.008979321177353845,
+              "loadVcmOverVdiff": 3.1345735979838614e-08
+            },
+            {
+              "RdiffOhm": 100,
+              "loadHvsVoverRRelativeComplexError": 0.000757332484277793,
+              "loadVcmOverVdiff": 2.002964497353868e-08
+            },
+            {
+              "RdiffOhm": 400,
+              "loadHvsVoverRRelativeComplexError": 0.0057792830427799225,
+              "loadVcmOverVdiff": 2.261737989927227e-08
+            },
+            {
+              "RdiffOhm": 200,
+              "loadHvsVoverRRelativeComplexError": 0.002011092908569932,
+              "loadVcmOverVdiff": 4.933448159068904e-09
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "frequencyHz": 10000000000.0,
+      "windows": [
+        {
+          "fraction": 0.8,
+          "endSeconds": 1.148900609224605e-09,
+          "independent200GammaRealImag": [
+            0.3333514712101282,
+            2.2167619461867715e-07
+          ],
+          "independent200AbsoluteGammaError": 1.8139231377371002e-05,
+          "nortonHoldoutCurrentRelativeError": 2.969493402470143e-07,
+          "apparentSourceZdiffOhmRealImag": [
+            99.9942148840216,
+            -0.1760645324408538
+          ],
+          "loadCurrentConsistency": [
+            {
+              "RdiffOhm": 25,
+              "loadHvsVoverRRelativeComplexError": 0.011209084071400591,
+              "loadVcmOverVdiff": 1.447271167708575e-07
+            },
+            {
+              "RdiffOhm": 100,
+              "loadHvsVoverRRelativeComplexError": 0.0009462868143452934,
+              "loadVcmOverVdiff": 9.220410898388752e-08
+            },
+            {
+              "RdiffOhm": 400,
+              "loadHvsVoverRRelativeComplexError": 0.007221620762080918,
+              "loadVcmOverVdiff": 5.986296950412049e-08
+            },
+            {
+              "RdiffOhm": 200,
+              "loadHvsVoverRRelativeComplexError": 0.002514882835017803,
+              "loadVcmOverVdiff": 4.295576995939168e-08
+            }
+          ]
+        },
+        {
+          "fraction": 0.9,
+          "endSeconds": 1.2925120591123026e-09,
+          "independent200GammaRealImag": [
+            0.3333511256808433,
+            -2.7523768382113357e-07
+          ],
+          "independent200AbsoluteGammaError": 1.7794476269296255e-05,
+          "nortonHoldoutCurrentRelativeError": 3.2300823830852973e-07,
+          "apparentSourceZdiffOhmRealImag": [
+            99.99427949461233,
+            -0.1760805100195067
+          ],
+          "loadCurrentConsistency": [
+            {
+              "RdiffOhm": 25,
+              "loadHvsVoverRRelativeComplexError": 0.011210465616881955,
+              "loadVcmOverVdiff": 1.4482396917365895e-07
+            },
+            {
+              "RdiffOhm": 100,
+              "loadHvsVoverRRelativeComplexError": 0.0009464100500650082,
+              "loadVcmOverVdiff": 9.264741851455707e-08
+            },
+            {
+              "RdiffOhm": 400,
+              "loadHvsVoverRRelativeComplexError": 0.007222868568978822,
+              "loadVcmOverVdiff": 5.974612261990198e-08
+            },
+            {
+              "RdiffOhm": 200,
+              "loadHvsVoverRRelativeComplexError": 0.0025152927812407207,
+              "loadVcmOverVdiff": 4.193983342739628e-08
+            }
+          ]
+        },
+        {
+          "fraction": 1.0,
+          "endSeconds": 1.436123509e-09,
+          "independent200GammaRealImag": [
+            0.33335124208572975,
+            3.112334038851539e-07
+          ],
+          "independent200AbsoluteGammaError": 1.791145663056105e-05,
+          "nortonHoldoutCurrentRelativeError": 3.552816940526267e-07,
+          "apparentSourceZdiffOhmRealImag": [
+            99.9942135015278,
+            -0.17609150421848097
+          ],
+          "loadCurrentConsistency": [
+            {
+              "RdiffOhm": 25,
+              "loadHvsVoverRRelativeComplexError": 0.011210768636900756,
+              "loadVcmOverVdiff": 1.4662937509547773e-07
+            },
+            {
+              "RdiffOhm": 100,
+              "loadHvsVoverRRelativeComplexError": 0.0009463965253797725,
+              "loadVcmOverVdiff": 9.344980294299559e-08
+            },
+            {
+              "RdiffOhm": 400,
+              "loadHvsVoverRRelativeComplexError": 0.0072226779725042415,
+              "loadVcmOverVdiff": 5.8524365933908077e-08
+            },
+            {
+              "RdiffOhm": 200,
+              "loadHvsVoverRRelativeComplexError": 0.0025152723574198128,
+              "loadVcmOverVdiff": 4.375318238086944e-08
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "transferredToDut": false,
+  "boardQualified": false
+}

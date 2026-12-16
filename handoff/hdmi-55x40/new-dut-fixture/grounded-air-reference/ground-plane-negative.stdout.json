@@ -1,0 +1,78 @@
+{
+  "scope": "Actual operator DC resistor network with all transverse PEC edges contracted; isolatedAIRcoupon only, no AC/source incident calibration.",
+  "operatorSha256": "d2e9e0b871c0dde189eadc0d249bbad70353dd6ebd2f5db8a4c0e74403cd344d",
+  "reports": [
+    {
+      "name": "source_P_R",
+      "xmlRohm": 50.0,
+      "equivalentOhmIncludingAllNativePECEdgeUnions": 50.00000068681321,
+      "resistorEdgesBypassedByNativePECPaths": 0,
+      "resistorEdgesRemaining": 30,
+      "otherResistorRemovedForThisDCReadback": true
+    },
+    {
+      "name": "source_N_R",
+      "xmlRohm": 50.0,
+      "equivalentOhmIncludingAllNativePECEdgeUnions": 50.000000686813216,
+      "resistorEdgesBypassedByNativePECPaths": 0,
+      "resistorEdgesRemaining": 30,
+      "otherResistorRemovedForThisDCReadback": true
+    },
+    {
+      "name": "load_P_R",
+      "xmlRohm": 50.0,
+      "equivalentOhmIncludingAllNativePECEdgeUnions": 49.999998648244826,
+      "resistorEdgesBypassedByNativePECPaths": 0,
+      "resistorEdgesRemaining": 90,
+      "otherResistorRemovedForThisDCReadback": true
+    },
+    {
+      "name": "load_N_R",
+      "xmlRohm": 50.0,
+      "equivalentOhmIncludingAllNativePECEdgeUnions": 49.999998648244826,
+      "resistorEdgesBypassedByNativePECPaths": 0,
+      "resistorEdgesRemaining": 90,
+      "otherResistorRemovedForThisDCReadback": true
+    }
+  ]
+}
+{
+  "operatorSha256": "d2e9e0b871c0dde189eadc0d249bbad70353dd6ebd2f5db8a4c0e74403cd344d",
+  "allStarsAndExtendedReferencePlaneContinuous": false,
+  "points": {
+    "sourceStar": {
+      "actualMm": [
+        -21.024972,
+        -16.299995000000003,
+        0.8
+      ],
+      "component": 35409
+    },
+    "loadStar": {
+      "actualMm": [
+        -21.024972,
+        -16.299995000000003,
+        0.45000000000000007
+      ],
+      "component": 35409
+    },
+    "groundPlaneFarPP": {
+      "actualMm": [
+        -20.424972000000018,
+        -15.699995000000015,
+        0.0
+      ],
+      "component": 35973
+    },
+    "groundPlaneFarNN": {
+      "actualMm": [
+        -21.624972000000014,
+        -16.89999500000001,
+        0.0
+      ],
+      "component": 34847
+    }
+  },
+  "scope": "FinitePECplaneAIR reference, not infinity/earth or PCB groundcalibration.",
+  "auditorSha256": "56e1e2cc792fc6d34f742017225b3d68fd974297e8dcd180f368110ef5edfecd"
+}
