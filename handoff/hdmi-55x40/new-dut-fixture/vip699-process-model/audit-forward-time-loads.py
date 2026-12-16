@@ -8,7 +8,7 @@ def ft(v,f,lo,hi):
 for port in meta['sourceAndReceiverPorts']:
  name=port['name'];d={leg+'_'+typ:np.loadtxt(a.run/(name+'_'+leg+'_'+typ),comments='%') for leg in ['P','N'] for typ in ['ut','it']};assert all(np.isfinite(v).all() and np.all(np.diff(v[:,0])>0) for v in d.values());lo=max(v[0,0] for v in d.values());hi=min(v[-1,0] for v in d.values());ts=d['P_ut'][:,0];ts=ts[(ts>=lo)&(ts<=hi)];v={key:np.interp(ts,q[:,0],q[:,1]) for key,q in d.items()};vd=v['P_ut']-v['N_ut'];vc=(v['P_ut']+v['N_ut'])/2;idd=(-v['P_it']+v['N_it'])/2;ic=-v['P_it']-v['N_it'];mode={}
  for label,V,I,Z in [('d',vd,idd,100.),('c',vc,ic,25.)]:
-  proxy=V*V/Z;total=np.trapezoid(proxy,ts);tail=ts>=ts[0]+.8*(ts[-1]-ts[0]);peak=float(max(abs(V)));mode[label]={'peakTestVoltage':peak,'finalAbsOverPeak':float(abs(V[-1])/peak) if peak else None,'last20percentV2OverRProxyFraction':float(np.trapezoid(proxy[tail],ts[tail])/total) if total else None,'signedWorkIntoModelJoulesProxy':float(np.trapezoid(V*I,ts))}
+  proxy=V*V/Z;total=np.trapezoid(proxy,ts);tail_start=ts[0]+.8*(ts[-1]-ts[0]);tail_t=np.r_[tail_start,ts[(ts>tail_start)&(ts<ts[-1])],ts[-1]];peak=float(max(abs(V)));mode[label]={'peakTestVoltage':peak,'finalAbsOverPeak':float(abs(V[-1])/peak) if peak else None,'last20percentV2OverRProxyFraction':float(np.trapezoid(np.interp(tail_t,ts,proxy),tail_t)/total) if total else None,'signedWorkIntoModelJoulesProxy':float(np.trapezoid(V*I,ts))}
  loads=[]
  if name!=drive:
   for leg in ['P','N']:
