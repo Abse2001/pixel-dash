@@ -1,0 +1,35 @@
+{
+  "scope": "Final read-only source/result/formula sanity extension of7ffeda0. No solver/newaccuracycase; no field/channel/physicalcertification.",
+  "siPacketCommit": "cd07101",
+  "inputsSha256": {
+    "refine-small.py": "dfaf195786eb4c8ef7b30edd142c47bfbfa2f3c6511340a6e71e6f6e63deddde",
+    "refinement.json": "b7069662af2247e73b614f0f29564cd240c2e5bc85f811835570502528b1312d",
+    "check-far-boundary.py": "553870a8ea21fb4da55447ecda46a55033fff671e089b6d3eb7683a45f068e82",
+    "far-boundary.json": "e47ef7289268452410b1f6c9c48de6159ec0d3b6c5fd8f859108c0e23b600009",
+    "README.md": "2125431ffcdbcb6e55be91f9d1454b3e58f38739bc7180e0c92ae3b9d97431ef",
+    "assessment.json": "1e9c6cbbda1a7a2fa0a9f07f1bffd23c8fe4214bba58a11da90eb8027afa8acb"
+  },
+  "allSixComparedFilesEqualPublishedCandidateCopy": true,
+  "fineRefinementRows": [
+    {
+      "lane": "TX1",
+      "old5umOhm": 96.04400819329145,
+      "new2p5umOhm": 94.64885343761213,
+      "changeOhm": 1.3951547556793145
+    },
+    {
+      "lane": "TX2",
+      "old5umOhm": 104.4312794093512,
+      "new2p5umOhm": 103.589913481497,
+      "changeOhm": 0.8413659278541985
+    }
+  ],
+  "farBox5umOldOhm": 104.4312794093512,
+  "farBox5umNewOhm": 104.85966470713055,
+  "farBoxDifferenceOhm": 0.428385297779343,
+  "sourceRefineUsesSameSolverFunctionAndSelectedCases": true,
+  "farBoxOnlySensitivityOriginalPlusMinus2mmGroundIntervalsRetained": true,
+  "moderatePcbOnlyLikely720p60VerdictReasonable": true,
+  "noObviousNewRoutingFixProven": true,
+  "notFullSystemOrProductionGuarantee": true
+}
