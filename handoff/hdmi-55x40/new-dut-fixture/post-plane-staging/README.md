@@ -41,16 +41,35 @@ python3 /absolute/fresh-model-stage/tools/preprocess-post-plane-memfd-v3.py \
   /absolute/fresh-model-stage/model
 ```
 
-This is real native operator generation; it was NOT executed by the staging test. It needs the runtime's native shared libraries, NumPy and the recorded AABB shim. Inspect its final receipt; an exit/log/size marker alone is insufficient. Then perform actual output audits (strict decoder requires VTK9.3.1/NumPy; topology auditor requires NumPy/SciPy):
+This is real native operator generation; it was NOT executed by the staging test. It needs the runtime's native shared libraries, NumPy and the recorded AABB shim. Inspect its final receipt; an exit/log/size marker alone is insufficient. Then perform actual output audits (strict decoder requires VTK9.3.1/NumPy; topology auditor requires NumPy/SciPy and Shapely2 with contains_xy):
 
 ```sh
 python3 /absolute/fresh-model-stage/tools/decode-operator.py \
   /absolute/fresh-model-stage/model/operator_dump.vtr \
   --output /absolute/fresh-model-stage/model/strict-decode.json
+# Check the uncompressed ALL context before the potentially expensive auditor.
+python3 -c "import gzip,hashlib,sys; f=gzip.open(sys.argv[1],'rb'); assert hashlib.file_digest(f,'sha256').hexdigest()=='3ef6c35a97954a011dcdc3f4c10eeee4eecfba746458b4d6007050f857cd3559'" /absolute/ALL.json.gz
 python3 /absolute/fresh-model-stage/tools/audit-post-plane-topology.py \
-  /absolute/fresh-model-stage/model
+  /absolute/fresh-model-stage/model /absolute/ALL.json.gz
 ```
 
 Compare all five vector and three coordinate payload hashes/shapes/dtypes/dimensions with the committed independent decode signatures, and all13 topology flags plus16 actual resistors/foreign samples with the admitted parent. Retain actual new full-file hashes as provenance; do not assume the whole VTK file is byte-identical merely because payloads match. Check final hash lifecycle and writer completeness independently. A failed/partial decode or topology result is not admission.
 
 Only after those actual checks pass may a **new, separately reviewed operator-parity/admission record** bind the regenerated operator, its actual receipt/topology hashes and the numerical peer. The old frozen admission cannot be relabeled as that fresh result. Finally a separately authorized fresh-output pilot may consume those records through the pinned throughput runner. This helper does not fabricate a fresh admission, authorize a field job, or bypass that boundary. Existing-operator mode remains available only for the exact already admitted operator and its original records.
+
+### Required topology context
+
+The topology auditor requires **two positional arguments**: the generated model directory and the ALL context gzip. Omitting the second argument would raise IndexError after decoding the operator. Its foreign-copper sampling uses Shapely2 `contains_xy`, so NumPy/SciPy alone are insufficient.
+
+The exact local ALL gzip is41,069,830bytes and is NOT included in Git. Its required uncompressed digest is3ef6c35a97954a011dcdc3f4c10eeee4eecfba746458b4d6007050f857cd3559. Regenerate it only in a separately coordinated quiet/resource window, using the committed producer below and exact native4f reconstructed via the current review kit. This producer launches no EM solver, but can write a substantial context; it was not run by this staging test.
+
+```sh
+python3 handoff/hdmi-55x40/new-dut-fixture/common-whole-board/extract-common-context.py \
+  /absolute/native4f.circuit.json.gz /absolute/new-context \
+  --expected-sha256 4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6 \
+  --pad-helper source/pipeline/module/native_pad_geometry.py \
+  --expected-helper-sha256 ab0420bd220a04041d5684c25c743d108a51a6606f5f919f66fe449e71c5257c \
+  --whole-board
+```
+
+Verify the resulting uncompressed context digest before auditing. Exact cross-version context regeneration remains unverified in this checkpoint; do not silently substitute a different context or borrow the old foreign-alias result. Preserving the essential EP gzip closes the model-input availability gap, not this separate topology-context/runtime dependency.
