@@ -1,5 +1,7 @@
 # Exact4f fabrication and procurement sheet
 
+**Current first-prototype production files:** [prototype-order/README.md](../prototype-order/README.md). The later packet adds a compliant routed panel, published80 µm process selection, full53-MPN audit and explicit same-device PMIC carrier-only overlay. This earlier single-unit sheet is retained as source/history; its former supplier-email prerequisite is superseded. Use the later panel BOM/CPL/ZIP together rather than mixing them with this single-unit CPL.
+
 This is the existing routed MS7210 board, native4f2e744a, with MS108. It selects no new chip, part, geometry or CPL angle. [File index with exact hashes](file-index.json) points to the existing Gerber ZIP, corrected-identity engineering BOM, native-angle CPL and manufacturer-TOP proposal. Nothing was re-exported or ordered. [Independent route-identity receipt](original-route-identity-peer.json) confirms all57 selected TMDS trace/via records remain exactly equal to the recovered routed original.
 
 ## Concrete fabrication data

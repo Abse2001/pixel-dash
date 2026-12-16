@@ -1,0 +1,84 @@
+{
+  "scope": "Fresh bounded QUICK prototype SI regression; actual4f unit geometry. No fullboardEM, no compliance guarantee.",
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "allFourGeometryAndTimingScreensExecuted": true,
+  "fourActual2DNominalSlices10And5umExecuted": true,
+  "freshNumericResultsExactlyEqualPriorSameAlgorithm": true,
+  "freshGeometryResultsExactlyEqualPrior": true,
+  "exact57OriginalRecordsBindingPassed": true,
+  "rows": [
+    {
+      "lane": "TX0",
+      "PTraceMm": 16.26481135066491,
+      "NTraceMm": 16.136831245764306,
+      "traceMismatchMm": 0.12798010490060463,
+      "traceOnlySkewPsAtEr4p7": 0.9254877780394424,
+      "dataUIFraction": 0.0006871746751942859,
+      "viasPerLeg": [
+        2,
+        2
+      ],
+      "nominalRepresentativeZdiff5umOhm": 107.53213705270032,
+      "nominalRepresentativeZdiff10umOhm": 109.02333978077812,
+      "layer": "inner3"
+    },
+    {
+      "lane": "TX1",
+      "PTraceMm": 15.903888515867044,
+      "NTraceMm": 15.469052139341638,
+      "traceMismatchMm": 0.4348363765254053,
+      "traceOnlySkewPsAtEr4p7": 3.144518065786633,
+      "dataUIFraction": 0.002334804663846575,
+      "viasPerLeg": [
+        2,
+        2
+      ],
+      "nominalRepresentativeZdiff5umOhm": 96.04400819329145,
+      "nominalRepresentativeZdiff10umOhm": 106.2724124342868,
+      "layer": "inner1"
+    },
+    {
+      "lane": "TX2",
+      "PTraceMm": 18.323562399819124,
+      "NTraceMm": 18.032762558679472,
+      "traceMismatchMm": 0.29079984113965196,
+      "traceOnlySkewPsAtEr4p7": 2.102918254673878,
+      "dataUIFraction": 0.0015614168040953543,
+      "viasPerLeg": [
+        2,
+        2
+      ],
+      "nominalRepresentativeZdiff5umOhm": 104.4312794093512,
+      "nominalRepresentativeZdiff10umOhm": 114.97259760981746,
+      "layer": "inner1"
+    },
+    {
+      "lane": "CLK",
+      "PTraceMm": 15.171703852725704,
+      "NTraceMm": 14.112248087653468,
+      "traceMismatchMm": 1.0594557650722365,
+      "traceOnlySkewPsAtEr4p7": 7.66145146317308,
+      "dataUIFraction": 0.005688627711406011,
+      "viasPerLeg": [
+        2,
+        2
+      ],
+      "nominalRepresentativeZdiff5umOhm": 107.45351432159558,
+      "nominalRepresentativeZdiff10umOhm": 108.9485850598146,
+      "layer": "inner3"
+    }
+  ],
+  "assessment": "Favorable for a first protected prototype: short routes, small trace-only pair skew, representative nominal impedance near100ohm. Moderate confidence PCB-only; no obvious TMDS routing showstopper from this screen.",
+  "limits": [
+    "Actualchip/PCLK/receiver/cable/eye/BER notverified.",
+    "2D fixed+0.5/-0.5V projection is not exact asymmetric mixed-mode eigenvalue; foreignmetal/pads/vias/longitudinalchanges omitted.",
+    "Finite groundedfarbox, nominalstack, no manufacturing-corner certification.10-to5um resolution shift is retained, not hidden.",
+    "Panel translation and carrierR-toT procurement ECO do not enter this unit-geometry screen; independent CAM/BOM review owns those."
+  ],
+  "longFDTDLaunched": false,
+  "boardModified": false,
+  "hdmiCompliancePassed": false,
+  "numpy": "2.5.5",
+  "scipy": "1.16.3",
+  "shapely": "2.1.2"
+}

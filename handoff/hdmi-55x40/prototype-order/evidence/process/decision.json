@@ -1,0 +1,59 @@
+{
+  "basisCommit": "feec68d97031df5ff20a2a9c5dcbc2403a4ba181",
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "gerberSha256": "20440176411668adb043c991ee05dbdd0152232e2d82d7c59cec68e7001e1cf3",
+  "scope": "Targeted published-rule and engineering first-prototype process selection; root integrates; no new complete DRC/export/solver or physical verification.",
+  "viaCentralCapabilityCheck": "pass: .15/.25 multilayer and .15-.55 filled/capped6L+",
+  "selectedProcess": {
+    "viaFill": "nonconductive-epoxy-filled copper-capped all1027 bothfaces within existingland envelopes",
+    "stencilThicknessUm": 80,
+    "uniformStencil": true,
+    "fittedAperturesUnchanged": true,
+    "stepStencil": false,
+    "jetSupplement": false,
+    "powder": "Type5, nominal15-25um, actualpasteTDS controls",
+    "prototypeStartingPrintSpeedMmPerS": 25,
+    "prototypeStartingBladePressureNPerMm": 0.3,
+    "prototypeStartingSeparationSpeedMmPerS": 1,
+    "zeroGapContactPrint": true,
+    "settingsArePublishedRangeEngineeringStartingChoiceNotExecutedMachineRecipe": true
+  },
+  "apertureScreens": {
+    "minimumAR80": 0.6851287673417283,
+    "below066At80": 0,
+    "minimumWidthMm": 0.175,
+    "minimumAspect80": 2.1875
+  },
+  "connectorVolume": {
+    "areaMm2": 0.13216,
+    "volume80Mm3": 0.0105728,
+    "volume120Mm3": 0.0158592,
+    "volume80ToSameAperture120Ratio": 0.6666666666666666,
+    "hiroseIllustrated40PosPlugRecommendedVolumeMm3": 0.0121,
+    "volume80ToIllustratedRecommendationRatio": 0.8737851239669422,
+    "illustrationNotExact100PinFootprintQualification": true,
+    "uniform80IsExplicitThicknessRecommendationDeparture": true
+  },
+  "hardServicePackagingGap": "Standard PCBA minimum70x70 and rails/fiducials needed; 55x40 singleboard must be panelized by release stream",
+  "firstPrototypeInspectionsNotAdvanceVendorApprovalGate": true,
+  "vendorContactAuthorized": false,
+  "vendorContactPerformed": false,
+  "factoryJobAcceptedClaim": false,
+  "yieldQualifiedClaim": false,
+  "hardwarePassClaim": false,
+  "orderPerformed": false,
+  "retainedEvidence": [
+    {
+      "path": "handoff/hdmi-55x40/manufacturer-review/evidence/process/measurements.json",
+      "sha256": "aa9201fe72de9b796c56a0da576a51e4f55471c7d53459b55404879c357f80f0"
+    },
+    {
+      "path": "handoff/hdmi-55x40/manufacturer-review/evidence/process/actual-paste-measurements.json",
+      "sha256": "c084129b5c32d0c2efa4ef03b3bb41e715e9d15f35c3387badb996ac308eb977"
+    },
+    {
+      "path": "handoff/hdmi-55x40/manufacturer-review/evidence/process/all-via-cap-clearance.json",
+      "sha256": "19e615575a8389ec7dc514264f5c11005ef49fc752360934af2265c11ca9f5a4"
+    }
+  ]
+}

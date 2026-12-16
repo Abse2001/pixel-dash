@@ -1,0 +1,65 @@
+{
+  "manufacturer": "Texas Instruments",
+  "PDF": {
+    "id": "TI-PDF",
+    "url": "https://www.ti.com/lit/ds/symlink/tps65217.pdf",
+    "requestedAtUtc": "2026-12-16T13:59:56.734004+00:00",
+    "httpStatus": 200,
+    "bytes": 2115147,
+    "sha256": "2de40c068b123c9dd77bee69d41164725df89c13e2b3c15719412d98f531d5e3",
+    "headers": {
+      "Date": "Wed, 16 Dec 2026 13:59:57 GMT",
+      "Age": null,
+      "Content-Type": "application/pdf"
+    },
+    "completedAtUtc": "2026-12-16T13:59:57.701414+00:00"
+  },
+  "extractedTextSha256": "75fb33bb1af98f84f53edb676dd7eac10df56d60e7e54d067b23fbadfe784b97",
+  "orderingRows": {
+    "TPS65217DRSLR": {
+      "page": 86,
+      "exactOrderingRowSha256": "02f1d93681ce87c1ac1a744fc64b36ed2c6bad2721b96c35406fb125f4ef4695",
+      "package": "VQFN RSL48",
+      "carrierQuantity": 2500,
+      "carrier": "LARGE T&R",
+      "finish": "NiPdAu",
+      "MSL": "3/260C/168HR",
+      "temperatureC": [
+        -40,
+        105
+      ],
+      "marking": "TPS65217D"
+    },
+    "TPS65217DRSLT": {
+      "page": 86,
+      "exactOrderingRowSha256": "f2fc186a9b339631bb0196ac6faad63f641f81cc2c6f42740cb18553aba71542",
+      "package": "VQFN RSL48",
+      "carrierQuantity": 250,
+      "carrier": "SMALL T&R",
+      "finish": "NiPdAu",
+      "MSL": "3/260C/168HR",
+      "temperatureC": [
+        -40,
+        105
+      ],
+      "marking": "TPS65217D"
+    }
+  },
+  "reciprocalCarrierGrouping": [
+    {
+      "id": "TI-R",
+      "sha256": "5ee38b12e77d5315a51409e99702acd877ab795eb26af78817812293466bdfc7",
+      "reciprocalExactCarrierGroupingVerified": true
+    },
+    {
+      "id": "TI-T",
+      "sha256": "416ddb7acfce4bff178964e82f49d461abb77f1da21b8380a2f99c652f67bbab",
+      "reciprocalExactCarrierGroupingVerified": true
+    }
+  ],
+  "sourceReceipt": "pmic-primary-fetch-receipt.json",
+  "sourceReceiptSha256": "f2e9ae24a7f36dbc92f4eb7e7cef19049f0d4a8ab26d62a2124d95b69134b699",
+  "sameDVariantSameRSL48": true,
+  "onlyOrderingDifference": "carrier quantity2500 vs250; no device variant change",
+  "originalHTTPReceiptUnmodified": true
+}

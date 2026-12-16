@@ -1,0 +1,13 @@
+# Final current-archive peer: ready engineering prototype inputs
+
+**No remaining material correction identified. Current files are ready inputs for the first protected engineering prototype.** This is not a physical/full-load product guarantee or an order action.
+
+Final archive SHA256 **32e479c9f60693415f26a6e3f8a6780e677334c14151ff42f02910978a6093b6**, builder **b3d8b8261fb6541e60780d419677d66e4eebc5f617f93f726377c1967122287b**, checker **b2567ccca4fbaf45431c527ab1d714e4a18e65b157d192a9e070e94aa967fee7**. Actual completed readback92a39c7682206054f0dc267aae7ef9e27ab998ae158df6c9eb48f04c02d3a0e5 passes14nonprofile production files,1060references,136×106profile/channel/tab checks and nominal routed-edge copper rule. This peer read the completed receipt instead of duplicating its full CAM parse.
+
+The only post-profile-peer production correction moves G90 before the Excellon header terminator. Both actual production drills now have exactly one G90 in the header: plated line11 beforeterminator12,NPTH11 before13. The checker globally treats SyntaxWarning as error, temporarily captures only the pinned legacySOURCE comparison warning and requires its exact knownG90 message; production parsing occurs outside that exception. Thus a legacy-source warning is not being blanket-waived for new output.
+
+Actual profile hash **b00c669b4a8ea66aaeb630903166f0e59918ad448b3450ee6e4d6720d1679e75** is unchanged, so the independent actual16open-channel/16solid-tab/unit-material/fiducial/tooling checks remain applicable. The final package has15production members; excluding two optional legacyFab drawings removes no production copper/mask/paste/profile/drill data. Literal translated images avoid the earlier SR reader issue.
+
+Re-read current ORDER-SETTINGS and README: they consistently specify a customer-supplied136×106routed2×2panel, no repanelization/scores/mousebites, supported final tab milling, uniform80µm prototype process with declaredconnector-volume recommendation deviation, exactsame-D-device PMIC carrier-only overlay, normal placement-preview/procurement handling and protected bring-up. No vendor email is required. Machine-library preview, actual purchased stock and first-articleQC are normal execution checks.
+
+The current machine-readable readiness result is true and bound to this archive; its physical qualification and full600mA-each guarantee flags remain false. This is the correct distinction for a first characterization prototype. No board/chip change, further solver or firmware build is justified. No contact, upload, payment or order occurred. See FINAL-CURRENT-PEER.json for all hashes and actual-header facts.

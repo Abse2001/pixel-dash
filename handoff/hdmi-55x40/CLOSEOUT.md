@@ -1,38 +1,23 @@
-# Original MS7210: quick feasibility closeout
+# Original MS7210 — first-prototype order files ready
 
-**The original PCB is fully routed.** We are assessing whether native **4f2e744a / MS108** is a plausible working 720p60 prototype, retaining reviewed checkpoint **9e9e842**. Full formal simulation accuracy is not required for this first assessment. The ADV alternative remains parked.
+**The original 55 ×40 mm MS7210 board remains fully routed. The engineering-prototype order files are now ready under the documented published-rule process choices.** Use the [current prototype packet](prototype-order/README.md), its [passing readiness receipt](prototype-order/order-readiness.json) and [order selections](prototype-order/ORDER-SETTINGS.md). No order, payment, factory contact or upload occurred. Production electrical qualification remains open.
 
-**Current engineering judgement: likely to work as a nominal 720p60 prototype, with moderate PCB-only confidence.** The completed four-lane screen found no obvious routing blocker. Physical operation remains unproven; no new chip or speculative routing fix is supported. [Fast screen and assumptions](ms-fast-hdmi-screen/README.md) · [Independent peer](fast-screen-independent-peer/README.md)
+The final native remains **4f2e744a**, retaining all 57 original TMDS trace/via records exactly. MS108 remains the engineering image. No HDMI chip, unit copper or firmware redesign was made.
 
 ## Finished
 
-- [Routing/export](ms-connector-paste/actual-export-4f2e/README.md): **206 nets, 0 opens, 0 shorts; 19 production-export checks pass**, including CAM readback. Engineering Gerbers and BOM/CPL exist.
-- [Four-lane fast screen](ms-fast-hdmi-screen/README.md): representative nominal differential impedance **94.6–107.5Ω**, trace-only skew **0.93–7.66ps** (maximum0.57% of the data UI). Small refinements support a near-100Ω estimate; launches, actual devices/cable and manufacturing corners remain outside this screen.
-- [MS108 firmware](ms108-wire-order/README.md): **110 static checks pass**; corrected register byte order matches all50 executable-reference transactions.
-- [Source/context replay](new-dut-fixture/post-plane-staging/context-replay/replay.json): exact input hashes reproduce. Numerical setup passes eight array comparisons/13 topology checks; paired pilots match all90 arrays. These are engineering checks, not hardware results.
+- Original real export:206 connected nets,0 opens/shorts,19 checks including CAM passed.
+- Added a **136 ×106 mm routed 2 ×2 manufacturing panel** with rails/fiducials/tooling. Each finished unit stays55 ×40. V-score was rejected against actual copper setbacks; the generated panel has open perimeter channels and solid tabs for supported final milling.
+- Actual 15-member production ZIP readback: all 14 nonprofile files equal four original images plus the specified rail objects. Profile,16 channel / 16 tab probes,29,698 conductor edge checks and 1060 BOM/CPL mappings pass. Independent profile/code review agrees.
+- All 53 sourcing identities audited. Four historical zero-stock pairs found; three have exact external routes. The fourth is resolved in an explicit **TPS65217DRSLR→DRSLT** assembly procurement overlay: TI proves the same TPS65217D/RSL48 device, different reel quantity. No pin/net/software change. Inventory is unreserved.
+- Selected published 80 µm stencil process. Its reduced connector volume versus Hirose's 120 µm recommendation is an explicit prototype process choice, with first-build joint/SPI inspection. No invented jet process or supplier-email gate.
+- **Fresh four-lane quick simulations rerun:** representative 5 µm impedance 96.0–107.5Ω, trace-only skew 0.93–7.66ps; favorable moderate-confidence PCB-only assessment. No long FDTD restart or HDMI-compliance claim.
+- MS108's original build passed 110 checks. Final image compressed/raw stream hashes match;50 actual init-script dry-run transactions match the reference and reject the old byte order. No physical boot claim.
 
-## Remaining work and minimum exits
+## Normal order flow and first hardware
 
-| Item | Minimum exit |
-|---|---|
-| **Fab/assembly process — before prototype order** | Reviewed six-layer/drill/plating and filled/capped via-in-pad process; controlled stencil plan for small apertures and80.09697% connector paste; carrier mating clearance. Verify print/joints on first articles. |
-| **Parts/CPL — before prototype order** | Exact-part routes identified: fresh Mouser listings show both previously missing selected MPNs. No reservation or factory sourcing acceptance. All265 placements now match native data; factory pin-1/library-zero translation still requires the assembler's returned preview. |
-| **Power guarantee — still open** | Keep both600mA-each targets. Establish the intended workload/current bound and each input contact's≤0.3A limit with sharing/uncertainty. A protected/current-limited prototype can measure this. The declared stress lower bound≥1.84681A exceeds the necessary1.8A aggregate limit; it is **not a measured normal-workload failure** or a selected PCB fix. |
+When an order is separately authorized, match exact quantities/attrition/stock and review the ordinary placement/CAM preview against the supplied pin1/A1/profile witnesses. These are standard checkout steps; advance supplier email is not required. Keep receiving, moisture, paste/joint/X-ray, paired-header registration and controlled depaneling instructions.
 
-[Concrete fabrication/procurement sheet](original-ms-order-packet/README.md) · [Prototype/bench matrix](original-ms-preorder-decision/README.md)
+On protected first hardware measure PCLK/data, actual HDMI/EDID/HPD/CEC, boot/DDR, current sharing and thermal/transient behavior. **The full 600 mA-each output guarantee remains unproven**: retained internal stress assumptions exceed the necessary 1.8 A input-contact aggregate limit even ideally; that is not measured normal consumption. Never exceed 0.300 A per contact to test it or silently waive the target. [Power/bench matrix](original-ms-preorder-decision/README.md).
 
-## Manufacturer review prepared
-
-[Single reproducible review package and unsent request](manufacturer-review/README.md) now bind the unchanged Gerbers/BOM/CPL to all265 placement witnesses, the official CM4IO numbered connector array, an all1027-via nominal cap-clearance check and actual-paste stencil measurements. The package supplies an explicit filled/capped process and a qualified-printing proposal; it does not claim the factory has accepted either. A broad step near J2 is not a supported shortcut. Both exact sourcing gaps have fresh positive distributor listings; no parts were reserved or substituted. No factory contact, upload or order occurred.
-
-## After a prototype exists
-
-Measure mounted PCLK/data timing and levels, actual HDMI/EDID/HPD/CEC, power/contact sharing and temperature. Perform first-power/brownout, hardware boot, memory stress and DDR calibration. These are first-hardware checks; they cannot be measured before building the prototype.
-
-## Time and next action
-
-The long capture was intentionally stopped and preserved: last logged6,923steps; actual final step unknown. It is not a completed capture or RF pass. The fast screen is now complete. A full95,934-step capture or formal HDMI compliance is **not a universal pre-order gate** for this requested nominal assessment. [Intentional-stop receipt](new-dut-fixture/post-forward-user-stop/intentional-stop.json) is retained.
-
-**Total release ETA remains unknown** until the power and manufacturing/procurement decisions close. Immediate action: close the actual fab/parts/CPL decisions and use a protected prototype test plan. This page does not approve or place an order.
-
-[Full reviewed kit and receipts](ms-current-review-kit/README.md)
+The earlier [unsent review package](manufacturer-review/README.md) is preserved as history. Its proposed email acceptance requirement is superseded by the user's published-rule direction and the current prototype packet. Actual product qualification still requires first-hardware evidence; it is not a circular prerequisite for ordering the first protected prototype.

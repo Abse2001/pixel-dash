@@ -1,5 +1,7 @@
 # Prototype ordering decision — original MS7210
 
+**Later completed preparation:** the [current prototype-order packet](../prototype-order/README.md) and [passing file-readiness result](../prototype-order/order-readiness.json) supersede the historical unresolved manufacturing/parts and unfinished fast-screen states below. The protected power/bench obligations remain valid. The unit native/MS108 are unchanged; the new manufacturing panel and same-device PMIC carrier overlay are explicit. No pre-order supplier email is required.
+
 **Scope update:** the user now requests a fast nominal engineering-feasibility assessment. See [one-page closeout](../CLOSEOUT.md). Full EM convergence/compliance is not a universal pre-order gate; existing evidence is preserved.
 
 Based only on reviewed checkpoint **9e9e842**, native **4f2e744a**, and **MS108**. No new test/search/solver. The design, artwork, BOM and image are together in the handoff. The original board is fully routed:276/276 sources placed,206nets,zero opens/shorts. **It is not yet a factory-ready or electrically qualified release.** No additional board redesign is supported by the existing evidence.

@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "expectedMpn": "TPS65217DRSLT",
+  "expectedSku": "595-TPS65217DRSLT",
+  "offerUrlAndBrandBound": true,
+  "controls": [
+    {
+      "mutation": "wrong-R-vs-T-MPN",
+      "rejected": true
+    },
+    {
+      "mutation": "wrong-R-vs-T-SKU",
+      "rejected": true
+    },
+    {
+      "mutation": "wrong-R-vs-T-offer-URL",
+      "rejected": true
+    }
+  ],
+  "originalReceiptSha256": "d78bcc9d75a2fa69115ae134c1488140540400c82ea93a4f037207d868b6d46c",
+  "originalReceiptUnmodified": true,
+  "stockReserved": false,
+  "stockGuaranteed": false
+}

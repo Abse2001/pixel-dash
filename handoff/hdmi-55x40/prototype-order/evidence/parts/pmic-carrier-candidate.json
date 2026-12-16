@@ -1,0 +1,127 @@
+{
+  "selectedMpn": "TPS65217DRSLR",
+  "candidateMpn": "TPS65217DRSLT",
+  "reference": "U_PMIC",
+  "quantityPerBoard": 1,
+  "engineeringCandidate": "manufacturer-proven same TPS65217D device, carrier quantity only; proposed for root review",
+  "canonicallyAdopted": false,
+  "canonicalBomChanged": false,
+  "geometryChange": false,
+  "softwareChange": false,
+  "HDMIChipChange": false,
+  "sources": [
+    {
+      "url": "https://www.ti.com/product/TPS65217/part-details/TPS65217DRSLR",
+      "basis": "manufacturer carrier options expressly identify DRSLT as same device in different carrier"
+    },
+    {
+      "url": "https://www.ti.com/product/TPS65217/part-details/TPS65217DRSLT",
+      "basis": "reciprocal carrier options and RSL48 identity"
+    },
+    {
+      "url": "https://www.ti.com/lit/ds/symlink/tps65217.pdf",
+      "revision": "SLVSB64I March2018; orderingaddendum current fetched page86",
+      "basis": "shared RSL48 pinout p5, TPS65217D variant p4 and CHIPID0110 p45; ordering rows p86 match except carrier250/2500"
+    }
+  ],
+  "sameDeviceFacts": {
+    "variant": "TPS65217D, not A/B/C/0",
+    "package": "RSL48 VQFN6x6mm 0.4mm pitch; same shared pinout",
+    "leadFinish": "NiPdAu both",
+    "temperatureC": [
+      -40,
+      105
+    ],
+    "MSL": "Level3 260C168HR both",
+    "marking": "TPS65217D both",
+    "carrierQuantity": {
+      "DRSLR": 2500,
+      "DRSLT": 250
+    },
+    "pin1TapeQuadrant": "Q2 for RSL; confirm delivered tape/library as assembly step"
+  },
+  "freshPublicCandidate": {
+    "route": "Mouser-carrier-alternate",
+    "url": "https://www.mouser.com/en/ProductDetail/Texas-Instruments/TPS65217DRSLT?qs=%252BrH4t%252BeVZ2Oiau1D1HzNog%3D%3D",
+    "requestedAtUtc": "2026-12-16T13:57:03.704595+00:00",
+    "method": "ordinary anonymous HTTP GET; default urllib headers; no cookies/auth",
+    "httpStatus": 200,
+    "headers": {
+      "Date": "Wed, 16 Dec 2026 13:57:05 GMT",
+      "Age": null,
+      "Cache-Control": "max-age=0, no-cache, no-store",
+      "Content-Type": "text/html; charset=utf-8"
+    },
+    "completedAtUtc": "2026-12-16T13:57:05.297748+00:00",
+    "responseSha256": "187d82e9f697620b44ec7889f34bfff6553a587244bf5ccf7c0343bc9ffd4b9c",
+    "responseBytes": 251416,
+    "products": [
+      {
+        "@type": "Product",
+        "name": "Texas Instruments TPS65217DRSLT",
+        "mpn": "TPS65217DRSLT",
+        "sku": "595-TPS65217DRSLT",
+        "brand": "Texas Instruments",
+        "offers": {
+          "@type": "Offer",
+          "availability": "https://schema.org/InStock",
+          "inventoryLevel": 25,
+          "url": "https://www.mouser.com/en/ProductDetail/Texas-Instruments/TPS65217DRSLT?qs=%252BrH4t%252BeVZ2Oiau1D1HzNog%3D%3D"
+        }
+      }
+    ],
+    "title": [
+      "TPS65217DRSLT Texas Instruments | Mouser "
+    ],
+    "exactMpnPresent": true,
+    "positiveExactQuantityEstablished": true,
+    "evaluatedExactMpn": "TPS65217DRSLT",
+    "derivedFlagScope": "Exact candidate T MPN/SKU/Offer binding; source helper flag evaluated selected R, so original receipt remains false and unchanged.",
+    "originalReceiptFile": "pmic-bounded-routes.json",
+    "originalReceiptSha256": "d78bcc9d75a2fa69115ae134c1488140540400c82ea93a4f037207d868b6d46c"
+  },
+  "requiresRootReviewBeforeAdoption": true,
+  "requiresAssemblerAcceptance": true,
+  "noReservation": true,
+  "productionOrManufacturingApproval": false,
+  "candidateEvidenceValidation": {
+    "passed": true,
+    "expectedMpn": "TPS65217DRSLT",
+    "expectedSku": "595-TPS65217DRSLT",
+    "offerUrlAndBrandBound": true,
+    "controls": [
+      {
+        "mutation": "wrong-R-vs-T-MPN",
+        "rejected": true
+      },
+      {
+        "mutation": "wrong-R-vs-T-SKU",
+        "rejected": true
+      },
+      {
+        "mutation": "wrong-R-vs-T-offer-URL",
+        "rejected": true
+      }
+    ],
+    "originalReceiptSha256": "d78bcc9d75a2fa69115ae134c1488140540400c82ea93a4f037207d868b6d46c",
+    "originalReceiptUnmodified": true,
+    "stockReserved": false,
+    "stockGuaranteed": false
+  },
+  "candidateLcscIdentity": {
+    "mpn": "TPS65217DRSLT",
+    "code": "C544571",
+    "manufacturer": "TI",
+    "package": "VQFN-48-EP(6x6)",
+    "url": "https://www.lcsc.com/product-detail/C544571.html",
+    "evidenceMethod": "public primary web-page open today; exact identity table lines1260-1265",
+    "observedAtUtc": "2026-12-16T14:00:47.429544+00:00",
+    "directAnonymousHTTPStatus": 403,
+    "inventory": null,
+    "stockConfirmed": false,
+    "notSelectedRCode": "C702315",
+    "schemaBytesUnavailable": true
+  },
+  "manufacturerProofFile": "pmic-manufacturer-proof.json",
+  "manufacturerProofSha256": "9347e7668c9d7959b3f884f14eb404c9824ca7d04211324e71c5b6da91a86747"
+}
