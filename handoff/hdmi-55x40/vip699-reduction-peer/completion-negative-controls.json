@@ -1,0 +1,24 @@
+{
+  "readerSha256": "3c333e14b80c093a141d2ccea54e2a05e067c99ad75d01f6f464d37cde5658eb",
+  "controls": [
+    {
+      "case": "exit-zero-but-guarded",
+      "nonzeroExit": 1,
+      "outputNotCreated": true,
+      "lastError": "AssertionError"
+    },
+    {
+      "case": "exit-zero-but-short",
+      "nonzeroExit": 1,
+      "outputNotCreated": true,
+      "lastError": "AssertionError"
+    },
+    {
+      "case": "normal-exit-missing-proof",
+      "nonzeroExit": 1,
+      "outputNotCreated": true,
+      "lastError": "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/tmpt9gdkn94/solver.log'"
+    }
+  ],
+  "noSolverOrLiveCaptureRead": true
+}
