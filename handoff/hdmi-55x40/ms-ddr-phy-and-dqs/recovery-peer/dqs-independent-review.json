@@ -1,0 +1,80 @@
+{
+  "sourceSha256": "bc4a6e4c223cec65ce668f77f56a48ebb1752c36b8073c03d0df713c35678416",
+  "reviewerSha256": "795c05e17613e8304985539a06c2dc7003af4c052391ff056b92aa1de75fc291",
+  "manifestFileCountVerified": 13,
+  "stockNumericalModuleImportedUnchanged": true,
+  "allPrintedRowsEqualStored": true,
+  "allRowPredicatesRecomputed": true,
+  "summaryIndependentlyRecomputed": {
+    "write": {
+      "cases": 48,
+      "maxSettledThresholdPs": 327.0,
+      "minimumSettledTailPs": 923.0,
+      "maxOverV": -0.17176103591918945,
+      "maxUnderV": -0.17176099121570587,
+      "thresholdRecrossingObserved": false
+    },
+    "read": {
+      "cases": 4,
+      "maxSettledThresholdPs": 264.0,
+      "minimumSettledTailPs": 985.9999999999999,
+      "maxOverV": 0.04207468032836914,
+      "maxUnderV": 0.04207473620772362,
+      "thresholdRecrossingObserved": false
+    }
+  },
+  "completionValidation": {
+    "completedCoverageValidated": true,
+    "cases": 52,
+    "allRequestedPeriodicCasesPass": true,
+    "pairedSetupHoldQualified": false,
+    "hardwareTested": false
+  },
+  "sevenControls": {
+    "allControlsPassed": true,
+    "controls": [
+      {
+        "case": "positive",
+        "exitCode": 0,
+        "rejected": false
+      },
+      {
+        "case": "missingMarkerExit0",
+        "exitCode": 1,
+        "rejected": true
+      },
+      {
+        "case": "missingCase",
+        "exitCode": 1,
+        "rejected": true
+      },
+      {
+        "case": "emptyCases",
+        "exitCode": 1,
+        "rejected": true
+      },
+      {
+        "case": "falsePass",
+        "exitCode": 1,
+        "rejected": true
+      },
+      {
+        "case": "wrongRon",
+        "exitCode": 1,
+        "rejected": true
+      },
+      {
+        "case": "coupledShrunkContract",
+        "exitCode": 1,
+        "rejected": true
+      }
+    ],
+    "syntheticOnly": true,
+    "originalRunUnchanged": true
+  },
+  "sourcePhaseBound": false,
+  "pairedDqDqsSetupHoldQualified": false,
+  "physicalPvtQualification": false,
+  "solverExecutedByReviewer": false,
+  "scope": "Four actual-leg matched symmetric pair templates, not one jointly reconstructed unequal-leg pair. Write .32V differential from AC160; read .32V engineering comparison. Source 200/150ps and CPU 2.5pF assumptions remain unguaranteed. Phase tap fractions are initial programming, not calibrated pin launch/capture."
+}

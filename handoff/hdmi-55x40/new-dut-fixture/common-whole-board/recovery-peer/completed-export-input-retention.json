@@ -1,0 +1,33 @@
+{
+  "scope": "Only completed recovery-owned generated export-stage duplicates; original gzip/repository/project inputs untouched",
+  "uniqueRawInodeBytesFreed": 95285755,
+  "files": [
+    {
+      "completedStagedDuplicate": "/workspace/hdmi-ms4f2e-real-export-r6/candidate.circuit.json",
+      "rawSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+      "rawBytes": 50289002,
+      "retainedGzip": "/workspace/hdmi-ms-connector-paste-v1/candidate.circuit.json.gz",
+      "gzipSha256": "7c246b614d948b7cdd30cb9449fba5e3df42184026249e4c68637ba3849e8822",
+      "verifiedFullDecompressionEquality": true,
+      "restorePython": "import gzip,pathlib; pathlib.Path('/workspace/hdmi-ms4f2e-real-export-r6/candidate.circuit.json').write_bytes(gzip.decompress(pathlib.Path('/workspace/hdmi-ms-connector-paste-v1/candidate.circuit.json.gz').read_bytes()))"
+    },
+    {
+      "completedStagedDuplicate": "/workspace/hdmi-ms035-real-export-r6/source/pipeline/module/pours.json",
+      "rawSha256": "7fd17688cc5536569b9fb9bedc571fb2b0e2c21e36e12bbd068c92fede84a4fb",
+      "rawBytes": 44996753,
+      "retainedGzip": "/workspace/hdmi-exact/project/source/pipeline/module/pours.json.retained.gz",
+      "gzipSha256": "dcac26f34c5e2579f2d51505ebac8740b67cef76a4ee0ecf9e8dfa780ed70e8f",
+      "verifiedFullDecompressionEquality": true,
+      "restorePython": "import gzip,pathlib; pathlib.Path('/workspace/hdmi-ms035-real-export-r6/source/pipeline/module/pours.json').write_bytes(gzip.decompress(pathlib.Path('/workspace/hdmi-exact/project/source/pipeline/module/pours.json.retained.gz').read_bytes()))"
+    },
+    {
+      "completedStagedDuplicate": "/workspace/hdmi-ms4f2e-real-export-r6/source/pipeline/module/pours.json",
+      "rawSha256": "7fd17688cc5536569b9fb9bedc571fb2b0e2c21e36e12bbd068c92fede84a4fb",
+      "rawBytes": 44996753,
+      "retainedGzip": "/workspace/hdmi-exact/project/source/pipeline/module/pours.json.retained.gz",
+      "gzipSha256": "dcac26f34c5e2579f2d51505ebac8740b67cef76a4ee0ecf9e8dfa780ed70e8f",
+      "verifiedFullDecompressionEquality": true,
+      "restorePython": "import gzip,pathlib; pathlib.Path('/workspace/hdmi-ms4f2e-real-export-r6/source/pipeline/module/pours.json').write_bytes(gzip.decompress(pathlib.Path('/workspace/hdmi-exact/project/source/pipeline/module/pours.json.retained.gz').read_bytes()))"
+    }
+  ]
+}
