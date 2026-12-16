@@ -1,0 +1,21 @@
+{
+  "version": "MS108 wire-order engineering image",
+  "buildEntryExitCode": 0,
+  "checksPassed": 110,
+  "sourceFileCount": 19,
+  "imageFile": "MS7210-720P60-LOW-FIRST-MS108-ENGINEERING-NOT-HARDWARE-BOOTED.img.xz",
+  "compressedSha256": "0ec0f595c46c0afe608773fa8bfd191baac744631d38722dde68611346b35d6e",
+  "compressedBytes": 6303432,
+  "decompressedBytes": 202375168,
+  "decompressedSha256": "b243d8e6b82398ad724a7f521c072ffb2218abc4b38f42ef07a136aa74c0915b",
+  "streamDecompressionMatchesBuiltRawImage": true,
+  "coreBootArtifactsUnchangedFromMS107": true,
+  "nativeHardwareContextSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "nativeHardwareChanged": false,
+  "previousMs107ImagePreserved": true,
+  "sourceCommit": "e5d09ae",
+  "hardwareBootTested": false,
+  "ms7210RegisterSemanticsGuaranteed": false,
+  "reproducibleMode": false,
+  "scope": "Actual entrypoint rootfs/image rebuild and static validation; fixed50-write transport order matches authoredreference. No kernel/DTB/MLO rebuild needed or physical I2C/display claim."
+}
