@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "bomSha256": "fde5bc230da9ff4c07848cad46c8a2231bfc7b4e3b187a34322d77c840529c33",
+  "catalogueSummarySha256": "da8196dd58fece80a03094c0165046331dfaf94c4652e5b1da90a85e7642a239",
+  "nativeToBomLiteralMpnReferences": 265,
+  "distinctProductSkuMpnExactMatches": 53,
+  "freshSnapshotCount": 51,
+  "retainedSnapshotCount": 2,
+  "allProductHashesAnd55InputChecksumsVerified": true,
+  "allBrandAndPackageSummaryValuesEqualSchemas": true,
+  "noNormalizationUsedByPeer": true,
+  "controls": [
+    {
+      "mutation": "wrong-SKU",
+      "rejected": true
+    },
+    {
+      "mutation": "wrong-MPN",
+      "rejected": true
+    },
+    {
+      "mutation": "case-only-MPN",
+      "rejected": true
+    }
+  ],
+  "scope": "Public catalogue identity only; not availability, counterfeit/authenticity, incoming or factory acceptance. Two selected parts retain observed zero stock. No network, native, BOM, firmware or image writes.",
+  "factoryAcceptance": false,
+  "reviewerSha256": "f21324cd4284fe405daebf588fd592cbce2d112dad9946f00131fdcd2d6e02c5"
+}

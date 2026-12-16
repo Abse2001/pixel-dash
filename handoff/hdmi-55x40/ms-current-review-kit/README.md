@@ -47,6 +47,8 @@ The [exact underside-height review](../original-ms-bottom-height-closure/README.
 
 The [five-power-IC pin review](../original-ms-power-pin-review/README.md) independently binds all71 numbered lands to TI functions and actual source cohorts. Four real-record mutation controls reject pin/port, mirror, EP and function errors. No mismatch was found in this scope; factory-library zero angles, solder/process and full application/physical qualification remain separate.
 
+The [populated supplier-identity review](../ms-populated-supplier-identity/README.md) now independently binds all53catalogue codes and265populated native/BOM references with literal MPN equality; availability and factory acceptance remain separate. The [CPU/TwinDie ball review](../original-ms-bga-orientation-review/README.md) checks420land coordinates,52CPU DDR roles,96RAM roles and50model endpoint labels. Its inherited lower-byte DQ3/DQ7 swap is consistent with the cited TI-family guidance and preserves primeDQ0/DQ8; no boot or timing result is inferred.
+
 ## Remaining release work
 
 1. Complete source/return-verified full-board HDMI captures, mesh/window checks and justified source/receiver/material assumptions for TX0/TX1/TX2/CLK. A calibrated AIR fixture or completed isolated TX2 diagnostic alone does not qualify that path.
