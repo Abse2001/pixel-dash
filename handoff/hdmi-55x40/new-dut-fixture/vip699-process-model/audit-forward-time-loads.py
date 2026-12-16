@@ -2,7 +2,7 @@
 import pathlib,argparse,json,hashlib,numpy as np
 p=argparse.ArgumentParser();p.add_argument('run',type=pathlib.Path);p.add_argument('model',type=pathlib.Path);a=p.parse_args();r=json.loads((a.run/'run.json').read_bytes());assert r['exitCode']==0 and r['guardStop'] is None and r['steps']==95934;assert 'Time for 95934 iterations' in(a.run/'solver.log').read_text();sha=lambda b:hashlib.sha256(b).hexdigest()
 for name,h in r['filesSha256'].items():assert sha((a.run/name).read_bytes())==h
-meta=json.loads((a.model/'receipt.json').read_bytes());drive=meta['excitedPort'];rows=[];spectral=[];freqs=[74.25e6,371.25e6,742.5e6,1.485e9,2.97e9,4e9,5e9,8e9,10e9]
+meta=json.loads((a.model/'receipt.json').read_bytes());drive=meta['excitedPort'];i=json.loads((a.run/'input.json').read_bytes());recipe=json.loads((a.run/'runtime.recipe.json').read_bytes());assert pathlib.Path(recipe['modelDirectory']).resolve()==a.model.resolve();assert r['nativeSha256']==i['nativeSha256']==meta['nativeSha256'];assert r['modelDeckSha256']==i['modelDeckSha256']==recipe['modelDeckSha256']==meta['deckSha256'];assert r['runDeckSha256']==i['runDeckSha256']==recipe['deckSha256'];rows=[];spectral=[];freqs=[74.25e6,371.25e6,742.5e6,1.485e9,2.97e9,4e9,5e9,8e9,10e9]
 def ft(v,f,lo,hi):
  t=np.r_[lo,v[(v[:,0]>lo)&(v[:,0]<hi),0],hi];return np.trapezoid(np.interp(t,v[:,0],v[:,1])*np.exp(-2j*np.pi*f*t),t)
 for port in meta['sourceAndReceiverPorts']:
