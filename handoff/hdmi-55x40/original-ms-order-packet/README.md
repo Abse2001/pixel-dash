@@ -1,6 +1,6 @@
 # Exact4f fabrication and procurement sheet
 
-This is the existing routed MS7210 board, native4f2e744a, with MS108. It selects no new chip, part, geometry or CPL angle. [File index with exact hashes](file-index.json) points to the existing Gerber ZIP, corrected-identity engineering BOM, native-angle CPL and manufacturer-TOP proposal. Nothing was re-exported or ordered.
+This is the existing routed MS7210 board, native4f2e744a, with MS108. It selects no new chip, part, geometry or CPL angle. [File index with exact hashes](file-index.json) points to the existing Gerber ZIP, corrected-identity engineering BOM, native-angle CPL and manufacturer-TOP proposal. Nothing was re-exported or ordered. [Independent route-identity receipt](original-route-identity-peer.json) confirms all57 selected TMDS trace/via records remain exactly equal to the recovered routed original.
 
 ## Concrete fabrication data
 
