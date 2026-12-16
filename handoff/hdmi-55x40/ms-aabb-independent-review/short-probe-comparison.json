@@ -1,0 +1,156 @@
+{
+  "passed": true,
+  "scope": "Paired20k saved source/load integrated probe and excitation numeric equality only; no spatial field dumps, no new RF calibration/convergence claim.",
+  "runs": {
+    "original": {
+      "mode": "original",
+      "marchingRan": true,
+      "exit": 0,
+      "success": true,
+      "guardStop": null,
+      "wallSeconds": 31.69023514700166,
+      "peakRssBytes": 60313600,
+      "threads": 3,
+      "solverSha256": "1f0f69ddea3e21d1e58de6785893481cab98543ba6b55068b2b69b5e63fa4455",
+      "originalCSXCADSha256": "526ece6519dcc520404b72506ab0b5e8c0c003d30cbd6be058835aeef63487ed",
+      "preloadSha256": null,
+      "launcherSha256": "9340c2bd9e27af67bb5b5d2902cfb35d9ab655c54a12927870a358f2fb74ec7a"
+    },
+    "patched": {
+      "mode": "patched",
+      "marchingRan": true,
+      "exit": 0,
+      "success": true,
+      "guardStop": null,
+      "wallSeconds": 29.554521269998077,
+      "peakRssBytes": 62156800,
+      "threads": 3,
+      "solverSha256": "1f0f69ddea3e21d1e58de6785893481cab98543ba6b55068b2b69b5e63fa4455",
+      "originalCSXCADSha256": "526ece6519dcc520404b72506ab0b5e8c0c003d30cbd6be058835aeef63487ed",
+      "preloadSha256": "a10a7a8170c55dc0e4009587bf3520eb45a407eedf134228bc7db744516f011d",
+      "launcherSha256": "9340c2bd9e27af67bb5b5d2902cfb35d9ab655c54a12927870a358f2fb74ec7a"
+    }
+  },
+  "allRunFilesRehashed": true,
+  "deckSha256": "3869e72279675ae571dedf24d73270b4bd31087a431bfe2ab1c69c12e40289bd",
+  "onlyDeclaredNumberOfTimestepsDiffersFromReviewedOperatorDeck": true,
+  "numericOutputs": {
+    "source_P_ut": {
+      "shape": [
+        29,
+        2
+      ],
+      "numericBytesExactlyEqual": true,
+      "numericFloat64Sha256": "45a98e771b68aafe70efcc69b581d6c7ae8f7de32e3e92d4a88974b5a8d76824",
+      "maxAbsoluteDifference": 0.0,
+      "originalSha256": "7a22bb1959518ec2517db0168e62d496ae2c9a260167e4eff4be72e870c7ceae",
+      "patchedSha256": "7e08986cb520874eadfc62c67d3be7b253f1f285ec0842a97b15216bfebe94a1"
+    },
+    "source_N_ut": {
+      "shape": [
+        29,
+        2
+      ],
+      "numericBytesExactlyEqual": true,
+      "numericFloat64Sha256": "afe89ed0d7f7acf12be73f1571c0672c4bee1ac3a306b95507a2bc3925c158f6",
+      "maxAbsoluteDifference": 0.0,
+      "originalSha256": "ab08b516cb3b71c43f34b5077202bdf8faf576d66089db17c7116d0aa42d705c",
+      "patchedSha256": "f9222c0e7ba298e1efcbf9d9843ecd60d41f934a8d8683eadefccb9b569b814b"
+    },
+    "source_P_it": {
+      "shape": [
+        29,
+        2
+      ],
+      "numericBytesExactlyEqual": true,
+      "numericFloat64Sha256": "f67a9070f8961d002beb7d0e534c414dc7614dd732a15c737093fce10c16ca6c",
+      "maxAbsoluteDifference": 0.0,
+      "originalSha256": "e8f8620f3edc5a19ff7ea83753d52bde93f171f257c12958107e149b73eb6036",
+      "patchedSha256": "773094b02bf05fbe3b0db176d80f20cf4217149ffa5f66d4c4e8fac5934aa48f"
+    },
+    "source_N_it": {
+      "shape": [
+        29,
+        2
+      ],
+      "numericBytesExactlyEqual": true,
+      "numericFloat64Sha256": "0565b13f3a94dd2e86360e3749f76ab6f268c85b09150c02aeb344d0939dca0b",
+      "maxAbsoluteDifference": 0.0,
+      "originalSha256": "84b1b25bb85e001254cb17f08016b07e68608d1b15a7feeb2aa52e22ad2f85e1",
+      "patchedSha256": "adb02c989056a271977279811415dde03bdf8c424559f845fa0aadbe3d25e29c"
+    },
+    "load_P_ut": {
+      "shape": [
+        29,
+        2
+      ],
+      "numericBytesExactlyEqual": true,
+      "numericFloat64Sha256": "3689fb8651f1d56f676fe5aa36e91f17b938d0ab6a023bc10a7f1cc7194571e9",
+      "maxAbsoluteDifference": 0.0,
+      "originalSha256": "e83aa1060514c045f56a4f37b50a107a067a8d47c8381564101204f66f874582",
+      "patchedSha256": "9619b0f70533331ca923a0fc7a3412d17e39d0422c23f0b02f6b91781e5b969e"
+    },
+    "load_N_ut": {
+      "shape": [
+        29,
+        2
+      ],
+      "numericBytesExactlyEqual": true,
+      "numericFloat64Sha256": "22537a8ce0bffd2885fdf73fdc8b1330ecfaf3db59bccdf4983a50d8fd26e650",
+      "maxAbsoluteDifference": 0.0,
+      "originalSha256": "72b96a5f013d2a0d855a1ca56c91f2b0576694a306987d499e001f26fd102358",
+      "patchedSha256": "5aa3a559bfadba3418f9ce2531533b2c9d6135fda4652f21edd9f43073dc11b1"
+    },
+    "load_P_it": {
+      "shape": [
+        29,
+        2
+      ],
+      "numericBytesExactlyEqual": true,
+      "numericFloat64Sha256": "7a67905142e12113b6e1ee2cc13a6a4bc9349771301514b0306b5508f5fa3ac7",
+      "maxAbsoluteDifference": 0.0,
+      "originalSha256": "0be8162dff90e8c5f96ff65b797a5e037202cc54e59c0f4a882f7d85c732be3a",
+      "patchedSha256": "ce51438c2a51f107ff5c98760115d1092149d580e0bc3f2deccb3029a56a21ef"
+    },
+    "load_N_it": {
+      "shape": [
+        29,
+        2
+      ],
+      "numericBytesExactlyEqual": true,
+      "numericFloat64Sha256": "b4c8a58f68d27c7cc351cae453849272e4c30b189a421e408150601e3608153c",
+      "maxAbsoluteDifference": 0.0,
+      "originalSha256": "1121e67affdb42badf174de8d2f2951f0a51baf8c458bc313ced661010bab05f",
+      "patchedSha256": "6efa59a5a6137b2325c5948ff1c23bbb89a36e92b5cf399b356c44ae138f6982"
+    },
+    "et": {
+      "shape": [
+        20000,
+        2
+      ],
+      "numericBytesExactlyEqual": true,
+      "numericFloat64Sha256": "eb55fda0ae5b032e3cf6611ed912d0d426fc5a86fbe199d0fd928a414c29f3d3",
+      "maxAbsoluteDifference": 0.0,
+      "originalSha256": "97d2ba76c0f5fab96cea405265adc88249afd7d3441fde3de48b69396cca40e1",
+      "patchedSha256": "97d2ba76c0f5fab96cea405265adc88249afd7d3441fde3de48b69396cca40e1"
+    },
+    "ht": {
+      "shape": [
+        20000,
+        2
+      ],
+      "numericBytesExactlyEqual": true,
+      "numericFloat64Sha256": "afe162e6c061f888607449dfbe703b4811ec4f9e95066290d97a345560a961b0",
+      "maxAbsoluteDifference": 0.0,
+      "originalSha256": "d7200027e105e278fe8e8a91be2e6b99090e62df40aff243bd4f60aa3a7495c1",
+      "patchedSha256": "d7200027e105e278fe8e8a91be2e6b99090e62df40aff243bd4f60aa3a7495c1"
+    }
+  },
+  "actualSupportedAndFallbackUpdates": [
+    22,
+    2
+  ],
+  "integratedProbeHeadersExceptCreationTimestampEqual": true,
+  "spatialEorHFieldDumpsCompared": false,
+  "earlyStopFullConvergenceClaim": false
+}
