@@ -1,0 +1,778 @@
+{
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "ports": [
+    {
+      "ref": "J2",
+      "mpn": "DF40C-100DP-0.4V(51)",
+      "pin": 51,
+      "functionHints": [
+        "pin51",
+        "51"
+      ],
+      "net": "HDMI0_CEC",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_570",
+        "name": "pin51",
+        "pin_number": 51,
+        "port_hints": [
+          "pin51",
+          "51"
+        ],
+        "source_component_id": "source_component_3",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net180"
+      },
+      "sourcePortRowSha256": "0625d11d43f84fd8658a021367a877b93cc06867299af091da3b28b8794a0266"
+    },
+    {
+      "ref": "J2",
+      "mpn": "DF40C-100DP-0.4V(51)",
+      "pin": 53,
+      "functionHints": [
+        "pin53",
+        "53"
+      ],
+      "net": "HDMI0_HOTPLUG",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_572",
+        "name": "pin53",
+        "pin_number": 53,
+        "port_hints": [
+          "pin53",
+          "53"
+        ],
+        "source_component_id": "source_component_3",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net177"
+      },
+      "sourcePortRowSha256": "8d78bbd47d0760f7c3a3c317098a745a44c7f845bccc1b74473d78f767567902"
+    },
+    {
+      "ref": "J2",
+      "mpn": "DF40C-100DP-0.4V(51)",
+      "pin": 99,
+      "functionHints": [
+        "pin99",
+        "99"
+      ],
+      "net": "HDMI0_SDA",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_618",
+        "name": "pin99",
+        "pin_number": 99,
+        "port_hints": [
+          "pin99",
+          "99"
+        ],
+        "source_component_id": "source_component_3",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net178"
+      },
+      "sourcePortRowSha256": "3005d2c8087bbd0b657eccb09f606f0a5306b4b9dae8e43802fb477810649d15"
+    },
+    {
+      "ref": "J2",
+      "mpn": "DF40C-100DP-0.4V(51)",
+      "pin": 100,
+      "functionHints": [
+        "pin100",
+        "100"
+      ],
+      "net": "HDMI0_SCL",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_619",
+        "name": "pin100",
+        "pin_number": 100,
+        "port_hints": [
+          "pin100",
+          "100"
+        ],
+        "source_component_id": "source_component_3",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net179"
+      },
+      "sourcePortRowSha256": "9795598135c47a7c45770e2bc0411d09645b581fefd8815e782f76aa7221dd4c"
+    },
+    {
+      "ref": "U_HDMI",
+      "mpn": "MS7210",
+      "pin": 11,
+      "functionHints": [
+        "SDA",
+        "pin11",
+        "11"
+      ],
+      "net": "HDMI_I2C_SDA",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1142",
+        "name": "SDA",
+        "pin_number": 11,
+        "port_hints": [
+          "SDA",
+          "pin11",
+          "11"
+        ],
+        "source_component_id": "source_component_211",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net140"
+      },
+      "sourcePortRowSha256": "fbbb0e27bd6914e6e83a347a00488444e49db13e2f4b2e293470ca812c1f4b6b"
+    },
+    {
+      "ref": "U_HDMI",
+      "mpn": "MS7210",
+      "pin": 12,
+      "functionHints": [
+        "SCL",
+        "pin12",
+        "12"
+      ],
+      "net": "HDMI_I2C_SCL",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1143",
+        "name": "SCL",
+        "pin_number": 12,
+        "port_hints": [
+          "SCL",
+          "pin12",
+          "12"
+        ],
+        "source_component_id": "source_component_211",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net138"
+      },
+      "sourcePortRowSha256": "2f60ac5649772da1d22dfd12c6f7fb013b4fa973c99aec3a6e1ec8b5e904b14e"
+    },
+    {
+      "ref": "U_HDMI",
+      "mpn": "MS7210",
+      "pin": 14,
+      "functionHints": [
+        "HPD",
+        "pin14",
+        "14"
+      ],
+      "net": "HDMI0_HOTPLUG",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1145",
+        "name": "HPD",
+        "pin_number": 14,
+        "port_hints": [
+          "HPD",
+          "pin14",
+          "14"
+        ],
+        "source_component_id": "source_component_211",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net177"
+      },
+      "sourcePortRowSha256": "3205e717a83790ca23a324878884eb2e94e8afc287f41412ef3f3ea1e7bd44a2"
+    },
+    {
+      "ref": "U_HDMI",
+      "mpn": "MS7210",
+      "pin": 15,
+      "functionHints": [
+        "DDCSDA",
+        "pin15",
+        "15"
+      ],
+      "net": "HDMI0_SDA",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1146",
+        "name": "DDCSDA",
+        "pin_number": 15,
+        "port_hints": [
+          "DDCSDA",
+          "pin15",
+          "15"
+        ],
+        "source_component_id": "source_component_211",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net178"
+      },
+      "sourcePortRowSha256": "7fddf82eccefa893579a7a558b72acb13d3402591fe7a99e806da71e3aff8eca"
+    },
+    {
+      "ref": "U_HDMI",
+      "mpn": "MS7210",
+      "pin": 16,
+      "functionHints": [
+        "DDCSCL",
+        "pin16",
+        "16"
+      ],
+      "net": "HDMI0_SCL",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1147",
+        "name": "DDCSCL",
+        "pin_number": 16,
+        "port_hints": [
+          "DDCSCL",
+          "pin16",
+          "16"
+        ],
+        "source_component_id": "source_component_211",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net179"
+      },
+      "sourcePortRowSha256": "2a39c61d23a31ca21157dc0eefc9158a57b5fa2cd922b69c1f457c4825110093"
+    },
+    {
+      "ref": "U_HDMI",
+      "mpn": "MS7210",
+      "pin": 17,
+      "functionHints": [
+        "CEC",
+        "pin17",
+        "17"
+      ],
+      "net": "HDMI0_CEC",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1148",
+        "name": "CEC",
+        "pin_number": 17,
+        "port_hints": [
+          "CEC",
+          "pin17",
+          "17"
+        ],
+        "source_component_id": "source_component_211",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net180"
+      },
+      "sourcePortRowSha256": "6cb9e96249e687aedb4851a405da66507bfc193fbec806f6907127ae116e9416"
+    },
+    {
+      "ref": "D_HDMI_SCL",
+      "mpn": "PESD5V0S1UL,315",
+      "pin": 1,
+      "functionHints": [
+        "pin1",
+        "C",
+        "1"
+      ],
+      "net": "HDMI0_SCL",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1226",
+        "name": "pin1",
+        "pin_number": 1,
+        "port_hints": [
+          "pin1",
+          "C",
+          "1"
+        ],
+        "source_component_id": "source_component_225",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "is_passive": true,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net179"
+      },
+      "sourcePortRowSha256": "dc067606c17e4b3bbffc2c49c59671c587631836e1ba516f1bb44fd6914ea820"
+    },
+    {
+      "ref": "D_HDMI_SCL",
+      "mpn": "PESD5V0S1UL,315",
+      "pin": 2,
+      "functionHints": [
+        "pin2",
+        "A",
+        "2"
+      ],
+      "net": "GND",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1227",
+        "name": "pin2",
+        "pin_number": 2,
+        "port_hints": [
+          "pin2",
+          "A",
+          "2"
+        ],
+        "source_component_id": "source_component_225",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "is_passive": true,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+      },
+      "sourcePortRowSha256": "b89c06f49724be53a64e7c02ebe0cfbdc672a43d7e3b1edadba48be2c3c48b59"
+    },
+    {
+      "ref": "D_HDMI_SDA",
+      "mpn": "PESD5V0S1UL,315",
+      "pin": 1,
+      "functionHints": [
+        "pin1",
+        "C",
+        "1"
+      ],
+      "net": "HDMI0_SDA",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1228",
+        "name": "pin1",
+        "pin_number": 1,
+        "port_hints": [
+          "pin1",
+          "C",
+          "1"
+        ],
+        "source_component_id": "source_component_226",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "is_passive": true,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net178"
+      },
+      "sourcePortRowSha256": "ea3db85402cb0a6fc78abf0d8c05ac22e0277a6ff1f2afd7de85a89efd7e9837"
+    },
+    {
+      "ref": "D_HDMI_SDA",
+      "mpn": "PESD5V0S1UL,315",
+      "pin": 2,
+      "functionHints": [
+        "pin2",
+        "A",
+        "2"
+      ],
+      "net": "GND",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1229",
+        "name": "pin2",
+        "pin_number": 2,
+        "port_hints": [
+          "pin2",
+          "A",
+          "2"
+        ],
+        "source_component_id": "source_component_226",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "is_passive": true,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+      },
+      "sourcePortRowSha256": "51a6a1ab37a0b86a599cffa5904440c22ff02c7275be0ce010cec4cf7d042a35"
+    },
+    {
+      "ref": "D_HDMI_HPD",
+      "mpn": "PESD5V0S1UL,315",
+      "pin": 1,
+      "functionHints": [
+        "pin1",
+        "C",
+        "1"
+      ],
+      "net": "HDMI0_HOTPLUG",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1230",
+        "name": "pin1",
+        "pin_number": 1,
+        "port_hints": [
+          "pin1",
+          "C",
+          "1"
+        ],
+        "source_component_id": "source_component_227",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "is_passive": true,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net177"
+      },
+      "sourcePortRowSha256": "3fa5d9908c6f5c29d7edd36919412c3fc3c11ccfc60f27f6f166bcb901d888b5"
+    },
+    {
+      "ref": "D_HDMI_HPD",
+      "mpn": "PESD5V0S1UL,315",
+      "pin": 2,
+      "functionHints": [
+        "pin2",
+        "A",
+        "2"
+      ],
+      "net": "GND",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1231",
+        "name": "pin2",
+        "pin_number": 2,
+        "port_hints": [
+          "pin2",
+          "A",
+          "2"
+        ],
+        "source_component_id": "source_component_227",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "is_passive": true,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+      },
+      "sourcePortRowSha256": "9656622f0c045ddc98f667d5c7738803506ed594fdf63a4cca232126e2fc304c"
+    },
+    {
+      "ref": "D_HDMI_CEC",
+      "mpn": "PESD5V0S1UL,315",
+      "pin": 1,
+      "functionHints": [
+        "pin1",
+        "C",
+        "1"
+      ],
+      "net": "HDMI0_CEC",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1232",
+        "name": "pin1",
+        "pin_number": 1,
+        "port_hints": [
+          "pin1",
+          "C",
+          "1"
+        ],
+        "source_component_id": "source_component_228",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "is_passive": true,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net180"
+      },
+      "sourcePortRowSha256": "537872b8e56592ee4ca87142563e65d67a5eea4e28a726180dc5b69a39aa000b"
+    },
+    {
+      "ref": "D_HDMI_CEC",
+      "mpn": "PESD5V0S1UL,315",
+      "pin": 2,
+      "functionHints": [
+        "pin2",
+        "A",
+        "2"
+      ],
+      "net": "GND",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1233",
+        "name": "pin2",
+        "pin_number": 2,
+        "port_hints": [
+          "pin2",
+          "A",
+          "2"
+        ],
+        "source_component_id": "source_component_228",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "is_passive": true,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+      },
+      "sourcePortRowSha256": "2a0fb357cea1d19b0637ab2c1f75897e74fbae0ae7e57a4a0f9a02efdacaa955"
+    },
+    {
+      "ref": "R_HDMI_SCL_PU",
+      "mpn": "0402WGF1801TCE",
+      "pin": 1,
+      "functionHints": [
+        "pin1",
+        "anode",
+        "pos",
+        "left",
+        "1"
+      ],
+      "net": "HDMI0_SCL",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1234",
+        "name": "pin1",
+        "pin_number": 1,
+        "port_hints": [
+          "pin1",
+          "anode",
+          "pos",
+          "left",
+          "1"
+        ],
+        "source_component_id": "source_component_229",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net179"
+      },
+      "sourcePortRowSha256": "79e35f0fa21b95f8e569d74fc4a3347d56dc3a623dc6bec231fc1632efe3e865"
+    },
+    {
+      "ref": "R_HDMI_SCL_PU",
+      "mpn": "0402WGF1801TCE",
+      "pin": 2,
+      "functionHints": [
+        "pin2",
+        "cathode",
+        "neg",
+        "right",
+        "2"
+      ],
+      "net": "VIN_5V",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1235",
+        "name": "pin2",
+        "pin_number": 2,
+        "port_hints": [
+          "pin2",
+          "cathode",
+          "neg",
+          "right",
+          "2"
+        ],
+        "source_component_id": "source_component_229",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net133"
+      },
+      "sourcePortRowSha256": "c6df0f10938fad94565b4c175bba3c9412226a490379a9e7f23ed06e2f720e24"
+    },
+    {
+      "ref": "R_HDMI_SDA_PU",
+      "mpn": "0402WGF1801TCE",
+      "pin": 1,
+      "functionHints": [
+        "pin1",
+        "anode",
+        "pos",
+        "left",
+        "1"
+      ],
+      "net": "HDMI0_SDA",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1236",
+        "name": "pin1",
+        "pin_number": 1,
+        "port_hints": [
+          "pin1",
+          "anode",
+          "pos",
+          "left",
+          "1"
+        ],
+        "source_component_id": "source_component_230",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net178"
+      },
+      "sourcePortRowSha256": "50c913cd074efe7948dd289826b24e67ae3b1cd860cef2201f4744dd0495733c"
+    },
+    {
+      "ref": "R_HDMI_SDA_PU",
+      "mpn": "0402WGF1801TCE",
+      "pin": 2,
+      "functionHints": [
+        "pin2",
+        "cathode",
+        "neg",
+        "right",
+        "2"
+      ],
+      "net": "VIN_5V",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1237",
+        "name": "pin2",
+        "pin_number": 2,
+        "port_hints": [
+          "pin2",
+          "cathode",
+          "neg",
+          "right",
+          "2"
+        ],
+        "source_component_id": "source_component_230",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net133"
+      },
+      "sourcePortRowSha256": "ae50f23cfc94659c5c495fdf2137e5fa6a4f3e478b9f0bdeeb16ee8c243163ed"
+    },
+    {
+      "ref": "R_HDMI_HPD_PD",
+      "mpn": "0402WGF1003TCE",
+      "pin": 1,
+      "functionHints": [
+        "pin1",
+        "anode",
+        "pos",
+        "left",
+        "1"
+      ],
+      "net": "HDMI0_HOTPLUG",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1238",
+        "name": "pin1",
+        "pin_number": 1,
+        "port_hints": [
+          "pin1",
+          "anode",
+          "pos",
+          "left",
+          "1"
+        ],
+        "source_component_id": "source_component_231",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net177"
+      },
+      "sourcePortRowSha256": "fdb576c0b234c9bcba7234d2c0bcfc83274173a8ee9e2bc1af31d0ce9b426fea"
+    },
+    {
+      "ref": "R_HDMI_HPD_PD",
+      "mpn": "0402WGF1003TCE",
+      "pin": 2,
+      "functionHints": [
+        "pin2",
+        "cathode",
+        "neg",
+        "right",
+        "2"
+      ],
+      "net": "GND",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1239",
+        "name": "pin2",
+        "pin_number": 2,
+        "port_hints": [
+          "pin2",
+          "cathode",
+          "neg",
+          "right",
+          "2"
+        ],
+        "source_component_id": "source_component_231",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net50"
+      },
+      "sourcePortRowSha256": "e2c60d3a583fadff0ce09da42eefe89820e86a4debd9b39390f238f9ba5a448b"
+    },
+    {
+      "ref": "R_HDMI_CEC_PU",
+      "mpn": "0402WGF2702TCE",
+      "pin": 1,
+      "functionHints": [
+        "pin1",
+        "anode",
+        "pos",
+        "left",
+        "1"
+      ],
+      "net": "HDMI0_CEC",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1240",
+        "name": "pin1",
+        "pin_number": 1,
+        "port_hints": [
+          "pin1",
+          "anode",
+          "pos",
+          "left",
+          "1"
+        ],
+        "source_component_id": "source_component_232",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net180"
+      },
+      "sourcePortRowSha256": "ea6b4a45c85ee2012190651804d622b3386986d7613d145ee5c9592a6df6d7b9"
+    },
+    {
+      "ref": "R_HDMI_CEC_PU",
+      "mpn": "0402WGF2702TCE",
+      "pin": 2,
+      "functionHints": [
+        "pin2",
+        "cathode",
+        "neg",
+        "right",
+        "2"
+      ],
+      "net": null,
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1241",
+        "name": "pin2",
+        "pin_number": 2,
+        "port_hints": [
+          "pin2",
+          "cathode",
+          "neg",
+          "right",
+          "2"
+        ],
+        "source_component_id": "source_component_232",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net193"
+      },
+      "sourcePortRowSha256": "2ed2d2cf898a0115a937e95b54523bd59859059db9c09fdc69b28f3f270e4055"
+    },
+    {
+      "ref": "D_HDMI_CEC_BIAS",
+      "mpn": "RB751S40T1G",
+      "pin": 1,
+      "functionHints": [
+        "pin1",
+        "C",
+        "1"
+      ],
+      "net": null,
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1262",
+        "name": "pin1",
+        "pin_number": 1,
+        "port_hints": [
+          "pin1",
+          "C",
+          "1"
+        ],
+        "source_component_id": "source_component_243",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "is_passive": true,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net193"
+      },
+      "sourcePortRowSha256": "ea297a259e12f09ea14ffb82f68d5afdc1f0af43c8c737dc577577c5f50ca01a"
+    },
+    {
+      "ref": "D_HDMI_CEC_BIAS",
+      "mpn": "RB751S40T1G",
+      "pin": 2,
+      "functionHints": [
+        "pin2",
+        "A",
+        "2"
+      ],
+      "net": "VDD_3V3",
+      "sourcePort": {
+        "type": "source_port",
+        "source_port_id": "source_port_1263",
+        "name": "pin2",
+        "pin_number": 2,
+        "port_hints": [
+          "pin2",
+          "A",
+          "2"
+        ],
+        "source_component_id": "source_component_243",
+        "subcircuit_id": "subcircuit_source_group_1",
+        "is_passive": true,
+        "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_1_connectivity_net59"
+      },
+      "sourcePortRowSha256": "ae0adaa9257c813754d81cff9f63ca69347492131d37b0cbd0885cea49b25728"
+    }
+  ],
+  "physicalConnectorReferences": [
+    {
+      "name": "J1",
+      "manufacturer_part_number": "DF40C-100DP-0.4V(51)"
+    },
+    {
+      "name": "J2",
+      "manufacturer_part_number": "DF40C-100DP-0.4V(51)"
+    }
+  ],
+  "scope": "Source-bound module boundary, not powered-off/threshold/physical qualification."
+}
