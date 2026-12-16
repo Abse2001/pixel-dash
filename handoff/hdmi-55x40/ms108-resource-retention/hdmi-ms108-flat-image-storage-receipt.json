@@ -1,0 +1,20 @@
+{
+  "scope": "Reclaim own reproducible flat MS108 build output; exact compressed engineering image remains published and unchanged. No PCB/source/firmware payload changes.",
+  "rawPath": "/workspace/hdmi-release-build/output/images/sdcard.img",
+  "preservedArchive": "/workspace/hdmi-baseline/handoff/hdmi-55x40/ms108-wire-order/MS7210-720P60-LOW-FIRST-MS108-ENGINEERING-NOT-HARDWARE-BOOTED.img.xz",
+  "archiveSha256": "0ec0f595c46c0afe608773fa8bfd191baac744631d38722dde68611346b35d6e",
+  "rawSha256": "b243d8e6b82398ad724a7f521c072ffb2218abc4b38f42ef07a136aa74c0915b",
+  "streamedRestorationSha256": "b243d8e6b82398ad724a7f521c072ffb2218abc4b38f42ef07a136aa74c0915b",
+  "rawBytes": 202375168,
+  "allocatedBytes": 24690688,
+  "preFreeBytes": 2158551040,
+  "restoreCommand": "xz -dc /workspace/hdmi-baseline/handoff/hdmi-55x40/ms108-wire-order/MS7210-720P60-LOW-FIRST-MS108-ENGINEERING-NOT-HARDWARE-BOOTED.img.xz | dd of=/workspace/hdmi-release-build/output/images/sdcard.img bs=64K conv=sparse status=none",
+  "notHardwareBooted": true,
+  "postFreeBytes": 2183237632,
+  "observedReclaimedBytes": 24686592,
+  "onlyVerifiedRegenerableRawBuildOutputRemoved": true,
+  "sparseRestorationRequired": true,
+  "restoreVerification": "sha256sum /workspace/hdmi-release-build/output/images/sdcard.img must equal b243d8e6b82398ad724a7f521c072ffb2218abc4b38f42ef07a136aa74c0915b",
+  "restoreBeforeFutureRawImageValidation": true,
+  "restoreOutsideActiveFieldRun": true
+}
