@@ -1,0 +1,156 @@
+{
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "cases": [
+    {
+      "case": "TX1",
+      "layer": "inner1",
+      "Xmm": -8.1875,
+      "nativeIntervalsYmm": {
+        "HDMI0_TX1_P": [
+          [
+            -19.1,
+            -18.97519237977835
+          ]
+        ],
+        "HDMI0_TX1_N": [
+          [
+            -18.854038447188152,
+            -18.71313828470309
+          ]
+        ]
+      },
+      "nativeGapYmm": [
+        -18.97519237977835,
+        -18.854038447188152
+      ],
+      "localNativeGapMm": 0.12115393259019669,
+      "nativeGapMidpointYmm": -18.91461541348325,
+      "recommendAdditionalYGridPlanesInsideGapMm": [
+        -18.944903896630798,
+        -18.884326930335703
+      ],
+      "reason": "These quarter-gap planes bound an E_y segment with midpoint strictly in native air; existing gap-center node alone can join two PEC edges. Fresh native operator/topology required, not a complete repair guarantee.",
+      "actualPecEdgeMidpointNativeLabels": [
+        {
+          "Ystart": -19.04,
+          "Yend": -18.915,
+          "edgeMidpointY": -18.9775,
+          "nativeMidpointLabels": [
+            "HDMI0_TX1_P"
+          ]
+        },
+        {
+          "Ystart": -18.915,
+          "Yend": -18.79,
+          "edgeMidpointY": -18.8525,
+          "nativeMidpointLabels": [
+            "HDMI0_TX1_N"
+          ]
+        }
+      ],
+      "nativeRecordsOnCrossSection": [
+        {
+          "nativeRecordId": "source_trace_1001_2",
+          "net": "HDMI0_TX1_P",
+          "kind": "pcb_trace"
+        },
+        {
+          "nativeRecordId": "source_trace_1001_2",
+          "net": "HDMI0_TX1_P",
+          "kind": "pcb_trace"
+        },
+        {
+          "nativeRecordId": "source_trace_1000_4",
+          "net": "HDMI0_TX1_N",
+          "kind": "pcb_trace"
+        },
+        {
+          "nativeRecordId": "source_trace_1000_5",
+          "net": "HDMI0_TX1_N",
+          "kind": "pcb_trace"
+        }
+      ]
+    },
+    {
+      "case": "TX0-SDA",
+      "layer": "inner3",
+      "Xmm": -15.25,
+      "nativeIntervalsYmm": {
+        "HDMI_I2C_SDA": [
+          [
+            -19.095710678118657,
+            -18.974999999999998
+          ]
+        ],
+        "HDMI0_TX0_P": [
+          [
+            -18.85613135403024,
+            -18.7
+          ]
+        ]
+      },
+      "nativeGapYmm": [
+        -18.974999999999998,
+        -18.85613135403024
+      ],
+      "localNativeGapMm": 0.11886864596975855,
+      "nativeGapMidpointYmm": -18.915565677015117,
+      "recommendAdditionalYGridPlanesInsideGapMm": [
+        -18.94528283850756,
+        -18.885848515522678
+      ],
+      "reason": "These quarter-gap planes bound an E_y segment with midpoint strictly in native air; existing gap-center node alone can join two PEC edges. Fresh native operator/topology required, not a complete repair guarantee.",
+      "actualPecEdgeMidpointNativeLabels": [
+        {
+          "Ystart": -19.04,
+          "Yend": -18.915,
+          "edgeMidpointY": -18.9775,
+          "nativeMidpointLabels": [
+            "HDMI_I2C_SDA"
+          ]
+        },
+        {
+          "Ystart": -18.915,
+          "Yend": -18.79,
+          "edgeMidpointY": -18.8525,
+          "nativeMidpointLabels": [
+            "HDMI0_TX0_P"
+          ]
+        }
+      ],
+      "nativeRecordsOnCrossSection": [
+        {
+          "nativeRecordId": "source_trace_999_2",
+          "net": "HDMI0_TX0_P",
+          "kind": "pcb_trace"
+        },
+        {
+          "nativeRecordId": "source_trace_999_2",
+          "net": "HDMI0_TX0_P",
+          "kind": "pcb_trace"
+        },
+        {
+          "nativeRecordId": "source_net_50_1",
+          "net": "HDMI_I2C_SDA",
+          "kind": "pcb_trace"
+        },
+        {
+          "nativeRecordId": "source_net_50_1",
+          "net": "HDMI_I2C_SDA",
+          "kind": "pcb_trace"
+        },
+        {
+          "nativeRecordId": "source_net_50_1",
+          "net": "HDMI_I2C_SDA",
+          "kind": "pcb_trace"
+        },
+        {
+          "nativeRecordId": "source_net_50_1",
+          "net": "HDMI_I2C_SDA",
+          "kind": "pcb_trace"
+        }
+      ]
+    }
+  ],
+  "scope": "Read-only planar native cross-sections at actual false PEC bridges; no mesh/native modification"
+}

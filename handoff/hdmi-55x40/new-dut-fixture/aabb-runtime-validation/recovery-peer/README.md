@@ -1,0 +1,7 @@
+# Recovery independent AABB control peer
+
+The independent VTR reader validates every compressed-block size, element count and finite value, then compares all five Float32 vectors and three Float64 coordinate payloads. All payload bytes match for the actual representative original/patched control. Runtime/source/archive/header identities and all four archived control directories were separately verified; every archive member equals the independently inspected local control.
+
+The release worker's independent VTK reader and one-coefficient mutation control are preserved separately. Its binding replay was rerun with only the output-directory path changed; the report is byte-identical. The saved20k probe/excitation comparison was replayed and matches its receipt. No solver was launched by this reviewer. Source caller/flag inventory agrees with the conservative exact-AABB guard; unsupported transforms/coordinates/extrusions retain the original candidate path.
+
+The bounded controls support explicitly versioned runtime trials. They do not establish full-board equality against an unpatched whole-board operator, full spatial E/H equality, convergence, device/fixture calibration or hardware qualification. In particular, the actual coarse whole-board model was subsequently rejected by its PEC topology audit; see the sibling coarse outcome and mesh witness folders. This is separate from the unchanged physical native206/0/0 evidence.

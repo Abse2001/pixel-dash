@@ -1,0 +1,31 @@
+{
+  "allUpstreamManifestFilesHashVerified": true,
+  "all40HeaderBytesMatchPinnedArchive": true,
+  "archiveComparisons": [
+    {
+      "archive": "operator-original.tar.gz",
+      "allMembersByteEqualToIndependentlyReviewedLiveControl": true,
+      "members": 9
+    },
+    {
+      "archive": "operator-patched.tar.gz",
+      "allMembersByteEqualToIndependentlyReviewedLiveControl": true,
+      "members": 9
+    },
+    {
+      "archive": "short-original.tar.gz",
+      "allMembersByteEqualToIndependentlyReviewedLiveControl": true,
+      "members": 15
+    },
+    {
+      "archive": "short-patched.tar.gz",
+      "allMembersByteEqualToIndependentlyReviewedLiveControl": true,
+      "members": 15
+    }
+  ],
+  "shimSourceSha256": "a4fc0cb4bb22fba85682641a4fa2c78916a40645494ac4bc2ad3fa5aa1dd317b",
+  "shimBinarySha256": "a10a7a8170c55dc0e4009587bf3520eb45a407eedf134228bc7db744516f011d",
+  "sourceOnlyGuardReview": "OriginalUpdate result preserved; onlyfiniteCartesianuntransformedexactAABBflag; fallbackunchanged; candidatesstillwindingtested.",
+  "fullBoardOperatorEqualityToUnpatchedRuntimeEstablished": false,
+  "solverLaunchedByReviewer": false
+}

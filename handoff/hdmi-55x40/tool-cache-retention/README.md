@@ -1,0 +1,5 @@
+# Completed tool-cache retention
+
+Exactly three inactive optional Bun platform binaries from the recovery-owned js-tools install were archived locally, fully SHA-256 read back, rehashed against originals, then removed. The active `.bin/bun` target, SHA and1.3.11 version remain unchanged. Package metadata and all source/native/image/SI inputs and outputs remain untouched. Net allocated recovery after archives is175,706,112bytes, excluding small receipts.
+
+The local archives are under `/workspace/hdmi-optional-bun-retention/`; their complete member hashes/modes/mtimes are in the receipt. They are not duplicated in Git. Restore an optional binary before deliberately selecting its platform variant. `restore-optional-bun.py MANIFEST --restore` verifies archives and member bytes, observes the2GiB reserve and restores only absent files, refusing changed targets. A disposable metadata restore verified SHA/mode/mtime; a changed-target control was rejected. Every large binary was fully verified directly from its retained archive before deletion. No rebuild or native validation is inferred from cache retention.

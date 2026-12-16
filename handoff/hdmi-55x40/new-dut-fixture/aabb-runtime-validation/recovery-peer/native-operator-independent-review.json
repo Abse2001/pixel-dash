@@ -1,0 +1,90 @@
+{
+  "reviewerSha256": "9e8ad38b3a7eb82393af55449e806e75919c42cb581d4d7d3cb23cd26cc37e1a",
+  "sameControlDeckSha256": "afa83dcbbe155c68b4e74e2c2fffc05ce2145d6ff768188d4521f881c4ec9ed5",
+  "nativeSolverSha256": "1f0f69ddea3e21d1e58de6785893481cab98543ba6b55068b2b69b5e63fa4455",
+  "csxcadSha256": "526ece6519dcc520404b72506ab0b5e8c0c003d30cbd6be058835aeef63487ed",
+  "shimSha256": "a10a7a8170c55dc0e4009587bf3520eb45a407eedf134228bc7db744516f011d",
+  "operatorGridDimensions": [
+    43,
+    61,
+    40
+  ],
+  "allEightDecodedArraysByteEqual": true,
+  "arrays": [
+    {
+      "name": "exc_volt",
+      "type": "Float32",
+      "components": 3,
+      "values": 314760,
+      "payloadSha256": "7d36e5f187d15d3137305dc5c51649f38a08a80973abe229eb62c69135b12f50",
+      "exactBytesEqual": true
+    },
+    {
+      "name": "vv",
+      "type": "Float32",
+      "components": 3,
+      "values": 314760,
+      "payloadSha256": "9b95b3c77f93f9bbc1985ffd75227f01133172a7705388e8135e95dbef83c893",
+      "exactBytesEqual": true
+    },
+    {
+      "name": "vi",
+      "type": "Float32",
+      "components": 3,
+      "values": 314760,
+      "payloadSha256": "80ce3554dafe9187ad8a9b0b792266cccd64fc538dd2099b8339851540083192",
+      "exactBytesEqual": true
+    },
+    {
+      "name": "iv",
+      "type": "Float32",
+      "components": 3,
+      "values": 314760,
+      "payloadSha256": "fed55044814e579ec02c93a1ae91d58372a4d75474409dd503ea06299b7479cd",
+      "exactBytesEqual": true
+    },
+    {
+      "name": "ii",
+      "type": "Float32",
+      "components": 3,
+      "values": 314760,
+      "payloadSha256": "590220762190130ac2a7bac9f4f3ad79fe14b1f5feb66daeaf1609da8972eec2",
+      "exactBytesEqual": true
+    },
+    {
+      "name": "coordinate_0",
+      "type": "Float64",
+      "components": 1,
+      "values": 43,
+      "payloadSha256": "3c831a85a661032119dc64d67fefdcf5df9970b860a535cd672c9ae7a66f33b3",
+      "exactBytesEqual": true
+    },
+    {
+      "name": "coordinate_1",
+      "type": "Float64",
+      "components": 1,
+      "values": 61,
+      "payloadSha256": "dac753938b9623f509ca4da9a5f080396b5bab4931d0f0c0abb087f04824d3f7",
+      "exactBytesEqual": true
+    },
+    {
+      "name": "coordinate_2",
+      "type": "Float64",
+      "components": 1,
+      "values": 40,
+      "payloadSha256": "2ff7e77ad32d45649f38dd90f2207d0ff23328939f08aa8b39d23df6c3c58eaa",
+      "exactBytesEqual": true
+    }
+  ],
+  "allDeclaredVtkBlocksSizesAndFiniteValuesValidated": true,
+  "originalRawVtrSha256": "9c365edd5ffbc18eff852fb3db1ed6b68911b37732ff20bd1915ac9eb1a5a271",
+  "patchedRawVtrSha256": "a0cdce20ef36ca108124c7b7be36e9cbe37daf58c0e10ecd0d2516a438b94c1f",
+  "supportedFallbackCounts": [
+    22,
+    2
+  ],
+  "fullBoardOperatorEqualityEstablished": false,
+  "fieldMarchingComparedByThisReview": false,
+  "solverLaunchedByReviewer": false,
+  "scope": "Existing representative all-axis signed-extrusion concavity/transformed fallback control operator only; exact array equality is not full-board or field/calibration admission."
+}

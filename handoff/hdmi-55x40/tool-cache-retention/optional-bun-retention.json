@@ -1,0 +1,119 @@
+{
+  "scope": "Owned optional Bun platform variant retention only. Active Bun, package metadata, all project/source/native/image/SI files untouched. Archives local, not Git.",
+  "root": "/workspace/hdmi-exact/js-tools/node_modules",
+  "activeBun": "/workspace/hdmi-exact/js-tools/node_modules/bun/bin/bun.exe",
+  "activeBunSha256": "6d5bb405b1d037a2a466b92757de7e47e4369930fa94bd42f8ff44ba49de6c57",
+  "activeBunVersionUnchanged": "1.3.11",
+  "groups": [
+    {
+      "package": "bun-linux-x64-musl",
+      "archive": "/workspace/hdmi-optional-bun-retention/bun-linux-x64-musl.tar.gz",
+      "archiveSha256": "77f163d8575d6de151bb05bd77cb2ae5b13c7177653f3e27416bdfec97eb5f1e",
+      "archiveBytes": 36368519,
+      "archiveAllocatedBytes": 36372480,
+      "allMembersFullShaReadbackVerified": true,
+      "records": [
+        {
+          "path": "@oven/bun-linux-x64-musl/package.json",
+          "sha256": "a8b9debc653f2a6bad3ae2863dcea35faf6bbdbc34a3443e7ddf73170aa2db68",
+          "bytes": 392,
+          "mode": 384,
+          "mtimeNs": 1797320028077257456,
+          "allocatedBytes": 4096,
+          "links": 1
+        },
+        {
+          "path": "@oven/bun-linux-x64-musl/bin/bun",
+          "sha256": "53667e09cffa765aa63e587a02b85a909869825893ac4d189dbbb79bc3d4c6aa",
+          "bytes": 94162760,
+          "mode": 448,
+          "mtimeNs": 1797320028077257456,
+          "allocatedBytes": 94167040,
+          "links": 1
+        }
+      ],
+      "removedOnlyLargeOptionalBinaries": [
+        "@oven/bun-linux-x64-musl/bin/bun"
+      ],
+      "freeBytesAfter": 2348343296
+    },
+    {
+      "package": "bun-linux-x64-musl-baseline",
+      "archive": "/workspace/hdmi-optional-bun-retention/bun-linux-x64-musl-baseline.tar.gz",
+      "archiveSha256": "b9f66e1891d41007bca2f897698638bd8a5f3002eb6818c765729295ff3469ca",
+      "archiveBytes": 36195159,
+      "archiveAllocatedBytes": 36196352,
+      "allMembersFullShaReadbackVerified": true,
+      "records": [
+        {
+          "path": "@oven/bun-linux-x64-musl-baseline/package.json",
+          "sha256": "26f072579ce534066098a8b70cf942c20cb083b2ae1b24350569e7da74a763c6",
+          "bytes": 401,
+          "mode": 384,
+          "mtimeNs": 1797320028072237901,
+          "allocatedBytes": 4096,
+          "links": 1
+        },
+        {
+          "path": "@oven/bun-linux-x64-musl-baseline/bin/bun",
+          "sha256": "a0218a0072484d439b9e9bb117003c0be6c705390f809fe9f0e0bd0cd404132f",
+          "bytes": 93626184,
+          "mode": 448,
+          "mtimeNs": 1797320028072237901,
+          "allocatedBytes": 93630464,
+          "links": 1
+        }
+      ],
+      "removedOnlyLargeOptionalBinaries": [
+        "@oven/bun-linux-x64-musl-baseline/bin/bun"
+      ],
+      "freeBytesAfter": 2405777408
+    },
+    {
+      "package": "bun-linux-x64-baseline",
+      "archive": "/workspace/hdmi-optional-bun-retention/bun-linux-x64-baseline.tar.gz",
+      "archiveSha256": "b7a9e42268bb98f4e6263690a480b9a8640da6f3c3c4c5184a6cba6ac3bd0ef8",
+      "archiveBytes": 37974468,
+      "archiveAllocatedBytes": 37978112,
+      "allMembersFullShaReadbackVerified": true,
+      "records": [
+        {
+          "path": "@oven/bun-linux-x64-baseline/package.json",
+          "sha256": "177c1beaedcd95095d60eb29a7d55ac593d427054985a800a21cabde4399cfb0",
+          "bytes": 396,
+          "mode": 384,
+          "mtimeNs": 1797320028175498779,
+          "allocatedBytes": 4096,
+          "links": 1
+        },
+        {
+          "path": "@oven/bun-linux-x64-baseline/README.md",
+          "sha256": "7419b4a6cee520dead84dca663009fbd2914f1b837b966fd617ddddf50b2a9b9",
+          "bytes": 242,
+          "mode": 384,
+          "mtimeNs": 1797320028175498779,
+          "allocatedBytes": 4096,
+          "links": 1
+        },
+        {
+          "path": "@oven/bun-linux-x64-baseline/bin/bun",
+          "sha256": "45598a2814020c231575487a560e47d397d6902355d7e08171a2e56221a6d675",
+          "bytes": 98451632,
+          "mode": 448,
+          "mtimeNs": 1797320028173368509,
+          "allocatedBytes": 98455552,
+          "links": 1
+        }
+      ],
+      "removedOnlyLargeOptionalBinaries": [
+        "@oven/bun-linux-x64-baseline/bin/bun"
+      ],
+      "freeBytesAfter": 2466254848
+    }
+  ],
+  "netAllocatedReclaimedBytesExcludingReceipt": 175706112,
+  "freeBytesBefore": 2290548736,
+  "freeBytesAfter": 2466254848,
+  "observedFilesystemFreeDeltaNotSolelyAttributed": 175706112,
+  "restoreRequirement": "Restore optional binary before intentionally selecting that platform variant; do not overwrite modified files."
+}
