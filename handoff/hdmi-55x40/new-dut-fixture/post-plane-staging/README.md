@@ -73,3 +73,22 @@ python3 handoff/hdmi-55x40/new-dut-fixture/common-whole-board/extract-common-con
 ```
 
 Verify the resulting uncompressed context digest before auditing. Exact cross-version context regeneration remains unverified in this checkpoint; do not silently substitute a different context or borrow the old foreign-alias result. Preserving the essential EP gzip closes the model-input availability gap, not this separate topology-context/runtime dependency.
+
+## Guarded exact-context replay — quiet window only
+
+`replay-context-guarded.py` freezes the actual post-pilot command and resource checks. It has only been syntax-checked at this checkpoint, not executed. After SI confirms no active EM and other large writes are frozen:
+
+```sh
+python3 handoff/hdmi-55x40/new-dut-fixture/post-plane-staging/replay-context-guarded.py \
+  --repo /absolute/checkout \
+  --native /absolute/exact-native4f.circuit.json.gz \
+  --python /absolute/pinned-python-environment/bin/python \
+  --output /absolute/fresh-context-replay \
+  --reference-context /absolute/retained-ALL.json.gz
+```
+
+The optional reference is used only after successful actual generation and both expected digests match. It allows an atomic hardlink replacement of the new completed duplicate, keeping both paths and exact bytes. Omit it when no immutable retained reference is available. This does not read or rewrite a solver's active files.
+
+Exact dependencies match the original scope: Python3.12.14, Shapely2.1.2/GEOS3.13.1 and NumPy2.5.5; zlib is recorded by the replay. The generator is c690e07bd71dd147b6209aca3e731aff3b5f0d4960d06751eb9b9fab3202c098. It writes only ALL.json.gz and a small receipt, not the221,910,238-byte raw JSON. Expected gzip is41,069,830bytes/SHA8e34e16f51760d969a92a33aa68233513a88689b74c6baa24ad7f2e0d9babd16; the uncompressed digest must independently equal3ef6c35a…. Neither hash is silently updated for a different library version or result.
+
+The child is limited to one CPU,4GiB address space,3GiB observed RSS,300seconds,44MiB per-file output and no core dump. Start requires2GiB+64MiB+44MiB+32KiB workspace free; runtime monitoring retains2GiB+64MiB. These are computational guards, not electrical tolerances. RAM use is not yet measured for a fresh replay. Reusing an existing exact native gzip avoids another native-file copy; a completely fresh checkout must budget its native restoration separately. If an attempt is interrupted, inspect child identity and existing output/control directory before any retry; never infer success from disappearance or mix files.
