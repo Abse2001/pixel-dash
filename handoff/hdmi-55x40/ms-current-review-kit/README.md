@@ -1,0 +1,44 @@
+# Current original MS7210 review kit — manufacturing hold
+
+This snapshot indexes the current 55 × 40 mm board and its tested engineering outputs. It retains the original MS7210 architecture. It is an integrity/review index, not an additional fabrication or physical qualification gate. Later evidence may be added alongside it without changing these archived receipts.
+
+| Identity | SHA-256 |
+|---|---|
+| Exact recovered routed original | `957df71c175f9c67d2dd97b512df4e80b8bfc953c6a9f40359ce383131d4fbd8` |
+| Minimal clearance/identity repair parent | `0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a` |
+| Current connector-paste assembly revision | `4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6` |
+
+The current revision changes only the width/height fields of 200 J1/J2 paste records from the repaired parent. Its copper, lands, source components and all other records equal that parent. The parent contains the reviewed local repairs; it is not silently relabeled as the recovered original.
+
+## Verify and restore
+
+From a complete repository checkout root, check the 42 pinned files, including all 17 canonical inputs read by the actual MS107 build:
+
+```sh
+sha256sum -c handoff/hdmi-55x40/ms-current-review-kit/SHA256SUMS
+python3 handoff/hdmi-55x40/ms-connector-paste/build-proposal.py \
+  handoff/hdmi-55x40/ms7210-minimal-clearance/held-native.circuit.json.gz \
+  source/pipeline/module/hdmi/prepare-pclk-assembly.py \
+  /absolute/new-ms-review-output
+gzip -dc /absolute/new-ms-review-output/candidate.circuit.json.gz | sha256sum
+```
+
+The last digest must equal the current revision above. The pinned generator is used only for its reviewed paste operation; this does not adopt its historical clock-fitting proposals. Use a fresh output directory. SHA checks verify identity, not electrical performance. The final native is reproduced without requiring access to the old cloud workspace.
+
+## Completed evidence
+
+- [Actual production export](../ms-connector-paste/actual-export-4f2e/README.md): real entry point exits zero; gateVersion3 passes 19 checks, including 206 connected nets, zero opens/shorts, source/body/native and actual CAM checks. The engineering Gerber ZIP is pinned. Its BOM/CPL retain their original review status.
+- [Separate exact-sourcing overlay](../ms7210-minimal-clearance/exact-sourcing/assembly-overlay-replay/replay-receipt.json): resolves the two corrected catalogue identities without overwriting the original export. Both captured catalogue stock levels were zero; availability and assembly acceptance are open.
+- [Matching falling-drive image](../ms-clock-polarity/README.md): actual `build.sh` completed, 107 checks pass, and compiled ARM driver/image/source hashes are retained. This fixes propagation of the existing requested clock polarity. No hardware boot is claimed; independent byte-identical rebuilds have not been established.
+- [DDR configuration and 200 cases](../ms-ddr-configuration/README.md): actual MLO settings and declared load/termination cases are bound to the retained image and native. All 200 requested static analytical cases pass. [52 additional DQS cases](../ms-ddr-phy-and-dqs/README.md) pass for matched-route templates only. Neither suite establishes paired DQ/DQS setup/hold, dynamic ODT transitions, package/PVT limits or mounted calibration.
+- [Accepted TX2 pilot](../continuation/TX2-PILOT-USER-ACCEPTANCE.md): −44.76 dB is a solver global-energy residual, not HDMI signal loss. −50 dB is not required. Its acceptance does not substitute for settled, calibrated full-board HDMI evidence. Current HDMI model/run evidence is in [new-dut-fixture](../new-dut-fixture/).
+
+## Remaining release work
+
+1. Complete source/return-verified full-board HDMI captures, mesh/window checks and justified source/receiver/material assumptions for TX0/TX1/TX2/CLK. A calibrated AIR fixture or completed isolated TX2 diagnostic alone does not qualify that path.
+2. Capture actual clock register state and mounted pin51/data timing referenced to EP65, with probe/loading uncertainty. Pin52 is a grounded data input, not the die VSS reference. Verify the initialization's actual sampling behavior. [Clock procedure](../ms-clock-polarity/ON-TARGET-CLOCK-READBACK.md).
+3. Establish power/contact sharing, transient, effective-capacitance and thermal margins at the intended simultaneous loads. The declared 1.835354 A VIN stress exceeds six 0.3 A contacts' aggregate 1.8 A; the nominal DC subset does not resolve this. No load derating or ambient guarantee is silently adopted.
+4. Review factory/library placement angles, exact sourcing, conditional TCA incoming envelope, via-in-pad construction, mating and stencil/print/fillet process. Connector apertures meet their nominal area target; uniform 120 µm paste transfer for the board is not established. [Assembly and bench handoff](../ms-final-assembly-review/README.md#actionable-assembly-and-bench-handoff).
+5. Perform actual first-power/startup/brownout, hardware boot, 1 GiB memory alias/stress and DDR calibration, then HDMI sink/eye and operating thermal checks on the recorded fitted revision.
+
+**Factory assembly readiness, physical electrical qualification, and manufacturing approval remain false. This index does not claim a physical test or approve ordering.** The [release matrix](../release-gate-v2/CURRENT-RELEASE-MATRIX.md) retains fuller scope and historical failures.
