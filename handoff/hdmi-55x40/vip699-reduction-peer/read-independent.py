@@ -26,10 +26,10 @@ def run_capture(run,model):
  inp=json.loads((run/'input.json').read_text());recipe=json.loads((run/'runtime.recipe.json').read_text())
  assert rr['nativeSha256']==inp['nativeSha256']==meta['nativeSha256']=='4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6'
  assert rr['modelDeckSha256']==inp['modelDeckSha256']==recipe['modelDeckSha256']==meta['deckSha256']=='28a4d36e98362e7ab5bacf34033a7fd869188814992860e30410d420707bfef8'
- assert rr['runDeckSha256']==inp['runDeckSha256']==recipe['deckSha256']
+ assert rr['runDeckSha256']==inp['runDeckSha256']==recipe['deckSha256']=='348a1c5ca1a305332f9acfba3833751db6413b53a2eb327ef64a6e63b2fa99de','wrong frozen95934 run deck'
  assert recipe['steps']==inp['steps']==95934 and Path(recipe['modelDirectory']).resolve()==model.resolve()
  names=[p['name']for p in meta['sourceAndReceiverPorts']];assert len(names)==8 and len(set(names))==8
- expected={n+'_'+k for n in names for k in ('P_ut','N_ut','P_it','N_it')};assert expected<=set(rr['filesSha256'])
+ expected={n+'_'+k for n in names for k in ('P_ut','N_ut','P_it','N_it')}|{'input.json','runtime.recipe.json','solver.log'};assert expected<=set(rr['filesSha256']),'missing mandatory raw or metadata hash'
  for n,h in rr['filesSha256'].items():assert digest(run/n)==h
  d={n:{k:load(run/(n+'_'+k))for k in ('P_ut','N_ut','P_it','N_it')}for n in names}
  lo=max(a[0,0]for x in d.values()for a in x.values());hi=min(a[-1,0]for x in d.values()for a in x.values());drive=meta['excitedPort'];rows=[]

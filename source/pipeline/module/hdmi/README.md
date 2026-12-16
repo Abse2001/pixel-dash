@@ -1,5 +1,7 @@
 # HDMI routing and release checks
 
+> **Historical notes below:** the withdrawn layout and old release instructions are archived, not current package, drilling, control-pin or firmware authority. The current routed MS7210 board uses QFN64 + exposed pad65; all1,027 via holes are0.150mm (1,015 lands0.250mm and12 lands0.300mm). Current MS108 uses SDA V8/GPIO1_5, SCL V7/GPIO1_1 and reset V17/GPIO1_27. Initialization is a one-shot userspace script; hotplug/status polling is not implemented. See the [current reviewed kit](../../../../handoff/hdmi-55x40/ms-current-review-kit/README.md) for exact artifacts and remaining holds.
+
 The 55 × 40 mm layout is on manufacturing hold. See the [active handoff](../../../../HANDOFF-HDMI-55x40.md) for the current routing candidates and checks.
 
 ## Withdrawn tab layout

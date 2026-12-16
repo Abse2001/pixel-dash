@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "readonlySourceAndArithmeticOnly": true,
+  "replays": [
+    {
+      "folder": "original-ms-source-power-binding",
+      "script": "check-binding.py",
+      "scriptSha256": "ec8f3a438835a183e4459a433a49c30de0f13dadc3ef419d3cd0a08e8e2ca62a",
+      "soleOutputDirectoryRelocated": true,
+      "outputs": [
+        {
+          "output": "binding-and-coupled-budget.json",
+          "allFieldsEqual": true,
+          "freshSha256": "4b44ec2e6190e3a5dedc41b280d646ad8de4f25b48636e7d9f01e7bff6c39b98",
+          "savedSha256": "4b44ec2e6190e3a5dedc41b280d646ad8de4f25b48636e7d9f01e7bff6c39b98"
+        },
+        {
+          "output": "actual-scale-vcores.txt",
+          "allFieldsEqual": true,
+          "freshSha256": "2f66d79d12cf07f75f428e148d2cc38536753d59b04ca4c33db55bb03a39c1b5",
+          "savedSha256": "2f66d79d12cf07f75f428e148d2cc38536753d59b04ca4c33db55bb03a39c1b5"
+        }
+      ]
+    },
+    {
+      "folder": "original-ms-inductor-review",
+      "script": "calculate.py",
+      "scriptSha256": "92871c3f0a54c8c6ce411baf7fef45071a373684429bc663bae76c2183c6c6d1",
+      "soleOutputDirectoryRelocated": true,
+      "outputs": [
+        {
+          "output": "five-inductor-application.json",
+          "allFieldsEqual": true,
+          "freshSha256": "ef64390555c5b9f1cde5297d61eca39dc83b072c01a28a9f5660b769d28cfea3",
+          "savedSha256": "ef64390555c5b9f1cde5297d61eca39dc83b072c01a28a9f5660b769d28cfea3"
+        }
+      ]
+    },
+    {
+      "folder": "original-ms-inductor-review",
+      "script": "check-application.py",
+      "scriptSha256": "d98d428e5bb45fdaa6b6807bd845c66343b44e4fc3556047803770a128552b4e",
+      "soleOutputDirectoryRelocated": true,
+      "outputs": [
+        {
+          "output": "application-closure.json",
+          "allFieldsEqual": true,
+          "freshSha256": "413b26df9562b6182d5384c2411d92f06aca7f923adb4a3078ad290dd0f1c18f",
+          "savedSha256": "413b26df9562b6182d5384c2411d92f06aca7f923adb4a3078ad290dd0f1c18f"
+        }
+      ]
+    }
+  ],
+  "allFourPacketManifestsVerified": true,
+  "newCopperSolveOrNativeFirmwareChange": false
+}

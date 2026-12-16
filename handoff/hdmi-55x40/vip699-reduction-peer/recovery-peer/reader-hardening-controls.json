@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "syntheticNegativeFixturesOnly": true,
+  "controls": [
+    {
+      "fixture": "coupled-wrong-run-SHA",
+      "rejectedBeforeAnyRawProbeRead": true,
+      "assertion": "wrong frozen95934 run deck"
+    },
+    {
+      "fixture": "missing-metadata-hashes",
+      "rejectedBeforeAnyRawProbeRead": true,
+      "assertion": "missing mandatory raw or metadata hash"
+    },
+    {
+      "fixture": "short61318-completion",
+      "rejectedBeforeAnyRawProbeRead": true,
+      "assertion": ""
+    },
+    {
+      "fixture": "guard-stopped",
+      "rejectedBeforeAnyRawProbeRead": true,
+      "assertion": ""
+    }
+  ],
+  "noActualDutRunJsonOrRawFilesWritten": true,
+  "arithmeticChanged": false,
+  "readerSha256": "7ae5b5516fdc47134a1f4e73554deefa88c396eccacbb284961774ec37124a07"
+}
