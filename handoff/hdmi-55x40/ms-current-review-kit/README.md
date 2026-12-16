@@ -66,3 +66,5 @@ The [CM4 output-limit review](../original-ms-cm4-output-limits/README.md) preser
 5. Perform actual first-power/startup/brownout, hardware boot, 1 GiB memory alias/stress and DDR calibration, then HDMI sink/eye and operating thermal checks on the recorded fitted revision.
 
 **Factory assembly readiness, physical electrical qualification, and manufacturing approval remain false. This index does not claim a physical test or approve ordering.** The [release matrix](../release-gate-v2/CURRENT-RELEASE-MATRIX.md) retains fuller scope and historical failures.
+
+The subsequent [default-FP post-plane setup](../new-dut-fixture/post-plane-native-admission/README.md) completed native preprocessing in304.09seconds. All eight decoded array payloads equal the admitted parent and all13 topology checks pass, with independent receipt replay. This admits the declared numerical setup only; its0/10GHz source and56 observation probes are explicit changes. The approved next experiment is a1000-step throughput check, not a long or qualified channel capture.
