@@ -12,3 +12,11 @@ Two **future hardening** findings are preserved, with no claim either occurred i
 2. requestedStop is checked before launch and in the native loop, but a signal after child exit is not rechecked before copy/final success. A future separate version should check it post-exit/pre-persist/pre-final receipt. The live v3 source stays unchanged.
 
 A provisional no-march I/O-stage receipt is not operator admission, field capture, calibration, numerical convergence or board qualification. The proposed FTZ mode is not adopted by this runner; only the pinned AABB shim is configured. This peer directly observed argv/source/profile rather than reading the protected /proc environment.
+
+## Actual v3 output admission completed
+
+After the native process and owner's graph decoder ended, independent VTK9.3.1 decodes loaded the new and parent operators **sequentially**, one dataset per process. Strict checks require no VTK error, exactly five named Float32 three-component vectors, three monotonic Float64 coordinate arrays, expected dimensions/tuple counts and finite values. Every one of the eight decoded payload hashes/shapes is identical to the parent. Serialized current VTR is27,641,313bytes SHAe9aca56888ab7dfa009a5625a5864c8b5ea935b808942d572cace228395e7edf.
+
+`check-admission.py` verifies the complete final internal hash list, regular-file atomic copy/readback, all13 current topology flags and16nominal50ohm resistors with zero bypass/invalid selected edges. All underlying terminal/graph/R/foreign-sampling receipt fields equal the separately validated parent. Actual native no-march exit1 is expected here; it is not being used alone as success. No field march ran. Observed native time304.09s,total316.10s,peak cgroup4,673,921,024bytes,peak RAMoutput27,641,313bytes and minimum observed workspace free2,270,052,352bytes stay explicitly scoped to this preprocessing case.
+
+A bounded negative truncated an already completed tiny VTR to1024bytes. The actual strict decoder rejected it and created no admission receipt. This validates a real output-completeness failure boundary without launching any native solver. The future post-exit-stop dummy remains a requirement for the separately implemented field runner; active v3 was never edited or replayed.

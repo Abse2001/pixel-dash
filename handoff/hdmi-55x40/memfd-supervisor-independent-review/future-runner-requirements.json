@@ -1,0 +1,32 @@
+{
+  "scope": "Peer requirements for a future separate detached field runner; no mutation or approval of live v3 and no new solver launch",
+  "lifecycle": [
+    "Acquire exclusive run ownership before preparing input; bind PID/startticks/bootID/SID and exact source/runtime/model hashes",
+    "Use independent workspace and anonymous-RAM budgets; keep2GiB workspace floor and declared copy margin",
+    "Maintain a sticky first guard/stop cause across native execution, output collection, validation, persistence and final receipt",
+    "Recheck requestedStop immediately after wait, before persistence, before atomic commit and before success receipt; never turn a requested stop into normal success",
+    "Close/wait for all output writers before hashing; exclude own stdout and any still mutable profile/log from internal final hash list",
+    "Create a final receipt only after explicit output validation; retain failed/interrupted receipts with their true outcome"
+  ],
+  "operatorOutputAdmission": [
+    "Reject writer errors, missing/truncated VTK stream, invalid XML/compressed blocks and zero or unexpected data arrays",
+    "Decode exactly5Float32 vector arrays and3Float64 coordinate arrays with expected names/components/dimensions/counts and finite values",
+    "Compare actual payload bytes with the pinned parent and require actual13-target/R topology checks; exit1 plus markers and file size is only a provisional no-march stage"
+  ],
+  "fieldCaptureAdmission": [
+    "Do not equate native exit0 with normal completed capture",
+    "Require exact actual completion marker and actual step count consistent with requested horizon; a positive fixed-horizon sentinel is not convergence",
+    "Require the complete declared raw trace set, nonempty files, expected column counts, finite values, strictly increasing native timestamps and adequate actual support",
+    "Verify input/recipe/solver log/raw hashes and actual source/drive/model binding, not a caller-shrunk manifest",
+    "Persist partial traces separately as INTERRUPTED diagnostics with unknown total steps if completion evidence is absent",
+    "Report actual source-spectrum and response-tail/window evidence with absolute complex errors; no generic minimum-cycle, minus50dB or5dB waiver"
+  ],
+  "boundedNegativeControlsBeforeLongRun": [
+    "A truncated copy of an already complete tiny VTK must fail strict decoder admission",
+    "A dummy no-march child that exits before a stop request must not produce a success receipt after the stop",
+    "Exit0 with a guard cause, missing final marker or missing/empty trace must fail completion admission"
+  ],
+  "nativeV3Changed": false,
+  "newSolverLaunched": false,
+  "boardQualified": false
+}
