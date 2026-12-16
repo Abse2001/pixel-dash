@@ -8,6 +8,8 @@ The [five-part,274-pin placement atlas and reference-angle proposal](ms-final-as
 
 The [final DDR stock replay](ms7210-minimal-clearance/DDR-REPLAY-SCOPE.md) passes on the exact modeled wires. The [actual boot-configuration decode and adapter peer](ms-ddr-configuration/RECOVERY-PEER-REVIEW.md) bind separate49.9Ω/43.912Ω, TwinDie-capacitance andODT cases without changing numerical math or thresholds. All200 requested static actual-setting cases now pass unchanged thresholds, with exact coverage independently validated; [All52 periodic DQS matched-template cases](ms-ddr-phy-and-dqs/recovery-peer/README.md) also pass independently validated coverage; no paired DQ/DQS setup/hold or hardware calibration is claimed.
 
+The [common whole-board mesh repair](new-dut-fixture/common-whole-board/mesh-repair1/recovery-peer/README.md) now passes independently replayed target signal/ground/resistor topology checks. The earlier coarse rejection is preserved; throughput, AC convergence/deembedding and physical HDMI qualification remain separate. No board copper changed.
+
 **ADV redesign parked.** ADV69 and rejected70–72 are retained as separate incomplete archives and are not the active board or replacements for the routed original. Their unplaced-source/open-net counts must not be attributed to957. No new receiver/regulator architecture is adopted.
 
 ## Parked alternative reviews and candidate repair

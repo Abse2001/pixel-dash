@@ -1,0 +1,13 @@
+# Independent targeted mesh admission review
+
+The strict recipe replay verifies original compressed/raw parent hashes, permits exactly the three X/Y/Z line elements, preserves every original plane, and compares all bytes outside those grid elements. The regenerated in-memory deck is29fffef7…; all copper, materials, source/load fixtures, excitation and FDTD bytes remain identical to8e8766ce…. X/Z are unchanged; seven Y planes yield296×281×78=6,487,728nodes (6,360,200interval boxes).
+
+At both measured false-bridge gaps, new E_y midpoints−18.93/−18.90mm lie strictly in native air. The two formerly omitted0.12mm horizontal strips now contain their exact Y centerlines. This finite check explains the requested refinement, not an accuracy/convergence guarantee.
+
+The actual recipe-aware PEC graph checker was freshly run on a **separate output stage**, linking only read-only actual operator/recipe/receipt inputs. Its complete current output equals the owner's saved report, and all13target assertions pass. All eight signal conductors connect source→receiver and remain distinct/ground-isolated; eight star/anchor pairs share GND; no sampled foreign-native aliases remain. All16nominal50Ω legs have zero PEC bypass; maximum absolute numerical error is1.586µΩ (within the declared1ppm Float32 support check).
+
+The graph checker and recipe-loader SHA values are in the independent receipt and match the exact sibling source files. The native whole-copper context SHA remains3ef6c35a…. The complete report SHA identifies this run, not a future universal byte-order golden. The original coarse rejection, exact gap/strip witnesses and bounded runtime controls remain separately preserved.
+
+This admits bounded numerical throughput/field tests only. It is not all-board mesh accuracy, AC/window/boundary/material convergence, fixture deembedding, real driver/sink/package calibration or physical HDMI qualification. The underlying final4f native,206/0/0 connectivity,19-check fabrication export and107-check software image are unchanged. The reviewer launched no EM and wrote no active model or raw output. The sole SI worker owns subsequent1000-step throughput and all further marches.
+
+Replay `review-mesh-recipe.py ACTUAL_MODEL_DIR OUTPUT_JSON`. To repeat the graph readback, stage the sibling checker/loader in a fresh output directory, link the actual saved operator/receipt/recipe there, then invoke the checker with that stage and the pinned whole-context gzip. This writes only the fresh stage's report. Large reproducible inputs/raw operators remain local; exact model identities and regeneration tools are preserved in the parent folder.
