@@ -1,0 +1,101 @@
+{
+  "reviewedAtUtc": "2026-12-16T05:19:12.030861+00:00",
+  "noContactQuoteUploadOrderOrLogin": true,
+  "nativeOrPartChanges": false,
+  "actualGeometry": {
+    "boardMm": [
+      55,
+      40
+    ],
+    "layers": 6,
+    "nativeNominalThicknessMm": 1.0,
+    "finishFromProductionPackage": "ENIG",
+    "viaTools": [
+      {
+        "holeMm": 0.15,
+        "landMm": 0.25,
+        "count": 1015
+      },
+      {
+        "holeMm": 0.15,
+        "landMm": 0.3,
+        "count": 12
+      }
+    ],
+    "NPTH": {
+      "diameterMm": 2.7,
+      "count": 4
+    },
+    "bgaCopperPads": [
+      {
+        "ref": "U1",
+        "mpn": "AM3354BZCZD80",
+        "count": 324,
+        "circleDiameterMm": 0.3599942,
+        "pitchMm": 0.8
+      },
+      {
+        "ref": "U_DDR",
+        "mpn": "MT41K512M16VRP-107 IT:P",
+        "count": 96,
+        "circleDiameterMm": 0.3940048,
+        "pitchMm": 0.8
+      }
+    ],
+    "bgaDimensionsSource": "Coordinator actual exact4f gzip/raw verified measurement; existing420ball primary/native review. Copper only, notmask/paste/hole."
+  },
+  "publishedProcessRoute": {
+    "capabilityURL": "https://jlcpcb.com/capabilities/Capabilities?type=1",
+    "viaHoleLandMinimumMm": [
+      0.15,
+      0.25
+    ],
+    "VIPRangeMm": [
+      0.15,
+      0.55
+    ],
+    "VIPDefaultAtLeastLayers": 6,
+    "fillOptions": [
+      "epoxy filled and capped",
+      "copper paste filled and capped"
+    ],
+    "scope": "Published general capability, not acceptance of this job. Current table supports a nominal route without an assumed drill change.",
+    "conflictingBlogURL": "https://jlcpcb.com/blog/via-in-pad-design-deep-dive",
+    "conflictingBlogPOFVMinimumHoleMm": 0.2,
+    "conflictDisposition": "Exact process confirmation remains; do not silently treat blog as universal re-drill requirement or table as job approval."
+  },
+  "publishedStencilRoute": {
+    "URL": "https://jlcpcb.com/capabilities/pcb-stencil-manufacturing",
+    "standard120umAvailable": true,
+    "special80umAvailable": true,
+    "stepStencil": "framed only",
+    "unreviewedProductionApertureOptimizationMustNotBeAssumedApproved": true,
+    "actualStepLayoutAndTransferQualified": false
+  },
+  "procurement": [
+    {
+      "ref": "Q_CARRIER_DISCHARGE",
+      "mpn": "DMN2053UW-7",
+      "LCSC": "C2960346",
+      "exactExternalCandidate": "31-DMN2053UW-7CT-ND",
+      "URL": "https://www.digikey.com/en/products/detail/diodes-incorporated/DMN2053UW-7/10706892",
+      "observation": "Distributor search snapshot reported stock; source crawl was two months old and direct open unavailable. It is a route candidate, not current reserved inventory.",
+      "alternateURL": "https://www.mouser.com/en/ProductDetail/Diodes-Incorporated/DMN2053UW-7",
+      "stockGuaranteed": false
+    },
+    {
+      "ref": "U_EXTRST",
+      "mpn": "TPS3808G01DBVR",
+      "LCSC": "C19653",
+      "exactExternalCandidate": "296-17188-1-ND",
+      "URL": "https://www.digikey.com/en/products/detail/texas-instruments/TPS3808G01DBVR/666712",
+      "manufacturerURL": "https://www.ti.com/product/TPS3808/part-details/TPS3808G01DBVR",
+      "mouserURL": "https://www.mouser.com/en/ProductDetail/Texas-Instruments/TPS3808G01DBVR",
+      "observation": "TI public page is active DBV6 but out-of-stock/login inventory. Distributor extracts conflict: out-of-stock and positive inventory appear on cached results. Exact-MPN sources exist; current fulfillment not confirmed.",
+      "stockGuaranteed": false
+    }
+  ],
+  "existingLCSCZeroSnapshotsPreserved": true,
+  "electricalPackageFactsRemainManufacturerBoundNotDistributorAttributeSubstitutions": true,
+  "manufacturingApproval": false
+}
