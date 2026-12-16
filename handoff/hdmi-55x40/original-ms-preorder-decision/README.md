@@ -1,6 +1,6 @@
 # Prototype ordering decision — original MS7210
 
-**Later completed preparation:** the [current prototype-order packet](../prototype-order/README.md) and [passing file-readiness result](../prototype-order/order-readiness.json) supersede the historical unresolved manufacturing/parts and unfinished fast-screen states below. The protected power/bench obligations remain valid. The unit native/MS108 are unchanged; the new manufacturing panel and same-device PMIC carrier overlay are explicit. No pre-order supplier email is required.
+**Later completed preparation:** the [current prototype-order packet](../prototype-order/README.md) and [passing file-readiness result](../prototype-order/order-readiness.json) supersede the historical unresolved manufacturing/parts and unfinished fast-screen states below. The protected power/bench obligations remain valid. The unit native/MS108 are unchanged; the default remains the normal55 ×40 mm single board, with an explicit same-device PMIC carrier-only overlay. Custom panel work is optional/parked; JLC's normal handling tool can be used if needed. No pre-order supplier email is required.
 
 **Scope update:** the user now requests a fast nominal engineering-feasibility assessment. See [one-page closeout](../CLOSEOUT.md). Full EM convergence/compliance is not a universal pre-order gate; existing evidence is preserved.
 

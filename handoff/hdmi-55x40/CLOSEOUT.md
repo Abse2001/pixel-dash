@@ -1,23 +1,22 @@
-# Original MS7210 — first-prototype order files ready
+# MS7210 — normal CM4-size board ready for a first prototype order
 
-**The original 55 ×40 mm MS7210 board remains fully routed. The engineering-prototype order files are now ready under the documented published-rule process choices.** Use the [current prototype packet](prototype-order/README.md), its [passing readiness receipt](prototype-order/order-readiness.json) and [order selections](prototype-order/ORDER-SETTINGS.md). No order, payment, factory contact or upload occurred. Production electrical qualification remains open.
+**The default board is the normal 55 × 40 mm CM4 outline, fully routed with the original MS7210.** No rails, panel, extra fiducials or tooling holes were added to the unit board. Use the [single-board order packet](prototype-order/README.md), [passing readiness result](prototype-order/order-readiness.json) and [normal order settings](prototype-order/ORDER-SETTINGS.md). JLC's normal panel/rail tool can handle assembly if needed; custom panel work is optional and parked.
 
-The final native remains **4f2e744a**, retaining all 57 original TMDS trace/via records exactly. MS108 remains the engineering image. No HDMI chip, unit copper or firmware redesign was made.
+The native remains **4f2e744a**. All 13 production Gerber geometry files, including the exact outline, are **byte-identical to the reviewed original export**. Both drill files retain all 1,027 via and four mounting-hole tool/coordinate commands; only absolute-mode header placement was normalized. The clean ZIP excludes two optional legacy drawing files. The single-board BOM/CPL contains 265 original references and 53 selected MPN/code pairs, with no panel suffixes or coordinate offsets.
 
-## Finished
+## Checks completed
 
-- Original real export:206 connected nets,0 opens/shorts,19 checks including CAM passed.
-- Added a **136 ×106 mm routed 2 ×2 manufacturing panel** with rails/fiducials/tooling. Each finished unit stays55 ×40. V-score was rejected against actual copper setbacks; the generated panel has open perimeter channels and solid tabs for supported final milling.
-- Actual 15-member production ZIP readback: all 14 nonprofile files equal four original images plus the specified rail objects. Profile,16 channel / 16 tab probes,29,698 conductor edge checks and 1060 BOM/CPL mappings pass. Independent profile/code review agrees.
-- All 53 sourcing identities audited. Four historical zero-stock pairs found; three have exact external routes. The fourth is resolved in an explicit **TPS65217DRSLR→DRSLT** assembly procurement overlay: TI proves the same TPS65217D/RSL48 device, different reel quantity. No pin/net/software change. Inventory is unreserved.
-- Selected published 80 µm stencil process. Its reduced connector volume versus Hirose's 120 µm recommendation is an explicit prototype process choice, with first-build joint/SPI inspection. No invented jet process or supplier-email gate.
-- **Fresh four-lane quick simulations rerun:** representative 5 µm impedance 96.0–107.5Ω, trace-only skew 0.93–7.66ps; favorable moderate-confidence PCB-only assessment. No long FDTD restart or HDMI-compliance claim.
-- MS108's original build passed 110 checks. Final image compressed/raw stream hashes match;50 actual init-script dry-run transactions match the reference and reject the old byte order. No physical boot claim.
+- Original actual export: 206 connected nets, zero opens/shorts, 19 checks including CAM passed.
+- Actual single-board packaging/readback and independent peer pass: 15 production members, unchanged geometry/drills, all 265 BOM/CPL placements matched.
+- Full 53-part sourcing audit completed. Three historical gaps have exact external distributor routes; the fourth uses a documented **TPS65217DRSLR → DRSLT** procurement overlay. TI proves the same TPS65217D/RSL48 device, different reel quantity. No circuit, HDMI chip, pin or firmware change; stock is unreserved.
+- Published filled/capped via and 80 µm stencil choices documented. Lower connector paste volume versus Hirose's 120 µm recommendation is an explicit prototype process choice, with first-build SPI/fillet inspection; no supplier-email gate.
+- Fresh four-lane quick simulations rerun: representative 5 µm impedance 96.0–107.5 Ω; trace-only skew 0.93–7.66 ps. All 57 original TMDS records unchanged; favorable moderate-confidence PCB-only assessment.
+- MS108 original build passed 110 checks. Final image compressed/raw stream hashes match; 50 fresh actual init-script dry-run transactions match the reference and reject the old byte order. No physical boot claim.
 
 ## Normal order flow and first hardware
 
-When an order is separately authorized, match exact quantities/attrition/stock and review the ordinary placement/CAM preview against the supplied pin1/A1/profile witnesses. These are standard checkout steps; advance supplier email is not required. Keep receiving, moisture, paste/joint/X-ray, paired-header registration and controlled depaneling instructions.
+Match actual quantities/attrition/stock and inspect the normal placement/CAM preview against the supplied pin1/A1/outline witnesses when an order is separately authorized. Use JLC's handling tool if needed while retaining 55 × 40 mm finished units; use routed/tab handling rather than a V-score through existing close-edge copper. No advance supplier email or additional custom-panel design is required.
 
-On protected first hardware measure PCLK/data, actual HDMI/EDID/HPD/CEC, boot/DDR, current sharing and thermal/transient behavior. **The full 600 mA-each output guarantee remains unproven**: retained internal stress assumptions exceed the necessary 1.8 A input-contact aggregate limit even ideally; that is not measured normal consumption. Never exceed 0.300 A per contact to test it or silently waive the target. [Power/bench matrix](original-ms-preorder-decision/README.md).
+Protected first hardware must establish actual HDMI/PCLK, boot/DDR, power/contact sharing and thermal/transient behavior. **The full 600 mA-each output guarantee remains unproven.** The retained internal stress assumptions exceed the necessary 1.8 A aggregate input-contact limit even ideally; they are not measured normal consumption. Do not exceed 0.300 A per contact or silently waive the target. [Power/bench matrix](original-ms-preorder-decision/README.md).
 
-The earlier [unsent review package](manufacturer-review/README.md) is preserved as history. Its proposed email acceptance requirement is superseded by the user's published-rule direction and the current prototype packet. Actual product qualification still requires first-hardware evidence; it is not a circular prerequisite for ordering the first protected prototype.
+These are ready inputs for a first protected engineering prototype, not production electrical qualification. No order, payment, vendor contact or design upload occurred. Earlier review-email and custom-panel proposals remain preserved as history and are superseded by the current single-board instructions.
