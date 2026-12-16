@@ -1,0 +1,40 @@
+{
+  "producerSha256": "bb6bf9d0cc132455a4b65318c62a714ce54d57bd9cb6e183e317d1e3ae018dd4",
+  "sensitivities": [
+    {
+      "idleInputSensitivityA": 0,
+      "nominalLdo4OutputCurrentA": 0.3840999913317573,
+      "idealLowVinTotalA": 1.846809802946059,
+      "aggregatePass": false,
+      "allDeltaChecksPass": true,
+      "vendorUniversalGuarantee": false
+    },
+    {
+      "idleInputSensitivityA": 3.3e-05,
+      "nominalLdo4OutputCurrentA": 0.3841329913317573,
+      "idealLowVinTotalA": 1.8468428029460588,
+      "aggregatePass": false,
+      "allDeltaChecksPass": true,
+      "vendorUniversalGuarantee": false
+    },
+    {
+      "idleInputSensitivityA": 4e-05,
+      "nominalLdo4OutputCurrentA": 0.3841399913317573,
+      "idealLowVinTotalA": 1.846849802946059,
+      "aggregatePass": false,
+      "allDeltaChecksPass": true,
+      "vendorUniversalGuarantee": false
+    },
+    {
+      "idleInputSensitivityA": 0.001,
+      "nominalLdo4OutputCurrentA": 0.3850999913317573,
+      "idealLowVinTotalA": 1.8478098029460588,
+      "aggregatePass": false,
+      "allDeltaChecksPass": true,
+      "vendorUniversalGuarantee": false
+    }
+  ],
+  "negativeCurrentRejectedWithoutOutput": true,
+  "oldBaseSha256": "4b44ec2e6190e3a5dedc41b280d646ad8de4f25b48636e7d9f01e7bff6c39b98",
+  "scope": "Static numerical replay of added nonnegative symbolic branch only;33/40uA fixture values and1mA project sensitivity are not actual guarantees or chosen physical rating."
+}

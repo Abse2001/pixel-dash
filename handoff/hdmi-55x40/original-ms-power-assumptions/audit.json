@@ -1,0 +1,676 @@
+{
+  "scope": "Original4f source and archived035DC-load assumptions review. No solver or physical/current/thermal qualification;035\u21924f onlyconnectorpaste.",
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "loadConstructionSourceSha256": "c951b00b37210bb6f7155f341dc458cc76a6d91ff24816aeeec37c514b50947e",
+  "loadConstructionPrefixSha256": "2cbe080ae7a5a6a10cfc73f70d96dbfdd4115f6bfd4b9cb75f1295f08eafc210",
+  "oldReceiptSha256": "8a879dfeadbc7d98bb2e2e231c343e6693c07a65a932e9143b30f0d165cc6b14",
+  "allReconstructedLoadSumsMatchReceipt": true,
+  "loads": {
+    "VDD_CORE": {
+      "U1": 0.4
+    },
+    "VDD_MPU": {
+      "U1": 1.0
+    },
+    "VDDS_DDR": {
+      "U1": 0.25,
+      "U_DDR": 0.35
+    },
+    "VDD_1V8": {
+      "U1": 0.175
+    },
+    "PMIC_LDO2": {
+      "U1": 0.05
+    },
+    "VDD_3V3": {
+      "U1": 0.13,
+      "D_HDMI_CEC_BIAS.pin2": 0.00012962962962962963,
+      "V_R_GPIO_3V3_pin1": 0.25397036170212767
+    },
+    "GPIO_IO": {
+      "U_HDMI.pin1": 0.00124,
+      "U_HDMI.pin34": 0.00124,
+      "R_HDMI_I2C_SCL_PU.pin2": 0.0007446808510638297,
+      "R_HDMI_I2C_SDA_PU.pin2": 0.0007446808510638297,
+      "U_HDMI_3V3.pin4": 1e-06,
+      "U1@VDDSHV1": 0.05,
+      "U1@VDDSHV3": 0.05,
+      "U1@VDDSHV5": 0.05,
+      "U1@VDDSHV6": 0.1
+    },
+    "GPIO_1V8": {},
+    "CM4_3V3": {
+      "J1.pin84": 0.3,
+      "J1.pin86": 0.3,
+      "U_CARRIER_LEVEL.pin14": 0.005,
+      "U_CARRIER_I2C.pin8": 0.005,
+      "U_CARRIER_DISCHARGE.pin5": 0.001,
+      "R_SDA0_OUT.pin2": 0.00184,
+      "R_SCL0_OUT.pin2": 0.00184,
+      "R_WARM_MR.pin2": 0.00033,
+      "R_SD_PWR_OUT.pin2": 0.00033,
+      "R_CM4_3V3_FB1.pin1": 0.0023487544483985763
+    },
+    "CM4_1V8": {
+      "J1.pin88": 0.0,
+      "J1.pin90": 0.0,
+      "U_CM4_PG1.pin5": 1e-05,
+      "R_CM4_1V8_FB1.pin1": 0.0006
+    },
+    "VDDS_RTC": {
+      "U1": 0.005,
+      "V_PMIC_VIO": 0.001,
+      "V_U_CM4_PG3_pin6": 1e-05,
+      "U_CM4_PG1.pin6": 1e-05
+    },
+    "VIN_5V": {
+      "U_LS.pin1": 1.25,
+      "C_CM4_3V3_IN.pin1": 0.5048601584346044,
+      "C_CM4_1V8_IN.pin1": 0.00027195046439628485,
+      "R_HDMI_SCL_PU.pin2": 0.002946127946127946,
+      "R_HDMI_SDA_PU.pin2": 0.002946127946127946,
+      "U_HDMI_3V3.pin6": 0.07433
+    },
+    "PMIC_AC": {
+      "U_PMIC.pin10": 0.625,
+      "U_PMIC.pin12": 0.625
+    },
+    "VSYS": {
+      "U_PMIC.pin39": 0.175,
+      "U_PMIC.pin42": 0.38,
+      "U_PMIC.pin21": 0.275,
+      "U_PMIC.pin22": 0.275,
+      "U_PMIC.pin32": 0.12,
+      "U_PMIC.pin2": 0.056
+    },
+    "HDMI_1V2": {
+      "U_HDMI.pin8": 0.006953333333333333,
+      "U_HDMI.pin18": 0.006953333333333333,
+      "U_HDMI.pin35": 0.006953333333333333,
+      "FB_HDMI_AVDD12.pin1": 0.04362
+    },
+    "HDMI_3V3": {
+      "U_HDMI.pin13": 0.0001,
+      "U_HDMI_1V2.pin1": 0.06548,
+      "FB_HDMI_AVDD33.pin1": 0.00775
+    },
+    "HDMI_AVDD33": {
+      "U_HDMI.pin19": 0.00775
+    },
+    "HDMI_AVDD12": {
+      "U_HDMI.pin23": 0.02181,
+      "U_HDMI.pin28": 0.02181
+    }
+  },
+  "actualSourceBindings": [
+    {
+      "ref": "U_PMIC",
+      "sourceRow": {
+        "type": "source_component",
+        "source_component_id": "source_component_7",
+        "ftype": "simple_chip",
+        "name": "U_PMIC",
+        "manufacturer_part_number": "TPS65217DRSLR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C702315"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "sourceRowSha256": "ed6645cf75290d970a7bbc3cb01e5f5078d7fd182d1c52022a4d07813704703f",
+      "doNotPlace": false,
+      "ports": [
+        {
+          "pin": 1,
+          "net": "PMIC_LDO2"
+        },
+        {
+          "pin": 2,
+          "net": "VSYS"
+        },
+        {
+          "pin": 3,
+          "net": "VDDS_RTC"
+        },
+        {
+          "pin": 4,
+          "net": "PMIC_BAT"
+        },
+        {
+          "pin": 5,
+          "net": "PMIC_BAT"
+        },
+        {
+          "pin": 6,
+          "net": "PMIC_BAT"
+        },
+        {
+          "pin": 7,
+          "net": "VSYS"
+        },
+        {
+          "pin": 8,
+          "net": "VSYS"
+        },
+        {
+          "pin": 9,
+          "net": "PMIC_POWER_EN"
+        },
+        {
+          "pin": 10,
+          "net": "PMIC_AC"
+        },
+        {
+          "pin": 11,
+          "net": null
+        },
+        {
+          "pin": 12,
+          "net": "PMIC_AC"
+        },
+        {
+          "pin": 13,
+          "net": "EXT_WAKEUP"
+        },
+        {
+          "pin": 14,
+          "net": null
+        },
+        {
+          "pin": 15,
+          "net": null
+        },
+        {
+          "pin": 16,
+          "net": null
+        },
+        {
+          "pin": 17,
+          "net": null
+        },
+        {
+          "pin": 18,
+          "net": "VDDS_RTC"
+        },
+        {
+          "pin": 19,
+          "net": "VDDS_DDR"
+        },
+        {
+          "pin": 20,
+          "net": null
+        },
+        {
+          "pin": 21,
+          "net": "VSYS"
+        },
+        {
+          "pin": 22,
+          "net": "VSYS"
+        },
+        {
+          "pin": 23,
+          "net": null
+        },
+        {
+          "pin": 24,
+          "net": "VDD_MPU"
+        },
+        {
+          "pin": 25,
+          "net": null
+        },
+        {
+          "pin": 26,
+          "net": null
+        },
+        {
+          "pin": 27,
+          "net": "ID_SD"
+        },
+        {
+          "pin": 28,
+          "net": "ID_SC"
+        },
+        {
+          "pin": 29,
+          "net": "VDD_CORE"
+        },
+        {
+          "pin": 30,
+          "net": "GND"
+        },
+        {
+          "pin": 31,
+          "net": null
+        },
+        {
+          "pin": 32,
+          "net": "VSYS"
+        },
+        {
+          "pin": 33,
+          "net": null
+        },
+        {
+          "pin": 34,
+          "net": null
+        },
+        {
+          "pin": 35,
+          "net": null
+        },
+        {
+          "pin": 36,
+          "net": null
+        },
+        {
+          "pin": 37,
+          "net": null
+        },
+        {
+          "pin": 38,
+          "net": null
+        },
+        {
+          "pin": 39,
+          "net": "VSYS"
+        },
+        {
+          "pin": 40,
+          "net": "VDD_1V8"
+        },
+        {
+          "pin": 41,
+          "net": "GND"
+        },
+        {
+          "pin": 42,
+          "net": "VSYS"
+        },
+        {
+          "pin": 43,
+          "net": "VDD_3V3"
+        },
+        {
+          "pin": 44,
+          "net": null
+        },
+        {
+          "pin": 45,
+          "net": "NMI_N"
+        },
+        {
+          "pin": 46,
+          "net": "RTC_PWRONRST_N"
+        },
+        {
+          "pin": 47,
+          "net": null
+        },
+        {
+          "pin": 48,
+          "net": null
+        },
+        {
+          "pin": 49,
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "ref": "U_LS",
+      "sourceRow": {
+        "type": "source_component",
+        "source_component_id": "source_component_22",
+        "ftype": "simple_chip",
+        "name": "U_LS",
+        "manufacturer_part_number": "TPS22918DBVR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C131941"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "sourceRowSha256": "a71e97a0167297aa199d3df3f0a414829df8f4c9e4a2c64ba40876f516cea866",
+      "doNotPlace": false,
+      "ports": [
+        {
+          "pin": 1,
+          "net": "VIN_5V"
+        },
+        {
+          "pin": 2,
+          "net": "GND"
+        },
+        {
+          "pin": 3,
+          "net": "GLOBAL_EN"
+        },
+        {
+          "pin": 4,
+          "net": null
+        },
+        {
+          "pin": 5,
+          "net": "PMIC_AC"
+        },
+        {
+          "pin": 6,
+          "net": "PMIC_AC"
+        }
+      ]
+    },
+    {
+      "ref": "U_CM4_3V3",
+      "sourceRow": {
+        "type": "source_component",
+        "source_component_id": "source_component_34",
+        "ftype": "simple_chip",
+        "name": "U_CM4_3V3",
+        "manufacturer_part_number": "TLV62569DBVR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C141836"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "sourceRowSha256": "5229c84998fff8117a1fb98d78f4e799444dea4cf9c1d037721bdc8448a2f404",
+      "doNotPlace": false,
+      "ports": [
+        {
+          "pin": 1,
+          "net": "GPIO_IO"
+        },
+        {
+          "pin": 2,
+          "net": "GND"
+        },
+        {
+          "pin": 3,
+          "net": null
+        },
+        {
+          "pin": 4,
+          "net": "VIN_5V"
+        },
+        {
+          "pin": 5,
+          "net": "CM4_FB3"
+        }
+      ]
+    },
+    {
+      "ref": "U_CM4_1V8",
+      "sourceRow": {
+        "type": "source_component",
+        "source_component_id": "source_component_40",
+        "ftype": "simple_chip",
+        "name": "U_CM4_1V8",
+        "manufacturer_part_number": "TLV62569DBVR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C141836"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "sourceRowSha256": "f30487287601d190dee12959b1b6b8f85f99a7b456db23d2f449719647a5b8a7",
+      "doNotPlace": false,
+      "ports": [
+        {
+          "pin": 1,
+          "net": "CM4_EN1V8"
+        },
+        {
+          "pin": 2,
+          "net": "GND"
+        },
+        {
+          "pin": 3,
+          "net": null
+        },
+        {
+          "pin": 4,
+          "net": "VIN_5V"
+        },
+        {
+          "pin": 5,
+          "net": "CM4_FB1"
+        }
+      ]
+    },
+    {
+      "ref": "U_GPIO_1V8",
+      "sourceRow": {
+        "type": "source_component",
+        "source_component_id": "source_component_192",
+        "ftype": "simple_chip",
+        "name": "U_GPIO_1V8",
+        "manufacturer_part_number": "TLV75518PDRVR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C2868686"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "sourceRowSha256": "a742a1e76c89b421fae468624e21801e6a585086dcb50bc1b5ccbf4c3f4eb1f5",
+      "doNotPlace": false,
+      "ports": [
+        {
+          "pin": 1,
+          "net": "GPIO_1V8"
+        },
+        {
+          "pin": 2,
+          "net": null
+        },
+        {
+          "pin": 3,
+          "net": "GND"
+        },
+        {
+          "pin": 4,
+          "net": "VDD_3V3"
+        },
+        {
+          "pin": 5,
+          "net": null
+        },
+        {
+          "pin": 6,
+          "net": "VDD_3V3"
+        },
+        {
+          "pin": 7,
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "ref": "U_HDMI_1V2",
+      "sourceRow": {
+        "type": "source_component",
+        "source_component_id": "source_component_212",
+        "ftype": "simple_chip",
+        "name": "U_HDMI_1V2",
+        "manufacturer_part_number": "TLV75512PDBVR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C2877864"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "sourceRowSha256": "722ebebac7a6db6dc30b7a2239a674d963a48c2e5bc4fec5e709581e8f2fb632",
+      "doNotPlace": false,
+      "ports": [
+        {
+          "pin": 1,
+          "net": "HDMI_3V3"
+        },
+        {
+          "pin": 2,
+          "net": "GND"
+        },
+        {
+          "pin": 3,
+          "net": "HDMI_3V3"
+        },
+        {
+          "pin": 4,
+          "net": null
+        },
+        {
+          "pin": 5,
+          "net": "HDMI_1V2"
+        }
+      ]
+    },
+    {
+      "ref": "U_HDMI_3V3",
+      "sourceRow": {
+        "type": "source_component",
+        "source_component_id": "source_component_244",
+        "ftype": "simple_chip",
+        "name": "U_HDMI_3V3",
+        "manufacturer_part_number": "TLV75533PDRVR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C2861750"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "sourceRowSha256": "c8e9cc301c1e49fe19731d38c8f7e4a350c1778fba49dd9f6e553bf74c374e9a",
+      "doNotPlace": false,
+      "ports": [
+        {
+          "pin": 1,
+          "net": "HDMI_3V3"
+        },
+        {
+          "pin": 2,
+          "net": null
+        },
+        {
+          "pin": 3,
+          "net": "GND"
+        },
+        {
+          "pin": 4,
+          "net": "GPIO_IO"
+        },
+        {
+          "pin": 5,
+          "net": null
+        },
+        {
+          "pin": 6,
+          "net": "VIN_5V"
+        },
+        {
+          "pin": 7,
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "ref": "R_GPIO_3V3",
+      "sourceRow": {
+        "type": "source_component",
+        "source_component_id": "source_component_195",
+        "ftype": "simple_resistor",
+        "name": "R_GPIO_3V3",
+        "manufacturer_part_number": "PT0402-R-070RL",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C2129351"
+          ]
+        },
+        "resistance": 0,
+        "display_resistance": "0\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "sourceRowSha256": "e87ba45f3a86b16b39a017c2ee349d01a9093bac7de4e2e1b6a7e692bf756d8a",
+      "doNotPlace": false,
+      "ports": [
+        {
+          "pin": 1,
+          "net": "VDD_3V3"
+        },
+        {
+          "pin": 2,
+          "net": "GPIO_IO"
+        }
+      ]
+    },
+    {
+      "ref": "R_GPIO_1V8",
+      "sourceRow": {
+        "type": "source_component",
+        "source_component_id": "source_component_196",
+        "ftype": "simple_chip",
+        "name": "R_GPIO_1V8",
+        "manufacturer_part_number": "DNP",
+        "source_group_id": "source_group_0"
+      },
+      "sourceRowSha256": "02a87fff9d0241a8bed909e67f22fa57ce8f97519da9d1d7501744551d2b381d",
+      "doNotPlace": false,
+      "ports": [
+        {
+          "pin": 1,
+          "net": "GPIO_1V8"
+        },
+        {
+          "pin": 2,
+          "net": "GPIO_IO"
+        }
+      ]
+    }
+  ],
+  "coupledTopologyAvoidsDoubleCount": [
+    "GPIO_IO is included ONCE through VDD_3V3 parent, not separately added again to PMIC current.",
+    "HDMI1V2 LDO output is included through HDMI3V3 cascade input, not added again to PMIC.",
+    "Analog filtered branches replace matching upstream chip sinks with equal bead-input sinks.",
+    "DDR controller.25+DRAM.35 sum.6, not.6plusbothagain.",
+    "Both external600mA outputs plus corresponding internalloads retained."
+  ],
+  "defaultEnabledUnselectedGpioLdoNoLoadIqOmittedFromArchivedLoadList": true,
+  "noLoadIqFixtureMicroampMax40NotFullInputGuarantee": true,
+  "aggregatePmicInputThresholdSensitivities": [
+    {
+      "vinV": 4.75,
+      "conditionalCommonCarrierBuckEfficiency": 1.0,
+      "maximumPmicInputForNecessaryAggregate1_8A": 1.0630470304909618,
+      "physicalRating": false
+    },
+    {
+      "vinV": 4.75,
+      "conditionalCommonCarrierBuckEfficiency": 0.9,
+      "maximumPmicInputForNecessaryAggregate1_8A": 0.9900769512002083,
+      "physicalRating": false
+    },
+    {
+      "vinV": 4.75,
+      "conditionalCommonCarrierBuckEfficiency": 0.85,
+      "maximumPmicInputForNecessaryAggregate1_8A": 0.9471533751468237,
+      "physicalRating": false
+    },
+    {
+      "vinV": 4.75,
+      "conditionalCommonCarrierBuckEfficiency": 0.8,
+      "maximumPmicInputForNecessaryAggregate1_8A": 0.8988643520867664,
+      "physicalRating": false
+    }
+  ],
+  "perContactCriterion": "Every measured current+uncertainty<=.300A; total<=1.8A necessary only. k=6*Imax/Itotal implies Itotal<=1.8/k; k is measured/qualified, notassumed1.",
+  "measuredDataPresent": false,
+  "newDcSolvePerformed": false,
+  "nativeOrFirmwareChanged": false
+}
