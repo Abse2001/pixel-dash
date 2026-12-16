@@ -1,0 +1,112 @@
+{
+  "scope": "Finite public evidence lookup for the exact current MS7210 init register semantics; no firmware/native changes or hardware access.",
+  "dateUtc": "2026-12-16T00:21:53.772302+00:00",
+  "actualImageSha256": "7b9c315cdb1aeb5f2fa6b8fa3218053ae1d24833d0f48daeb34958d3db6b17eb",
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "canonicalInitSha256": "acab8012a402c0418e12675111b25e45e6a925b5a87899f25cd830b84ee5c289",
+  "literalWriteCount": 50,
+  "targetRegisterWrites": [
+    {
+      "address": "0x1281",
+      "value": "0x04",
+      "bitMeaningVerified": false
+    },
+    {
+      "address": "0x0016",
+      "value": "0x04",
+      "bitMeaningVerified": false
+    }
+  ],
+  "manufacturerRegisterMapRetrieved": false,
+  "guaranteedInternalSamplingEdgeEstablished": false,
+  "globalAbsenceOfMapProven": false,
+  "manufacturerRoutes": {
+    "homepage": "https://www.macrosilicon.com/",
+    "observedProductPage": "https://www.macrosilicon.com/info.asp?base_id=2&third_id=88",
+    "productLinkObservedAt": "https://www.ultrasemi.com/zh/ic/macrosilicon/ms7210.html"
+  },
+  "retrievalOutcomes": [
+    {
+      "name": "manufacturer-home",
+      "httpStatus": 503,
+      "responseBytes": 98,
+      "responseSha256": "33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909",
+      "reason": "upstream connect error or disconnect/reset before headers; remote connection failure",
+      "notAuthenticationOrDocumentExistenceProof": true
+    },
+    {
+      "name": "manufacturer-product",
+      "httpStatus": 503,
+      "responseBytes": 98,
+      "responseSha256": "33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909",
+      "reason": "upstream connect error or disconnect/reset before headers; remote connection failure",
+      "notAuthenticationOrDocumentExistenceProof": true
+    },
+    {
+      "name": "publicWaybackCDX",
+      "httpStatus": 503,
+      "responseBytes": 11832,
+      "responseSha256": "e084d527921708642a79724e9f0210da659bbc0905c6ce9a3a1f416e4628091c",
+      "pageTitle": "Internet Archive: Temporarily Offline",
+      "notDocumentAbsenceProof": true
+    }
+  ],
+  "publicArchiveQuery": "https://web.archive.org/cdx/search/cdx?url=macrosilicon.com%2F*MS7210*&output=json&filter=mimetype%3Aapplication%2Fpdf&collapse=urlkey",
+  "searchQueries": [
+    "MS7210 Register Map",
+    "MS7210 0x1281",
+    "MS7210 0x0016 sampling",
+    "MS7210 寄存器 手册",
+    "MS7210 采样 时钟 边沿",
+    "MS7210 1281 0016",
+    "site:macrosilicon.com MS7210",
+    "MS7210 Register Map.pdf",
+    "MS7210 寄存器手册",
+    "MS7210 正点原子 采样",
+    "MS7210 1281 -MS7200",
+    "MS7210 PCLK 寄存器",
+    "MS7210 register map download -msi",
+    "ms7210 invert",
+    "ms7210 sampling edge",
+    "ms7210.c",
+    "MS7210 1281 时钟",
+    "MS7210 Register Map -site:scribd.com -site:szlogicmatrix.com",
+    "MS7210 寄存器 pdf onpublicGitHub/Gitee/openedv",
+    "MS7210 Pclk_inv"
+  ],
+  "publicReferences": [
+    {
+      "url": "https://bigpig.ongridea.com/dbmm40",
+      "dateOnPage": "2025-01-01",
+      "sourceClass": "Third-party author, not manufacturer",
+      "finding": "Author states the manual was unavailable and the example copied from 正点原子/ALIENTEK. This limits independence; unchanged50writes are not register definitions."
+    },
+    {
+      "url": "https://www.ultrasemi.com/zh/ic/macrosilicon/ms7210.html",
+      "sourceClass": "Third-party product summary linking manufacturer",
+      "finding": "Lists interfaces/ratings but no target register-bit definition or downloadable register map identified."
+    },
+    {
+      "url": "https://szlogicmatrix.com/wp-content/uploads/2025/12/教程4_《国产FPGA权威开发指南》教材配套实验指导手册_盘古676系列100Pro开发板.pdf",
+      "page": 73,
+      "sourceClass": "Third-party board manual, not MacroSilicon register map",
+      "finding": "References MS7210 Register Map.pdf by name; does not itself supply target-address field definitions."
+    }
+  ],
+  "existingPrimaryDatasheet": {
+    "localSha256": "be817ef43ceafac1178a734c21081295fef005a783e99a6f52ef666c146931d2",
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/e4439f1d9c6dbcdd582eb2467d0e45cf.pdf?productCode=C2914249",
+    "pages": 22,
+    "scope": "BodyMS7210B/0; publicSDRtimingdiagram indicatesrisingreference, but verified targetregister-map semantics/configuration not provided by this lookup. MetadataMS1820/malformedstreamwarnings already recorded."
+  },
+  "ms7200MeaningsTransferred": false,
+  "otherChipRegisterMeaningsTransferred": false,
+  "opaqueWriteSequenceTreatedAsIndependentGuarantee": false,
+  "unknownRegistersExperimentallyToggled": false,
+  "vendorOrOtherPeopleContacted": false,
+  "authenticationBypassAttempted": false,
+  "firmwareChanged": false,
+  "imageChanged": false,
+  "hardwareTested": false,
+  "nextEvidenceNeeded": "TrueMS7210 register-map revision/field definitions for these writes, or independently measured fixed-sequence functional sampling-window evidence with limits explicitly classified; neither substitutes unknown guaranteed input/package bounds."
+}
