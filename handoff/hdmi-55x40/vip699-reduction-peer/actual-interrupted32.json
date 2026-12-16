@@ -11308,6 +11308,1506 @@
       "last20PercentSquaredTraceFraction": 0.6204088450323053
     }
   },
+  "modalVoltageTails": {
+    "source_TX0": {
+      "d": {
+        "finalAbsVoltageOverPeak": 0.2893024849165067,
+        "last20PercentV2OverZProxyFraction": 0.43261098767576367,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      },
+      "c": {
+        "finalAbsVoltageOverPeak": 0.053306133285680006,
+        "last20PercentV2OverZProxyFraction": 0.6577226765230453,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      }
+    },
+    "receiver_TX0": {
+      "d": {
+        "finalAbsVoltageOverPeak": 0.3394062620161115,
+        "last20PercentV2OverZProxyFraction": 0.9596597274541272,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      },
+      "c": {
+        "finalAbsVoltageOverPeak": 0.3490189975986659,
+        "last20PercentV2OverZProxyFraction": 0.6265134465438816,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      }
+    },
+    "source_TX1": {
+      "d": {
+        "finalAbsVoltageOverPeak": 0.15765523987728466,
+        "last20PercentV2OverZProxyFraction": 0.14356043597080953,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      },
+      "c": {
+        "finalAbsVoltageOverPeak": 0.30854770664344644,
+        "last20PercentV2OverZProxyFraction": 0.20080763110261202,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      }
+    },
+    "receiver_TX1": {
+      "d": {
+        "finalAbsVoltageOverPeak": 0.5277335157059695,
+        "last20PercentV2OverZProxyFraction": 0.3554567323614104,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      },
+      "c": {
+        "finalAbsVoltageOverPeak": 0.5234161456520295,
+        "last20PercentV2OverZProxyFraction": 0.8197990590011562,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      }
+    },
+    "source_TX2": {
+      "d": {
+        "finalAbsVoltageOverPeak": 0.05160253249069197,
+        "last20PercentV2OverZProxyFraction": 0.011481005315824869,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      },
+      "c": {
+        "finalAbsVoltageOverPeak": 0.2423674708320619,
+        "last20PercentV2OverZProxyFraction": 0.3224353217445613,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      }
+    },
+    "receiver_TX2": {
+      "d": {
+        "finalAbsVoltageOverPeak": 0.007534483692600138,
+        "last20PercentV2OverZProxyFraction": 9.92758806007236e-05,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      },
+      "c": {
+        "finalAbsVoltageOverPeak": 0.10216253402492055,
+        "last20PercentV2OverZProxyFraction": 0.14508930640266032,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      }
+    },
+    "source_CLK": {
+      "d": {
+        "finalAbsVoltageOverPeak": 1.0,
+        "last20PercentV2OverZProxyFraction": 0.6451844188420238,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      },
+      "c": {
+        "finalAbsVoltageOverPeak": 0.07120895641585884,
+        "last20PercentV2OverZProxyFraction": 0.8023307292574473,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      }
+    },
+    "receiver_CLK": {
+      "d": {
+        "finalAbsVoltageOverPeak": 0.3853370038933225,
+        "last20PercentV2OverZProxyFraction": 0.11103894705548004,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      },
+      "c": {
+        "finalAbsVoltageOverPeak": 0.012308834428444954,
+        "last20PercentV2OverZProxyFraction": 0.5342814712812628,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      }
+    }
+  },
+  "passiveLoadChecks": [
+    {
+      "port": "source_TX0",
+      "leg": "P",
+      "frequencyHz": 0.0,
+      "absoluteComplexCurrentIntegralError": 1.4237361209524563e-21,
+      "expectedCurrentIntegralMagnitude": 8.704542868074593e-19,
+      "relativeError": 0.001635624228096174,
+      "sourceNormalizedLegIncomingResidualAmplitude": 5.426600473340715e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX0",
+      "leg": "P",
+      "frequencyHz": 74250000.0,
+      "absoluteComplexCurrentIntegralError": 1.4269506341486267e-21,
+      "expectedCurrentIntegralMagnitude": 8.704024993506962e-19,
+      "relativeError": 0.0016394146790859457,
+      "sourceNormalizedLegIncomingResidualAmplitude": 5.4293322525306445e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX0",
+      "leg": "P",
+      "frequencyHz": 371250000.0,
+      "absoluteComplexCurrentIntegralError": 1.5138900730221461e-21,
+      "expectedCurrentIntegralMagnitude": 8.82705447095882e-19,
+      "relativeError": 0.0017150569060187333,
+      "sourceNormalizedLegIncomingResidualAmplitude": 5.5285282437258e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX0",
+      "leg": "P",
+      "frequencyHz": 742500000.0,
+      "absoluteComplexCurrentIntegralError": 1.9130076185107717e-21,
+      "expectedCurrentIntegralMagnitude": 1.0708104503083855e-18,
+      "relativeError": 0.0017865044349911225,
+      "sourceNormalizedLegIncomingResidualAmplitude": 6.214024177690503e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX0",
+      "leg": "P",
+      "frequencyHz": 1485000000.0,
+      "absoluteComplexCurrentIntegralError": 4.803068575150154e-21,
+      "expectedCurrentIntegralMagnitude": 2.5960889447302633e-18,
+      "relativeError": 0.0018501171097776846,
+      "sourceNormalizedLegIncomingResidualAmplitude": 1.0960293013745435e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX0",
+      "leg": "P",
+      "frequencyHz": 2970000000.0,
+      "absoluteComplexCurrentIntegralError": 1.466442341892802e-20,
+      "expectedCurrentIntegralMagnitude": 5.516588963776447e-18,
+      "relativeError": 0.002658241082527438,
+      "sourceNormalizedLegIncomingResidualAmplitude": 1.6980048502838593e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX0",
+      "leg": "P",
+      "frequencyHz": 4000000000.0,
+      "absoluteComplexCurrentIntegralError": 2.6161025098985473e-20,
+      "expectedCurrentIntegralMagnitude": 5.8835200928917895e-18,
+      "relativeError": 0.004446492012594989,
+      "sourceNormalizedLegIncomingResidualAmplitude": 2.2959153537870787e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX0",
+      "leg": "P",
+      "frequencyHz": 5000000000.0,
+      "absoluteComplexCurrentIntegralError": 4.6989206592972506e-20,
+      "expectedCurrentIntegralMagnitude": 8.775008410739985e-18,
+      "relativeError": 0.005354890205627731,
+      "sourceNormalizedLegIncomingResidualAmplitude": 3.7716641692033016e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX0",
+      "leg": "P",
+      "frequencyHz": 8000000000.0,
+      "absoluteComplexCurrentIntegralError": 5.535605879784487e-20,
+      "expectedCurrentIntegralMagnitude": 5.03470868285459e-18,
+      "relativeError": 0.010994888142457325,
+      "sourceNormalizedLegIncomingResidualAmplitude": 9.988056073834868e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX0",
+      "leg": "P",
+      "frequencyHz": 10000000000.0,
+      "absoluteComplexCurrentIntegralError": 2.0571409743595448e-20,
+      "expectedCurrentIntegralMagnitude": 1.6268293015949967e-18,
+      "relativeError": 0.012645094186234883,
+      "sourceNormalizedLegIncomingResidualAmplitude": 0.00015662988170074736,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX0",
+      "leg": "N",
+      "frequencyHz": 0.0,
+      "absoluteComplexCurrentIntegralError": 6.715504641900785e-22,
+      "expectedCurrentIntegralMagnitude": 4.2109291046811313e-19,
+      "relativeError": 0.001594779792050028,
+      "sourceNormalizedLegIncomingResidualAmplitude": 2.5596288618484462e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX0",
+      "leg": "N",
+      "frequencyHz": 74250000.0,
+      "absoluteComplexCurrentIntegralError": 6.676057866141273e-22,
+      "expectedCurrentIntegralMagnitude": 4.249231563961633e-19,
+      "relativeError": 0.0015711212170129573,
+      "sourceNormalizedLegIncomingResidualAmplitude": 2.540139471189751e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX0",
+      "leg": "N",
+      "frequencyHz": 371250000.0,
+      "absoluteComplexCurrentIntegralError": 5.919231796956951e-22,
+      "expectedCurrentIntegralMagnitude": 5.260600863036118e-19,
+      "relativeError": 0.0011252007044573057,
+      "sourceNormalizedLegIncomingResidualAmplitude": 2.161625916821611e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX0",
+      "leg": "N",
+      "frequencyHz": 742500000.0,
+      "absoluteComplexCurrentIntegralError": 6.8731907154002395e-22,
+      "expectedCurrentIntegralMagnitude": 8.894811789549439e-19,
+      "relativeError": 0.0007727190724232735,
+      "sourceNormalizedLegIncomingResidualAmplitude": 2.2326190899659756e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX0",
+      "leg": "N",
+      "frequencyHz": 1485000000.0,
+      "absoluteComplexCurrentIntegralError": 3.1017693142207673e-21,
+      "expectedCurrentIntegralMagnitude": 2.1990020326336755e-18,
+      "relativeError": 0.0014105349918689598,
+      "sourceNormalizedLegIncomingResidualAmplitude": 7.078037719634484e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX0",
+      "leg": "N",
+      "frequencyHz": 2970000000.0,
+      "absoluteComplexCurrentIntegralError": 8.238372358285035e-21,
+      "expectedCurrentIntegralMagnitude": 2.8967681824090633e-18,
+      "relativeError": 0.002843987450674665,
+      "sourceNormalizedLegIncomingResidualAmplitude": 9.539274626206244e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX0",
+      "leg": "N",
+      "frequencyHz": 4000000000.0,
+      "absoluteComplexCurrentIntegralError": 1.602998389505843e-20,
+      "expectedCurrentIntegralMagnitude": 5.6139813401462624e-18,
+      "relativeError": 0.0028553682179928296,
+      "sourceNormalizedLegIncomingResidualAmplitude": 1.4068059644593778e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX0",
+      "leg": "N",
+      "frequencyHz": 5000000000.0,
+      "absoluteComplexCurrentIntegralError": 3.651611507497462e-20,
+      "expectedCurrentIntegralMagnitude": 8.006863428548931e-18,
+      "relativeError": 0.004560601713871416,
+      "sourceNormalizedLegIncomingResidualAmplitude": 2.9310246504009725e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX0",
+      "leg": "N",
+      "frequencyHz": 8000000000.0,
+      "absoluteComplexCurrentIntegralError": 4.2537405630917856e-20,
+      "expectedCurrentIntegralMagnitude": 3.634493876364646e-18,
+      "relativeError": 0.01170380445749033,
+      "sourceNormalizedLegIncomingResidualAmplitude": 7.675148879883905e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX0",
+      "leg": "N",
+      "frequencyHz": 10000000000.0,
+      "absoluteComplexCurrentIntegralError": 7.346022552566475e-21,
+      "expectedCurrentIntegralMagnitude": 8.341018808978992e-19,
+      "relativeError": 0.008807104648485607,
+      "sourceNormalizedLegIncomingResidualAmplitude": 5.5932318578104766e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX0",
+      "leg": "P",
+      "frequencyHz": 0.0,
+      "absoluteComplexCurrentIntegralError": 6.609972846025747e-21,
+      "expectedCurrentIntegralMagnitude": 5.552556528925349e-18,
+      "relativeError": 0.0011904377400917794,
+      "sourceNormalizedLegIncomingResidualAmplitude": 2.5194051936405436e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX0",
+      "leg": "P",
+      "frequencyHz": 74250000.0,
+      "absoluteComplexCurrentIntegralError": 6.615321834995616e-21,
+      "expectedCurrentIntegralMagnitude": 5.5556435133225005e-18,
+      "relativeError": 0.0011907390780441535,
+      "sourceNormalizedLegIncomingResidualAmplitude": 2.517030326072999e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX0",
+      "leg": "P",
+      "frequencyHz": 371250000.0,
+      "absoluteComplexCurrentIntegralError": 6.740044738905363e-21,
+      "expectedCurrentIntegralMagnitude": 5.625351026248015e-18,
+      "relativeError": 0.001198155405317137,
+      "sourceNormalizedLegIncomingResidualAmplitude": 2.4613760514742927e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX0",
+      "leg": "P",
+      "frequencyHz": 742500000.0,
+      "absoluteComplexCurrentIntegralError": 7.082171568453593e-21,
+      "expectedCurrentIntegralMagnitude": 5.7881518455754135e-18,
+      "relativeError": 0.0012235635410752668,
+      "sourceNormalizedLegIncomingResidualAmplitude": 2.3005023571825933e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX0",
+      "leg": "P",
+      "frequencyHz": 1485000000.0,
+      "absoluteComplexCurrentIntegralError": 7.71491980306041e-21,
+      "expectedCurrentIntegralMagnitude": 5.661790993801293e-18,
+      "relativeError": 0.0013626288592261612,
+      "sourceNormalizedLegIncomingResidualAmplitude": 1.7604949897357206e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX0",
+      "leg": "P",
+      "frequencyHz": 2970000000.0,
+      "absoluteComplexCurrentIntegralError": 1.546820602379978e-20,
+      "expectedCurrentIntegralMagnitude": 7.827585958853632e-18,
+      "relativeError": 0.0019761144885677034,
+      "sourceNormalizedLegIncomingResidualAmplitude": 1.791075455425034e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX0",
+      "leg": "P",
+      "frequencyHz": 4000000000.0,
+      "absoluteComplexCurrentIntegralError": 4.051403009812139e-20,
+      "expectedCurrentIntegralMagnitude": 1.9726633172429305e-17,
+      "relativeError": 0.0020537731778145166,
+      "sourceNormalizedLegIncomingResidualAmplitude": 3.555548125278774e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX0",
+      "leg": "P",
+      "frequencyHz": 5000000000.0,
+      "absoluteComplexCurrentIntegralError": 5.699598944452396e-20,
+      "expectedCurrentIntegralMagnitude": 2.479724762840288e-17,
+      "relativeError": 0.002298480472455358,
+      "sourceNormalizedLegIncomingResidualAmplitude": 4.574874673630912e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX0",
+      "leg": "P",
+      "frequencyHz": 8000000000.0,
+      "absoluteComplexCurrentIntegralError": 2.68430403848995e-20,
+      "expectedCurrentIntegralMagnitude": 7.47869338668941e-18,
+      "relativeError": 0.003589268739466547,
+      "sourceNormalizedLegIncomingResidualAmplitude": 4.843368519708058e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX0",
+      "leg": "P",
+      "frequencyHz": 10000000000.0,
+      "absoluteComplexCurrentIntegralError": 2.282148404682688e-20,
+      "expectedCurrentIntegralMagnitude": 5.118726178660661e-18,
+      "relativeError": 0.004458430330179965,
+      "sourceNormalizedLegIncomingResidualAmplitude": 0.00017376185643294836,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX0",
+      "leg": "N",
+      "frequencyHz": 0.0,
+      "absoluteComplexCurrentIntegralError": 1.5601747014037107e-21,
+      "expectedCurrentIntegralMagnitude": 3.688095170256467e-18,
+      "relativeError": 0.0004230299461863446,
+      "sourceNormalizedLegIncomingResidualAmplitude": 5.946639021469563e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX0",
+      "leg": "N",
+      "frequencyHz": 74250000.0,
+      "absoluteComplexCurrentIntegralError": 1.5675621406997026e-21,
+      "expectedCurrentIntegralMagnitude": 3.691029892891434e-18,
+      "relativeError": 0.0004246950542770394,
+      "sourceNormalizedLegIncomingResidualAmplitude": 5.964337857717659e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX0",
+      "leg": "N",
+      "frequencyHz": 371250000.0,
+      "absoluteComplexCurrentIntegralError": 1.734269272588809e-21,
+      "expectedCurrentIntegralMagnitude": 3.75838534257475e-18,
+      "relativeError": 0.00046143998406526256,
+      "sourceNormalizedLegIncomingResidualAmplitude": 6.333324213291655e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX0",
+      "leg": "N",
+      "frequencyHz": 742500000.0,
+      "absoluteComplexCurrentIntegralError": 2.158587989437739e-21,
+      "expectedCurrentIntegralMagnitude": 3.929547933638539e-18,
+      "relativeError": 0.0005493222187110487,
+      "sourceNormalizedLegIncomingResidualAmplitude": 7.011743093046607e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX0",
+      "leg": "N",
+      "frequencyHz": 1485000000.0,
+      "absoluteComplexCurrentIntegralError": 3.088524630208651e-21,
+      "expectedCurrentIntegralMagnitude": 4.0134157867831405e-18,
+      "relativeError": 0.0007695501274449777,
+      "sourceNormalizedLegIncomingResidualAmplitude": 7.0478142041097805e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX0",
+      "leg": "N",
+      "frequencyHz": 2970000000.0,
+      "absoluteComplexCurrentIntegralError": 5.7063718008717475e-21,
+      "expectedCurrentIntegralMagnitude": 3.555503207985794e-18,
+      "relativeError": 0.001604940698142255,
+      "sourceNormalizedLegIncomingResidualAmplitude": 6.6074517344450585e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX0",
+      "leg": "N",
+      "frequencyHz": 4000000000.0,
+      "absoluteComplexCurrentIntegralError": 2.111619949851965e-20,
+      "expectedCurrentIntegralMagnitude": 1.320592241872818e-17,
+      "relativeError": 0.001598994665346011,
+      "sourceNormalizedLegIncomingResidualAmplitude": 1.8531768712749097e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX0",
+      "leg": "N",
+      "frequencyHz": 5000000000.0,
+      "absoluteComplexCurrentIntegralError": 4.0360351921734937e-20,
+      "expectedCurrentIntegralMagnitude": 1.8923178949445862e-17,
+      "relativeError": 0.0021328526263773894,
+      "sourceNormalizedLegIncomingResidualAmplitude": 3.239588497806419e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX0",
+      "leg": "N",
+      "frequencyHz": 8000000000.0,
+      "absoluteComplexCurrentIntegralError": 1.0480399079462095e-20,
+      "expectedCurrentIntegralMagnitude": 2.9882815520392533e-18,
+      "relativeError": 0.0035071658734131313,
+      "sourceNormalizedLegIncomingResidualAmplitude": 1.8910091497682654e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX0",
+      "leg": "N",
+      "frequencyHz": 10000000000.0,
+      "absoluteComplexCurrentIntegralError": 1.2961099953765007e-20,
+      "expectedCurrentIntegralMagnitude": 1.463432866133496e-18,
+      "relativeError": 0.008856641294389709,
+      "sourceNormalizedLegIncomingResidualAmplitude": 9.868529078819256e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX1",
+      "leg": "P",
+      "frequencyHz": 0.0,
+      "absoluteComplexCurrentIntegralError": 2.2042481122432594e-21,
+      "expectedCurrentIntegralMagnitude": 1.9685596803116756e-18,
+      "relativeError": 0.0011197263330590354,
+      "sourceNormalizedLegIncomingResidualAmplitude": 8.401538510702076e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX1",
+      "leg": "P",
+      "frequencyHz": 74250000.0,
+      "absoluteComplexCurrentIntegralError": 2.178497692018947e-21,
+      "expectedCurrentIntegralMagnitude": 1.987582529559684e-18,
+      "relativeError": 0.0010960539548018453,
+      "sourceNormalizedLegIncomingResidualAmplitude": 8.288855618610065e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX1",
+      "leg": "P",
+      "frequencyHz": 371250000.0,
+      "absoluteComplexCurrentIntegralError": 1.545528641067219e-21,
+      "expectedCurrentIntegralMagnitude": 2.4444595900487455e-18,
+      "relativeError": 0.000632257799375771,
+      "sourceNormalizedLegIncomingResidualAmplitude": 5.644068149921927e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX1",
+      "leg": "P",
+      "frequencyHz": 742500000.0,
+      "absoluteComplexCurrentIntegralError": 7.981426706891311e-22,
+      "expectedCurrentIntegralMagnitude": 3.897691451463579e-18,
+      "relativeError": 0.00020477317936221695,
+      "sourceNormalizedLegIncomingResidualAmplitude": 2.5926074757452946e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX1",
+      "leg": "P",
+      "frequencyHz": 1485000000.0,
+      "absoluteComplexCurrentIntegralError": 1.2516653738217123e-20,
+      "expectedCurrentIntegralMagnitude": 1.0199075103714389e-17,
+      "relativeError": 0.0012272341963300867,
+      "sourceNormalizedLegIncomingResidualAmplitude": 2.856219734863209e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX1",
+      "leg": "P",
+      "frequencyHz": 2970000000.0,
+      "absoluteComplexCurrentIntegralError": 9.035197331935518e-20,
+      "expectedCurrentIntegralMagnitude": 3.6802012420340095e-17,
+      "relativeError": 0.0024550824092820145,
+      "sourceNormalizedLegIncomingResidualAmplitude": 0.00010461924382990704,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX1",
+      "leg": "P",
+      "frequencyHz": 4000000000.0,
+      "absoluteComplexCurrentIntegralError": 1.868613742756896e-19,
+      "expectedCurrentIntegralMagnitude": 5.654598523612575e-17,
+      "relativeError": 0.003304591360383774,
+      "sourceNormalizedLegIncomingResidualAmplitude": 0.00016399124140053172,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX1",
+      "leg": "P",
+      "frequencyHz": 5000000000.0,
+      "absoluteComplexCurrentIntegralError": 2.522966295864701e-19,
+      "expectedCurrentIntegralMagnitude": 6.211859346600821e-17,
+      "relativeError": 0.004061531588356534,
+      "sourceNormalizedLegIncomingResidualAmplitude": 0.0002025099436270032,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX1",
+      "leg": "P",
+      "frequencyHz": 8000000000.0,
+      "absoluteComplexCurrentIntegralError": 1.1691204884151636e-19,
+      "expectedCurrentIntegralMagnitude": 1.687646922075773e-17,
+      "relativeError": 0.006927518268911179,
+      "sourceNormalizedLegIncomingResidualAmplitude": 0.0002109478392962196,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX1",
+      "leg": "P",
+      "frequencyHz": 10000000000.0,
+      "absoluteComplexCurrentIntegralError": 2.3880504981496434e-20,
+      "expectedCurrentIntegralMagnitude": 2.5182902665384085e-18,
+      "relativeError": 0.009482824636542831,
+      "sourceNormalizedLegIncomingResidualAmplitude": 0.0001818251989934916,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX1",
+      "leg": "N",
+      "frequencyHz": 0.0,
+      "absoluteComplexCurrentIntegralError": 2.0619891422351682e-20,
+      "expectedCurrentIntegralMagnitude": 2.1245321344812408e-19,
+      "relativeError": 0.09705615221200953,
+      "sourceNormalizedLegIncomingResidualAmplitude": 7.859315424118849e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX1",
+      "leg": "N",
+      "frequencyHz": 74250000.0,
+      "absoluteComplexCurrentIntegralError": 2.061115792861532e-20,
+      "expectedCurrentIntegralMagnitude": 2.359506977842837e-19,
+      "relativeError": 0.08735366380420256,
+      "sourceNormalizedLegIncomingResidualAmplitude": 7.842235170987577e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX1",
+      "leg": "N",
+      "frequencyHz": 371250000.0,
+      "absoluteComplexCurrentIntegralError": 2.0401352866027567e-20,
+      "expectedCurrentIntegralMagnitude": 5.923947428564656e-19,
+      "relativeError": 0.03443878108650048,
+      "sourceNormalizedLegIncomingResidualAmplitude": 7.450306831386414e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX1",
+      "leg": "N",
+      "frequencyHz": 742500000.0,
+      "absoluteComplexCurrentIntegralError": 1.9797907957297342e-20,
+      "expectedCurrentIntegralMagnitude": 1.365729780380407e-18,
+      "relativeError": 0.014496211653071578,
+      "sourceNormalizedLegIncomingResidualAmplitude": 6.430956025680049e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX1",
+      "leg": "N",
+      "frequencyHz": 1485000000.0,
+      "absoluteComplexCurrentIntegralError": 2.113906809140348e-20,
+      "expectedCurrentIntegralMagnitude": 4.5049964022092836e-18,
+      "relativeError": 0.004692360704447339,
+      "sourceNormalizedLegIncomingResidualAmplitude": 4.823799133703926e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX1",
+      "leg": "N",
+      "frequencyHz": 2970000000.0,
+      "absoluteComplexCurrentIntegralError": 7.499901589790624e-20,
+      "expectedCurrentIntegralMagnitude": 1.949958758784088e-17,
+      "relativeError": 0.0038461847236539747,
+      "sourceNormalizedLegIncomingResidualAmplitude": 8.684193651745386e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX1",
+      "leg": "N",
+      "frequencyHz": 4000000000.0,
+      "absoluteComplexCurrentIntegralError": 1.3531270902534718e-19,
+      "expectedCurrentIntegralMagnitude": 3.4130951986149165e-17,
+      "relativeError": 0.003964516110780005,
+      "sourceNormalizedLegIncomingResidualAmplitude": 0.00011875166398806969,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX1",
+      "leg": "N",
+      "frequencyHz": 5000000000.0,
+      "absoluteComplexCurrentIntegralError": 1.5945123233471108e-19,
+      "expectedCurrentIntegralMagnitude": 4.031922776198606e-17,
+      "relativeError": 0.003954719402762112,
+      "sourceNormalizedLegIncomingResidualAmplitude": 0.000127986093687754,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX1",
+      "leg": "N",
+      "frequencyHz": 8000000000.0,
+      "absoluteComplexCurrentIntegralError": 7.05710297952911e-20,
+      "expectedCurrentIntegralMagnitude": 6.166509621527257e-18,
+      "relativeError": 0.011444242225606518,
+      "sourceNormalizedLegIncomingResidualAmplitude": 0.00012733337923455647,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_TX1",
+      "leg": "N",
+      "frequencyHz": 10000000000.0,
+      "absoluteComplexCurrentIntegralError": 2.3835073976232458e-20,
+      "expectedCurrentIntegralMagnitude": 3.447437384628086e-18,
+      "relativeError": 0.006913852614847076,
+      "sourceNormalizedLegIncomingResidualAmplitude": 0.00018147928915703722,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX1",
+      "leg": "P",
+      "frequencyHz": 0.0,
+      "absoluteComplexCurrentIntegralError": 1.875957121611687e-20,
+      "expectedCurrentIntegralMagnitude": 8.578984109788255e-18,
+      "relativeError": 0.0021866891203019016,
+      "sourceNormalizedLegIncomingResidualAmplitude": 7.15025042512412e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX1",
+      "leg": "P",
+      "frequencyHz": 74250000.0,
+      "absoluteComplexCurrentIntegralError": 1.8763371780753997e-20,
+      "expectedCurrentIntegralMagnitude": 8.579963555047411e-18,
+      "relativeError": 0.0021868824570607766,
+      "sourceNormalizedLegIncomingResidualAmplitude": 7.139180370892936e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX1",
+      "leg": "P",
+      "frequencyHz": 371250000.0,
+      "absoluteComplexCurrentIntegralError": 1.8865636156091445e-20,
+      "expectedCurrentIntegralMagnitude": 8.615189411828356e-18,
+      "relativeError": 0.0021898109553098836,
+      "sourceNormalizedLegIncomingResidualAmplitude": 6.88948320511779e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX1",
+      "leg": "P",
+      "frequencyHz": 742500000.0,
+      "absoluteComplexCurrentIntegralError": 1.9336639644322027e-20,
+      "expectedCurrentIntegralMagnitude": 8.876834696727913e-18,
+      "relativeError": 0.0021783259804814994,
+      "sourceNormalizedLegIncomingResidualAmplitude": 6.281122202672982e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX1",
+      "leg": "P",
+      "frequencyHz": 1485000000.0,
+      "absoluteComplexCurrentIntegralError": 2.37103041477972e-20,
+      "expectedCurrentIntegralMagnitude": 1.1883077531967661e-17,
+      "relativeError": 0.0019952999619847742,
+      "sourceNormalizedLegIncomingResidualAmplitude": 5.410538634601046e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX1",
+      "leg": "P",
+      "frequencyHz": 2970000000.0,
+      "absoluteComplexCurrentIntegralError": 4.7601159166673596e-20,
+      "expectedCurrentIntegralMagnitude": 2.4446377942988016e-17,
+      "relativeError": 0.0019471661314279522,
+      "sourceNormalizedLegIncomingResidualAmplitude": 5.511774778667314e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX1",
+      "leg": "P",
+      "frequencyHz": 4000000000.0,
+      "absoluteComplexCurrentIntegralError": 4.676343835510338e-20,
+      "expectedCurrentIntegralMagnitude": 2.561137930584319e-17,
+      "relativeError": 0.0018258851972269368,
+      "sourceNormalizedLegIncomingResidualAmplitude": 4.10400187718642e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX1",
+      "leg": "P",
+      "frequencyHz": 5000000000.0,
+      "absoluteComplexCurrentIntegralError": 8.569311959236243e-20,
+      "expectedCurrentIntegralMagnitude": 4.1743464551137036e-17,
+      "relativeError": 0.0020528511591889004,
+      "sourceNormalizedLegIncomingResidualAmplitude": 6.878295935350056e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX1",
+      "leg": "P",
+      "frequencyHz": 8000000000.0,
+      "absoluteComplexCurrentIntegralError": 9.375371768266132e-20,
+      "expectedCurrentIntegralMagnitude": 2.168459257655346e-17,
+      "relativeError": 0.004323517601342109,
+      "sourceNormalizedLegIncomingResidualAmplitude": 0.0001691625830452658,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX1",
+      "leg": "P",
+      "frequencyHz": 10000000000.0,
+      "absoluteComplexCurrentIntegralError": 4.5397861684337686e-20,
+      "expectedCurrentIntegralMagnitude": 1.2814908328140571e-17,
+      "relativeError": 0.003542581852470018,
+      "sourceNormalizedLegIncomingResidualAmplitude": 0.0003456574825796022,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX1",
+      "leg": "N",
+      "frequencyHz": 0.0,
+      "absoluteComplexCurrentIntegralError": 1.4286639568379453e-20,
+      "expectedCurrentIntegralMagnitude": 6.855837479816264e-18,
+      "relativeError": 0.0020838649706092995,
+      "sourceNormalizedLegIncomingResidualAmplitude": 5.445383024513787e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX1",
+      "leg": "N",
+      "frequencyHz": 74250000.0,
+      "absoluteComplexCurrentIntegralError": 1.429603155175032e-20,
+      "expectedCurrentIntegralMagnitude": 6.8561436104324606e-18,
+      "relativeError": 0.0020851417887450844,
+      "sourceNormalizedLegIncomingResidualAmplitude": 5.439424695544814e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX1",
+      "leg": "N",
+      "frequencyHz": 371250000.0,
+      "absoluteComplexCurrentIntegralError": 1.4518518261119326e-20,
+      "expectedCurrentIntegralMagnitude": 6.866862624098211e-18,
+      "relativeError": 0.002114286983136781,
+      "sourceNormalizedLegIncomingResidualAmplitude": 5.301972692337801e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX1",
+      "leg": "N",
+      "frequencyHz": 742500000.0,
+      "absoluteComplexCurrentIntegralError": 1.517573872655263e-20,
+      "expectedCurrentIntegralMagnitude": 6.95086705378819e-18,
+      "relativeError": 0.0021832871509579405,
+      "sourceNormalizedLegIncomingResidualAmplitude": 4.929536424665375e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX1",
+      "leg": "N",
+      "frequencyHz": 1485000000.0,
+      "absoluteComplexCurrentIntegralError": 1.72900028372024e-20,
+      "expectedCurrentIntegralMagnitude": 8.340899576999725e-18,
+      "relativeError": 0.002072918235927464,
+      "sourceNormalizedLegIncomingResidualAmplitude": 3.94546724326758e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX1",
+      "leg": "N",
+      "frequencyHz": 2970000000.0,
+      "absoluteComplexCurrentIntegralError": 2.86897796464279e-20,
+      "expectedCurrentIntegralMagnitude": 2.1183519036091147e-17,
+      "relativeError": 0.0013543443654261626,
+      "sourceNormalizedLegIncomingResidualAmplitude": 3.322011619654314e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX1",
+      "leg": "N",
+      "frequencyHz": 4000000000.0,
+      "absoluteComplexCurrentIntegralError": 4.473077239773168e-20,
+      "expectedCurrentIntegralMagnitude": 2.748566750974459e-17,
+      "relativeError": 0.0016274217237719668,
+      "sourceNormalizedLegIncomingResidualAmplitude": 3.925613264240554e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX1",
+      "leg": "N",
+      "frequencyHz": 5000000000.0,
+      "absoluteComplexCurrentIntegralError": 4.484788378970423e-20,
+      "expectedCurrentIntegralMagnitude": 2.4151920175895608e-17,
+      "relativeError": 0.0018569075859427465,
+      "sourceNormalizedLegIncomingResidualAmplitude": 3.599787453732375e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX1",
+      "leg": "N",
+      "frequencyHz": 8000000000.0,
+      "absoluteComplexCurrentIntegralError": 4.794755076112808e-20,
+      "expectedCurrentIntegralMagnitude": 1.1388161548787558e-17,
+      "relativeError": 0.004210297733810496,
+      "sourceNormalizedLegIncomingResidualAmplitude": 8.651317236187263e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX1",
+      "leg": "N",
+      "frequencyHz": 10000000000.0,
+      "absoluteComplexCurrentIntegralError": 5.225761242522105e-21,
+      "expectedCurrentIntegralMagnitude": 4.436047118382643e-18,
+      "relativeError": 0.0011780220324682635,
+      "sourceNormalizedLegIncomingResidualAmplitude": 3.9788734725261926e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX2",
+      "leg": "P",
+      "frequencyHz": 0.0,
+      "absoluteComplexCurrentIntegralError": 1.2089673483536813e-21,
+      "expectedCurrentIntegralMagnitude": 9.166172435284328e-17,
+      "relativeError": 1.318944583346342e-05,
+      "sourceNormalizedLegIncomingResidualAmplitude": 4.608004733658533e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX2",
+      "leg": "P",
+      "frequencyHz": 74250000.0,
+      "absoluteComplexCurrentIntegralError": 3.688515064002275e-21,
+      "expectedCurrentIntegralMagnitude": 9.180960066623272e-17,
+      "relativeError": 4.0175700985908975e-05,
+      "sourceNormalizedLegIncomingResidualAmplitude": 1.4034244298073471e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX2",
+      "leg": "P",
+      "frequencyHz": 371250000.0,
+      "absoluteComplexCurrentIntegralError": 1.8120297654153144e-20,
+      "expectedCurrentIntegralMagnitude": 9.53697871242537e-17,
+      "relativeError": 0.00019000039950330276,
+      "sourceNormalizedLegIncomingResidualAmplitude": 6.617295347324636e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX2",
+      "leg": "P",
+      "frequencyHz": 742500000.0,
+      "absoluteComplexCurrentIntegralError": 4.029172062476049e-20,
+      "expectedCurrentIntegralMagnitude": 1.0661301763420784e-16,
+      "relativeError": 0.00037792496187475413,
+      "sourceNormalizedLegIncomingResidualAmplitude": 0.00013087962834038393,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX2",
+      "leg": "P",
+      "frequencyHz": 1485000000.0,
+      "absoluteComplexCurrentIntegralError": 1.132817821645071e-19,
+      "expectedCurrentIntegralMagnitude": 1.521994292658213e-16,
+      "relativeError": 0.0007442983374573419,
+      "sourceNormalizedLegIncomingResidualAmplitude": 0.0002585017278466536,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX2",
+      "leg": "P",
+      "frequencyHz": 2970000000.0,
+      "absoluteComplexCurrentIntegralError": 4.37769227048059e-19,
+      "expectedCurrentIntegralMagnitude": 3.0127983582169243e-16,
+      "relativeError": 0.0014530319490320806,
+      "sourceNormalizedLegIncomingResidualAmplitude": 0.0005068963501648254,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX2",
+      "leg": "P",
+      "frequencyHz": 4000000000.0,
+      "absoluteComplexCurrentIntegralError": 7.291389375323864e-19,
+      "expectedCurrentIntegralMagnitude": 3.702175390005418e-16,
+      "relativeError": 0.0019694878300493468,
+      "sourceNormalizedLegIncomingResidualAmplitude": 0.0006398989624414693,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX2",
+      "leg": "P",
+      "frequencyHz": 5000000000.0,
+      "absoluteComplexCurrentIntegralError": 9.178962362343597e-19,
+      "expectedCurrentIntegralMagnitude": 3.67262478980636e-16,
+      "relativeError": 0.0024992921650533106,
+      "sourceNormalizedLegIncomingResidualAmplitude": 0.000736764162723587,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX2",
+      "leg": "P",
+      "frequencyHz": 8000000000.0,
+      "absoluteComplexCurrentIntegralError": 6.015153783709881e-19,
+      "expectedCurrentIntegralMagnitude": 1.5571253714812202e-16,
+      "relativeError": 0.003862986175601228,
+      "sourceNormalizedLegIncomingResidualAmplitude": 0.0010853318424246866,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX2",
+      "leg": "P",
+      "frequencyHz": 10000000000.0,
+      "absoluteComplexCurrentIntegralError": 1.2840603016183207e-19,
+      "expectedCurrentIntegralMagnitude": 2.501428518773939e-17,
+      "relativeError": 0.005133307995735555,
+      "sourceNormalizedLegIncomingResidualAmplitude": 0.0009776783197939043,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX2",
+      "leg": "N",
+      "frequencyHz": 0.0,
+      "absoluteComplexCurrentIntegralError": 6.4114095288553706e-21,
+      "expectedCurrentIntegralMagnitude": 9.23543670341843e-17,
+      "relativeError": 6.942183390723942e-05,
+      "sourceNormalizedLegIncomingResidualAmplitude": 2.4437223634385522e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX2",
+      "leg": "N",
+      "frequencyHz": 74250000.0,
+      "absoluteComplexCurrentIntegralError": 7.648866039654222e-21,
+      "expectedCurrentIntegralMagnitude": 9.25277645800435e-17,
+      "relativeError": 8.266563095272203e-05,
+      "sourceNormalizedLegIncomingResidualAmplitude": 2.910278329926833e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX2",
+      "leg": "N",
+      "frequencyHz": 371250000.0,
+      "absoluteComplexCurrentIntegralError": 2.2305635721155202e-20,
+      "expectedCurrentIntegralMagnitude": 9.665795140271609e-17,
+      "relativeError": 0.00023076876136367622,
+      "sourceNormalizedLegIncomingResidualAmplitude": 8.145725986067793e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX2",
+      "leg": "N",
+      "frequencyHz": 742500000.0,
+      "absoluteComplexCurrentIntegralError": 4.631607054279908e-20,
+      "expectedCurrentIntegralMagnitude": 1.0919817833174566e-16,
+      "relativeError": 0.00042414691573050035,
+      "sourceNormalizedLegIncomingResidualAmplitude": 0.00015044852899886754,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX2",
+      "leg": "N",
+      "frequencyHz": 1485000000.0,
+      "absoluteComplexCurrentIntegralError": 1.1669563406224856e-19,
+      "expectedCurrentIntegralMagnitude": 1.5478591911293024e-16,
+      "relativeError": 0.0007539163428496917,
+      "sourceNormalizedLegIncomingResidualAmplitude": 0.00026629191791355424,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX2",
+      "leg": "N",
+      "frequencyHz": 2970000000.0,
+      "absoluteComplexCurrentIntegralError": 4.283641361419622e-19,
+      "expectedCurrentIntegralMagnitude": 2.951172830224715e-16,
+      "relativeError": 0.0014515047433170652,
+      "sourceNormalizedLegIncomingResidualAmplitude": 0.0004960061231714477,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX2",
+      "leg": "N",
+      "frequencyHz": 4000000000.0,
+      "absoluteComplexCurrentIntegralError": 7.850057519159961e-19,
+      "expectedCurrentIntegralMagnitude": 3.9627545679665875e-16,
+      "relativeError": 0.0019809598057414063,
+      "sourceNormalizedLegIncomingResidualAmplitude": 0.0006889281868029704,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX2",
+      "leg": "N",
+      "frequencyHz": 5000000000.0,
+      "absoluteComplexCurrentIntegralError": 1.0851378273895222e-18,
+      "expectedCurrentIntegralMagnitude": 4.402729040327681e-16,
+      "relativeError": 0.0024646936421705364,
+      "sourceNormalizedLegIncomingResidualAmplitude": 0.0008710033130936659,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX2",
+      "leg": "N",
+      "frequencyHz": 8000000000.0,
+      "absoluteComplexCurrentIntegralError": 6.968585823054225e-19,
+      "expectedCurrentIntegralMagnitude": 1.8344897175786719e-16,
+      "relativeError": 0.0037986507944301837,
+      "sourceNormalizedLegIncomingResidualAmplitude": 0.001257362382141015,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_TX2",
+      "leg": "N",
+      "frequencyHz": 10000000000.0,
+      "absoluteComplexCurrentIntegralError": 2.004210705660413e-19,
+      "expectedCurrentIntegralMagnitude": 4.1531803830753825e-17,
+      "relativeError": 0.004825725157105548,
+      "sourceNormalizedLegIncomingResidualAmplitude": 0.0015259979245160638,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_CLK",
+      "leg": "P",
+      "frequencyHz": 0.0,
+      "absoluteComplexCurrentIntegralError": 1.7563310561825625e-21,
+      "expectedCurrentIntegralMagnitude": 1.3440602492422166e-19,
+      "relativeError": 0.013067353618803805,
+      "sourceNormalizedLegIncomingResidualAmplitude": 6.694293135196479e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_CLK",
+      "leg": "P",
+      "frequencyHz": 74250000.0,
+      "absoluteComplexCurrentIntegralError": 1.7541954196653003e-21,
+      "expectedCurrentIntegralMagnitude": 1.4131185006228688e-19,
+      "relativeError": 0.012413646972225563,
+      "sourceNormalizedLegIncomingResidualAmplitude": 6.674449375687612e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_CLK",
+      "leg": "P",
+      "frequencyHz": 371250000.0,
+      "absoluteComplexCurrentIntegralError": 1.694255253634266e-21,
+      "expectedCurrentIntegralMagnitude": 2.712938625365179e-19,
+      "relativeError": 0.0062450924535980175,
+      "sourceNormalizedLegIncomingResidualAmplitude": 6.187198257466106e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_CLK",
+      "leg": "P",
+      "frequencyHz": 742500000.0,
+      "absoluteComplexCurrentIntegralError": 1.418684404596516e-21,
+      "expectedCurrentIntegralMagnitude": 5.830784164163972e-19,
+      "relativeError": 0.0024330936708577854,
+      "sourceNormalizedLegIncomingResidualAmplitude": 4.60831368645465e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_CLK",
+      "leg": "P",
+      "frequencyHz": 1485000000.0,
+      "absoluteComplexCurrentIntegralError": 1.331031004733446e-21,
+      "expectedCurrentIntegralMagnitude": 1.6495920244559795e-18,
+      "relativeError": 0.0008068849661008805,
+      "sourceNormalizedLegIncomingResidualAmplitude": 3.037326990860731e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_CLK",
+      "leg": "P",
+      "frequencyHz": 2970000000.0,
+      "absoluteComplexCurrentIntegralError": 1.128844995521258e-20,
+      "expectedCurrentIntegralMagnitude": 3.3973734661042304e-18,
+      "relativeError": 0.0033226991579930866,
+      "sourceNormalizedLegIncomingResidualAmplitude": 1.3070982900968881e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_CLK",
+      "leg": "P",
+      "frequencyHz": 4000000000.0,
+      "absoluteComplexCurrentIntegralError": 1.3129098744032572e-20,
+      "expectedCurrentIntegralMagnitude": 3.0170180134352737e-18,
+      "relativeError": 0.00435168059506657,
+      "sourceNormalizedLegIncomingResidualAmplitude": 1.1522216455111307e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_CLK",
+      "leg": "P",
+      "frequencyHz": 5000000000.0,
+      "absoluteComplexCurrentIntegralError": 2.5095439239891654e-20,
+      "expectedCurrentIntegralMagnitude": 4.793964803935131e-18,
+      "relativeError": 0.005234798390528866,
+      "sourceNormalizedLegIncomingResidualAmplitude": 2.014325753814144e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_CLK",
+      "leg": "P",
+      "frequencyHz": 8000000000.0,
+      "absoluteComplexCurrentIntegralError": 1.2573915653498321e-20,
+      "expectedCurrentIntegralMagnitude": 2.425205078455359e-18,
+      "relativeError": 0.005184681396719981,
+      "sourceNormalizedLegIncomingResidualAmplitude": 2.268748486474631e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_CLK",
+      "leg": "P",
+      "frequencyHz": 10000000000.0,
+      "absoluteComplexCurrentIntegralError": 8.612768571755478e-21,
+      "expectedCurrentIntegralMagnitude": 1.6590620845420044e-18,
+      "relativeError": 0.00519134796220305,
+      "sourceNormalizedLegIncomingResidualAmplitude": 6.557727152996737e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_CLK",
+      "leg": "N",
+      "frequencyHz": 0.0,
+      "absoluteComplexCurrentIntegralError": 7.537981065595687e-22,
+      "expectedCurrentIntegralMagnitude": 3.691372590858324e-19,
+      "relativeError": 0.002042053702263348,
+      "sourceNormalizedLegIncomingResidualAmplitude": 2.8731174981519554e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_CLK",
+      "leg": "N",
+      "frequencyHz": 74250000.0,
+      "absoluteComplexCurrentIntegralError": 7.5880569015043465e-22,
+      "expectedCurrentIntegralMagnitude": 3.734860221916223e-19,
+      "relativeError": 0.0020316843069460807,
+      "sourceNormalizedLegIncomingResidualAmplitude": 2.887141368696027e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_CLK",
+      "leg": "N",
+      "frequencyHz": 371250000.0,
+      "absoluteComplexCurrentIntegralError": 8.818519607301587e-22,
+      "expectedCurrentIntegralMagnitude": 4.796288633437749e-19,
+      "relativeError": 0.0018386132030967655,
+      "sourceNormalizedLegIncomingResidualAmplitude": 3.2204078476775496e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_CLK",
+      "leg": "N",
+      "frequencyHz": 742500000.0,
+      "absoluteComplexCurrentIntegralError": 1.3010333610452513e-21,
+      "expectedCurrentIntegralMagnitude": 8.192677793825191e-19,
+      "relativeError": 0.0015880440971642242,
+      "sourceNormalizedLegIncomingResidualAmplitude": 4.2261477075615765e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_CLK",
+      "leg": "N",
+      "frequencyHz": 1485000000.0,
+      "absoluteComplexCurrentIntegralError": 3.3179055436445986e-21,
+      "expectedCurrentIntegralMagnitude": 2.0729573141368635e-18,
+      "relativeError": 0.0016005662639638606,
+      "sourceNormalizedLegIncomingResidualAmplitude": 7.571246668935659e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_CLK",
+      "leg": "N",
+      "frequencyHz": 2970000000.0,
+      "absoluteComplexCurrentIntegralError": 8.054427153766398e-21,
+      "expectedCurrentIntegralMagnitude": 3.548877102284768e-18,
+      "relativeError": 0.0022695706054686863,
+      "sourceNormalizedLegIncomingResidualAmplitude": 9.326283061153676e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_CLK",
+      "leg": "N",
+      "frequencyHz": 4000000000.0,
+      "absoluteComplexCurrentIntegralError": 8.797294934433264e-21,
+      "expectedCurrentIntegralMagnitude": 2.632687273253491e-18,
+      "relativeError": 0.0033415647288640984,
+      "sourceNormalizedLegIncomingResidualAmplitude": 7.720586037946158e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_CLK",
+      "leg": "N",
+      "frequencyHz": 5000000000.0,
+      "absoluteComplexCurrentIntegralError": 1.693406709251341e-20,
+      "expectedCurrentIntegralMagnitude": 3.528798839024428e-18,
+      "relativeError": 0.0047988190500524545,
+      "sourceNormalizedLegIncomingResidualAmplitude": 1.3592401047535374e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_CLK",
+      "leg": "N",
+      "frequencyHz": 8000000000.0,
+      "absoluteComplexCurrentIntegralError": 2.7682165101249536e-20,
+      "expectedCurrentIntegralMagnitude": 2.4230266991206203e-18,
+      "relativeError": 0.011424622399454416,
+      "sourceNormalizedLegIncomingResidualAmplitude": 4.994774253820242e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "source_CLK",
+      "leg": "N",
+      "frequencyHz": 10000000000.0,
+      "absoluteComplexCurrentIntegralError": 7.175055780636116e-21,
+      "expectedCurrentIntegralMagnitude": 9.001822704609723e-19,
+      "relativeError": 0.007970669958831625,
+      "sourceNormalizedLegIncomingResidualAmplitude": 5.46305844920124e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_CLK",
+      "leg": "P",
+      "frequencyHz": 0.0,
+      "absoluteComplexCurrentIntegralError": 2.6581582291384357e-21,
+      "expectedCurrentIntegralMagnitude": 4.0454182866817555e-18,
+      "relativeError": 0.0006570787099790324,
+      "sourceNormalizedLegIncomingResidualAmplitude": 1.0131626564905316e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_CLK",
+      "leg": "P",
+      "frequencyHz": 74250000.0,
+      "absoluteComplexCurrentIntegralError": 2.6631559480963464e-21,
+      "expectedCurrentIntegralMagnitude": 4.0495278605463965e-18,
+      "relativeError": 0.0006576460367251335,
+      "sourceNormalizedLegIncomingResidualAmplitude": 1.0132907289497935e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_CLK",
+      "leg": "P",
+      "frequencyHz": 371250000.0,
+      "absoluteComplexCurrentIntegralError": 2.781487434455613e-21,
+      "expectedCurrentIntegralMagnitude": 4.145873141148476e-18,
+      "relativeError": 0.0006709051000255871,
+      "sourceNormalizedLegIncomingResidualAmplitude": 1.0157627766366443e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_CLK",
+      "leg": "P",
+      "frequencyHz": 742500000.0,
+      "absoluteComplexCurrentIntegralError": 3.1278643522855442e-21,
+      "expectedCurrentIntegralMagnitude": 4.4166085940266206e-18,
+      "relativeError": 0.000708205014253679,
+      "sourceNormalizedLegIncomingResidualAmplitude": 1.0160244277944665e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_CLK",
+      "leg": "P",
+      "frequencyHz": 1485000000.0,
+      "absoluteComplexCurrentIntegralError": 4.0229781648251394e-21,
+      "expectedCurrentIntegralMagnitude": 4.9951911662273755e-18,
+      "relativeError": 0.0008053702112593017,
+      "sourceNormalizedLegIncomingResidualAmplitude": 9.180176960726605e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_CLK",
+      "leg": "P",
+      "frequencyHz": 2970000000.0,
+      "absoluteComplexCurrentIntegralError": 2.665865607264634e-21,
+      "expectedCurrentIntegralMagnitude": 2.338524753624512e-18,
+      "relativeError": 0.0011399775021122918,
+      "sourceNormalizedLegIncomingResidualAmplitude": 3.086826261097674e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_CLK",
+      "leg": "P",
+      "frequencyHz": 4000000000.0,
+      "absoluteComplexCurrentIntegralError": 1.759934059393123e-20,
+      "expectedCurrentIntegralMagnitude": 8.556191053409611e-18,
+      "relativeError": 0.002056912998327446,
+      "sourceNormalizedLegIncomingResidualAmplitude": 1.544534135541267e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_CLK",
+      "leg": "P",
+      "frequencyHz": 5000000000.0,
+      "absoluteComplexCurrentIntegralError": 3.204216387715682e-20,
+      "expectedCurrentIntegralMagnitude": 1.4559881675980855e-17,
+      "relativeError": 0.0022007159529336107,
+      "sourceNormalizedLegIncomingResidualAmplitude": 2.5719157687860777e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_CLK",
+      "leg": "P",
+      "frequencyHz": 8000000000.0,
+      "absoluteComplexCurrentIntegralError": 1.7754419246568714e-20,
+      "expectedCurrentIntegralMagnitude": 4.4889571703612424e-18,
+      "relativeError": 0.003955132244030734,
+      "sourceNormalizedLegIncomingResidualAmplitude": 3.203481946586943e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_CLK",
+      "leg": "P",
+      "frequencyHz": 10000000000.0,
+      "absoluteComplexCurrentIntegralError": 1.099246110037894e-20,
+      "expectedCurrentIntegralMagnitude": 2.5595900968377137e-18,
+      "relativeError": 0.004294617764758408,
+      "sourceNormalizedLegIncomingResidualAmplitude": 8.369615418741328e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_CLK",
+      "leg": "N",
+      "frequencyHz": 0.0,
+      "absoluteComplexCurrentIntegralError": 1.8509124327787194e-21,
+      "expectedCurrentIntegralMagnitude": 3.495899807542774e-18,
+      "relativeError": 0.0005294523683960222,
+      "sourceNormalizedLegIncomingResidualAmplitude": 7.054792061544265e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_CLK",
+      "leg": "N",
+      "frequencyHz": 74250000.0,
+      "absoluteComplexCurrentIntegralError": 1.8557566223861973e-21,
+      "expectedCurrentIntegralMagnitude": 3.499779000706522e-18,
+      "relativeError": 0.0005302496591960704,
+      "sourceNormalizedLegIncomingResidualAmplitude": 7.0608744560950796e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_CLK",
+      "leg": "N",
+      "frequencyHz": 371250000.0,
+      "absoluteComplexCurrentIntegralError": 1.971136677173954e-21,
+      "expectedCurrentIntegralMagnitude": 3.590972122376273e-18,
+      "relativeError": 0.0005489145028142361,
+      "sourceNormalizedLegIncomingResidualAmplitude": 7.1983329478114715e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_CLK",
+      "leg": "N",
+      "frequencyHz": 742500000.0,
+      "absoluteComplexCurrentIntegralError": 2.322308908109781e-21,
+      "expectedCurrentIntegralMagnitude": 3.850287787476305e-18,
+      "relativeError": 0.0006031520333787705,
+      "sourceNormalizedLegIncomingResidualAmplitude": 7.543557884152229e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_CLK",
+      "leg": "N",
+      "frequencyHz": 1485000000.0,
+      "absoluteComplexCurrentIntegralError": 3.590322266188454e-21,
+      "expectedCurrentIntegralMagnitude": 4.448082077489645e-18,
+      "relativeError": 0.0008071618741834722,
+      "sourceNormalizedLegIncomingResidualAmplitude": 8.192884077231773e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_CLK",
+      "leg": "N",
+      "frequencyHz": 2970000000.0,
+      "absoluteComplexCurrentIntegralError": 4.336191967095808e-21,
+      "expectedCurrentIntegralMagnitude": 1.5571148041331324e-18,
+      "relativeError": 0.00278476060698031,
+      "sourceNormalizedLegIncomingResidualAmplitude": 5.020909981627374e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_CLK",
+      "leg": "N",
+      "frequencyHz": 4000000000.0,
+      "absoluteComplexCurrentIntegralError": 9.51639427858672e-21,
+      "expectedCurrentIntegralMagnitude": 6.5973685077055155e-18,
+      "relativeError": 0.0014424530428263746,
+      "sourceNormalizedLegIncomingResidualAmplitude": 8.351674161937203e-06,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_CLK",
+      "leg": "N",
+      "frequencyHz": 5000000000.0,
+      "absoluteComplexCurrentIntegralError": 2.367774788236455e-20,
+      "expectedCurrentIntegralMagnitude": 1.1948921885150164e-17,
+      "relativeError": 0.001981580272257926,
+      "sourceNormalizedLegIncomingResidualAmplitude": 1.9005324790629624e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_CLK",
+      "leg": "N",
+      "frequencyHz": 8000000000.0,
+      "absoluteComplexCurrentIntegralError": 1.5307609595507352e-20,
+      "expectedCurrentIntegralMagnitude": 3.6164979384814305e-18,
+      "relativeError": 0.004232716250886355,
+      "sourceNormalizedLegIncomingResidualAmplitude": 2.7619969036208295e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    },
+    {
+      "port": "receiver_CLK",
+      "leg": "N",
+      "frequencyHz": 10000000000.0,
+      "absoluteComplexCurrentIntegralError": 6.441608242904823e-21,
+      "expectedCurrentIntegralMagnitude": 1.6822856797434235e-18,
+      "relativeError": 0.003829081065403395,
+      "sourceNormalizedLegIncomingResidualAmplitude": 4.9046144606733134e-05,
+      "relativeErrorNotPhysicalPassCriterion": true
+    }
+  ],
   "scope": "Interrupted partial-window engineering diagnostic only. 100percent denotes100percent of surviving common support, NOT requestedrun completion. No source/noise floor calibrated; complex-window changes do not bound missingfuturetail. No AIRdeembedding/nativechange/solver/HDMIqualification.",
   "qualified": false
 }

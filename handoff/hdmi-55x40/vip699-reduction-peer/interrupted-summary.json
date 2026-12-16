@@ -388,5 +388,223 @@
     }
   },
   "nextRunInference": "Survivingtraceprefix is insufficient tobound broadbandallmode responses: lateundriven/common traces stilldeveloping. Normalplanned1.2nswould be additional same-model evidence, not guaranteed settled. Preserveall32rawprobes, actualsource/tail/windowdiagnostics and abilitytochooseahigherhorizonbeforestartinganotherexpensiverun. No mincycle/-50dB/numericalimprovementgate is imposed.",
-  "qualified": false
+  "qualified": false,
+  "modalVoltageTails": {
+    "source_TX0": {
+      "d": {
+        "finalAbsVoltageOverPeak": 0.2893024849165067,
+        "last20PercentV2OverZProxyFraction": 0.43261098767576367,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      },
+      "c": {
+        "finalAbsVoltageOverPeak": 0.053306133285680006,
+        "last20PercentV2OverZProxyFraction": 0.6577226765230453,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      }
+    },
+    "receiver_TX0": {
+      "d": {
+        "finalAbsVoltageOverPeak": 0.3394062620161115,
+        "last20PercentV2OverZProxyFraction": 0.9596597274541272,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      },
+      "c": {
+        "finalAbsVoltageOverPeak": 0.3490189975986659,
+        "last20PercentV2OverZProxyFraction": 0.6265134465438816,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      }
+    },
+    "source_TX1": {
+      "d": {
+        "finalAbsVoltageOverPeak": 0.15765523987728466,
+        "last20PercentV2OverZProxyFraction": 0.14356043597080953,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      },
+      "c": {
+        "finalAbsVoltageOverPeak": 0.30854770664344644,
+        "last20PercentV2OverZProxyFraction": 0.20080763110261202,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      }
+    },
+    "receiver_TX1": {
+      "d": {
+        "finalAbsVoltageOverPeak": 0.5277335157059695,
+        "last20PercentV2OverZProxyFraction": 0.3554567323614104,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      },
+      "c": {
+        "finalAbsVoltageOverPeak": 0.5234161456520295,
+        "last20PercentV2OverZProxyFraction": 0.8197990590011562,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      }
+    },
+    "source_TX2": {
+      "d": {
+        "finalAbsVoltageOverPeak": 0.05160253249069197,
+        "last20PercentV2OverZProxyFraction": 0.011481005315824869,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      },
+      "c": {
+        "finalAbsVoltageOverPeak": 0.2423674708320619,
+        "last20PercentV2OverZProxyFraction": 0.3224353217445613,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      }
+    },
+    "receiver_TX2": {
+      "d": {
+        "finalAbsVoltageOverPeak": 0.007534483692600138,
+        "last20PercentV2OverZProxyFraction": 9.92758806007236e-05,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      },
+      "c": {
+        "finalAbsVoltageOverPeak": 0.10216253402492055,
+        "last20PercentV2OverZProxyFraction": 0.14508930640266032,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      }
+    },
+    "source_CLK": {
+      "d": {
+        "finalAbsVoltageOverPeak": 1.0,
+        "last20PercentV2OverZProxyFraction": 0.6451844188420238,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      },
+      "c": {
+        "finalAbsVoltageOverPeak": 0.07120895641585884,
+        "last20PercentV2OverZProxyFraction": 0.8023307292574473,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      }
+    },
+    "receiver_CLK": {
+      "d": {
+        "finalAbsVoltageOverPeak": 0.3853370038933225,
+        "last20PercentV2OverZProxyFraction": 0.11103894705548004,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      },
+      "c": {
+        "finalAbsVoltageOverPeak": 0.012308834428444954,
+        "last20PercentV2OverZProxyFraction": 0.5342814712812628,
+        "scope": "Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration."
+      }
+    }
+  },
+  "passiveWorstSourceNormalizedResidual": {
+    "port": "receiver_TX2",
+    "leg": "N",
+    "frequencyHz": 10000000000.0,
+    "absoluteComplexCurrentIntegralError": 2.004210705660413e-19,
+    "expectedCurrentIntegralMagnitude": 4.1531803830753825e-17,
+    "relativeError": 0.004825725157105548,
+    "sourceNormalizedLegIncomingResidualAmplitude": 0.0015259979245160638,
+    "relativeErrorNotPhysicalPassCriterion": true
+  },
+  "ownerComparison": {
+    "captureStatus": "INTERRUPTED",
+    "normalCompletionVerified": false,
+    "ownerSha256": "00dc7ec20912ce49e34b504d17033048de114f93554f37fda849b9ab7d74a843",
+    "independentSha256": "63de58bd22137c72121dfcdb2d8c80c4e4fe11610ef9321d4dece2646e1252f5",
+    "complexWaveComparisons": 960,
+    "sourceIncidentComparisons": 30,
+    "largestAbsoluteComplexDifference": 6.731800026102354e-16,
+    "largestSourceIncidentAbsoluteComplexDifference": 7.888609052210118e-31,
+    "largestDifferences": [
+      {
+        "frequencyHz": 74250000.0,
+        "fraction": 0.9,
+        "port": "receiver_TX2",
+        "mode": "d",
+        "wave": "outgoing",
+        "absoluteComplexDifference": 6.731800026102354e-16
+      },
+      {
+        "frequencyHz": 2970000000.0,
+        "fraction": 1.0,
+        "port": "receiver_TX2",
+        "mode": "d",
+        "wave": "outgoing",
+        "absoluteComplexDifference": 5.558049685633556e-16
+      },
+      {
+        "frequencyHz": 10000000000.0,
+        "fraction": 1.0,
+        "port": "source_TX2",
+        "mode": "c",
+        "wave": "incoming",
+        "absoluteComplexDifference": 4.855334319934404e-16
+      },
+      {
+        "frequencyHz": 1485000000.0,
+        "fraction": 0.9,
+        "port": "receiver_TX2",
+        "mode": "d",
+        "wave": "outgoing",
+        "absoluteComplexDifference": 4.449557262054371e-16
+      },
+      {
+        "frequencyHz": 10000000000.0,
+        "fraction": 0.8,
+        "port": "receiver_TX2",
+        "mode": "d",
+        "wave": "outgoing",
+        "absoluteComplexDifference": 4.081579843510303e-16
+      },
+      {
+        "frequencyHz": 10000000000.0,
+        "fraction": 1.0,
+        "port": "source_TX2",
+        "mode": "c",
+        "wave": "outgoing",
+        "absoluteComplexDifference": 3.977059289831368e-16
+      },
+      {
+        "frequencyHz": 10000000000.0,
+        "fraction": 0.9,
+        "port": "source_TX2",
+        "mode": "c",
+        "wave": "incoming",
+        "absoluteComplexDifference": 3.9678068898048443e-16
+      },
+      {
+        "frequencyHz": 10000000000.0,
+        "fraction": 0.8,
+        "port": "source_TX2",
+        "mode": "c",
+        "wave": "incoming",
+        "absoluteComplexDifference": 3.765193095724292e-16
+      },
+      {
+        "frequencyHz": 742500000.0,
+        "fraction": 0.8,
+        "port": "source_TX2",
+        "mode": "c",
+        "wave": "outgoing",
+        "absoluteComplexDifference": 3.477936709741436e-16
+      },
+      {
+        "frequencyHz": 74250000.0,
+        "fraction": 1.0,
+        "port": "source_TX2",
+        "mode": "d",
+        "wave": "outgoing",
+        "absoluteComplexDifference": 3.417008968066607e-16
+      },
+      {
+        "frequencyHz": 371250000.0,
+        "fraction": 1.0,
+        "port": "receiver_TX2",
+        "mode": "d",
+        "wave": "outgoing",
+        "absoluteComplexDifference": 3.3766115072321297e-16
+      },
+      {
+        "frequencyHz": 74250000.0,
+        "fraction": 1.0,
+        "port": "receiver_TX2",
+        "mode": "d",
+        "wave": "outgoing",
+        "absoluteComplexDifference": 3.3422138886441676e-16
+      }
+    ],
+    "scope": "Independent quadrature/arithmetic agreement for the same interruptedprefix only, not physical convergence ornormalcompletion.",
+    "qualified": false
+  }
 }

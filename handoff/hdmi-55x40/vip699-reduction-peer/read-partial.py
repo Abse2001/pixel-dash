@@ -44,7 +44,23 @@ traces={}
 for n,d in data.items():
  for key,v in d.items():
   sq=v.copy();sq[:,1]**=2;total=q.integrate(sq,lo,hi).real;tail=q.integrate(sq,lo+.8*(hi-lo),hi).real;peak=max(abs(v[:,1]));traces[n+'_'+key]=dict(rows=len(v),firstSeconds=float(v[0,0]),lastSeconds=float(v[-1,0]),maxTimeStepSeconds=float(max(np.diff(v[:,0]))),peakAbs=float(peak),finalAbsOverPeak=float(abs(v[-1,1])/peak)if peak else None,last20PercentSquaredTraceFraction=tail/total if total else None)
+# Voltage-only modal tails use native U timestamps and exact partial-window clipping.
+modal_tails={}
+for n,d in data.items():
+ assert np.array_equal(d['P_ut'][:,0],d['N_ut'][:,0])
+ modal_tails[n]={}
+ for mode,voltage,z in [('d',d['P_ut'][:,1]-d['N_ut'][:,1],100.),('c',(d['P_ut'][:,1]+d['N_ut'][:,1])/2,25.)]:
+  v=np.column_stack([d['P_ut'][:,0],voltage]);sq=v.copy();sq[:,1]=voltage*voltage/z;total=q.integrate(sq,lo,hi).real;tail=q.integrate(sq,lo+.8*(hi-lo),hi).real;peak=float(max(abs(voltage)))
+  modal_tails[n][mode]=dict(finalAbsVoltageOverPeak=float(abs(np.interp(hi,v[:,0],v[:,1]))/peak)if peak else None,last20PercentV2OverZProxyFraction=tail/total if total else None,scope='Native U timestamps; exact intersection/endpoints andtailstart interpolation, not a Poynting-energy calibration.')
+passive=[]
+for n,d in data.items():
+ if n==drive:continue
+ for leg in ['P','N']:
+  for f in q.FREQS:
+   v=q.integrate(d[leg+'_ut'],lo,hi,f);current=q.integrate(d[leg+'_it'],lo,hi,f);expected=v/50
+   source_abs=next(row['windows'][-1]['drivenAAbs']for row in rows if row['frequencyHz']==f)
+   passive.append(dict(port=n,leg=leg,frequencyHz=f,absoluteComplexCurrentIntegralError=abs(current-expected),expectedCurrentIntegralMagnitude=abs(expected),relativeError=abs(current-expected)/abs(expected)if abs(expected)else None,sourceNormalizedLegIncomingResidualAmplitude=(50**.5/2)*abs(current-expected)/source_abs,relativeErrorNotPhysicalPassCriterion=True))
 # Recheck every input after arithmetic, preventing a stale/final file mixture.
 for name,dig in frozen['filesSha256'].items():assert q.digest(a.run/name)==dig
-result=dict(captureStatus='INTERRUPTED',normalCompletionVerified=False,requestedSteps=95934,partialIterationEvidence={'lastLogReportedStep':frozen['lastLogReportedStep'],'actualCompletedStepsUnknown':True},manifestSha256=q.digest(a.manifest),mathReaderSha256=q.digest(here/'read-independent.py'),nativeSha256=meta['nativeSha256'],modelDeckSha256=meta['deckSha256'],drive=drive,commonPartialSupportSeconds=[lo,hi],all32FrozenProbeHashesVerified=True,rows=rows,rawTraceTails=traces,scope='Interrupted partial-window engineering diagnostic only. 100percent denotes100percent of surviving common support, NOT requestedrun completion. No source/noise floor calibrated; complex-window changes do not bound missingfuturetail. No AIRdeembedding/nativechange/solver/HDMIqualification.',qualified=False)
+result=dict(captureStatus='INTERRUPTED',normalCompletionVerified=False,requestedSteps=95934,partialIterationEvidence={'lastLogReportedStep':frozen['lastLogReportedStep'],'actualCompletedStepsUnknown':True},manifestSha256=q.digest(a.manifest),mathReaderSha256=q.digest(here/'read-independent.py'),nativeSha256=meta['nativeSha256'],modelDeckSha256=meta['deckSha256'],drive=drive,commonPartialSupportSeconds=[lo,hi],all32FrozenProbeHashesVerified=True,rows=rows,rawTraceTails=traces,modalVoltageTails=modal_tails,passiveLoadChecks=passive,scope='Interrupted partial-window engineering diagnostic only. 100percent denotes100percent of surviving common support, NOT requestedrun completion. No source/noise floor calibrated; complex-window changes do not bound missingfuturetail. No AIRdeembedding/nativechange/solver/HDMIqualification.',qualified=False)
 a.output.write_text(json.dumps(result,indent=2)+'\n');print(json.dumps(dict(status=result['captureStatus'],partialSupportSeconds=[lo,hi],maxAbsoluteComplexWindowChange=max(d['absoluteComplexDifference']for r in rows for d in r['windowDifferences']),qualified=False)))
