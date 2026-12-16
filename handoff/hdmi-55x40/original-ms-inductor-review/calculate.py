@@ -1,6 +1,6 @@
 import json,hashlib,gzip,collections,math
 from pathlib import Path
-p=Path('/workspace/hdmi-ms-inductor-review');raw=gzip.decompress(Path('/workspace/hdmi-ms-connector-paste-v1/candidate.circuit.json.gz').read_bytes());rows=json.loads(raw);sources={q['source_component_id']:q for q in rows if q['type']=='source_component'};st={q['source_trace_id']:q for q in rows if q['type']=='source_trace'};nets=collections.defaultdict(set)
+p=Path(__file__).resolve().parent;raw=gzip.decompress(Path('/workspace/hdmi-ms-connector-paste-v1/candidate.circuit.json.gz').read_bytes());rows=json.loads(raw);sources={q['source_component_id']:q for q in rows if q['type']=='source_component'};st={q['source_trace_id']:q for q in rows if q['type']=='source_trace'};nets=collections.defaultdict(set)
 for q in rows:
  if q['type']in['pcb_trace','pcb_via']and q.get('net_name'):
   k=q.get('subcircuit_connectivity_map_key')or st.get(q.get('source_trace_id'),{}).get('subcircuit_connectivity_map_key')
