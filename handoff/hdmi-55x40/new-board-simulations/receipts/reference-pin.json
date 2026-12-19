@@ -1,0 +1,135 @@
+{
+  "repo": "Abse2001/rk3566-lpddr4-module",
+  "requestedRef": "experiment/all-via-clearance-020",
+  "commit": "9e5dd2c9f69adb79cf3d21e952516d3d6913d50c",
+  "prefix": "research/all-via-020-experiment/fullsim/",
+  "files": [
+    {
+      "path": "SOURCES.md",
+      "gitBlob": "4c84e1a1a9d4da5dd098675d4d7bf360a7fe9367",
+      "sha256": "6751124132d5bb179db8874cd57b9b73843c1cdc16557c2b19bb98982f6d907f",
+      "bytes": 3910
+    },
+    {
+      "path": "channel.py",
+      "gitBlob": "724e1aedcdbb0d53574a211283ac3d986a0d122f",
+      "sha256": "e49ebb7ee2816de96e53f4a5662e2895ce7f283e3b5b8584c05420d6fc4b3699",
+      "bytes": 8951
+    },
+    {
+      "path": "crosscheck/README.md",
+      "gitBlob": "7cd22819703d8631d050dbf0c9ab5c6a14696cec",
+      "sha256": "b1cfdcb67db3d112274b37d74f2f916db69eebd9d4f00aaeef5bbb79f473dece",
+      "bytes": 1636
+    },
+    {
+      "path": "crosscheck/field_solver_vs_openems.py",
+      "gitBlob": "92d36d6e12c6651085cd215159c9f605c5ee20ea",
+      "sha256": "2c4f861daccabffc0a7738b72f579c7307223fd2dc88eac1feb55000b1fa50bc",
+      "bytes": 1330
+    },
+    {
+      "path": "crosscheck/ngspice_worst_cases.py",
+      "gitBlob": "dab99a82e23ef16f68331419e09a2e36340ca95a",
+      "sha256": "9e6ae264f7192f40d7ce6179b9a858dfc13d4a13803a5f3fd4e8bda8e48910d3",
+      "bytes": 1111
+    },
+    {
+      "path": "crosscheck/openems_line_values.py",
+      "gitBlob": "1823360133b6dda292424160d4772ca70bf1cc8d",
+      "sha256": "e619fa5e18ef598ef6cd9276fdfc87a8b22a2e76a766c395bdcf16b012e93d8c",
+      "bytes": 1635
+    },
+    {
+      "path": "crosscheck/ram_fine_sweep.py",
+      "gitBlob": "4aa1b831ed7816482068c7eacdf176005ca1d7fa",
+      "sha256": "645c2f3ebebb6db5631a1f33c28d9ad86c0d2692092e92e064d513495456c99b",
+      "bytes": 1618
+    },
+    {
+      "path": "engine.py",
+      "gitBlob": "e64497879d826bf2d0ca2028a45dd5e707fc8f85",
+      "sha256": "f393b7839b1f1d0a1e0ed61ec9e4ba67c1414fe9385fba257c515ac849b8a790",
+      "bytes": 17924
+    },
+    {
+      "path": "fdsolve.py",
+      "gitBlob": "81a79475397944c3c5c5288cbc4d11e42a61a010",
+      "sha256": "3fcb9bf667e1fc48332960cbc25e0db3fadabe16223db7c45705718fb000df7f",
+      "bytes": 4517
+    },
+    {
+      "path": "field2d.py",
+      "gitBlob": "c25d520bb5535d570b6273934cc2afc8949782dc",
+      "sha256": "852606808ae730dd8e3c109ead7cce8b72c5b91fd5e434bf321a87cadb055527",
+      "bytes": 7955
+    },
+    {
+      "path": "lock.py",
+      "gitBlob": "69464c9167aebd0767bd64c48197d3ae57456248",
+      "sha256": "013beb4c6a53e4a455775a5ef4c806c6de31fe79ca2e8dd81c9d0cac1e1b1b4e",
+      "bytes": 1741
+    },
+    {
+      "path": "run_all.py",
+      "gitBlob": "0deb9a01df66093c37ed0de3105f1e47bd23b14f",
+      "sha256": "b098980e66b415fd6f62841787ae5ddf4ea075cbdb2283ff91f8047bdd938b82",
+      "bytes": 13107
+    },
+    {
+      "path": "site/README.md",
+      "gitBlob": "037c0f64936a532086cfa7e8455d7b1e3ef50914",
+      "sha256": "2a7fde697bc106ce252538465da3c22d0de3be834aa6b7d706fc2562a6907096",
+      "bytes": 1061
+    },
+    {
+      "path": "site/board.py",
+      "gitBlob": "bc4b1397aa3a5b7af175709c4beedff963e4f405",
+      "sha256": "b28b9ecd381a85c0cf657568243ccf7bbdbca0f6a1de1490e645dee9d8ec84d1",
+      "bytes": 3100
+    },
+    {
+      "path": "site/build_data.py",
+      "gitBlob": "efe084bab7b26e849ac3689bd16c8dd4436b73d3",
+      "sha256": "cbea9102b0cf7e047f7a3aca2d383f0e774b6e7dc52452a9554e9d4cbc14a0d8",
+      "bytes": 7086
+    },
+    {
+      "path": "site/capture.py",
+      "gitBlob": "025fa4ce73be2a0508487754e42c712189b895c0",
+      "sha256": "6e5f7734b2eae70b2007c8b3c33d878377299b7ef15e3743c7ef35c518d423bd",
+      "bytes": 6534
+    },
+    {
+      "path": "site/capture_corners.py",
+      "gitBlob": "5987622b1ee9167daf83153673d043026d169491",
+      "sha256": "a74bbcbf91f8bf13a4b6a340bf740bbe57814b4caa115ae1b849fe01083909de",
+      "bytes": 1645
+    },
+    {
+      "path": "site/capture_rates.py",
+      "gitBlob": "6556b63c357c11f8d77711abac88ededd2e3a5df",
+      "sha256": "40df8b6f2387f97cd5c0448d34fd8873f027ac4cf25d7738af789cc083bc77a8",
+      "bytes": 1476
+    },
+    {
+      "path": "site/capture_tune.py",
+      "gitBlob": "71ff05fe1afc8adc6c99845f3af34e1e2056dd8c",
+      "sha256": "1411e19b08e65996a2356489ed965bea4ec0ab5f1500715e7af63719111208b8",
+      "bytes": 3357
+    },
+    {
+      "path": "site/screen.py",
+      "gitBlob": "f0d639666bdd7fae55080f9674db5db547174100",
+      "sha256": "e6fe64a63497dd8c91af50d51f10cb735fc72c0829e23f8a935a369fceddd3a5",
+      "bytes": 2355
+    },
+    {
+      "path": "sweep_ddr.py",
+      "gitBlob": "009bb1baacace0c60c8da579a410081e73d2984a",
+      "sha256": "ec0f47ea153d49d36f92b22e6d5ff1dd8c3fb7d4b43b6fe3e2b10b57bf778e2f",
+      "bytes": 2273
+    }
+  ],
+  "solvesExecuted": false
+}

@@ -1,0 +1,95 @@
+{
+  "standard100OhmLateErrorV": 0.0,
+  "rows": [
+    {
+      "lane": "TX0",
+      "corner": "weak_heavy",
+      "metrics": {
+        "height_mV": 790.4416850000005,
+        "width_UI": 0.9985152190051967,
+        "height_margin_mV": 390.4416850000004,
+        "width_margin_UI": 0.19851521900519675,
+        "mask_margin_mV": 113.43726800296959,
+        "swing_mV": 791.94382,
+        "overshoot_mV": 19.161656000000082,
+        "undershoot_mV": -19.16175099999995,
+        "xtalk_mV": 0.0,
+        "mask": "diamond",
+        "delay_ps": [
+          119.2,
+          119.8
+        ],
+        "top_aggressors": [],
+        "stockReferenceComparisonNotCompliance": true
+      }
+    },
+    {
+      "lane": "TX1",
+      "corner": "weak_heavy",
+      "metrics": {
+        "height_mV": 790.6217100000006,
+        "width_UI": 0.7297698589458055,
+        "height_margin_mV": 390.6217100000006,
+        "width_margin_UI": -0.07023014105419445,
+        "mask_margin_mV": -40.1315091738254,
+        "swing_mV": 791.3306879999999,
+        "overshoot_mV": 4.2445120000002,
+        "undershoot_mV": -4.244575000000084,
+        "xtalk_mV": 0.0,
+        "mask": "diamond",
+        "delay_ps": [
+          113.6,
+          110.6
+        ],
+        "top_aggressors": [],
+        "stockReferenceComparisonNotCompliance": false
+      }
+    },
+    {
+      "lane": "TX2",
+      "corner": "weak_heavy",
+      "metrics": {
+        "height_mV": 790.117451,
+        "width_UI": 0.6570155902004454,
+        "height_margin_mV": 390.11745099999996,
+        "width_margin_UI": -0.1429844097995545,
+        "mask_margin_mV": -81.70537702831687,
+        "swing_mV": 790.4063100000001,
+        "overshoot_mV": 4.268244999999893,
+        "undershoot_mV": -4.268241000000006,
+        "xtalk_mV": 0.0,
+        "mask": "diamond",
+        "delay_ps": [
+          130.0,
+          128.1
+        ],
+        "top_aggressors": [],
+        "stockReferenceComparisonNotCompliance": false
+      }
+    },
+    {
+      "lane": "CLK",
+      "corner": "weak_heavy",
+      "metrics": {
+        "height_mV": 795.0759929999999,
+        "width_UI": 0.5954855954855954,
+        "height_margin_mV": 395.075993,
+        "width_margin_UI": -0.2045144045144045,
+        "mask_margin_mV": -116.86537400823116,
+        "swing_mV": 795.271165,
+        "overshoot_mV": 16.682151000000257,
+        "undershoot_mV": -16.68214800000023,
+        "xtalk_mV": 0.0,
+        "mask": "diamond",
+        "delay_ps": [
+          113.0,
+          101.9
+        ],
+        "top_aggressors": [],
+        "stockReferenceComparisonNotCompliance": false
+      }
+    }
+  ],
+  "wallSeconds": 30.344800667000527,
+  "scope": "Independent ngspice nodal circuit engine,RLC2psladderlossatNyquist; sharedgeometry/2Dline model. Comparewaveforms/phasecorrectedPDA separately; notindependentphysicalmodelorHDMIcompliance."
+}

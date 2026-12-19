@@ -1,0 +1,529 @@
+{
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "referenceCommit": "9e5dd2c9f69adb79cf3d21e952516d3d6913d50c",
+  "scope": "12 adapted reference-tool scenarios, with observed solver normalization controls, nativepolygon topology, separately validated phase-cursor repair, and4independent SPICEchecks. Not physicalMS7210/compliance proof.",
+  "rows": [
+    {
+      "lane": "CLK",
+      "corner": "strong_light",
+      "nominalNative4f": true,
+      "metricsWithHdmiOnlyXT": {
+        "height_mV": 1165.7087969841848,
+        "width_UI": 0.9995544995544996,
+        "height_margin_mV": 765.7087969841848,
+        "width_margin_UI": 0.19955449955449966,
+        "mask_margin_mV": 114.03114260257126,
+        "swing_mV": 1191.5700007774763,
+        "overshoot_mV": 23.06967023876694,
+        "undershoot_mV": -23.070193776317804,
+        "xtalk_mV": 12.807427107546985,
+        "mask": "diamond",
+        "referenceScenarioComparisonNotCompliance": true
+      },
+      "rawResultSha256": "1c6be27c3a3821e65dd838547030eb851b78c1d2fc078c2f55d84c89c786e921",
+      "waveformSha256": "bb1a33921c4b5216e13f1c7599525fcaad2d64705b0e4fc306a6826f2f8eae90",
+      "scope": "Adapted reference RLGC/frequency-domain/PDA engineering scenario. Not MS7210 IBIS, fullnative returnpath, actual cable/receiver, pointwise HDMI mask or physical compliance. No RKcarrier/LPDDR4X/wholeboardFDTD.",
+      "limitations": [
+        "Ideal reference planes approximate native coplanar/mixedreturn.",
+        "No crosstalk in this initial nominal/scenario run.",
+        "Generic via45ohm/6.96psmm/.3pF and source/package assumptions retained explicitly.",
+        "2D cache isolated to this actual stack; no RKcache reused.",
+        "HDMI-only XT approximation; nonHDMI/broadside/realreturn omitted.",
+        "Fixedcursor correction validated for these monotonic-main-crossing/default-tap cases, not arbitrary ringing/equalized channels.",
+        "mask_margin_mV combines width conversion .4/.7; not actualverticalheadroom/pointwise HDMI mask."
+      ]
+    },
+    {
+      "lane": "CLK",
+      "corner": "typ",
+      "nominalNative4f": true,
+      "metricsWithHdmiOnlyXT": {
+        "height_mV": 971.4746739466899,
+        "width_UI": 0.9995544995544996,
+        "height_margin_mV": 571.4746739466899,
+        "width_margin_UI": 0.19955449955449966,
+        "mask_margin_mV": 114.03114260257126,
+        "swing_mV": 993.025610541101,
+        "overshoot_mV": 15.996483645175473,
+        "undershoot_mV": -15.996919125009224,
+        "xtalk_mV": 10.672855922955822,
+        "mask": "diamond",
+        "referenceScenarioComparisonNotCompliance": true
+      },
+      "rawResultSha256": "82c93a1774e187f16b90c5dd75cb3eb8499217cf1da29abf93b853cf62559c22",
+      "waveformSha256": "df05086b5b9d93fb9c58e058dc7dcd6636ad317b6257e41c5e59adbda2dbfa07",
+      "scope": "Adapted reference RLGC/frequency-domain/PDA engineering scenario. Not MS7210 IBIS, fullnative returnpath, actual cable/receiver, pointwise HDMI mask or physical compliance. No RKcarrier/LPDDR4X/wholeboardFDTD.",
+      "limitations": [
+        "Ideal reference planes approximate native coplanar/mixedreturn.",
+        "No crosstalk in this initial nominal/scenario run.",
+        "Generic via45ohm/6.96psmm/.3pF and source/package assumptions retained explicitly.",
+        "2D cache isolated to this actual stack; no RKcache reused.",
+        "HDMI-only XT approximation; nonHDMI/broadside/realreturn omitted.",
+        "Fixedcursor correction validated for these monotonic-main-crossing/default-tap cases, not arbitrary ringing/equalized channels.",
+        "mask_margin_mV combines width conversion .4/.7; not actualverticalheadroom/pointwise HDMI mask."
+      ]
+    },
+    {
+      "lane": "CLK",
+      "corner": "weak_heavy",
+      "nominalNative4f": true,
+      "metricsWithHdmiOnlyXT": {
+        "height_mV": 783.2374705157537,
+        "width_UI": 0.9995544995544996,
+        "height_margin_mV": 383.2374705157536,
+        "width_margin_UI": 0.19955449955449966,
+        "mask_margin_mV": 114.03114260257126,
+        "swing_mV": 796.219017222527,
+        "overshoot_mV": 13.065226407488195,
+        "undershoot_mV": -13.065573379849038,
+        "xtalk_mV": 6.403713553773495,
+        "mask": "diamond",
+        "referenceScenarioComparisonNotCompliance": true
+      },
+      "rawResultSha256": "991c583aa8bd2320ebcdd8fa526efb4775ec860ef76701c01b362bffd1e9a8b3",
+      "waveformSha256": "c02e96a326220cb6d4d6a5d5fa6145192e5cd920e8b51f18e5c0abfd3d1c6442",
+      "scope": "Adapted reference RLGC/frequency-domain/PDA engineering scenario. Not MS7210 IBIS, fullnative returnpath, actual cable/receiver, pointwise HDMI mask or physical compliance. No RKcarrier/LPDDR4X/wholeboardFDTD.",
+      "limitations": [
+        "Ideal reference planes approximate native coplanar/mixedreturn.",
+        "No crosstalk in this initial nominal/scenario run.",
+        "Generic via45ohm/6.96psmm/.3pF and source/package assumptions retained explicitly.",
+        "2D cache isolated to this actual stack; no RKcache reused.",
+        "HDMI-only XT approximation; nonHDMI/broadside/realreturn omitted.",
+        "Fixedcursor correction validated for these monotonic-main-crossing/default-tap cases, not arbitrary ringing/equalized channels.",
+        "mask_margin_mV combines width conversion .4/.7; not actualverticalheadroom/pointwise HDMI mask."
+      ]
+    },
+    {
+      "lane": "TX0",
+      "corner": "strong_light",
+      "nominalNative4f": true,
+      "metricsWithHdmiOnlyXT": {
+        "height_mV": 1167.6286434150995,
+        "width_UI": 0.9977728285077951,
+        "height_margin_mV": 767.6286434150995,
+        "width_margin_UI": 0.1977728285077952,
+        "mask_margin_mV": 113.01304486159728,
+        "swing_mV": 1191.480004841519,
+        "overshoot_mV": 26.493333060333413,
+        "undershoot_mV": -26.520514620816726,
+        "xtalk_mV": 11.614823473065439,
+        "mask": "diamond",
+        "referenceScenarioComparisonNotCompliance": true
+      },
+      "rawResultSha256": "faa4c68311a2583584e5f0c80ade0bcdcdc0da530642aadc77b1a3c078e6a6d2",
+      "waveformSha256": "60417709c2016ce3289a821552007ea11daf8b3101b618df43bd93bc07d724e9",
+      "scope": "Adapted reference RLGC/frequency-domain/PDA engineering scenario. Not MS7210 IBIS, fullnative returnpath, actual cable/receiver, pointwise HDMI mask or physical compliance. No RKcarrier/LPDDR4X/wholeboardFDTD.",
+      "limitations": [
+        "Ideal reference planes approximate native coplanar/mixedreturn.",
+        "No crosstalk in this initial nominal/scenario run.",
+        "Generic via45ohm/6.96psmm/.3pF and source/package assumptions retained explicitly.",
+        "2D cache isolated to this actual stack; no RKcache reused.",
+        "HDMI-only XT approximation; nonHDMI/broadside/realreturn omitted.",
+        "Fixedcursor correction validated for these monotonic-main-crossing/default-tap cases, not arbitrary ringing/equalized channels.",
+        "mask_margin_mV combines width conversion .4/.7; not actualverticalheadroom/pointwise HDMI mask."
+      ]
+    },
+    {
+      "lane": "TX0",
+      "corner": "typ",
+      "nominalNative4f": true,
+      "metricsWithHdmiOnlyXT": {
+        "height_mV": 973.0471387018226,
+        "width_UI": 0.9977728285077951,
+        "height_margin_mV": 573.0471387018226,
+        "width_margin_UI": 0.1977728285077952,
+        "mask_margin_mV": 113.01304486159728,
+        "swing_mV": 992.9524291688718,
+        "overshoot_mV": 21.010348647777512,
+        "undershoot_mV": -21.03286640266866,
+        "xtalk_mV": 9.679019560887866,
+        "mask": "diamond",
+        "referenceScenarioComparisonNotCompliance": true
+      },
+      "rawResultSha256": "39195b6fd43aace4e49876bc605180b1be0323733711561cab9242de1aa84df2",
+      "waveformSha256": "7cf66bf669f05d5a97c9c62258b23086fb1ddd8819a743501a3543cc064a562a",
+      "scope": "Adapted reference RLGC/frequency-domain/PDA engineering scenario. Not MS7210 IBIS, fullnative returnpath, actual cable/receiver, pointwise HDMI mask or physical compliance. No RKcarrier/LPDDR4X/wholeboardFDTD.",
+      "limitations": [
+        "Ideal reference planes approximate native coplanar/mixedreturn.",
+        "No crosstalk in this initial nominal/scenario run.",
+        "Generic via45ohm/6.96psmm/.3pF and source/package assumptions retained explicitly.",
+        "2D cache isolated to this actual stack; no RKcache reused.",
+        "HDMI-only XT approximation; nonHDMI/broadside/realreturn omitted.",
+        "Fixedcursor correction validated for these monotonic-main-crossing/default-tap cases, not arbitrary ringing/equalized channels.",
+        "mask_margin_mV combines width conversion .4/.7; not actualverticalheadroom/pointwise HDMI mask."
+      ]
+    },
+    {
+      "lane": "TX0",
+      "corner": "weak_heavy",
+      "nominalNative4f": true,
+      "metricsWithHdmiOnlyXT": {
+        "height_mV": 781.8277260513224,
+        "width_UI": 0.9977728285077951,
+        "height_margin_mV": 381.82772605132243,
+        "width_margin_UI": 0.1977728285077952,
+        "mask_margin_mV": 113.01304486159728,
+        "swing_mV": 796.1679978275527,
+        "overshoot_mV": 16.286692386243473,
+        "undershoot_mV": -16.304155879427462,
+        "xtalk_mV": 5.80741173653272,
+        "mask": "diamond",
+        "referenceScenarioComparisonNotCompliance": true
+      },
+      "rawResultSha256": "4a0e274fb1084b3c1bbbec6b8d12fa5230fd8cc4e3309ceecb7e1be344bbfd44",
+      "waveformSha256": "6fb5037b0702c7bdc339b3acee8926f92424304cb563be27b4a3acbb82c1eb12",
+      "scope": "Adapted reference RLGC/frequency-domain/PDA engineering scenario. Not MS7210 IBIS, fullnative returnpath, actual cable/receiver, pointwise HDMI mask or physical compliance. No RKcarrier/LPDDR4X/wholeboardFDTD.",
+      "limitations": [
+        "Ideal reference planes approximate native coplanar/mixedreturn.",
+        "No crosstalk in this initial nominal/scenario run.",
+        "Generic via45ohm/6.96psmm/.3pF and source/package assumptions retained explicitly.",
+        "2D cache isolated to this actual stack; no RKcache reused.",
+        "HDMI-only XT approximation; nonHDMI/broadside/realreturn omitted.",
+        "Fixedcursor correction validated for these monotonic-main-crossing/default-tap cases, not arbitrary ringing/equalized channels.",
+        "mask_margin_mV combines width conversion .4/.7; not actualverticalheadroom/pointwise HDMI mask."
+      ]
+    },
+    {
+      "lane": "TX1",
+      "corner": "strong_light",
+      "nominalNative4f": true,
+      "metricsWithHdmiOnlyXT": {
+        "height_mV": 1127.4564741272204,
+        "width_UI": 0.9948032665181886,
+        "height_margin_mV": 727.4564741272204,
+        "width_margin_UI": 0.1948032665181887,
+        "mask_margin_mV": 111.31615229610783,
+        "swing_mV": 1191.388261008019,
+        "overshoot_mV": 0.6505293793781508,
+        "undershoot_mV": -0.6773070018082361,
+        "xtalk_mV": 27.91383221455139,
+        "mask": "diamond",
+        "referenceScenarioComparisonNotCompliance": true
+      },
+      "rawResultSha256": "058969a04987640f8e861f37efbd1f0886f553e983738cd0f571edce19ac3466",
+      "waveformSha256": "7372854f651ee2028b39a1163218ce7b555890103e7c148990c0465dfa6ec231",
+      "scope": "Adapted reference RLGC/frequency-domain/PDA engineering scenario. Not MS7210 IBIS, fullnative returnpath, actual cable/receiver, pointwise HDMI mask or physical compliance. No RKcarrier/LPDDR4X/wholeboardFDTD.",
+      "limitations": [
+        "Ideal reference planes approximate native coplanar/mixedreturn.",
+        "No crosstalk in this initial nominal/scenario run.",
+        "Generic via45ohm/6.96psmm/.3pF and source/package assumptions retained explicitly.",
+        "2D cache isolated to this actual stack; no RKcache reused.",
+        "HDMI-only XT approximation; nonHDMI/broadside/realreturn omitted.",
+        "Fixedcursor correction validated for these monotonic-main-crossing/default-tap cases, not arbitrary ringing/equalized channels.",
+        "mask_margin_mV combines width conversion .4/.7; not actualverticalheadroom/pointwise HDMI mask."
+      ]
+    },
+    {
+      "lane": "TX1",
+      "corner": "typ",
+      "nominalNative4f": true,
+      "metricsWithHdmiOnlyXT": {
+        "height_mV": 940.0451488597763,
+        "width_UI": 0.9948032665181886,
+        "height_margin_mV": 540.0451488597763,
+        "width_margin_UI": 0.1948032665181887,
+        "mask_margin_mV": 111.31615229610783,
+        "swing_mV": 992.8760503203324,
+        "overshoot_mV": 0.22961465662296732,
+        "undershoot_mV": -0.25161305179977056,
+        "xtalk_mV": 23.261526845459493,
+        "mask": "diamond",
+        "referenceScenarioComparisonNotCompliance": true
+      },
+      "rawResultSha256": "5144fa08f95eb15ad2d6c248fc8249f31772b31c9ad9efc77fe16a507dbe65d1",
+      "waveformSha256": "54d865a8e97404585022e320ac04b7bc7db96e6ac98a1c2d1d97a71bbf30299e",
+      "scope": "Adapted reference RLGC/frequency-domain/PDA engineering scenario. Not MS7210 IBIS, fullnative returnpath, actual cable/receiver, pointwise HDMI mask or physical compliance. No RKcarrier/LPDDR4X/wholeboardFDTD.",
+      "limitations": [
+        "Ideal reference planes approximate native coplanar/mixedreturn.",
+        "No crosstalk in this initial nominal/scenario run.",
+        "Generic via45ohm/6.96psmm/.3pF and source/package assumptions retained explicitly.",
+        "2D cache isolated to this actual stack; no RKcache reused.",
+        "HDMI-only XT approximation; nonHDMI/broadside/realreturn omitted.",
+        "Fixedcursor correction validated for these monotonic-main-crossing/default-tap cases, not arbitrary ringing/equalized channels.",
+        "mask_margin_mV combines width conversion .4/.7; not actualverticalheadroom/pointwise HDMI mask."
+      ]
+    },
+    {
+      "lane": "TX1",
+      "corner": "weak_heavy",
+      "nominalNative4f": true,
+      "metricsWithHdmiOnlyXT": {
+        "height_mV": 766.2319052251496,
+        "width_UI": 0.9933184855233853,
+        "height_margin_mV": 366.2319052251496,
+        "width_margin_UI": 0.19331848552338537,
+        "mask_margin_mV": 110.46770601336308,
+        "swing_mV": 796.1107844501646,
+        "overshoot_mV": 1.6747129920323678,
+        "undershoot_mV": -1.6931118535069567,
+        "xtalk_mV": 13.956916107275696,
+        "mask": "diamond",
+        "referenceScenarioComparisonNotCompliance": true
+      },
+      "rawResultSha256": "53b9310ee1d1f9ddd0add63aff9eb001ff83df6c7d72cd144a2d2442c0736369",
+      "waveformSha256": "0f6c49e14fc013cbef927f868772a5b53a79b9250571481007e70721346193e4",
+      "scope": "Adapted reference RLGC/frequency-domain/PDA engineering scenario. Not MS7210 IBIS, fullnative returnpath, actual cable/receiver, pointwise HDMI mask or physical compliance. No RKcarrier/LPDDR4X/wholeboardFDTD.",
+      "limitations": [
+        "Ideal reference planes approximate native coplanar/mixedreturn.",
+        "No crosstalk in this initial nominal/scenario run.",
+        "Generic via45ohm/6.96psmm/.3pF and source/package assumptions retained explicitly.",
+        "2D cache isolated to this actual stack; no RKcache reused.",
+        "HDMI-only XT approximation; nonHDMI/broadside/realreturn omitted.",
+        "Fixedcursor correction validated for these monotonic-main-crossing/default-tap cases, not arbitrary ringing/equalized channels.",
+        "mask_margin_mV combines width conversion .4/.7; not actualverticalheadroom/pointwise HDMI mask."
+      ]
+    },
+    {
+      "lane": "TX2",
+      "corner": "strong_light",
+      "nominalNative4f": true,
+      "metricsWithHdmiOnlyXT": {
+        "height_mV": 1123.6309278325123,
+        "width_UI": 0.9948032665181886,
+        "height_margin_mV": 723.6309278325123,
+        "width_margin_UI": 0.1948032665181887,
+        "mask_margin_mV": 111.31615229610783,
+        "swing_mV": 1191.0403438489907,
+        "overshoot_mV": 0.24338639606424906,
+        "undershoot_mV": -0.28407241800954,
+        "xtalk_mV": 29.29216770459745,
+        "mask": "diamond",
+        "referenceScenarioComparisonNotCompliance": true
+      },
+      "rawResultSha256": "01fdaf3cfd066cbd377f7fa7ee9842d79a771ab73810d4feec0f984ee37799f2",
+      "waveformSha256": "77aec72b9b02e21c00cb01fcb28c42b9d450226ec71d7c6f581bfd6cde4d9460",
+      "scope": "Adapted reference RLGC/frequency-domain/PDA engineering scenario. Not MS7210 IBIS, fullnative returnpath, actual cable/receiver, pointwise HDMI mask or physical compliance. No RKcarrier/LPDDR4X/wholeboardFDTD.",
+      "limitations": [
+        "Ideal reference planes approximate native coplanar/mixedreturn.",
+        "No crosstalk in this initial nominal/scenario run.",
+        "Generic via45ohm/6.96psmm/.3pF and source/package assumptions retained explicitly.",
+        "2D cache isolated to this actual stack; no RKcache reused.",
+        "HDMI-only XT approximation; nonHDMI/broadside/realreturn omitted.",
+        "Fixedcursor correction validated for these monotonic-main-crossing/default-tap cases, not arbitrary ringing/equalized channels.",
+        "mask_margin_mV combines width conversion .4/.7; not actualverticalheadroom/pointwise HDMI mask."
+      ]
+    },
+    {
+      "lane": "TX2",
+      "corner": "typ",
+      "nominalNative4f": true,
+      "metricsWithHdmiOnlyXT": {
+        "height_mV": 936.6109408370901,
+        "width_UI": 0.9948032665181886,
+        "height_margin_mV": 536.6109408370901,
+        "width_margin_UI": 0.1948032665181887,
+        "mask_margin_mV": 111.31615229610783,
+        "swing_mV": 992.5893756694597,
+        "overshoot_mV": -0.026209774559804444,
+        "undershoot_mV": 0.0,
+        "xtalk_mV": 24.410139753831206,
+        "mask": "diamond",
+        "referenceScenarioComparisonNotCompliance": true
+      },
+      "rawResultSha256": "b4999c4c00e5b516757418c88bfed838e8d93d3cf5ce2de6cad00721916c7382",
+      "waveformSha256": "34ce02862626ba10f8f0a9e838038b4d3aff52d3d10330654b5449392787e04c",
+      "scope": "Adapted reference RLGC/frequency-domain/PDA engineering scenario. Not MS7210 IBIS, fullnative returnpath, actual cable/receiver, pointwise HDMI mask or physical compliance. No RKcarrier/LPDDR4X/wholeboardFDTD.",
+      "limitations": [
+        "Ideal reference planes approximate native coplanar/mixedreturn.",
+        "No crosstalk in this initial nominal/scenario run.",
+        "Generic via45ohm/6.96psmm/.3pF and source/package assumptions retained explicitly.",
+        "2D cache isolated to this actual stack; no RKcache reused.",
+        "HDMI-only XT approximation; nonHDMI/broadside/realreturn omitted.",
+        "Fixedcursor correction validated for these monotonic-main-crossing/default-tap cases, not arbitrary ringing/equalized channels.",
+        "mask_margin_mV combines width conversion .4/.7; not actualverticalheadroom/pointwise HDMI mask."
+      ]
+    },
+    {
+      "lane": "TX2",
+      "corner": "weak_heavy",
+      "nominalNative4f": true,
+      "metricsWithHdmiOnlyXT": {
+        "height_mV": 761.9351719669427,
+        "width_UI": 0.9933184855233853,
+        "height_margin_mV": 361.9351719669427,
+        "width_margin_UI": 0.19331848552338537,
+        "mask_margin_mV": 110.46770601336308,
+        "swing_mV": 795.8989691207192,
+        "overshoot_mV": 1.5419689939381032,
+        "undershoot_mV": -1.563536377668262,
+        "xtalk_mV": 14.646083852298727,
+        "mask": "diamond",
+        "referenceScenarioComparisonNotCompliance": true
+      },
+      "rawResultSha256": "4b05260cad3e2582a6e7f2e2557010e8a19e69d97b77548a6c891777b7fadc48",
+      "waveformSha256": "e549fedbb34dc54efeabdad9efdc44483e9ceefb5a7dd705e2617de72c90b8f4",
+      "scope": "Adapted reference RLGC/frequency-domain/PDA engineering scenario. Not MS7210 IBIS, fullnative returnpath, actual cable/receiver, pointwise HDMI mask or physical compliance. No RKcarrier/LPDDR4X/wholeboardFDTD.",
+      "limitations": [
+        "Ideal reference planes approximate native coplanar/mixedreturn.",
+        "No crosstalk in this initial nominal/scenario run.",
+        "Generic via45ohm/6.96psmm/.3pF and source/package assumptions retained explicitly.",
+        "2D cache isolated to this actual stack; no RKcache reused.",
+        "HDMI-only XT approximation; nonHDMI/broadside/realreturn omitted.",
+        "Fixedcursor correction validated for these monotonic-main-crossing/default-tap cases, not arbitrary ringing/equalized channels.",
+        "mask_margin_mV combines width conversion .4/.7; not actualverticalheadroom/pointwise HDMI mask."
+      ]
+    }
+  ],
+  "independentCrosscheck": {
+    "scope": "SamegeometryandIOscenario; independentcircuitengines, withfrequencydependentlines(FD) versus2psRLCconstantNyquistloss(SPICE). Notindependentphysicalreturn/package/eyecompliance.",
+    "rows": [
+      {
+        "lane": "TX0",
+        "sourceCorner": "weak_heavy",
+        "maximumAbsoluteStepDifference_mV": 6.7576417641739,
+        "rmsStepDifference_mV": 4.130662796223244,
+        "heightDifference_mV": -3.0008645243875662,
+        "FD_phaseCorrectedReferenceMetrics": {
+          "height_mV": 793.442549524388,
+          "width_UI": 1.0,
+          "height_margin_mV": 393.44254952438797,
+          "width_margin_UI": 0.20000000000000007,
+          "mask_margin_mV": 114.28571428571433,
+          "pass_": true,
+          "swing_mV": 796.1679978275527,
+          "overshoot_mV": 16.286692386243473,
+          "undershoot_mV": -16.304155879427462,
+          "xtalk_mV": 0.0,
+          "mask": "diamond"
+        },
+        "SPICE_phaseCorrectedReferenceMetrics": {
+          "height_mV": 790.4416850000005,
+          "width_UI": 1.0,
+          "height_margin_mV": 390.4416850000004,
+          "width_margin_UI": 0.20000000000000007,
+          "mask_margin_mV": 114.28571428571433,
+          "pass_": true,
+          "swing_mV": 791.9438269999999,
+          "overshoot_mV": 19.161649000000057,
+          "undershoot_mV": -19.16175099999995,
+          "xtalk_mV": 0.0,
+          "mask": "diamond"
+        }
+      },
+      {
+        "lane": "TX1",
+        "sourceCorner": "weak_heavy",
+        "maximumAbsoluteStepDifference_mV": 6.675012184009038,
+        "rmsStepDifference_mV": 4.661037914987259,
+        "heightDifference_mV": -3.524027439700376,
+        "FD_phaseCorrectedReferenceMetrics": {
+          "height_mV": 794.145737439701,
+          "width_UI": 0.9992576095025983,
+          "height_margin_mV": 394.14573743970095,
+          "width_margin_UI": 0.1992576095025984,
+          "mask_margin_mV": 113.86149114434198,
+          "pass_": true,
+          "swing_mV": 796.1107844501646,
+          "overshoot_mV": 1.6747129920323678,
+          "undershoot_mV": -1.6931118535069567,
+          "xtalk_mV": 0.0,
+          "mask": "diamond"
+        },
+        "SPICE_phaseCorrectedReferenceMetrics": {
+          "height_mV": 790.6217100000006,
+          "width_UI": 0.9992576095025983,
+          "height_margin_mV": 390.6217100000006,
+          "width_margin_UI": 0.1992576095025984,
+          "mask_margin_mV": 113.86149114434198,
+          "pass_": true,
+          "swing_mV": 791.330682,
+          "overshoot_mV": 4.2445180000001415,
+          "undershoot_mV": -4.244575000000084,
+          "xtalk_mV": 0.0,
+          "mask": "diamond"
+        }
+      },
+      {
+        "lane": "TX2",
+        "sourceCorner": "weak_heavy",
+        "maximumAbsoluteStepDifference_mV": 7.454146549400104,
+        "rmsStepDifference_mV": 5.349399344955062,
+        "heightDifference_mV": -1.1098886715401477,
+        "FD_phaseCorrectedReferenceMetrics": {
+          "height_mV": 791.2273396715401,
+          "width_UI": 0.9985152190051967,
+          "height_margin_mV": 391.2273396715401,
+          "width_margin_UI": 0.19851521900519675,
+          "mask_margin_mV": 113.43726800296959,
+          "pass_": true,
+          "swing_mV": 795.8989691207192,
+          "overshoot_mV": 1.5419689939381032,
+          "undershoot_mV": -1.563536377668262,
+          "xtalk_mV": 0.0,
+          "mask": "diamond"
+        },
+        "SPICE_phaseCorrectedReferenceMetrics": {
+          "height_mV": 790.117451,
+          "width_UI": 0.9985152190051967,
+          "height_margin_mV": 390.11745099999996,
+          "width_margin_UI": 0.19851521900519675,
+          "mask_margin_mV": 113.43726800296959,
+          "pass_": true,
+          "swing_mV": 790.406306,
+          "overshoot_mV": 4.268249000000002,
+          "undershoot_mV": -4.268241000000006,
+          "xtalk_mV": 0.0,
+          "mask": "diamond"
+        }
+      },
+      {
+        "lane": "CLK",
+        "sourceCorner": "weak_heavy",
+        "maximumAbsoluteStepDifference_mV": 5.999045853732316,
+        "rmsStepDifference_mV": 0.9508111045260089,
+        "heightDifference_mV": -0.8456116233003286,
+        "FD_phaseCorrectedReferenceMetrics": {
+          "height_mV": 796.0448976233006,
+          "width_UI": 1.0,
+          "height_margin_mV": 396.0448976233005,
+          "width_margin_UI": 0.20000000000000007,
+          "mask_margin_mV": 114.28571428571433,
+          "pass_": true,
+          "swing_mV": 796.219017222527,
+          "overshoot_mV": 13.065226407488195,
+          "undershoot_mV": -13.065573379849038,
+          "xtalk_mV": 0.0,
+          "mask": "diamond"
+        },
+        "SPICE_phaseCorrectedReferenceMetrics": {
+          "height_mV": 795.1992860000003,
+          "width_UI": 1.0,
+          "height_margin_mV": 395.1992860000002,
+          "width_margin_UI": 0.20000000000000007,
+          "mask_margin_mV": 114.28571428571433,
+          "pass_": true,
+          "swing_mV": 795.271163,
+          "overshoot_mV": 16.682150000000174,
+          "undershoot_mV": -16.68214800000023,
+          "xtalk_mV": 0.0,
+          "mask": "diamond"
+        }
+      }
+    ]
+  },
+  "controls": {
+    "standards": [
+      {
+        "Rohm": 25,
+        "expectedV": 0.025,
+        "lateErrorV": 1.6235351236321138e-07,
+        "pass": true
+      },
+      {
+        "Rohm": 100,
+        "expectedV": 0.1,
+        "lateErrorV": 6.494140494528455e-07,
+        "pass": true
+      },
+      {
+        "Rohm": 200,
+        "expectedV": 0.2,
+        "lateErrorV": 1.298828098905691e-06,
+        "pass": true
+      }
+    ],
+    "wallSeconds": 0.0014339899998958572,
+    "scope": "Analytical resistor and current-ramp normalization control only, not native-board or field-model calibration."
+  },
+  "physicalQualified": false
+}

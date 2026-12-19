@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10272b"><meta name="description" content="Revision-bound simulation evidence for the AM3354 DDR3L / MS7210 HDMI module.">
+  <title>MS7210 · Signal lab</title><link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to results</a>
+<aside class="rail">
+  <a class="brand" href="#overview" aria-label="Signal lab overview"><span class="brand-icon">∿</span><span>SIGNAL<span class="brand-sub">LAB / MS7210</span></span></a>
+  <div class="rail-label">ENGINEERING WORKSPACE</div>
+  <nav aria-label="Dashboard sections"><a class="nav-link selected" href="#overview"><span>◫</span> Overview</a><a class="nav-link" href="#fresh"><span><svg viewBox="0 0 20 20" width="19" height="19" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.1" fill="none"/></svg></span> New runs <i class="nav-dot"></i></a><a class="nav-link" href="#historical"><span>≋</span> Retained results</a><a class="nav-link" href="#evidence"><span>▤</span> Evidence & files</a></nav>
+  <div class="rail-board"><div class="board-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><div>55 × 40</div></div><p>AM3354 + DDR3L<br><strong>MS7210 HDMI module</strong></p><span class="tag outline">6 LAYERS · ENGINEERING</span></div>
+  <div class="rail-foot"><span class="status-dot"></span> Source-bound evidence<br><small>Simulation ≠ physical measurement</small></div>
+</aside>
+<div class="workspace">
+  <header class="topbar"><span>ABSE / HARDWARE / HDMI</span><div><span id="refresh-state" class="refresh-label">Loading evidence…</span><button id="refresh" class="icon-button" aria-label="Refresh result data">↻</button></div></header>
+  <main id="main">
+    <section id="overview" class="intro"><div><div class="eyebrow"><span class="status-dot"></span> SIMULATION EVIDENCE</div><h1>Every result.<br><em>Its limits included.</em></h1><p class="intro-copy">A revision-bound view of the 55 × 40 mm HDMI module.<br> Follow the numbers back to the model, run and receipt.</p></div><div class="revision-card"><span class="card-label">CURRENT BOARD</span><strong>MS7210 / AM3354</strong><div class="revision-line"><span>Native geometry</span><button id="copy-hash" title="Copy complete native SHA-256"><code id="native-short">—</code><span>⧉</span></button></div><div class="revision-line"><span>Board publication</span><span id="publication-label">Recorded separately</span></div><a id="board-link" class="text-link" hidden>Open board release</a></div></section>
+    <div id="data-error" class="notice error" hidden role="alert"></div>
+    <section class="summary-grid" id="summary" aria-label="Evidence summary"></section>
+    <section id="fresh" class="section"><div class="section-head"><div><div class="eyebrow muted">01 / NEW WORK</div><h2>Fresh simulation runs</h2></div><span class="tag neutral" id="fresh-count">Awaiting results</span></div><div id="fresh-runs"></div></section>
+    <section id="historical" class="section"><div class="section-head"><div><div class="eyebrow muted">02 / RETAINED EVIDENCE</div><h2>Four lanes. One exact geometry.</h2></div><span class="tag neutral">EARLIER CHECKPOINT</span></div><div class="section-description" id="historical-description"></div><div class="chart-card"><div class="chart-toolbar"><div><span class="card-label">REPRESENTATIVE 2D SLICES</span><h3 id="chart-title">Projected differential impedance</h3></div><div class="segmented" role="group" aria-label="Historical metric"><button class="active" data-metric="impedance" aria-pressed="true">Impedance</button><button data-metric="skew" aria-pressed="false">Trace skew</button></div></div><div id="historical-chart" class="chart" role="img" aria-label="Loading historical plot"></div><div class="chart-footer"><div id="chart-legend" class="legend"></div><p id="chart-note"></p></div></div><div id="lane-grid" class="lane-grid"></div><div id="historical-limits" class="limits-box"></div></section>
+    <section id="evidence" class="section"><div class="section-head"><div><div class="eyebrow muted">03 / REPRODUCIBILITY</div><h2>Nothing behind the chart.</h2></div><span class="tag neutral">RECEIPTS & PROVENANCE</span></div><div class="evidence-grid"><div class="panel"><div class="panel-title"><span class="small-icon">▤</span><h3>Download the evidence</h3></div><p class="small-copy">Small, original receipts. Checksums identify the exact bytes; they do not certify the model.</p><div id="downloads" class="downloads"></div></div><div class="panel"><div class="panel-title"><span class="small-icon">⌘</span><h3>Revision & scope</h3></div><dl id="provenance" class="provenance"></dl><div class="scope-note">DDR, power and eye plots appear only when actual supported results are supplied. Empty runs contribute no numerical metrics or pass claims.</div></div></div></section>
+    <footer><span>SIGNAL LAB <b>·</b> MS7210 55 × 40</span><p>Engineering simulations, with assumptions visible.<br>No bench, HDMI compliance, boot or thermal pass is implied.</p><a href="#overview">Back to top ↑</a></footer>
+  </main>
+</div>
+<script src="app.js" defer></script>
+</body></html>

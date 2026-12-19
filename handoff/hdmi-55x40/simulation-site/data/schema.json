@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MS7210 simulation dashboard data v1",
+  "type": "object",
+  "required": ["schemaVersion", "board", "runs", "downloads"],
+  "properties": {
+    "schemaVersion": {"const": 1},
+    "updatedAt": {"type": "string"},
+    "board": {"type": "object", "required": ["architecture", "nativeSha256"], "properties": {"architecture": {"type": "string"}, "nativeSha256": {"const": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6"}, "sourceRevision": {"type": "string"}, "publication": {"type": ["object", "null"], "properties": {"label": {"type": "string"}, "url": {"type": "string"}}}}},
+    "runs": {"type": "array", "items": {"$ref": "#/$defs/run"}},
+    "downloads": {"type": "array", "items": {"type": "object", "required": ["label", "url", "sha256"], "properties": {"label": {"type": "string"}, "url": {"type": "string"}, "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}, "bytes": {"type": "integer", "minimum": 0}}}}
+  },
+  "$defs": {
+    "run": {
+      "type": "object", "required": ["id", "title", "evidenceClass", "status", "scope"],
+      "properties": {
+        "id": {"type": "string"}, "title": {"type": "string"},
+        "evidenceClass": {"enum": ["fresh", "historical"]},
+        "status": {"enum": ["pending", "running", "complete", "stopped", "failed"]},
+        "nativeSha256": {"const": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6"},
+        "revision": {"type": "string"}, "source": {"type": "string"}, "scope": {"type": "string"},
+        "limits": {"type": "array", "items": {"type": "string"}},
+        "metrics": {"type": "array", "items": {"type": "object", "required": ["label", "value"], "properties": {"label": {"type": "string"}, "value": {"type": ["number", "string"]}, "unit": {"type": "string"}, "digits": {"type": "integer", "minimum": 0, "maximum": 8}}}},
+        "plots": {"type": "array", "items": {"type": "object", "required": ["title", "xLabel", "yLabel", "series"], "properties": {"title": {"type": "string"}, "xLabel": {"type": "string"}, "yLabel": {"type": "string"}, "series": {"type": "array", "items": {"type": "object", "required": ["name", "points"], "properties": {"name": {"type": "string"}, "points": {"type": "array", "items": {"type": "array", "prefixItems": [{"type": "number"}, {"type": "number"}], "minItems": 2, "maxItems": 2}}}}}}}}
+      },
+      "allOf": [
+        {"if": {"properties": {"status": {"const": "complete"}}}, "then": {"required": ["nativeSha256", "source", "revision"]}},
+        {"if": {"properties": {"status": {"const": "pending"}}}, "then": {"properties": {"metrics": {"maxItems": 0}, "plots": {"maxItems": 0}}}}
+      ]
+    }
+  }
+}

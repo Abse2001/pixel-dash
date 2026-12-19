@@ -1,0 +1,7 @@
+import importlib.util,json,numpy as np
+from configure import *
+spec=importlib.util.spec_from_file_location('pda_corrected',BASE/'pda-phase-corrected.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);rows=[]
+for lane in ['TX0','TX1','TX2','CLK']:
+ fd=np.load(BASE/'results'/(lane+'-weak_heavy')/'waveforms.npz');sp=np.load(BASE/'spice-results'/lane/'waveforms.npz');rate=148.5 if lane=='CLK' else 742.5
+ sf=fd['leg_V'][:,0]-fd['leg_V'][:,1];ss=sp['leg_V'][:,0]-sp['leg_V'][:,1];n=min(len(sf),len(ss));assert np.array_equal(fd['t_ps'][:n],sp['t_ps'][:n]);sf=sf[:n];ss=ss[:n];a=m.pda(fd['t_ps'][:n],sf,1e6/rate,mask_h=.4,mask_w_ui=.7,jitter_ui=.1,shape='diamond');b=m.pda(sp['t_ps'][:n],ss,1e6/rate,mask_h=.4,mask_w_ui=.7,jitter_ui=.1,shape='diamond');rows.append({'lane':lane,'sourceCorner':'weak_heavy','maximumAbsoluteStepDifference_mV':float(np.max(abs(sf-ss))*1e3),'rmsStepDifference_mV':float(np.sqrt(np.mean((sf-ss)**2))*1e3),'heightDifference_mV':b['height_mV']-a['height_mV'],'FD_phaseCorrectedReferenceMetrics':a,'SPICE_phaseCorrectedReferenceMetrics':b})
+(BASE/'independent-crosscheck.json').write_text(json.dumps({'scope':'SamegeometryandIOscenario; independentcircuitengines, withfrequencydependentlines(FD) versus2psRLCconstantNyquistloss(SPICE). Notindependentphysicalreturn/package/eyecompliance.','rows':rows},indent=2)+'\n');print([(r['lane'],r['maximumAbsoluteStepDifference_mV'],r['heightDifference_mV']) for r in rows])

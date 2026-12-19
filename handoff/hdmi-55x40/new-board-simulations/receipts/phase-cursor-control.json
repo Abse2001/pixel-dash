@@ -1,0 +1,67 @@
+{
+  "oldCursor": "k0 = int(np.argmax(np.abs(p)))",
+  "correctedCursor": "k0 = int(np.flatnonzero(s >= 0.5*s[-1])[0]) + n//2",
+  "reason": "argmax of a flat-topped one-UI pulse is not its bit center. Preserve original reference outputs; this independent analytic counterexample does not alter physical thresholds.",
+  "tests": [
+    {
+      "UIps": 1346.8013468013469,
+      "source": "Exactlyknown ideal1V step with100ps fullrise,150psdelay, noISI/crosstalk",
+      "stock": {
+        "height_mV": 1000.0,
+        "width_UI": 0.5367483296213809,
+        "height_margin_mV": 600.0,
+        "width_margin_UI": -0.2632516703786191,
+        "mask_margin_mV": -150.4295259306395,
+        "pass_": false,
+        "swing_mV": 1000.0,
+        "overshoot_mV": 0.0,
+        "undershoot_mV": 0.0,
+        "xtalk_mV": 0.0,
+        "mask": "diamond"
+      },
+      "corrected": {
+        "height_mV": 1000.0,
+        "width_UI": 0.9992576095025983,
+        "height_margin_mV": 600.0,
+        "width_margin_UI": 0.1992576095025984,
+        "mask_margin_mV": 113.86149114434198,
+        "pass_": true,
+        "swing_mV": 1000.0,
+        "overshoot_mV": 0.0,
+        "undershoot_mV": 0.0,
+        "xtalk_mV": 0.0,
+        "mask": "diamond"
+      }
+    },
+    {
+      "UIps": 6734.006734006734,
+      "source": "Exactlyknown ideal1V step with100ps fullrise,150psdelay, noISI/crosstalk",
+      "stock": {
+        "height_mV": 1000.0,
+        "width_UI": 0.5072765072765073,
+        "height_margin_mV": 600.0,
+        "width_margin_UI": -0.29272349272349263,
+        "mask_margin_mV": -167.27056727056726,
+        "pass_": false,
+        "swing_mV": 1000.0,
+        "overshoot_mV": 0.0,
+        "undershoot_mV": 0.0,
+        "xtalk_mV": 0.0,
+        "mask": "diamond"
+      },
+      "corrected": {
+        "height_mV": 1000.0,
+        "width_UI": 0.9998514998514999,
+        "height_margin_mV": 600.0,
+        "width_margin_UI": 0.19985149985149997,
+        "mask_margin_mV": 114.200857058,
+        "pass_": true,
+        "swing_mV": 1000.0,
+        "overshoot_mV": 0.0,
+        "undershoot_mV": 0.0,
+        "xtalk_mV": 0.0,
+        "mask": "diamond"
+      }
+    }
+  ]
+}

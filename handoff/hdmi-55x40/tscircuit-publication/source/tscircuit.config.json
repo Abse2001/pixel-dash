@@ -1,0 +1,10 @@
+{
+  "mainEntrypoint": "index.circuit.json",
+  "alwaysUseLatestTscircuitOnCloud": false,
+  "buildCommand": "bun restore-full.ts && bun make-static.ts",
+  "ignoredFiles": [
+    "index.circuit.json",
+    "node_modules/**",
+    "checked-output/**"
+  ]
+}

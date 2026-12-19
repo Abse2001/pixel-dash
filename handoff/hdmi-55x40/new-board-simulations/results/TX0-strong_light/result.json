@@ -1,0 +1,37 @@
+{
+  "status": "complete",
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "lane": "TX0",
+  "corner": "strong_light",
+  "wallSeconds": 0.8614775149999332,
+  "metrics": {
+    "height_mV": 1190.8582903612305,
+    "width_UI": 0.9524870081662955,
+    "height_margin_mV": 790.8582903612306,
+    "width_margin_UI": 0.15248700816629557,
+    "mask_margin_mV": 87.13543323788319,
+    "swing_mV": 1191.480004841519,
+    "overshoot_mV": 26.493333060333413,
+    "undershoot_mV": -26.520514620816726,
+    "xtalk_mV": 0.0,
+    "mask": "diamond",
+    "delay_ps": [
+      119.2,
+      119.8
+    ],
+    "top_aggressors": [],
+    "referenceMaskScreenPassNotCompliance": true
+  },
+  "scope": "Adapted reference RLGC/frequency-domain/PDA engineering scenario. Not MS7210 IBIS, fullnative returnpath, actual cable/receiver, pointwise HDMI mask or physical compliance. No RKcarrier/LPDDR4X/wholeboardFDTD.",
+  "limits": [
+    "Ideal reference planes approximate native coplanar/mixedreturn.",
+    "No crosstalk in this initial nominal/scenario run.",
+    "Generic via45ohm/6.96psmm/.3pF and source/package assumptions retained explicitly.",
+    "2D cache isolated to this actual stack; no RKcache reused."
+  ],
+  "filesSha256": {
+    "waveforms.npz": "60417709c2016ce3289a821552007ea11daf8b3101b618df43bd93bc07d724e9",
+    "input.json": "938a6685de86ab324b6a2f09d6ca8d9c3a9db9c70742a392bfa3b73496195df8",
+    "netlist.txt": "d64b1971840c7f36c1a660d0c9dd85ee121cbfaee69e5533d2e848b515dfe38d"
+  }
+}

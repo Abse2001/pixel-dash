@@ -1,0 +1,6 @@
+import importlib.util,json,numpy as np,hashlib
+from configure import *
+f=BASE/'pda-phase-corrected.py';spec=importlib.util.spec_from_file_location('corrected',f);m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);rows=[]
+for folder in sorted((BASE/'results').iterdir()):
+ r=json.loads((folder/'result.json').read_text());i=json.loads((folder/'input.json').read_text());v=np.load(folder/'waveforms.npz');q=m.pda(v['t_ps'],v['leg_V'][:,0]-v['leg_V'][:,1],1e6/i['rateMbps'],mask_h=.4,mask_w_ui=.7,jitter_ui=.1,shape='diamond');q['referenceMaskScreenPassNotCompliance']=q.pop('pass_');rows.append({'lane':r['lane'],'corner':r['corner'],'stockReferenceMetricsPreserved':r['metrics'],'phaseCorrectedMetrics':q,'waveformSha256':hashlib.sha256((folder/'waveforms.npz').read_bytes()).hexdigest()})
+out={'scope':'Re-reduction of same12computedwaveforms with analytical-control-supported cursor repair; unchangedphysicalmodel/400mV-.70UI-.10jitter reference comparisons. Not pointwise HDMIcompliance/MSguarantees. No new solve.','correctedReducerSha256':hashlib.sha256(f.read_bytes()).hexdigest(),'rows':rows};(BASE/'phase-corrected-results.json').write_text(json.dumps(out,indent=2)+'\n');print([(r['lane'],r['corner'],round(r['phaseCorrectedMetrics']['mask_margin_mV'],1)) for r in rows])

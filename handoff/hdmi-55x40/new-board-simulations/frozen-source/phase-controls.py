@@ -1,0 +1,6 @@
+import inspect,json,pathlib,numpy as np,math
+from configure import *
+s=inspect.getsource(engine.pda);old='k0 = int(np.argmax(np.abs(p)))';new='k0 = int(np.flatnonzero(s >= 0.5*s[-1])[0]) + n//2';assert s.count(old)==1;corrected=s.replace(old,new);scope={'np':np,'math':math};exec(corrected,scope);pda_corrected=scope['pda'];rows=[]
+for UI in [1e6/742.5,1e6/148.5]:
+ t=np.arange(0,UI*42+2000,1.);v=np.clip((t-150)/100,0,1);a=engine.pda(t,v,UI,mask_h=.4,mask_w_ui=.7,jitter_ui=.1,shape='diamond');b=pda_corrected(t,v,UI,mask_h=.4,mask_w_ui=.7,jitter_ui=.1,shape='diamond');assert a['width_UI']<.8 and b['width_UI']>.9;rows.append({'UIps':UI,'source':'Exactlyknown ideal1V step with100ps fullrise,150psdelay, noISI/crosstalk','stock':a,'corrected':b})
+(BASE/'phase-cursor-control.json').write_text(json.dumps({'oldCursor':old,'correctedCursor':new,'reason':'argmax of a flat-topped one-UI pulse is not its bit center. Preserve original reference outputs; this independent analytic counterexample does not alter physical thresholds.','tests':rows},indent=2)+'\n');(BASE/'pda-phase-corrected.py').write_text('import numpy as np,math\n'+corrected);print([(r['stock']['width_UI'],r['corrected']['width_UI']) for r in rows])

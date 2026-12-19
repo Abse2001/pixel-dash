@@ -1,0 +1,116 @@
+{
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "lane": "TX1",
+  "corner": "strong_light",
+  "IO_SCENARIO_NOT_MS7210_GUARANTEE": {
+    "current_mode": true,
+    "iamp": 0.012,
+    "rsrc": 10000,
+    "tr": 75,
+    "cpad_tx": 0.6,
+    "lpkg": 1.0,
+    "lpkg_rx": 0.2,
+    "cin": 0.5,
+    "rterm": 50
+  },
+  "rateMbps": 742.5,
+  "clockToggleRateIsTwice74p25MHz": false,
+  "sourceReferenceCommit": "9e5dd2c9f69adb79cf3d21e952516d3d6913d50c",
+  "stack": {
+    "top": {
+      "t": 0.035,
+      "below": [
+        [
+          0.0994,
+          4.1
+        ]
+      ],
+      "above": null
+    },
+    "bottom": {
+      "t": 0.035,
+      "below": [
+        [
+          0.0994,
+          4.1
+        ]
+      ],
+      "above": null
+    },
+    "inner1": {
+      "t": 0.0152,
+      "below": [
+        [
+          0.25,
+          4.23
+        ]
+      ],
+      "above": [
+        [
+          0.0994,
+          4.1
+        ]
+      ]
+    },
+    "inner2": {
+      "t": 0.0152,
+      "below": [
+        [
+          0.2028,
+          4.4
+        ]
+      ],
+      "above": [
+        [
+          0.25,
+          4.23
+        ]
+      ]
+    },
+    "inner3": {
+      "t": 0.0152,
+      "below": [
+        [
+          0.25,
+          4.23
+        ]
+      ],
+      "above": [
+        [
+          0.2028,
+          4.4
+        ]
+      ]
+    },
+    "inner4": {
+      "t": 0.0152,
+      "below": [
+        [
+          0.0994,
+          4.1
+        ]
+      ],
+      "above": [
+        [
+          0.25,
+          4.23
+        ]
+      ]
+    }
+  },
+  "lossScenario": {
+    "tanDelta": 0.02,
+    "roughnessM": 1e-06
+  },
+  "actualNativePolygonAdapter": true,
+  "carrier": null,
+  "crosstalkIncluded": false,
+  "sourceFilesSha256": {
+    "adapted/channel.py": "97bc2f47b547b16f3af183f3b90edcc5eac555882eb9977efc2dc6ff5a1f1da2",
+    "adapted/field2d.py": "852606808ae730dd8e3c109ead7cce8b72c5b91fd5e434bf321a87cadb055527",
+    "adapted/fdsolve.py": "3fcb9bf667e1fc48332960cbc25e0db3fadabe16223db7c45705718fb000df7f",
+    "adapted/engine.py": "f393b7839b1f1d0a1e0ed61ec9e4ba67c1414fe9385fba257c515ac849b8a790",
+    "configure.py": "94125fe95ed6b9db33bdb7364208a0d385498bf6817aed59bd94b21145d00af5",
+    "run-hdmi.py": "0ee11c9dbcffcda7be5df8df27264725fd349b89148277304a628ecf5adc0c29"
+  }
+}

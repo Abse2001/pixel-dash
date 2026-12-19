@@ -1,0 +1,17 @@
+# Independent bounded PDA cursor method peer
+
+**PASS for the stated counterexample and separately named correction.** The stock cursor is not reliable for a flat-topped one-UI pulse. The correction is reasonable for the present causal single-transition step responses; it is not a universal channel algorithm or HDMI qualification.
+
+The independently constructed ideal matched line has exactly1V final swing,100ps full linear rise and150ps delay. Its NRZ pulse is p(t)=S(t)−S(t−nΔt). With no ISI and partition of unity, worst-case eye opening is2p(t)−1. Evaluating that independent piecewise expression over the natural crossing-to-crossing symbol interval gives.9992576095UI at742.5Mb/s and.9998514999UI at148.5Mtoggles/s, one phase bin short of unity. The corrected reducer matches those values exactly; stock yields.5367483296/.5072765073UI and falsely fails the unchanged width screen. Argmax of the pulse plateau picks the beginning rather than bit center, wasting approximately half of its one-UI phase window.
+
+Source comparison proves the entire actual pda function is unchanged except one assignment: pulseargmax→firstpositive50%-of-final-step crossing+n//2. No mask height/width/jitter, drive, gain, crosstalk term, tail sum, waveform or threshold is changed by this correction. The cursor is fixed from the step response, not searched to maximize margin. Timegrid/UI roundoff is retained. No gain fitting occurs.
+
+All12actual saved waveform hashes are checked. Original result.json metrics equal the preserved stock metrics in the corrected-result file. Replaying correctedpda on the same differential leg waveforms exactly reproduces all12saved corrected metrics. Each actual response has one positive50% crossing; last2UI step peak-to-peak is≤27.44µV in these files, supporting use of a stable finalstep as this model's normalization. These observations do not establish unseen physical tails or stability beyond this model.
+
+Important reporting limits:
+- The reported~113–114mV `mask_margin_mV` in these positive cases is limited by the WIDTHterm converted to volts through mask_h/mask_w_ui. It is not a measured113mV vertical headroom. Report height_margin_mV and width_margin_UI separately.
+- Existing diamond code sums positive-opening phase samples and finds a short favorableheight window separately. It is a reference comparison, not a pointwise full HDMI eye-mask containment proof or guaranteed common samplingphase. The cursor fix does not repair or disguise these pre-existing scope limits.
+- First50% crossing is appropriate to a positive causal dominant maintransition with default taps here. A precursor, multiple ringing crossings, delayed dominant echo, unsettled finalstep, inversion, baseline offset or equalizer-tap shift needs explicit cursor treatment; this formula must not be promoted unconditionally to those cases.
+- Generic linear Norton/receiver/termination/reference masks and modeled material/launch assumptions are not guaranteed MS7210 chip/cable/sink behavior. This peer does not convert their favorable outcomes into hardware compliance.
+
+`review.py` uses no solver: it extracts stock/corrected functions, proves the one-line difference, independently evaluates the analytical ideal fixture, and re-reduces the existing12NPZ files. It writes only this peer folder. Original12outputs and all waveforms remain unchanged. `peer.json` binds reducer/raw/result hashes and numerical observations. No fieldsolve, SPICE, Cu/native/firmware edit or canonical Git write occurred.
