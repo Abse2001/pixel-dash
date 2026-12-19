@@ -3,7 +3,7 @@
 The production Gerber geometry is byte-identical to the reviewed real export.
 Only two optional drawing files are left out and G90 is moved into drill headers.
 """
-import argparse,collections,csv,hashlib,io,json,lzma,zipfile
+import argparse,collections,csv,hashlib,io,json,lzma,zipfile,subprocess,tempfile,os
 from pathlib import Path
 HERE=Path(__file__).resolve().parent;HAND=HERE.parent;H=lambda b:hashlib.sha256(b).hexdigest()
 NATIVE='4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6'
@@ -46,7 +46,19 @@ br=[]
 for (mpn,code),refs in sorted(groups.items()):
     package='VQFN-48-EP(6x6)' if mpn=='TPS65217DRSLT' else next(q['value'] for q in json.loads((HAND/'ms-populated-supplier-identity'/f'{code}-product.json').read_bytes())['additionalProperty'] if q['name']=='Package')
     br.append({'Comment':mpn,'Designator':','.join(sorted(refs)),'Footprint':package,'LCSC Part #':code})
-cr=[{'Designator':r['Designator'],'Mid X':f"{float(r['Mid X']):.8f}",'Mid Y':f"{float(r['Mid Y']):.8f}",'Layer':r['Layer'].title(),'Rotation':r['Rotation']} for r in cpl]
+# Final assembly CPL must run the pinned upstream supplier-rotation implementation.
+qualified_dir=HERE/'evidence/rotation-fix'
+producer=HAND.parents[1]/'source/pipeline/module/placement/export-supplier-placement.mjs'
+with tempfile.TemporaryDirectory(prefix='hdmi-qualified-placement-') as td:
+    run=subprocess.run([os.environ.get('PCB_NODE','node'),str(producer),str(qualified_dir/'qualified-input.json'),str(qualified_dir/'placement-contract.json'),td],check=True,capture_output=True,text=True)
+    qualified_cpl=(Path(td)/'CPL.csv').read_bytes()
+    strict_receipt=json.loads((Path(td)/'strict-export-receipt.json').read_bytes())
+assert strict_receipt['passed'] and strict_receipt['requireSupplierRotation'] and strict_receipt['strictSupplierPlacements']==264 and strict_receipt['explicitManufacturerNonpolarExceptions']==1 and strict_receipt['warnings']==0
+assert strict_receipt['nativeSha256']==NATIVE and strict_receipt['outputCplSha256']==H(qualified_cpl)
+cr=list(csv.DictReader(io.StringIO(qualified_cpl.decode())))
+assert len(cr)==265
+qualified_angles={r['Designator']:float(r['Rotation']) for r in cr}
+
 def csv_bytes(rows,fields):
     s=io.StringIO();w=csv.DictWriter(s,fieldnames=fields,lineterminator='\n');w.writeheader();w.writerows(rows);return s.getvalue().encode()
 payloads={'BOM.csv':csv_bytes(br,['Comment','Designator','Footprint','LCSC Part #']),'CPL.csv':csv_bytes(cr,['Designator','Mid X','Mid Y','Layer','Rotation'])}
@@ -68,13 +80,13 @@ assert max(len(r['Designator'].split(',')) for r in rb)<=200
 old={r['Designator']:r for r in cpl}
 for r in rc:
     s=old[r['Designator']];assert abs(float(r['Mid X'])-float(s['Mid X']))<1e-8 and abs(float(r['Mid Y'])-float(s['Mid Y']))<1e-8
-    assert r['Layer'].lower()==s['Layer'] and float(r['Rotation'])==float(s['Rotation'])
+    assert r['Layer'].lower()==s['Layer'] and float(r['Rotation'])==qualified_angles[r['Designator']]
 # Exact supplier import audit is a separate assembly-release gate, never inferred from raw native angles.
 import_dir=HERE/'evidence/import-audit'
 import_audit=json.loads((import_dir/'result.json').read_bytes())
 import_rotation=json.loads((import_dir/'rotation/summary.json').read_bytes())
 assert import_audit['offlineImportAuditCompleted'] and import_audit['nativeSha256']==NATIVE
-assert import_rotation['bomSha256']==H((out/'BOM.csv').read_bytes()) and import_rotation['cplSha256']==H((out/'CPL.csv').read_bytes())
+assert import_rotation['bomSha256']==H((out/'BOM.csv').read_bytes()) and import_rotation['cplSha256']==H((import_dir/'reference-native-input/CPL.csv').read_bytes())
 assert import_rotation['candidateCplSha256']==H((import_dir/'rotation/supplier-reference-CPL.csv').read_bytes())
 assert import_audit['headerLogicalContactAdaptersVerified']==200 and import_audit['criticalPrimaryLandArbitrationPassed']
 fab=json.loads((HAND/'ms-connector-paste/actual-export-4f2e/native-fabrication-check.json').read_bytes());assert fab['nativeSha256']==NATIVE and fab['fabricationArtworkChecksPassed'] and len(fab['checks'])==19 and all(r['passed'] for r in fab['checks'])
@@ -85,5 +97,21 @@ image=HAND/'ms108-wire-order'/im['imageFile'];assert H(image.read_bytes())==im['
 with lzma.open(image,'rb') as f:
     while b:=f.read(1048576):h.update(b);count+=len(b)
 assert h.hexdigest()==im['decompressedSha256'] and count==im['decompressedBytes']
-result=dict(engineeringPrototypeOrderFilesReady=False,fabricationPacketChecksPassed=True,assemblyOrderReleasePassed=False,offlineSupplierImportAuditCompleted=True,supplierReferenceAngleChangesPrepared=7,supplierReferenceCplSha256=import_rotation['candidateCplSha256'],supplierImportAuditSha256=H((import_dir/'result.json').read_bytes()),rawNativeCplIsNotFactoryOrientationApproval=True,primaryDeliverable='Normal55x40CM4-size SINGLEBOARD; no custom panel',nativeSha256=NATIVE,boardMm=[55,40],boardsInGerbers=1,placements=265,selectedMpnPairs=53,sourceExportChecksPassed=19,all13GerberGeometryFilesByteEqualReviewedOriginal=True,allDrillToolAndCoordinateCommandsEqualOriginal=True,drillReadback=drill_receipts,all15ActualProductionZipMembersReadBackEqual=True,allBomCplReferencesMatch=True,allCplCoordinatesSidesAnglesMatchNative=True,pmicSameDeviceCarrierOnlyOverlay='TPS65217DRSLT/C544571',freshFourLaneQuickSimulationCompleted=True,originalSoftwareBuildChecksPassed=110,actualWireTransactionsCompared=50,firmwareCompressedSha256=im['compressedSha256'],firmwareRawSha256=h.hexdigest(),optionalPanelization='JLC normal panel tool/rails as needed for Standard service; routed/tab mode, no V-score through existing close-edge copper',customPanelRequired=False,physicalQualificationPassed=False,full600mAEachGuaranteeEstablished=False,normalPlacementPreviewApproved=False,stockReserved=False,builderContactUploadPaymentPerformed=False,files={p.name:dict(bytes=p.stat().st_size,sha256=H(p.read_bytes())) for p in sorted(out.iterdir()) if p.name in ('MS7210-CM4-55x40-gerbers.zip','BOM.csv','CPL.csv')},builderSha256=H(Path(__file__).read_bytes()))
-(out/'readback.json').write_text(json.dumps(result,indent=2)+'\n');(HERE/'order-readiness.json').write_text(json.dumps(result,indent=2)+'\n');print(json.dumps(result,indent=2))
+# One reproducible download containing the exact three supplier-upload files.
+bundle_name='MS7210-CM4-55x40-prototype-order.zip'
+bundle_files={n:(out/n).read_bytes() for n in ['MS7210-CM4-55x40-gerbers.zip','BOM.csv','CPL.csv']}
+bundle_manifest=dict(nativeSha256=NATIVE,engineeringPrototypeFilesChecked=True,factoryPlacementPreviewObserved=False,physicalQualificationPassed=False,files={n:dict(bytes=len(b),sha256=H(b)) for n,b in bundle_files.items()})
+bundle_files['ORDER-FILES-SHA256.json']=(json.dumps(bundle_manifest,indent=2)+'\n').encode()
+bundle_files['README.txt']=b'Original routed MS7210 CM4-size55x40mm engineering prototype.\nUse the included Gerber ZIP, BOM.csv and corrected CPL.csv together.\nSix layers,1.0mm,ENIG,JLC06101H-3313,all0.15mm vias epoxy-filled/copper-capped.\nPublished80um stencil prototype process; preserve55x40unit and use supported routed/tab handling,not V-score through close-edge copper.\nThe supplier rotation fix has executed with264 strict placements and1 explicit manufacturer/nonpolar resistor exception; all265placements checked.\nConfirm normal exact-part quantities/attrition and actual placement/handling preview before accepting manufacture. No order or payment is performed by this package.\nProtected first hardware still needs power/thermal,HDMI/PCLK,DDR and boot tests; no physical performance guarantee is claimed.\n'
+buf=io.BytesIO()
+with zipfile.ZipFile(buf,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=9) as z:
+    for n,b in sorted(bundle_files.items()):
+        zi=zipfile.ZipInfo(n,date_time=(2026,12,19,0,0,0));zi.compress_type=zipfile.ZIP_DEFLATED;z.writestr(zi,b,compresslevel=9)
+bundle_bytes=buf.getvalue();bundle_path=out/bundle_name
+if not a.verify_only:bundle_path.write_bytes(bundle_bytes)
+assert bundle_path.read_bytes()==bundle_bytes
+with zipfile.ZipFile(bundle_path) as z:
+    assert z.testzip() is None and set(z.namelist())==set(bundle_files)
+    assert all(z.read(n)==b for n,b in bundle_files.items())
+result=dict(prototypeDownloadFile=bundle_name,prototypeDownloadSha256=H(bundle_bytes),prototypeDownloadBytes=len(bundle_bytes),engineeringPrototypeOrderFilesReady=True,supplierPlacementExportQualified=True,fabricationPacketChecksPassed=True,assemblyOrderReleasePassed=False,offlineSupplierImportAuditCompleted=True,supplierReferenceAngleChangesApplied=7,historicalSupplierReferenceCandidateSha256=import_rotation['candidateCplSha256'],supplierImportAuditSha256=H((import_dir/'result.json').read_bytes()),rawNativeCplIsNotFactoryOrientationApproval=True,primaryDeliverable='Normal55x40CM4-size SINGLEBOARD; no custom panel',nativeSha256=NATIVE,boardMm=[55,40],boardsInGerbers=1,placements=265,selectedMpnPairs=53,sourceExportChecksPassed=19,all13GerberGeometryFilesByteEqualReviewedOriginal=True,allDrillToolAndCoordinateCommandsEqualOriginal=True,drillReadback=drill_receipts,all15ActualProductionZipMembersReadBackEqual=True,allBomCplReferencesMatch=True,allCplCoordinatesSidesAnglesMatchNative=False,allCplCoordinatesSidesMatchNative=True,allCplAnglesMatchQualifiedSupplierExport=True,strictSupplierPlacements=264,manufacturerNonpolarExceptions=1,pnpExporterVersion='0.0.23',requireSupplierRotation=True,qualifiedCplSha256=H(qualified_cpl),pmicSameDeviceCarrierOnlyOverlay='TPS65217DRSLT/C544571',freshFourLaneQuickSimulationCompleted=True,originalSoftwareBuildChecksPassed=110,actualWireTransactionsCompared=50,firmwareCompressedSha256=im['compressedSha256'],firmwareRawSha256=h.hexdigest(),optionalPanelization='JLC normal panel tool/rails as needed for Standard service; routed/tab mode, no V-score through existing close-edge copper',customPanelRequired=False,physicalQualificationPassed=False,full600mAEachGuaranteeEstablished=False,normalPlacementPreviewApproved=False,stockReserved=False,builderContactUploadPaymentPerformed=False,files={p.name:dict(bytes=p.stat().st_size,sha256=H(p.read_bytes())) for p in sorted(out.iterdir()) if p.name in ('MS7210-CM4-55x40-gerbers.zip','BOM.csv','CPL.csv')},builderSha256=H(Path(__file__).read_bytes()))
+(qualified_dir/'strict-export-receipt.json').write_text(json.dumps(strict_receipt,indent=2)+'\n');(out/'readback.json').write_text(json.dumps(result,indent=2)+'\n');(HERE/'order-readiness.json').write_text(json.dumps(result,indent=2)+'\n');print(json.dumps(result,indent=2))

@@ -1,0 +1,150 @@
+{
+  "sourceWorkerRecordSha256": "63b01a68d3245e34b39779839cb7fdb16c0d941509675f4c9c7b50295b2be2f6",
+  "scope": "Relevant commit identities and changed-file names; omit bulky patches and unrelated author metadata",
+  "commits": [
+    {
+      "sha": "60b5ca5f5ec175693b96cd1522a21bf53f17a5d9",
+      "url": "https://github.com/tscircuit/circuit-json-to-pnp-csv/commit/60b5ca5f5ec175693b96cd1522a21bf53f17a5d9",
+      "apiURL": "https://api.github.com/repos/tscircuit/circuit-json-to-pnp-csv/commits/60b5ca5f5ec175693b96cd1522a21bf53f17a5d9",
+      "responseSha256": "35cc4f7e69c17079ad6c523eeaa3be5b6859ef896102e85f35321cb1c2913810",
+      "Date": "Sat, 19 Dec 2026 21:45:40 GMT",
+      "message": "Report unresolved supplier rotations and add strict PnP conversion (#16)",
+      "parents": [
+        "73facd130406bfeb7d15058db58c4539ebb9dd67"
+      ],
+      "changedFiles": [
+        "README.md",
+        "src/index.ts",
+        "tests/rotation-warnings.test.ts"
+      ]
+    },
+    {
+      "sha": "7df1269b38bed2e353fecc44353f9588d2949ab4",
+      "url": "https://github.com/tscircuit/circuit-json-to-pnp-csv/commit/7df1269b38bed2e353fecc44353f9588d2949ab4",
+      "apiURL": "https://api.github.com/repos/tscircuit/circuit-json-to-pnp-csv/commits/7df1269b38bed2e353fecc44353f9588d2949ab4",
+      "responseSha256": "baf9d566d732e9c0893be000fd91647606913ad14214148a2b2bb1aaa8d7016b",
+      "Date": "Sat, 19 Dec 2026 21:45:40 GMT",
+      "message": "Export shared JLCPCB orientation metadata preparation (#17)\n\n* Export shared JLCPCB orientation metadata preparation\n\n* Build PR package previews for downstream integration",
+      "parents": [
+        "8f387d9147eb59d583b73b41bbdf6ba5ee7868b7"
+      ],
+      "changedFiles": [
+        ".github/workflows/bun-build.yml",
+        "README.md",
+        "bun.lockb",
+        "package.json",
+        "src/index.ts",
+        "src/prepare-jlcpcb-orientation.ts",
+        "tests/assets/sk9822-routed-without-orientation.circuit.json",
+        "tests/prepare-jlcpcb-orientation.test.ts"
+      ]
+    },
+    {
+      "sha": "795776e56ecece205e0fefec4098b3552ed4502c",
+      "url": "https://github.com/tscircuit/circuit-json-to-pnp-csv/commit/795776e56ecece205e0fefec4098b3552ed4502c",
+      "apiURL": "https://api.github.com/repos/tscircuit/circuit-json-to-pnp-csv/commits/795776e56ecece205e0fefec4098b3552ed4502c",
+      "responseSha256": "a8f164925856bb06eb8ce6f69ece9ae85a28fd7067147ba10457f7142ce6830a",
+      "Date": "Sat, 19 Dec 2026 21:45:40 GMT",
+      "message": "Populate supplier orientation metadata through the injected parts engine (#18)",
+      "parents": [
+        "ba92c19226b9ad786855e80e43f9f85983c2418f"
+      ],
+      "changedFiles": [
+        "README.md",
+        "src/index.ts",
+        "src/populate-part-orientation-metadata.ts",
+        "src/prepare-jlcpcb-orientation.ts",
+        "tests/populate-part-orientation-metadata.test.ts"
+      ]
+    },
+    {
+      "sha": "af61d7232d6f691e6339bf601cdfd15c7a8071da",
+      "url": "https://github.com/tscircuit/circuit-json-to-pnp-csv/commit/af61d7232d6f691e6339bf601cdfd15c7a8071da",
+      "apiURL": "https://api.github.com/repos/tscircuit/circuit-json-to-pnp-csv/commits/af61d7232d6f691e6339bf601cdfd15c7a8071da",
+      "responseSha256": "f2e2952e0d90b597ae012ff7477a1de127d65943cc1757f55dd5fc495a2d70a4",
+      "Date": "Sat, 19 Dec 2026 21:45:41 GMT",
+      "message": "fix: use shared single-row orientation for supplier PnP",
+      "parents": [
+        "8b107b2167591fc09346be484c10abee5cbe465c"
+      ],
+      "changedFiles": [
+        "bun.lockb",
+        "package.json",
+        "tests/assets/jst-ph-c131334-supplier.circuit.json",
+        "tests/assets/jst-ph-routed-without-orientation.circuit.json",
+        "tests/jst-ph-rotation.test.ts"
+      ]
+    },
+    {
+      "sha": "6ab31fa80670ccad68284be8bc4e72c2e24b46d7",
+      "url": "https://github.com/tscircuit/circuit-json-to-pnp-csv/commit/6ab31fa80670ccad68284be8bc4e72c2e24b46d7",
+      "apiURL": "https://api.github.com/repos/tscircuit/circuit-json-to-pnp-csv/commits/6ab31fa80670ccad68284be8bc4e72c2e24b46d7",
+      "responseSha256": "9e295805a375fef7c808878e4d9eea9a91c49355d38426a440b207bd84650ef8",
+      "Date": "Sat, 19 Dec 2026 21:45:41 GMT",
+      "message": "fix: export PnP from footprint origin (#27)",
+      "parents": [
+        "7fab6a9e0c19dd8b478ccb81a202ade8d63160c5"
+      ],
+      "changedFiles": [
+        "src/index.ts",
+        "tests/__snapshots__/asymmetric-footprint-origin.snap.svg",
+        "tests/asymmetric-footprint-origin.test.tsx"
+      ]
+    },
+    {
+      "sha": "df7b984933a6b55cdf0977e4e239c632dd077cc1",
+      "url": "https://github.com/tscircuit/circuit-json-to-pnp-csv/commit/df7b984933a6b55cdf0977e4e239c632dd077cc1",
+      "apiURL": "https://api.github.com/repos/tscircuit/circuit-json-to-pnp-csv/commits/df7b984933a6b55cdf0977e4e239c632dd077cc1",
+      "responseSha256": "135b47ea09c5b675051eef4d51541e7001cff58ccee925803f9c164d64da959a",
+      "Date": "Sat, 19 Dec 2026 21:45:41 GMT",
+      "message": "fix: reject unverified supplier placement rotations by default",
+      "parents": [
+        "3fb6986e1a96d9e0972221ff6b880048cb613420"
+      ],
+      "changedFiles": [
+        "README.md",
+        "src/index.ts",
+        "tests/basic.test.ts",
+        "tests/rotation-warnings.test.ts"
+      ]
+    },
+    {
+      "sha": "d1b506d0638a6350de87e7c1e4065e8bd3be1917",
+      "url": "https://github.com/tscircuit/circuit-json-to-pnp-csv/commit/d1b506d0638a6350de87e7c1e4065e8bd3be1917",
+      "apiURL": "https://api.github.com/repos/tscircuit/circuit-json-to-pnp-csv/commits/d1b506d0638a6350de87e7c1e4065e8bd3be1917",
+      "responseSha256": "a4825199d308229c357f1671e30f24c1ffb9901a7be7cd56fdc46b995177265e",
+      "Date": "Sat, 19 Dec 2026 21:45:41 GMT",
+      "message": "Revert \"Merge pull request #30 from tscircuit/fix/drv8452-unverified-rotation-20261105\"\n\nThis reverts commit 1bc5ef4fc0e20150a38429ac6ce7f633adfae474, reversing\nchanges made to fe2b6099bb2d2972f95af8d7f2e1363e5c8a87e6.",
+      "parents": [
+        "050407fb74b13af5df3e385124448f98b1c4c666"
+      ],
+      "changedFiles": [
+        "README.md",
+        "src/index.ts",
+        "tests/assets/drv8452-c5624514-supplier.circuit.json",
+        "tests/assets/drv8452-rotated-footprint.circuit.json",
+        "tests/basic.test.ts",
+        "tests/drv8452-rotation.test.ts",
+        "tests/rotation-warnings.test.ts"
+      ]
+    },
+    {
+      "sha": "68748d4fa65d94bc7b28c36f8b71b4ec8f038d19",
+      "url": "https://github.com/tscircuit/circuit-json-to-pnp-csv/commit/68748d4fa65d94bc7b28c36f8b71b4ec8f038d19",
+      "apiURL": "https://api.github.com/repos/tscircuit/circuit-json-to-pnp-csv/commits/68748d4fa65d94bc7b28c36f8b71b4ec8f038d19",
+      "responseSha256": "9ff4c067b259e6409c5cad0818afa6e49661c50dbecfe0f56e8a8d9e1a692a7e",
+      "Date": "Sat, 19 Dec 2026 21:45:41 GMT",
+      "message": "Merge pull request #31 from tscircuit/fix/drv8452-supplier-rotation-stacked-20261105\n\nReject unverified supplier placement rotations by default",
+      "parents": [
+        "3fb6986e1a96d9e0972221ff6b880048cb613420",
+        "df7b984933a6b55cdf0977e4e239c632dd077cc1"
+      ],
+      "changedFiles": [
+        "README.md",
+        "src/index.ts",
+        "tests/basic.test.ts",
+        "tests/rotation-warnings.test.ts"
+      ]
+    }
+  ]
+}

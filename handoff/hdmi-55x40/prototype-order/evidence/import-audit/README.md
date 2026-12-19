@@ -1,3 +1,5 @@
+> Historical offline-audit checkpoint. The seven candidate corrections below are now integrated into the actual production CPL by the [new strict rotation exporter](../rotation-fix/README.md). `reference-native-input/` freezes this audit's original raw-native BOM/CPL for reproducible replay.
+
 # Exact JLC/EasyEDA import audit — routed MS7210
 
 **Offline audit complete; complete assembly-order release remains on hold.** The original 55 × 40 mm MS7210 board remains fully routed and unchanged at native SHA-256 `4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6`. This audit demonstrates no required copper repair. The fabrication packet checks pass; a raw native CPL is not an approved factory placement file.

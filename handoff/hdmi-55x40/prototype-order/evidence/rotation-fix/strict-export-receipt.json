@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "qualifiedInputSha256": "621c0bf6a4ea341c6f229c6ef0e5ed15d9988d28731ad50ad98590d80b7af741",
+  "pnpPackage": "circuit-json-to-pnp-csv",
+  "pnpVersion": "0.0.23",
+  "pnpModuleSha256": "7d082c0b35f0f16a7102a4acb0d00daa6e6163bf507306266b28b0b1b4336f8a",
+  "helperExecuted": true,
+  "partsEngineDisabled": true,
+  "supplier": "jlcpcb",
+  "requireSupplierRotation": true,
+  "strictSupplierPlacements": 264,
+  "explicitManufacturerNonpolarExceptions": 1,
+  "warnings": 0,
+  "placements": 265,
+  "allPositionsAndSidesChecked": true,
+  "allAnglesCheckedAgainstNumberedPadContract": true,
+  "outputCplSha256": "ec2708abbc1ae9bd90a39f082cef1db6c0799429355874efed88fdfa6a195de3",
+  "nativeGeometryModified": false,
+  "machinePreviewObserved": false,
+  "negativeControls": [
+    {
+      "mutation": "delete actual U_CPU_WARM pin1_location",
+      "rejected": true
+    },
+    {
+      "mutation": "delete actual U_CPU_WARM supplier_pin1_location_map",
+      "rejected": true
+    },
+    {
+      "mutation": "replace actual CPU_WARM supplier frame with authored frame",
+      "rejectedByIndependentAngleContract": true
+    }
+  ]
+}

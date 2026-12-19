@@ -1,18 +1,18 @@
 # MS7210 — normal CM4-size single-board order packet
 
-**Complete assembled order: not yet released.** The fabrication packet passes engineering readback. The [completed exact JLC/EasyEDA import audit](evidence/import-audit/README.md) covers all53 selected MPN/code pairs and265 fitted references, with seven supplier-reference TOP rotation corrections prepared and a verified200-contact CM4 numbering adapter. These must be reconciled in the actual assembler placement preview before acceptance. The routed board and MS7210 are unchanged. No new quote was started. [Current status](live-order-status.json).
+**Corrected engineering-prototype order files are ready; the live assembly order has not been accepted.** The [new supplier-aware rotation fix](evidence/rotation-fix/README.md) now runs in the actual production packaging entry point, with pinned `circuit-json-to-pnp-csv@0.0.23`, explicit strict mode, seven corrected TOP rotations and full265-placement readback. The board remains fully routed and unchanged. Normal assembler placement/handling preview and exact checkout stock/quantity checks remain unobserved; no new quote, upload or order was started. [Current status](live-order-status.json).
 
 **Default deliverable: one 55 ×40 mm board, the normal CM4 outline.** No customer panel, extra board area, rails, fiducials or tooling holes have been added to this board. Assembly handling remains unverified in the live order flow; the automatic editor currently exposes V-CUT only, not a verified routed option. The original routed MS7210 and native4f2e744a remain unchanged.
 
-The [readback result](order-readiness.json) verifies this **single-board fabrication** packet and explicitly retains the assembly-release hold. It is prepared for a protected first engineering prototype. Physical HDMI/PCLK, power/contact/thermal and boot/DDR performance—and the full 600 mA-each guarantee—still require first-hardware qualification. No order, payment or vendor email occurred. A prior approved Gerber-only upload processed successfully; BOM/CPL were not uploaded, terms were not accepted, and the quote workflow was stopped by the user.
+The [readback result](order-readiness.json) verifies this **single-board engineering-prototype** packet, including the corrected supplier-reference CPL. Live factory acceptance remains separate. It is prepared for a protected first engineering prototype. Physical HDMI/PCLK, power/contact/thermal and boot/DDR performance—and the full 600 mA-each guarantee—still require first-hardware qualification. No order, payment or vendor email occurred. A prior approved Gerber-only upload processed successfully; BOM/CPL were not uploaded, terms were not accepted, and the quote workflow was stopped by the user.
 
 ## Order files
 
-Use these three files together:
+Download the [complete corrected prototype order package](single-board/MS7210-CM4-55x40-prototype-order.zip), then extract it and use the three enclosed files together:
 
 - [MS7210-CM4-55x40-gerbers.zip](single-board/MS7210-CM4-55x40-gerbers.zip) — one 55 ×40 mm board;15 production members. All 13 Gerber geometry files are **byte-identical to the reviewed original real export**. Both drill files retain every original tool/coordinate; only the absolute-mode command is moved into their headers. No unit outline, copper, mask, paste or silk change.
 - [BOM.csv](single-board/BOM.csv) —265 fitted references grouped into53 MPN/code pairs, using original reference names. The explicit PMIC procurement overlay selects TPS65217DRSLT/C544571: **the same TPS65217D device and RSL48 package, different reel quantity**, proven by TI. It is not an HDMI-chip or circuit change. [Overlay and proof](procurement-overlay.json).
-- [CPL.csv](single-board/CPL.csv) —265 original placements; centers, sides and raw angles match native data. Coordinates are millimeters in the native global board-TOP frame, origin at the board center. No bottom mirror or guessed library-zero rotation. This preserved raw-native file is not machine-approved; use the separate audited supplier-reference candidate and explicit header adapter during assembly preview.
+- [CPL.csv](single-board/CPL.csv) —265 placements; original coordinates/sides retained, seven TOP angles corrected by the actual supplier-aware exporter. Explicit strict mode qualifies264 supplier references, plus one separately documented manufacturer/nonpolar ARG02 exception. Coordinates are millimeters in the native global board-TOP frame, origin at board center; no global bottom mirror. The file is no longer the old raw-native-angle export. [Exact fix and checks](evidence/rotation-fix/README.md).
 
 [Normal order settings](ORDER-SETTINGS.md) · [Full53-part sourcing audit](evidence/parts/README.md) · [Same-native pin1/A1 witnesses](../manufacturer-review/evidence/placement/README.md)
 
@@ -32,13 +32,14 @@ Use six layers, nominal1.0 mm, ENIG, retained JLC06101H-3313 stack and all 1027 
 
 Assembly handling is still a live order check. The automatic JLC panel editor currently shows **V-CUT only**, with zero spacing disabled; a routed option was not visible. That default is unsuitable for existing close-edge copper. Keep the finished units55 ×40 mm and use a supported routed/tab handling path; independently checked optional customer-panel files already exist if needed. Do not resize or reroute the unit just to fit the automatic editor. No handling path has yet been accepted in a live assembly quote.
 
-At the ordinary order preview, match exact parts and pin1/A1/polarity against the supplied witnesses; raw CAD angles do not assert every factory library has the same zero. Apply receiving/MSL, controlled TCA occupied-envelope, paste/joint/X-ray and paired-header mating checks during the build. Use protected bring-up and measure the full requested power/HDMI/boot/thermal envelope on first hardware. [Bench matrix](../original-ms-preorder-decision/README.md).
+At the ordinary order preview, match exact parts and pin1/A1/polarity against the supplied witnesses and the corrected supplier-reference CPL; exported library agreement does not claim the factory preview was observed. Apply receiving/MSL, controlled TCA occupied-envelope, paste/joint/X-ray and paired-header mating checks during the build. Use protected bring-up and measure the full requested power/HDMI/boot/thermal envelope on first hardware. [Bench matrix](../original-ms-preorder-decision/README.md).
 
 The previously generated customer panel is preserved only as an [optional engineering archive](OPTIONAL-PANEL.md). It is **not the default deliverable**, not required by these files, and no further custom-panel work is planned.
 
 ## Reproduce the default packet
 
 ```sh
+npm ci --prefix source/pipeline/module/placement --omit=dev --ignore-scripts --legacy-peer-deps
 python handoff/hdmi-55x40/prototype-order/build-single-board.py
 python handoff/hdmi-55x40/prototype-order/verify-order.py
 ```

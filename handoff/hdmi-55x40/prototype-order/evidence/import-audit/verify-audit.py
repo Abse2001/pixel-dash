@@ -2,10 +2,10 @@
 """Replay exact cached import audit and build explicit CM4 contact-number adapter."""
 import argparse,csv,gzip,hashlib,json,math,subprocess,sys
 from pathlib import Path
-p=argparse.ArgumentParser();p.add_argument('--native',type=Path,required=True);a=p.parse_args();here=Path(__file__).resolve().parent;order=here.parents[1];H=lambda b:hashlib.sha256(b).hexdigest()
+p=argparse.ArgumentParser();p.add_argument('--native',type=Path,required=True);a=p.parse_args();here=Path(__file__).resolve().parent;order=here/'reference-native-input';H=lambda b:hashlib.sha256(b).hexdigest()
 subprocess.run([sys.executable,str(here/'supplier/verify-cache.py')],check=True)
-subprocess.run([sys.executable,str(here/'geometry/compare.py'),'--supplier',str(here/'supplier/raw'),'--bom',str(order/'single-board/BOM.csv'),'--native',str(a.native),'--output',str(here/'geometry/replayed.json')],check=True)
-subprocess.run([sys.executable,str(here/'rotation/fit-import.py'),'--supplier',str(here/'supplier'),'--native',str(a.native),'--order',str(order/'single-board'),'--output',str(here/'rotation')],check=True)
+subprocess.run([sys.executable,str(here/'geometry/compare.py'),'--supplier',str(here/'supplier/raw'),'--bom',str(order/'BOM.csv'),'--native',str(a.native),'--output',str(here/'geometry/replayed.json')],check=True)
+subprocess.run([sys.executable,str(here/'rotation/fit-import.py'),'--supplier',str(here/'supplier'),'--native',str(a.native),'--order',str(order),'--output',str(here/'rotation')],check=True)
 subprocess.run([sys.executable,str(here/'check-primary-lands.py'),'--native',str(a.native),'--output',str(here/'primary-land-arbitration.json')],check=True)
 # Compare the independent replay to the preserved worker's per-pin result; omit duplicate transient output.
 replayed=json.loads((here/'geometry/replayed.json').read_bytes());saved=json.loads((here/'geometry/all.json').read_bytes())

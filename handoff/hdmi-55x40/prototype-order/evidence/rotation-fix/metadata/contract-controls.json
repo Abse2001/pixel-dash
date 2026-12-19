@@ -1,0 +1,41 @@
+{
+  "checkedStrictMetadata264": true,
+  "exceptionExportSeparate": true,
+  "controls": [
+    {
+      "ref": "U1",
+      "mutation": "reuse stale existing metadata instead of verified auxiliary frame",
+      "rejected": true
+    },
+    {
+      "ref": "U_DDR",
+      "mutation": "reuse stale existing metadata instead of verified auxiliary frame",
+      "rejected": true
+    },
+    {
+      "ref": "J1",
+      "mutation": "reuse stale existing metadata instead of verified auxiliary frame",
+      "rejected": true
+    },
+    {
+      "ref": "J2",
+      "mutation": "reuse stale existing metadata instead of verified auxiliary frame",
+      "rejected": true
+    },
+    {
+      "ref": "U_CPU_WARM",
+      "mutation": "replace supplier frame with authored frame; formal enum still valid",
+      "rejectedByIndependentAngleContract": true
+    },
+    {
+      "ref": "J1",
+      "mutation": "mix native CM4 logical pin1 with supplier perimeter pin1 instead of declared same-reference adapter",
+      "rejectedByIndependentAngleContract": true
+    },
+    {
+      "ref": "R_CM4_3V3_FB2",
+      "mutation": "pretend missing exact-code supplier CAD is verified",
+      "rejectedByNoSupplierMetadataEntry": true
+    }
+  ]
+}

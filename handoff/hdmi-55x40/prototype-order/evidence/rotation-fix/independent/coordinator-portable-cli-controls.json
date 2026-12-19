@@ -1,0 +1,34 @@
+{
+  "producerSha256": "72d144b69cf16b0f78a30802c0cc7e6c71d18255478fecdb65e1952476c4959f",
+  "qualifiedInputSha256": "621c0bf6a4ea341c6f229c6ef0e5ed15d9988d28731ad50ad98590d80b7af741",
+  "contractSha256": "356a69bfd2121f4eca8aa2f934a5b503ab52cb85c02d266bda15468da6909aab",
+  "actualStrictReceiptSha256": "c860d4ffee37ed67aed0852410d231f96c9d6a5febff52c7cfa4e8a8d37848e7",
+  "publishedPnpModuleSha256": "7d082c0b35f0f16a7102a4acb0d00daa6e6163bf507306266b28b0b1b4336f8a",
+  "pnpVersion": "0.0.23",
+  "actual264StrictZeroWarningsAndOneExplicitException": true,
+  "noFabricatedArgSupplierMap": true,
+  "coupledSemanticControls": [
+    {
+      "control": "missingAuthored",
+      "inputHashUpdatedToExerciseSemanticCheck": true,
+      "exit": 1,
+      "noCplOutput": true,
+      "stderrTail": "file:///tmp/hdmi-placement-lock-clean/node_modules/circuit-json-to-pnp-csv/dist/index.js:134\n    throw new Error(\n          ^\n\nError: Unverified supplier pick-and-place rotations:\nU_CPU_WARM (jlcpcb:C7830): cannot determine authored pin-1 orientation from numbered pads\nEnable the parts engine or provide verified pin1_location and supplier_pin1_location_map entries before fabrication export.\n    at populatePartOrientationMetadata (file:///tmp/hdmi-placement-lock-clean/node_modules/circuit-json-to-pnp-csv/dist/index.js:134:11)\n    at file:///workspace/hdmi-baseline/source/pipeline/module/placement/export-supplier-placement.mjs:18:57\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.3\n"
+    },
+    {
+      "control": "missingSupplier",
+      "inputHashUpdatedToExerciseSemanticCheck": true,
+      "exit": 1,
+      "noCplOutput": true,
+      "stderrTail": "file:///tmp/hdmi-placement-lock-clean/node_modules/circuit-json-to-pnp-csv/dist/index.js:134\n    throw new Error(\n          ^\n\nError: Unverified supplier pick-and-place rotations:\nU_CPU_WARM (jlcpcb:C7830): supplier pin-1 orientation is missing and the parts engine is disabled or unavailable\nEnable the parts engine or provide verified pin1_location and supplier_pin1_location_map entries before fabrication export.\n    at populatePartOrientationMetadata (file:///tmp/hdmi-placement-lock-clean/node_modules/circuit-json-to-pnp-csv/dist/index.js:134:11)\n    at file:///workspace/hdmi-baseline/source/pipeline/module/placement/export-supplier-placement.mjs:18:57\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.3\n"
+    },
+    {
+      "control": "wrongPlausibleSupplier",
+      "inputHashUpdatedToExerciseSemanticCheck": true,
+      "exit": 1,
+      "noCplOutput": true,
+      "stderrTail": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Wrong qualified rotation U_CPU_WARM\n    at file:///workspace/hdmi-baseline/source/pipeline/module/placement/export-supplier-placement.mjs:23:295 {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: false,\n  expected: true,\n  operator: '==',\n  diff: 'simple'\n}\n\nNode.js v24.22.3\n"
+    }
+  ],
+  "scope": "Actual CLI negatives on isolated copies; no canonical output changed."
+}

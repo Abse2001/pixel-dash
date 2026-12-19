@@ -1,10 +1,14 @@
 {
-  "engineeringPrototypeOrderFilesReady": false,
+  "prototypeDownloadFile": "MS7210-CM4-55x40-prototype-order.zip",
+  "prototypeDownloadSha256": "f266df373f5094e7bb55c7d493d82028f52f020059695877744adc1657033898",
+  "prototypeDownloadBytes": 6635872,
+  "engineeringPrototypeOrderFilesReady": true,
+  "supplierPlacementExportQualified": true,
   "fabricationPacketChecksPassed": true,
   "assemblyOrderReleasePassed": false,
   "offlineSupplierImportAuditCompleted": true,
-  "supplierReferenceAngleChangesPrepared": 7,
-  "supplierReferenceCplSha256": "a6d228560990d03ee76c8265ab1639b80debc479aacd45693abdd8d205e33e22",
+  "supplierReferenceAngleChangesApplied": 7,
+  "historicalSupplierReferenceCandidateSha256": "a6d228560990d03ee76c8265ab1639b80debc479aacd45693abdd8d205e33e22",
   "supplierImportAuditSha256": "a2455b19146cad52f6b3b8d9752a87110d9fddb6b35e2ef375fc367caca22093",
   "rawNativeCplIsNotFactoryOrientationApproval": true,
   "primaryDeliverable": "Normal55x40CM4-size SINGLEBOARD; no custom panel",
@@ -35,7 +39,14 @@
   ],
   "all15ActualProductionZipMembersReadBackEqual": true,
   "allBomCplReferencesMatch": true,
-  "allCplCoordinatesSidesAnglesMatchNative": true,
+  "allCplCoordinatesSidesAnglesMatchNative": false,
+  "allCplCoordinatesSidesMatchNative": true,
+  "allCplAnglesMatchQualifiedSupplierExport": true,
+  "strictSupplierPlacements": 264,
+  "manufacturerNonpolarExceptions": 1,
+  "pnpExporterVersion": "0.0.23",
+  "requireSupplierRotation": true,
+  "qualifiedCplSha256": "ec2708abbc1ae9bd90a39f082cef1db6c0799429355874efed88fdfa6a195de3",
   "pmicSameDeviceCarrierOnlyOverlay": "TPS65217DRSLT/C544571",
   "freshFourLaneQuickSimulationCompleted": true,
   "originalSoftwareBuildChecksPassed": 110,
@@ -55,13 +66,13 @@
       "sha256": "8cb77f7af9a9923390ce893455de69203a249a5d26a789eace604c856dcf7ce0"
     },
     "CPL.csv": {
-      "bytes": 11964,
-      "sha256": "291d2b212fbe3bd35b1e291202f750af93bd45e3fc30faa9c08ea1db280605ba"
+      "bytes": 11971,
+      "sha256": "ec2708abbc1ae9bd90a39f082cef1db6c0799429355874efed88fdfa6a195de3"
     },
     "MS7210-CM4-55x40-gerbers.zip": {
       "bytes": 6872017,
       "sha256": "a0a65c216457c2ce3473b92ef41d4f0a3d0aa509afc3e2fa7924b20cb08b4c0a"
     }
   },
-  "builderSha256": "b7520de8404cd1a4bf84ade7c7ebda46bbae9917589cc279a60ed9215622e287"
+  "builderSha256": "5a0896f0a38a0ecbda97a023f7005f07ca77e334bc87e9fc54cfe96d4d9ff5ff"
 }

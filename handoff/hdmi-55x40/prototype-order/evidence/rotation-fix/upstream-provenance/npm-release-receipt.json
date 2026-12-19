@@ -1,0 +1,41 @@
+{
+  "name": "circuit-json-to-pnp-csv",
+  "version": "0.0.23",
+  "gitHead": "80d040650dfe2b84ad6540c9c9c52abe3bdcc3cc",
+  "dist": {
+    "shasum": "cec404b2c19062c175b6390c98d5d1df8718a5ac",
+    "tarball": "https://registry.npmjs.org/circuit-json-to-pnp-csv/-/circuit-json-to-pnp-csv-0.0.23.tgz",
+    "fileCount": 6,
+    "integrity": "sha512-ok1kPYzK7Gx4FQE0cZi33Fb8mUg9z0sJBiPiYX9ziPG2Y+vMXXjCDpxxG0E6Rjr4D1XCr7sjptdk6hlEy9VF6g==",
+    "signatures": [
+      {
+        "sig": "MEUCIEEoueOxtWa4tKW7SkvNz3eQSNsOLMXUYqzT8BVUH3z3AiEA23BqW9fT/130a63bWVvyzdg1FUMBrfg0Pq/Zv3dxXzo=",
+        "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+      },
+      {
+        "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+        "sig": "MEUCIQDMthVZj0eOS8EnDY2jw8Sc7cZp17GFJM6HnWkuXB7VowIgS/cQNNRfj6YWUSFvXPBTXbx806Bd1Q4fCgPcgnraRWY="
+      }
+    ],
+    "attestations": {
+      "url": "https://registry.npmjs.org/-/npm/v1/attestations/circuit-json-to-pnp-csv@0.0.23",
+      "provenance": {
+        "predicateType": "https://slsa.dev/provenance/v1"
+      }
+    },
+    "unpackedSize": 36090
+  },
+  "repository": {
+    "url": "git+https://github.com/tscircuit/circuit-json-to-pnp-csv.git",
+    "type": "git"
+  },
+  "dependencies": {
+    "papaparse": "^5.4.1"
+  },
+  "peerDependencies": {
+    "typescript": "*",
+    "circuit-json": "*",
+    "@tscircuit/soup-util": "*",
+    "@tscircuit/circuit-json-util": "*"
+  }
+}
