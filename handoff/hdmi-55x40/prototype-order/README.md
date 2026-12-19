@@ -1,10 +1,10 @@
 # MS7210 — normal CM4-size single-board order packet
 
-**Live order status: NOT yet cleared for payment.** The files below passed engineering checks; actual JLC Gerber processing, parts matching/availability and placement preview have not been completed. See [live-order-status.json](live-order-status.json). No files have been uploaded; explicit upload approval is pending. This corrects the earlier overbroad “ready to order” statement.
+**Complete assembled order: not yet released.** The fabrication packet passes engineering readback. The [completed exact JLC/EasyEDA import audit](evidence/import-audit/README.md) covers all53 selected MPN/code pairs and265 fitted references, with seven supplier-reference TOP rotation corrections prepared and a verified200-contact CM4 numbering adapter. These must be reconciled in the actual assembler placement preview before acceptance. The routed board and MS7210 are unchanged. No new quote was started. [Current status](live-order-status.json).
 
 **Default deliverable: one 55 ×40 mm board, the normal CM4 outline.** No customer panel, extra board area, rails, fiducials or tooling holes have been added to this board. Assembly handling remains unverified in the live order flow; the automatic editor currently exposes V-CUT only, not a verified routed option. The original routed MS7210 and native4f2e744a remain unchanged.
 
-The [passing readiness/readback result](order-readiness.json) verifies this **single-board** packet. It is prepared for a protected first engineering prototype. Physical HDMI/PCLK, power/contact/thermal and boot/DDR performance—and the full 600 mA-each guarantee—still require first-hardware qualification. No order, payment, factory contact or upload occurred.
+The [readback result](order-readiness.json) verifies this **single-board fabrication** packet and explicitly retains the assembly-release hold. It is prepared for a protected first engineering prototype. Physical HDMI/PCLK, power/contact/thermal and boot/DDR performance—and the full 600 mA-each guarantee—still require first-hardware qualification. No order, payment or vendor email occurred. A prior approved Gerber-only upload processed successfully; BOM/CPL were not uploaded, terms were not accepted, and the quote workflow was stopped by the user.
 
 ## Order files
 
@@ -12,7 +12,7 @@ Use these three files together:
 
 - [MS7210-CM4-55x40-gerbers.zip](single-board/MS7210-CM4-55x40-gerbers.zip) — one 55 ×40 mm board;15 production members. All 13 Gerber geometry files are **byte-identical to the reviewed original real export**. Both drill files retain every original tool/coordinate; only the absolute-mode command is moved into their headers. No unit outline, copper, mask, paste or silk change.
 - [BOM.csv](single-board/BOM.csv) —265 fitted references grouped into53 MPN/code pairs, using original reference names. The explicit PMIC procurement overlay selects TPS65217DRSLT/C544571: **the same TPS65217D device and RSL48 package, different reel quantity**, proven by TI. It is not an HDMI-chip or circuit change. [Overlay and proof](procurement-overlay.json).
-- [CPL.csv](single-board/CPL.csv) —265 original placements; centers, sides and raw angles match native data. Coordinates are millimeters in the native global board-TOP frame, origin at the board center. No bottom mirror or guessed library-zero rotation.
+- [CPL.csv](single-board/CPL.csv) —265 original placements; centers, sides and raw angles match native data. Coordinates are millimeters in the native global board-TOP frame, origin at the board center. No bottom mirror or guessed library-zero rotation. This preserved raw-native file is not machine-approved; use the separate audited supplier-reference candidate and explicit header adapter during assembly preview.
 
 [Normal order settings](ORDER-SETTINGS.md) · [Full53-part sourcing audit](evidence/parts/README.md) · [Same-native pin1/A1 witnesses](../manufacturer-review/evidence/placement/README.md)
 

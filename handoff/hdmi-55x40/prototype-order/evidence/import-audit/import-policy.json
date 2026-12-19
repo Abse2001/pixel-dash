@@ -1,0 +1,26 @@
+{
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "scope": "Import contract for existing routed design; no pad/netlist replacement",
+  "headerCode": "C531031",
+  "headerExactMpn": "DF40C-100DP-0.4V(51)",
+  "headerAction": "Retain registered native104lands; translate supplier perimeter labels using header-import-adapter.csv, preserve CM4logicalnetroles",
+  "headerElectricalContacts": 200,
+  "mechanicalPadsPerHeader": 4,
+  "mechanicalSupplierLabels": [
+    101,
+    102,
+    103,
+    104
+  ],
+  "mechanicalElectricalConnectionsAllowed": false,
+  "officialCm4Mapping": "../../../manufacturer-review/evidence/placement/connector-numbering/numbering-review.json",
+  "unavailableCAD": {
+    "code": "C5137158",
+    "ref": "R_CM4_3V3_FB2",
+    "action": "Retain manufacturer-checked native0402 nonpolar lands; do not invent exact supplierCAD",
+    "manufacturerException": "supplier/C5137158-manufacturer-exception.json"
+  },
+  "supplierReferenceCpl": "rotation/supplier-reference-CPL.csv",
+  "productionCplMustNotBeSilentlyOverwritten": true,
+  "machinePlacementReferenceApproved": false
+}

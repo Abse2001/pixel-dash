@@ -1,0 +1,167 @@
+{
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "sources": {
+    "pmic": {
+      "url": "https://www.ti.com/lit/ds/symlink/tps65217.pdf",
+      "sha256": "2de40c068b123c9dd77bee69d41164725df89c13e2b3c15719412d98f531d5e3",
+      "pages": [
+        5,
+        6,
+        7,
+        91
+      ],
+      "localFile": "/workspace/hdmi-retained-primary/pmic-current.pdf",
+      "primaryManufacturerAuthored": true,
+      "visualPinDiagramAndPackageReview": true
+    },
+    "buck": {
+      "url": "https://www.ti.com/lit/ds/symlink/tlv62569.pdf",
+      "sha256": "09b7433e90311c1814d60cae392ea1f18cd93f4a355d7d6c10ca41187af9f93f",
+      "pages": [
+        3,
+        22
+      ],
+      "localFile": "/workspace/tlv62569.pdf",
+      "primaryManufacturerAuthored": true,
+      "visualPinDiagramAndPackageReview": true
+    },
+    "ldo": {
+      "url": "https://www.ti.com/lit/ds/symlink/tlv755p.pdf",
+      "sha256": "45404def9a9117803716726ee36e84a4d53d93bc1e430b5c26859c97bc323438",
+      "pages": [
+        3,
+        44,
+        48
+      ],
+      "localFile": "/workspace/tlv755p-thermal-review.pdf",
+      "primaryManufacturerAuthored": true,
+      "visualPinDiagramAndPackageReview": true
+    }
+  },
+  "parts": {
+    "U_PMIC": {
+      "mpn": "TPS65217DRSLR",
+      "source": "pmic",
+      "package": "RSL48+EP",
+      "functions": [
+        "VLDO2",
+        "VINLDO",
+        "VLDO1",
+        "BAT",
+        "BAT",
+        "BAT_SENSE",
+        "SYS",
+        "SYS",
+        "PWR_EN",
+        "AC",
+        "TS",
+        "USB",
+        "nWAKEUP",
+        "MUX_IN",
+        "NC",
+        "MUX_OUT",
+        "NC",
+        "VIO",
+        "VDCDC1",
+        "L1",
+        "VIN_DCDC1",
+        "VIN_DCDC2",
+        "L2",
+        "VDCDC2",
+        "PB_IN",
+        "PGOOD",
+        "SDA",
+        "SCL",
+        "VDCDC3",
+        "PGND",
+        "L3",
+        "VIN_DCDC3",
+        "ISINK2",
+        "ISINK1",
+        "ISET1",
+        "ISET2",
+        "L4",
+        "FB_WLED",
+        "LS1_IN",
+        "LS1_OUT",
+        "AGND",
+        "LS2_IN",
+        "LS2_OUT",
+        "nRESET",
+        "nINT",
+        "LDO_PGOOD",
+        "BYPASS",
+        "INT_LDO",
+        "EP_GND"
+      ],
+      "topReferenceDegrees": 270,
+      "rawNativeRotationDegrees": 270,
+      "reference": "Pin configuration TOP p5; mechanical drawing p91 uses a separately rotated/bottom detail. All ring numbers and pin1 index must be transformed by view, not copied from a bottom drawing."
+    },
+    "U_CM4_3V3": {
+      "mpn": "TLV62569DBVR",
+      "source": "buck",
+      "package": "DBV5",
+      "functions": [
+        "EN",
+        "GND",
+        "SW",
+        "VIN",
+        "FB"
+      ],
+      "topReferenceDegrees": 180,
+      "rawNativeRotationDegrees": 0,
+      "reference": "DBV mechanical TOP p22 (vertical pin1 upperLEFT); functional TOP p3 is rotated90 relative to this package view. Relative to functional p3, current pose is90degrees."
+    },
+    "U_CM4_1V8": {
+      "mpn": "TLV62569DBVR",
+      "source": "buck",
+      "package": "DBV5",
+      "functions": [
+        "EN",
+        "GND",
+        "SW",
+        "VIN",
+        "FB"
+      ],
+      "topReferenceDegrees": 180,
+      "rawNativeRotationDegrees": 0,
+      "reference": "Same DBV mechanical TOP p22 convention as U_CM4_3V3."
+    },
+    "U_HDMI_1V2": {
+      "mpn": "TLV75512PDBVR",
+      "source": "ldo",
+      "package": "DBV5",
+      "functions": [
+        "IN",
+        "GND",
+        "EN",
+        "NC",
+        "OUT"
+      ],
+      "topReferenceDegrees": 270,
+      "rawNativeRotationDegrees": 90,
+      "reference": "TLV755P TOP Figure4-2 p3 and DBV0005A p44 pin1 upperLEFT."
+    },
+    "U_HDMI_3V3": {
+      "mpn": "TLV75533PDRVR",
+      "source": "ldo",
+      "package": "DRV6+EP",
+      "functions": [
+        "OUT",
+        "NC",
+        "GND",
+        "EN",
+        "NC",
+        "IN",
+        "EP_GND"
+      ],
+      "topReferenceDegrees": 270,
+      "rawNativeRotationDegrees": 270,
+      "reference": "TOP Figure4-4 p3; DRV0006A outline p48 underside detail requires reflection, EP7 internallyGND."
+    }
+  },
+  "angleConvention": "degreesCCW in boardXY from identified manufacturerTOP reference; these are review angles, NOT factory-library CPL zero or mutations",
+  "factoryLibraryZeroVerified": false,
+  "fullElectricalApplicationQualified": false
+}

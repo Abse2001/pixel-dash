@@ -7,7 +7,7 @@
     40
   ],
   "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
-  "liveGerberProcessingVerified": false,
+  "liveGerberProcessingVerified": true,
   "livePartsAvailabilityAndMatchingVerified": false,
   "livePlacementPreviewVerified": false,
   "liveQuoteFormObserved": {
@@ -19,9 +19,9 @@
     "via015hole025or030landSelectable": true,
     "autoRequiresTg155And4WireKelvin": true
   },
-  "assemblyFormBlocker": "Please upload Gerber files before proceeding to PCB Assembly",
-  "explicitThreeFileUploadApprovalPending": true,
-  "filesUploaded": false,
+  "assemblyFormBlocker": "Workflow stopped by user before terms acceptance/placement preview; no new quote authorized",
+  "explicitThreeFileUploadApprovalPending": false,
+  "filesUploaded": true,
   "orderPlaced": false,
   "paymentMade": false,
   "vendorEmailSent": false,
@@ -32,5 +32,13 @@
     "implication": "Do not assume the normal editor can create the required routed handling. Unit copper is not V-score compliant. Preserve55x40unit; independently verified routed customer-panel archive exists if used for assembly."
   },
   "noNewUnitRoutingDefectDemonstrated": true,
-  "physicalQualificationRemainsUnperformed": true
+  "physicalQualificationRemainsUnperformed": true,
+  "uploadedFileTypes": [
+    "Gerber ZIP only; BOM/CPL not uploaded"
+  ],
+  "quoteWorkflowStoppedByUser": true,
+  "offlineExactSupplierImportAuditCompleted": true,
+  "assemblyPlacementReferenceReleasePassed": false,
+  "importAudit": "evidence/import-audit/README.md",
+  "remainingAssemblyImportReview": "Seven supplier-reference TOP angle corrections plus custom CM4 header reference must be reconciled in actual assembler placement preview"
 }
