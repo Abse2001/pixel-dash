@@ -1,0 +1,6 @@
+from pathlib import Path
+import ast,json,hashlib,collections,math,re
+P=Path(__file__).parent;S=Path('/workspace/hdmi-wholeboard-si');tree=ast.parse((P/'test-semantic-gate.py').read_text());fn=next(n for n in tree.body if isinstance(n,ast.FunctionDef)and n.name=='analyze');exec(compile(ast.fix_missing_locations(ast.Module(body=[fn],type_ignores=[])),str(P/'test-semantic-gate.py'),'exec'));idx=json.load(open(S/'finalcase-index.json'))['cases'];rows=[]
+for q in idx:
+ d=S/'cases'/q['id'];r=analyze((d/'netlist.txt').read_text().splitlines(),json.load(open(d/'case.json')),json.load(open(d/'result.json')));rows.append(dict(id=q['id'],**r))
+out={'scope':'Static source/probe/all-modeled-node reachability and nonzero/source-polarity audit only. No fullDC reference for528cases, no solver or numericalreplay.','cases':rows,'count':len(rows),'necessarySemanticGatePassCount':sum(x['acceptedNecessarySemantics']for x in rows),'gateReasonCounts':dict(collections.Counter(z for x in rows for z in x['reasons'])),'notPhysicalOrProtocolPass':True};(P/'all-model-branch-admission.json').write_text(json.dumps(out,indent=2)+'\n');print({k:v for k,v in out.items()if k!='cases'});print(hashlib.sha256((P/'all-model-branch-admission.json').read_bytes()).hexdigest())

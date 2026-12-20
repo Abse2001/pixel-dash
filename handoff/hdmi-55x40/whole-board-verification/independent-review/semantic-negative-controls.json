@@ -1,0 +1,90 @@
+{
+  "scope": "Actual saved models plus tiny graph/DC mutation controls, no new time-domain/field solve or active writes.",
+  "positiveSD": {
+    "acceptedNecessarySemantics": true,
+    "reasons": [],
+    "unreachableNodeCount": 0,
+    "sourceProbePaths": {
+      "0": true
+    },
+    "idealDcComparison": {
+      "idealDcReceiverV": 3.2999999999162872,
+      "actualSavedLateV": 3.2983570365418617,
+      "relativeDifference": 0.0004978676892324745,
+      "comparisonTolerance": 0.005,
+      "scope": "Half-percent numerical sensitivity control matching producer settling proxy, not device operating tolerance. IdealwireDC valid here becauseSD_CLKhasnoDCshuntload."
+    }
+  },
+  "oldZeroRGBRejected": {
+    "acceptedNecessarySemantics": false,
+    "reasons": [
+      "receiver-outside-source-conductor-component",
+      "modeled-load-or-metal-node-outside-all-source-components",
+      "zero-or-nonfinite-excited-response"
+    ],
+    "unreachableNodeCount": 57,
+    "sourceProbePaths": {
+      "0": false
+    },
+    "idealDcComparison": null
+  },
+  "brokenSourceRouteGroundCapsUnchangedRejected": {
+    "acceptedNecessarySemantics": false,
+    "reasons": [
+      "receiver-outside-source-conductor-component",
+      "modeled-load-or-metal-node-outside-all-source-components"
+    ],
+    "unreachableNodeCount": 34,
+    "sourceProbePaths": {
+      "0": false
+    },
+    "idealDcComparison": null
+  },
+  "positiveUsbPlannedOppositeSource": {
+    "acceptedNecessarySemantics": true,
+    "reasons": [],
+    "unreachableNodeCount": 0,
+    "sourceProbePaths": {
+      "0": true,
+      "1": true
+    },
+    "idealDcComparison": null
+  },
+  "sameSignDifferentialSourceRejected": {
+    "acceptedNecessarySemantics": false,
+    "reasons": [
+      "source-sign-or-amplitude-not-planned"
+    ],
+    "unreachableNodeCount": 0,
+    "sourceProbePaths": {
+      "0": true,
+      "1": true
+    },
+    "idealDcComparison": null
+  },
+  "nonzeroReceiverButMissingLoadSpurRejected": {
+    "acceptedNecessarySemantics": false,
+    "reasons": [
+      "modeled-load-or-metal-node-outside-all-source-components"
+    ],
+    "unreachableNodeCount": 1,
+    "sourceProbePaths": {
+      "0": true
+    },
+    "idealDcComparison": null
+  },
+  "allControlsPassed": true,
+  "sourceJsonFiniteExit0DoesNotOverrideSemanticGate": true,
+  "sourceHashes": {
+    "/workspace/hdmi-wholeboard-si/cases/SD_CLK-to-card-typ/netlist.txt": "845f266b2a51278bc9b0eb0637cad799a701d00464755b1bffe16aa54648eeff",
+    "/workspace/hdmi-wholeboard-si/cases/SD_CLK-to-card-typ/case.json": "058db266cc2f6987d237e90b03579f02674f5a86256b6214537e88521c23b536",
+    "/workspace/hdmi-wholeboard-si/cases/SD_CLK-to-card-typ/result.json": "a1316f9c53768f5b8cdb94a0c99e3f87a2d48eb06a20ae7054d595e67a69285a",
+    "/workspace/hdmi-wholeboard-si/cases/SYSBOOT1-video-typ/netlist.txt": "a492eb7151aeec4ff0a249487c671712a865c1b30b95a09fde1aa53e4ff053d6",
+    "/workspace/hdmi-wholeboard-si/cases/SYSBOOT1-video-typ/case.json": "06cac60682ff0aa389b05a7f8125a78214a88a47871131f2f5878d6c88ea84fc",
+    "/workspace/hdmi-wholeboard-si/cases/SYSBOOT1-video-typ/result.json": "178500aae4a5fe7d2fb912d553c761862b00cf6287f9da6d034a2da1e30de726",
+    "/workspace/hdmi-wholeboard-si/cases/USB-HS-to-connector-typ/netlist.txt": "228f2993b5a29b7b0a932405dc31d94930432f095418927cb13e4fc1bfb9ff9b",
+    "/workspace/hdmi-wholeboard-si/cases/USB-HS-to-connector-typ/case.json": "afad3cec3cd7c05a5712963f7e240c3acc69232535031ba157abf4a140eb489a",
+    "/workspace/hdmi-wholeboard-si/cases/USB-HS-to-connector-typ/result.json": "c65be83bc437d02f8603b57e81b724fecf7f4ae9470c26579eeb0f34c2426309"
+  },
+  "physicalPass": false
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "Independent nodal DC/KCL and lumped scalar settling replay only; no new board solve or reset/calibration measurement.",
+  "actualFitted1k1kVerified": true,
+  "actualFourCaps400nFVerified": true,
+  "uniqueCases": 9,
+  "maximumKclReplayDifferenceV": 1.1102230246251565e-16,
+  "worstDeviationFromHalfActualSupplymV": 8.749849999999949,
+  "nominal1PercentSettlingMicroseconds": 921.0340371976182,
+  "calibrationNominalR49p9And240Verified": true,
+  "assumptions": [
+    "\u00b11%resistors; total\u00b13uAdeclaredleak notmanufacturerpinmaximum",
+    "1.283/1.35/1.45V sensitivitypoints notsimultaneouslyguaranteed corners",
+    "400nFnominal notmountedCeff/ESR/ESL; no reset-relative startup guarantee",
+    "No VREF tolerance/compliance or hardwarecalibration pass asserted"
+  ],
+  "physicalQualified": false,
+  "sourceSha256": {
+    "/workspace/hdmi-wholeboard-inventory/reference-bias.py": "853da03cdd58877c2203c15d36f3528c9c689e10daf5c286a28c6fc6115a0e64",
+    "/workspace/hdmi-wholeboard-inventory/reference-bias.json": "6f6f1e89b63090af0c81075a902d0d044b545d41712108e5c81a9f86ec7a5c79",
+    "/workspace/hdmi-wholeboard-inventory/population.json": "599fb663fea957a7022e4e96ad405c4b9712c9877d59d0dcbaed73d870106d93",
+    "/workspace/hdmi-wholeboard-si/net-endpoints.json": "e2b881609c8946e42bc8597682c700fa8eb37eb8aa511bfdef3b78e8311d1cb2"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "coverage": [
+    {
+      "id": "ddr-reference-bias",
+      "label": "DDR VREF, VTP and ZQ bias",
+      "kind": "static-control",
+      "status": "partial",
+      "scope": "Nine fitted-divider supply/leakage sensitivities; nominal400nF and1k/1k divider, calibration resistors checked. Not a calibrated physical receiver guarantee.",
+      "source": "downloads/reference-bias.json",
+      "sourceSha256": "6f6f1e89b63090af0c81075a902d0d044b545d41712108e5c81a9f86ec7a5c79",
+      "linkCount": 3,
+      "caseCount": 9,
+      "caseIds": [],
+      "netNames": [
+        "DDR_VREF",
+        "DDR_VTP",
+        "DDR_ZQ"
+      ],
+      "directions": [],
+      "rates": [],
+      "corners": [
+        "ratio-low",
+        "nominal",
+        "ratio-high"
+      ],
+      "limits": [
+        "Three supply points1.283/1.35/1.45V are sensitivities; no simultaneous supply/leak/cap guarantee.",
+        "Dividerresistors\u00b11%, nominalshuntC, total\u00b13uA declaredleakagefixture (notmanufacturer-establishedpinbound).",
+        "All listedcapacitors assumed linear at nominalvalue; DCbias/temp/tolerance notincluded insettling.",
+        "Lumped timeassumesinstant upstreamsource; actualreset/DDRinitializationrelative torailramp remainsunmeasured."
+      ]
+    }
+  ],
+  "cases": []
+}

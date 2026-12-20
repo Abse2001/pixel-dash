@@ -1,0 +1,96 @@
+{
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "coverage": [
+    {
+      "id": "control-pullups",
+      "label": "I\u00b2C, DDC and control pull-ups",
+      "kind": "static-control",
+      "status": "partial",
+      "scope": "13 actual fitted pull-up nodes;39 analytic load scenarios. Rise budgets established; physical bus/pin behavior remains conditional.",
+      "source": "downloads/control-results.json",
+      "sourceSha256": "aa34b4d6abd65790e6e6bb80484f4d8b9d22fe7ce0cc853e6ea034cc4b36cc82",
+      "linkCount": 13,
+      "caseCount": 39,
+      "caseIds": [],
+      "netNames": [
+        "GPIO2",
+        "GPIO3",
+        "HDMI0_CEC",
+        "HDMI0_SCL",
+        "HDMI0_SDA",
+        "HDMI_I2C_SCL",
+        "HDMI_I2C_SDA",
+        "ID_SC",
+        "ID_SD",
+        "SCL0",
+        "SCL0_OUT",
+        "SDA0",
+        "SDA0_OUT"
+      ],
+      "directions": [],
+      "rates": [
+        "100kHz configured controlI2C;400kHz sensitivity only"
+      ],
+      "corners": [
+        "20pF",
+        "100pF",
+        "400pF"
+      ],
+      "limits": [
+        "Total physical bus capacitance is not measured;20/100/400pF are sensitivities, not guaranteed fitted bounds.",
+        "Receiver sink current, thresholds, clamp tolerance, level-shifter nonlinear behavior, cable and packet timing are not qualified by the RC formula.",
+        "Standard/Fast rise flags compare only rise time; they are not I2C protocol or HDMI DDC/CEC qualification."
+      ]
+    },
+    {
+      "id": "sysboot-bias",
+      "label": "Boot straps and bias settling",
+      "kind": "static-control",
+      "status": "partial",
+      "scope": "All16physical fitted strap bits form0x4017;48declared RC/leakage cases, not hardware reset/boot proof.",
+      "source": "downloads/control-results.json",
+      "sourceSha256": "aa34b4d6abd65790e6e6bb80484f4d8b9d22fe7ce0cc853e6ea034cc4b36cc82",
+      "linkCount": 16,
+      "caseCount": 48,
+      "caseIds": [],
+      "netNames": [
+        "SYSBOOT0",
+        "SYSBOOT1",
+        "SYSBOOT10",
+        "SYSBOOT10_HDMI",
+        "SYSBOOT11",
+        "SYSBOOT11_RC",
+        "SYSBOOT12",
+        "SYSBOOT12_HDMI",
+        "SYSBOOT13",
+        "SYSBOOT14",
+        "SYSBOOT15",
+        "SYSBOOT15_RC",
+        "SYSBOOT2",
+        "SYSBOOT2_RC",
+        "SYSBOOT3",
+        "SYSBOOT4",
+        "SYSBOOT5",
+        "SYSBOOT6",
+        "SYSBOOT6_RC",
+        "SYSBOOT7",
+        "SYSBOOT8",
+        "SYSBOOT8_HDMI",
+        "SYSBOOT9",
+        "SYSBOOT9_RC"
+      ],
+      "directions": [],
+      "rates": [],
+      "corners": [
+        "light",
+        "nominal",
+        "heavy"
+      ],
+      "limits": [
+        "SYSBOOT0x4017 is physical fitted bias and declared RC envelope; hardware boot remains unmeasured.",
+        "3.3VGPIO default is fixed by actual order population; optional1.8V link is DNP."
+      ]
+    }
+  ],
+  "cases": []
+}

@@ -1,0 +1,243 @@
+{
+  "passed": true,
+  "scope": "Exact current MS107 compiled boot configuration; no hardware readback/calibration and no firmware/native changes. Ron numbers are TRM nominal factor models, not calibrated PVT guarantees.",
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "sourceParts": {
+    "U_DDR": {
+      "type": "source_component",
+      "source_component_id": "source_component_1",
+      "ftype": "simple_chip",
+      "name": "U_DDR",
+      "manufacturer_part_number": "MT41K512M16VRP-107 IT:P",
+      "supplier_part_numbers": {
+        "jlcpcb": [
+          "C2831669"
+        ]
+      },
+      "source_group_id": "source_group_0"
+    },
+    "R_VTP": {
+      "type": "source_component",
+      "source_component_id": "source_component_62",
+      "ftype": "simple_resistor",
+      "name": "R_VTP",
+      "manufacturer_part_number": "0402WGF499JTCE",
+      "supplier_part_numbers": {
+        "jlcpcb": [
+          "C25120"
+        ]
+      },
+      "resistance": 49.9,
+      "display_resistance": "49.9\u03a9",
+      "are_pins_interchangeable": true,
+      "source_group_id": "source_group_0"
+    },
+    "R_ZQ": {
+      "type": "source_component",
+      "source_component_id": "source_component_61",
+      "ftype": "simple_resistor",
+      "name": "R_ZQ",
+      "manufacturer_part_number": "RC0201FR-07240RL",
+      "supplier_part_numbers": {
+        "jlcpcb": [
+          "C155745"
+        ]
+      },
+      "resistance": 240,
+      "display_resistance": "240\u03a9",
+      "are_pins_interchangeable": true,
+      "source_group_id": "source_group_0"
+    }
+  },
+  "inputSha256": {
+    "/workspace/hdmi-release-build/output/build/uboot-2025.01/board/abse/am3354_cm4/board.c": "9a575ed2d9efd00c397270907a071e3486698284e7f3047e6c55c409641ca06c",
+    "/workspace/hdmi-release-build/output/build/uboot-2025.01/spl/board/abse/am3354_cm4/board.o": "17e65b2bb966a8b79d2abd84298b76aeaf485680fe0413f2eecec36905ac44e4",
+    "/workspace/hdmi-release-build/output/build/uboot-2025.01/spl/u-boot-spl": "089b82c84386f55382240cda06c7d77a397e27386f1977562a31a8f65faf6557",
+    "/workspace/hdmi-release-build/output/build/uboot-2025.01/spl/u-boot-spl.bin": "c52978baf08ebb16ea209d139cbf2aef3a6b06d194395bc5be483dc4f4b53525",
+    "/workspace/hdmi-release-build/output/images/MLO": "b32ea3c2a8fa7d1680aca0cd61140a97522297aa05bff5cbd0b3771d68b592b6",
+    "/workspace/hdmi-release-build/output/images/u-boot.img": "1ad575d879e57227d9db8190a05d5c140ace24db034c38ca922e8ac68241d22f",
+    "/workspace/hdmi-release-build/output/build/uboot-2025.01/.config": "58ef0d4ad2753be6ed0acbdcfbcec22b36906ec4351f0a22ae779a41c87aa105",
+    "/workspace/hdmi-release-build/output/build/uboot-2025.01/arch/arm/include/asm/emif.h": "9121f0239ce50ca3b6d099864362420b01bc38fa5a6b421c998774bfa5fce88d",
+    "/workspace/hdmi-release-build/output/build/uboot-2025.01/arch/arm/include/asm/arch-am33xx/ddr_defs.h": "4660616ba33ce503b7d0ab5afeeae849961049fbf52c48d842481df7265c3b27",
+    "/workspace/hdmi-release-build/output/build/uboot-2025.01/arch/arm/mach-omap2/am33xx/ddr.c": "eb4908aec03cabd8c12850835da70ad112e8072a65919e4d0066354b53ef8d17",
+    "/workspace/hdmi-release-build/output/build/uboot-2025.01/arch/arm/mach-omap2/am33xx/emif4.c": "1454c2e00e813b541cbe72c0e56a555819697b1dcfb9e50243d597122a4500d9",
+    "/workspace/hdmi-release-build/output/build/uboot-2025.01/arch/arm/mach-omap2/am33xx/clock_am33xx.c": "7132838555283de3ebfc919216b1a11e8d02d30b4c4fc8da0d2ae5502a687378"
+  },
+  "compiledLiterals": {
+    "io": {
+      "addressHex": "0x403009d4",
+      "bareBinaryOffset": 67028,
+      "bytesHex": "8b0100008b0100008b0100008b0100008b010000000000000000000000000000",
+      "sha256": "cf89a1b83ad8369524854890d3f4ce585a094a3dd06ad816584cf42227d66d7e",
+      "words": [
+        395,
+        395,
+        395,
+        395,
+        395,
+        0,
+        0,
+        0
+      ]
+    },
+    "emif": {
+      "addressHex": "0x40300958",
+      "bareBinaryOffset": 66904,
+      "bytesHex": "0000000000000000b253c061000000001806000000000000dbd4aa0ada7f8f26bf881f501414140000000000e44b075000000000000000000700100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "sha256": "e4a8b83c0653d090f3b0e2ab66e21f383b07b8bbec84ad22e7e41a79bfd47f2f",
+      "words": [
+        0,
+        0,
+        1639994290,
+        0,
+        1560,
+        0,
+        178967771,
+        646938586,
+        1344243903,
+        1315860,
+        0,
+        1342655460,
+        0,
+        0,
+        1048583,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "data": {
+      "addressHex": "0x40300a24",
+      "bareBinaryOffset": 67108,
+      "bytesHex": "38000000440000000000000000000000940000007d000000",
+      "sha256": "f5b8fc66603fd7f6ca68cb20eeca243f930b5935acd7cfa20f5f4476780c1944",
+      "words": [
+        56,
+        68,
+        0,
+        0,
+        148,
+        125
+      ]
+    },
+    "cmd": {
+      "addressHex": "0x403009f4",
+      "bareBinaryOffset": 67060,
+      "bytesHex": "800000000000000000000000000000008000000000000000000000000000000080000000000000000000000000000000",
+      "sha256": "2a5951451f6c9523c75331067a3c7e6d5188210230d05f820a88af98864bffb1",
+      "words": [
+        128,
+        0,
+        0,
+        0,
+        128,
+        0,
+        0,
+        0,
+        128,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "emifFields": {
+    "freq": "0x0",
+    "sdram_config_init": "0x0",
+    "sdram_config": "0x61c053b2",
+    "sdram_config2": "0x0",
+    "ref_ctrl": "0x618",
+    "ref_ctrl_final": "0x0",
+    "sdram_tim1": "0xaaad4db",
+    "sdram_tim2": "0x268f7fda",
+    "sdram_tim3": "0x501f88bf",
+    "ocp_config": "0x141414",
+    "read_idle_ctrl": "0x0",
+    "zq_config": "0x50074be4",
+    "temp_alert_config": "0x0",
+    "emif_ddr_phy_ctlr_1_init": "0x0",
+    "emif_ddr_phy_ctlr_1": "0x100007",
+    "emif_ddr_ext_phy_ctrl_1": "0x0",
+    "emif_ddr_ext_phy_ctrl_2": "0x0",
+    "emif_ddr_ext_phy_ctrl_3": "0x0",
+    "emif_ddr_ext_phy_ctrl_4": "0x0",
+    "emif_ddr_ext_phy_ctrl_5": "0x0",
+    "emif_rd_wr_lvl_rmp_win": "0x0",
+    "emif_rd_wr_lvl_rmp_ctl": "0x0",
+    "emif_rd_wr_lvl_ctl": "0x0",
+    "emif_rd_wr_exec_thresh": "0x0",
+    "emif_prio_class_serv_map": "0x0",
+    "emif_connect_id_serv_1_map": "0x0",
+    "emif_connect_id_serv_2_map": "0x0",
+    "emif_cos_config": "0x0",
+    "emif_ecc_ctrl_reg": "0x0",
+    "emif_ecc_address_range_1": "0x0",
+    "emif_ecc_address_range_2": "0x0"
+  },
+  "modeRegisters": {
+    "MR1hex": "0x4",
+    "MR2hex": "0x400",
+    "RTTnomCode": 1,
+    "dynamicODTcode": 2,
+    "DRAMdriveCode": 0,
+    "RTTnomOhm": 60.0,
+    "RTTwriteDynamicOhm": 120.0,
+    "DRAMreadDriveNominalOhm": 40.0,
+    "writeModelLimitation": "120ohm is active dynamic-write window only; nominal60ohm/turn-on/off/turnaround states require separate timing/behavior modeling."
+  },
+  "processorIO": {
+    "registerHex": "0x18b",
+    "allFiveIORegistersAgree": true,
+    "addrDataImpedanceCode": 3,
+    "clockDqsImpedanceCode": 4,
+    "addrDataNominalOhm": 49.9,
+    "clockDqsNominalOhm": 43.912,
+    "slewCode": 1,
+    "clockSlewCode": 1,
+    "slewName": "Slow",
+    "numericRiseFallGuaranteeEstablished": false
+  },
+  "geometry": {
+    "rowAddressBits": 16,
+    "columnAddressBits": 10,
+    "banks": 8,
+    "dataWidthBits": 16,
+    "ranks": 1,
+    "computedPhysicalCapacityBytes": 1073741824,
+    "old5332RowBits": 15,
+    "scope": "Field decode agrees with exact two4Gb-x8 single-rank TwinDie part; row field applicability depends on selected bank/address mapping. Runtime1GiB alias/data test is compiled, not executed."
+  },
+  "clock": {
+    "oscillatorMHz": 24,
+    "compiledPll24MHzRow": [
+      50,
+      2,
+      1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "pllSymbolAddressHex": "0x40300404",
+    "DDRclockMHz": 400.0,
+    "dataRateMTps": 800.0,
+    "boardOscillatorOrJitterMeasured": false
+  },
+  "MLOcontainsExactBareSPL": true,
+  "sourceObjectLinkedElfBareAndMLOconstantsAgree": true,
+  "hardwareTested": false,
+  "firmwareChanged": false
+}

@@ -1,0 +1,41 @@
+Passive frozen-duty outputLC load-release sensitivity
+V0 s0 0 1.35
+R0 s0 l0 0.1
+L0 l0 o0 2.2e-06
+RESR0 o0 c0 0.005
+C0 c0 0 5e-06
+I0 o0 0 PWL(0 0.6 20u 0.6 20.001u 0 200u 0)
+V1 s1 0 1.1
+R1 s1 l1 0.1
+L1 l1 o1 2.2e-06
+RESR1 o1 c1 0.005
+C1 c1 0 5e-06
+I1 o1 0 PWL(0 1.0 20u 1.0 20.001u 0 200u 0)
+V2 s2 0 1.1
+R2 s2 l2 0.1
+L2 l2 o2 2.2e-06
+RESR2 o2 c2 0.005
+C2 c2 0 5e-06
+I2 o2 0 PWL(0 0.4 20u 0.4 20.001u 0 200u 0)
+V3 s3 0 3.3
+R3 s3 l3 0.1
+L3 l3 o3 2.2e-06
+RESR3 o3 c3 0.005
+C3 c3 0 5e-06
+I3 o3 0 PWL(0 0.6176887544483985 20u 0.6176887544483985 20.001u 0 200u 0)
+V4 s4 0 1.8
+R4 s4 l4 0.1
+L4 l4 o4 2.2e-06
+RESR4 o4 c4 0.005
+C4 c4 0 5e-06
+I4 o4 0 PWL(0 0.60061 20u 0.60061 20.001u 0 200u 0)
+Ictl 0 ctl PWL(0 0 1u 0 1.001u .001)
+Rctl ctl 0 100
+.control
+set wr_singlescale
+set wr_vecnames
+tran 20n 200u
+wrdata /workspace/hdmi-wholeboard-power/passive-output.dat v(o0) v(o1) v(o2) v(o3) v(o4) v(ctl)
+.quit
+.endc
+.end

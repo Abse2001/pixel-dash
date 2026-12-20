@@ -1,0 +1,91 @@
+{
+  "scope": "Correction/clarification of frozen peer amplitude wording; independent ideal balanced-divider arithmetic, no new channel solver or active writes.",
+  "correctsPriorReceiptSha256": "364d05b4e38cfae558560980dd226326f4641680312a8f91240b1ca0cc9dc7fa",
+  "USBidealDividerControl": {
+    "openCircuitPerLegIncrementV": 0.8,
+    "openCircuitDifferentialIncrementV": 1.6,
+    "sourceOhmEachLeg": 45,
+    "terminationOhmEachLeg": 45,
+    "loadedPerLegIncrementV": [
+      0.4,
+      -0.4
+    ],
+    "loadedDifferentialIncrementV": 0.8,
+    "centeredDifferentialBeforeAfterV": [
+      -0.4,
+      0.4
+    ],
+    "centeredPhysicalLegBeforeAfterV": {
+      "P": [
+        -0.2,
+        0.2
+      ],
+      "N": [
+        0.2,
+        -0.2
+      ]
+    },
+    "dcCommonModeUnknown": true,
+    "notActualPhySwingOrCompliance": true
+  },
+  "DDRclockComplementaryTransition": {
+    "perLegIncrementV": 1.35,
+    "openCircuitDifferentialIncrementV": 2.7,
+    "centeredDifferentialBeforeAfterV": [
+      -1.35,
+      1.35
+    ],
+    "physicalRailComplementaryBeforeV": {
+      "P": 0.0,
+      "N": 1.35
+    },
+    "physicalRailComplementaryAfterV": {
+      "P": 1.35,
+      "N": 0.0
+    },
+    "commonModeV": 0.675,
+    "termination": null,
+    "sourceAndReceiverNonlinearBehaviorUnmodeled": true
+  },
+  "allScalarControlsPass": true,
+  "actualUsbResultsAvailableAtReview": [
+    {
+      "id": "USB-HS-from-connector",
+      "resultSha256": "1faf85578982d4682cd4600bb5b0e0450f02bfe4fadfe0ccdb62bf35e2b1239a",
+      "lateDifferentialIncrementV": 0.7976561124761503,
+      "ioScenario": {
+        "v": 0.8,
+        "ron": 45,
+        "rt": 45,
+        "cin": 3,
+        "tr": 500,
+        "rate": 480,
+        "contract": "GenericUSB2HS differentialstep.8V,45ohm eachleg/500psedge. NoactualPHY/cable/device model;connectorinputnotfittedexternalUSBendpoint."
+      }
+    },
+    {
+      "id": "USB-HS-to-connector",
+      "resultSha256": "a92b6fbaba4cacb206b29722b68a44ab774a5a91fc0fecc499a5f7d7c017b53c",
+      "lateDifferentialIncrementV": 0.797652551217341,
+      "ioScenario": {
+        "v": 0.8,
+        "ron": 45,
+        "rt": 45,
+        "cin": 3,
+        "tr": 500,
+        "rate": 480,
+        "contract": "GenericUSB2HS differentialstep.8V,45ohm eachleg/500psedge. NoactualPHY/cable/device model;connectorinputnotfittedexternalUSBendpoint."
+      }
+    }
+  ],
+  "actualResultComparisonPerformed": true,
+  "conclusion": "2*io.v in paired open-circuit source increment is NOT itself a modeling defect. USB45/45 divider gives0.8V loaded differential change, centered\u22120.4\u2192+0.4V. Un-terminatedDDR1.35V complementary rails give2.7V differential change, centered\u22121.35\u2192+1.35V. Do NOT blanket-half amplitudes. Frozen review rawsource scope must not be read as claiming loadedUSB1.6V.",
+  "centeringCaution": "Incremental\u0394V is not absolute differentialV. Physical initial state/commonmode/driveroffset and direction/termination must be supplied before electrical mask comparison; scalarideal reconstruction does not establish actualPHY receiver compliance.",
+  "usbCenteredLegCaution": "The listed centered leg incremental coordinates omit arbitrary commonmode; physicalUSBcommonmode remains unspecified.",
+  "sources": {
+    "/workspace/hdmi-wholeboard-si/expanded-case-index.json": "24adfb124836e5dc85d50e4d92401309f51356900b8d8fc2a8e2dcbdda4a891e",
+    "/workspace/hdmi-wholeboard-si/channel-runner-v2.py": "61c681884307397bd992fb20ad51a39b20762f7ce4cb7a92eaafa2682e22a773"
+  },
+  "DqsRonFindingUnchanged": true,
+  "physicalPass": false
+}

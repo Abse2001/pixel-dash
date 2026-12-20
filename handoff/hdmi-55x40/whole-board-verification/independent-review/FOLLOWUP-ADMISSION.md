@@ -1,0 +1,9 @@
+# VREF and final SI output admission
+
+`review-reference.py` independently checks fitted1k/1k connections toDDRrail/GND, four100nF shunts, all nine divider supply/leakage scenarios using nodal KCL rather than the producer ratio expression. Result agrees within floating-point rounding: maximum8.74985mV deviation from half actual supply, nominal1%-settling921.034us. ±1%R/±3uA leakage/nominalC/supply points remain declared sensitivities, not chip-PVT/reset guarantees. VTP49.9Ω andZQ240Ω nominal calibration inputs match; no hardware calibration pass.
+
+After SI's freeze, `admit-si-results.py` read and admitted all528 actual saved numerical case records:504 corrected main cases and24 separate carrier segments. All29 rejected initial model IDs are excluded. The corrected DQS-write nominal43.912Ω and scaled corners,1.35VDDR and absence of address/clock receive-RTT are checked. Every plan/case/native/population/netlist and all seven executed model-source hashes match.
+
+Each of528 compactNPZs contains601 finite samples, strict increasing times and exact first/last modeled boundaries. Counts are452×10ns,70×20ns and6×40ns. All528 final-index result/plan/compact hashes and summary counts match independently. No saved case fails its producer's settling proxy. This verifies actual result identity, finite data and time-window retention; it does NOT independently recompute full-rate tails from downsampled samples, rerun numerical channels or establish protocol/eye/setup-hold/physical success. Completion means conditional case execution coverage.
+
+The earlier frozen review and amplitude addendum remain unchanged. New receipts are `reference-bias-peer.json` and `si-final-admission.json`; `followup-manifest.json` covers this follow-up only. No active batch outputs, board, firmware or canonical repository files were changed.

@@ -1,0 +1,4669 @@
+{
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "revision": "original4f defaultGPIO3.3/265fitted; optional1.8historicalseparate",
+  "powerNetInventory": [
+    {
+      "net": "GND",
+      "classification": "ground-return",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "VDDS_DDR",
+      "classification": "supply",
+      "nativeIsPower": true,
+      "dcCovered": true
+    },
+    {
+      "net": "GPIO_IO",
+      "classification": "supply",
+      "nativeIsPower": false,
+      "dcCovered": true
+    },
+    {
+      "net": "VDD_1V8",
+      "classification": "supply",
+      "nativeIsPower": true,
+      "dcCovered": true
+    },
+    {
+      "net": "VDD_CORE",
+      "classification": "supply",
+      "nativeIsPower": true,
+      "dcCovered": true
+    },
+    {
+      "net": "VDDS_RTC",
+      "classification": "supply",
+      "nativeIsPower": true,
+      "dcCovered": true
+    },
+    {
+      "net": "VDD_MPU",
+      "classification": "supply",
+      "nativeIsPower": true,
+      "dcCovered": true
+    },
+    {
+      "net": "PMIC_LDO2",
+      "classification": "supply",
+      "nativeIsPower": false,
+      "dcCovered": true
+    },
+    {
+      "net": "VDD_3V3",
+      "classification": "supply",
+      "nativeIsPower": true,
+      "dcCovered": true
+    },
+    {
+      "net": "OSC0_IN",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "OSC0_OUT",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "DDR_VREF",
+      "classification": "supply",
+      "nativeIsPower": true,
+      "dcCovered": false
+    },
+    {
+      "net": "PMIC_POWER_EN",
+      "classification": "sequencing-control",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "RTC_PWRONRST_N",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "EXT_WAKEUP",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "NMI_N",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "SYSBOOT0",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "SYSBOOT1",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "SYSBOOT2",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "SYSBOOT3",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "SYSBOOT4",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "SYSBOOT5",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "SYSBOOT6",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "SYSBOOT7",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "SYSBOOT8",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "SYSBOOT9",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "SYSBOOT11",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "SYSBOOT12",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "SYSBOOT13",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "SYSBOOT14",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "SYSBOOT15",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "CAMERA_GPIO",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "GPIO2",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "GPIO3",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "ID_SC",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "ID_SD",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "NEXTRST",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "PI_LED_NPWR",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "PI_NLED_ACTIVITY",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "CPU_PORZ",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "SCL0",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "SDA0",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "SD_PWR_ON",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "USB0_ID",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "VIN_5V",
+      "classification": "supply",
+      "nativeIsPower": true,
+      "dcCovered": true
+    },
+    {
+      "net": "LCD_DE",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "LCD_HSYNC",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "LCD_VSYNC",
+      "classification": "signal-or-other",
+      "nativeIsPower": true,
+      "dcCovered": false
+    },
+    {
+      "net": "HDMI_I2C_SCL",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "HDMI_RST_N",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "HDMI_I2C_SDA",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "VSYS",
+      "classification": "supply",
+      "nativeIsPower": true,
+      "dcCovered": true
+    },
+    {
+      "net": "PMIC_BAT",
+      "classification": "reference-bias-or-float",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "PMIC_AC",
+      "classification": "supply",
+      "nativeIsPower": false,
+      "dcCovered": true
+    },
+    {
+      "net": "GLOBAL_EN",
+      "classification": "sequencing-control",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "RUN_PG",
+      "classification": "sequencing-control",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "CM4_FB3",
+      "classification": "feedback",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "CM4_3V3",
+      "classification": "supply",
+      "nativeIsPower": true,
+      "dcCovered": true
+    },
+    {
+      "net": "CM4_EN1V8",
+      "classification": "sequencing-control",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "CM4_FB1",
+      "classification": "feedback",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "CM4_1V8",
+      "classification": "supply",
+      "nativeIsPower": true,
+      "dcCovered": true
+    },
+    {
+      "net": "SYSBOOT10_HDMI",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "CM4_DUMP_GATE",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "CM4_DUMP_DRAIN",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "NEXTRST_OUT",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "NEXTRST_MR",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "EXTRST_CT",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "SD_PWR_ON_OUT",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "CAMERA_GPIO_OUT",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "PI_LED_NPWR_OUT",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "PI_NLED_ACTIVITY_OUT",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "SDA0_OUT",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "SCL0_OUT",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "GPIO_1V8",
+      "classification": "supply",
+      "nativeIsPower": true,
+      "dcCovered": false
+    },
+    {
+      "net": "HDMI_3V3",
+      "classification": "supply",
+      "nativeIsPower": true,
+      "dcCovered": true
+    },
+    {
+      "net": "HDMI_AVDD33",
+      "classification": "supply",
+      "nativeIsPower": false,
+      "dcCovered": true
+    },
+    {
+      "net": "HDMI_1V2",
+      "classification": "supply",
+      "nativeIsPower": true,
+      "dcCovered": true
+    },
+    {
+      "net": "HDMI_AVDD12",
+      "classification": "supply",
+      "nativeIsPower": false,
+      "dcCovered": true
+    },
+    {
+      "net": "HDMI0_HOTPLUG",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "HDMI0_SDA",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "HDMI0_SCL",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "HDMI0_CEC",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    },
+    {
+      "net": "USB_ID_CARRIER",
+      "classification": "signal-or-other",
+      "nativeIsPower": false,
+      "dcCovered": false
+    }
+  ],
+  "railCountDc": 17,
+  "rails": [
+    {
+      "net": "VDD_CORE",
+      "nominalV": 1.1,
+      "dcScenarios": [
+        {
+          "id": "carrier3v3_600mA",
+          "receiptSha256": "8a879dfeadbc7d98bb2e2e231c343e6693c07a65a932e9143b30f0d165cc6b14",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "V_SRC_VDD_CORE",
+          "currentA": 0.4,
+          "worstCopperDropMv": 18.771344071594108,
+          "lowDcV": 1.0592286559284059,
+          "highDcV": 1.1330000000000002,
+          "receiptModelFailureList": []
+        },
+        {
+          "id": "carrier1v8_600mA",
+          "receiptSha256": "f07b49fc97796b924ff17636db565dec7df11f2bfc8a456ca420cc1d2cfb9310",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "V_SRC_VDD_CORE",
+          "currentA": 0.4,
+          "worstCopperDropMv": 18.771344071594108,
+          "lowDcV": 1.0592286559284059,
+          "highDcV": 1.1330000000000002,
+          "receiptModelFailureList": []
+        }
+      ],
+      "native4fCopperEquivalentTo035": true,
+      "localDirectNetNominalCaps": [
+        {
+          "ref": "C_PMIC_OUT3",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_CORE"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_F7",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_CORE"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_N8",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_CORE"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_N9",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_CORE"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_N12",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_CORE"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_G6",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_CORE"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_K6",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_CORE"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_G7",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_CORE"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_L7",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_CORE"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_G10",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_CORE"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_J12",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_CORE"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_BULK_CORE1",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_CORE"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_BULK_CORE2",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_CORE"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        }
+      ],
+      "groundReturnIrDropIncluded": false,
+      "closedLoopTransientEstablished": false
+    },
+    {
+      "net": "VDD_MPU",
+      "nominalV": 1.1,
+      "dcScenarios": [
+        {
+          "id": "carrier3v3_600mA",
+          "receiptSha256": "8a879dfeadbc7d98bb2e2e231c343e6693c07a65a932e9143b30f0d165cc6b14",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "V_SRC_VDD_MPU",
+          "currentA": 1.0,
+          "worstCopperDropMv": 12.358284668827832,
+          "lowDcV": 1.0656417153311721,
+          "highDcV": 1.1330000000000002,
+          "receiptModelFailureList": []
+        },
+        {
+          "id": "carrier1v8_600mA",
+          "receiptSha256": "f07b49fc97796b924ff17636db565dec7df11f2bfc8a456ca420cc1d2cfb9310",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "V_SRC_VDD_MPU",
+          "currentA": 1.0,
+          "worstCopperDropMv": 12.358284668827832,
+          "lowDcV": 1.0656417153311721,
+          "highDcV": 1.1330000000000002,
+          "receiptModelFailureList": []
+        }
+      ],
+      "native4fCopperEquivalentTo035": true,
+      "localDirectNetNominalCaps": [
+        {
+          "ref": "C_PMIC_OUT2",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_MPU"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_F11",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_MPU"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_F12",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_MPU"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_H13",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_MPU"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_BULK_MPU",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_MPU"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_X_MPU_1",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_MPU"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_X_MPU_2",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_MPU"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        }
+      ],
+      "groundReturnIrDropIncluded": false,
+      "closedLoopTransientEstablished": false
+    },
+    {
+      "net": "VDDS_DDR",
+      "nominalV": 1.35,
+      "dcScenarios": [
+        {
+          "id": "carrier3v3_600mA",
+          "receiptSha256": "8a879dfeadbc7d98bb2e2e231c343e6693c07a65a932e9143b30f0d165cc6b14",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "V_SRC_VDDS_DDR",
+          "currentA": 0.6,
+          "worstCopperDropMv": 15.17887006015273,
+          "lowDcV": 1.3078211299398472,
+          "highDcV": 1.3905,
+          "receiptModelFailureList": []
+        },
+        {
+          "id": "carrier1v8_600mA",
+          "receiptSha256": "f07b49fc97796b924ff17636db565dec7df11f2bfc8a456ca420cc1d2cfb9310",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "V_SRC_VDDS_DDR",
+          "currentA": 0.6,
+          "worstCopperDropMv": 15.17887006015273,
+          "lowDcV": 1.3078211299398472,
+          "highDcV": 1.3905,
+          "receiptModelFailureList": []
+        }
+      ],
+      "native4fCopperEquivalentTo035": true,
+      "localDirectNetNominalCaps": [
+        {
+          "ref": "C_PMIC_OUT1",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_RAM_K8",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_RAM_H2",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_RAM_R1",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_RAM_R9",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_RAM_G7",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_RAM_N1",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_RAM_D2",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_RAM_N9",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_RAM_D9",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_RAM_A8",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_RAM_F1",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_RAM_H9",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_CPU_U1",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_CPU_U2",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_CPU_U3",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_CPU_X4",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_BULK_DDR_CPU1",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_BULK_DDR_CPU2",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_BULK_DDR_RAM1",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_BULK_DDR_RAM2",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_CPU_U4",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_CPU_U5",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_CPU_U6",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_CPU_U7",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_CPU_U8",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_CPU_T10",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_CPU_T11",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_CPU_T12",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_CPU_T13",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_CPU_T14",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_CPU_T15",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_CPU_T16",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_CPU_T17",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_CPU_T18",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_CPU_T19",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HS_CPU_T20",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_RETURN_DDR_1",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_RETURN_DDR_2",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_RETURN_DDR_3",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_DDR"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        }
+      ],
+      "groundReturnIrDropIncluded": false,
+      "closedLoopTransientEstablished": false
+    },
+    {
+      "net": "VDD_1V8",
+      "nominalV": 1.8,
+      "dcScenarios": [
+        {
+          "id": "carrier3v3_600mA",
+          "receiptSha256": "8a879dfeadbc7d98bb2e2e231c343e6693c07a65a932e9143b30f0d165cc6b14",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "U_PMIC.pin40",
+          "currentA": 0.175,
+          "worstCopperDropMv": 13.79937936328534,
+          "lowDcV": 1.7142006206367146,
+          "highDcV": 1.872,
+          "receiptModelFailureList": []
+        },
+        {
+          "id": "carrier1v8_600mA",
+          "receiptSha256": "f07b49fc97796b924ff17636db565dec7df11f2bfc8a456ca420cc1d2cfb9310",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "U_PMIC.pin40",
+          "currentA": 0.175,
+          "worstCopperDropMv": 13.79937936328534,
+          "lowDcV": 1.7142006206367146,
+          "highDcV": 1.872,
+          "receiptModelFailureList": []
+        }
+      ],
+      "native4fCopperEquivalentTo035": true,
+      "localDirectNetNominalCaps": [
+        {
+          "ref": "C_PMIC_LS1",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_1V8"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_F9",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_1V8"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_N6",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_1V8"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_K13",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_1V8"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_B9",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_1V8"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_R10",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_1V8"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_R11",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_1V8"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_H15",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_1V8"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_N16",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_1V8"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_BULK_1V8",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_1V8"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_BULK_1V8_2",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_1V8"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_X_1V8_1",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_1V8"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_X_1V8_2",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_1V8"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_X_1V8_3",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_1V8"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        }
+      ],
+      "groundReturnIrDropIncluded": false,
+      "closedLoopTransientEstablished": false
+    },
+    {
+      "net": "PMIC_LDO2",
+      "nominalV": 3.3,
+      "dcScenarios": [
+        {
+          "id": "carrier3v3_600mA",
+          "receiptSha256": "8a879dfeadbc7d98bb2e2e231c343e6693c07a65a932e9143b30f0d165cc6b14",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "U_PMIC.pin1",
+          "currentA": 0.05,
+          "worstCopperDropMv": 12.168720464140383,
+          "lowDcV": 3.1558312795358594,
+          "highDcV": 3.432,
+          "receiptModelFailureList": []
+        },
+        {
+          "id": "carrier1v8_600mA",
+          "receiptSha256": "f07b49fc97796b924ff17636db565dec7df11f2bfc8a456ca420cc1d2cfb9310",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "U_PMIC.pin1",
+          "currentA": 0.05,
+          "worstCopperDropMv": 12.168720464140383,
+          "lowDcV": 3.1558312795358594,
+          "highDcV": 3.432,
+          "receiptModelFailureList": []
+        }
+      ],
+      "native4fCopperEquivalentTo035": true,
+      "localDirectNetNominalCaps": [
+        {
+          "ref": "C_PMIC_LDO2",
+          "mpn": "CL05A225MQ5NSNC",
+          "nominalFarad": 2.2e-06,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "PMIC_LDO2"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_P10",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "PMIC_LDO2"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_P11",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "PMIC_LDO2"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_BANK2_BULK",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "PMIC_LDO2"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        }
+      ],
+      "groundReturnIrDropIncluded": false,
+      "closedLoopTransientEstablished": false
+    },
+    {
+      "net": "VDD_3V3",
+      "nominalV": 3.3,
+      "dcScenarios": [
+        {
+          "id": "carrier3v3_600mA",
+          "receiptSha256": "8a879dfeadbc7d98bb2e2e231c343e6693c07a65a932e9143b30f0d165cc6b14",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "U_PMIC.pin43",
+          "currentA": 0.3840999913317573,
+          "worstCopperDropMv": 17.40769940935864,
+          "lowDcV": 3.150592300590641,
+          "highDcV": 3.432,
+          "receiptModelFailureList": []
+        },
+        {
+          "id": "carrier1v8_600mA",
+          "receiptSha256": "f07b49fc97796b924ff17636db565dec7df11f2bfc8a456ca420cc1d2cfb9310",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "U_PMIC.pin43",
+          "currentA": 0.3840999913317573,
+          "worstCopperDropMv": 17.40769940935864,
+          "lowDcV": 3.150592300590641,
+          "highDcV": 3.432,
+          "receiptModelFailureList": []
+        }
+      ],
+      "native4fCopperEquivalentTo035": true,
+      "localDirectNetNominalCaps": [
+        {
+          "ref": "C_PMIC_LS2",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_3V3"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_N15",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_3V3"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_X_3V3_3",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_3V3"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_GPIO_LDO_IN",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDD_3V3"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        }
+      ],
+      "groundReturnIrDropIncluded": false,
+      "closedLoopTransientEstablished": false
+    },
+    {
+      "net": "GPIO_IO",
+      "nominalV": 3.3,
+      "dcScenarios": [
+        {
+          "id": "carrier3v3_600mA",
+          "receiptSha256": "8a879dfeadbc7d98bb2e2e231c343e6693c07a65a932e9143b30f0d165cc6b14",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "R_GPIO_3V3.pin2",
+          "currentA": 0.25397036170212767,
+          "worstCopperDropMv": 7.603427949085656,
+          "lowDcV": 3.140195198662832,
+          "highDcV": 3.432,
+          "receiptModelFailureList": []
+        },
+        {
+          "id": "carrier1v8_600mA",
+          "receiptSha256": "f07b49fc97796b924ff17636db565dec7df11f2bfc8a456ca420cc1d2cfb9310",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "R_GPIO_3V3.pin2",
+          "currentA": 0.25397036170212767,
+          "worstCopperDropMv": 7.603427949085656,
+          "lowDcV": 3.140195198662832,
+          "highDcV": 3.432,
+          "receiptModelFailureList": []
+        }
+      ],
+      "native4fCopperEquivalentTo035": true,
+      "localDirectNetNominalCaps": [
+        {
+          "ref": "C_P7",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "GPIO_IO"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_L14",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "GPIO_IO"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_BULK_3V3",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "GPIO_IO"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_X_3V3_1",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "GPIO_IO"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_X_3V3_2",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "GPIO_IO"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_TX_A",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "GPIO_IO"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_I2C_A",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "GPIO_IO"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_CPU_COLD",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "GPIO_IO"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_CPU_WARM",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "GPIO_IO"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HDMI_P1",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "GPIO_IO"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HDMI_P34",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "GPIO_IO"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        }
+      ],
+      "groundReturnIrDropIncluded": false,
+      "closedLoopTransientEstablished": false
+    },
+    {
+      "net": "CM4_3V3",
+      "nominalV": 3.3,
+      "dcScenarios": [
+        {
+          "id": "carrier3v3_600mA",
+          "receiptSha256": "8a879dfeadbc7d98bb2e2e231c343e6693c07a65a932e9143b30f0d165cc6b14",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "V_SRC_CM4_3V3",
+          "currentA": 0.6176887544483985,
+          "worstCopperDropMv": 5.499604470855117,
+          "lowDcV": 3.218379768412792,
+          "highDcV": 3.379424336383005,
+          "receiptModelFailureList": []
+        },
+        {
+          "id": "carrier1v8_600mA",
+          "receiptSha256": "f07b49fc97796b924ff17636db565dec7df11f2bfc8a456ca420cc1d2cfb9310",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "V_SRC_CM4_3V3",
+          "currentA": 0.017688754448398576,
+          "worstCopperDropMv": 4.5702814415528925,
+          "lowDcV": 3.2210833108520323,
+          "highDcV": 3.379424336383005,
+          "receiptModelFailureList": []
+        }
+      ],
+      "native4fCopperEquivalentTo035": true,
+      "localDirectNetNominalCaps": [
+        {
+          "ref": "C_CM4_3V3_OUT",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "CM4_3V3",
+            "GND"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_EXTRST",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "CM4_3V3",
+            "GND"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_TX_B",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "CM4_3V3",
+            "GND"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_I2C_B",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "CM4_3V3",
+            "GND"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_CARRIER_DISCHARGE",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "CM4_3V3",
+            "GND"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        }
+      ],
+      "groundReturnIrDropIncluded": false,
+      "closedLoopTransientEstablished": false
+    },
+    {
+      "net": "CM4_1V8",
+      "nominalV": 1.8,
+      "dcScenarios": [
+        {
+          "id": "carrier3v3_600mA",
+          "receiptSha256": "8a879dfeadbc7d98bb2e2e231c343e6693c07a65a932e9143b30f0d165cc6b14",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "V_SRC_CM4_1V8",
+          "currentA": 0.00061,
+          "worstCopperDropMv": 0.003969418080006963,
+          "lowDcV": 1.7599284354482017,
+          "highDcV": 1.8402487183872,
+          "receiptModelFailureList": []
+        },
+        {
+          "id": "carrier1v8_600mA",
+          "receiptSha256": "f07b49fc97796b924ff17636db565dec7df11f2bfc8a456ca420cc1d2cfb9310",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "V_SRC_CM4_1V8",
+          "currentA": 0.60061,
+          "worstCopperDropMv": 3.2081939785232447,
+          "lowDcV": 1.7567173987934026,
+          "highDcV": 1.8402458756948967,
+          "receiptModelFailureList": []
+        }
+      ],
+      "native4fCopperEquivalentTo035": true,
+      "localDirectNetNominalCaps": [
+        {
+          "ref": "C_CM4_1V8_OUT",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "CM4_1V8",
+            "GND"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        }
+      ],
+      "groundReturnIrDropIncluded": false,
+      "closedLoopTransientEstablished": false
+    },
+    {
+      "net": "VDDS_RTC",
+      "nominalV": 1.8,
+      "dcScenarios": [
+        {
+          "id": "carrier3v3_600mA",
+          "receiptSha256": "8a879dfeadbc7d98bb2e2e231c343e6693c07a65a932e9143b30f0d165cc6b14",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "U_PMIC.pin3",
+          "currentA": 0.00602,
+          "worstCopperDropMv": 1.843019124125813,
+          "lowDcV": 1.726156980875874,
+          "highDcV": 1.872,
+          "receiptModelFailureList": []
+        },
+        {
+          "id": "carrier1v8_600mA",
+          "receiptSha256": "f07b49fc97796b924ff17636db565dec7df11f2bfc8a456ca420cc1d2cfb9310",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "U_PMIC.pin3",
+          "currentA": 0.00602,
+          "worstCopperDropMv": 1.843019124125813,
+          "lowDcV": 1.726156980875874,
+          "highDcV": 1.872,
+          "receiptModelFailureList": []
+        }
+      ],
+      "native4fCopperEquivalentTo035": true,
+      "localDirectNetNominalCaps": [
+        {
+          "ref": "C_PMIC_LDO1",
+          "mpn": "CL05A225MQ5NSNC",
+          "nominalFarad": 2.2e-06,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_RTC"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_RUNPG",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_RTC"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_VDDS_RTC",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_RTC"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_CM4_PG3",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_RTC"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_CM4_PG1",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VDDS_RTC"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        }
+      ],
+      "groundReturnIrDropIncluded": false,
+      "closedLoopTransientEstablished": false
+    },
+    {
+      "net": "VIN_5V",
+      "nominalV": 5.0,
+      "dcScenarios": [
+        {
+          "id": "carrier3v3_600mA",
+          "receiptSha256": "8a879dfeadbc7d98bb2e2e231c343e6693c07a65a932e9143b30f0d165cc6b14",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": [
+            "J1.pin77",
+            "J1.pin79",
+            "J1.pin81",
+            "J1.pin83",
+            "J1.pin85",
+            "J1.pin87"
+          ],
+          "currentA": 1.8353543647912567,
+          "worstCopperDropMv": 95.39014921604347,
+          "lowDcV": null,
+          "highDcV": null,
+          "receiptModelFailureList": []
+        },
+        {
+          "id": "carrier1v8_600mA",
+          "receiptSha256": "f07b49fc97796b924ff17636db565dec7df11f2bfc8a456ca420cc1d2cfb9310",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": [
+            "J1.pin77",
+            "J1.pin79",
+            "J1.pin81",
+            "J1.pin83",
+            "J1.pin85",
+            "J1.pin87"
+          ],
+          "currentA": 1.6124441480729903,
+          "worstCopperDropMv": 95.36264292270091,
+          "lowDcV": null,
+          "highDcV": null,
+          "receiptModelFailureList": []
+        }
+      ],
+      "native4fCopperEquivalentTo035": true,
+      "localDirectNetNominalCaps": [
+        {
+          "ref": "C_LS_IN",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VIN_5V"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_CM4_3V3_IN",
+          "mpn": "CL05A475MP5NRNC",
+          "nominalFarad": 4.7e-06,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VIN_5V"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_CM4_1V8_IN",
+          "mpn": "CL05A475MP5NRNC",
+          "nominalFarad": 4.7e-06,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VIN_5V"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HDMI_3V3_IN",
+          "mpn": "CL05A225MQ5NSNC",
+          "nominalFarad": 2.2e-06,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VIN_5V"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        }
+      ],
+      "groundReturnIrDropIncluded": false,
+      "closedLoopTransientEstablished": false
+    },
+    {
+      "net": "PMIC_AC",
+      "nominalV": 5.0,
+      "dcScenarios": [
+        {
+          "id": "carrier3v3_600mA",
+          "receiptSha256": "8a879dfeadbc7d98bb2e2e231c343e6693c07a65a932e9143b30f0d165cc6b14",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "U_LS.pin6",
+          "currentA": 1.25,
+          "worstCopperDropMv": 6.744091618780037,
+          "lowDcV": null,
+          "highDcV": null,
+          "receiptModelFailureList": []
+        },
+        {
+          "id": "carrier1v8_600mA",
+          "receiptSha256": "f07b49fc97796b924ff17636db565dec7df11f2bfc8a456ca420cc1d2cfb9310",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "U_LS.pin6",
+          "currentA": 1.25,
+          "worstCopperDropMv": 6.744091618780037,
+          "lowDcV": null,
+          "highDcV": null,
+          "receiptModelFailureList": []
+        }
+      ],
+      "native4fCopperEquivalentTo035": true,
+      "localDirectNetNominalCaps": [
+        {
+          "ref": "C_PMIC_AC1",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "PMIC_AC"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_PMIC_AC2",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "PMIC_AC"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        }
+      ],
+      "groundReturnIrDropIncluded": false,
+      "closedLoopTransientEstablished": false
+    },
+    {
+      "net": "VSYS",
+      "nominalV": 4.75,
+      "dcScenarios": [
+        {
+          "id": "carrier3v3_600mA",
+          "receiptSha256": "8a879dfeadbc7d98bb2e2e231c343e6693c07a65a932e9143b30f0d165cc6b14",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": [
+            "U_PMIC.pin7",
+            "U_PMIC.pin8"
+          ],
+          "currentA": 1.2810000000000001,
+          "worstCopperDropMv": 18.49792225128415,
+          "lowDcV": null,
+          "highDcV": null,
+          "receiptModelFailureList": []
+        },
+        {
+          "id": "carrier1v8_600mA",
+          "receiptSha256": "f07b49fc97796b924ff17636db565dec7df11f2bfc8a456ca420cc1d2cfb9310",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": [
+            "U_PMIC.pin7",
+            "U_PMIC.pin8"
+          ],
+          "currentA": 1.2810000000000001,
+          "worstCopperDropMv": 18.49792225128415,
+          "lowDcV": null,
+          "highDcV": null,
+          "receiptModelFailureList": []
+        }
+      ],
+      "native4fCopperEquivalentTo035": true,
+      "localDirectNetNominalCaps": [
+        {
+          "ref": "C_PMIC_IN1",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VSYS"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_PMIC_IN2",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VSYS"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_PMIC_IN3",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VSYS"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_PMIC_SYS1",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VSYS"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_PMIC_SYS2",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VSYS"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_PMIC_LDOIN",
+          "mpn": "CL10A106KP8NNNC",
+          "nominalFarad": 1e-05,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "VSYS"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        }
+      ],
+      "groundReturnIrDropIncluded": false,
+      "closedLoopTransientEstablished": false
+    },
+    {
+      "net": "HDMI_1V2",
+      "nominalV": 1.2,
+      "dcScenarios": [
+        {
+          "id": "carrier3v3_600mA",
+          "receiptSha256": "8a879dfeadbc7d98bb2e2e231c343e6693c07a65a932e9143b30f0d165cc6b14",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "U_HDMI_1V2.pin5",
+          "currentA": 0.06448,
+          "worstCopperDropMv": 1.517017959930473,
+          "lowDcV": 1.1744829820400695,
+          "highDcV": 1.224,
+          "receiptModelFailureList": []
+        },
+        {
+          "id": "carrier1v8_600mA",
+          "receiptSha256": "f07b49fc97796b924ff17636db565dec7df11f2bfc8a456ca420cc1d2cfb9310",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "U_HDMI_1V2.pin5",
+          "currentA": 0.06448,
+          "worstCopperDropMv": 1.517017959930473,
+          "lowDcV": 1.1744829820400695,
+          "highDcV": 1.224,
+          "receiptModelFailureList": []
+        }
+      ],
+      "native4fCopperEquivalentTo035": true,
+      "localDirectNetNominalCaps": [
+        {
+          "ref": "C_HDMI_1V2_OUT",
+          "mpn": "CL05A225MQ5NSNC",
+          "nominalFarad": 2.2e-06,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "HDMI_1V2"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HDMI_P8",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "HDMI_1V2"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HDMI_P18",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "HDMI_1V2"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HDMI_P23",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "HDMI_1V2"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HDMI_P28",
+          "mpn": "CL05B104KO5NNNC",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "HDMI_1V2"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HDMI_P35",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "HDMI_1V2"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        }
+      ],
+      "groundReturnIrDropIncluded": false,
+      "closedLoopTransientEstablished": false
+    },
+    {
+      "net": "HDMI_3V3",
+      "nominalV": 3.3,
+      "dcScenarios": [
+        {
+          "id": "carrier3v3_600mA",
+          "receiptSha256": "8a879dfeadbc7d98bb2e2e231c343e6693c07a65a932e9143b30f0d165cc6b14",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "U_HDMI_3V3.pin1",
+          "currentA": 0.07332999999999999,
+          "worstCopperDropMv": 1.5676831907078193,
+          "lowDcV": 3.2324323168092923,
+          "highDcV": 3.3659999999999997,
+          "receiptModelFailureList": []
+        },
+        {
+          "id": "carrier1v8_600mA",
+          "receiptSha256": "f07b49fc97796b924ff17636db565dec7df11f2bfc8a456ca420cc1d2cfb9310",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "U_HDMI_3V3.pin1",
+          "currentA": 0.07332999999999999,
+          "worstCopperDropMv": 1.5676831907078193,
+          "lowDcV": 3.2324323168092923,
+          "highDcV": 3.3659999999999997,
+          "receiptModelFailureList": []
+        }
+      ],
+      "native4fCopperEquivalentTo035": true,
+      "localDirectNetNominalCaps": [
+        {
+          "ref": "C_HDMI_1V2_IN",
+          "mpn": "CL05A105KA5NQNC",
+          "nominalFarad": 1e-06,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "HDMI_3V3"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HDMI_P13",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "HDMI_3V3"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HDMI_P19",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "HDMI_3V3"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HDMI_3V3_OUT",
+          "mpn": "CL05A225MQ5NSNC",
+          "nominalFarad": 2.2e-06,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "HDMI_3V3"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        }
+      ],
+      "groundReturnIrDropIncluded": false,
+      "closedLoopTransientEstablished": false
+    },
+    {
+      "net": "HDMI_AVDD33",
+      "nominalV": 3.3,
+      "dcScenarios": [
+        {
+          "id": "carrier3v3_600mA",
+          "receiptSha256": "8a879dfeadbc7d98bb2e2e231c343e6693c07a65a932e9143b30f0d165cc6b14",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "FB_HDMI_AVDD33.pin2",
+          "currentA": 0.00775,
+          "worstCopperDropMv": 0.09248939957281138,
+          "lowDcV": 3.2319523274097195,
+          "highDcV": 3.3659999999999997,
+          "receiptModelFailureList": []
+        },
+        {
+          "id": "carrier1v8_600mA",
+          "receiptSha256": "f07b49fc97796b924ff17636db565dec7df11f2bfc8a456ca420cc1d2cfb9310",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "FB_HDMI_AVDD33.pin2",
+          "currentA": 0.00775,
+          "worstCopperDropMv": 0.09248939957281138,
+          "lowDcV": 3.2319523274097195,
+          "highDcV": 3.3659999999999997,
+          "receiptModelFailureList": []
+        }
+      ],
+      "native4fCopperEquivalentTo035": true,
+      "localDirectNetNominalCaps": [
+        {
+          "ref": "C_HDMI_AVDD33",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "HDMI_AVDD33"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        }
+      ],
+      "groundReturnIrDropIncluded": false,
+      "closedLoopTransientEstablished": false
+    },
+    {
+      "net": "HDMI_AVDD12",
+      "nominalV": 1.2,
+      "dcScenarios": [
+        {
+          "id": "carrier3v3_600mA",
+          "receiptSha256": "8a879dfeadbc7d98bb2e2e231c343e6693c07a65a932e9143b30f0d165cc6b14",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "FB_HDMI_AVDD12.pin2",
+          "currentA": 0.04362,
+          "worstCopperDropMv": 0.9226939985402769,
+          "lowDcV": 1.1713792880415292,
+          "highDcV": 1.224,
+          "receiptModelFailureList": []
+        },
+        {
+          "id": "carrier1v8_600mA",
+          "receiptSha256": "f07b49fc97796b924ff17636db565dec7df11f2bfc8a456ca420cc1d2cfb9310",
+          "nativeSourceSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+          "source": "FB_HDMI_AVDD12.pin2",
+          "currentA": 0.04362,
+          "worstCopperDropMv": 0.9226939985402769,
+          "lowDcV": 1.1713792880415292,
+          "highDcV": 1.224,
+          "receiptModelFailureList": []
+        }
+      ],
+      "native4fCopperEquivalentTo035": true,
+      "localDirectNetNominalCaps": [
+        {
+          "ref": "C_HDMI_AVDD12_28",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "HDMI_AVDD12"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        },
+        {
+          "ref": "C_HDMI_AVDD12_23",
+          "mpn": "TMK063ABJ104KP-F",
+          "nominalFarad": 1e-07,
+          "valueDerivedFromExactManufacturer22uPart": false,
+          "directNets": [
+            "GND",
+            "HDMI_AVDD12"
+          ],
+          "effectiveCapacitanceGuaranteed": false
+        }
+      ],
+      "groundReturnIrDropIncluded": false,
+      "closedLoopTransientEstablished": false
+    }
+  ],
+  "decouplingInventory": [
+    {
+      "ref": "C_OSC0_IN",
+      "mpn": "0402CG150F500NT",
+      "nominalFarad": 1.5e-11,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "OSC0_IN"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_OSC0_OUT",
+      "mpn": "0402CG150F500NT",
+      "nominalFarad": 1.5e-11,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "OSC0_OUT"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_PMIC_IN1",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VSYS"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_PMIC_IN2",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VSYS"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_PMIC_OUT1",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_PMIC_OUT2",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_MPU"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_PMIC_IN3",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VSYS"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_PMIC_OUT3",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_CORE"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_PMIC_AC1",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "PMIC_AC"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_PMIC_SYS1",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VSYS"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_PMIC_SYS2",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VSYS"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_PMIC_LDO1",
+      "mpn": "CL05A225MQ5NSNC",
+      "nominalFarad": 2.2e-06,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_RTC"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_PMIC_LDOIN",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VSYS"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_PMIC_AC2",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "PMIC_AC"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_LS_IN",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VIN_5V"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_LS_CT",
+      "mpn": "0402B102K500NT",
+      "nominalFarad": 1e-09,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "None"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_PMIC_LS1",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_1V8"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_PMIC_LS2",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_3V3"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_PMIC_BYP",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "None"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_PMIC_INT",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "None"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_PMIC_LDO2",
+      "mpn": "CL05A225MQ5NSNC",
+      "nominalFarad": 2.2e-06,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "PMIC_LDO2"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_RUNPG",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_RTC"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_CM4_3V3_OUT",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "CM4_3V3",
+        "GND"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_CM4_3V3_IN",
+      "mpn": "CL05A475MP5NRNC",
+      "nominalFarad": 4.7e-06,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VIN_5V"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_CM4_1V8_IN",
+      "mpn": "CL05A475MP5NRNC",
+      "nominalFarad": 4.7e-06,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VIN_5V"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_CM4_1V8_OUT",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "CM4_1V8",
+        "GND"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_SRAM_CORE",
+      "mpn": "CL05A105KA5NQNC",
+      "nominalFarad": 1e-06,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "None"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_CAP_RTC",
+      "mpn": "CL05A105KA5NQNC",
+      "nominalFarad": 1e-06,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "None"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_VBB_MPU",
+      "mpn": "CL05A105KA5NQNC",
+      "nominalFarad": 1e-06,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "None"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_SRAM_MPU",
+      "mpn": "CL05A105KA5NQNC",
+      "nominalFarad": 1e-06,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "None"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_VDDS_RTC",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_RTC"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_VREF_CPU",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "DDR_VREF",
+        "GND"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_VREF_DQ",
+      "mpn": "TMK063ABJ104KP-F",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "DDR_VREF",
+        "GND"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_VREF_CA",
+      "mpn": "TMK063ABJ104KP-F",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "DDR_VREF",
+        "GND"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_N15",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_3V3"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_P7",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "GPIO_IO"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_P10",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "PMIC_LDO2"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_P11",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "PMIC_LDO2"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_L14",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "GPIO_IO"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_F7",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_CORE"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_F9",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_1V8"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_F11",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_MPU"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_F12",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_MPU"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_N6",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_1V8"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_N8",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_CORE"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_N9",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_CORE"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_N12",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_CORE"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_G6",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_CORE"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_K6",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_CORE"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_H13",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_MPU"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_K13",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_1V8"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_G7",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_CORE"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_L7",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_CORE"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_G10",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_CORE"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_J12",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_CORE"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_B9",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_1V8"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_R10",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_1V8"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_R11",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_1V8"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_H15",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_1V8"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_N16",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_1V8"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_RAM_K8",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_RAM_H2",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_RAM_R1",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_RAM_R9",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_RAM_G7",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_RAM_N1",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_RAM_D2",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_RAM_N9",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_RAM_D9",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_RAM_A8",
+      "mpn": "TMK063ABJ104KP-F",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_RAM_F1",
+      "mpn": "TMK063ABJ104KP-F",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_RAM_H9",
+      "mpn": "TMK063ABJ104KP-F",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_CPU_U1",
+      "mpn": "TMK063ABJ104KP-F",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_CPU_U2",
+      "mpn": "TMK063ABJ104KP-F",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_CPU_U3",
+      "mpn": "TMK063ABJ104KP-F",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_CPU_X4",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_BULK_DDR_CPU1",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_BULK_DDR_CPU2",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_BULK_DDR_RAM1",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_BULK_DDR_RAM2",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_BULK_CORE1",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_CORE"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_BULK_CORE2",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_CORE"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_BULK_MPU",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_MPU"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_BULK_3V3",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "GPIO_IO"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_BULK_1V8",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_1V8"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_VREF_DIV",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "DDR_VREF",
+        "GND"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_CPU_U4",
+      "mpn": "TMK063ABJ104KP-F",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_CPU_U5",
+      "mpn": "TMK063ABJ104KP-F",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_CPU_U6",
+      "mpn": "TMK063ABJ104KP-F",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_CPU_U7",
+      "mpn": "TMK063ABJ104KP-F",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_CPU_U8",
+      "mpn": "TMK063ABJ104KP-F",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_CPU_T10",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_CPU_T11",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_CPU_T12",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_CPU_T13",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_CPU_T14",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_CPU_T15",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_CPU_T16",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_CPU_T17",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_CPU_T18",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_CPU_T19",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HS_CPU_T20",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_BULK_1V8_2",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_1V8"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_X_MPU_1",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_MPU"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_X_MPU_2",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_MPU"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_X_1V8_1",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_1V8"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_X_1V8_2",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_1V8"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_X_1V8_3",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_1V8"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_X_3V3_1",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "GPIO_IO"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_X_3V3_2",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "GPIO_IO"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_X_3V3_3",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_3V3"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_RETURN_DDR_1",
+      "mpn": "TMK063ABJ104KP-F",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_RETURN_DDR_2",
+      "mpn": "TMK063ABJ104KP-F",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_RETURN_DDR_3",
+      "mpn": "TMK063ABJ104KP-F",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_DDR"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_EXTRST_CT",
+      "mpn": "CL05A105KA5NQNC",
+      "nominalFarad": 1e-06,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "EXTRST_CT",
+        "GND"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_EXTRST",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "CM4_3V3",
+        "GND"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_TX_A",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "GPIO_IO"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_TX_B",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "CM4_3V3",
+        "GND"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_I2C_A",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "GPIO_IO"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_I2C_B",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "CM4_3V3",
+        "GND"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_CM4_PG3",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_RTC"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_CM4_PG1",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDDS_RTC"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_GPIO_LDO_IN",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VDD_3V3"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_GPIO_LDO_OUT",
+      "mpn": "CL05A475MP5NRNC",
+      "nominalFarad": 4.7e-06,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "GPIO_1V8"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_BANK2_BULK",
+      "mpn": "CL10A106KP8NNNC",
+      "nominalFarad": 1e-05,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "PMIC_LDO2"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_CPU_COLD",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "GPIO_IO"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_CPU_WARM",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "GPIO_IO"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_CARRIER_DISCHARGE",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "CM4_3V3",
+        "GND"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HDMI_1V2_IN",
+      "mpn": "CL05A105KA5NQNC",
+      "nominalFarad": 1e-06,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "HDMI_3V3"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HDMI_1V2_OUT",
+      "mpn": "CL05A225MQ5NSNC",
+      "nominalFarad": 2.2e-06,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "HDMI_1V2"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HDMI_P1",
+      "mpn": "TMK063ABJ104KP-F",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "GPIO_IO"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HDMI_P8",
+      "mpn": "TMK063ABJ104KP-F",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "HDMI_1V2"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HDMI_P13",
+      "mpn": "TMK063ABJ104KP-F",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "HDMI_3V3"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HDMI_P18",
+      "mpn": "TMK063ABJ104KP-F",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "HDMI_1V2"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HDMI_P19",
+      "mpn": "TMK063ABJ104KP-F",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "HDMI_3V3"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HDMI_P23",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "HDMI_1V2"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HDMI_P28",
+      "mpn": "CL05B104KO5NNNC",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "HDMI_1V2"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HDMI_P34",
+      "mpn": "TMK063ABJ104KP-F",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "GPIO_IO"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HDMI_P35",
+      "mpn": "TMK063ABJ104KP-F",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "HDMI_1V2"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HDMI_AVDD12_28",
+      "mpn": "TMK063ABJ104KP-F",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "HDMI_AVDD12"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HDMI_AVDD12_23",
+      "mpn": "TMK063ABJ104KP-F",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "HDMI_AVDD12"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HDMI_AVDD33",
+      "mpn": "TMK063ABJ104KP-F",
+      "nominalFarad": 1e-07,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "HDMI_AVDD33"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HDMI_3V3_OUT",
+      "mpn": "CL05A225MQ5NSNC",
+      "nominalFarad": 2.2e-06,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "HDMI_3V3"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_HDMI_3V3_IN",
+      "mpn": "CL05A225MQ5NSNC",
+      "nominalFarad": 2.2e-06,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "VIN_5V"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_LCD_RC6",
+      "mpn": "0402CG150F500NT",
+      "nominalFarad": 1.5e-11,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "None"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_LCD_RC9",
+      "mpn": "0402CG150F500NT",
+      "nominalFarad": 1.5e-11,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "None"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_LCD_RC15",
+      "mpn": "CC0402JRNPO9BN270",
+      "nominalFarad": 2.7e-11,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "None"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_LCD_RC2",
+      "mpn": "CC0402JRNPO9BN270",
+      "nominalFarad": 2.7e-11,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "None"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_LCD_RC11",
+      "mpn": "0402CG150F500NT",
+      "nominalFarad": 1.5e-11,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "None"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_LCD_HSYNC_RC",
+      "mpn": "0402CG150F500NT",
+      "nominalFarad": 1.5e-11,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "None"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_LCD_DE_DAMP",
+      "mpn": "GRM0335C1H200JA01D",
+      "nominalFarad": 2e-11,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "LCD_DE",
+        "None"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_LCD_VSYNC_DAMP",
+      "mpn": "GRM0335C1H200JA01D",
+      "nominalFarad": 2e-11,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "LCD_VSYNC"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_SYSBOOT1_DAMP",
+      "mpn": "0402CG220J500NT",
+      "nominalFarad": 2.2e-11,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "SYSBOOT1"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_SYSBOOT0_DAMP",
+      "mpn": "CC0402JRNPO9BN270",
+      "nominalFarad": 2.7e-11,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "SYSBOOT0"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_SYSBOOT4_DAMP",
+      "mpn": "0402CG220J500NT",
+      "nominalFarad": 2.2e-11,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "SYSBOOT4"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_SYSBOOT13_DAMP",
+      "mpn": "0402CG220J500NT",
+      "nominalFarad": 2.2e-11,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "SYSBOOT13"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_SYSBOOT3_DAMP",
+      "mpn": "GRM0335C1H200JA01D",
+      "nominalFarad": 2e-11,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "None"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_SYSBOOT5_DAMP",
+      "mpn": "0402CG220J500NT",
+      "nominalFarad": 2.2e-11,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "None"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_SYSBOOT14_DAMP",
+      "mpn": "CC0402JRNPO9BN270",
+      "nominalFarad": 2.7e-11,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "None"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    },
+    {
+      "ref": "C_SYSBOOT7_DAMP",
+      "mpn": "GRM0335C1H200JA01D",
+      "nominalFarad": 2e-11,
+      "valueDerivedFromExactManufacturer22uPart": false,
+      "directNets": [
+        "GND",
+        "None"
+      ],
+      "effectiveCapacitanceGuaranteed": false
+    }
+  ],
+  "powerMetadataIssue": "LCD_VSYNC is erroneously taggedis_power in native metadata but is a signal; GPIO_IO/PMIC_LDO2/filteredrails omittednativepowerflag. Classification here follows actualfunction, notblindflag. No netchange.",
+  "standaloneLdoThermalScreens": [
+    {
+      "ref": "U_HDMI_1V2",
+      "vinV": 3.3,
+      "voutV": 1.2,
+      "outputCurrentA": 0.06448,
+      "engineeringGroundCurrentAllowanceA": 0.001,
+      "dissipationW": 0.13870799999999997,
+      "jedecThetaCPerW": 231.1,
+      "estimatedJunctionAtAmbient25C": 57.05541879999999,
+      "estimatedJunctionAtAmbient85C": 117.05541879999998,
+      "zeroMarginAmbientFor125C": 92.94458120000002,
+      "mountedThermalPathKnown": false,
+      "notGuaranteedActualPartTemperature": true
+    },
+    {
+      "ref": "U_HDMI_3V3",
+      "vinV": 5.25,
+      "voutV": 3.234,
+      "outputCurrentA": 0.07332999999999999,
+      "engineeringGroundCurrentAllowanceA": 0.001,
+      "dissipationW": 0.15308328,
+      "jedecThetaCPerW": 100.2,
+      "estimatedJunctionAtAmbient25C": 40.338944655999995,
+      "estimatedJunctionAtAmbient85C": 100.338944656,
+      "zeroMarginAmbientFor125C": 109.661055344,
+      "mountedThermalPathKnown": false,
+      "notGuaranteedActualPartTemperature": true
+    },
+    {
+      "ref": "U_GPIO_1V8_unselected",
+      "vinV": 3.3,
+      "voutV": 1.8,
+      "outputCurrentA": 0,
+      "engineeringGroundCurrentAllowanceA": 4e-05,
+      "dissipationW": 0.000132,
+      "jedecThetaCPerW": 100.2,
+      "estimatedJunctionAtAmbient25C": 25.0132264,
+      "estimatedJunctionAtAmbient85C": 85.0132264,
+      "zeroMarginAmbientFor125C": 124.9867736,
+      "mountedThermalPathKnown": false,
+      "notGuaranteedActualPartTemperature": true
+    }
+  ],
+  "pmicThermalSensitivity": [
+    {
+      "vsysV": 4.5,
+      "conditionalEfficiency": 0.85,
+      "ldoPassLossW": 1.0097219895981089,
+      "allocatedBuckLossW": 0.41470588235294126,
+      "totalWith10mAReserveW": 1.46942787195105,
+      "thetaCperW": 30.4,
+      "zeroMarginAmbient125C": 80.32939269268809,
+      "allConverterLossAllocatedToPmicIsConservativeUnderAssumedEfficiency": true,
+      "excludesAcSwitchLossAndBoardHeatCoupling": true
+    },
+    {
+      "vsysV": 4.5,
+      "conditionalEfficiency": 0.9,
+      "ldoPassLossW": 1.0097219895981089,
+      "allocatedBuckLossW": 0.26111111111111124,
+      "totalWith10mAReserveW": 1.31583310070922,
+      "thetaCperW": 30.4,
+      "zeroMarginAmbient125C": 84.99867373843972,
+      "allConverterLossAllocatedToPmicIsConservativeUnderAssumedEfficiency": true,
+      "excludesAcSwitchLossAndBoardHeatCoupling": true
+    },
+    {
+      "vsysV": 4.5,
+      "conditionalEfficiency": 0.95,
+      "ldoPassLossW": 1.0097219895981089,
+      "allocatedBuckLossW": 0.12368421052631566,
+      "totalWith10mAReserveW": 1.1784062001244244,
+      "thetaCperW": 30.4,
+      "zeroMarginAmbient125C": 89.1764515162175,
+      "allConverterLossAllocatedToPmicIsConservativeUnderAssumedEfficiency": true,
+      "excludesAcSwitchLossAndBoardHeatCoupling": true
+    },
+    {
+      "vsysV": 4.5,
+      "conditionalEfficiency": 1.0,
+      "ldoPassLossW": 1.0097219895981089,
+      "allocatedBuckLossW": 0.0,
+      "totalWith10mAReserveW": 1.0547219895981088,
+      "thetaCperW": 30.4,
+      "zeroMarginAmbient125C": 92.93645151621749,
+      "allConverterLossAllocatedToPmicIsConservativeUnderAssumedEfficiency": true,
+      "excludesAcSwitchLossAndBoardHeatCoupling": true
+    },
+    {
+      "vsysV": 4.75,
+      "conditionalEfficiency": 0.85,
+      "ldoPassLossW": 1.1635119874310482,
+      "allocatedBuckLossW": 0.41470588235294126,
+      "totalWith10mAReserveW": 1.6257178697839896,
+      "thetaCperW": 30.4,
+      "zeroMarginAmbient125C": 75.57817675856671,
+      "allConverterLossAllocatedToPmicIsConservativeUnderAssumedEfficiency": true,
+      "excludesAcSwitchLossAndBoardHeatCoupling": true
+    },
+    {
+      "vsysV": 4.75,
+      "conditionalEfficiency": 0.9,
+      "ldoPassLossW": 1.1635119874310482,
+      "allocatedBuckLossW": 0.26111111111111124,
+      "totalWith10mAReserveW": 1.4721230985421596,
+      "thetaCperW": 30.4,
+      "zeroMarginAmbient125C": 80.24745780431834,
+      "allConverterLossAllocatedToPmicIsConservativeUnderAssumedEfficiency": true,
+      "excludesAcSwitchLossAndBoardHeatCoupling": true
+    },
+    {
+      "vsysV": 4.75,
+      "conditionalEfficiency": 0.95,
+      "ldoPassLossW": 1.1635119874310482,
+      "allocatedBuckLossW": 0.12368421052631566,
+      "totalWith10mAReserveW": 1.334696197957364,
+      "thetaCperW": 30.4,
+      "zeroMarginAmbient125C": 84.42523558209614,
+      "allConverterLossAllocatedToPmicIsConservativeUnderAssumedEfficiency": true,
+      "excludesAcSwitchLossAndBoardHeatCoupling": true
+    },
+    {
+      "vsysV": 4.75,
+      "conditionalEfficiency": 1.0,
+      "ldoPassLossW": 1.1635119874310482,
+      "allocatedBuckLossW": 0.0,
+      "totalWith10mAReserveW": 1.2110119874310483,
+      "thetaCperW": 30.4,
+      "zeroMarginAmbient125C": 88.18523558209614,
+      "allConverterLossAllocatedToPmicIsConservativeUnderAssumedEfficiency": true,
+      "excludesAcSwitchLossAndBoardHeatCoupling": true
+    },
+    {
+      "vsysV": 5.0,
+      "conditionalEfficiency": 0.85,
+      "ldoPassLossW": 1.3173019852639873,
+      "allocatedBuckLossW": 0.41470588235294126,
+      "totalWith10mAReserveW": 1.7820078676169286,
+      "thetaCperW": 30.4,
+      "zeroMarginAmbient125C": 70.82696082444537,
+      "allConverterLossAllocatedToPmicIsConservativeUnderAssumedEfficiency": true,
+      "excludesAcSwitchLossAndBoardHeatCoupling": true
+    },
+    {
+      "vsysV": 5.0,
+      "conditionalEfficiency": 0.9,
+      "ldoPassLossW": 1.3173019852639873,
+      "allocatedBuckLossW": 0.26111111111111124,
+      "totalWith10mAReserveW": 1.6284130963750987,
+      "thetaCperW": 30.4,
+      "zeroMarginAmbient125C": 75.496241870197,
+      "allConverterLossAllocatedToPmicIsConservativeUnderAssumedEfficiency": true,
+      "excludesAcSwitchLossAndBoardHeatCoupling": true
+    },
+    {
+      "vsysV": 5.0,
+      "conditionalEfficiency": 0.95,
+      "ldoPassLossW": 1.3173019852639873,
+      "allocatedBuckLossW": 0.12368421052631566,
+      "totalWith10mAReserveW": 1.490986195790303,
+      "thetaCperW": 30.4,
+      "zeroMarginAmbient125C": 79.67401964797479,
+      "allConverterLossAllocatedToPmicIsConservativeUnderAssumedEfficiency": true,
+      "excludesAcSwitchLossAndBoardHeatCoupling": true
+    },
+    {
+      "vsysV": 5.0,
+      "conditionalEfficiency": 1.0,
+      "ldoPassLossW": 1.3173019852639873,
+      "allocatedBuckLossW": 0.0,
+      "totalWith10mAReserveW": 1.3673019852639874,
+      "thetaCperW": 30.4,
+      "zeroMarginAmbient125C": 83.4340196479748,
+      "allConverterLossAllocatedToPmicIsConservativeUnderAssumedEfficiency": true,
+      "excludesAcSwitchLossAndBoardHeatCoupling": true
+    }
+  ],
+  "externalBuckThermalSensitivity": [
+    {
+      "rail": "CM4_3V3",
+      "conditionalEta": 0.85,
+      "allConversionLossAllocatedToIcW": 0.3597128628846557,
+      "thetaCperW": 188.2,
+      "zeroMarginAmbient125C": 57.3020392051078,
+      "notGuaranteedEfficiencyOrActualDieLoss": true
+    },
+    {
+      "rail": "CM4_3V3",
+      "conditionalEta": 0.9,
+      "allConversionLossAllocatedToIcW": 0.22648587663107955,
+      "thetaCperW": 188.2,
+      "zeroMarginAmbient125C": 82.37535801803082,
+      "notGuaranteedEfficiencyOrActualDieLoss": true
+    },
+    {
+      "rail": "CM4_3V3",
+      "conditionalEta": 0.95,
+      "allConversionLossAllocatedToIcW": 0.1072827836673533,
+      "thetaCperW": 188.2,
+      "zeroMarginAmbient125C": 104.80938011380411,
+      "notGuaranteedEfficiencyOrActualDieLoss": true
+    },
+    {
+      "rail": "CM4_1V8",
+      "conditionalEta": 0.85,
+      "allConversionLossAllocatedToIcW": 0.19078200000000003,
+      "thetaCperW": 188.2,
+      "zeroMarginAmbient125C": 89.0948276,
+      "notGuaranteedEfficiencyOrActualDieLoss": true
+    },
+    {
+      "rail": "CM4_1V8",
+      "conditionalEta": 0.9,
+      "allConversionLossAllocatedToIcW": 0.12012200000000005,
+      "thetaCperW": 188.2,
+      "zeroMarginAmbient125C": 102.3930396,
+      "notGuaranteedEfficiencyOrActualDieLoss": true
+    },
+    {
+      "rail": "CM4_1V8",
+      "conditionalEta": 0.95,
+      "allConversionLossAllocatedToIcW": 0.05689989473684204,
+      "thetaCperW": 188.2,
+      "zeroMarginAmbient125C": 114.29143981052633,
+      "notGuaranteedEfficiencyOrActualDieLoss": true
+    }
+  ],
+  "loadStepLatencyRequirements": [
+    {
+      "rail": "CM4_3V3",
+      "stepA": 0.6,
+      "assumedEffectiveFarad": 5e-06,
+      "nominalToScreenLowBudgetV": 0.08250000000000002,
+      "optimisticZeroEsrMaximumUncorrectedStepDurationSeconds": 6.875000000000002e-07,
+      "closedLoopResponseGuaranteed": false
+    },
+    {
+      "rail": "CM4_3V3",
+      "stepA": 0.6,
+      "assumedEffectiveFarad": 1e-05,
+      "nominalToScreenLowBudgetV": 0.08250000000000002,
+      "optimisticZeroEsrMaximumUncorrectedStepDurationSeconds": 1.3750000000000004e-06,
+      "closedLoopResponseGuaranteed": false
+    },
+    {
+      "rail": "CM4_3V3",
+      "stepA": 0.6,
+      "assumedEffectiveFarad": 2e-05,
+      "nominalToScreenLowBudgetV": 0.08250000000000002,
+      "optimisticZeroEsrMaximumUncorrectedStepDurationSeconds": 2.7500000000000008e-06,
+      "closedLoopResponseGuaranteed": false
+    },
+    {
+      "rail": "CM4_1V8",
+      "stepA": 0.6,
+      "assumedEffectiveFarad": 5e-06,
+      "nominalToScreenLowBudgetV": 0.04500000000000015,
+      "optimisticZeroEsrMaximumUncorrectedStepDurationSeconds": 3.7500000000000133e-07,
+      "closedLoopResponseGuaranteed": false
+    },
+    {
+      "rail": "CM4_1V8",
+      "stepA": 0.6,
+      "assumedEffectiveFarad": 1e-05,
+      "nominalToScreenLowBudgetV": 0.04500000000000015,
+      "optimisticZeroEsrMaximumUncorrectedStepDurationSeconds": 7.500000000000027e-07,
+      "closedLoopResponseGuaranteed": false
+    },
+    {
+      "rail": "CM4_1V8",
+      "stepA": 0.6,
+      "assumedEffectiveFarad": 2e-05,
+      "nominalToScreenLowBudgetV": 0.04500000000000015,
+      "optimisticZeroEsrMaximumUncorrectedStepDurationSeconds": 1.5000000000000053e-06,
+      "closedLoopResponseGuaranteed": false
+    },
+    {
+      "rail": "VDD_MPU",
+      "stepA": 1.0,
+      "assumedEffectiveFarad": 5e-06,
+      "nominalToScreenLowBudgetV": 0.04400000000000004,
+      "optimisticZeroEsrMaximumUncorrectedStepDurationSeconds": 2.2000000000000022e-07,
+      "closedLoopResponseGuaranteed": false
+    },
+    {
+      "rail": "VDD_MPU",
+      "stepA": 1.0,
+      "assumedEffectiveFarad": 1e-05,
+      "nominalToScreenLowBudgetV": 0.04400000000000004,
+      "optimisticZeroEsrMaximumUncorrectedStepDurationSeconds": 4.4000000000000045e-07,
+      "closedLoopResponseGuaranteed": false
+    },
+    {
+      "rail": "VDD_MPU",
+      "stepA": 1.0,
+      "assumedEffectiveFarad": 2e-05,
+      "nominalToScreenLowBudgetV": 0.04400000000000004,
+      "optimisticZeroEsrMaximumUncorrectedStepDurationSeconds": 8.800000000000009e-07,
+      "closedLoopResponseGuaranteed": false
+    },
+    {
+      "rail": "VDDS_DDR",
+      "stepA": 0.6,
+      "assumedEffectiveFarad": 5e-06,
+      "nominalToScreenLowBudgetV": 0.05400000000000005,
+      "optimisticZeroEsrMaximumUncorrectedStepDurationSeconds": 4.5000000000000046e-07,
+      "closedLoopResponseGuaranteed": false
+    },
+    {
+      "rail": "VDDS_DDR",
+      "stepA": 0.6,
+      "assumedEffectiveFarad": 1e-05,
+      "nominalToScreenLowBudgetV": 0.05400000000000005,
+      "optimisticZeroEsrMaximumUncorrectedStepDurationSeconds": 9.000000000000009e-07,
+      "closedLoopResponseGuaranteed": false
+    },
+    {
+      "rail": "VDDS_DDR",
+      "stepA": 0.6,
+      "assumedEffectiveFarad": 2e-05,
+      "nominalToScreenLowBudgetV": 0.05400000000000005,
+      "optimisticZeroEsrMaximumUncorrectedStepDurationSeconds": 1.8000000000000018e-06,
+      "closedLoopResponseGuaranteed": false
+    },
+    {
+      "rail": "VDD_CORE",
+      "stepA": 0.4,
+      "assumedEffectiveFarad": 5e-06,
+      "nominalToScreenLowBudgetV": 0.04400000000000004,
+      "optimisticZeroEsrMaximumUncorrectedStepDurationSeconds": 5.500000000000006e-07,
+      "closedLoopResponseGuaranteed": false
+    },
+    {
+      "rail": "VDD_CORE",
+      "stepA": 0.4,
+      "assumedEffectiveFarad": 1e-05,
+      "nominalToScreenLowBudgetV": 0.04400000000000004,
+      "optimisticZeroEsrMaximumUncorrectedStepDurationSeconds": 1.1000000000000011e-06,
+      "closedLoopResponseGuaranteed": false
+    },
+    {
+      "rail": "VDD_CORE",
+      "stepA": 0.4,
+      "assumedEffectiveFarad": 2e-05,
+      "nominalToScreenLowBudgetV": 0.04400000000000004,
+      "optimisticZeroEsrMaximumUncorrectedStepDurationSeconds": 2.2000000000000022e-06,
+      "closedLoopResponseGuaranteed": false
+    }
+  ],
+  "existingActualSourceHashPreserved": true,
+  "firmwareActualEntryPassed": true,
+  "firmwareChecks": 110,
+  "firmwareActualReportSha256": "84181673d57d39b967870d4a712f10f0cbc58f7d3d4683cf214488e4fceb9189",
+  "physicalEvidence": false,
+  "wholePowerPass": false,
+  "excluded": [
+    "Contact resistance/current sharing/returncurrent distribution",
+    "GND bounce and commonimpedancecoupling not solved by17positive-rail runs",
+    "Regulatorclosedloopmacromodels/PFM/UVLOcurrentlimit dynamics",
+    "Mountedthermalpaths/capbiasageESR/ESL/saturationhotDCR",
+    "PMICAC/USBhandover/batteryfloatingstartup guarantee",
+    "MS7210dedicatedpin51limits/packageclamps incomplete",
+    "ROMpreSPLclock and actualboot/calibration not measured"
+  ],
+  "authoredSourceNetCount": 83,
+  "physicalConnectivityNetCountSeparate": 206,
+  "dcGeometryTransferProof": {
+    "oldNativeSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+    "currentNativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+    "differingRecords": 200,
+    "onlyFields": [
+      "pcb_solder_paste.width",
+      "pcb_solder_paste.height"
+    ],
+    "allOtherNativeFieldsExactlyEqual": true,
+    "notFreshDcSolverExecution": true
+  },
+  "voltageGuaranteeScope": "PMIC LDO4 \u00b12% row at10mA; line/load \u00b11% rows at1.8V and\u2264200mA. Existing4% combination at3.3V/~384mA is an engineering screen, not guaranteed full-load voltage. Nominal Cu/plating/85C resistance assumptions do not establish manufacturing corners.",
+  "coupledBudgetFile": "coupled-idle-sensitivity.json",
+  "transientSensitivityFile": "passive-transient.json",
+  "firmwareContractFile": "firmware-contract.json",
+  "optional18HistoricalThermalFile": "historical-optional18-thermal.json",
+  "ms7210PrimaryCurrentBoundsMa": {
+    "DVDD12": 20.86,
+    "AVDD12": 43.62,
+    "AVDD33": 7.75,
+    "DVDD3v3": 2.48,
+    "HDIO3v3": 0.1,
+    "testFixture": "1080p60 HD input; not arbitrary transient/partial-power maxima"
+  },
+  "preservedFiveBuckApplicationReview": {
+    "source": "inputs/five-inductor-application.json",
+    "closure": "inputs/application-closure.json",
+    "binding": "inputs/primary-bindings.json",
+    "allFiveInductors": "LQM2HPN2R2MG0L2.2uH; exactTI recommendation forthreePMICbucks",
+    "minimumOrTypicalScope": "PMIC1.5uH/1.95MHz electrical-tableconditions; TLV1.54uH stress and typical1.5MHz, extra1MHz sensitivitynotguarantee",
+    "actualLoopCeffOrIsatGuaranteed": false
+  }
+}

@@ -1,0 +1,29 @@
+from pathlib import Path
+import json,math,hashlib,collections
+P=Path(__file__).parent;G=json.load(open(P/'geometry.json'));B=json.load(open(P/'pair-grid.json'));cells={(x['layer'],x['widthMm'],x['gapMm']):x['coefficients']for x in B['cells']};assert len(cells)==72
+contexts={'slow':{'DDR1v35':(1.35,300),'GPIO3v3':(3.3,2000),'TMDS':(.4,300),'USB':(.4,600)},'nominal':{'DDR1v35':(1.35,150),'GPIO3v3':(3.3,1000),'TMDS':(.5,150),'USB':(.4,300)},'fast':{'DDR1v35':(1.35,100),'GPIO3v3':(3.3,500),'TMDS':(.6,75),'USB':(.4,150)}}
+def response(p,length,amp,tr):
+ if length<=0 or amp==0:return(0.,0.)
+ ps=math.sqrt(p['L']*p['C'])*1e9
+ return(p['kb']*amp*min(1.,2*length*ps/tr),abs(p['kf_s_per_m'])*length*1e-3*amp/(tr/.6*1e-12))
+cache=json.load(open(P/'field-cache.json'));checks=[]
+for (ly,w,g),p in cells.items():
+ m=cache[json.dumps([ly,w,g,None,None])];C=m['C'];L=m['L'];assert C[0][0]>0 and L[0][0]>0 and C[0][0]*C[1][1]>C[0][1]*C[1][0]and L[0][0]*L[1][1]>L[0][1]*L[1][0]
+ k=.25*(-C[0][1]/C[0][0]+L[0][1]/L[0][0]);f=.5*(-C[0][1]/C[0][0]-L[0][1]/L[0][0])*math.sqrt(L[0][0]*C[0][0]);assert abs(k-p['kb'])<1e-14 and abs(f-p['kf_s_per_m'])<1e-20
+p=cells[('top',.1,.15)];v=response(p,1.,1.,1000);twice=response(p,1.,2.,1000);assert all(abs(y-2*x)<1e-15 for x,y in zip(v,twice));assert response(p,0.,1.,1000)==(0.,0.)and response(p,1.,0.,1000)==(0.,0.)
+# Independent known parallel/no-longitudinal-overlap geometry controls.
+def overlap(ax0,ax1,bx0,bx1):return max(0.,min(max(ax0,ax1),max(bx0,bx1))-max(min(ax0,ax1),min(bx0,bx1)))
+assert overlap(0,10,2,8)==6 and overlap(0,10,11,20)==0
+parallel=response(p,overlap(0,10,2,8),1.,1000);assert parallel[0]>0 and parallel[1]>=0
+noOverlap=response(p,overlap(0,10,11,20),1.,1000);assert noOverlap==(0.,0.)
+by=collections.defaultdict(lambda:collections.defaultdict(lambda:[0.,0.,0.,0]))
+for r in G['sameLayerGroups']:
+ a,b=r['victimAndAggressorNets'];p=cells[(r['layer'],r['widthApproxMm'],r['gapApproxMm'])]
+ for victim,agg in [(a,b),(b,a)]:
+  for ctx,classes in contexts.items():
+   amp,tr=classes[G['eligibleDigitalNetClasses'][agg]];n,f=response(p,r['overlapMm'],amp,tr);z=by[(victim,ctx)][agg];z[0]+=n;z[1]+=f;z[2]+=r['overlapMm'];z[3]+=r['segmentPairs']
+rows=[]
+for (net,ctx),aggs in sorted(by.items()):
+ top=sorted([{'aggressorNet':a,'nextMagnitudeMv':v[0]*1000,'fextMagnitudeMv':v[1]*1000,'separateMagnitudeSumMv':sum(v[:2])*1000,'countedParallelOverlapMm':v[2],'segmentPairs':v[3]}for a,v in aggs.items()],key=lambda q:-q['separateMagnitudeSumMv']);rows.append({'victimNet':net,'context':ctx,'topAggressors':top[:8],'allAggressorCount':len(top),'sumAllSeparateNextMagnitudesMv':sum(x['nextMagnitudeMv']for x in top),'sumAllSeparateFextMagnitudesMv':sum(x['fextMagnitudeMv']for x in top),'top8SeparateMagnitudeSumMv':sum(x['separateMagnitudeSumMv']for x in top[:8]),'isPhysicalWorstBound':False})
+worst=sorted(rows,key=lambda x:-x['top8SeparateMagnitudeSumMv'])[:12];sha=lambda f:hashlib.sha256(f.read_bytes()).hexdigest()
+result={'noCombinedPhysicalNoisePenalty':True,'sourceContextsAreSensitivityFixturesNotGuaranteedChipEdges':True,'nativeSha256':G['nativeSha256'],'scope':'First-order matched coupled-line same-layer NEXT/FEXT magnitude sensitivity from actual routing projections and72freshprivate nominal-stack electrostaticpaircells. NOT physicalmeasurement, worstbound, crosstalk/eye/protocolpass or all-specclosure.','sourceContextsAmplitudeAtLineAnd20to80EdgePs':contexts,'nativeSegments':21181,'eligibleDigitalSegments':G['eligibleDigitalSegments'],'screenedVictimNetCount':len({q['victimNet']for q in rows}),'victimContextRows':len(rows),'pairedIntervalGroups':G['groupedCoupledIntervals'],'coefficientCells':72,'rows':rows,'largestContextRowsByMagnitudeProxy':worst,'controls':{'all72CAndLPositiveDefiniteAndCoefficientFormulasReplayed':True,'sixMmParallelPairProducesNonzeroNext':parallel,'noOverlapProducesZero':noOverlap,'noAggressorAmplitudeProducesZero':response(p,1,0,1000),'voltageLinearityPass':True},'limitations':G['limitations']+['SumofpositiveNEXTandFEXTmagnitudes/top8 is aprioritizationproxy, NOT same-time receivernoise/guaranteedpenalty; doNOTsubtractfromformaleyemargins.','No phase/activity/differentialaggressorcancellation orsource/loadreflectionfactor;actualcontrolnodesarenotnecessarilytoggling.','Localplanepours/coplanarGND/shielding/planevoids andbroadsidecoupling excluded.','Projectedsub40umgap orout-of-rangephysicalwidths are flaggedunsupported, notclampedintoanassertedmodel.','Nearest .10/.15/.25mm equalwidthand .05/.15/.30/.50mmgap approximate unequalwidth actual geometry.','The72cells useidealcontinuousreferenceplanes/nominaldielectric; no actualfactorymaterial or3Dgeometrycalibration established.'],'sourceHashes':{str(f):sha(f)for f in [P/'reduce-coupling.py',P/'geometry-screen.py',P/'geometry.json',P/'field2d.py',P/'grid-pairs.py',P/'pair-grid.json',P/'field-cache.json',Path('/workspace/hdmi-wholeboard-si/configure.py'),Path('/workspace/hdmi-wholeboard-si/inputs4f/manifest.json'),Path('/workspace/hdmi-wholeboard-inventory/population.json')]},'physicalPass':False};(P/'coupling-results.json').write_text(json.dumps(result,indent=2)+'\n');coverage={'id':'wholeboard-same-layer-coupling','label':'Same-layer first-order NEXT/FEXT sensitivity','kind':'static-coupling','status':'partial','scope':result['scope'],'source':'coupling-results.json','sourceSha256':sha(P/'coupling-results.json'),'linkCount':result['screenedVictimNetCount'],'caseCount':len(rows),'caseIds':[],'netNames':sorted({q['victimNet']for q in rows}),'directions':[],'rates':[],'corners':['slow','nominal','fast'],'limits':result['limitations']};(P/'public-bridge.json').write_text(json.dumps({'nativeSha256':G['nativeSha256'],'coverage':[coverage],'cases':[],'notTransmissionCaseCount':True},indent=2)+'\n');print(json.dumps({'victims':result['screenedVictimNetCount'],'rows':len(rows),'maxProxy':worst[0]['top8SeparateMagnitudeSumMv'],'maxVictim':worst[0]['victimNet'],'controls':True}))

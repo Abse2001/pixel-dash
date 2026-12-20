@@ -1,0 +1,580 @@
+{
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "coverage": [
+    {
+      "id": "power-VDD_CORE",
+      "label": "VDD_CORE",
+      "kind": "static-power",
+      "status": "partial",
+      "scope": "Exact4f-copper-equivalent035 DC stress both separate600mArail cases; source/ground/thermal/transient assumptions open.",
+      "source": "power-report.json",
+      "sourceSha256": "9214d5634e2788443284f780726c1bf81f4bc823dd5aeac940eff27ce95db901",
+      "linkCount": 0,
+      "caseCount": 2,
+      "directions": [],
+      "rates": [],
+      "corners": [
+        "GPIO3.3",
+        "85C-copper",
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "worstCaseId": null,
+      "caseIds": [
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "limits": {
+        "physicalGuarantee": false,
+        "contactBudgetClosed": false
+      },
+      "netNames": [
+        "VDD_CORE"
+      ]
+    },
+    {
+      "id": "power-VDD_MPU",
+      "label": "VDD_MPU",
+      "kind": "static-power",
+      "status": "partial",
+      "scope": "Exact4f-copper-equivalent035 DC stress both separate600mArail cases; source/ground/thermal/transient assumptions open.",
+      "source": "power-report.json",
+      "sourceSha256": "9214d5634e2788443284f780726c1bf81f4bc823dd5aeac940eff27ce95db901",
+      "linkCount": 0,
+      "caseCount": 2,
+      "directions": [],
+      "rates": [],
+      "corners": [
+        "GPIO3.3",
+        "85C-copper",
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "worstCaseId": null,
+      "caseIds": [
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "limits": {
+        "physicalGuarantee": false,
+        "contactBudgetClosed": false
+      },
+      "netNames": [
+        "VDD_MPU"
+      ]
+    },
+    {
+      "id": "power-VDDS_DDR",
+      "label": "VDDS_DDR",
+      "kind": "static-power",
+      "status": "partial",
+      "scope": "Exact4f-copper-equivalent035 DC stress both separate600mArail cases; source/ground/thermal/transient assumptions open.",
+      "source": "power-report.json",
+      "sourceSha256": "9214d5634e2788443284f780726c1bf81f4bc823dd5aeac940eff27ce95db901",
+      "linkCount": 0,
+      "caseCount": 2,
+      "directions": [],
+      "rates": [],
+      "corners": [
+        "GPIO3.3",
+        "85C-copper",
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "worstCaseId": null,
+      "caseIds": [
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "limits": {
+        "physicalGuarantee": false,
+        "contactBudgetClosed": false
+      },
+      "netNames": [
+        "VDDS_DDR"
+      ]
+    },
+    {
+      "id": "power-VDD_1V8",
+      "label": "VDD_1V8",
+      "kind": "static-power",
+      "status": "partial",
+      "scope": "Exact4f-copper-equivalent035 DC stress both separate600mArail cases; source/ground/thermal/transient assumptions open.",
+      "source": "power-report.json",
+      "sourceSha256": "9214d5634e2788443284f780726c1bf81f4bc823dd5aeac940eff27ce95db901",
+      "linkCount": 0,
+      "caseCount": 2,
+      "directions": [],
+      "rates": [],
+      "corners": [
+        "GPIO3.3",
+        "85C-copper",
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "worstCaseId": null,
+      "caseIds": [
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "limits": {
+        "physicalGuarantee": false,
+        "contactBudgetClosed": false
+      },
+      "netNames": [
+        "VDD_1V8"
+      ]
+    },
+    {
+      "id": "power-PMIC_LDO2",
+      "label": "PMIC_LDO2",
+      "kind": "static-power",
+      "status": "partial",
+      "scope": "Exact4f-copper-equivalent035 DC stress both separate600mArail cases; source/ground/thermal/transient assumptions open.",
+      "source": "power-report.json",
+      "sourceSha256": "9214d5634e2788443284f780726c1bf81f4bc823dd5aeac940eff27ce95db901",
+      "linkCount": 0,
+      "caseCount": 2,
+      "directions": [],
+      "rates": [],
+      "corners": [
+        "GPIO3.3",
+        "85C-copper",
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "worstCaseId": null,
+      "caseIds": [
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "limits": {
+        "physicalGuarantee": false,
+        "contactBudgetClosed": false
+      },
+      "netNames": [
+        "PMIC_LDO2"
+      ]
+    },
+    {
+      "id": "power-VDD_3V3",
+      "label": "VDD_3V3",
+      "kind": "static-power",
+      "status": "partial",
+      "scope": "Exact4f-copper-equivalent035 DC stress both separate600mArail cases; source/ground/thermal/transient assumptions open.",
+      "source": "power-report.json",
+      "sourceSha256": "9214d5634e2788443284f780726c1bf81f4bc823dd5aeac940eff27ce95db901",
+      "linkCount": 0,
+      "caseCount": 2,
+      "directions": [],
+      "rates": [],
+      "corners": [
+        "GPIO3.3",
+        "85C-copper",
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "worstCaseId": null,
+      "caseIds": [
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "limits": {
+        "physicalGuarantee": false,
+        "contactBudgetClosed": false
+      },
+      "netNames": [
+        "VDD_3V3"
+      ]
+    },
+    {
+      "id": "power-GPIO_IO",
+      "label": "GPIO_IO",
+      "kind": "static-power",
+      "status": "partial",
+      "scope": "Exact4f-copper-equivalent035 DC stress both separate600mArail cases; source/ground/thermal/transient assumptions open.",
+      "source": "power-report.json",
+      "sourceSha256": "9214d5634e2788443284f780726c1bf81f4bc823dd5aeac940eff27ce95db901",
+      "linkCount": 0,
+      "caseCount": 2,
+      "directions": [],
+      "rates": [],
+      "corners": [
+        "GPIO3.3",
+        "85C-copper",
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "worstCaseId": null,
+      "caseIds": [
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "limits": {
+        "physicalGuarantee": false,
+        "contactBudgetClosed": false
+      },
+      "netNames": [
+        "GPIO_IO"
+      ]
+    },
+    {
+      "id": "power-CM4_3V3",
+      "label": "CM4_3V3",
+      "kind": "static-power",
+      "status": "partial",
+      "scope": "Exact4f-copper-equivalent035 DC stress both separate600mArail cases; source/ground/thermal/transient assumptions open.",
+      "source": "power-report.json",
+      "sourceSha256": "9214d5634e2788443284f780726c1bf81f4bc823dd5aeac940eff27ce95db901",
+      "linkCount": 0,
+      "caseCount": 2,
+      "directions": [],
+      "rates": [],
+      "corners": [
+        "GPIO3.3",
+        "85C-copper",
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "worstCaseId": null,
+      "caseIds": [
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "limits": {
+        "physicalGuarantee": false,
+        "contactBudgetClosed": false
+      },
+      "netNames": [
+        "CM4_3V3"
+      ]
+    },
+    {
+      "id": "power-CM4_1V8",
+      "label": "CM4_1V8",
+      "kind": "static-power",
+      "status": "partial",
+      "scope": "Exact4f-copper-equivalent035 DC stress both separate600mArail cases; source/ground/thermal/transient assumptions open.",
+      "source": "power-report.json",
+      "sourceSha256": "9214d5634e2788443284f780726c1bf81f4bc823dd5aeac940eff27ce95db901",
+      "linkCount": 0,
+      "caseCount": 2,
+      "directions": [],
+      "rates": [],
+      "corners": [
+        "GPIO3.3",
+        "85C-copper",
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "worstCaseId": null,
+      "caseIds": [
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "limits": {
+        "physicalGuarantee": false,
+        "contactBudgetClosed": false
+      },
+      "netNames": [
+        "CM4_1V8"
+      ]
+    },
+    {
+      "id": "power-VDDS_RTC",
+      "label": "VDDS_RTC",
+      "kind": "static-power",
+      "status": "partial",
+      "scope": "Exact4f-copper-equivalent035 DC stress both separate600mArail cases; source/ground/thermal/transient assumptions open.",
+      "source": "power-report.json",
+      "sourceSha256": "9214d5634e2788443284f780726c1bf81f4bc823dd5aeac940eff27ce95db901",
+      "linkCount": 0,
+      "caseCount": 2,
+      "directions": [],
+      "rates": [],
+      "corners": [
+        "GPIO3.3",
+        "85C-copper",
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "worstCaseId": null,
+      "caseIds": [
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "limits": {
+        "physicalGuarantee": false,
+        "contactBudgetClosed": false
+      },
+      "netNames": [
+        "VDDS_RTC"
+      ]
+    },
+    {
+      "id": "power-VIN_5V",
+      "label": "VIN_5V",
+      "kind": "static-power",
+      "status": "partial",
+      "scope": "Exact4f-copper-equivalent035 DC stress both separate600mArail cases; source/ground/thermal/transient assumptions open.",
+      "source": "power-report.json",
+      "sourceSha256": "9214d5634e2788443284f780726c1bf81f4bc823dd5aeac940eff27ce95db901",
+      "linkCount": 0,
+      "caseCount": 2,
+      "directions": [],
+      "rates": [],
+      "corners": [
+        "GPIO3.3",
+        "85C-copper",
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "worstCaseId": null,
+      "caseIds": [
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "limits": {
+        "physicalGuarantee": false,
+        "contactBudgetClosed": false
+      },
+      "netNames": [
+        "VIN_5V"
+      ]
+    },
+    {
+      "id": "power-PMIC_AC",
+      "label": "PMIC_AC",
+      "kind": "static-power",
+      "status": "partial",
+      "scope": "Exact4f-copper-equivalent035 DC stress both separate600mArail cases; source/ground/thermal/transient assumptions open.",
+      "source": "power-report.json",
+      "sourceSha256": "9214d5634e2788443284f780726c1bf81f4bc823dd5aeac940eff27ce95db901",
+      "linkCount": 0,
+      "caseCount": 2,
+      "directions": [],
+      "rates": [],
+      "corners": [
+        "GPIO3.3",
+        "85C-copper",
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "worstCaseId": null,
+      "caseIds": [
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "limits": {
+        "physicalGuarantee": false,
+        "contactBudgetClosed": false
+      },
+      "netNames": [
+        "PMIC_AC"
+      ]
+    },
+    {
+      "id": "power-VSYS",
+      "label": "VSYS",
+      "kind": "static-power",
+      "status": "partial",
+      "scope": "Exact4f-copper-equivalent035 DC stress both separate600mArail cases; source/ground/thermal/transient assumptions open.",
+      "source": "power-report.json",
+      "sourceSha256": "9214d5634e2788443284f780726c1bf81f4bc823dd5aeac940eff27ce95db901",
+      "linkCount": 0,
+      "caseCount": 2,
+      "directions": [],
+      "rates": [],
+      "corners": [
+        "GPIO3.3",
+        "85C-copper",
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "worstCaseId": null,
+      "caseIds": [
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "limits": {
+        "physicalGuarantee": false,
+        "contactBudgetClosed": false
+      },
+      "netNames": [
+        "VSYS"
+      ]
+    },
+    {
+      "id": "power-HDMI_1V2",
+      "label": "HDMI_1V2",
+      "kind": "static-power",
+      "status": "partial",
+      "scope": "Exact4f-copper-equivalent035 DC stress both separate600mArail cases; source/ground/thermal/transient assumptions open.",
+      "source": "power-report.json",
+      "sourceSha256": "9214d5634e2788443284f780726c1bf81f4bc823dd5aeac940eff27ce95db901",
+      "linkCount": 0,
+      "caseCount": 2,
+      "directions": [],
+      "rates": [],
+      "corners": [
+        "GPIO3.3",
+        "85C-copper",
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "worstCaseId": null,
+      "caseIds": [
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "limits": {
+        "physicalGuarantee": false,
+        "contactBudgetClosed": false
+      },
+      "netNames": [
+        "HDMI_1V2"
+      ]
+    },
+    {
+      "id": "power-HDMI_3V3",
+      "label": "HDMI_3V3",
+      "kind": "static-power",
+      "status": "partial",
+      "scope": "Exact4f-copper-equivalent035 DC stress both separate600mArail cases; source/ground/thermal/transient assumptions open.",
+      "source": "power-report.json",
+      "sourceSha256": "9214d5634e2788443284f780726c1bf81f4bc823dd5aeac940eff27ce95db901",
+      "linkCount": 0,
+      "caseCount": 2,
+      "directions": [],
+      "rates": [],
+      "corners": [
+        "GPIO3.3",
+        "85C-copper",
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "worstCaseId": null,
+      "caseIds": [
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "limits": {
+        "physicalGuarantee": false,
+        "contactBudgetClosed": false
+      },
+      "netNames": [
+        "HDMI_3V3"
+      ]
+    },
+    {
+      "id": "power-HDMI_AVDD33",
+      "label": "HDMI_AVDD33",
+      "kind": "static-power",
+      "status": "partial",
+      "scope": "Exact4f-copper-equivalent035 DC stress both separate600mArail cases; source/ground/thermal/transient assumptions open.",
+      "source": "power-report.json",
+      "sourceSha256": "9214d5634e2788443284f780726c1bf81f4bc823dd5aeac940eff27ce95db901",
+      "linkCount": 0,
+      "caseCount": 2,
+      "directions": [],
+      "rates": [],
+      "corners": [
+        "GPIO3.3",
+        "85C-copper",
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "worstCaseId": null,
+      "caseIds": [
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "limits": {
+        "physicalGuarantee": false,
+        "contactBudgetClosed": false
+      },
+      "netNames": [
+        "HDMI_AVDD33"
+      ]
+    },
+    {
+      "id": "power-HDMI_AVDD12",
+      "label": "HDMI_AVDD12",
+      "kind": "static-power",
+      "status": "partial",
+      "scope": "Exact4f-copper-equivalent035 DC stress both separate600mArail cases; source/ground/thermal/transient assumptions open.",
+      "source": "power-report.json",
+      "sourceSha256": "9214d5634e2788443284f780726c1bf81f4bc823dd5aeac940eff27ce95db901",
+      "linkCount": 0,
+      "caseCount": 2,
+      "directions": [],
+      "rates": [],
+      "corners": [
+        "GPIO3.3",
+        "85C-copper",
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "worstCaseId": null,
+      "caseIds": [
+        "carrier3v3_600mA",
+        "carrier1v8_600mA"
+      ],
+      "limits": {
+        "physicalGuarantee": false,
+        "contactBudgetClosed": false
+      },
+      "netNames": [
+        "HDMI_AVDD12"
+      ]
+    },
+    {
+      "id": "firmware-MS108",
+      "label": "MS108 actual compiled/image checks",
+      "kind": "firmware",
+      "status": "complete",
+      "scope": "Actual unchangedverify.py executed110checks; hardwareboot/calibrationnotclaimed.",
+      "source": "firmware-replay/images/bsp-validation.json",
+      "sourceSha256": "84181673d57d39b967870d4a712f10f0cbc58f7d3d4683cf214488e4fceb9189",
+      "linkCount": 0,
+      "caseCount": 110,
+      "directions": [],
+      "rates": [],
+      "corners": [
+        "CPU600MHz",
+        "DDR400MHz",
+        "RGB565720p60",
+        "MMC25MHz3.3V"
+      ],
+      "worstCaseId": null,
+      "caseIds": [],
+      "limits": {
+        "hardwareBootTested": false
+      },
+      "netNames": []
+    },
+    {
+      "id": "ground-return-power",
+      "label": "Ground return and contact coupling",
+      "kind": "unmodeled",
+      "status": "not-modeled",
+      "scope": "Positive-railDCsolves do not establishGNDIRdrop/bounce/contactsharing. Connectivityis separate.",
+      "source": "power-report.json",
+      "sourceSha256": "9214d5634e2788443284f780726c1bf81f4bc823dd5aeac940eff27ce95db901",
+      "linkCount": 0,
+      "caseCount": 0,
+      "directions": [],
+      "rates": [],
+      "corners": [],
+      "worstCaseId": null,
+      "caseIds": [],
+      "limits": {
+        "qualification": false
+      },
+      "netNames": []
+    }
+  ],
+  "cases": [],
+  "channelBarsNotApplicable": true,
+  "scope": "Static power and compiled firmware coverage, not SI channels. Partial rail status is deliberate; no whole-power or hardware qualification."
+}

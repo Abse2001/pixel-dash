@@ -1,0 +1,60 @@
+{
+  "scope": "Exact passive seriesR-L/outputC+ESR netlists and closedform control only. Buck duty/source freezes indefinitely, no feedback/currentlimit/clamps/loadmodel guarantee; not predicted actualIC response or board defect.",
+  "ngspiceVersion": "44.2 Debian signed runtime previouslyverified",
+  "deckSha256": "b147963189ecc111579ae1a69565a8a60165fa0350e0c4852106aac41a1cd23c",
+  "L_H": 2.2e-06,
+  "C_F": 5e-06,
+  "R_Dcr_Ohm": 0.1,
+  "R_ESR_Ohm": 0.005,
+  "naturalFrequencyHz": 47987.02088783482,
+  "control1mAInto100OhmLateV": 0.1,
+  "rows": [
+    {
+      "rail": "DDR",
+      "nominalV": 1.35,
+      "initialLoadA": 0.6,
+      "peakSimulatedV": 1.69914658,
+      "peakOvershootAboveNominalV": 0.34914658,
+      "closedFormMaximumDifferenceV": 6.0589310316938594e-05,
+      "physicalRegulatorPrediction": false
+    },
+    {
+      "rail": "MPU",
+      "nominalV": 1.1,
+      "initialLoadA": 1.0,
+      "peakSimulatedV": 1.68191097,
+      "peakOvershootAboveNominalV": 0.5819109699999998,
+      "closedFormMaximumDifferenceV": 0.00010098551719495141,
+      "physicalRegulatorPrediction": false
+    },
+    {
+      "rail": "CORE",
+      "nominalV": 1.1,
+      "initialLoadA": 0.4,
+      "peakSimulatedV": 1.33276439,
+      "peakOvershootAboveNominalV": 0.23276438999999982,
+      "closedFormMaximumDifferenceV": 4.0396206877790775e-05,
+      "physicalRegulatorPrediction": false
+    },
+    {
+      "rail": "CM4_3V3",
+      "nominalV": 3.3,
+      "initialLoadA": 0.6176887544483985,
+      "peakSimulatedV": 3.65943986,
+      "peakOvershootAboveNominalV": 0.35943986000000017,
+      "closedFormMaximumDifferenceV": 6.238036166905658e-05,
+      "physicalRegulatorPrediction": false
+    },
+    {
+      "rail": "CM4_1V8",
+      "nominalV": 1.8,
+      "initialLoadA": 0.60061,
+      "peakSimulatedV": 2.14950155,
+      "peakOvershootAboveNominalV": 0.34950155000000005,
+      "closedFormMaximumDifferenceV": 6.064989128273801e-05,
+      "physicalRegulatorPrediction": false
+    }
+  ],
+  "allUnitsAndClosedFormControlsPass": true,
+  "qualified": false
+}

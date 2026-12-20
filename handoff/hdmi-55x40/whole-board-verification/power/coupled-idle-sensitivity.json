@@ -1,0 +1,464 @@
+{
+  "scope": "Corrected diagnostic accounting only; no solver, PCB/firmware change, measurement or guaranteed current bound.",
+  "archivedBaseSha256": "4b44ec2e6190e3a5dedc41b280d646ad8de4f25b48636e7d9f01e7bff6c39b98",
+  "symbolicCorrection": "I_VDD3V3_new=I_VDD3V3_old+I_idle; I_PMIC_new=I_PMIC_old+I_idle; I_VIN_new=I_VIN_old+I_idle; I_GPIO_IO unchanged; I_idle>=0.",
+  "declaredIdleInputSensitivityA": 4e-05,
+  "sensitivityIsVendorUniversalGuarantee": false,
+  "fixtureNote": "TLV755P SBVS320D IGND max40uA at IOUT0/TJ\u221240..125 under table defaultVIN=VOUTnom+.5 or2.0V. Not a bound across actualVIN3.3/outputcapleak/EN-current/allconditions.",
+  "inputIsTotalIdleBranchCurrentNotJustOutputLoad": true,
+  "correctedDefaultLdo4LoadA": 0.3841399913317573,
+  "dedupAndLinearDeltaAssertionsPass": true,
+  "oldReceiptsChanged": false,
+  "bothExternal600mAContractsAndInternalStressesUnchanged": true,
+  "updatedCoupledDiagnostic": {
+    "sourceInputsSha256": {
+      "/workspace/hdmi-release-build/output/build/uboot-2025.01/board/abse/am3354_cm4/board.c": "9a575ed2d9efd00c397270907a071e3486698284e7f3047e6c55c409641ca06c",
+      "/workspace/hdmi-release-build/output/build/uboot-2025.01/spl/u-boot-spl": "089b82c84386f55382240cda06c7d77a397e27386f1977562a31a8f65faf6557",
+      "/workspace/hdmi-release-build/output/host/bin/arm-linux-objdump": "b2463ba0dbc93766fc971fab817cc31a8a96521bddd5ca27b8315ff4cb8c036a",
+      "/workspace/hdmi-release-build/output/images/MLO": "b32ea3c2a8fa7d1680aca0cd61140a97522297aa05bff5cbd0b3771d68b592b6",
+      "/workspace/hdmi-release-build/output/build/uboot-2025.01/spl/u-boot-spl.bin": "c52978baf08ebb16ea209d139cbf2aef3a6b06d194395bc5be483dc4f4b53525",
+      "/workspace/hdmi-retained-primary/pmic-current.pdf": "2de40c068b123c9dd77bee69d41164725df89c13e2b3c15719412d98f531d5e3",
+      "/workspace/hdmi-ms-raw035-power/module/check-rail-drop.py": "c951b00b37210bb6f7155f341dc458cc76a6d91ff24816aeeec37c514b50947e"
+    },
+    "actualMloContainsSplBinAtOffset": 520,
+    "simultaneous600mAEach": {
+      "externalEachRailA": 0.6,
+      "cm4_3v3IncludingInternalA": 0.6176887544483985,
+      "cm4_1v8IncludingInternalA": 0.60061,
+      "carrierOutputPowerW": 3.119470889679715,
+      "otherVinDirectCurrentA": 0.080222255892256,
+      "assumption": "Both output contracts exercised together. Original fixed PMIC output stress retained. No invented workload scaling. One common efficiency sensitivity used for five bucks; no guaranteed efficiency asserted.",
+      "cases": [
+        {
+          "vinV": 4.75,
+          "vsysDropV": 0.0,
+          "commonBuckEfficiency": 1.0,
+          "idealLowerBoundOnly": true,
+          "pmicInputA": 1.1098968334370207,
+          "totalVinA": 1.846849802946059,
+          "aggregate1_8APass": false
+        },
+        {
+          "vinV": 4.75,
+          "vsysDropV": 0.0,
+          "commonBuckEfficiency": 0.9,
+          "idealLowerBoundOnly": false,
+          "pmicInputA": 1.1748675936709387,
+          "totalVinA": 1.9847906424707304,
+          "aggregate1_8APass": false
+        },
+        {
+          "vinV": 4.75,
+          "vsysDropV": 0.0,
+          "commonBuckEfficiency": 0.85,
+          "idealLowerBoundOnly": false,
+          "pmicInputA": 1.2072033349850084,
+          "totalVinA": 2.0600499598381843,
+          "aggregate1_8APass": false
+        },
+        {
+          "vinV": 4.75,
+          "vsysDropV": 0.15,
+          "commonBuckEfficiency": 1.0,
+          "idealLowerBoundOnly": true,
+          "pmicInputA": 1.1260295565491487,
+          "totalVinA": 1.862982526058187,
+          "aggregate1_8APass": false
+        },
+        {
+          "vinV": 4.75,
+          "vsysDropV": 0.15,
+          "commonBuckEfficiency": 0.9,
+          "idealLowerBoundOnly": false,
+          "pmicInputA": 1.1927928415733033,
+          "totalVinA": 2.0027158903730946,
+          "aggregate1_8APass": false
+        },
+        {
+          "vinV": 4.75,
+          "vsysDropV": 0.15,
+          "commonBuckEfficiency": 0.85,
+          "idealLowerBoundOnly": false,
+          "pmicInputA": 1.2261830092345707,
+          "totalVinA": 2.0790296340877465,
+          "aggregate1_8APass": false
+        },
+        {
+          "vinV": 4.75,
+          "vsysDropV": 0.25,
+          "commonBuckEfficiency": 1.0,
+          "idealLowerBoundOnly": true,
+          "pmicInputA": 1.1373822135539797,
+          "totalVinA": 1.874335183063018,
+          "aggregate1_8APass": false
+        },
+        {
+          "vinV": 4.75,
+          "vsysDropV": 0.25,
+          "commonBuckEfficiency": 0.9,
+          "idealLowerBoundOnly": false,
+          "pmicInputA": 1.2054069049120044,
+          "totalVinA": 2.0153299537117957,
+          "aggregate1_8APass": false
+        },
+        {
+          "vinV": 4.75,
+          "vsysDropV": 0.25,
+          "commonBuckEfficiency": 0.85,
+          "idealLowerBoundOnly": false,
+          "pmicInputA": 1.239539076299078,
+          "totalVinA": 2.0923857011522538,
+          "aggregate1_8APass": false
+        },
+        {
+          "vinV": 5.0,
+          "vsysDropV": 0.0,
+          "commonBuckEfficiency": 1.0,
+          "idealLowerBoundOnly": true,
+          "pmicInputA": 1.0851599913317576,
+          "totalVinA": 1.7892764251599567,
+          "aggregate1_8APass": true
+        },
+        {
+          "vinV": 5.0,
+          "vsysDropV": 0.0,
+          "commonBuckEfficiency": 0.9,
+          "idealLowerBoundOnly": false,
+          "pmicInputA": 1.1473822135539797,
+          "totalVinA": 1.9208202227083948,
+          "aggregate1_8APass": false
+        },
+        {
+          "vinV": 5.0,
+          "vsysDropV": 0.0,
+          "commonBuckEfficiency": 0.85,
+          "idealLowerBoundOnly": false,
+          "pmicInputA": 1.1781011678023456,
+          "totalVinA": 1.9923165742074758,
+          "aggregate1_8APass": false
+        },
+        {
+          "vinV": 5.0,
+          "vsysDropV": 0.15,
+          "commonBuckEfficiency": 1.0,
+          "idealLowerBoundOnly": true,
+          "pmicInputA": 1.0996960738059844,
+          "totalVinA": 1.8038125076341835,
+          "aggregate1_8APass": false
+        },
+        {
+          "vinV": 5.0,
+          "vsysDropV": 0.15,
+          "commonBuckEfficiency": 0.9,
+          "idealLowerBoundOnly": false,
+          "pmicInputA": 1.1635334163031206,
+          "totalVinA": 1.9369714254575356,
+          "aggregate1_8APass": false
+        },
+        {
+          "vinV": 5.0,
+          "vsysDropV": 0.15,
+          "commonBuckEfficiency": 0.85,
+          "idealLowerBoundOnly": false,
+          "pmicInputA": 1.1952024413014362,
+          "totalVinA": 2.009417847706566,
+          "aggregate1_8APass": false
+        },
+        {
+          "vinV": 5.0,
+          "vsysDropV": 0.25,
+          "commonBuckEfficiency": 1.0,
+          "idealLowerBoundOnly": true,
+          "pmicInputA": 1.1098968334370207,
+          "totalVinA": 1.8140132672652198,
+          "aggregate1_8APass": false
+        },
+        {
+          "vinV": 5.0,
+          "vsysDropV": 0.25,
+          "commonBuckEfficiency": 0.9,
+          "idealLowerBoundOnly": false,
+          "pmicInputA": 1.1748675936709387,
+          "totalVinA": 1.9483056028253536,
+          "aggregate1_8APass": false
+        },
+        {
+          "vinV": 5.0,
+          "vsysDropV": 0.25,
+          "commonBuckEfficiency": 0.85,
+          "idealLowerBoundOnly": false,
+          "pmicInputA": 1.2072033349850084,
+          "totalVinA": 2.0214187413901383,
+          "aggregate1_8APass": false
+        },
+        {
+          "vinV": 5.25,
+          "vsysDropV": 0.0,
+          "commonBuckEfficiency": 1.0,
+          "idealLowerBoundOnly": true,
+          "pmicInputA": 1.0627790389508052,
+          "totalVinA": 1.7371862262106261,
+          "aggregate1_8APass": true
+        },
+        {
+          "vinV": 5.25,
+          "vsysDropV": 0.0,
+          "commonBuckEfficiency": 0.9,
+          "idealLowerBoundOnly": false,
+          "pmicInputA": 1.1225144886862548,
+          "totalVinA": 1.8629422238758049,
+          "aggregate1_8APass": false
+        },
+        {
+          "vinV": 5.25,
+          "vsysDropV": 0.0,
+          "commonBuckEfficiency": 0.85,
+          "idealLowerBoundOnly": false,
+          "pmicInputA": 1.1517706355894606,
+          "totalVinA": 1.9310339872082634,
+          "aggregate1_8APass": false
+        },
+        {
+          "vinV": 5.25,
+          "vsysDropV": 0.15,
+          "commonBuckEfficiency": 1.0,
+          "idealLowerBoundOnly": true,
+          "pmicInputA": 1.0759443050572477,
+          "totalVinA": 1.7503514923170687,
+          "aggregate1_8APass": true
+        },
+        {
+          "vinV": 5.25,
+          "vsysDropV": 0.15,
+          "commonBuckEfficiency": 0.9,
+          "idealLowerBoundOnly": false,
+          "pmicInputA": 1.1371425621378577,
+          "totalVinA": 1.877570297327408,
+          "aggregate1_8APass": false
+        },
+        {
+          "vinV": 5.25,
+          "vsysDropV": 0.15,
+          "commonBuckEfficiency": 0.85,
+          "idealLowerBoundOnly": false,
+          "pmicInputA": 1.1672591839499813,
+          "totalVinA": 1.9465225355687843,
+          "aggregate1_8APass": false
+        },
+        {
+          "vinV": 5.25,
+          "vsysDropV": 0.25,
+          "commonBuckEfficiency": 1.0,
+          "idealLowerBoundOnly": true,
+          "pmicInputA": 1.0851599913317576,
+          "totalVinA": 1.7595671785915785,
+          "aggregate1_8APass": true
+        },
+        {
+          "vinV": 5.25,
+          "vsysDropV": 0.25,
+          "commonBuckEfficiency": 0.9,
+          "idealLowerBoundOnly": false,
+          "pmicInputA": 1.1473822135539797,
+          "totalVinA": 1.8878099487435298,
+          "aggregate1_8APass": false
+        },
+        {
+          "vinV": 5.25,
+          "vsysDropV": 0.25,
+          "commonBuckEfficiency": 0.85,
+          "idealLowerBoundOnly": false,
+          "pmicInputA": 1.1781011678023456,
+          "totalVinA": 1.9573645194211484,
+          "aggregate1_8APass": false
+        }
+      ]
+    },
+    "ddrVoltageNominalV": 1.35,
+    "ddrRegisterAddress": 14,
+    "ddrCode": 18,
+    "primary": "TPS65217 SLVSB64I device comparison Table5: DCDC1 D variant1.35V; DEFDCDC1 Table16:010010=1.35V",
+    "compiledCheckVerified": true,
+    "earlier1_5VSummaryIsIncorrect": true,
+    "firmwareNativeImageChanged": false,
+    "existingDcDdrModelVoltageCorrectionNeeded": false,
+    "cases": [
+      {
+        "carrierStressRail": "3.3",
+        "existingReceiptSha256": "8a879dfeadbc7d98bb2e2e231c343e6693c07a65a932e9143b30f0d165cc6b14",
+        "nativeSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+        "buckOutputPowerNominalW": 2.35,
+        "ldoPassCurrentA": 0.6151599913317575,
+        "otherVinBranchesExistingStressA": 0.5853543647912567,
+        "maximumPmicInputForAggregate1_8A": 1.2146456352087434,
+        "oldIndependentPmicInputA": 1.25,
+        "oldIndependentVsysSinkA": 1.2810000000000001,
+        "oldVsysSinksAreNotCoupled": true,
+        "minimumCommonEfficiencyAt4_65Vand10mAReserve": 0.857317475557528,
+        "sensitivities": [
+          {
+            "vsysV": 4.5,
+            "buckEfficiencyConditional": 0.8,
+            "inputQuiescentReserveA": 0.01,
+            "pmicInputA": 1.2779377691095353,
+            "totalVinA": 1.863292133900792,
+            "necessaryAggregate1_8APass": false
+          },
+          {
+            "vsysV": 4.5,
+            "buckEfficiencyConditional": 0.85,
+            "inputQuiescentReserveA": 0.01,
+            "pmicInputA": 1.239539076299078,
+            "totalVinA": 1.8248934410903346,
+            "necessaryAggregate1_8APass": false
+          },
+          {
+            "vsysV": 4.5,
+            "buckEfficiencyConditional": 0.9,
+            "inputQuiescentReserveA": 0.01,
+            "pmicInputA": 1.2054069049120044,
+            "totalVinA": 1.790761269703261,
+            "necessaryAggregate1_8APass": true
+          },
+          {
+            "vsysV": 4.65,
+            "buckEfficiencyConditional": 0.8,
+            "inputQuiescentReserveA": 0.01,
+            "pmicInputA": 1.2568804214392841,
+            "totalVinA": 1.8422347862305408,
+            "necessaryAggregate1_8APass": false
+          },
+          {
+            "vsysV": 4.65,
+            "buckEfficiencyConditional": 0.85,
+            "inputQuiescentReserveA": 0.01,
+            "pmicInputA": 1.2197203961388416,
+            "totalVinA": 1.8050747609300983,
+            "necessaryAggregate1_8APass": false
+          },
+          {
+            "vsysV": 4.65,
+            "buckEfficiencyConditional": 0.9,
+            "inputQuiescentReserveA": 0.01,
+            "pmicInputA": 1.186689262538448,
+            "totalVinA": 1.7720436273297047,
+            "necessaryAggregate1_8APass": true
+          },
+          {
+            "vsysV": 4.75,
+            "buckEfficiencyConditional": 0.8,
+            "inputQuiescentReserveA": 0.01,
+            "pmicInputA": 1.2435810439633364,
+            "totalVinA": 1.828935408754593,
+            "necessaryAggregate1_8APass": false
+          },
+          {
+            "vsysV": 4.75,
+            "buckEfficiencyConditional": 0.85,
+            "inputQuiescentReserveA": 0.01,
+            "pmicInputA": 1.2072033349850084,
+            "totalVinA": 1.7925576997762651,
+            "necessaryAggregate1_8APass": true
+          },
+          {
+            "vsysV": 4.75,
+            "buckEfficiencyConditional": 0.9,
+            "inputQuiescentReserveA": 0.01,
+            "pmicInputA": 1.1748675936709387,
+            "totalVinA": 1.7602219584621954,
+            "necessaryAggregate1_8APass": true
+          }
+        ]
+      },
+      {
+        "carrierStressRail": "1.8",
+        "existingReceiptSha256": "f07b49fc97796b924ff17636db565dec7df11f2bfc8a456ca420cc1d2cfb9310",
+        "nativeSha256": "0358325dfe7f9a7a8fe83c2debec515e78fcc67b116538006375706b11b8f64a",
+        "buckOutputPowerNominalW": 2.35,
+        "ldoPassCurrentA": 0.6151599913317575,
+        "otherVinBranchesExistingStressA": 0.3624441480729903,
+        "maximumPmicInputForAggregate1_8A": 1.4375558519270097,
+        "oldIndependentPmicInputA": 1.25,
+        "oldIndependentVsysSinkA": 1.2810000000000001,
+        "oldVsysSinksAreNotCoupled": true,
+        "minimumCommonEfficiencyAt4_65Vand10mAReserve": 0.6220813874109675,
+        "sensitivities": [
+          {
+            "vsysV": 4.5,
+            "buckEfficiencyConditional": 0.8,
+            "inputQuiescentReserveA": 0.01,
+            "pmicInputA": 1.2779377691095353,
+            "totalVinA": 1.6403819171825256,
+            "necessaryAggregate1_8APass": true
+          },
+          {
+            "vsysV": 4.5,
+            "buckEfficiencyConditional": 0.85,
+            "inputQuiescentReserveA": 0.01,
+            "pmicInputA": 1.239539076299078,
+            "totalVinA": 1.6019832243720682,
+            "necessaryAggregate1_8APass": true
+          },
+          {
+            "vsysV": 4.5,
+            "buckEfficiencyConditional": 0.9,
+            "inputQuiescentReserveA": 0.01,
+            "pmicInputA": 1.2054069049120044,
+            "totalVinA": 1.5678510529849947,
+            "necessaryAggregate1_8APass": true
+          },
+          {
+            "vsysV": 4.65,
+            "buckEfficiencyConditional": 0.8,
+            "inputQuiescentReserveA": 0.01,
+            "pmicInputA": 1.2568804214392841,
+            "totalVinA": 1.6193245695122744,
+            "necessaryAggregate1_8APass": true
+          },
+          {
+            "vsysV": 4.65,
+            "buckEfficiencyConditional": 0.85,
+            "inputQuiescentReserveA": 0.01,
+            "pmicInputA": 1.2197203961388416,
+            "totalVinA": 1.582164544211832,
+            "necessaryAggregate1_8APass": true
+          },
+          {
+            "vsysV": 4.65,
+            "buckEfficiencyConditional": 0.9,
+            "inputQuiescentReserveA": 0.01,
+            "pmicInputA": 1.186689262538448,
+            "totalVinA": 1.5491334106114383,
+            "necessaryAggregate1_8APass": true
+          },
+          {
+            "vsysV": 4.75,
+            "buckEfficiencyConditional": 0.8,
+            "inputQuiescentReserveA": 0.01,
+            "pmicInputA": 1.2435810439633364,
+            "totalVinA": 1.6060251920363267,
+            "necessaryAggregate1_8APass": true
+          },
+          {
+            "vsysV": 4.75,
+            "buckEfficiencyConditional": 0.85,
+            "inputQuiescentReserveA": 0.01,
+            "pmicInputA": 1.2072033349850084,
+            "totalVinA": 1.5696474830579987,
+            "necessaryAggregate1_8APass": true
+          },
+          {
+            "vsysV": 4.75,
+            "buckEfficiencyConditional": 0.9,
+            "inputQuiescentReserveA": 0.01,
+            "pmicInputA": 1.1748675936709387,
+            "totalVinA": 1.537311741743929,
+            "necessaryAggregate1_8APass": true
+          }
+        ]
+      }
+    ],
+    "coupledPowerScope": "Diagnostic current-conserving source ledger, not a fresh copper solve, vendor efficiency guarantee, per-contact sharing qualification or manufacturing pass. Output currents remain original stress loads; no CPU-MHz scaling. All nominal voltage power arithmetic excludes load-dependent converter/path losses beyond declared efficiency and IQ reserve. Actual VSYS lower bound must be established with a coupled solve before any operating rating.",
+    "oldReceiptsPreserved": true
+  }
+}

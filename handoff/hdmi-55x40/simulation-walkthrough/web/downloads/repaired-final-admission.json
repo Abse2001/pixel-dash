@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "admitted": true,
+  "scope": "Independent conditional numerical model/output admission, NOT protocol/eye/device/physical/factory approval. All528 corrected models rerun; no old numerical carry.",
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "admittedNewCases": 528,
+  "mainCases": 504,
+  "carrierSegmentCases": 24,
+  "oldNumericalCarryAllowed": false,
+  "sourceFinalIndexFilename": "repaired-finalcase-index.json",
+  "sourceFinalIndexSha256": "d36bd7e1916824fe8ec45650214fa9fa2744e1a841bce8cdf81b30e40c56df8a",
+  "bridgeFilename": "repaired-wholeboard-site-bridge.json",
+  "bridgeSha256": "42f597584b79e752d465f8a2e08e31056a60fdc97cd15ee67cbfd082ac82d0f6",
+  "executedBundleSha256": "788d468c672a35cb73557e29ef536f915df3cfa87124835501e3dd5656b964e7",
+  "additionalCacheProvenanceSha256": "75465c05c4a36a143afa94e8f5ed1b5b66ef98a3afb51f0cea44cc378c2d699a",
+  "additionalActualCacheSha256": "22d52f8edbc860cbaae8b5190adc7be7909144d7fdc49c916ba83bc98812a5aa",
+  "allPlannedSourceAndPolarityChecksPassed": true,
+  "allSourceProbeConductiveAndAcBranchConnectivityChecksPassed": true,
+  "allIndependentNativeContactProofsRecomputed": true,
+  "all528FiniteNonzeroFullWindowCompactDataAndIndexBridgeHashesPassed": true,
+  "independentDcPlausibilityPassed": true,
+  "maximumRelativeLateDcDifference": 0.002270475676262917,
+  "worstDcCase": "DDR_D7-write-strong_light-staticRTT60",
+  "dcNumericalComparisonTolerance": 0.005,
+  "dcToleranceIsNotDeviceVoltageWaiver": true,
+  "horizonCountsPs": {
+    "9999.0": 417,
+    "19999.0": 92,
+    "39999.0": 19
+  },
+  "meaningfulSourceRouteSignSpurNegativeControlsPassed": true,
+  "legitimateSeriesRcBranchPositiveControlPassed": true,
+  "oldCaseCorrection": {
+    "oldConfirmedZeroSourceProbeCases": 66,
+    "otherOldBranchFailuresAfterAllowingRealSeriesC": 18,
+    "legitimateOldLcdDeSeriesRcFlags": 3
+  },
+  "evidenceSha256": {
+    "native-contact-geometry-peer.json": "84e6d5f865bcb55a3708a5a14515dfa28b165348cb7a98071fa2e3aec27f4e9b",
+    "repaired-model-preflight.json": "b05d73be8eb5f24c27b92efad04422caf8c68d925afe6829c7312be4d50e8044",
+    "repaired-waveform-precheck.json": "8c64c4162e9eefac175a70d7318912e3c86c1ba6225aaac9e07f4c30586c07c0",
+    "semantic-v2-controls-and-correction.json": "0709479f388d94d430aaf5883e93b7ec890656ef272706894bb9c22b763d6543"
+  },
+  "limits": [
+    "Savedcombinedwaveforms independentlychecked; perlegtransientsnotretained, so perlegsignsourceassertion source-reviewed, notindependentlywaveformreplayed.",
+    "601samplesretainfullsupport but do notpermitindependentfull-rate tailreconstruction.",
+    "Pours/contactpatchesideal-lumped; actualreturn/spreadingR/L, pinIBIS/PVT, training, receiverthresholds andphysicalbootremainoutsideadmission.",
+    "Outputdataconsistency/excitedtransfer andconditionalDCplausibility do notcreatephysicalcompliance/eyeclaims."
+  ],
+  "physicalPass": false
+}

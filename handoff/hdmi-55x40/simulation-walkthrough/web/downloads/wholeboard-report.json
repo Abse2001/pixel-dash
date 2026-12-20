@@ -1,0 +1,67 @@
+{
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "board": "Original routed 55 x 40 mm AM3354 + DDR3L / MS7210",
+  "counts": {
+    "newDistinctChannelScenarios": 528,
+    "retainedHDMIScenarios": 12,
+    "newStaticControlBiasCases": 96,
+    "couplingSensitivityRows": 393,
+    "fittedPowerRails": 17,
+    "firmwareChecks": 110,
+    "inventoryNets": 206,
+    "newIndependentCircuitComparisons": 4,
+    "derivedDDRCaseRatePoints": 1218,
+    "derivedDDRPlottedWorstPoints": 42
+  },
+  "all206InventoriedNotAll206ProtocolPassed": true,
+  "countsAreDistinctEvidenceScopesNotAdditivePasses": true,
+  "eyeMethod": [
+    "Allneweyeopenings areapproximate LTI reductions of admitted incrementalsteps.",
+    "Finitekernelconstanttail and pergroup/corner interpolation comparisons aredeclaredassumptions, not guaranteedlongtime/receiver/PVT bounds.",
+    "No standardizedreceiver mask or protocolpass claimed; no newjitter/crosstalk/IBISbehavior invented."
+  ],
+  "kernelSamplingReview": {
+    "count": 36,
+    "maximumHeightErrorPercentFinal": 0.013483409740586642,
+    "maximumAbsoluteWidthDifferenceUI": 0.0009990009990009652,
+    "scope": "Observed36group/corner checks ofsampling/interpolation sensitivity, not a bound on allothercases or physicalmodels."
+  },
+  "sourceBindings": {
+    "coverage": {
+      "url": "data/coverage.json",
+      "sha256": "4fbf1350ecdb7921210a5362ff58039a8ab419dd7a222c3784f450388932ee4c"
+    },
+    "semanticAdmission": {
+      "url": "downloads/repaired-final-admission.json",
+      "sha256": "c1ed09fb59200b17110251d50791a18643dd38ad4c0eedadeda34812e48ea33f"
+    },
+    "contactGeometryPeer": {
+      "url": "downloads/native-contact-geometry-peer.json",
+      "sha256": "84e6d5f865bcb55a3708a5a14515dfa28b165348cb7a98071fa2e3aec27f4e9b"
+    },
+    "freshSpiceComparisons": {
+      "url": "downloads/strict-spice-results.json",
+      "sha256": "5b527ccf72ded5243bf20bcd436986f958551361028fc5b1376d4185fb935b1f"
+    },
+    "freshSpicePeer": {
+      "url": "downloads/strict-spice-peer.json",
+      "sha256": "f953444e7b1a8d8ac5fabb63a82d2e0f3eb17cba75a51f681b19e451b22760eb"
+    },
+    "sourceEyeReduction": {
+      "url": "downloads/channel-eye-reduction.json",
+      "sha256": "ba627c7f34c3705ca4de6823df0a19683bacff92c9054e6bcc959e8302ced27c"
+    }
+  },
+  "modelRepair": "Initial 528 runs held after 66 confirmed zero-output source/probe disconnections. The AC-aware review also confirmed 18 missing modeled branches and cleared three legitimate series-RC branch flags. Actual native copper junctions and signal pours restored in extraction; every changed circuit rerun. No PCB copper changed.",
+  "explicitlyNotEstablished": [
+    "Measured chip/cable HDMI eye or BER and receiver compliance",
+    "DDR training, setup/hold closure and hardware memory stress",
+    "Mounted MS7210 PCLK/pin51 timing and input thresholds",
+    "Regulated feedback transient response, actual thermal and input-current sharing",
+    "Crystal startup, nonlinear reset/enable timing, real SSO/PDN/return geometry",
+    "Hardware boot and workload operation"
+  ],
+  "physicalQualified": false,
+  "readyToOrderDeclaredByThisReport": false,
+  "filesAndRotationUnchanged": true
+}

@@ -1,0 +1,11 @@
+"""Stage/replay frozen control arithmetic with a recorded path-only adaptation."""
+from pathlib import Path
+import argparse,hashlib,json,shutil,subprocess,sys,os
+p=argparse.ArgumentParser();p.add_argument('--stage',type=Path,required=True);p.add_argument('--primary-pdf',type=Path,required=True);a=p.parse_args();here=Path(__file__).resolve().parent;dest=a.stage.resolve();assert not dest.exists() or not any(dest.iterdir()),'Use an empty fresh stage';assert not dest.is_relative_to(here);dest.mkdir(parents=True,exist_ok=True);H=lambda p:hashlib.sha256(p.read_bytes()).hexdigest();facts=json.loads((here/'primary-facts.json').read_text());assert H(a.primary_pdf)==facts['sourcePdfSha256'],'Wrong primary PDF';(dest/'primary').mkdir();shutil.copy2(a.primary_pdf,dest/'primary/UM10204.pdf')
+for name in ['population.json','net-endpoints.json']:shutil.copy2(here/name,dest/name)
+adapt=[]
+for name in ['control-checks.py','reference-bias.py']:
+ source=(here/name).read_text();old='/workspace/hdmi-wholeboard-si/net-endpoints.json';assert source.count(old)==1;target=source.replace(old,str(dest/'net-endpoints.json'));(dest/name).write_text(target);adapt.append({'path':name,'frozenSha256':H(here/name),'stagedSha256':H(dest/name),'onlySubstitution':{'from':old,'to':str(dest/'net-endpoints.json')}})
+ env=dict(os.environ,OPENBLAS_NUM_THREADS='1',OMP_NUM_THREADS='1',PYTHONDONTWRITEBYTECODE='1');subprocess.run([sys.executable,str(dest/name)],cwd=dest,env=env,check=True)
+old=json.loads((here/'control-results.json').read_text());new=json.loads((dest/'control-results.json').read_text());assert old['rcCases']==new['rcCases'] and old['bootstrapCases']==new['bootstrapCases'] and old['i2cNodes']==new['i2cNodes'];assert new['controls']['relativeError']<1e-5
+oldr=json.loads((here/'reference-bias.json').read_text());newr=json.loads((dest/'reference-bias.json').read_text());assert oldr['referenceCases']==newr['referenceCases'] and oldr['calibrationResistors']==newr['calibrationResistors'];(dest/'path-adaptation.json').write_text(json.dumps({'changes':adapt,'same96NumericalCases':True,'sourceMetadataHashesIntentionallyDiffer':True},indent=2)+'\n');print('PASS all96 frozen scalar cases reproduced, path-only adaptation recorded')

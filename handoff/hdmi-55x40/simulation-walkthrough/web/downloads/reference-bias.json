@@ -1,0 +1,155 @@
+{
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "populationSha256": "599fb663fea957a7022e4e96ad405c4b9712c9877d59d0dcbaed73d870106d93",
+  "sourceSha256": "853da03cdd58877c2203c15d36f3528c9c689e10daf5c286a28c6fc6115a0e64",
+  "scope": "Fitted passive DDR reference-divider DC and lumped settling sensitivity. Whole-board step/startup, pin leakage and Vref receiver tolerance are not qualified.",
+  "netNames": [
+    "DDR_VREF",
+    "DDR_VTP",
+    "DDR_ZQ"
+  ],
+  "knownCapRefs": [
+    "C_VREF_CPU",
+    "C_VREF_DQ",
+    "C_VREF_CA",
+    "C_VREF_DIV"
+  ],
+  "knownCapFarad": 4e-07,
+  "referenceCases": [
+    {
+      "id": "vref-1.283-ratio-low",
+      "supplyV": 1.283,
+      "case": "ratio-low",
+      "topOhm": 1010.0,
+      "bottomOhm": 990.0,
+      "assumedTotalLeakageA": 3e-06,
+      "referenceV": 0.6335851499999999,
+      "fractionOfActualSupply": 0.49383098207326576,
+      "deviationFromHalfSupplymV": -7.914850000000029,
+      "nominalCapPf": 400000.0,
+      "lumpedTimeToOnePercentUs": 920.9419337938986
+    },
+    {
+      "id": "vref-1.283-nominal",
+      "supplyV": 1.283,
+      "case": "nominal",
+      "topOhm": 1000.0,
+      "bottomOhm": 1000.0,
+      "assumedTotalLeakageA": 0.0,
+      "referenceV": 0.6415,
+      "fractionOfActualSupply": 0.5,
+      "deviationFromHalfSupplymV": 0.0,
+      "nominalCapPf": 400000.0,
+      "lumpedTimeToOnePercentUs": 921.0340371976182
+    },
+    {
+      "id": "vref-1.283-ratio-high",
+      "supplyV": 1.283,
+      "case": "ratio-high",
+      "topOhm": 990.0,
+      "bottomOhm": 1010.0,
+      "assumedTotalLeakageA": -3e-06,
+      "referenceV": 0.64941485,
+      "fractionOfActualSupply": 0.5061690179267342,
+      "deviationFromHalfSupplymV": 7.914850000000029,
+      "nominalCapPf": 400000.0,
+      "lumpedTimeToOnePercentUs": 920.9419337938986
+    },
+    {
+      "id": "vref-1.35-ratio-low",
+      "supplyV": 1.35,
+      "case": "ratio-low",
+      "topOhm": 1010.0,
+      "bottomOhm": 990.0,
+      "assumedTotalLeakageA": 3e-06,
+      "referenceV": 0.66675015,
+      "fractionOfActualSupply": 0.493889,
+      "deviationFromHalfSupplymV": -8.249850000000002,
+      "nominalCapPf": 400000.0,
+      "lumpedTimeToOnePercentUs": 920.9419337938986
+    },
+    {
+      "id": "vref-1.35-nominal",
+      "supplyV": 1.35,
+      "case": "nominal",
+      "topOhm": 1000.0,
+      "bottomOhm": 1000.0,
+      "assumedTotalLeakageA": 0.0,
+      "referenceV": 0.675,
+      "fractionOfActualSupply": 0.5,
+      "deviationFromHalfSupplymV": 0.0,
+      "nominalCapPf": 400000.0,
+      "lumpedTimeToOnePercentUs": 921.0340371976182
+    },
+    {
+      "id": "vref-1.35-ratio-high",
+      "supplyV": 1.35,
+      "case": "ratio-high",
+      "topOhm": 990.0,
+      "bottomOhm": 1010.0,
+      "assumedTotalLeakageA": -3e-06,
+      "referenceV": 0.6832498499999999,
+      "fractionOfActualSupply": 0.5061109999999999,
+      "deviationFromHalfSupplymV": 8.249849999999892,
+      "nominalCapPf": 400000.0,
+      "lumpedTimeToOnePercentUs": 920.9419337938986
+    },
+    {
+      "id": "vref-1.45-ratio-low",
+      "supplyV": 1.45,
+      "case": "ratio-low",
+      "topOhm": 1010.0,
+      "bottomOhm": 990.0,
+      "assumedTotalLeakageA": 3e-06,
+      "referenceV": 0.71625015,
+      "fractionOfActualSupply": 0.4939656206896552,
+      "deviationFromHalfSupplymV": -8.749849999999949,
+      "nominalCapPf": 400000.0,
+      "lumpedTimeToOnePercentUs": 920.9419337938986
+    },
+    {
+      "id": "vref-1.45-nominal",
+      "supplyV": 1.45,
+      "case": "nominal",
+      "topOhm": 1000.0,
+      "bottomOhm": 1000.0,
+      "assumedTotalLeakageA": 0.0,
+      "referenceV": 0.725,
+      "fractionOfActualSupply": 0.5,
+      "deviationFromHalfSupplymV": 0.0,
+      "nominalCapPf": 400000.0,
+      "lumpedTimeToOnePercentUs": 921.0340371976182
+    },
+    {
+      "id": "vref-1.45-ratio-high",
+      "supplyV": 1.45,
+      "case": "ratio-high",
+      "topOhm": 990.0,
+      "bottomOhm": 1010.0,
+      "assumedTotalLeakageA": -3e-06,
+      "referenceV": 0.7337498499999999,
+      "fractionOfActualSupply": 0.5060343793103448,
+      "deviationFromHalfSupplymV": 8.749849999999949,
+      "nominalCapPf": 400000.0,
+      "lumpedTimeToOnePercentUs": 920.9419337938986
+    }
+  ],
+  "calibrationResistors": {
+    "R_VTPohm": 49.9,
+    "R_ZQohm": 240.0,
+    "nominalAddrDataFactor": 1,
+    "nominalClockDqsFactor": 0.88,
+    "nominalAddrDataOhm": 49.9,
+    "nominalClockDqsOhm": 43.912,
+    "nominalDramRzqDiv6Ohm": 40.0,
+    "scope": "Nominal compiled-contract factor models, not hardware VTP/ZQ/PVT calibration proof."
+  },
+  "assumptions": [
+    "Three supply points1.283/1.35/1.45V are sensitivities; no simultaneous supply/leak/cap guarantee.",
+    "Dividerresistors\u00b11%, nominalshuntC, total\u00b13uA declaredleakagefixture (notmanufacturer-establishedpinbound).",
+    "All listedcapacitors assumed linear at nominalvalue; DCbias/temp/tolerance notincluded insettling.",
+    "Lumped timeassumesinstant upstreamsource; actualreset/DDRinitializationrelative torailramp remainsunmeasured."
+  ],
+  "physicalQualified": false,
+  "analyticalCaseCount": 9
+}

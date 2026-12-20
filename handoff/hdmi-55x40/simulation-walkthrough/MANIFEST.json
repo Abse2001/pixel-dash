@@ -1,110 +1,250 @@
 {
-  "README.md": {
-    "bytes": 4962,
-    "sha256": "d8d211a54ca915e724402142157a5fa1930d414dcd6e36c9ee308c8bf4f4b453"
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "counts": {
+    "newDistinctChannelScenarios": 528,
+    "retainedHDMIScenarios": 12,
+    "newStaticControlBiasCases": 96,
+    "couplingSensitivityRows": 393,
+    "fittedPowerRails": 17,
+    "firmwareChecks": 110,
+    "inventoryNets": 206,
+    "newIndependentCircuitComparisons": 4,
+    "derivedDDRCaseRatePoints": 1218,
+    "derivedDDRPlottedWorstPoints": 42
   },
-  "build-explorer.py": {
-    "bytes": 8364,
-    "sha256": "c1e87e0e1bb0b126a4b780bcedaa29bb4e36afc1bdf9c15e79334e81b5a0af04"
+  "files": {
+    "app.js": {
+      "bytes": 50442,
+      "sha256": "83f29c343a6508cd8cb8c29fcf23a0e449f450aaeeba16ca42642e56c08d0494"
+    },
+    "data/board-view-provenance.json": {
+      "bytes": 850,
+      "sha256": "8162961806362e9231d9ca1b80306c4145d545d52f7613561d97a51d38b73a80"
+    },
+    "data/board.svg": {
+      "bytes": 1785081,
+      "sha256": "25d599fa5153aa5506fe25d7c5a410a7078c1c842e2604b3c14db4e9dfa998cb"
+    },
+    "data/coverage.json": {
+      "bytes": 8593222,
+      "sha256": "4fbf1350ecdb7921210a5362ff58039a8ab419dd7a222c3784f450388932ee4c"
+    },
+    "data/ddr-rate-study.json": {
+      "bytes": 875697,
+      "sha256": "2350110e8199780206ea7966cbd4a2bfc4b5cee7f02263ed928be1d05ee11951"
+    },
+    "data/explorer-provenance.json": {
+      "bytes": 786,
+      "sha256": "9d71047782d31a0ae65e2c2ccfca6109741c03276ab12f3213e372363f6f4467"
+    },
+    "data/explorer.json": {
+      "bytes": 787290,
+      "sha256": "5e3233e9f69ef4c9f6c2d6dc1dd5c851b4c92eac9fc8dd60228528f9b8585b02"
+    },
+    "data/eye-derivation-provenance.json": {
+      "bytes": 4368,
+      "sha256": "af1c4ebc7bbb9ceb556bddd3e1051afe38d7cef8bab0541b5089db323aca917f"
+    },
+    "data/eyes/DDR3L-DM.json": {
+      "bytes": 244613,
+      "sha256": "1b32b06fd476e56c2b423de148bc96c74b30aceb55ab6052daf127f6c68ac2af"
+    },
+    "data/eyes/DDR3L-DQ.json": {
+      "bytes": 2938133,
+      "sha256": "ef5c0d612cc5fa212a91cf08fcd11027e5a0b844470b7edcec216d8a13cf2231"
+    },
+    "data/eyes/DDR3L-DQS.json": {
+      "bytes": 374302,
+      "sha256": "44809d9236973b92d7c3bb6c20d8c933330157ae6b1007b0b736141eaf31f373"
+    },
+    "data/eyes/DDR3L-address-control.json": {
+      "bytes": 1592528,
+      "sha256": "db8cece52511ac2027c184786ed93059138631c42bcbb983f3638fcaa76c55bc"
+    },
+    "data/eyes/DDR3L-clock.json": {
+      "bytes": 65025,
+      "sha256": "6bb64043b127a9b1af1a8e01ebb029565d682de1d255301521e29d52cb88fa9d"
+    },
+    "data/eyes/GPIO-header-conditional.json": {
+      "bytes": 3240135,
+      "sha256": "716399444c151e4ca4200b78b93c009d8bcb2126b8ad641b47060fd7ab4bff94"
+    },
+    "data/eyes/MS7210-PCLK-sync.json": {
+      "bytes": 265373,
+      "sha256": "5f70379c180cfea7343133a3623c3d4e35131a41218dc02a54dce48f28c868ea"
+    },
+    "data/eyes/MS7210-RGB565.json": {
+      "bytes": 1060598,
+      "sha256": "51f95e357a1a28d14fb8c10ff7b0dd1f7f05ed6dc9ca424ad1c98a2f480fb008"
+    },
+    "data/eyes/SD-MMC0-25MHz.json": {
+      "bytes": 740547,
+      "sha256": "512dd1b0db0e0f2d63e60edff730ecaff0344a00c71b1c52a8d3a18a7ef6c27f"
+    },
+    "data/eyes/UART0-115200.json": {
+      "bytes": 134044,
+      "sha256": "aeae502a3144a9b8f5f3b0546078d409ed56316785509d92fd7ce490ad95f76b"
+    },
+    "data/eyes/USB2-HS.json": {
+      "bytes": 121766,
+      "sha256": "45c19cb9e8ed3f365cb58bb0809717ab2971fbc7f7b4f1e191ffa823eb0f37b8"
+    },
+    "data/eyes/carrier-level-shifter-segments.json": {
+      "bytes": 542356,
+      "sha256": "11a076271368669a7979acae03ddbaf19832c846feb6bc0ae359e1a1af80705d"
+    },
+    "data/results.json": {
+      "bytes": 389728,
+      "sha256": "0c3d8bf1d154f20e800dbe7e839b9d055a90c2d65594d060496a5d412fb33cda"
+    },
+    "data/schema.json": {
+      "bytes": 2721,
+      "sha256": "b09468a15727ca67d77b4e23fc7046c7730075383910dabf175a738f1c4428e5"
+    },
+    "downloads/all206-coverage-accounting.json": {
+      "bytes": 172812,
+      "sha256": "df946ffe17394abedefb0939c3f41b865c3c7f036bfbf9cc5a5abfe095327150"
+    },
+    "downloads/board-identity-recheck.json": {
+      "bytes": 1038,
+      "sha256": "72595e0c5019216c3e59647b8c52e824edadf4fe4d50651fa9d10de4ae41517f"
+    },
+    "downloads/channel-eye-reduction.json": {
+      "bytes": 638850,
+      "sha256": "ba627c7f34c3705ca4de6823df0a19683bacff92c9054e6bcc959e8302ced27c"
+    },
+    "downloads/control-results.json": {
+      "bytes": 60321,
+      "sha256": "aa34b4d6abd65790e6e6bb80484f4d8b9d22fe7ce0cc853e6ea034cc4b36cc82"
+    },
+    "downloads/coupling/coupling-results.json": {
+      "bytes": 817006,
+      "sha256": "c061f828f98542801c6875fb87c191a8b9ca52f5694fb2b56f21b1d101012aab"
+    },
+    "downloads/ddr-rate-reduction.json": {
+      "bytes": 1495311,
+      "sha256": "e3a4767c0d7ed82b9fab17429d099f1309a0eaf4bf85b5c18a34a57dba14beb4"
+    },
+    "downloads/inventory-peer.json": {
+      "bytes": 593,
+      "sha256": "65fd67b0927d636a6581fe634633057d2a61d9a44bd5824e3276762049a7853e"
+    },
+    "downloads/native-contact-geometry-peer.json": {
+      "bytes": 1765,
+      "sha256": "84e6d5f865bcb55a3708a5a14515dfa28b165348cb7a98071fa2e3aec27f4e9b"
+    },
+    "downloads/net-endpoints.json": {
+      "bytes": 191239,
+      "sha256": "e2b881609c8946e42bc8597682c700fa8eb37eb8aa511bfdef3b78e8311d1cb2"
+    },
+    "downloads/new-ms-screen.json": {
+      "bytes": 26291,
+      "sha256": "957eee3d32a7310693fce8d0dfe4cdf2e833c906c0f156f27a5807cf32e3f7a3"
+    },
+    "downloads/population.json": {
+      "bytes": 166280,
+      "sha256": "599fb663fea957a7022e4e96ad405c4b9712c9877d59d0dcbaed73d870106d93"
+    },
+    "downloads/power/firmware-replay/images/bsp-validation.json": {
+      "bytes": 13255,
+      "sha256": "84181673d57d39b967870d4a712f10f0cbc58f7d3d4683cf214488e4fceb9189"
+    },
+    "downloads/power/power-report.json": {
+      "bytes": 131390,
+      "sha256": "9214d5634e2788443284f780726c1bf81f4bc823dd5aeac940eff27ce95db901"
+    },
+    "downloads/primary-facts.json": {
+      "bytes": 344,
+      "sha256": "149635646c51b3e46b87249498404f1a1eae1a89243c31852a9470907a303ccf"
+    },
+    "downloads/reference-bias.json": {
+      "bytes": 5106,
+      "sha256": "6f6f1e89b63090af0c81075a902d0d044b545d41712108e5c81a9f86ec7a5c79"
+    },
+    "downloads/repaired-final-admission.json": {
+      "bytes": 2929,
+      "sha256": "c1ed09fb59200b17110251d50791a18643dd38ad4c0eedadeda34812e48ea33f"
+    },
+    "downloads/retained-native-binding.json": {
+      "bytes": 5812,
+      "sha256": "82bdf6c2de05408b4e1f4ea2aeb1d590b7dbefcd4d323585358c662c679f28b7"
+    },
+    "downloads/retained-quick-si-result.json": {
+      "bytes": 3168,
+      "sha256": "c181f412c878da4737439641b1208d6245305844c46af3a68f0d0579275b4179"
+    },
+    "downloads/retained-si-manifest.json": {
+      "bytes": 1072,
+      "sha256": "32185f195115eeeb37b951f16ac2eb61adfe77d2ebce71bf393c7c8d2d6200ed"
+    },
+    "downloads/strict-spice-peer.json": {
+      "bytes": 3673,
+      "sha256": "f953444e7b1a8d8ac5fabb63a82d2e0f3eb17cba75a51f681b19e451b22760eb"
+    },
+    "downloads/strict-spice-results.json": {
+      "bytes": 4083,
+      "sha256": "5b527ccf72ded5243bf20bcd436986f958551361028fc5b1376d4185fb935b1f"
+    },
+    "downloads/wholeboard-report.json": {
+      "bytes": 3223,
+      "sha256": "ccff914f3201e27d55aa4a63a17c9aeabe36b8608573cd7af6d8aa9b68005daa"
+    },
+    "favicon.svg": {
+      "bytes": 241,
+      "sha256": "393f837ab7c5954b76d061cdccafc12de98a1fce925fad295e3b26973c94dfd2"
+    },
+    "firmware-replay/images/bsp-validation.json": {
+      "bytes": 13255,
+      "sha256": "84181673d57d39b967870d4a712f10f0cbc58f7d3d4683cf214488e4fceb9189"
+    },
+    "fonts/font-0.ttf": {
+      "bytes": 324820,
+      "sha256": "1b08e7fc267a5c7e1d614100f604b83e7e8a0be241f0f288faa2b3ac93a683ba"
+    },
+    "fonts/font-1.ttf": {
+      "bytes": 325304,
+      "sha256": "8c883f63b2c4157d997319f2c8bc6995ed4357ef371940d31ca159004a4aae63"
+    },
+    "fonts/font-2.ttf": {
+      "bytes": 326048,
+      "sha256": "e7a1aaf7eda9f2fad4131725fa556265ec75ca7b2d756260173a040363e8d4f7"
+    },
+    "fonts/font-3.ttf": {
+      "bytes": 326468,
+      "sha256": "b37284b5701b6b168dfc770aa1a4ac492106422fd3ba76bc7641e37434e8019c"
+    },
+    "fonts/font-4.ttf": {
+      "bytes": 171208,
+      "sha256": "febd63963c49af322220d331567e4648e1816bdd3e069b874c2e480ab9efda26"
+    },
+    "fonts/inter-OFL.txt": {
+      "bytes": 4377,
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    "fonts/spectral-OFL.txt": {
+      "bytes": 4392,
+      "sha256": "501d6ceca8e552630fe3aa9442b9a818565680a1a2f79f3fb8c13d6f309a9e98"
+    },
+    "fonts.css": {
+      "bytes": 763,
+      "sha256": "df92fbefeda1517376b0353515df1d9058bc4b0c9837c0003c2e4c8e683430d0"
+    },
+    "index.html": {
+      "bytes": 25993,
+      "sha256": "0d0868d38277cca43ffe7d08409a697d62ffa968d7c99e0d63896fe0ad7ae0d2"
+    },
+    "power-report.json": {
+      "bytes": 131390,
+      "sha256": "9214d5634e2788443284f780726c1bf81f4bc823dd5aeac940eff27ce95db901"
+    },
+    "reference-refinements.css": {
+      "bytes": 12085,
+      "sha256": "bc1680fbd2e7bbd0fa3aa01df85bcb050795a421e324562936e73bd6c59d232b"
+    },
+    "styles.css": {
+      "bytes": 14244,
+      "sha256": "0e4731abaad2e0a0dcae44603d9d7a2d0df293b61f89200bf28b07961cb11807"
+    }
   },
-  "previews/eye.jpg": {
-    "bytes": 67812,
-    "sha256": "0e38c37a20c964af0130b7a55a60cf7fa87a7ab50da5a6eb68eff1fe1c15821a"
-  },
-  "publication.json": {
-    "bytes": 5235,
-    "sha256": "b9865b166c799b654878de81247a53c86669b009f6a0694b29d67424a151fdce"
-  },
-  "qa.json": {
-    "bytes": 1602,
-    "sha256": "b5e7163483f5b419e2801876dafcb94f9607e7fee6c8753bb6799f4d0a51d374"
-  },
-  "stage-walkthrough.py": {
-    "bytes": 2114,
-    "sha256": "fa29893960c047bd784f21658e2d675c8c81f23cb32651e09ddc2ab4b872b6c0"
-  },
-  "web/app.js": {
-    "bytes": 13608,
-    "sha256": "83f18f8022a9f6013002543b494cdb5c084877ea8b0678641d50620153e27c60"
-  },
-  "web/data/board.svg": {
-    "bytes": 994313,
-    "sha256": "ec5411aa886f99c905046c1e3bc51b15e6ae96568e2ae9be03ac0ca8ddbff52e"
-  },
-  "web/data/explorer-provenance.json": {
-    "bytes": 4368,
-    "sha256": "af1c4ebc7bbb9ceb556bddd3e1051afe38d7cef8bab0541b5089db323aca917f"
-  },
-  "web/data/explorer.json": {
-    "bytes": 787290,
-    "sha256": "5e3233e9f69ef4c9f6c2d6dc1dd5c851b4c92eac9fc8dd60228528f9b8585b02"
-  },
-  "web/data/results.json": {
-    "bytes": 389728,
-    "sha256": "0c3d8bf1d154f20e800dbe7e839b9d055a90c2d65594d060496a5d412fb33cda"
-  },
-  "web/data/schema.json": {
-    "bytes": 2721,
-    "sha256": "b09468a15727ca67d77b4e23fc7046c7730075383910dabf175a738f1c4428e5"
-  },
-  "web/downloads/new-ms-screen.json": {
-    "bytes": 26291,
-    "sha256": "957eee3d32a7310693fce8d0dfe4cdf2e833c906c0f156f27a5807cf32e3f7a3"
-  },
-  "web/downloads/retained-native-binding.json": {
-    "bytes": 5812,
-    "sha256": "82bdf6c2de05408b4e1f4ea2aeb1d590b7dbefcd4d323585358c662c679f28b7"
-  },
-  "web/downloads/retained-quick-si-result.json": {
-    "bytes": 3168,
-    "sha256": "c181f412c878da4737439641b1208d6245305844c46af3a68f0d0579275b4179"
-  },
-  "web/downloads/retained-si-manifest.json": {
-    "bytes": 1072,
-    "sha256": "32185f195115eeeb37b951f16ac2eb61adfe77d2ebce71bf393c7c8d2d6200ed"
-  },
-  "web/favicon.svg": {
-    "bytes": 241,
-    "sha256": "393f837ab7c5954b76d061cdccafc12de98a1fce925fad295e3b26973c94dfd2"
-  },
-  "web/fonts/font-0.ttf": {
-    "bytes": 324820,
-    "sha256": "1b08e7fc267a5c7e1d614100f604b83e7e8a0be241f0f288faa2b3ac93a683ba"
-  },
-  "web/fonts/font-1.ttf": {
-    "bytes": 325304,
-    "sha256": "8c883f63b2c4157d997319f2c8bc6995ed4357ef371940d31ca159004a4aae63"
-  },
-  "web/fonts/font-2.ttf": {
-    "bytes": 326048,
-    "sha256": "e7a1aaf7eda9f2fad4131725fa556265ec75ca7b2d756260173a040363e8d4f7"
-  },
-  "web/fonts/font-3.ttf": {
-    "bytes": 326468,
-    "sha256": "b37284b5701b6b168dfc770aa1a4ac492106422fd3ba76bc7641e37434e8019c"
-  },
-  "web/fonts/font-4.ttf": {
-    "bytes": 171208,
-    "sha256": "febd63963c49af322220d331567e4648e1816bdd3e069b874c2e480ab9efda26"
-  },
-  "web/fonts/inter-OFL.txt": {
-    "bytes": 4377,
-    "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
-  },
-  "web/fonts/spectral-OFL.txt": {
-    "bytes": 4392,
-    "sha256": "501d6ceca8e552630fe3aa9442b9a818565680a1a2f79f3fb8c13d6f309a9e98"
-  },
-  "web/fonts.css": {
-    "bytes": 763,
-    "sha256": "df92fbefeda1517376b0353515df1d9058bc4b0c9837c0003c2e4c8e683430d0"
-  },
-  "web/index.html": {
-    "bytes": 18508,
-    "sha256": "58e27d61fe8034dc12293a8728e62f9b05a49ba2d8aac5074f42ae991dc25e30"
-  },
-  "web/styles.css": {
-    "bytes": 14244,
-    "sha256": "0e4731abaad2e0a0dcae44603d9d7a2d0df293b61f89200bf28b07961cb11807"
-  }
+  "physicalQualified": false
 }

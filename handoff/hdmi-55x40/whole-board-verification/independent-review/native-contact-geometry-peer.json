@@ -1,0 +1,31 @@
+{
+  "scope": "Independent actual4f geometry re-read of ALL saved added-contact proofs; no field/channel solve or activewrites. Connectivity booleans not treated as sufficient geometry proof.",
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "all21181WireSegmentsRebuiltFromNativeAndExact": true,
+  "all42NativeSignalPourGeometriesExact": true,
+  "padsInputByteEqualToBound4f": true,
+  "nets": 127,
+  "proofCountsIndependentlyChecked": {
+    "wire-wire": 56350,
+    "annular-via-pour": 49,
+    "wire-pour": 77,
+    "pad-pour": 2
+  },
+  "allAddedContactIntersectionsAndBridgeCoverageRecomputed": true,
+  "maximumCenterlineContactSeparationMm": 0.1998312782054194,
+  "sourceInputHashesMatchExecutedAudit": true,
+  "receiptSha256": "250e79d031e00af1725634c829dcf08bd32d793242ba9ed100dd24c9d3409da3",
+  "sourceSha256": {
+    "audit-contact-repair-final.py": "12c1e1ee0ce4d71778e85b4544d90abdf72218de6f54caca2a3579418b9b56f0",
+    "repair-lib/native_contacts.py": "803a214dac6e7c9085ed67006706830a0877784e5bf36c880ee1fea663ecfcbb",
+    "repair-lib/channel.py": "16156f7e194452048420afb34e918e5cd7b2bc546cf4b010889e5f6b2dd63919",
+    "repair-inputs/copper.json": "8deb74a3631c966b54885064ae278d05306833910a38be82bfa713d95996480f",
+    "repair-inputs/pads.json": "dda167bfdced2eef26a76b05e9ba5796559ff1555032b6af9d82d2597e4938bc"
+  },
+  "limits": [
+    "Continuoussignalpoursareideal-lumpedcontacts; spreadingR/L/returnplane physics notqualified.",
+    "Wireandannularpolygons use32segmentarcs matchingdeclaredadapter; notsolder/processapproval.",
+    "All127graphconnectivityclaims still require independentfinalnetlistbranch/source/responseadmission; geometryproofalone notnumerical/electricalpass."
+  ],
+  "physicalPass": false
+}

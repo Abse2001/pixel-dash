@@ -1,0 +1,1808 @@
+{
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "populationSha256": "599fb663fea957a7022e4e96ad405c4b9712c9877d59d0dcbaed73d870106d93",
+  "inventorySha256": "e2b881609c8946e42bc8597682c700fa8eb37eb8aa511bfdef3b78e8311d1cb2",
+  "sourceFilesSha256": {
+    "control-checks.py": "3e956dcaf02dfa9e0d5ac7de07010f9b7a23698533864883e85f9afc838cfa70"
+  },
+  "controls": {
+    "analyticVsIndependentODE": true,
+    "Rohm": 4700.0,
+    "Cfarad": 1e-10,
+    "supplyV": 3.3,
+    "analyticRiseSeconds": 3.982299943819857e-07,
+    "numericalRiseSeconds": 3.9822999441994974e-07,
+    "relativeError": 9.533196454469817e-11,
+    "scope": "Integrator validates RC formula/units only, not actual pin or PCB capacitance."
+  },
+  "sourceFacts": {
+    "sourceURL": "https://www.nxp.com/docs/en/user-guide/UM10204.pdf",
+    "revision": "7.0,2021-10-01",
+    "table": "11, pdfp49",
+    "equation": "7.1, pdfp50",
+    "riseFactor": 0.8472978603872037,
+    "standardMaximumRiseNs": 1000,
+    "fastMaximumRiseNs": 300,
+    "sourcePdfSha256": "dc91f00f65584e06ef36e26c93bf9d91a95fb3c8a1830a9223e53caf678b36af"
+  },
+  "i2cNodes": [
+    {
+      "ref": "R_HDMI_CEC_PU",
+      "net": "HDMI0_CEC",
+      "supplyNet": "HDMI_CEC_BIAS",
+      "nominalPullupOhm": 27000.0,
+      "actualEndpoints": [
+        {
+          "ref": "J2",
+          "MPN": "DF40C-100DP-0.4V(51)",
+          "pin": "pin51",
+          "sourcePortId": "source_port_570"
+        },
+        {
+          "ref": "U_HDMI",
+          "MPN": "MS7210",
+          "pin": "CEC",
+          "sourcePortId": "source_port_1148"
+        },
+        {
+          "ref": "D_HDMI_CEC",
+          "MPN": "PESD5V0S1UL,315",
+          "pin": "pin1",
+          "sourcePortId": "source_port_1232"
+        },
+        {
+          "ref": "R_HDMI_CEC_PU",
+          "MPN": "0402WGF2702TCE",
+          "pin": "pin1",
+          "sourcePortId": "source_port_1240"
+        }
+      ],
+      "firmwareConfigured100k": false,
+      "comparison": "RC load sensitivity only; no protocol limit assigned",
+      "CbudgetStandardPf": null,
+      "CbudgetFastPf": null,
+      "maxSinkCurrentAt0p4VmA": null
+    },
+    {
+      "ref": "R_HDMI_I2C_SCL_PU",
+      "net": "HDMI_I2C_SCL",
+      "supplyNet": "GPIO_IO",
+      "nominalPullupOhm": 4700.0,
+      "actualEndpoints": [
+        {
+          "ref": "U1",
+          "MPN": "AM3354BZCZD80",
+          "pin": "V7",
+          "sourcePortId": "source_port_125"
+        },
+        {
+          "ref": "U_HDMI",
+          "MPN": "MS7210",
+          "pin": "SCL",
+          "sourcePortId": "source_port_1143"
+        },
+        {
+          "ref": "R_HDMI_I2C_SCL_PU",
+          "MPN": "0402WGF4701TCE",
+          "pin": "pin1",
+          "sourcePortId": "source_port_1244"
+        }
+      ],
+      "firmwareConfigured100k": true,
+      "comparison": "I2C Standard 1000ns and Fast 300ns rise limits",
+      "CbudgetStandardPf": 248.62492124369678,
+      "CbudgetFastPf": 74.58747637310903,
+      "maxSinkCurrentAt0p4VmA": 0.6587148076509778
+    },
+    {
+      "ref": "R_HDMI_I2C_SDA_PU",
+      "net": "HDMI_I2C_SDA",
+      "supplyNet": "GPIO_IO",
+      "nominalPullupOhm": 4700.0,
+      "actualEndpoints": [
+        {
+          "ref": "U1",
+          "MPN": "AM3354BZCZD80",
+          "pin": "V8",
+          "sourcePortId": "source_port_143"
+        },
+        {
+          "ref": "U_HDMI",
+          "MPN": "MS7210",
+          "pin": "SDA",
+          "sourcePortId": "source_port_1142"
+        },
+        {
+          "ref": "R_HDMI_I2C_SDA_PU",
+          "MPN": "0402WGF4701TCE",
+          "pin": "pin1",
+          "sourcePortId": "source_port_1242"
+        }
+      ],
+      "firmwareConfigured100k": true,
+      "comparison": "I2C Standard 1000ns and Fast 300ns rise limits",
+      "CbudgetStandardPf": 248.62492124369678,
+      "CbudgetFastPf": 74.58747637310903,
+      "maxSinkCurrentAt0p4VmA": 0.6587148076509778
+    },
+    {
+      "ref": "R_HDMI_SCL_PU",
+      "net": "HDMI0_SCL",
+      "supplyNet": "VIN_5V",
+      "nominalPullupOhm": 1800.0,
+      "actualEndpoints": [
+        {
+          "ref": "J2",
+          "MPN": "DF40C-100DP-0.4V(51)",
+          "pin": "pin100",
+          "sourcePortId": "source_port_619"
+        },
+        {
+          "ref": "U_HDMI",
+          "MPN": "MS7210",
+          "pin": "DDCSCL",
+          "sourcePortId": "source_port_1147"
+        },
+        {
+          "ref": "D_HDMI_SCL",
+          "MPN": "PESD5V0S1UL,315",
+          "pin": "pin1",
+          "sourcePortId": "source_port_1226"
+        },
+        {
+          "ref": "R_HDMI_SCL_PU",
+          "MPN": "0402WGF1801TCE",
+          "pin": "pin1",
+          "sourcePortId": "source_port_1234"
+        }
+      ],
+      "firmwareConfigured100k": false,
+      "comparison": "I2C Standard 1000ns and Fast 300ns rise limits",
+      "CbudgetStandardPf": 649.1872943585415,
+      "CbudgetFastPf": 194.75618830756247,
+      "maxSinkCurrentAt0p4VmA": 2.7216610549943883
+    },
+    {
+      "ref": "R_HDMI_SDA_PU",
+      "net": "HDMI0_SDA",
+      "supplyNet": "VIN_5V",
+      "nominalPullupOhm": 1800.0,
+      "actualEndpoints": [
+        {
+          "ref": "J2",
+          "MPN": "DF40C-100DP-0.4V(51)",
+          "pin": "pin99",
+          "sourcePortId": "source_port_618"
+        },
+        {
+          "ref": "U_HDMI",
+          "MPN": "MS7210",
+          "pin": "DDCSDA",
+          "sourcePortId": "source_port_1146"
+        },
+        {
+          "ref": "D_HDMI_SDA",
+          "MPN": "PESD5V0S1UL,315",
+          "pin": "pin1",
+          "sourcePortId": "source_port_1228"
+        },
+        {
+          "ref": "R_HDMI_SDA_PU",
+          "MPN": "0402WGF1801TCE",
+          "pin": "pin1",
+          "sourcePortId": "source_port_1236"
+        }
+      ],
+      "firmwareConfigured100k": false,
+      "comparison": "I2C Standard 1000ns and Fast 300ns rise limits",
+      "CbudgetStandardPf": 649.1872943585415,
+      "CbudgetFastPf": 194.75618830756247,
+      "maxSinkCurrentAt0p4VmA": 2.7216610549943883
+    },
+    {
+      "ref": "R_PU_GPIO2",
+      "net": "GPIO2",
+      "supplyNet": "GPIO_IO",
+      "nominalPullupOhm": 1800.0,
+      "actualEndpoints": [
+        {
+          "ref": "U1",
+          "MPN": "AM3354BZCZD80",
+          "pin": "E18",
+          "sourcePortId": "source_port_310"
+        },
+        {
+          "ref": "J1",
+          "MPN": "DF40C-100DP-0.4V(51)",
+          "pin": "pin58",
+          "sourcePortId": "source_port_477"
+        },
+        {
+          "ref": "R_PU_GPIO2",
+          "MPN": "0402WGF1801TCE",
+          "pin": "pin1",
+          "sourcePortId": "source_port_780"
+        }
+      ],
+      "firmwareConfigured100k": false,
+      "comparison": "RC load sensitivity only; no protocol limit assigned",
+      "CbudgetStandardPf": null,
+      "CbudgetFastPf": null,
+      "maxSinkCurrentAt0p4VmA": 1.7199775533108865
+    },
+    {
+      "ref": "R_PU_GPIO3",
+      "net": "GPIO3",
+      "supplyNet": "GPIO_IO",
+      "nominalPullupOhm": 1800.0,
+      "actualEndpoints": [
+        {
+          "ref": "U1",
+          "MPN": "AM3354BZCZD80",
+          "pin": "E17",
+          "sourcePortId": "source_port_292"
+        },
+        {
+          "ref": "J1",
+          "MPN": "DF40C-100DP-0.4V(51)",
+          "pin": "pin56",
+          "sourcePortId": "source_port_475"
+        },
+        {
+          "ref": "R_PU_GPIO3",
+          "MPN": "0402WGF1801TCE",
+          "pin": "pin1",
+          "sourcePortId": "source_port_782"
+        }
+      ],
+      "firmwareConfigured100k": false,
+      "comparison": "RC load sensitivity only; no protocol limit assigned",
+      "CbudgetStandardPf": null,
+      "CbudgetFastPf": null,
+      "maxSinkCurrentAt0p4VmA": 1.7199775533108865
+    },
+    {
+      "ref": "R_PU_ID_SC",
+      "net": "ID_SC",
+      "supplyNet": "GPIO_IO",
+      "nominalPullupOhm": 4700.0,
+      "actualEndpoints": [
+        {
+          "ref": "U1",
+          "MPN": "AM3354BZCZD80",
+          "pin": "C16",
+          "sourcePortId": "source_port_272"
+        },
+        {
+          "ref": "J1",
+          "MPN": "DF40C-100DP-0.4V(51)",
+          "pin": "pin35",
+          "sourcePortId": "source_port_454"
+        },
+        {
+          "ref": "U_PMIC",
+          "MPN": "TPS65217DRSLR",
+          "pin": "pin28",
+          "sourcePortId": "source_port_655"
+        },
+        {
+          "ref": "R_PU_ID_SC",
+          "MPN": "0402WGF4701TCE",
+          "pin": "pin1",
+          "sourcePortId": "source_port_776"
+        }
+      ],
+      "firmwareConfigured100k": true,
+      "comparison": "I2C Standard 1000ns and Fast 300ns rise limits",
+      "CbudgetStandardPf": 248.62492124369678,
+      "CbudgetFastPf": 74.58747637310903,
+      "maxSinkCurrentAt0p4VmA": 0.6587148076509778
+    },
+    {
+      "ref": "R_PU_ID_SD",
+      "net": "ID_SD",
+      "supplyNet": "GPIO_IO",
+      "nominalPullupOhm": 4700.0,
+      "actualEndpoints": [
+        {
+          "ref": "U1",
+          "MPN": "AM3354BZCZD80",
+          "pin": "C17",
+          "sourcePortId": "source_port_290"
+        },
+        {
+          "ref": "J1",
+          "MPN": "DF40C-100DP-0.4V(51)",
+          "pin": "pin36",
+          "sourcePortId": "source_port_455"
+        },
+        {
+          "ref": "U_PMIC",
+          "MPN": "TPS65217DRSLR",
+          "pin": "pin27",
+          "sourcePortId": "source_port_654"
+        },
+        {
+          "ref": "R_PU_ID_SD",
+          "MPN": "0402WGF4701TCE",
+          "pin": "pin1",
+          "sourcePortId": "source_port_774"
+        }
+      ],
+      "firmwareConfigured100k": true,
+      "comparison": "I2C Standard 1000ns and Fast 300ns rise limits",
+      "CbudgetStandardPf": 248.62492124369678,
+      "CbudgetFastPf": 74.58747637310903,
+      "maxSinkCurrentAt0p4VmA": 0.6587148076509778
+    },
+    {
+      "ref": "R_PU_SCL0",
+      "net": "SCL0",
+      "supplyNet": "GPIO_IO",
+      "nominalPullupOhm": 1800.0,
+      "actualEndpoints": [
+        {
+          "ref": "U1",
+          "MPN": "AM3354BZCZD80",
+          "pin": "D17",
+          "sourcePortId": "source_port_291"
+        },
+        {
+          "ref": "R_PU_SCL0",
+          "MPN": "0402WGF1801TCE",
+          "pin": "pin1",
+          "sourcePortId": "source_port_786"
+        },
+        {
+          "ref": "U_CARRIER_I2C",
+          "MPN": "TCA9517DR",
+          "pin": "pin2",
+          "sourcePortId": "source_port_1039"
+        },
+        {
+          "ref": "TP_RAW_SCL0",
+          "MPN": null,
+          "pin": "pin1",
+          "sourcePortId": "source_port_1064"
+        }
+      ],
+      "firmwareConfigured100k": false,
+      "comparison": "I2C Standard 1000ns and Fast 300ns rise limits",
+      "CbudgetStandardPf": 649.1872943585415,
+      "CbudgetFastPf": 194.75618830756247,
+      "maxSinkCurrentAt0p4VmA": 1.7199775533108865
+    },
+    {
+      "ref": "R_PU_SDA0",
+      "net": "SDA0",
+      "supplyNet": "GPIO_IO",
+      "nominalPullupOhm": 1800.0,
+      "actualEndpoints": [
+        {
+          "ref": "U1",
+          "MPN": "AM3354BZCZD80",
+          "pin": "D18",
+          "sourcePortId": "source_port_309"
+        },
+        {
+          "ref": "R_PU_SDA0",
+          "MPN": "0402WGF1801TCE",
+          "pin": "pin1",
+          "sourcePortId": "source_port_784"
+        },
+        {
+          "ref": "U_CARRIER_I2C",
+          "MPN": "TCA9517DR",
+          "pin": "pin3",
+          "sourcePortId": "source_port_1040"
+        },
+        {
+          "ref": "TP_RAW_SDA0",
+          "MPN": null,
+          "pin": "pin1",
+          "sourcePortId": "source_port_1065"
+        }
+      ],
+      "firmwareConfigured100k": false,
+      "comparison": "I2C Standard 1000ns and Fast 300ns rise limits",
+      "CbudgetStandardPf": 649.1872943585415,
+      "CbudgetFastPf": 194.75618830756247,
+      "maxSinkCurrentAt0p4VmA": 1.7199775533108865
+    },
+    {
+      "ref": "R_SCL0_OUT",
+      "net": "SCL0_OUT",
+      "supplyNet": "CM4_3V3",
+      "nominalPullupOhm": 1800.0,
+      "actualEndpoints": [
+        {
+          "ref": "J1",
+          "MPN": "DF40C-100DP-0.4V(51)",
+          "pin": "pin80",
+          "sourcePortId": "source_port_499"
+        },
+        {
+          "ref": "U_CARRIER_I2C",
+          "MPN": "TCA9517DR",
+          "pin": "pin7",
+          "sourcePortId": "source_port_1044"
+        },
+        {
+          "ref": "R_SCL0_OUT",
+          "MPN": "0402WGF1801TCE",
+          "pin": "pin1",
+          "sourcePortId": "source_port_1056"
+        }
+      ],
+      "firmwareConfigured100k": false,
+      "comparison": "I2C Standard 1000ns and Fast 300ns rise limits",
+      "CbudgetStandardPf": 649.1872943585415,
+      "CbudgetFastPf": 194.75618830756247,
+      "maxSinkCurrentAt0p4VmA": 1.7199775533108865
+    },
+    {
+      "ref": "R_SDA0_OUT",
+      "net": "SDA0_OUT",
+      "supplyNet": "CM4_3V3",
+      "nominalPullupOhm": 1800.0,
+      "actualEndpoints": [
+        {
+          "ref": "J1",
+          "MPN": "DF40C-100DP-0.4V(51)",
+          "pin": "pin82",
+          "sourcePortId": "source_port_501"
+        },
+        {
+          "ref": "U_CARRIER_I2C",
+          "MPN": "TCA9517DR",
+          "pin": "pin6",
+          "sourcePortId": "source_port_1043"
+        },
+        {
+          "ref": "R_SDA0_OUT",
+          "MPN": "0402WGF1801TCE",
+          "pin": "pin1",
+          "sourcePortId": "source_port_1054"
+        }
+      ],
+      "firmwareConfigured100k": false,
+      "comparison": "I2C Standard 1000ns and Fast 300ns rise limits",
+      "CbudgetStandardPf": 649.1872943585415,
+      "CbudgetFastPf": 194.75618830756247,
+      "maxSinkCurrentAt0p4VmA": 1.7199775533108865
+    }
+  ],
+  "rcCases": [
+    {
+      "id": "control-R_HDMI_CEC_PU-light",
+      "net": "HDMI0_CEC",
+      "ref": "R_HDMI_CEC_PU",
+      "loadCase": "light",
+      "Rohm": 26730.0,
+      "totalAssumedBusCapPf": 20.0,
+      "rise30to70ns": 452.9654361629991,
+      "withinStandardRiseOnly": null,
+      "withinFastRiseOnly": null,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_HDMI_CEC_PU-nominal",
+      "net": "HDMI0_CEC",
+      "ref": "R_HDMI_CEC_PU",
+      "loadCase": "nominal",
+      "Rohm": 27000.0,
+      "totalAssumedBusCapPf": 100.0,
+      "rise30to70ns": 2287.70422304545,
+      "withinStandardRiseOnly": null,
+      "withinFastRiseOnly": null,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_HDMI_CEC_PU-heavy",
+      "net": "HDMI0_CEC",
+      "ref": "R_HDMI_CEC_PU",
+      "loadCase": "heavy",
+      "Rohm": 27270.0,
+      "totalAssumedBusCapPf": 400.0,
+      "rise30to70ns": 9242.325061103618,
+      "withinStandardRiseOnly": null,
+      "withinFastRiseOnly": null,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_HDMI_I2C_SCL_PU-light",
+      "net": "HDMI_I2C_SCL",
+      "ref": "R_HDMI_I2C_SCL_PU",
+      "loadCase": "light",
+      "Rohm": 4653.0,
+      "totalAssumedBusCapPf": 20.0,
+      "rise30to70ns": 78.84953888763317,
+      "withinStandardRiseOnly": true,
+      "withinFastRiseOnly": true,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_HDMI_I2C_SCL_PU-nominal",
+      "net": "HDMI_I2C_SCL",
+      "ref": "R_HDMI_I2C_SCL_PU",
+      "loadCase": "nominal",
+      "Rohm": 4700.0,
+      "totalAssumedBusCapPf": 100.0,
+      "rise30to70ns": 398.2299943819857,
+      "withinStandardRiseOnly": true,
+      "withinFastRiseOnly": false,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_HDMI_I2C_SCL_PU-heavy",
+      "net": "HDMI_I2C_SCL",
+      "ref": "R_HDMI_I2C_SCL_PU",
+      "loadCase": "heavy",
+      "Rohm": 4747.0,
+      "totalAssumedBusCapPf": 400.0,
+      "rise30to70ns": 1608.8491773032222,
+      "withinStandardRiseOnly": false,
+      "withinFastRiseOnly": false,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_HDMI_I2C_SDA_PU-light",
+      "net": "HDMI_I2C_SDA",
+      "ref": "R_HDMI_I2C_SDA_PU",
+      "loadCase": "light",
+      "Rohm": 4653.0,
+      "totalAssumedBusCapPf": 20.0,
+      "rise30to70ns": 78.84953888763317,
+      "withinStandardRiseOnly": true,
+      "withinFastRiseOnly": true,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_HDMI_I2C_SDA_PU-nominal",
+      "net": "HDMI_I2C_SDA",
+      "ref": "R_HDMI_I2C_SDA_PU",
+      "loadCase": "nominal",
+      "Rohm": 4700.0,
+      "totalAssumedBusCapPf": 100.0,
+      "rise30to70ns": 398.2299943819857,
+      "withinStandardRiseOnly": true,
+      "withinFastRiseOnly": false,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_HDMI_I2C_SDA_PU-heavy",
+      "net": "HDMI_I2C_SDA",
+      "ref": "R_HDMI_I2C_SDA_PU",
+      "loadCase": "heavy",
+      "Rohm": 4747.0,
+      "totalAssumedBusCapPf": 400.0,
+      "rise30to70ns": 1608.8491773032222,
+      "withinStandardRiseOnly": false,
+      "withinFastRiseOnly": false,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_HDMI_SCL_PU-light",
+      "net": "HDMI0_SCL",
+      "ref": "R_HDMI_SCL_PU",
+      "loadCase": "light",
+      "Rohm": 1782.0,
+      "totalAssumedBusCapPf": 20.0,
+      "rise30to70ns": 30.197695744199933,
+      "withinStandardRiseOnly": true,
+      "withinFastRiseOnly": true,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_HDMI_SCL_PU-nominal",
+      "net": "HDMI0_SCL",
+      "ref": "R_HDMI_SCL_PU",
+      "loadCase": "nominal",
+      "Rohm": 1800.0,
+      "totalAssumedBusCapPf": 100.0,
+      "rise30to70ns": 152.51361486969665,
+      "withinStandardRiseOnly": true,
+      "withinFastRiseOnly": true,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_HDMI_SCL_PU-heavy",
+      "net": "HDMI0_SCL",
+      "ref": "R_HDMI_SCL_PU",
+      "loadCase": "heavy",
+      "Rohm": 1818.0,
+      "totalAssumedBusCapPf": 400.0,
+      "rise30to70ns": 616.1550040735746,
+      "withinStandardRiseOnly": true,
+      "withinFastRiseOnly": false,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_HDMI_SDA_PU-light",
+      "net": "HDMI0_SDA",
+      "ref": "R_HDMI_SDA_PU",
+      "loadCase": "light",
+      "Rohm": 1782.0,
+      "totalAssumedBusCapPf": 20.0,
+      "rise30to70ns": 30.197695744199933,
+      "withinStandardRiseOnly": true,
+      "withinFastRiseOnly": true,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_HDMI_SDA_PU-nominal",
+      "net": "HDMI0_SDA",
+      "ref": "R_HDMI_SDA_PU",
+      "loadCase": "nominal",
+      "Rohm": 1800.0,
+      "totalAssumedBusCapPf": 100.0,
+      "rise30to70ns": 152.51361486969665,
+      "withinStandardRiseOnly": true,
+      "withinFastRiseOnly": true,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_HDMI_SDA_PU-heavy",
+      "net": "HDMI0_SDA",
+      "ref": "R_HDMI_SDA_PU",
+      "loadCase": "heavy",
+      "Rohm": 1818.0,
+      "totalAssumedBusCapPf": 400.0,
+      "rise30to70ns": 616.1550040735746,
+      "withinStandardRiseOnly": true,
+      "withinFastRiseOnly": false,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_PU_GPIO2-light",
+      "net": "GPIO2",
+      "ref": "R_PU_GPIO2",
+      "loadCase": "light",
+      "Rohm": 1782.0,
+      "totalAssumedBusCapPf": 20.0,
+      "rise30to70ns": 30.197695744199933,
+      "withinStandardRiseOnly": null,
+      "withinFastRiseOnly": null,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_PU_GPIO2-nominal",
+      "net": "GPIO2",
+      "ref": "R_PU_GPIO2",
+      "loadCase": "nominal",
+      "Rohm": 1800.0,
+      "totalAssumedBusCapPf": 100.0,
+      "rise30to70ns": 152.51361486969665,
+      "withinStandardRiseOnly": null,
+      "withinFastRiseOnly": null,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_PU_GPIO2-heavy",
+      "net": "GPIO2",
+      "ref": "R_PU_GPIO2",
+      "loadCase": "heavy",
+      "Rohm": 1818.0,
+      "totalAssumedBusCapPf": 400.0,
+      "rise30to70ns": 616.1550040735746,
+      "withinStandardRiseOnly": null,
+      "withinFastRiseOnly": null,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_PU_GPIO3-light",
+      "net": "GPIO3",
+      "ref": "R_PU_GPIO3",
+      "loadCase": "light",
+      "Rohm": 1782.0,
+      "totalAssumedBusCapPf": 20.0,
+      "rise30to70ns": 30.197695744199933,
+      "withinStandardRiseOnly": null,
+      "withinFastRiseOnly": null,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_PU_GPIO3-nominal",
+      "net": "GPIO3",
+      "ref": "R_PU_GPIO3",
+      "loadCase": "nominal",
+      "Rohm": 1800.0,
+      "totalAssumedBusCapPf": 100.0,
+      "rise30to70ns": 152.51361486969665,
+      "withinStandardRiseOnly": null,
+      "withinFastRiseOnly": null,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_PU_GPIO3-heavy",
+      "net": "GPIO3",
+      "ref": "R_PU_GPIO3",
+      "loadCase": "heavy",
+      "Rohm": 1818.0,
+      "totalAssumedBusCapPf": 400.0,
+      "rise30to70ns": 616.1550040735746,
+      "withinStandardRiseOnly": null,
+      "withinFastRiseOnly": null,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_PU_ID_SC-light",
+      "net": "ID_SC",
+      "ref": "R_PU_ID_SC",
+      "loadCase": "light",
+      "Rohm": 4653.0,
+      "totalAssumedBusCapPf": 20.0,
+      "rise30to70ns": 78.84953888763317,
+      "withinStandardRiseOnly": true,
+      "withinFastRiseOnly": true,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_PU_ID_SC-nominal",
+      "net": "ID_SC",
+      "ref": "R_PU_ID_SC",
+      "loadCase": "nominal",
+      "Rohm": 4700.0,
+      "totalAssumedBusCapPf": 100.0,
+      "rise30to70ns": 398.2299943819857,
+      "withinStandardRiseOnly": true,
+      "withinFastRiseOnly": false,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_PU_ID_SC-heavy",
+      "net": "ID_SC",
+      "ref": "R_PU_ID_SC",
+      "loadCase": "heavy",
+      "Rohm": 4747.0,
+      "totalAssumedBusCapPf": 400.0,
+      "rise30to70ns": 1608.8491773032222,
+      "withinStandardRiseOnly": false,
+      "withinFastRiseOnly": false,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_PU_ID_SD-light",
+      "net": "ID_SD",
+      "ref": "R_PU_ID_SD",
+      "loadCase": "light",
+      "Rohm": 4653.0,
+      "totalAssumedBusCapPf": 20.0,
+      "rise30to70ns": 78.84953888763317,
+      "withinStandardRiseOnly": true,
+      "withinFastRiseOnly": true,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_PU_ID_SD-nominal",
+      "net": "ID_SD",
+      "ref": "R_PU_ID_SD",
+      "loadCase": "nominal",
+      "Rohm": 4700.0,
+      "totalAssumedBusCapPf": 100.0,
+      "rise30to70ns": 398.2299943819857,
+      "withinStandardRiseOnly": true,
+      "withinFastRiseOnly": false,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_PU_ID_SD-heavy",
+      "net": "ID_SD",
+      "ref": "R_PU_ID_SD",
+      "loadCase": "heavy",
+      "Rohm": 4747.0,
+      "totalAssumedBusCapPf": 400.0,
+      "rise30to70ns": 1608.8491773032222,
+      "withinStandardRiseOnly": false,
+      "withinFastRiseOnly": false,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_PU_SCL0-light",
+      "net": "SCL0",
+      "ref": "R_PU_SCL0",
+      "loadCase": "light",
+      "Rohm": 1782.0,
+      "totalAssumedBusCapPf": 20.0,
+      "rise30to70ns": 30.197695744199933,
+      "withinStandardRiseOnly": true,
+      "withinFastRiseOnly": true,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_PU_SCL0-nominal",
+      "net": "SCL0",
+      "ref": "R_PU_SCL0",
+      "loadCase": "nominal",
+      "Rohm": 1800.0,
+      "totalAssumedBusCapPf": 100.0,
+      "rise30to70ns": 152.51361486969665,
+      "withinStandardRiseOnly": true,
+      "withinFastRiseOnly": true,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_PU_SCL0-heavy",
+      "net": "SCL0",
+      "ref": "R_PU_SCL0",
+      "loadCase": "heavy",
+      "Rohm": 1818.0,
+      "totalAssumedBusCapPf": 400.0,
+      "rise30to70ns": 616.1550040735746,
+      "withinStandardRiseOnly": true,
+      "withinFastRiseOnly": false,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_PU_SDA0-light",
+      "net": "SDA0",
+      "ref": "R_PU_SDA0",
+      "loadCase": "light",
+      "Rohm": 1782.0,
+      "totalAssumedBusCapPf": 20.0,
+      "rise30to70ns": 30.197695744199933,
+      "withinStandardRiseOnly": true,
+      "withinFastRiseOnly": true,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_PU_SDA0-nominal",
+      "net": "SDA0",
+      "ref": "R_PU_SDA0",
+      "loadCase": "nominal",
+      "Rohm": 1800.0,
+      "totalAssumedBusCapPf": 100.0,
+      "rise30to70ns": 152.51361486969665,
+      "withinStandardRiseOnly": true,
+      "withinFastRiseOnly": true,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_PU_SDA0-heavy",
+      "net": "SDA0",
+      "ref": "R_PU_SDA0",
+      "loadCase": "heavy",
+      "Rohm": 1818.0,
+      "totalAssumedBusCapPf": 400.0,
+      "rise30to70ns": 616.1550040735746,
+      "withinStandardRiseOnly": true,
+      "withinFastRiseOnly": false,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_SCL0_OUT-light",
+      "net": "SCL0_OUT",
+      "ref": "R_SCL0_OUT",
+      "loadCase": "light",
+      "Rohm": 1782.0,
+      "totalAssumedBusCapPf": 20.0,
+      "rise30to70ns": 30.197695744199933,
+      "withinStandardRiseOnly": true,
+      "withinFastRiseOnly": true,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_SCL0_OUT-nominal",
+      "net": "SCL0_OUT",
+      "ref": "R_SCL0_OUT",
+      "loadCase": "nominal",
+      "Rohm": 1800.0,
+      "totalAssumedBusCapPf": 100.0,
+      "rise30to70ns": 152.51361486969665,
+      "withinStandardRiseOnly": true,
+      "withinFastRiseOnly": true,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_SCL0_OUT-heavy",
+      "net": "SCL0_OUT",
+      "ref": "R_SCL0_OUT",
+      "loadCase": "heavy",
+      "Rohm": 1818.0,
+      "totalAssumedBusCapPf": 400.0,
+      "rise30to70ns": 616.1550040735746,
+      "withinStandardRiseOnly": true,
+      "withinFastRiseOnly": false,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_SDA0_OUT-light",
+      "net": "SDA0_OUT",
+      "ref": "R_SDA0_OUT",
+      "loadCase": "light",
+      "Rohm": 1782.0,
+      "totalAssumedBusCapPf": 20.0,
+      "rise30to70ns": 30.197695744199933,
+      "withinStandardRiseOnly": true,
+      "withinFastRiseOnly": true,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_SDA0_OUT-nominal",
+      "net": "SDA0_OUT",
+      "ref": "R_SDA0_OUT",
+      "loadCase": "nominal",
+      "Rohm": 1800.0,
+      "totalAssumedBusCapPf": 100.0,
+      "rise30to70ns": 152.51361486969665,
+      "withinStandardRiseOnly": true,
+      "withinFastRiseOnly": true,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    },
+    {
+      "id": "control-R_SDA0_OUT-heavy",
+      "net": "SDA0_OUT",
+      "ref": "R_SDA0_OUT",
+      "loadCase": "heavy",
+      "Rohm": 1818.0,
+      "totalAssumedBusCapPf": 400.0,
+      "rise30to70ns": 616.1550040735746,
+      "withinStandardRiseOnly": true,
+      "withinFastRiseOnly": false,
+      "scope": "Unknown total bus capacitance is swept at20/100/400pF, resistance\u00b11%; not a fitted-device PVT or protocol pass."
+    }
+  ],
+  "bootstrapWordHex": "0x4017",
+  "bootstrapRows": [
+    {
+      "bit": 0,
+      "pullRef": "R_SYSBOOT0",
+      "bias": "high",
+      "supplyNet": "GPIO_IO",
+      "logicalPhysicalNets": [
+        "SYSBOOT0"
+      ],
+      "pullOhm": 1800.0,
+      "seriesResistors": [],
+      "lumpedRboundOhm": 1800.0,
+      "knownShuntCapPf": 27.0,
+      "knownCapRefs": [
+        "C_SYSBOOT0_DAMP"
+      ]
+    },
+    {
+      "bit": 1,
+      "pullRef": "R_SYSBOOT1",
+      "bias": "high",
+      "supplyNet": "GPIO_IO",
+      "logicalPhysicalNets": [
+        "SYSBOOT1"
+      ],
+      "pullOhm": 1800.0,
+      "seriesResistors": [],
+      "lumpedRboundOhm": 1800.0,
+      "knownShuntCapPf": 22.0,
+      "knownCapRefs": [
+        "C_SYSBOOT1_DAMP"
+      ]
+    },
+    {
+      "bit": 2,
+      "pullRef": "R_SYSBOOT2",
+      "bias": "high",
+      "supplyNet": "GPIO_IO",
+      "logicalPhysicalNets": [
+        "SYSBOOT2",
+        "SYSBOOT2_RC"
+      ],
+      "pullOhm": 1800.0,
+      "seriesResistors": [
+        "R_LCD_RC2"
+      ],
+      "lumpedRboundOhm": 1833.0,
+      "knownShuntCapPf": 27.0,
+      "knownCapRefs": [
+        "C_LCD_RC2"
+      ]
+    },
+    {
+      "bit": 3,
+      "pullRef": "R_SYSBOOT3",
+      "bias": "low",
+      "supplyNet": "GND",
+      "logicalPhysicalNets": [
+        "SYSBOOT3"
+      ],
+      "pullOhm": 1800.0,
+      "seriesResistors": [],
+      "lumpedRboundOhm": 1800.0,
+      "knownShuntCapPf": 0.0,
+      "knownCapRefs": []
+    },
+    {
+      "bit": 4,
+      "pullRef": "R_SYSBOOT4",
+      "bias": "high",
+      "supplyNet": "GPIO_IO",
+      "logicalPhysicalNets": [
+        "SYSBOOT4"
+      ],
+      "pullOhm": 1800.0,
+      "seriesResistors": [],
+      "lumpedRboundOhm": 1800.0,
+      "knownShuntCapPf": 22.0,
+      "knownCapRefs": [
+        "C_SYSBOOT4_DAMP"
+      ]
+    },
+    {
+      "bit": 5,
+      "pullRef": "R_SYSBOOT5",
+      "bias": "low",
+      "supplyNet": "GND",
+      "logicalPhysicalNets": [
+        "SYSBOOT5"
+      ],
+      "pullOhm": 1800.0,
+      "seriesResistors": [],
+      "lumpedRboundOhm": 1800.0,
+      "knownShuntCapPf": 0.0,
+      "knownCapRefs": []
+    },
+    {
+      "bit": 6,
+      "pullRef": "R_SYSBOOT6",
+      "bias": "low",
+      "supplyNet": "GND",
+      "logicalPhysicalNets": [
+        "SYSBOOT6",
+        "SYSBOOT6_RC"
+      ],
+      "pullOhm": 1800.0,
+      "seriesResistors": [
+        "R_LCD_RC6"
+      ],
+      "lumpedRboundOhm": 1833.0,
+      "knownShuntCapPf": 15.0,
+      "knownCapRefs": [
+        "C_LCD_RC6"
+      ]
+    },
+    {
+      "bit": 7,
+      "pullRef": "R_SYSBOOT7",
+      "bias": "low",
+      "supplyNet": "GND",
+      "logicalPhysicalNets": [
+        "SYSBOOT7"
+      ],
+      "pullOhm": 1800.0,
+      "seriesResistors": [],
+      "lumpedRboundOhm": 1800.0,
+      "knownShuntCapPf": 0.0,
+      "knownCapRefs": []
+    },
+    {
+      "bit": 8,
+      "pullRef": "R_SYSBOOT8",
+      "bias": "low",
+      "supplyNet": "GND",
+      "logicalPhysicalNets": [
+        "SYSBOOT8",
+        "SYSBOOT8_HDMI"
+      ],
+      "pullOhm": 1800.0,
+      "seriesResistors": [
+        "R_LCD_TERM8"
+      ],
+      "lumpedRboundOhm": 2040.0,
+      "knownShuntCapPf": 0.0,
+      "knownCapRefs": []
+    },
+    {
+      "bit": 9,
+      "pullRef": "R_SYSBOOT9",
+      "bias": "low",
+      "supplyNet": "GND",
+      "logicalPhysicalNets": [
+        "SYSBOOT9",
+        "SYSBOOT9_RC"
+      ],
+      "pullOhm": 1800.0,
+      "seriesResistors": [
+        "R_LCD_RC9"
+      ],
+      "lumpedRboundOhm": 1833.0,
+      "knownShuntCapPf": 15.0,
+      "knownCapRefs": [
+        "C_LCD_RC9"
+      ]
+    },
+    {
+      "bit": 10,
+      "pullRef": "R_SYSBOOT10",
+      "bias": "low",
+      "supplyNet": "GND",
+      "logicalPhysicalNets": [
+        "SYSBOOT10",
+        "SYSBOOT10_HDMI"
+      ],
+      "pullOhm": 1800.0,
+      "seriesResistors": [
+        "R_LCD_TERM10"
+      ],
+      "lumpedRboundOhm": 2040.0,
+      "knownShuntCapPf": 0.0,
+      "knownCapRefs": []
+    },
+    {
+      "bit": 11,
+      "pullRef": "R_SYSBOOT11",
+      "bias": "low",
+      "supplyNet": "GND",
+      "logicalPhysicalNets": [
+        "SYSBOOT11",
+        "SYSBOOT11_RC"
+      ],
+      "pullOhm": 1800.0,
+      "seriesResistors": [
+        "R_LCD_RC11"
+      ],
+      "lumpedRboundOhm": 1833.0,
+      "knownShuntCapPf": 15.0,
+      "knownCapRefs": [
+        "C_LCD_RC11"
+      ]
+    },
+    {
+      "bit": 12,
+      "pullRef": "R_SYSBOOT12",
+      "bias": "low",
+      "supplyNet": "GND",
+      "logicalPhysicalNets": [
+        "SYSBOOT12",
+        "SYSBOOT12_HDMI"
+      ],
+      "pullOhm": 1800.0,
+      "seriesResistors": [
+        "R_LCD_TERM12_TRIAL"
+      ],
+      "lumpedRboundOhm": 2040.0,
+      "knownShuntCapPf": 0.0,
+      "knownCapRefs": []
+    },
+    {
+      "bit": 13,
+      "pullRef": "R_SYSBOOT13",
+      "bias": "low",
+      "supplyNet": "GND",
+      "logicalPhysicalNets": [
+        "SYSBOOT13"
+      ],
+      "pullOhm": 1800.0,
+      "seriesResistors": [],
+      "lumpedRboundOhm": 1800.0,
+      "knownShuntCapPf": 22.0,
+      "knownCapRefs": [
+        "C_SYSBOOT13_DAMP"
+      ]
+    },
+    {
+      "bit": 14,
+      "pullRef": "R_SYSBOOT14",
+      "bias": "high",
+      "supplyNet": "GPIO_IO",
+      "logicalPhysicalNets": [
+        "SYSBOOT14"
+      ],
+      "pullOhm": 1800.0,
+      "seriesResistors": [],
+      "lumpedRboundOhm": 1800.0,
+      "knownShuntCapPf": 0.0,
+      "knownCapRefs": []
+    },
+    {
+      "bit": 15,
+      "pullRef": "R_SYSBOOT15",
+      "bias": "low",
+      "supplyNet": "GND",
+      "logicalPhysicalNets": [
+        "SYSBOOT15",
+        "SYSBOOT15_RC"
+      ],
+      "pullOhm": 1800.0,
+      "seriesResistors": [
+        "R_LCD_RC15"
+      ],
+      "lumpedRboundOhm": 1833.0,
+      "knownShuntCapPf": 27.0,
+      "knownCapRefs": [
+        "C_LCD_RC15"
+      ]
+    }
+  ],
+  "bootstrapCases": [
+    {
+      "id": "bootstrap-0-light",
+      "bit": 0,
+      "bias": "high",
+      "case": "light",
+      "knownPlusAssumedCapPf": 32.0,
+      "lumpedRboundOhm": 1782.0,
+      "timeTo70PercentBiasNs": 68.65534519388218,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 8.910000000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-0-nominal",
+      "bit": 0,
+      "bias": "high",
+      "case": "nominal",
+      "knownPlusAssumedCapPf": 47.0,
+      "lumpedRboundOhm": 1800.0,
+      "timeTo70PercentBiasNs": 101.85609924597419,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.000000000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-0-heavy",
+      "bit": 0,
+      "bias": "high",
+      "case": "heavy",
+      "knownPlusAssumedCapPf": 77.0,
+      "lumpedRboundOhm": 1818.0,
+      "timeTo70PercentBiasNs": 168.5393369863705,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.090000000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-1-light",
+      "bit": 1,
+      "bias": "high",
+      "case": "light",
+      "knownPlusAssumedCapPf": 27.0,
+      "lumpedRboundOhm": 1782.0,
+      "timeTo70PercentBiasNs": 57.9279475073381,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 8.910000000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-1-nominal",
+      "bit": 1,
+      "bias": "high",
+      "case": "nominal",
+      "knownPlusAssumedCapPf": 42.0,
+      "lumpedRboundOhm": 1800.0,
+      "timeTo70PercentBiasNs": 91.02034400704078,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.000000000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-1-heavy",
+      "bit": 1,
+      "bias": "high",
+      "case": "heavy",
+      "knownPlusAssumedCapPf": 72.00000000000001,
+      "lumpedRboundOhm": 1818.0,
+      "timeTo70PercentBiasNs": 157.59522419504776,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.090000000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-2-light",
+      "bit": 2,
+      "bias": "high",
+      "case": "light",
+      "knownPlusAssumedCapPf": 32.0,
+      "lumpedRboundOhm": 1814.67,
+      "timeTo70PercentBiasNs": 69.91402652243669,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.073350000000001,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-2-nominal",
+      "bit": 2,
+      "bias": "high",
+      "case": "nominal",
+      "knownPlusAssumedCapPf": 47.0,
+      "lumpedRboundOhm": 1833.0,
+      "timeTo70PercentBiasNs": 103.7234610654837,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.165000000000001,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-2-heavy",
+      "bit": 2,
+      "bias": "high",
+      "case": "heavy",
+      "knownPlusAssumedCapPf": 77.0,
+      "lumpedRboundOhm": 1851.33,
+      "timeTo70PercentBiasNs": 171.6292248311206,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.256650000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-3-light",
+      "bit": 3,
+      "bias": "low",
+      "case": "light",
+      "knownPlusAssumedCapPf": 5.0,
+      "lumpedRboundOhm": 1782.0,
+      "timeTo70PercentBiasNs": 10.72739768654409,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 8.910000000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-3-nominal",
+      "bit": 3,
+      "bias": "low",
+      "case": "nominal",
+      "knownPlusAssumedCapPf": 20.0,
+      "lumpedRboundOhm": 1800.0,
+      "timeTo70PercentBiasNs": 43.3430209557337,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.000000000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-3-heavy",
+      "bit": 3,
+      "bias": "low",
+      "case": "heavy",
+      "knownPlusAssumedCapPf": 50.0,
+      "lumpedRboundOhm": 1818.0,
+      "timeTo70PercentBiasNs": 109.4411279132276,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.090000000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-4-light",
+      "bit": 4,
+      "bias": "high",
+      "case": "light",
+      "knownPlusAssumedCapPf": 27.0,
+      "lumpedRboundOhm": 1782.0,
+      "timeTo70PercentBiasNs": 57.9279475073381,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 8.910000000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-4-nominal",
+      "bit": 4,
+      "bias": "high",
+      "case": "nominal",
+      "knownPlusAssumedCapPf": 42.0,
+      "lumpedRboundOhm": 1800.0,
+      "timeTo70PercentBiasNs": 91.02034400704078,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.000000000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-4-heavy",
+      "bit": 4,
+      "bias": "high",
+      "case": "heavy",
+      "knownPlusAssumedCapPf": 72.00000000000001,
+      "lumpedRboundOhm": 1818.0,
+      "timeTo70PercentBiasNs": 157.59522419504776,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.090000000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-5-light",
+      "bit": 5,
+      "bias": "low",
+      "case": "light",
+      "knownPlusAssumedCapPf": 5.0,
+      "lumpedRboundOhm": 1782.0,
+      "timeTo70PercentBiasNs": 10.72739768654409,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 8.910000000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-5-nominal",
+      "bit": 5,
+      "bias": "low",
+      "case": "nominal",
+      "knownPlusAssumedCapPf": 20.0,
+      "lumpedRboundOhm": 1800.0,
+      "timeTo70PercentBiasNs": 43.3430209557337,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.000000000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-5-heavy",
+      "bit": 5,
+      "bias": "low",
+      "case": "heavy",
+      "knownPlusAssumedCapPf": 50.0,
+      "lumpedRboundOhm": 1818.0,
+      "timeTo70PercentBiasNs": 109.4411279132276,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.090000000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-6-light",
+      "bit": 6,
+      "bias": "low",
+      "case": "light",
+      "knownPlusAssumedCapPf": 20.0,
+      "lumpedRboundOhm": 1814.67,
+      "timeTo70PercentBiasNs": 43.69626657652292,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.073350000000001,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-6-nominal",
+      "bit": 6,
+      "bias": "low",
+      "case": "nominal",
+      "knownPlusAssumedCapPf": 34.99999999999999,
+      "lumpedRboundOhm": 1833.0,
+      "timeTo70PercentBiasNs": 77.24087526153042,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.165000000000001,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-6-heavy",
+      "bit": 6,
+      "bias": "low",
+      "case": "heavy",
+      "knownPlusAssumedCapPf": 65.00000000000001,
+      "lumpedRboundOhm": 1851.33,
+      "timeTo70PercentBiasNs": 144.88181316912778,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.256650000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-7-light",
+      "bit": 7,
+      "bias": "low",
+      "case": "light",
+      "knownPlusAssumedCapPf": 5.0,
+      "lumpedRboundOhm": 1782.0,
+      "timeTo70PercentBiasNs": 10.72739768654409,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 8.910000000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-7-nominal",
+      "bit": 7,
+      "bias": "low",
+      "case": "nominal",
+      "knownPlusAssumedCapPf": 20.0,
+      "lumpedRboundOhm": 1800.0,
+      "timeTo70PercentBiasNs": 43.3430209557337,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.000000000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-7-heavy",
+      "bit": 7,
+      "bias": "low",
+      "case": "heavy",
+      "knownPlusAssumedCapPf": 50.0,
+      "lumpedRboundOhm": 1818.0,
+      "timeTo70PercentBiasNs": 109.4411279132276,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.090000000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-8-light",
+      "bit": 8,
+      "bias": "low",
+      "case": "light",
+      "knownPlusAssumedCapPf": 5.0,
+      "lumpedRboundOhm": 2019.6,
+      "timeTo70PercentBiasNs": 12.157717378083301,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 10.098,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-8-nominal",
+      "bit": 8,
+      "bias": "low",
+      "case": "nominal",
+      "knownPlusAssumedCapPf": 20.0,
+      "lumpedRboundOhm": 2040.0,
+      "timeTo70PercentBiasNs": 49.122090416498196,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 10.200000000000001,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-8-heavy",
+      "bit": 8,
+      "bias": "low",
+      "case": "heavy",
+      "knownPlusAssumedCapPf": 50.0,
+      "lumpedRboundOhm": 2060.4,
+      "timeTo70PercentBiasNs": 124.03327830165796,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 10.302,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-9-light",
+      "bit": 9,
+      "bias": "low",
+      "case": "light",
+      "knownPlusAssumedCapPf": 20.0,
+      "lumpedRboundOhm": 1814.67,
+      "timeTo70PercentBiasNs": 43.69626657652292,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.073350000000001,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-9-nominal",
+      "bit": 9,
+      "bias": "low",
+      "case": "nominal",
+      "knownPlusAssumedCapPf": 34.99999999999999,
+      "lumpedRboundOhm": 1833.0,
+      "timeTo70PercentBiasNs": 77.24087526153042,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.165000000000001,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-9-heavy",
+      "bit": 9,
+      "bias": "low",
+      "case": "heavy",
+      "knownPlusAssumedCapPf": 65.00000000000001,
+      "lumpedRboundOhm": 1851.33,
+      "timeTo70PercentBiasNs": 144.88181316912778,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.256650000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-10-light",
+      "bit": 10,
+      "bias": "low",
+      "case": "light",
+      "knownPlusAssumedCapPf": 5.0,
+      "lumpedRboundOhm": 2019.6,
+      "timeTo70PercentBiasNs": 12.157717378083301,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 10.098,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-10-nominal",
+      "bit": 10,
+      "bias": "low",
+      "case": "nominal",
+      "knownPlusAssumedCapPf": 20.0,
+      "lumpedRboundOhm": 2040.0,
+      "timeTo70PercentBiasNs": 49.122090416498196,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 10.200000000000001,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-10-heavy",
+      "bit": 10,
+      "bias": "low",
+      "case": "heavy",
+      "knownPlusAssumedCapPf": 50.0,
+      "lumpedRboundOhm": 2060.4,
+      "timeTo70PercentBiasNs": 124.03327830165796,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 10.302,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-11-light",
+      "bit": 11,
+      "bias": "low",
+      "case": "light",
+      "knownPlusAssumedCapPf": 20.0,
+      "lumpedRboundOhm": 1814.67,
+      "timeTo70PercentBiasNs": 43.69626657652292,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.073350000000001,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-11-nominal",
+      "bit": 11,
+      "bias": "low",
+      "case": "nominal",
+      "knownPlusAssumedCapPf": 34.99999999999999,
+      "lumpedRboundOhm": 1833.0,
+      "timeTo70PercentBiasNs": 77.24087526153042,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.165000000000001,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-11-heavy",
+      "bit": 11,
+      "bias": "low",
+      "case": "heavy",
+      "knownPlusAssumedCapPf": 65.00000000000001,
+      "lumpedRboundOhm": 1851.33,
+      "timeTo70PercentBiasNs": 144.88181316912778,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.256650000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-12-light",
+      "bit": 12,
+      "bias": "low",
+      "case": "light",
+      "knownPlusAssumedCapPf": 5.0,
+      "lumpedRboundOhm": 2019.6,
+      "timeTo70PercentBiasNs": 12.157717378083301,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 10.098,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-12-nominal",
+      "bit": 12,
+      "bias": "low",
+      "case": "nominal",
+      "knownPlusAssumedCapPf": 20.0,
+      "lumpedRboundOhm": 2040.0,
+      "timeTo70PercentBiasNs": 49.122090416498196,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 10.200000000000001,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-12-heavy",
+      "bit": 12,
+      "bias": "low",
+      "case": "heavy",
+      "knownPlusAssumedCapPf": 50.0,
+      "lumpedRboundOhm": 2060.4,
+      "timeTo70PercentBiasNs": 124.03327830165796,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 10.302,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-13-light",
+      "bit": 13,
+      "bias": "low",
+      "case": "light",
+      "knownPlusAssumedCapPf": 27.0,
+      "lumpedRboundOhm": 1782.0,
+      "timeTo70PercentBiasNs": 57.9279475073381,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 8.910000000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-13-nominal",
+      "bit": 13,
+      "bias": "low",
+      "case": "nominal",
+      "knownPlusAssumedCapPf": 42.0,
+      "lumpedRboundOhm": 1800.0,
+      "timeTo70PercentBiasNs": 91.02034400704078,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.000000000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-13-heavy",
+      "bit": 13,
+      "bias": "low",
+      "case": "heavy",
+      "knownPlusAssumedCapPf": 72.00000000000001,
+      "lumpedRboundOhm": 1818.0,
+      "timeTo70PercentBiasNs": 157.59522419504776,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.090000000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-14-light",
+      "bit": 14,
+      "bias": "high",
+      "case": "light",
+      "knownPlusAssumedCapPf": 5.0,
+      "lumpedRboundOhm": 1782.0,
+      "timeTo70PercentBiasNs": 10.72739768654409,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 8.910000000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-14-nominal",
+      "bit": 14,
+      "bias": "high",
+      "case": "nominal",
+      "knownPlusAssumedCapPf": 20.0,
+      "lumpedRboundOhm": 1800.0,
+      "timeTo70PercentBiasNs": 43.3430209557337,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.000000000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-14-heavy",
+      "bit": 14,
+      "bias": "high",
+      "case": "heavy",
+      "knownPlusAssumedCapPf": 50.0,
+      "lumpedRboundOhm": 1818.0,
+      "timeTo70PercentBiasNs": 109.4411279132276,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.090000000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-15-light",
+      "bit": 15,
+      "bias": "low",
+      "case": "light",
+      "knownPlusAssumedCapPf": 32.0,
+      "lumpedRboundOhm": 1814.67,
+      "timeTo70PercentBiasNs": 69.91402652243669,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.073350000000001,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-15-nominal",
+      "bit": 15,
+      "bias": "low",
+      "case": "nominal",
+      "knownPlusAssumedCapPf": 47.0,
+      "lumpedRboundOhm": 1833.0,
+      "timeTo70PercentBiasNs": 103.7234610654837,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.165000000000001,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    },
+    {
+      "id": "bootstrap-15-heavy",
+      "bit": 15,
+      "bias": "low",
+      "case": "heavy",
+      "knownPlusAssumedCapPf": 77.0,
+      "lumpedRboundOhm": 1851.33,
+      "timeTo70PercentBiasNs": 171.6292248311206,
+      "assumedLeakageMicroamp": 5,
+      "leakageDisplacementBoundmV": 9.256650000000002,
+      "scope": "Declared5/20/50pF unknown pin/copper load and\u00b15uA leakage. No guaranteed reset-sampling, receiver threshold or oscillator-startup claim."
+    }
+  ],
+  "totals": {
+    "pullupNodes": 13,
+    "pullupSensitivityCases": 39,
+    "strapBits": 16,
+    "strapSensitivityCases": 48,
+    "analyticalCasesExecuted": 87
+  },
+  "limits": [
+    "Total physical bus capacitance is not measured;20/100/400pF are sensitivities, not guaranteed fitted bounds.",
+    "Receiver sink current, thresholds, clamp tolerance, level-shifter nonlinear behavior, cable and packet timing are not qualified by the RC formula.",
+    "Standard/Fast rise flags compare only rise time; they are not I2C protocol or HDMI DDC/CEC qualification.",
+    "SYSBOOT0x4017 is physical fitted bias and declared RC envelope; hardware boot remains unmeasured.",
+    "3.3VGPIO default is fixed by actual order population; optional1.8V link is DNP."
+  ],
+  "physicalPass": false,
+  "freshChannelSolves": false
+}

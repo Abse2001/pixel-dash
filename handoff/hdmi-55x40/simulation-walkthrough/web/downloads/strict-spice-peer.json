@@ -1,0 +1,94 @@
+{
+  "passed": true,
+  "scope": "Fourcorrectedmodeltransients, separate ngspiceengine and actualfullnativefinite/ordered data admitted. Sharesnativegeometry/genericIO/referenceplane assumptions and uses2psRLCladder/Nyquistloss, notindependentphysicalvalidation orprotocolpass.",
+  "cases": [
+    {
+      "id": "DDR_D7-write-weak_heavy-staticRTT60",
+      "nativeFiniteRows": 10001,
+      "nativeFullSupportPs": [
+        0.0,
+        10000.0
+      ],
+      "comparedSupportPs": [
+        0,
+        9999
+      ],
+      "nativeExit0AndTransientSupportAdmitted": true,
+      "nativePerLegLatePolarityIndependentlyChecked": true,
+      "noInterpolationExtrapolation": true,
+      "maxDifferenceV": 0.00960033663845683,
+      "rmsDifferenceV": 0.008508390852014396,
+      "unusedXspiceStartupDiagnosticsCount": 12,
+      "noCodeModelDependencyInRlcLinearGDeck": true
+    },
+    {
+      "id": "SD_CMD-to-card-weak_heavy",
+      "nativeFiniteRows": 20001,
+      "nativeFullSupportPs": [
+        0.0,
+        20000.0
+      ],
+      "comparedSupportPs": [
+        0,
+        19999
+      ],
+      "nativeExit0AndTransientSupportAdmitted": true,
+      "nativePerLegLatePolarityIndependentlyChecked": true,
+      "noInterpolationExtrapolation": true,
+      "maxDifferenceV": 0.006787533301683801,
+      "rmsDifferenceV": 0.0030937105817823987,
+      "unusedXspiceStartupDiagnosticsCount": 12,
+      "noCodeModelDependencyInRlcLinearGDeck": true
+    },
+    {
+      "id": "USB-HS-to-connector-weak_heavy",
+      "nativeFiniteRows": 10001,
+      "nativeFullSupportPs": [
+        0.0,
+        10000.0
+      ],
+      "comparedSupportPs": [
+        0,
+        9999
+      ],
+      "nativeExit0AndTransientSupportAdmitted": true,
+      "nativePerLegLatePolarityIndependentlyChecked": true,
+      "noInterpolationExtrapolation": true,
+      "maxDifferenceV": 0.0023219067453210673,
+      "rmsDifferenceV": 0.0019509868554511412,
+      "unusedXspiceStartupDiagnosticsCount": 12,
+      "noCodeModelDependencyInRlcLinearGDeck": true
+    },
+    {
+      "id": "SYSBOOT14-video-weak_heavy",
+      "nativeFiniteRows": 40001,
+      "nativeFullSupportPs": [
+        0.0,
+        40000.0
+      ],
+      "comparedSupportPs": [
+        0,
+        39999
+      ],
+      "nativeExit0AndTransientSupportAdmitted": true,
+      "nativePerLegLatePolarityIndependentlyChecked": true,
+      "noInterpolationExtrapolation": true,
+      "maxDifferenceV": 0.005616042411526578,
+      "rmsDifferenceV": 0.004162877412363282,
+      "unusedXspiceStartupDiagnosticsCount": 12,
+      "noCodeModelDependencyInRlcLinearGDeck": true
+    }
+  ],
+  "all4SourceConversionAndSavedNumericBindingsPassed": true,
+  "all4NormalExitAndNativeFullSupportIndependentlyChecked": true,
+  "all4PerLegLatePolarityChecked": true,
+  "oldHelperCompletionGapResolvedByFreshStrictReplay": true,
+  "startupWarningScope": "OptionalunusedXSPICE.codemodellibraries unavailable inlocalrelocation; RLC/V/linearGdecks have no dependency. No transientabort or timestepfailure found. Actualfullnative output is independentlyvalidated ratherthantrustingexit0alone.",
+  "evidenceSha256": {
+    "/workspace/hdmi-wholeboard-si/strict-repaired-spice/results.json": "5b527ccf72ded5243bf20bcd436986f958551361028fc5b1376d4185fb935b1f",
+    "/workspace/hdmi-wholeboard-si/strict-spice-replay.py": "2aa05588f80ad135b801a6579870b612fefb6b42dbff50279b91094a60276de3",
+    "/workspace/hdmi-wholeboard-review/spice-conversion-peer.json": "9b965f7707aa1a8f3c90a406452a244db5e47714665981c35600bffa53a01cb5",
+    "/workspace/hdmi-wholeboard-si/repaired-finalcase-index.json": "d36bd7e1916824fe8ec45650214fa9fa2744e1a841bce8cdf81b30e40c56df8a"
+  },
+  "physicalPass": false
+}

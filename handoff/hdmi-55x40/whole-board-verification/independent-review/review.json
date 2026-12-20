@@ -1,0 +1,73 @@
+{
+  "scope": "Independent source/plan review and scalar arithmetic replay; NO numerical board-channel execution. Active batch outputs never written.",
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "controlCaseCounts": {
+    "pullups": 13,
+    "rcCases": 39,
+    "strapBits": 16,
+    "strapCases": 48,
+    "totalAnalyticCases": 87
+  },
+  "controlScalarArithmeticReplayed": true,
+  "fittedPopulationAnd206EndpointBindingVerified": true,
+  "physicalStrapWord": "0x4017",
+  "nxpFormulaLimitsMatch": true,
+  "i2cScope": "100kHz actual DTS control bus;400kHz comparison only. RC rise criteria do not establish sink/VIL/capacitance/powered-off/I2Cprotocol or boot success. \u00b11%R,20/100/400pF,\u00b15uAstrap leakage are declared assumptions.",
+  "expandedPlannedCaseCount": 504,
+  "rejectedInitialPhantomRttCases": 27,
+  "addressAndClockNoPhantomRttVerified": true,
+  "ddr1v35Verified": true,
+  "findingDqsNominalDrive": [
+    {
+      "id": "DQS0-write-typ",
+      "ron": 49.9,
+      "compiledNominalExpectedRon": 43.912
+    },
+    {
+      "id": "DQS0-write-typ-staticRTT60",
+      "ron": 49.9,
+      "compiledNominalExpectedRon": 43.912
+    },
+    {
+      "id": "DQS1-write-typ",
+      "ron": 49.9,
+      "compiledNominalExpectedRon": 43.912
+    },
+    {
+      "id": "DQS1-write-typ-staticRTT60",
+      "ron": 49.9,
+      "compiledNominalExpectedRon": 43.912
+    }
+  ],
+  "differentialAmplitudeFinding": "channel-runner-v2 applies +io.v and -io.v: differential incremental step2*io.v. DDR2.7V/USB1.6V are not literal physical differential swings. Make per-leg incremental normalization explicit or use voltage halves ifio.vmeansdifferentialswing. No change to actual board implied.",
+  "completionCaveats": [
+    "run-expanded marks process exit0 complete and prior results present as prior-complete; admission should also validate finite arrays/metrics and case/native/source hashes, and exclude all27rejected initial cases.",
+    "Stepper is linear finite increment model with ideal railACground and generic drivers. Simulation completion is not electrical/protocol pass.",
+    "DQS120/60ohm staticODT scenarios and high/lowdriver sensitivities do not modelODT switching/training or guarantee PVT."
+  ],
+  "calibrationScope": "Saved25/100/200ohm resistor responses only validate normalization; not nativegeometry/electromagnetic/channel calibration. Source reviewed, not rerun by thispeer.",
+  "sourceSha256": {
+    "/workspace/hdmi-wholeboard-inventory/control-checks.py": "3e956dcaf02dfa9e0d5ac7de07010f9b7a23698533864883e85f9afc838cfa70",
+    "/workspace/hdmi-wholeboard-inventory/control-results.json": "aa34b4d6abd65790e6e6bb80484f4d8b9d22fe7ce0cc853e6ea034cc4b36cc82",
+    "/workspace/hdmi-wholeboard-inventory/population.json": "599fb663fea957a7022e4e96ad405c4b9712c9877d59d0dcbaed73d870106d93",
+    "/workspace/hdmi-wholeboard-inventory/primary/UM10204.pdf": "dc91f00f65584e06ef36e26c93bf9d91a95fb3c8a1830a9223e53caf678b36af",
+    "/workspace/hdmi-wholeboard-si/net-endpoints.json": "e2b881609c8946e42bc8597682c700fa8eb37eb8aa511bfdef3b78e8311d1cb2",
+    "/workspace/hdmi-wholeboard-si/plan-cases.py": "a98c66d52a70f300cc6af4d565c39a37f0edb7672d560393f77034c8318951fd",
+    "/workspace/hdmi-wholeboard-si/expand-plans.py": "4d817f5034e7e935983179c906c3ace349a8a9d16f2015be0787eb89eafa890e",
+    "/workspace/hdmi-wholeboard-si/expanded-case-index.json": "4e61fd8787b25a1903e42f4ec5d267c6f65a98288bf29062e07280145e2dfe20",
+    "/workspace/hdmi-wholeboard-si/channel-runner-v2.py": "61c681884307397bd992fb20ad51a39b20762f7ce4cb7a92eaafa2682e22a773",
+    "/workspace/hdmi-wholeboard-si/configure.py": "94125fe95ed6b9db33bdb7364208a0d385498bf6817aed59bd94b21145d00af5",
+    "/workspace/hdmi-wholeboard-si/calibrate.py": "da87ec2444971edf04e5f238845874915b289c26fd3c09576b59ee59cc29a626",
+    "/workspace/hdmi-wholeboard-si/calibration.json": "4ab83419c3d7b0b6676033463b04c4ad54465081e1b6c802ee0e26fc69fec4b7",
+    "/workspace/hdmi-wholeboard-si/adapted/fdsolve.py": "3fcb9bf667e1fc48332960cbc25e0db3fadabe16223db7c45705718fb000df7f"
+  },
+  "physicalPass": false,
+  "dqsWriteAffectedExpandedCases": 12,
+  "actualDtsClockScope": {
+    "hardwareI2c0Hz": 100000,
+    "hdmiBitbangDelayUs": 5,
+    "bitbangApproximateHz": 100000,
+    "actualPeriodMeasured": false,
+    "sourceSha256": "4df728eea3974d10d9b40f024903f0952569b516cc9d137aa814ca531e391fe5"
+  }
+}

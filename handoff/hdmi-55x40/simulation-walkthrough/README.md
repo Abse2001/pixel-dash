@@ -1,43 +1,25 @@
-# Reference-matched interactive simulation walkthrough
+# MS7210 whole-board simulation walkthrough
 
-Current public site: https://abse-ms7210-simulation-lab-55x40.absesoftwaredev.chatgpt.site/
+Public: https://abse-ms7210-simulation-lab-55x40.absesoftwaredev.chatgpt.site/
 
-Site source commit `7aa00d0a4d62234f01ce223d25171aa06fcd78b9`, public version 5. The original routed board, numerical case metrics, checked order files and result receipts remain unchanged. This revision implements the user's requested experience after directly opening and inspecting the reference: https://claude.ai/artifact/WYS28RoeVTQS7L5pTjnXcN . Its old RK3566 counts, hardware claims and RAM data are not reused.
+Original routed 55 × 40 mm AM3354 / DDR3L / MS7210 native `4f2e744a…` and checked rotation-corrected order files are unchanged. This site follows the supplied Claude reference's blue/gray palette, Inter/Spectral typography, black anchored tooltips, rectangular Steps, proportional stack cutaway, portrait board/white detail card, dark animated eye panels and saved-rate controls. Its numbers come from this board's evidence, not the RK3566 report.
 
-## What is implemented
+It presents 528 freshly recomputed conditional channel cases across 12 new channel groups, plus 12 retained HDMI cases/four groups. There are source-bound lazy eye assets for every fresh case. Other checks separately expose 17 power rails, 96 analytic controls/bias cases, 393 static coupling sensitivities and 110 real firmware-entry-point checks. The DDR study uses 174 saved kernels for 1,218 derived case/rate evaluations and 42 displayed worst points; it performs zero new channel solves. Write RTT controls do not change the common RTT-off read cases or actual 800 MT/s firmware.
 
-- The reference's six-part walkthrough, serif headings, statistic row, pill navigation, pale alternating sections and tools sequence.
-- Directly observed primary blue `#1d2bd8`, pale background `#f4f5f8`, text `#14110f`, Inter body and Spectral headings. Fonts are bundled with their SIL Open Font License files. Eye plots use a dark background, blue traffic, gold worst-case bounds and a red reference guide.
-- Actual original-board copper: 21,181 saved trace segments, pads and vias, four selectable HDMI groups, six layer filters, zoom/fit and animated paths. Pad rectangles and moving dashes simplify the drawing; this is not a CAM or field-animation result.
-- Four result bars with selectable eye height / crossing width; lane selection updates the board, computed step plot and eye panel.
-- Twelve computed eye views with three-corner slider, play/pause, animated traffic reveal and cycling of saved corners. PRBS-7 data overlays and alternating clock overlays are derived from the frozen voltage steps. Pattern bounds include the existing HDMI-only XT estimate. Plot layers can be toggled.
-- Actual four-channel ngspice comparisons, calibrated controls and explicit physical/model limits. No new DDR, power, boot, mode sweep or bench evidence is invented.
+All 206 physical nets are inventoried; 196 routed net groups are visible in the simplified board drawing. Pours and some via/pad-only nets are not fictionalized as paths. Moving dots illustrate route selection, not an electromagnetic wavefront. Eye animation reveals/cycles saved computed data. There is no fabricated intermediate PVT solution, new receiver mask or physical speed limit.
 
-## Eye derivation and limits
+Browser code verifies source receipt hashes before showing results and fails closed on invalid inventory, waveform, lazy-eye or DDR-rate bindings. Nonchannel checks receive no eye or channel bar. Source hashes establish identity, not physical validity; independent numerical/geometry admission is preserved separately.
 
-`build-explorer.py` reads the frozen sibling `new-board-simulations` directory. It checks all 12 source result and waveform SHA-256 bindings, retains the original metrics exactly, and uses linear step superposition to draw 32 traffic traces per case at 201 time points. The clock uses alternating bits, not PRBS traffic. The gold envelope follows the already reviewed default-tap timing-cursor geometry. An analytic ideal-step/pulse display control checks superposition signs and baseline. The derivative receipt is `web/data/explorer-provenance.json`.
-
-This is a presentation derivative, not a new channel simulation, actual MS7210 IBIS eye, measured connector waveform or HDMI compliance test. The red guide is illustrative; the stored combined score is width-converted and is not vertical voltage margin. Blue traffic has no random physical noise injected. Gold bounds include declared HDMI-only XT; real chip/cable/return-path uncertainties remain.
-
-Regenerate only the derivative assets in a fresh directory:
+## Validate
 
 ```sh
-python3 build-explorer.py --evidence ../new-board-simulations --out /absolute/fresh/eye-data
+python admit-data.py --web web --output /tmp/ms7210-data-admission.json
+cd test-tools
+npm ci --ignore-scripts --no-audit
+cd ..
+node test-final-renderer.mjs "$PWD/web" /tmp/ms7210-renderer-check.json
 ```
 
-Python with NumPy is required; no solver or browser runtime is needed. The resulting `board.svg`, `explorer.json` and `explorer-provenance.json` should match the archived hashes under the pinned environment. Original stock/corrected numerical outputs remain in their own frozen evidence tree.
+DOM/canvas stubs check data binding and controls; they do not prove visual layout. Actual live browser QA and HTTP asset-byte parity are recorded in `publication.json` and related receipts. Initial managed local preview failed its relay; no substitute preview daemon was started. Publication uses the existing public Sites project, source repository and audience.
 
-## Portable serving and verified publication
-
-`web/` is the exact public static content. Six small receipt/schema symlinks resolve existing sibling evidence. Stage with dereferenced downloads before serving or uploading:
-
-```sh
-python3 stage-walkthrough.py --stage /absolute/fresh/ms7210-site
-python3 -m http.server 8767 --bind 127.0.0.1 --directory /absolute/fresh/ms7210-site
-```
-
-`stage-walkthrough.py` verifies all 21 actually served file hashes against `publication.json`, all 12 source-bound metrics and display shapes, then materializes a self-contained static directory. It does not publish or run simulations. The Site's tracked hosting manifest remains `.openai/hosting.json` with the original project ID and `static.directory=dist`.
-
-The official managed preview relay timed out on port 4173; no substitute preview daemon or browser runtime was installed. Native Sites publication succeeded, and QA was performed on the live public page using the existing cloud browser. Desktop rendering, palette/fonts, lane/corner/metric controls, layer filtering, zoom and actual changing animation frames were observed. Browser viewport resizing was unavailable; responsive CSS is implemented, but no new mobile-browser pass is claimed. Prior initial-dashboard mobile receipts under `../simulation-site/qa` apply to that earlier UI only.
-
-`publication.json` records the terminal successful deployment and live byte parity for all 21 files. `qa.json` records the observed UI checks. `previews/eye.jpg` is the actual live paused TX2 weak/heavy screenshot. The earlier dashboard source and receipts are preserved separately in `../simulation-site` and Git history.
+See [whole-board engineering evidence](../whole-board-verification/) for the repaired channel archive, actual execution/peer receipts and reproduction limits. No order, payment, vendor contact, new quote, merge, force-push or copper/chip change was performed. Mounted timing, real return/PDN and nonlinear silicon behavior, thermal, DDR stress, HDMI and boot still need physical evidence.

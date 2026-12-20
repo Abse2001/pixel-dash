@@ -1,0 +1,5902 @@
+{
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "bomSha256": "8cb77f7af9a9923390ce893455de69203a249a5d26a789eace604c856dcf7ce0",
+  "populationCount": 265,
+  "unfitted": [
+    "C_CM4_EN1V8",
+    "R_GPIO_1V8",
+    "TP_CARRIER_PORZ",
+    "TP_CPU_PORZ",
+    "TP_RAW_CAMERA_GPIO",
+    "TP_RAW_PI_LED_NPWR",
+    "TP_RAW_PI_NLED_ACTIVITY",
+    "TP_RAW_SCL0",
+    "TP_RAW_SDA0",
+    "TP_RAW_SD_PWR_ON",
+    "TP_WARM_RESET"
+  ],
+  "defaultGPIO_IO": "3.3V; R_GPIO_3V3 fitted, R_GPIO_1V8 unfitted",
+  "components": [
+    {
+      "ref": "U1",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_0",
+        "ftype": "simple_chip",
+        "name": "U1",
+        "manufacturer_part_number": "AM3354BZCZD80",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C128768"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "AM3354BZCZD80",
+      "orderLCSC": "C128768"
+    },
+    {
+      "ref": "U_DDR",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_1",
+        "ftype": "simple_chip",
+        "name": "U_DDR",
+        "manufacturer_part_number": "MT41K512M16VRP-107 IT:P",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C2831669"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "MT41K512M16VRP-107 IT:P",
+      "orderLCSC": "C2831669"
+    },
+    {
+      "ref": "J1",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_2",
+        "ftype": "simple_chip",
+        "name": "J1",
+        "manufacturer_part_number": "DF40C-100DP-0.4V(51)",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C531031"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "DF40C-100DP-0.4V(51)",
+      "orderLCSC": "C531031"
+    },
+    {
+      "ref": "J2",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_3",
+        "ftype": "simple_chip",
+        "name": "J2",
+        "manufacturer_part_number": "DF40C-100DP-0.4V(51)",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C531031"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "DF40C-100DP-0.4V(51)",
+      "orderLCSC": "C531031"
+    },
+    {
+      "ref": "Y_OSC0",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_4",
+        "name": "Y_OSC0",
+        "ftype": "simple_crystal",
+        "manufacturer_part_number": "TXM24M0004322DBCDO00T",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C362341"
+          ]
+        },
+        "frequency": 24000000,
+        "load_capacitance": 1.2e-11,
+        "display_frequency": "24MHz",
+        "display_load_capacitance": "12pF",
+        "pin_variant": "four_pin",
+        "are_pins_interchangeable": false,
+        "source_group_id": "source_group_0",
+        "internally_connected_source_port_ids": [
+          [
+            "source_port_621",
+            "source_port_622"
+          ]
+        ]
+      },
+      "orderMPN": "TXM24M0004322DBCDO00T",
+      "orderLCSC": "C362341"
+    },
+    {
+      "ref": "C_OSC0_IN",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_5",
+        "ftype": "simple_capacitor",
+        "name": "C_OSC0_IN",
+        "manufacturer_part_number": "0402CG150F500NT",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C285151"
+          ]
+        },
+        "capacitance": 1.5e-11,
+        "display_capacitance": "15pF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402CG150F500NT",
+      "orderLCSC": "C285151"
+    },
+    {
+      "ref": "C_OSC0_OUT",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_6",
+        "ftype": "simple_capacitor",
+        "name": "C_OSC0_OUT",
+        "manufacturer_part_number": "0402CG150F500NT",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C285151"
+          ]
+        },
+        "capacitance": 1.5e-11,
+        "display_capacitance": "15pF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402CG150F500NT",
+      "orderLCSC": "C285151"
+    },
+    {
+      "ref": "U_PMIC",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_7",
+        "ftype": "simple_chip",
+        "name": "U_PMIC",
+        "manufacturer_part_number": "TPS65217DRSLR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C702315"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TPS65217DRSLT",
+      "orderLCSC": "C544571"
+    },
+    {
+      "ref": "C_PMIC_IN1",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_8",
+        "ftype": "simple_capacitor",
+        "name": "C_PMIC_IN1",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "C_PMIC_IN2",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_9",
+        "ftype": "simple_capacitor",
+        "name": "C_PMIC_IN2",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "L_PMIC1",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_10",
+        "name": "L_PMIC1",
+        "ftype": "simple_inductor",
+        "inductance": "2.2uH",
+        "display_inductance": "2.2\u00b5H",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C86092"
+          ]
+        },
+        "manufacturer_part_number": "LQM2HPN2R2MG0L",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "LQM2HPN2R2MG0L",
+      "orderLCSC": "C86092"
+    },
+    {
+      "ref": "C_PMIC_OUT1",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_11",
+        "ftype": "simple_capacitor",
+        "name": "C_PMIC_OUT1",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "L_PMIC2",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_12",
+        "name": "L_PMIC2",
+        "ftype": "simple_inductor",
+        "inductance": "2.2uH",
+        "display_inductance": "2.2\u00b5H",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C86092"
+          ]
+        },
+        "manufacturer_part_number": "LQM2HPN2R2MG0L",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "LQM2HPN2R2MG0L",
+      "orderLCSC": "C86092"
+    },
+    {
+      "ref": "C_PMIC_OUT2",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_13",
+        "ftype": "simple_capacitor",
+        "name": "C_PMIC_OUT2",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "C_PMIC_IN3",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_14",
+        "ftype": "simple_capacitor",
+        "name": "C_PMIC_IN3",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "L_PMIC3",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_15",
+        "name": "L_PMIC3",
+        "ftype": "simple_inductor",
+        "inductance": "2.2uH",
+        "display_inductance": "2.2\u00b5H",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C86092"
+          ]
+        },
+        "manufacturer_part_number": "LQM2HPN2R2MG0L",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "LQM2HPN2R2MG0L",
+      "orderLCSC": "C86092"
+    },
+    {
+      "ref": "C_PMIC_OUT3",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_16",
+        "ftype": "simple_capacitor",
+        "name": "C_PMIC_OUT3",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "C_PMIC_AC1",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_17",
+        "ftype": "simple_capacitor",
+        "name": "C_PMIC_AC1",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "C_PMIC_SYS1",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_18",
+        "ftype": "simple_capacitor",
+        "name": "C_PMIC_SYS1",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "C_PMIC_SYS2",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_19",
+        "ftype": "simple_capacitor",
+        "name": "C_PMIC_SYS2",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "C_PMIC_LDO1",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_20",
+        "ftype": "simple_capacitor",
+        "name": "C_PMIC_LDO1",
+        "manufacturer_part_number": "CL05A225MQ5NSNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C12530"
+          ]
+        },
+        "capacitance": 2.2e-06,
+        "display_capacitance": "2.2uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05A225MQ5NSNC",
+      "orderLCSC": "C12530"
+    },
+    {
+      "ref": "C_PMIC_LDOIN",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_21",
+        "ftype": "simple_capacitor",
+        "name": "C_PMIC_LDOIN",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "U_LS",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_22",
+        "ftype": "simple_chip",
+        "name": "U_LS",
+        "manufacturer_part_number": "TPS22918DBVR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C131941"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TPS22918DBVR",
+      "orderLCSC": "C131941"
+    },
+    {
+      "ref": "C_PMIC_AC2",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_23",
+        "ftype": "simple_capacitor",
+        "name": "C_PMIC_AC2",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "C_LS_IN",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_24",
+        "ftype": "simple_capacitor",
+        "name": "C_LS_IN",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "C_LS_CT",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_25",
+        "ftype": "simple_capacitor",
+        "name": "C_LS_CT",
+        "manufacturer_part_number": "0402B102K500NT",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1523"
+          ]
+        },
+        "capacitance": 1e-09,
+        "display_capacitance": "1nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402B102K500NT",
+      "orderLCSC": "C1523"
+    },
+    {
+      "ref": "R_GLOBAL_EN",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_26",
+        "ftype": "simple_resistor",
+        "name": "R_GLOBAL_EN",
+        "manufacturer_part_number": "0402WGF1003TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25741"
+          ]
+        },
+        "resistance": 100000,
+        "display_resistance": "100k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF1003TCE",
+      "orderLCSC": "C25741"
+    },
+    {
+      "ref": "C_PMIC_LS1",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_27",
+        "ftype": "simple_capacitor",
+        "name": "C_PMIC_LS1",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "C_PMIC_LS2",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_28",
+        "ftype": "simple_capacitor",
+        "name": "C_PMIC_LS2",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "C_PMIC_BYP",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_29",
+        "ftype": "simple_capacitor",
+        "name": "C_PMIC_BYP",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "C_PMIC_INT",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_30",
+        "ftype": "simple_capacitor",
+        "name": "C_PMIC_INT",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_PMIC_LDO2",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_31",
+        "ftype": "simple_capacitor",
+        "name": "C_PMIC_LDO2",
+        "manufacturer_part_number": "CL05A225MQ5NSNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C12530"
+          ]
+        },
+        "capacitance": 2.2e-06,
+        "display_capacitance": "2.2uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05A225MQ5NSNC",
+      "orderLCSC": "C12530"
+    },
+    {
+      "ref": "U_RUNPG",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_32",
+        "ftype": "simple_chip",
+        "name": "U_RUNPG",
+        "manufacturer_part_number": "SN74LVC1G07DBVR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C7829"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "SN74LVC1G07DBVR",
+      "orderLCSC": "C7829"
+    },
+    {
+      "ref": "C_RUNPG",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_33",
+        "ftype": "simple_capacitor",
+        "name": "C_RUNPG",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "U_CM4_3V3",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_34",
+        "ftype": "simple_chip",
+        "name": "U_CM4_3V3",
+        "manufacturer_part_number": "TLV62569DBVR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C141836"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TLV62569DBVR",
+      "orderLCSC": "C141836"
+    },
+    {
+      "ref": "L_CM4_3V3",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_35",
+        "name": "L_CM4_3V3",
+        "ftype": "simple_inductor",
+        "inductance": "2.2uH",
+        "display_inductance": "2.2\u00b5H",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C86092"
+          ]
+        },
+        "manufacturer_part_number": "LQM2HPN2R2MG0L",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "LQM2HPN2R2MG0L",
+      "orderLCSC": "C86092"
+    },
+    {
+      "ref": "C_CM4_3V3_OUT",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_36",
+        "ftype": "simple_capacitor",
+        "name": "C_CM4_3V3_OUT",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "C_CM4_3V3_IN",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_37",
+        "ftype": "simple_capacitor",
+        "name": "C_CM4_3V3_IN",
+        "manufacturer_part_number": "CL05A475MP5NRNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C23733"
+          ]
+        },
+        "capacitance": 4.7e-06,
+        "display_capacitance": "4.7uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05A475MP5NRNC",
+      "orderLCSC": "C23733"
+    },
+    {
+      "ref": "R_CM4_3V3_FB1",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_38",
+        "ftype": "simple_resistor",
+        "name": "R_CM4_3V3_FB1",
+        "manufacturer_part_number": "PTFR0402B16K2N9",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C2693061"
+          ]
+        },
+        "resistance": 16200,
+        "display_resistance": "16.2k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "PTFR0402B16K2N9",
+      "orderLCSC": "C2693061"
+    },
+    {
+      "ref": "R_CM4_3V3_FB2",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_39",
+        "ftype": "simple_resistor",
+        "name": "R_CM4_3V3_FB2",
+        "manufacturer_part_number": "ARG02BTC3601",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C5137158"
+          ]
+        },
+        "resistance": 3600,
+        "display_resistance": "3.6k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "ARG02BTC3601",
+      "orderLCSC": "C5137158"
+    },
+    {
+      "ref": "U_CM4_1V8",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_40",
+        "ftype": "simple_chip",
+        "name": "U_CM4_1V8",
+        "manufacturer_part_number": "TLV62569DBVR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C141836"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TLV62569DBVR",
+      "orderLCSC": "C141836"
+    },
+    {
+      "ref": "L_CM4_1V8",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_41",
+        "name": "L_CM4_1V8",
+        "ftype": "simple_inductor",
+        "inductance": "2.2uH",
+        "display_inductance": "2.2\u00b5H",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C86092"
+          ]
+        },
+        "manufacturer_part_number": "LQM2HPN2R2MG0L",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "LQM2HPN2R2MG0L",
+      "orderLCSC": "C86092"
+    },
+    {
+      "ref": "R_CM4_EN1V8",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_42",
+        "ftype": "simple_resistor",
+        "name": "R_CM4_EN1V8",
+        "manufacturer_part_number": "0402WGF1003TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25741"
+          ]
+        },
+        "resistance": 100000,
+        "display_resistance": "100k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF1003TCE",
+      "orderLCSC": "C25741"
+    },
+    {
+      "ref": "C_CM4_EN1V8",
+      "fitted": false,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_43",
+        "ftype": "simple_chip",
+        "name": "C_CM4_EN1V8",
+        "manufacturer_part_number": "DNP",
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": null,
+      "orderLCSC": null
+    },
+    {
+      "ref": "C_CM4_1V8_IN",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_44",
+        "ftype": "simple_capacitor",
+        "name": "C_CM4_1V8_IN",
+        "manufacturer_part_number": "CL05A475MP5NRNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C23733"
+          ]
+        },
+        "capacitance": 4.7e-06,
+        "display_capacitance": "4.7uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05A475MP5NRNC",
+      "orderLCSC": "C23733"
+    },
+    {
+      "ref": "C_CM4_1V8_OUT",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_45",
+        "ftype": "simple_capacitor",
+        "name": "C_CM4_1V8_OUT",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "R_CM4_1V8_FB1",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_46",
+        "ftype": "simple_resistor",
+        "name": "R_CM4_1V8_FB1",
+        "manufacturer_part_number": "RT0402BRB072KL",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C852373"
+          ]
+        },
+        "resistance": 2000,
+        "display_resistance": "2k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RT0402BRB072KL",
+      "orderLCSC": "C852373"
+    },
+    {
+      "ref": "R_CM4_1V8_FB2",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_47",
+        "ftype": "simple_resistor",
+        "name": "R_CM4_1V8_FB2",
+        "manufacturer_part_number": "RT0402BRB071KL",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C852354"
+          ]
+        },
+        "resistance": 1000,
+        "display_resistance": "1k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RT0402BRB071KL",
+      "orderLCSC": "C852354"
+    },
+    {
+      "ref": "R_PU_RUN_PG",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_48",
+        "ftype": "simple_resistor",
+        "name": "R_PU_RUN_PG",
+        "manufacturer_part_number": "0402WGF1002TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25744"
+          ]
+        },
+        "resistance": 10000,
+        "display_resistance": "10k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF1002TCE",
+      "orderLCSC": "C25744"
+    },
+    {
+      "ref": "R_PU_NMI",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_49",
+        "ftype": "simple_resistor",
+        "name": "R_PU_NMI",
+        "manufacturer_part_number": "0402WGF1002TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25744"
+          ]
+        },
+        "resistance": 10000,
+        "display_resistance": "10k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF1002TCE",
+      "orderLCSC": "C25744"
+    },
+    {
+      "ref": "R_PU_ID_SD",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_50",
+        "ftype": "simple_resistor",
+        "name": "R_PU_ID_SD",
+        "manufacturer_part_number": "0402WGF4701TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25900"
+          ]
+        },
+        "resistance": 4700,
+        "display_resistance": "4.7k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF4701TCE",
+      "orderLCSC": "C25900"
+    },
+    {
+      "ref": "R_PU_ID_SC",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_51",
+        "ftype": "simple_resistor",
+        "name": "R_PU_ID_SC",
+        "manufacturer_part_number": "0402WGF4701TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25900"
+          ]
+        },
+        "resistance": 4700,
+        "display_resistance": "4.7k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF4701TCE",
+      "orderLCSC": "C25900"
+    },
+    {
+      "ref": "R_PU_WAKE",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_52",
+        "ftype": "simple_resistor",
+        "name": "R_PU_WAKE",
+        "manufacturer_part_number": "0402WGF1003TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25741"
+          ]
+        },
+        "resistance": 100000,
+        "display_resistance": "100k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF1003TCE",
+      "orderLCSC": "C25741"
+    },
+    {
+      "ref": "R_PU_GPIO2",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_53",
+        "ftype": "simple_resistor",
+        "name": "R_PU_GPIO2",
+        "manufacturer_part_number": "0402WGF1801TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25871"
+          ]
+        },
+        "resistance": 1800,
+        "display_resistance": "1.8k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF1801TCE",
+      "orderLCSC": "C25871"
+    },
+    {
+      "ref": "R_PU_GPIO3",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_54",
+        "ftype": "simple_resistor",
+        "name": "R_PU_GPIO3",
+        "manufacturer_part_number": "0402WGF1801TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25871"
+          ]
+        },
+        "resistance": 1800,
+        "display_resistance": "1.8k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF1801TCE",
+      "orderLCSC": "C25871"
+    },
+    {
+      "ref": "R_PU_SDA0",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_55",
+        "ftype": "simple_resistor",
+        "name": "R_PU_SDA0",
+        "manufacturer_part_number": "0402WGF1801TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25871"
+          ]
+        },
+        "resistance": 1800,
+        "display_resistance": "1.8k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF1801TCE",
+      "orderLCSC": "C25871"
+    },
+    {
+      "ref": "R_PU_SCL0",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_56",
+        "ftype": "simple_resistor",
+        "name": "R_PU_SCL0",
+        "manufacturer_part_number": "0402WGF1801TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25871"
+          ]
+        },
+        "resistance": 1800,
+        "display_resistance": "1.8k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF1801TCE",
+      "orderLCSC": "C25871"
+    },
+    {
+      "ref": "C_SRAM_CORE",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_57",
+        "ftype": "simple_capacitor",
+        "name": "C_SRAM_CORE",
+        "manufacturer_part_number": "CL05A105KA5NQNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C52923"
+          ]
+        },
+        "capacitance": 1e-06,
+        "display_capacitance": "1uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05A105KA5NQNC",
+      "orderLCSC": "C52923"
+    },
+    {
+      "ref": "C_CAP_RTC",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_58",
+        "ftype": "simple_capacitor",
+        "name": "C_CAP_RTC",
+        "manufacturer_part_number": "CL05A105KA5NQNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C52923"
+          ]
+        },
+        "capacitance": 1e-06,
+        "display_capacitance": "1uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05A105KA5NQNC",
+      "orderLCSC": "C52923"
+    },
+    {
+      "ref": "C_VBB_MPU",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_59",
+        "ftype": "simple_capacitor",
+        "name": "C_VBB_MPU",
+        "manufacturer_part_number": "CL05A105KA5NQNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C52923"
+          ]
+        },
+        "capacitance": 1e-06,
+        "display_capacitance": "1uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05A105KA5NQNC",
+      "orderLCSC": "C52923"
+    },
+    {
+      "ref": "C_SRAM_MPU",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_60",
+        "ftype": "simple_capacitor",
+        "name": "C_SRAM_MPU",
+        "manufacturer_part_number": "CL05A105KA5NQNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C52923"
+          ]
+        },
+        "capacitance": 1e-06,
+        "display_capacitance": "1uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05A105KA5NQNC",
+      "orderLCSC": "C52923"
+    },
+    {
+      "ref": "R_ZQ",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_61",
+        "ftype": "simple_resistor",
+        "name": "R_ZQ",
+        "manufacturer_part_number": "RC0201FR-07240RL",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C155745"
+          ]
+        },
+        "resistance": 240,
+        "display_resistance": "240\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-07240RL",
+      "orderLCSC": "C155745"
+    },
+    {
+      "ref": "R_VTP",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_62",
+        "ftype": "simple_resistor",
+        "name": "R_VTP",
+        "manufacturer_part_number": "0402WGF499JTCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25120"
+          ]
+        },
+        "resistance": 49.9,
+        "display_resistance": "49.9\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF499JTCE",
+      "orderLCSC": "C25120"
+    },
+    {
+      "ref": "C_VDDS_RTC",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_63",
+        "ftype": "simple_capacitor",
+        "name": "C_VDDS_RTC",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_VREF_CPU",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_64",
+        "ftype": "simple_capacitor",
+        "name": "C_VREF_CPU",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_VREF_DQ",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_65",
+        "ftype": "simple_capacitor",
+        "name": "C_VREF_DQ",
+        "manufacturer_part_number": "TMK063ABJ104KP-F",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C386070"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TMK063ABJ104KP-F",
+      "orderLCSC": "C386070"
+    },
+    {
+      "ref": "C_VREF_CA",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_66",
+        "ftype": "simple_capacitor",
+        "name": "C_VREF_CA",
+        "manufacturer_part_number": "TMK063ABJ104KP-F",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C386070"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TMK063ABJ104KP-F",
+      "orderLCSC": "C386070"
+    },
+    {
+      "ref": "C_N15",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_67",
+        "ftype": "simple_capacitor",
+        "name": "C_N15",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_P7",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_68",
+        "ftype": "simple_capacitor",
+        "name": "C_P7",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_P10",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_69",
+        "ftype": "simple_capacitor",
+        "name": "C_P10",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_P11",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_70",
+        "ftype": "simple_capacitor",
+        "name": "C_P11",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_L14",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_71",
+        "ftype": "simple_capacitor",
+        "name": "C_L14",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_F7",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_72",
+        "ftype": "simple_capacitor",
+        "name": "C_F7",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_F9",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_73",
+        "ftype": "simple_capacitor",
+        "name": "C_F9",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_F11",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_74",
+        "ftype": "simple_capacitor",
+        "name": "C_F11",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_F12",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_75",
+        "ftype": "simple_capacitor",
+        "name": "C_F12",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_N6",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_76",
+        "ftype": "simple_capacitor",
+        "name": "C_N6",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_N8",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_77",
+        "ftype": "simple_capacitor",
+        "name": "C_N8",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_N9",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_78",
+        "ftype": "simple_capacitor",
+        "name": "C_N9",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_N12",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_79",
+        "ftype": "simple_capacitor",
+        "name": "C_N12",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_G6",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_80",
+        "ftype": "simple_capacitor",
+        "name": "C_G6",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_K6",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_81",
+        "ftype": "simple_capacitor",
+        "name": "C_K6",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_H13",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_82",
+        "ftype": "simple_capacitor",
+        "name": "C_H13",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_K13",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_83",
+        "ftype": "simple_capacitor",
+        "name": "C_K13",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_G7",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_84",
+        "ftype": "simple_capacitor",
+        "name": "C_G7",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_L7",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_85",
+        "ftype": "simple_capacitor",
+        "name": "C_L7",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_G10",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_86",
+        "ftype": "simple_capacitor",
+        "name": "C_G10",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_J12",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_87",
+        "ftype": "simple_capacitor",
+        "name": "C_J12",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_B9",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_88",
+        "ftype": "simple_capacitor",
+        "name": "C_B9",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_R10",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_89",
+        "ftype": "simple_capacitor",
+        "name": "C_R10",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_R11",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_90",
+        "ftype": "simple_capacitor",
+        "name": "C_R11",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_H15",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_91",
+        "ftype": "simple_capacitor",
+        "name": "C_H15",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_N16",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_92",
+        "ftype": "simple_capacitor",
+        "name": "C_N16",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_HS_RAM_K8",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_93",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_RAM_K8",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_HS_RAM_H2",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_94",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_RAM_H2",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_HS_RAM_R1",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_95",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_RAM_R1",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_HS_RAM_R9",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_96",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_RAM_R9",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_HS_RAM_G7",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_97",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_RAM_G7",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_HS_RAM_N1",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_98",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_RAM_N1",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_HS_RAM_D2",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_99",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_RAM_D2",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_HS_RAM_N9",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_100",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_RAM_N9",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_HS_RAM_D9",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_101",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_RAM_D9",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_HS_RAM_A8",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_102",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_RAM_A8",
+        "manufacturer_part_number": "TMK063ABJ104KP-F",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C386070"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TMK063ABJ104KP-F",
+      "orderLCSC": "C386070"
+    },
+    {
+      "ref": "C_HS_RAM_F1",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_103",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_RAM_F1",
+        "manufacturer_part_number": "TMK063ABJ104KP-F",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C386070"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TMK063ABJ104KP-F",
+      "orderLCSC": "C386070"
+    },
+    {
+      "ref": "C_HS_RAM_H9",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_104",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_RAM_H9",
+        "manufacturer_part_number": "TMK063ABJ104KP-F",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C386070"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TMK063ABJ104KP-F",
+      "orderLCSC": "C386070"
+    },
+    {
+      "ref": "C_HS_CPU_U1",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_105",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_CPU_U1",
+        "manufacturer_part_number": "TMK063ABJ104KP-F",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C386070"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TMK063ABJ104KP-F",
+      "orderLCSC": "C386070"
+    },
+    {
+      "ref": "C_HS_CPU_U2",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_106",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_CPU_U2",
+        "manufacturer_part_number": "TMK063ABJ104KP-F",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C386070"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TMK063ABJ104KP-F",
+      "orderLCSC": "C386070"
+    },
+    {
+      "ref": "C_HS_CPU_U3",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_107",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_CPU_U3",
+        "manufacturer_part_number": "TMK063ABJ104KP-F",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C386070"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TMK063ABJ104KP-F",
+      "orderLCSC": "C386070"
+    },
+    {
+      "ref": "C_HS_CPU_X4",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_108",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_CPU_X4",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_BULK_DDR_CPU1",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_109",
+        "ftype": "simple_capacitor",
+        "name": "C_BULK_DDR_CPU1",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "C_BULK_DDR_CPU2",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_110",
+        "ftype": "simple_capacitor",
+        "name": "C_BULK_DDR_CPU2",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "C_BULK_DDR_RAM1",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_111",
+        "ftype": "simple_capacitor",
+        "name": "C_BULK_DDR_RAM1",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "C_BULK_DDR_RAM2",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_112",
+        "ftype": "simple_capacitor",
+        "name": "C_BULK_DDR_RAM2",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "C_BULK_CORE1",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_113",
+        "ftype": "simple_capacitor",
+        "name": "C_BULK_CORE1",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "C_BULK_CORE2",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_114",
+        "ftype": "simple_capacitor",
+        "name": "C_BULK_CORE2",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "C_BULK_MPU",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_115",
+        "ftype": "simple_capacitor",
+        "name": "C_BULK_MPU",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "C_BULK_3V3",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_116",
+        "ftype": "simple_capacitor",
+        "name": "C_BULK_3V3",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "C_BULK_1V8",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_117",
+        "ftype": "simple_capacitor",
+        "name": "C_BULK_1V8",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "R_VREF_TOP",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_118",
+        "ftype": "simple_resistor",
+        "name": "R_VREF_TOP",
+        "manufacturer_part_number": "0402WGF1001TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C11702"
+          ]
+        },
+        "resistance": 1000,
+        "display_resistance": "1k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF1001TCE",
+      "orderLCSC": "C11702"
+    },
+    {
+      "ref": "R_VREF_BOT",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_119",
+        "ftype": "simple_resistor",
+        "name": "R_VREF_BOT",
+        "manufacturer_part_number": "0402WGF1001TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C11702"
+          ]
+        },
+        "resistance": 1000,
+        "display_resistance": "1k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF1001TCE",
+      "orderLCSC": "C11702"
+    },
+    {
+      "ref": "C_VREF_DIV",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_120",
+        "ftype": "simple_capacitor",
+        "name": "C_VREF_DIV",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_HS_CPU_U4",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_121",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_CPU_U4",
+        "manufacturer_part_number": "TMK063ABJ104KP-F",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C386070"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TMK063ABJ104KP-F",
+      "orderLCSC": "C386070"
+    },
+    {
+      "ref": "C_HS_CPU_U5",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_122",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_CPU_U5",
+        "manufacturer_part_number": "TMK063ABJ104KP-F",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C386070"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TMK063ABJ104KP-F",
+      "orderLCSC": "C386070"
+    },
+    {
+      "ref": "C_HS_CPU_U6",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_123",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_CPU_U6",
+        "manufacturer_part_number": "TMK063ABJ104KP-F",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C386070"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TMK063ABJ104KP-F",
+      "orderLCSC": "C386070"
+    },
+    {
+      "ref": "C_HS_CPU_U7",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_124",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_CPU_U7",
+        "manufacturer_part_number": "TMK063ABJ104KP-F",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C386070"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TMK063ABJ104KP-F",
+      "orderLCSC": "C386070"
+    },
+    {
+      "ref": "C_HS_CPU_U8",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_125",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_CPU_U8",
+        "manufacturer_part_number": "TMK063ABJ104KP-F",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C386070"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TMK063ABJ104KP-F",
+      "orderLCSC": "C386070"
+    },
+    {
+      "ref": "C_HS_CPU_T10",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_126",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_CPU_T10",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_HS_CPU_T11",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_127",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_CPU_T11",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_HS_CPU_T12",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_128",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_CPU_T12",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_HS_CPU_T13",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_129",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_CPU_T13",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_HS_CPU_T14",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_130",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_CPU_T14",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_HS_CPU_T15",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_131",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_CPU_T15",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_HS_CPU_T16",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_132",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_CPU_T16",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_HS_CPU_T17",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_133",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_CPU_T17",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_HS_CPU_T18",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_134",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_CPU_T18",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_HS_CPU_T19",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_135",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_CPU_T19",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_HS_CPU_T20",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_136",
+        "ftype": "simple_capacitor",
+        "name": "C_HS_CPU_T20",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_BULK_1V8_2",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_137",
+        "ftype": "simple_capacitor",
+        "name": "C_BULK_1V8_2",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "C_X_MPU_1",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_138",
+        "ftype": "simple_capacitor",
+        "name": "C_X_MPU_1",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_X_MPU_2",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_139",
+        "ftype": "simple_capacitor",
+        "name": "C_X_MPU_2",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_X_1V8_1",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_140",
+        "ftype": "simple_capacitor",
+        "name": "C_X_1V8_1",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_X_1V8_2",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_141",
+        "ftype": "simple_capacitor",
+        "name": "C_X_1V8_2",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_X_1V8_3",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_142",
+        "ftype": "simple_capacitor",
+        "name": "C_X_1V8_3",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_X_3V3_1",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_143",
+        "ftype": "simple_capacitor",
+        "name": "C_X_3V3_1",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_X_3V3_2",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_144",
+        "ftype": "simple_capacitor",
+        "name": "C_X_3V3_2",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_X_3V3_3",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_145",
+        "ftype": "simple_capacitor",
+        "name": "C_X_3V3_3",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_RETURN_DDR_1",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_146",
+        "ftype": "simple_capacitor",
+        "name": "C_RETURN_DDR_1",
+        "manufacturer_part_number": "TMK063ABJ104KP-F",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C386070"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TMK063ABJ104KP-F",
+      "orderLCSC": "C386070"
+    },
+    {
+      "ref": "C_RETURN_DDR_2",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_147",
+        "ftype": "simple_capacitor",
+        "name": "C_RETURN_DDR_2",
+        "manufacturer_part_number": "TMK063ABJ104KP-F",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C386070"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TMK063ABJ104KP-F",
+      "orderLCSC": "C386070"
+    },
+    {
+      "ref": "C_RETURN_DDR_3",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_148",
+        "ftype": "simple_capacitor",
+        "name": "C_RETURN_DDR_3",
+        "manufacturer_part_number": "TMK063ABJ104KP-F",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C386070"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TMK063ABJ104KP-F",
+      "orderLCSC": "C386070"
+    },
+    {
+      "ref": "R_SYSBOOT0",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_149",
+        "ftype": "simple_resistor",
+        "name": "R_SYSBOOT0",
+        "manufacturer_part_number": "RC0201FR-071K8L",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C295785"
+          ]
+        },
+        "resistance": 1800,
+        "display_resistance": "1.8k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-071K8L",
+      "orderLCSC": "C295785"
+    },
+    {
+      "ref": "R_SYSBOOT1",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_150",
+        "ftype": "simple_resistor",
+        "name": "R_SYSBOOT1",
+        "manufacturer_part_number": "RC0201FR-071K8L",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C295785"
+          ]
+        },
+        "resistance": 1800,
+        "display_resistance": "1.8k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-071K8L",
+      "orderLCSC": "C295785"
+    },
+    {
+      "ref": "R_SYSBOOT2",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_151",
+        "ftype": "simple_resistor",
+        "name": "R_SYSBOOT2",
+        "manufacturer_part_number": "RC0201FR-071K8L",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C295785"
+          ]
+        },
+        "resistance": 1800,
+        "display_resistance": "1.8k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-071K8L",
+      "orderLCSC": "C295785"
+    },
+    {
+      "ref": "R_SYSBOOT3",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_152",
+        "ftype": "simple_resistor",
+        "name": "R_SYSBOOT3",
+        "manufacturer_part_number": "RC0201FR-071K8L",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C295785"
+          ]
+        },
+        "resistance": 1800,
+        "display_resistance": "1.8k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-071K8L",
+      "orderLCSC": "C295785"
+    },
+    {
+      "ref": "R_SYSBOOT4",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_153",
+        "ftype": "simple_resistor",
+        "name": "R_SYSBOOT4",
+        "manufacturer_part_number": "RC0201FR-071K8L",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C295785"
+          ]
+        },
+        "resistance": 1800,
+        "display_resistance": "1.8k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-071K8L",
+      "orderLCSC": "C295785"
+    },
+    {
+      "ref": "R_SYSBOOT5",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_154",
+        "ftype": "simple_resistor",
+        "name": "R_SYSBOOT5",
+        "manufacturer_part_number": "RC0201FR-071K8L",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C295785"
+          ]
+        },
+        "resistance": 1800,
+        "display_resistance": "1.8k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-071K8L",
+      "orderLCSC": "C295785"
+    },
+    {
+      "ref": "R_SYSBOOT6",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_155",
+        "ftype": "simple_resistor",
+        "name": "R_SYSBOOT6",
+        "manufacturer_part_number": "RC0201FR-071K8L",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C295785"
+          ]
+        },
+        "resistance": 1800,
+        "display_resistance": "1.8k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-071K8L",
+      "orderLCSC": "C295785"
+    },
+    {
+      "ref": "R_SYSBOOT7",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_156",
+        "ftype": "simple_resistor",
+        "name": "R_SYSBOOT7",
+        "manufacturer_part_number": "RC0201FR-071K8L",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C295785"
+          ]
+        },
+        "resistance": 1800,
+        "display_resistance": "1.8k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-071K8L",
+      "orderLCSC": "C295785"
+    },
+    {
+      "ref": "R_SYSBOOT8",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_157",
+        "ftype": "simple_resistor",
+        "name": "R_SYSBOOT8",
+        "manufacturer_part_number": "RC0201FR-071K8L",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C295785"
+          ]
+        },
+        "resistance": 1800,
+        "display_resistance": "1.8k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-071K8L",
+      "orderLCSC": "C295785"
+    },
+    {
+      "ref": "R_SYSBOOT9",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_158",
+        "ftype": "simple_resistor",
+        "name": "R_SYSBOOT9",
+        "manufacturer_part_number": "RC0201FR-071K8L",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C295785"
+          ]
+        },
+        "resistance": 1800,
+        "display_resistance": "1.8k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-071K8L",
+      "orderLCSC": "C295785"
+    },
+    {
+      "ref": "R_SYSBOOT10",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_159",
+        "ftype": "simple_resistor",
+        "name": "R_SYSBOOT10",
+        "manufacturer_part_number": "RC0201FR-071K8L",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C295785"
+          ]
+        },
+        "resistance": 1800,
+        "display_resistance": "1.8k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-071K8L",
+      "orderLCSC": "C295785"
+    },
+    {
+      "ref": "R_SYSBOOT11",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_160",
+        "ftype": "simple_resistor",
+        "name": "R_SYSBOOT11",
+        "manufacturer_part_number": "RC0201FR-071K8L",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C295785"
+          ]
+        },
+        "resistance": 1800,
+        "display_resistance": "1.8k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-071K8L",
+      "orderLCSC": "C295785"
+    },
+    {
+      "ref": "R_SYSBOOT12",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_161",
+        "ftype": "simple_resistor",
+        "name": "R_SYSBOOT12",
+        "manufacturer_part_number": "RC0201FR-071K8L",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C295785"
+          ]
+        },
+        "resistance": 1800,
+        "display_resistance": "1.8k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-071K8L",
+      "orderLCSC": "C295785"
+    },
+    {
+      "ref": "R_SYSBOOT13",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_162",
+        "ftype": "simple_resistor",
+        "name": "R_SYSBOOT13",
+        "manufacturer_part_number": "RC0201FR-071K8L",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C295785"
+          ]
+        },
+        "resistance": 1800,
+        "display_resistance": "1.8k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-071K8L",
+      "orderLCSC": "C295785"
+    },
+    {
+      "ref": "R_SYSBOOT14",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_163",
+        "ftype": "simple_resistor",
+        "name": "R_SYSBOOT14",
+        "manufacturer_part_number": "RC0201FR-071K8L",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C295785"
+          ]
+        },
+        "resistance": 1800,
+        "display_resistance": "1.8k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-071K8L",
+      "orderLCSC": "C295785"
+    },
+    {
+      "ref": "R_SYSBOOT15",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_164",
+        "ftype": "simple_resistor",
+        "name": "R_SYSBOOT15",
+        "manufacturer_part_number": "RC0201FR-071K8L",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C295785"
+          ]
+        },
+        "resistance": 1800,
+        "display_resistance": "1.8k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-071K8L",
+      "orderLCSC": "C295785"
+    },
+    {
+      "ref": "C_CARRIER_HOLD",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_165",
+        "ftype": "simple_chip",
+        "name": "C_CARRIER_HOLD",
+        "manufacturer_part_number": "CL21A226MAQNNNE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C45783"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL21A226MAQNNNE",
+      "orderLCSC": "C45783"
+    },
+    {
+      "ref": "Q_CARRIER_DISCHARGE",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_166",
+        "ftype": "simple_chip",
+        "name": "Q_CARRIER_DISCHARGE",
+        "manufacturer_part_number": "DMN2053UW-7",
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "DMN2053UW-7",
+      "orderLCSC": "C2960346"
+    },
+    {
+      "ref": "R_PU_SD_PWR_ON",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_167",
+        "ftype": "simple_resistor",
+        "name": "R_PU_SD_PWR_ON",
+        "manufacturer_part_number": "0402WGF1801TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25871"
+          ]
+        },
+        "resistance": 1800,
+        "display_resistance": "1.8k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF1801TCE",
+      "orderLCSC": "C25871"
+    },
+    {
+      "ref": "U_EXTRST",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_168",
+        "ftype": "simple_chip",
+        "name": "U_EXTRST",
+        "manufacturer_part_number": "TPS3808G01DBVR",
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TPS3808G01DBVR",
+      "orderLCSC": "C19653"
+    },
+    {
+      "ref": "C_EXTRST_CT",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_169",
+        "ftype": "simple_capacitor",
+        "name": "C_EXTRST_CT",
+        "manufacturer_part_number": "CL05A105KA5NQNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C52923"
+          ]
+        },
+        "capacitance": 1e-06,
+        "display_capacitance": "1uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05A105KA5NQNC",
+      "orderLCSC": "C52923"
+    },
+    {
+      "ref": "C_EXTRST",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_170",
+        "ftype": "simple_capacitor",
+        "name": "C_EXTRST",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "R_EXTRST_OUT",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_171",
+        "ftype": "simple_resistor",
+        "name": "R_EXTRST_OUT",
+        "manufacturer_part_number": "0402WGF1002TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25744"
+          ]
+        },
+        "resistance": 10000,
+        "display_resistance": "10k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF1002TCE",
+      "orderLCSC": "C25744"
+    },
+    {
+      "ref": "TP_WARM_RESET",
+      "fitted": false,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_172",
+        "ftype": "simple_chip",
+        "name": "TP_WARM_RESET",
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": null,
+      "orderLCSC": null
+    },
+    {
+      "ref": "U_CARRIER_LEVEL",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_173",
+        "ftype": "simple_chip",
+        "name": "U_CARRIER_LEVEL",
+        "manufacturer_part_number": "TXU0104PWR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C2938871"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TXU0104PWR",
+      "orderLCSC": "C2938871"
+    },
+    {
+      "ref": "U_CARRIER_I2C",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_174",
+        "ftype": "simple_chip",
+        "name": "U_CARRIER_I2C",
+        "manufacturer_part_number": "TCA9517DR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C182421"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TCA9517DR",
+      "orderLCSC": "C182421"
+    },
+    {
+      "ref": "C_TX_A",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_175",
+        "ftype": "simple_capacitor",
+        "name": "C_TX_A",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_TX_B",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_176",
+        "ftype": "simple_capacitor",
+        "name": "C_TX_B",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_I2C_A",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_177",
+        "ftype": "simple_capacitor",
+        "name": "C_I2C_A",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_I2C_B",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_178",
+        "ftype": "simple_capacitor",
+        "name": "C_I2C_B",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "R_SDA0_OUT",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_179",
+        "ftype": "simple_resistor",
+        "name": "R_SDA0_OUT",
+        "manufacturer_part_number": "0402WGF1801TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25871"
+          ]
+        },
+        "resistance": 1800,
+        "display_resistance": "1.8k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF1801TCE",
+      "orderLCSC": "C25871"
+    },
+    {
+      "ref": "R_SCL0_OUT",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_180",
+        "ftype": "simple_resistor",
+        "name": "R_SCL0_OUT",
+        "manufacturer_part_number": "0402WGF1801TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25871"
+          ]
+        },
+        "resistance": 1800,
+        "display_resistance": "1.8k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF1801TCE",
+      "orderLCSC": "C25871"
+    },
+    {
+      "ref": "R_SD_PWR_OUT",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_181",
+        "ftype": "simple_resistor",
+        "name": "R_SD_PWR_OUT",
+        "manufacturer_part_number": "0402WGF1002TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25744"
+          ]
+        },
+        "resistance": 10000,
+        "display_resistance": "10k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF1002TCE",
+      "orderLCSC": "C25744"
+    },
+    {
+      "ref": "TP_RAW_PI_NLED_ACTIVITY",
+      "fitted": false,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_182",
+        "ftype": "simple_chip",
+        "name": "TP_RAW_PI_NLED_ACTIVITY",
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": null,
+      "orderLCSC": null
+    },
+    {
+      "ref": "TP_RAW_PI_LED_NPWR",
+      "fitted": false,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_183",
+        "ftype": "simple_chip",
+        "name": "TP_RAW_PI_LED_NPWR",
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": null,
+      "orderLCSC": null
+    },
+    {
+      "ref": "TP_RAW_CAMERA_GPIO",
+      "fitted": false,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_184",
+        "ftype": "simple_chip",
+        "name": "TP_RAW_CAMERA_GPIO",
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": null,
+      "orderLCSC": null
+    },
+    {
+      "ref": "TP_RAW_SD_PWR_ON",
+      "fitted": false,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_185",
+        "ftype": "simple_chip",
+        "name": "TP_RAW_SD_PWR_ON",
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": null,
+      "orderLCSC": null
+    },
+    {
+      "ref": "TP_RAW_SCL0",
+      "fitted": false,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_186",
+        "ftype": "simple_chip",
+        "name": "TP_RAW_SCL0",
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": null,
+      "orderLCSC": null
+    },
+    {
+      "ref": "TP_RAW_SDA0",
+      "fitted": false,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_187",
+        "ftype": "simple_chip",
+        "name": "TP_RAW_SDA0",
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": null,
+      "orderLCSC": null
+    },
+    {
+      "ref": "U_CM4_PG3",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_188",
+        "ftype": "simple_chip",
+        "name": "U_CM4_PG3",
+        "manufacturer_part_number": "TPS3808G33DBVR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C43698"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TPS3808G33DBVR",
+      "orderLCSC": "C43698"
+    },
+    {
+      "ref": "C_CM4_PG3",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_189",
+        "ftype": "simple_capacitor",
+        "name": "C_CM4_PG3",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "U_CM4_PG1",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_190",
+        "ftype": "simple_chip",
+        "name": "U_CM4_PG1",
+        "manufacturer_part_number": "TPS3808G18DBVR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C129330"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TPS3808G18DBVR",
+      "orderLCSC": "C129330"
+    },
+    {
+      "ref": "C_CM4_PG1",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_191",
+        "ftype": "simple_capacitor",
+        "name": "C_CM4_PG1",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "U_GPIO_1V8",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_192",
+        "ftype": "simple_chip",
+        "name": "U_GPIO_1V8",
+        "manufacturer_part_number": "TLV75518PDRVR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C2868686"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TLV75518PDRVR",
+      "orderLCSC": "C2868686"
+    },
+    {
+      "ref": "C_GPIO_LDO_IN",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_193",
+        "ftype": "simple_capacitor",
+        "name": "C_GPIO_LDO_IN",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "C_GPIO_LDO_OUT",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_194",
+        "ftype": "simple_capacitor",
+        "name": "C_GPIO_LDO_OUT",
+        "manufacturer_part_number": "CL05A475MP5NRNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C23733"
+          ]
+        },
+        "capacitance": 4.7e-06,
+        "display_capacitance": "4.7uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05A475MP5NRNC",
+      "orderLCSC": "C23733"
+    },
+    {
+      "ref": "R_GPIO_3V3",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_195",
+        "ftype": "simple_resistor",
+        "name": "R_GPIO_3V3",
+        "manufacturer_part_number": "PT0402-R-070RL",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C2129351"
+          ]
+        },
+        "resistance": 0,
+        "display_resistance": "0\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "PT0402-R-070RL",
+      "orderLCSC": "C2129351"
+    },
+    {
+      "ref": "R_GPIO_1V8",
+      "fitted": false,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_196",
+        "ftype": "simple_chip",
+        "name": "R_GPIO_1V8",
+        "manufacturer_part_number": "DNP",
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": null,
+      "orderLCSC": null
+    },
+    {
+      "ref": "C_BANK2_BULK",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_197",
+        "ftype": "simple_capacitor",
+        "name": "C_BANK2_BULK",
+        "manufacturer_part_number": "CL10A106KP8NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C19702"
+          ]
+        },
+        "capacitance": 1e-05,
+        "display_capacitance": "10uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL10A106KP8NNNC",
+      "orderLCSC": "C19702"
+    },
+    {
+      "ref": "U_CPU_COLD",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_198",
+        "ftype": "simple_chip",
+        "name": "U_CPU_COLD",
+        "manufacturer_part_number": "SN74LVC1G07DBVR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C7829"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "SN74LVC1G07DBVR",
+      "orderLCSC": "C7829"
+    },
+    {
+      "ref": "C_CPU_COLD",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_199",
+        "ftype": "simple_capacitor",
+        "name": "C_CPU_COLD",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "R_CPU_PORZ",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_200",
+        "ftype": "simple_resistor",
+        "name": "R_CPU_PORZ",
+        "manufacturer_part_number": "0402WGF1002TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25744"
+          ]
+        },
+        "resistance": 10000,
+        "display_resistance": "10k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF1002TCE",
+      "orderLCSC": "C25744"
+    },
+    {
+      "ref": "U_CPU_WARM",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_201",
+        "ftype": "simple_chip",
+        "name": "U_CPU_WARM",
+        "manufacturer_part_number": "SN74LVC1G07DCKR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C7830"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "SN74LVC1G07DCKR",
+      "orderLCSC": "C7830"
+    },
+    {
+      "ref": "C_CPU_WARM",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_202",
+        "ftype": "simple_capacitor",
+        "name": "C_CPU_WARM",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "R_WARM_RAW",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_203",
+        "ftype": "simple_resistor",
+        "name": "R_WARM_RAW",
+        "manufacturer_part_number": "0402WGF1002TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25744"
+          ]
+        },
+        "resistance": 10000,
+        "display_resistance": "10k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF1002TCE",
+      "orderLCSC": "C25744"
+    },
+    {
+      "ref": "R_WARM_MR",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_204",
+        "ftype": "simple_resistor",
+        "name": "R_WARM_MR",
+        "manufacturer_part_number": "0402WGF1002TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25744"
+          ]
+        },
+        "resistance": 10000,
+        "display_resistance": "10k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF1002TCE",
+      "orderLCSC": "C25744"
+    },
+    {
+      "ref": "TP_CPU_PORZ",
+      "fitted": false,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_205",
+        "ftype": "simple_chip",
+        "name": "TP_CPU_PORZ",
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": null,
+      "orderLCSC": null
+    },
+    {
+      "ref": "TP_CARRIER_PORZ",
+      "fitted": false,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_206",
+        "ftype": "simple_chip",
+        "name": "TP_CARRIER_PORZ",
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": null,
+      "orderLCSC": null
+    },
+    {
+      "ref": "U_CARRIER_DISCHARGE",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_207",
+        "ftype": "simple_chip",
+        "name": "U_CARRIER_DISCHARGE",
+        "manufacturer_part_number": "SN74LVC1G04DCKR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C8207"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "SN74LVC1G04DCKR",
+      "orderLCSC": "C8207"
+    },
+    {
+      "ref": "C_CARRIER_DISCHARGE",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_208",
+        "ftype": "simple_capacitor",
+        "name": "C_CARRIER_DISCHARGE",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "R_CARRIER_DUMP",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_209",
+        "ftype": "simple_chip",
+        "name": "R_CARRIER_DUMP",
+        "manufacturer_part_number": "0805W8F100KT5E",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25271"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0805W8F100KT5E",
+      "orderLCSC": "C25271"
+    },
+    {
+      "ref": "R_DUMP_GATE",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_210",
+        "ftype": "simple_resistor",
+        "name": "R_DUMP_GATE",
+        "manufacturer_part_number": "0402WGF1003TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25741"
+          ]
+        },
+        "resistance": 100000,
+        "display_resistance": "100k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF1003TCE",
+      "orderLCSC": "C25741"
+    },
+    {
+      "ref": "U_HDMI",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_211",
+        "ftype": "simple_chip",
+        "name": "U_HDMI",
+        "manufacturer_part_number": "MS7210",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C2914249"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "MS7210",
+      "orderLCSC": "C2914249"
+    },
+    {
+      "ref": "U_HDMI_1V2",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_212",
+        "ftype": "simple_chip",
+        "name": "U_HDMI_1V2",
+        "manufacturer_part_number": "TLV75512PDBVR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C2877864"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TLV75512PDBVR",
+      "orderLCSC": "C2877864"
+    },
+    {
+      "ref": "C_HDMI_1V2_IN",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_213",
+        "ftype": "simple_capacitor",
+        "name": "C_HDMI_1V2_IN",
+        "manufacturer_part_number": "CL05A105KA5NQNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C52923"
+          ]
+        },
+        "capacitance": 1e-06,
+        "display_capacitance": "1uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05A105KA5NQNC",
+      "orderLCSC": "C52923"
+    },
+    {
+      "ref": "C_HDMI_1V2_OUT",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_214",
+        "ftype": "simple_capacitor",
+        "name": "C_HDMI_1V2_OUT",
+        "manufacturer_part_number": "CL05A225MQ5NSNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C12530"
+          ]
+        },
+        "capacitance": 2.2e-06,
+        "display_capacitance": "2.2uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05A225MQ5NSNC",
+      "orderLCSC": "C12530"
+    },
+    {
+      "ref": "C_HDMI_P1",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_215",
+        "ftype": "simple_capacitor",
+        "name": "C_HDMI_P1",
+        "manufacturer_part_number": "TMK063ABJ104KP-F",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C386070"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TMK063ABJ104KP-F",
+      "orderLCSC": "C386070"
+    },
+    {
+      "ref": "C_HDMI_P8",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_216",
+        "ftype": "simple_capacitor",
+        "name": "C_HDMI_P8",
+        "manufacturer_part_number": "TMK063ABJ104KP-F",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C386070"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TMK063ABJ104KP-F",
+      "orderLCSC": "C386070"
+    },
+    {
+      "ref": "C_HDMI_P13",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_217",
+        "ftype": "simple_capacitor",
+        "name": "C_HDMI_P13",
+        "manufacturer_part_number": "TMK063ABJ104KP-F",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C386070"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TMK063ABJ104KP-F",
+      "orderLCSC": "C386070"
+    },
+    {
+      "ref": "C_HDMI_P18",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_218",
+        "ftype": "simple_capacitor",
+        "name": "C_HDMI_P18",
+        "manufacturer_part_number": "TMK063ABJ104KP-F",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C386070"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TMK063ABJ104KP-F",
+      "orderLCSC": "C386070"
+    },
+    {
+      "ref": "C_HDMI_P19",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_219",
+        "ftype": "simple_capacitor",
+        "name": "C_HDMI_P19",
+        "manufacturer_part_number": "TMK063ABJ104KP-F",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C386070"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TMK063ABJ104KP-F",
+      "orderLCSC": "C386070"
+    },
+    {
+      "ref": "C_HDMI_P23",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_220",
+        "ftype": "simple_capacitor",
+        "name": "C_HDMI_P23",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_HDMI_P28",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_221",
+        "ftype": "simple_capacitor",
+        "name": "C_HDMI_P28",
+        "manufacturer_part_number": "CL05B104KO5NNNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1525"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05B104KO5NNNC",
+      "orderLCSC": "C1525"
+    },
+    {
+      "ref": "C_HDMI_P34",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_222",
+        "ftype": "simple_capacitor",
+        "name": "C_HDMI_P34",
+        "manufacturer_part_number": "TMK063ABJ104KP-F",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C386070"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TMK063ABJ104KP-F",
+      "orderLCSC": "C386070"
+    },
+    {
+      "ref": "C_HDMI_P35",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_223",
+        "ftype": "simple_capacitor",
+        "name": "C_HDMI_P35",
+        "manufacturer_part_number": "TMK063ABJ104KP-F",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C386070"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TMK063ABJ104KP-F",
+      "orderLCSC": "C386070"
+    },
+    {
+      "ref": "R_HDMI_REXT",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_224",
+        "ftype": "simple_resistor",
+        "name": "R_HDMI_REXT",
+        "manufacturer_part_number": "0402WGF5601TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25908"
+          ]
+        },
+        "resistance": 5600,
+        "display_resistance": "5.6k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF5601TCE",
+      "orderLCSC": "C25908"
+    },
+    {
+      "ref": "D_HDMI_SCL",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_225",
+        "ftype": "simple_chip",
+        "name": "D_HDMI_SCL",
+        "manufacturer_part_number": "PESD5V0S1UL,315",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C85402"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "PESD5V0S1UL,315",
+      "orderLCSC": "C85402"
+    },
+    {
+      "ref": "D_HDMI_SDA",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_226",
+        "ftype": "simple_chip",
+        "name": "D_HDMI_SDA",
+        "manufacturer_part_number": "PESD5V0S1UL,315",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C85402"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "PESD5V0S1UL,315",
+      "orderLCSC": "C85402"
+    },
+    {
+      "ref": "D_HDMI_HPD",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_227",
+        "ftype": "simple_chip",
+        "name": "D_HDMI_HPD",
+        "manufacturer_part_number": "PESD5V0S1UL,315",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C85402"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "PESD5V0S1UL,315",
+      "orderLCSC": "C85402"
+    },
+    {
+      "ref": "D_HDMI_CEC",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_228",
+        "ftype": "simple_chip",
+        "name": "D_HDMI_CEC",
+        "manufacturer_part_number": "PESD5V0S1UL,315",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C85402"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "PESD5V0S1UL,315",
+      "orderLCSC": "C85402"
+    },
+    {
+      "ref": "R_HDMI_SCL_PU",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_229",
+        "ftype": "simple_resistor",
+        "name": "R_HDMI_SCL_PU",
+        "manufacturer_part_number": "0402WGF1801TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25871"
+          ]
+        },
+        "resistance": 1800,
+        "display_resistance": "1.8k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF1801TCE",
+      "orderLCSC": "C25871"
+    },
+    {
+      "ref": "R_HDMI_SDA_PU",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_230",
+        "ftype": "simple_resistor",
+        "name": "R_HDMI_SDA_PU",
+        "manufacturer_part_number": "0402WGF1801TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25871"
+          ]
+        },
+        "resistance": 1800,
+        "display_resistance": "1.8k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF1801TCE",
+      "orderLCSC": "C25871"
+    },
+    {
+      "ref": "R_HDMI_HPD_PD",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_231",
+        "ftype": "simple_resistor",
+        "name": "R_HDMI_HPD_PD",
+        "manufacturer_part_number": "0402WGF1003TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25741"
+          ]
+        },
+        "resistance": 100000,
+        "display_resistance": "100k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF1003TCE",
+      "orderLCSC": "C25741"
+    },
+    {
+      "ref": "R_HDMI_CEC_PU",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_232",
+        "ftype": "simple_resistor",
+        "name": "R_HDMI_CEC_PU",
+        "manufacturer_part_number": "0402WGF2702TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25771"
+          ]
+        },
+        "resistance": 27000,
+        "display_resistance": "27k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF2702TCE",
+      "orderLCSC": "C25771"
+    },
+    {
+      "ref": "R_HDMI_I2C_SDA_PU",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_233",
+        "ftype": "simple_resistor",
+        "name": "R_HDMI_I2C_SDA_PU",
+        "manufacturer_part_number": "0402WGF4701TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25900"
+          ]
+        },
+        "resistance": 4700,
+        "display_resistance": "4.7k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF4701TCE",
+      "orderLCSC": "C25900"
+    },
+    {
+      "ref": "R_HDMI_I2C_SCL_PU",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_234",
+        "ftype": "simple_resistor",
+        "name": "R_HDMI_I2C_SCL_PU",
+        "manufacturer_part_number": "0402WGF4701TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25900"
+          ]
+        },
+        "resistance": 4700,
+        "display_resistance": "4.7k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF4701TCE",
+      "orderLCSC": "C25900"
+    },
+    {
+      "ref": "R_HDMI_RST_PD",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_235",
+        "ftype": "simple_resistor",
+        "name": "R_HDMI_RST_PD",
+        "manufacturer_part_number": "0402WGF1002TCE",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C25744"
+          ]
+        },
+        "resistance": 10000,
+        "display_resistance": "10k\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402WGF1002TCE",
+      "orderLCSC": "C25744"
+    },
+    {
+      "ref": "R_LCD_TERM8",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_236",
+        "ftype": "simple_resistor",
+        "name": "R_LCD_TERM8",
+        "manufacturer_part_number": "RC0201FR-07240RL",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C155745"
+          ]
+        },
+        "resistance": 240,
+        "display_resistance": "240\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-07240RL",
+      "orderLCSC": "C155745"
+    },
+    {
+      "ref": "C_HDMI_AVDD12_28",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_237",
+        "ftype": "simple_capacitor",
+        "name": "C_HDMI_AVDD12_28",
+        "manufacturer_part_number": "TMK063ABJ104KP-F",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C386070"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TMK063ABJ104KP-F",
+      "orderLCSC": "C386070"
+    },
+    {
+      "ref": "C_HDMI_AVDD12_23",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_238",
+        "ftype": "simple_capacitor",
+        "name": "C_HDMI_AVDD12_23",
+        "manufacturer_part_number": "TMK063ABJ104KP-F",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C386070"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TMK063ABJ104KP-F",
+      "orderLCSC": "C386070"
+    },
+    {
+      "ref": "C_HDMI_AVDD33",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_239",
+        "ftype": "simple_capacitor",
+        "name": "C_HDMI_AVDD33",
+        "manufacturer_part_number": "TMK063ABJ104KP-F",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C386070"
+          ]
+        },
+        "capacitance": 1e-07,
+        "display_capacitance": "100nF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TMK063ABJ104KP-F",
+      "orderLCSC": "C386070"
+    },
+    {
+      "ref": "FB_HDMI_AVDD12",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_240",
+        "ftype": "simple_chip",
+        "name": "FB_HDMI_AVDD12",
+        "manufacturer_part_number": "MPZ1005S900HT000",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C524454"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "MPZ1005S900HT000",
+      "orderLCSC": "C524454"
+    },
+    {
+      "ref": "FB_HDMI_AVDD33",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_241",
+        "ftype": "simple_chip",
+        "name": "FB_HDMI_AVDD33",
+        "manufacturer_part_number": "MPZ1005S900HT000",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C524454"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "MPZ1005S900HT000",
+      "orderLCSC": "C524454"
+    },
+    {
+      "ref": "R_LCD_TERM12_TRIAL",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_242",
+        "ftype": "simple_resistor",
+        "name": "R_LCD_TERM12_TRIAL",
+        "manufacturer_part_number": "RC0201FR-07240RL",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C155745"
+          ]
+        },
+        "resistance": 240,
+        "display_resistance": "240\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-07240RL",
+      "orderLCSC": "C155745"
+    },
+    {
+      "ref": "D_HDMI_CEC_BIAS",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_243",
+        "ftype": "simple_chip",
+        "name": "D_HDMI_CEC_BIAS",
+        "manufacturer_part_number": "RB751S40T1G",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C232576"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RB751S40T1G",
+      "orderLCSC": "C232576"
+    },
+    {
+      "ref": "U_HDMI_3V3",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_244",
+        "ftype": "simple_chip",
+        "name": "U_HDMI_3V3",
+        "manufacturer_part_number": "TLV75533PDRVR",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C2861750"
+          ]
+        },
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "TLV75533PDRVR",
+      "orderLCSC": "C2861750"
+    },
+    {
+      "ref": "C_HDMI_3V3_OUT",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_245",
+        "ftype": "simple_capacitor",
+        "name": "C_HDMI_3V3_OUT",
+        "manufacturer_part_number": "CL05A225MQ5NSNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C12530"
+          ]
+        },
+        "capacitance": 2.2e-06,
+        "display_capacitance": "2.2uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05A225MQ5NSNC",
+      "orderLCSC": "C12530"
+    },
+    {
+      "ref": "C_HDMI_3V3_IN",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_246",
+        "ftype": "simple_capacitor",
+        "name": "C_HDMI_3V3_IN",
+        "manufacturer_part_number": "CL05A225MQ5NSNC",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C12530"
+          ]
+        },
+        "capacitance": 2.2e-06,
+        "display_capacitance": "2.2uF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CL05A225MQ5NSNC",
+      "orderLCSC": "C12530"
+    },
+    {
+      "ref": "R_LCD_TERM10",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_247",
+        "ftype": "simple_resistor",
+        "name": "R_LCD_TERM10",
+        "manufacturer_part_number": "RC0201FR-07240RL",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C155745"
+          ]
+        },
+        "resistance": 240,
+        "display_resistance": "240\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-07240RL",
+      "orderLCSC": "C155745"
+    },
+    {
+      "ref": "R_LCD_RC6",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_248",
+        "ftype": "simple_resistor",
+        "name": "R_LCD_RC6",
+        "manufacturer_part_number": "RC0201FR-0733RL",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C295794"
+          ]
+        },
+        "resistance": 33,
+        "display_resistance": "33\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-0733RL",
+      "orderLCSC": "C295794"
+    },
+    {
+      "ref": "C_LCD_RC6",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_249",
+        "ftype": "simple_capacitor",
+        "name": "C_LCD_RC6",
+        "manufacturer_part_number": "0402CG150F500NT",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C285151"
+          ]
+        },
+        "capacitance": 1.5e-11,
+        "display_capacitance": "15pF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402CG150F500NT",
+      "orderLCSC": "C285151"
+    },
+    {
+      "ref": "R_LCD_RC9",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_250",
+        "ftype": "simple_resistor",
+        "name": "R_LCD_RC9",
+        "manufacturer_part_number": "RC0201FR-0733RL",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C295794"
+          ]
+        },
+        "resistance": 33,
+        "display_resistance": "33\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-0733RL",
+      "orderLCSC": "C295794"
+    },
+    {
+      "ref": "C_LCD_RC9",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_251",
+        "ftype": "simple_capacitor",
+        "name": "C_LCD_RC9",
+        "manufacturer_part_number": "0402CG150F500NT",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C285151"
+          ]
+        },
+        "capacitance": 1.5e-11,
+        "display_capacitance": "15pF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402CG150F500NT",
+      "orderLCSC": "C285151"
+    },
+    {
+      "ref": "R_LCD_RC15",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_252",
+        "ftype": "simple_resistor",
+        "name": "R_LCD_RC15",
+        "manufacturer_part_number": "RC0201FR-0733RL",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C295794"
+          ]
+        },
+        "resistance": 33,
+        "display_resistance": "33\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-0733RL",
+      "orderLCSC": "C295794"
+    },
+    {
+      "ref": "C_LCD_RC15",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_253",
+        "ftype": "simple_capacitor",
+        "name": "C_LCD_RC15",
+        "manufacturer_part_number": "CC0402JRNPO9BN270",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C107002"
+          ]
+        },
+        "capacitance": 2.7e-11,
+        "display_capacitance": "27pF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CC0402JRNPO9BN270",
+      "orderLCSC": "C107002"
+    },
+    {
+      "ref": "R_LCD_RC2",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_254",
+        "ftype": "simple_resistor",
+        "name": "R_LCD_RC2",
+        "manufacturer_part_number": "RC0201FR-0733RL",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C295794"
+          ]
+        },
+        "resistance": 33,
+        "display_resistance": "33\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-0733RL",
+      "orderLCSC": "C295794"
+    },
+    {
+      "ref": "C_LCD_RC2",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_255",
+        "ftype": "simple_capacitor",
+        "name": "C_LCD_RC2",
+        "manufacturer_part_number": "CC0402JRNPO9BN270",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C107002"
+          ]
+        },
+        "capacitance": 2.7e-11,
+        "display_capacitance": "27pF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CC0402JRNPO9BN270",
+      "orderLCSC": "C107002"
+    },
+    {
+      "ref": "R_LCD_RC11",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_256",
+        "ftype": "simple_resistor",
+        "name": "R_LCD_RC11",
+        "manufacturer_part_number": "RC0201FR-0733RL",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C295794"
+          ]
+        },
+        "resistance": 33,
+        "display_resistance": "33\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-0733RL",
+      "orderLCSC": "C295794"
+    },
+    {
+      "ref": "C_LCD_RC11",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_257",
+        "ftype": "simple_capacitor",
+        "name": "C_LCD_RC11",
+        "manufacturer_part_number": "0402CG150F500NT",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C285151"
+          ]
+        },
+        "capacitance": 1.5e-11,
+        "display_capacitance": "15pF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402CG150F500NT",
+      "orderLCSC": "C285151"
+    },
+    {
+      "ref": "R_LCD_PCLK_SRC",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_258",
+        "ftype": "simple_resistor",
+        "name": "R_LCD_PCLK_SRC",
+        "manufacturer_part_number": "RC0201FR-0733RL",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C295794"
+          ]
+        },
+        "resistance": 33,
+        "display_resistance": "33\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-0733RL",
+      "orderLCSC": "C295794"
+    },
+    {
+      "ref": "R_LCD_HSYNC_RC",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_259",
+        "ftype": "simple_resistor",
+        "name": "R_LCD_HSYNC_RC",
+        "manufacturer_part_number": "RC0201FR-0733RL",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C295794"
+          ]
+        },
+        "resistance": 33,
+        "display_resistance": "33\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-0733RL",
+      "orderLCSC": "C295794"
+    },
+    {
+      "ref": "C_LCD_HSYNC_RC",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_260",
+        "ftype": "simple_capacitor",
+        "name": "C_LCD_HSYNC_RC",
+        "manufacturer_part_number": "0402CG150F500NT",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C285151"
+          ]
+        },
+        "capacitance": 1.5e-11,
+        "display_capacitance": "15pF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402CG150F500NT",
+      "orderLCSC": "C285151"
+    },
+    {
+      "ref": "C_LCD_DE_DAMP",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_261",
+        "ftype": "simple_capacitor",
+        "name": "C_LCD_DE_DAMP",
+        "manufacturer_part_number": "GRM0335C1H200JA01D",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C76923"
+          ]
+        },
+        "capacitance": 2e-11,
+        "display_capacitance": "20pF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "GRM0335C1H200JA01D",
+      "orderLCSC": "C76923"
+    },
+    {
+      "ref": "C_LCD_VSYNC_DAMP",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_262",
+        "ftype": "simple_capacitor",
+        "name": "C_LCD_VSYNC_DAMP",
+        "manufacturer_part_number": "GRM0335C1H200JA01D",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C76923"
+          ]
+        },
+        "capacitance": 2e-11,
+        "display_capacitance": "20pF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "GRM0335C1H200JA01D",
+      "orderLCSC": "C76923"
+    },
+    {
+      "ref": "C_SYSBOOT1_DAMP",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_263",
+        "ftype": "simple_capacitor",
+        "name": "C_SYSBOOT1_DAMP",
+        "manufacturer_part_number": "0402CG220J500NT",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1555"
+          ]
+        },
+        "capacitance": 2.2e-11,
+        "display_capacitance": "22pF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402CG220J500NT",
+      "orderLCSC": "C1555"
+    },
+    {
+      "ref": "C_SYSBOOT0_DAMP",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_264",
+        "ftype": "simple_capacitor",
+        "name": "C_SYSBOOT0_DAMP",
+        "manufacturer_part_number": "CC0402JRNPO9BN270",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C107002"
+          ]
+        },
+        "capacitance": 2.7e-11,
+        "display_capacitance": "27pF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CC0402JRNPO9BN270",
+      "orderLCSC": "C107002"
+    },
+    {
+      "ref": "C_SYSBOOT4_DAMP",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_265",
+        "ftype": "simple_capacitor",
+        "name": "C_SYSBOOT4_DAMP",
+        "manufacturer_part_number": "0402CG220J500NT",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1555"
+          ]
+        },
+        "capacitance": 2.2e-11,
+        "display_capacitance": "22pF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402CG220J500NT",
+      "orderLCSC": "C1555"
+    },
+    {
+      "ref": "C_SYSBOOT13_DAMP",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_266",
+        "ftype": "simple_capacitor",
+        "name": "C_SYSBOOT13_DAMP",
+        "manufacturer_part_number": "0402CG220J500NT",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1555"
+          ]
+        },
+        "capacitance": 2.2e-11,
+        "display_capacitance": "22pF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402CG220J500NT",
+      "orderLCSC": "C1555"
+    },
+    {
+      "ref": "R_LCD_DE_DAMP",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_267",
+        "ftype": "simple_resistor",
+        "name": "R_LCD_DE_DAMP",
+        "manufacturer_part_number": "RC0201FR-0733RL",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C295794"
+          ]
+        },
+        "resistance": 33,
+        "display_resistance": "33\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-0733RL",
+      "orderLCSC": "C295794"
+    },
+    {
+      "ref": "R_SYSBOOT3_DAMP",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_268",
+        "ftype": "simple_resistor",
+        "name": "R_SYSBOOT3_DAMP",
+        "manufacturer_part_number": "RC0201FR-0733RL",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C295794"
+          ]
+        },
+        "resistance": 33,
+        "display_resistance": "33\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-0733RL",
+      "orderLCSC": "C295794"
+    },
+    {
+      "ref": "C_SYSBOOT3_DAMP",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_269",
+        "ftype": "simple_capacitor",
+        "name": "C_SYSBOOT3_DAMP",
+        "manufacturer_part_number": "GRM0335C1H200JA01D",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C76923"
+          ]
+        },
+        "capacitance": 2e-11,
+        "display_capacitance": "20pF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "GRM0335C1H200JA01D",
+      "orderLCSC": "C76923"
+    },
+    {
+      "ref": "R_SYSBOOT5_DAMP",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_270",
+        "ftype": "simple_resistor",
+        "name": "R_SYSBOOT5_DAMP",
+        "manufacturer_part_number": "RC0201FR-0733RL",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C295794"
+          ]
+        },
+        "resistance": 33,
+        "display_resistance": "33\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-0733RL",
+      "orderLCSC": "C295794"
+    },
+    {
+      "ref": "C_SYSBOOT5_DAMP",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_271",
+        "ftype": "simple_capacitor",
+        "name": "C_SYSBOOT5_DAMP",
+        "manufacturer_part_number": "0402CG220J500NT",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C1555"
+          ]
+        },
+        "capacitance": 2.2e-11,
+        "display_capacitance": "22pF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "0402CG220J500NT",
+      "orderLCSC": "C1555"
+    },
+    {
+      "ref": "R_SYSBOOT14_DAMP",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_272",
+        "ftype": "simple_resistor",
+        "name": "R_SYSBOOT14_DAMP",
+        "manufacturer_part_number": "RC0201FR-0733RL",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C295794"
+          ]
+        },
+        "resistance": 33,
+        "display_resistance": "33\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-0733RL",
+      "orderLCSC": "C295794"
+    },
+    {
+      "ref": "C_SYSBOOT14_DAMP",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_273",
+        "ftype": "simple_capacitor",
+        "name": "C_SYSBOOT14_DAMP",
+        "manufacturer_part_number": "CC0402JRNPO9BN270",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C107002"
+          ]
+        },
+        "capacitance": 2.7e-11,
+        "display_capacitance": "27pF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "CC0402JRNPO9BN270",
+      "orderLCSC": "C107002"
+    },
+    {
+      "ref": "R_SYSBOOT7_DAMP",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_274",
+        "ftype": "simple_resistor",
+        "name": "R_SYSBOOT7_DAMP",
+        "manufacturer_part_number": "RC0201FR-0733RL",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C295794"
+          ]
+        },
+        "resistance": 33,
+        "display_resistance": "33\u03a9",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "RC0201FR-0733RL",
+      "orderLCSC": "C295794"
+    },
+    {
+      "ref": "C_SYSBOOT7_DAMP",
+      "fitted": true,
+      "native": {
+        "type": "source_component",
+        "source_component_id": "source_component_275",
+        "ftype": "simple_capacitor",
+        "name": "C_SYSBOOT7_DAMP",
+        "manufacturer_part_number": "GRM0335C1H200JA01D",
+        "supplier_part_numbers": {
+          "jlcpcb": [
+            "C76923"
+          ]
+        },
+        "capacitance": 2e-11,
+        "display_capacitance": "20pF",
+        "are_pins_interchangeable": true,
+        "source_group_id": "source_group_0"
+      },
+      "orderMPN": "GRM0335C1H200JA01D",
+      "orderLCSC": "C76923"
+    }
+  ]
+}

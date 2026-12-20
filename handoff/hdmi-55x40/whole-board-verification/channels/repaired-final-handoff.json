@@ -1,0 +1,28 @@
+{
+  "nativeSha256": "4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6",
+  "repairedDistinctCases": 528,
+  "fullRateRepresentativeKernels": 36,
+  "selectedStrictSpiceCases": 4,
+  "physicalNetsAccounted": 206,
+  "notConnectedSourcePortsSeparatelyAccounted": 190,
+  "noBoardChanges": true,
+  "noProtocolComplianceClaim": true,
+  "files": {
+    "repaired-finalcase-index.json": "d36bd7e1916824fe8ec45650214fa9fa2744e1a841bce8cdf81b30e40c56df8a",
+    "repaired-wholeboard-site-bridge.json": "42f597584b79e752d465f8a2e08e31056a60fdc97cd15ee67cbfd082ac82d0f6",
+    "repaired-wholeboard-summary.json": "b846e98ae72a7bd250eac9623c2a8d6183b53c5dcf49f8a4dd363c915e4d274b",
+    "repaired-visual-kernel-index.json": "16f43a48d05242151f168b142ac653ccafac379e1187ec5c54239c27d1e824ab",
+    "repaired-curation-receipt.json": "53d0a0f0bc3a6cc3564d7c55dee0da55e90f59f182cd9bf6a916878a0523d11e",
+    "repaired-portability-receipt.json": "8ad5ba9683ff1b9c3dcc1409e572f6e0f3375d50f68d9ccfd0c3afe60587bf7e",
+    "repaired-all206-coverage-accounting.json": "905c1e630bfb406e028c23e049d70d3d5a9fe9ef126735154748dcb3d468c0aa"
+  },
+  "independentFinalAdmissionPath": "/workspace/hdmi-wholeboard-review/repaired-final-admission.json",
+  "independentStrictSpicePath": "/workspace/hdmi-wholeboard-review/strict-spice-peer.json",
+  "freeBytes": 1182785536,
+  "ownFileBytes": 83328572,
+  "limitations": [
+    "Conditional source/load/edge/capacitance scenarios; no guaranteed silicon PVT.",
+    "Ideal reference-plane and lumped-pour approximation; no full-wave or physical return-path verification.",
+    "No device setup/hold, USB compliance, IBIS/SSO, oscillator startup or regulator-loop stability guarantee."
+  ]
+}

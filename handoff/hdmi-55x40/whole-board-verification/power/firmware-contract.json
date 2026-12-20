@@ -1,0 +1,27 @@
+{
+  "scope": "Actual MS108 retained compiled SPL and Linux DTB readback; no hardware readback/boot.",
+  "dtbSha256": "39245ded33b1fedbbec4bb5581cb76c132880c9d43624d0eaedf3bb5f757ee1b",
+  "mloSha256": "b32ea3c2a8fa7d1680aca0cd61140a97522297aa05bff5cbd0b3771d68b592b6",
+  "splElfSha256": "089b82c84386f55382240cda06c7d77a397e27386f1977562a31a8f65faf6557",
+  "boardCsourceSha256": "9a575ed2d9efd00c397270907a071e3486698284e7f3047e6c55c409641ca06c",
+  "compiledScaleVcoresSha256": "2f66d79d12cf07f75f428e148d2cc38536753d59b04ca4c33db55bb03a39c1b5",
+  "ddrBootRegisterAddress": 14,
+  "ddrBootCode": 18,
+  "ddrBootVoltageV": 1.35,
+  "linuxDcdc1MinMicrovolt": 1350000,
+  "linuxDcdc1MaxMicrovolt": 1350000,
+  "bootLinuxVoltageContractConsistent": true,
+  "primary": "TPS65217D Table5 DCDC1=1.35V; DEFDCDC1 Table16 01 0010=1.35V. MT41K DDR3L supplied1.35V. Prior1.5V prose is stale, not a current source/hardware defect.",
+  "mmc": {
+    "hardware": "MMC0, DT label mmc1, alias mmc0",
+    "maxFrequencyHz": 25000000,
+    "busWidth": 4,
+    "no1V8": true,
+    "emmcFitted": false,
+    "mmc2And3DisabledVerifiedBy110Checks": true,
+    "romBeforeSplClockNotEstablished": true
+  },
+  "cpuMHz": 600,
+  "ddrClockMHz": 400,
+  "bootMeasured": false
+}

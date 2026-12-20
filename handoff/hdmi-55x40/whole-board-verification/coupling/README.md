@@ -1,0 +1,19 @@
+# Original4f whole-board same-layer coupling sensitivity
+
+This is a separate first-order geometry/coefficient screen, not a waveform penalty, physical worst-case bound, eye/protocol pass or proof of a board defect. It does not repair or use the SI extracted-contact models.
+
+Actual native4f geometry contributes21,181 wire segments.17,730 digital segments enter the eligible screen.2,956 near-parallel segment pairs form823 interval groups and131 victim nets×3 declared edge contexts=393 sensitivity rows. Ground, supply/switch/reference/analog or unknown/unconnected nets are excluded. Fitted signal-resistor aliases and differential mates are excluded as self-coupling. One projected sub40um-gap case is explicitly unsupported; it is not silently forced to a valid clearance.
+
+The reference engine's same-layer projection policy is retained: parallel within about17degrees, lateral search0.6mm, longitudinal overlap>0.05mm and effective gap≤0.5mm. Pair geometry uses nearest equal-width0.10/0.15/0.25mm and gap0.05/0.15/0.30/0.50mm bins. Unequal widths, bends and overlapping projected intervals remain approximations. Numeric aggregation can overcount several pieces of a common coupled run.
+
+To avoid an unbound cache whose key omits the stack,72 coefficient cells were solved freshly in this private directory using the actual nominal layer-stack description. No active SI cache was read for coefficients or written. The single CPU job used a3GiB address-space cap and240s timeout; coefficient grid finished in212.9s. Geometry screening took2.94s. Output remains below10MiB. These ideal continuous reference-plane 2D electrostatic cells are not calibrated against actual factory material or3D return geometry.
+
+For each interval, NEXT=kb×aggressor-line-change×min(1,2×flight/edge20–80), and FEXT=|kf|×length×aggressor-change/(edge20–80/0.6). They are separate near/far-end magnitude sensitivities, not simultaneous receiver noise. Three declared contexts useDDR1.35V with300/150/100ps edges,GPIO3.3V with2000/1000/500ps,TMDS0.4/0.5/0.6V with300/150/75ps,USB0.4V with600/300/150ps. These are sensitivity fixtures, not measured or guaranteed chip edges/amplitudes.
+
+The largest top-eight sum-of-separate-magnitudes prioritization proxy isSD_CMD:115.6/231.2/462.3mV for slow/nominal/fast contexts. Other high-ranked nominal victims includeGPIO12,SYSBOOT12,SD_DAT2,GPIO13 andSYSBOOT10. Do NOT subtract this sum from a formal eye margin. It ignores phases, activity correlation, differential-aggressor cancellation, source/load reflection, shielding and finite return geometry, so it is neither observed noise nor a physical guaranteed bound. It identifies routes/load/edge contexts deserving later detailed or measured attention without requiring a PCB change from this evidence alone.
+
+Controls pass: all72 C/L matrices positive definite; kb/kf independently reconstructed from their matrix entries; known6mm parallel overlap produces nonzeroNEXT; no longitudinal overlap and no aggressor amplitude produce zero; amplitude doubling gives exactly doubled response. These validate formula/units and expected model behavior, not electromagnetic accuracy against a measured board.
+
+Excluded physics: broadside coupling, real coplanarGND/pours/voids and return-current redistribution, via/pad/package/connector coupling, simultaneous switching/PDN, nonlinear drivers/receivers, training/protocol behavior. Source reports retain exclusions, quantization, top aggressors, hashes and nominal stack. No FDTD, channel replay, source/native edits or canonical writes were performed.
+
+Replay privately with the retained Python/scipy environment: `calibrate-pairs.py` (six reference cells), `grid-pairs.py` (72 cells, address-space/wall cap), `geometry-screen.py` (actual pinned copper/population), then `reduce-coupling.py`. `public-bridge.json` supplies a partial static-coupling coverage group; its393 rows are NOT393 new channel-waveform solves.
