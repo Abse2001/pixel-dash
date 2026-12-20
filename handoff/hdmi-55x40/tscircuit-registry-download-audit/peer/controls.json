@@ -1,0 +1,35 @@
+{
+  "allPassed": true,
+  "controls": [
+    {
+      "name": "same",
+      "expectedPass": true,
+      "actualPass": true,
+      "receiptSha256": "1263fcc0ae9f63d9e7bc0b1d46f0695ff16c1e84f1c2b5b7a77a542e2836ced7"
+    },
+    {
+      "name": "edge-header-comment",
+      "expectedPass": true,
+      "actualPass": true,
+      "receiptSha256": "268929f4b4150fc6f1ab037daaa6ce9cd348982c7823d8a9c11b0dbad95e2258"
+    },
+    {
+      "name": "wrong-cpu-rotation",
+      "expectedPass": false,
+      "actualPass": false,
+      "receiptSha256": "34b6205d56e85c474bbb56c0e8950e5df053aaf6e822739ef77709018efee72c"
+    },
+    {
+      "name": "wrong-pmic-carrier-code",
+      "expectedPass": false,
+      "actualPass": false,
+      "receiptSha256": "6cd4ead4dd76db2c678010f715ad2c0d88a0b8cd6ed3884067d191a5bb360986"
+    },
+    {
+      "name": "missing-inner-copper",
+      "expectedPass": false,
+      "actualPass": false,
+      "receiptSha256": "5f21f35e406fb663a2f6f38f957105c5a3e736f34c6a2aec6a05a7fc296f650e"
+    }
+  ]
+}

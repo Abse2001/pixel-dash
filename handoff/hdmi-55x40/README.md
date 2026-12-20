@@ -1,5 +1,8 @@
 # HDMI 55 × 40 mm engineering checkpoint
 
+**Current checked prototype download — 0.9.7-hdmi-order:** [Download the exact order ZIP from tscircuit.com](https://tscircuit.com/abse/am3354-ddr3-module/blob/dist/order/MS7210-CM4-55x40-prototype-order.zip?version=0.9.7-hdmi-order) using the file download icon beside its name. Actual browser download matches the checked GitHub Gerber ZIP, BOM and rotation-corrected CPL byte for byte (outer ZIP SHA256 `f266df373f5094e7bb55c7d493d82028f52f020059695877744adc1657033898`). Use this preserved file; the top-level regenerated Fabrication Files command has documented metadata/rounding differences. [Download audit and reproduction](tscircuit-registry-download-audit/README.md). This is the unchanged original routed MS7210 prototype, with physical qualification still to be performed; it does not mark an assembled production order accepted. Historical release/hold statements below retain their original scope.
+
+
 **Start here: [one-page closeout and minimum next steps](CLOSEOUT.md).**
 
 Start with the [current MS7210 review kit](ms-current-review-kit/README.md): one49-file current MS108 checksum index with the historical42-file MS107 set preserved, native reconstruction command, completed evidence and five remaining release actions.

@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "scope": "Actualstandardregistryfile-pagecheckedorderZIP download; separatefromordinarygeneratedFabricationFilesZIP.",
+  "actualZipSha256": "f266df373f5094e7bb55c7d493d82028f52f020059695877744adc1657033898",
+  "actualZipBytes": 6635872,
+  "allThreeProductionFilesByteExact": true,
+  "members": [
+    {
+      "member": "BOM.csv",
+      "bytes": 4681,
+      "sha256": "8cb77f7af9a9923390ce893455de69203a249a5d26a789eace604c856dcf7ce0",
+      "checkedFile": "/workspace/hdmi-baseline/handoff/hdmi-55x40/prototype-order/single-board/BOM.csv",
+      "byteExact": true
+    },
+    {
+      "member": "CPL.csv",
+      "bytes": 11971,
+      "sha256": "ec2708abbc1ae9bd90a39f082cef1db6c0799429355874efed88fdfa6a195de3",
+      "checkedFile": "/workspace/hdmi-baseline/handoff/hdmi-55x40/prototype-order/single-board/CPL.csv",
+      "byteExact": true
+    },
+    {
+      "member": "MS7210-CM4-55x40-gerbers.zip",
+      "bytes": 6872017,
+      "sha256": "a0a65c216457c2ce3473b92ef41d4f0a3d0aa509afc3e2fa7924b20cb08b4c0a",
+      "checkedFile": "/workspace/hdmi-baseline/handoff/hdmi-55x40/prototype-order/single-board/MS7210-CM4-55x40-gerbers.zip",
+      "byteExact": true
+    }
+  ],
+  "additionalMetadata": [
+    {
+      "member": "ORDER-FILES-SHA256.json",
+      "bytes": 643,
+      "sha256": "9d081bd4c7d14dcea0d5278e5539eb2bc41e1395558ad3fc9f207d2bd14d3ad4",
+      "role": "additionalintegritymanifest/instructions;notproductiongeometry"
+    },
+    {
+      "member": "README.txt",
+      "bytes": 786,
+      "sha256": "650f4e6c7b6e8bfa6d768f13c0d054c30458eda27a2a5c353a772c05a3d88296",
+      "role": "additionalintegritymanifest/instructions;notproductiongeometry"
+    }
+  ],
+  "ordinaryGeneratedZipExactParityPassed": false,
+  "noPhysicalWaivers": true
+}
