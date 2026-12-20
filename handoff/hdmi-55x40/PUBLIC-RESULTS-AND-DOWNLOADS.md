@@ -7,6 +7,8 @@ The original routed 55 × 40 mm AM3354 + DDR3L / MS7210 board is preserved. This
 - Existing tscircuit project: https://tscircuit.com/abse/am3354-ddr3-module
 - Checked order files remain in [prototype-order/single-board](prototype-order/single-board/), unchanged from GitHub `31eff7c764dc04bf3c8745ff1b0b40b8ec220fc9`.
 
+The current public site is the [interactive reference-matched walkthrough](simulation-walkthrough/): animated computed eye diagrams, selectable native board paths, layer filters, corner controls, result bars and the observed blue/gray palette with Inter/Spectral fonts. Its public Site source is `7aa00d0a4d62234f01ce223d25171aa06fcd78b9`. The earlier dashboard source in `simulation-site` remains historical evidence; its old UI-specific checks do not describe this new renderer. All 12 numerical case metrics and four checked order files are unchanged.
+
 ## Publication verification
 
 The official CLI published `@tsci/abse.am3354-ddr3-module@0.9.4-hdmi-order` using its supported local-build path: 28 source files and 29 built files uploaded. Earlier cloud attempts were unsuccessful and are historical only. The successful release ID is `198bb42c-c2f8-4644-9dc6-224f9bc90ed6`.
@@ -21,7 +23,7 @@ Twelve finite HDMI scenarios completed using the supplied reference engine pinne
 
 The corrected reference comparisons are favorable under the declared generic driver, receiver, via and ideal-return assumptions. Their approximately 762–1168 mV reference eye heights and 0.993–1.000 UI crossing widths are computed scenarios, not measured MS7210 performance or a pointwise HDMI compliance test. The combined comparison score is width-converted and is explicitly not vertical voltage margin. Real mixed return paths, non-HDMI aggressors, fitted-device guarantees and cable behavior remain limitations. The old −44.76 dB pilot is separate evidence, not superseded by a stronger measured claim.
 
-See [new-board-simulations](new-board-simulations/) for raw evidence and reproduction, and [simulation-site](simulation-site/) for the dashboard source, deployed revision and live asset checks. The public site renders 12 actual step-response arrays; four earlier lane screens are labelled historical. DDR3L evidence remains separate; no new DDR, power, boot or physical test is implied.
+See [new-board-simulations](new-board-simulations/) for raw evidence and reproduction, and [simulation-walkthrough](simulation-walkthrough/) for current site source, eye-display derivation, deployed revision and 21 live asset checks. The current renderer offers 12 selectable eye/step views derived from the actual stored waveforms. The original four historical lane screens and initial dashboard rendering receipts remain in [simulation-site](simulation-site/). DDR3L evidence remains separate; no new DDR, power, boot or physical test is implied.
 
 ## Remaining release boundary
 
