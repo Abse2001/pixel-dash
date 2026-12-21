@@ -1,0 +1,54 @@
+{
+  "method": "Cross-preprocess exact modified board DTS and retained includes; compile with retained host DTC1.7.2. Missing dt-bindings recovered from pinned Linuxv6.12.117 tag. No kernel rebuild.",
+  "cppCommand": [
+    "/workspace/hdmi-release-build/output/host/bin/arm-linux-cpp",
+    "-nostdinc",
+    "-undef",
+    "-D__DTS__",
+    "-x",
+    "assembler-with-cpp",
+    "-I",
+    "/workspace/hdmi-ddr512-candidate/linux-v6.12.117-headers",
+    "-I",
+    "/workspace/hdmi-release-build/output/build/linux-6.12.117/include",
+    "-I",
+    "/workspace/hdmi-release-build/output/build/linux-6.12.117/arch/arm/boot/dts/ti/omap",
+    "/workspace/hdmi-release-build/output/build/linux-6.12.117/arch/arm/boot/dts/ti/omap/am3354-cm4.dts",
+    "-o",
+    "/workspace/hdmi-ddr512-candidate/am3354-cm4.preprocessed.dts"
+  ],
+  "recoveredHeaders": [
+    {
+      "file": "dt-bindings/bus/ti-sysc.h",
+      "url": "https://raw.githubusercontent.com/gregkh/linux/v6.12.117/include/dt-bindings/bus/ti-sysc.h",
+      "sha256": "13547a4ecbca721a40fc8f393d58fd753fe8a1968d2f2b954460b3d0a0692df6"
+    },
+    {
+      "file": "dt-bindings/gpio/gpio.h",
+      "url": "https://raw.githubusercontent.com/gregkh/linux/v6.12.117/include/dt-bindings/gpio/gpio.h",
+      "sha256": "5423b3866877ead0920ec978b5b072f06087443033a72445b39faed8f288ddc1"
+    },
+    {
+      "file": "dt-bindings/pinctrl/am33xx.h",
+      "url": "https://raw.githubusercontent.com/gregkh/linux/v6.12.117/include/dt-bindings/pinctrl/am33xx.h",
+      "sha256": "3e52daa3a5b986c6e8939209dc92dbe295761692883ea8fd6a6245a67958b99a"
+    },
+    {
+      "file": "dt-bindings/pinctrl/omap.h",
+      "url": "https://raw.githubusercontent.com/gregkh/linux/v6.12.117/include/dt-bindings/pinctrl/omap.h",
+      "sha256": "2fa5ab39d6327bcc25f9f6dc5e0844c34318db395fa279f6f070cd7a2791bba1"
+    },
+    {
+      "file": "dt-bindings/clock/am3.h",
+      "url": "https://raw.githubusercontent.com/gregkh/linux/v6.12.117/include/dt-bindings/clock/am3.h",
+      "sha256": "a99890cb963233de8894661190b1322753ee54d9ad6cfb8ab371bc5de9aa353b"
+    },
+    {
+      "file": "dt-bindings/interrupt-controller/irq.h",
+      "url": "https://raw.githubusercontent.com/gregkh/linux/v6.12.117/include/dt-bindings/interrupt-controller/irq.h",
+      "sha256": "392400a309a54ea5b1a2ac2e52773d3ab68e07323109b9aed88a69fedc74e082"
+    }
+  ],
+  "outputSha256": "73367c9c2c45ef9e7958a4d4628d782626cf97f4d229edfabb95b10177577ec1",
+  "hardwareBootTested": false
+}

@@ -1,0 +1,4 @@
+#!/usr/bin/env python3
+from pathlib import Path
+import sys,json,gzip,hashlib
+p,o=map(Path,sys.argv[1:]);d=json.loads(Path(__file__).with_name('component-delta.json').read_text());b=p.read_bytes();b=gzip.decompress(b)if b[:2]==b'\x1f\x8b'else b;assert hashlib.sha256(b).hexdigest()==d['input_sha256'];j=json.loads(b);old=json.loads(b);found=[i for i,x in enumerate(j)if x.get('type')=='source_component'and x.get('source_component_id')==d['source_component_id']];assert len(found)==1;idx=found[0];assert j[idx]==d['expected_original'];j[idx]=d['replacement'];assert all(a==z for i,(a,z)in enumerate(zip(old,j))if i!=idx);assert[x for x in old if x['type'].startswith('pcb_')]==[x for x in j if x['type'].startswith('pcb_')];result=json.dumps(j,separators=(',',':')).encode();assert hashlib.sha256(result).hexdigest()==d['output_sha256'];assert not o.exists();o.write_bytes(result);print(d['output_sha256'])

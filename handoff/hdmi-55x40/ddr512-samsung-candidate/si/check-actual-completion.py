@@ -1,0 +1,24 @@
+#!/usr/bin/env python3
+"""Validate full case coverage and verdicts, independently of process exit code."""
+import argparse,json,re,itertools,hashlib,collections
+from pathlib import Path
+p=argparse.ArgumentParser();p.add_argument('actual',type=Path);p.add_argument('stock',type=Path);a=p.parse_args()
+# This checker is versioned for the frozen c47/bf0 contract, not caller-defined expectations.
+H=lambda b:hashlib.sha256(b).hexdigest()
+CONTRACT_SHA='9cd133be2451c05b9f08094bdcdf644f0339cdfe3710740505f84fc45799b9a0'
+STOCK_LOG_SHA='679d0a292c83b78044fddb858763475c1c7da15d385b627dfce1abc135baaf75'
+ADAPTER_SHA='4cdd17c5b69a38c23845606da751d250f37589174032a8342a9ef10fdc664b69'
+rawcontract=(a.actual/'case-contract.json').read_bytes();rawstock=(a.stock/'solver.log').read_bytes();assert H(rawcontract)==CONTRACT_SHA,'Unreviewed case contract';assert H(rawstock)==STOCK_LOG_SHA,'Unreviewed stock victim selection';c=json.loads(rawcontract);text=(a.actual/'solver.log').read_text();stock=rawstock.decode();status=json.loads((a.actual/'run-status.json').read_text());assert status['scriptSha256']==ADAPTER_SHA and status['sourceCaseContractSha256']==CONTRACT_SHA,'Adapter/contract status mismatch';assert status['environment']==dict(OPENBLAS_NUM_THREADS='1',OMP_NUM_THREADS='1',MKL_NUM_THREADS='1',DDR_STACKUP='JLC06101H-3313',NB='100',DQ_BITS='120'),'Unreviewed numerical environment/bit lengths';assert H(text.encode())==status['logSha256'],'Run log/status digest mismatch';headers=[x for x in text.splitlines()if x.startswith('ACTUAL_MS_CASE_CONTRACT ')];assert len(headers)==1 and json.loads(headers[0].split(' ',1)[1])==c,'Printed case contract mismatch';lines=[x for x in text.splitlines()if x.startswith('ACTUAL_MS_CASE_RESULTS ')];assert len(lines)==1,'Missing/duplicate completion marker';r=json.loads(lines[0].split(' ',1)[1]);cases=r['cases'];assert cases and all(type(q['passed'])is bool for q in cases)
+addr=list(dict.fromkeys(re.findall(r'^(DDR_\w+): top ',stock,re.M)));dq=list(dict.fromkeys(re.findall(r'^byte [01] (DDR_\w+): top ',stock,re.M)));assert addr and dq
+key=lambda q:(q['phase'],q['net'],q['case']['outer'],q['case']['inner'],q['case']['Rs'],q['case']['Cdie'],q['case'].get('Rtt'),q['case']['pat'])
+expected=[]
+for n,rs,cd,pat in itertools.product(addr,c['addrWriteRonOhm'],c['addrCdiePf'],('against','with','random')):expected.append(('addr',n,'3313','JLC06101H-3313',rs,cd*1e-12,None,pat))
+for rs,cd in itertools.product(c['clockRonOhm'],c['clockCdiePf']):expected.append(('clock','DDR_CK/DDR_CKn','3313','JLC06101H-3313',rs,cd*1e-12,None,None))
+for n,rs,cd,rtt,pat in itertools.product(dq,c['addrWriteRonOhm'],c['writeCdiePf'],c['staticWriteRttOhm'],('against','random')):expected.append(('write',n,'3313','JLC06101H-3313',rs,cd*1e-12,rtt,pat))
+for n,pat in itertools.product(dq,('against','random')):expected.append(('read',n,'3313','JLC06101H-3313',40.0,2.5e-12,None,pat))
+# Normalize unit-conversion representation noise at1e-24F; no other case values are rounded.
+canon=lambda k:k[:5]+(round(k[5],24),)+k[6:]
+actual=collections.Counter(canon(key(q))for q in cases);wanted=collections.Counter(canon(q)for q in expected);assert actual==wanted,dict(missing=list((wanted-actual).elements()),extra=list((actual-wanted).elements()))
+allpass=all(q['passed']for q in cases);verdict=re.findall(r'^RESULT: (PASS|FAIL) -',text,re.M);assert len(verdict)==1 and (verdict[0]=='PASS')==allpass==r['allRequestedStaticCasesPass'];assert status['state']=='completed'and status['exitCode']==0;assert status['analyticalAllRequestedStaticCasesPass']==allpass and status['evaluatedCases']==len(cases)
+nominal=[q for q in cases if(q['phase']=='addr'and q['case']['Rs']==49.9)or(q['phase']=='clock'and abs(q['case']['Rs']-43.912)<1e-12)or(q['phase']=='write'and q['case']['Rs']==49.9 and q['case']['Rtt']==120.0)or q['phase']=='read'];assert nominal
+out={'completedCoverageValidated':True,'checkerSha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'reviewedContractSha256':CONTRACT_SHA,'reviewedStockVictimLogSha256':STOCK_LOG_SHA,'reviewedAdapterSha256':ADAPTER_SHA,'environmentAndPrintedContractVerified':True,'allRequestedStaticCasesPass':allpass,'nominalActiveDynamicWriteSettingsAllCapsPass':all(q['passed']for q in nominal),'phaseCounts':dict(collections.Counter(q['phase']for q in cases)),'failedCases':sum(not q['passed']for q in cases),'stockSelectedAddressVictims':addr,'stockSelectedDataVictims':dq,'caseCount':len(cases),'processExitCode':status['exitCode'],'resultText':verdict[0],'scope':'Full requested static analytical coverage only. Not all50net transients, DQSanalog, calibratedPVT/dynamicODT or physical qualification.','hardwareTested':False,'DQSanalogWaveformCoverage':False,'inputSha256':{str(p):hashlib.sha256(p.read_bytes()).hexdigest()for p in(a.actual/'solver.log',a.stock/'solver.log',a.actual/'case-contract.json')}};print(json.dumps(out,indent=2))

@@ -1,0 +1,98 @@
+{
+  "status": "512MiB Samsung engineering candidate; not yet a new released order package",
+  "base_native_sha256": "8f109e8c3464fc70c18bbfe02a624396787449f35c7ff4a8c0892aee6e7ee9b3",
+  "candidate_native_sha256": "f7be92ecf61745f554e85f63db266dd3a9e926de6df664dfc36c6575909071fe",
+  "part_change": {
+    "old": {
+      "type": "source_component",
+      "source_component_id": "source_component_1",
+      "ftype": "simple_chip",
+      "name": "U_DDR",
+      "manufacturer_part_number": "MT41K512M16VRP-107 IT:P",
+      "supplier_part_numbers": {
+        "jlcpcb": [
+          "C2831669"
+        ]
+      },
+      "source_group_id": "source_group_0"
+    },
+    "new": {
+      "type": "source_component",
+      "source_component_id": "source_component_1",
+      "ftype": "simple_chip",
+      "name": "U_DDR",
+      "manufacturer_part_number": "K4B4G1646E-BYMA",
+      "supplier_part_numbers": {
+        "jlcpcb": [
+          "C2940213"
+        ]
+      },
+      "source_group_id": "source_group_0"
+    }
+  },
+  "physical_PCB_records_all_equal": true,
+  "all_other_native_records_equal": true,
+  "all_96_numbered_supplier_pad_centers_match": true,
+  "maximum_pad_center_residual_mm": 5.955433342649105e-14,
+  "wrong_180_degree_control_residual_mm": 13.599877177652411,
+  "swapped_A1_A2_control_residual_mm": 0.799845999999989,
+  "CPL_unchanged": true,
+  "CPL_sha256": "ec2708abbc1ae9bd90a39f082cef1db6c0799429355874efed88fdfa6a195de3",
+  "candidate_BOM_sha256": "60dd9bb98a34830600b43489e2e040c12019ebf49f3239b904724e8c85560d84",
+  "nominal_manufacturer_body_mm": [
+    7.5,
+    13.3
+  ],
+  "maximum_manufacturer_body_mm": [
+    7.6,
+    13.4
+  ],
+  "current_VRP_maximum_body_mm": [
+    8.1,
+    14.1
+  ],
+  "candidate_body_contained_in_existing_body_envelope": true,
+  "manufacturer_ball_diameter_mm": [
+    0.45,
+    0.55
+  ],
+  "native_pad_diameter_mm": [
+    0.3940048
+  ],
+  "supplier_reference_pad_diameter_mm": [
+    0.350012
+  ],
+  "supplier_reference_land_diameter_is_not_identical": true,
+  "A15_to_M7_can_remain_as_physically_routed": true,
+  "NC_basis": "Samsung K4B4G1646E Rev1.1 page8: NC - No internal electrical connection is present. The candidate has no A15 function; no DRAM short/input is created by the existing external trace.",
+  "primary_pinmap_page": 6,
+  "primary_package_page": 7,
+  "primary_functions_page": 8,
+  "primary_pdf_sha256": "bc8db23bf9c3608d98446cb6a9a2594514e78f168738ea80ca9b24382effd013",
+  "supplier_CAD_sha256": "a5680f4a15cf64d4590795407ba62922623f2013e7b6acd4ae031f186174cd1e",
+  "supplier_CAD_source": "JLCEDA/EasyEDA Official Library; https://lceda.cn/ ; https://easyeda.com/",
+  "supplier_CAD_url": "https://easyeda.com/api/products/C2940213/components",
+  "stock_and_prices": {
+    "code": "C2940213",
+    "mpn": "K4B4G1646E-BYMA",
+    "stock_display": 1877,
+    "available": 1871,
+    "price_usd": {
+      "2": 13.5278,
+      "10": 12.73,
+      "50": 11.351,
+      "100": 9.4429
+    },
+    "at_utc": "2026-12-20T23:41:41.456810+00:00",
+    "source": "https://jlcpcb.com/partdetail/C2940213"
+  },
+  "boot_configuration_changes_required": [
+    "15 row bits,512MiB RAM size",
+    "DDR3L-800 x16 tFAW50ns via EMIF T_RRD>=4",
+    "DDR3L-800 tRAS37.5ns and tRC52.5ns conservative downbin timing",
+    "SPL memory-size check, U-Boot and Linux memory-node consistency"
+  ],
+  "land_stencil_reflow_process_acceptance_not_established": true,
+  "hardware_tested": false,
+  "old_release_files_not_overwritten": true
+}

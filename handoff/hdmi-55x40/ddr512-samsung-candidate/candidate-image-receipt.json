@@ -1,0 +1,20 @@
+{
+  "method": "Rebuilt MLO/u-boot.img, cross-compiled board DTB, update exact retained FAT via mcopy, replace only FAT range of pinned MS108 image; unchanged kernel and entire rootfs partition. Not full kernel/Buildroot rebuild.",
+  "baseCompressedSha256": "0ec0f595c46c0afe608773fa8bfd191baac744631d38722dde68611346b35d6e",
+  "baseRawSha256": "b243d8e6b82398ad724a7f521c072ffb2218abc4b38f42ef07a136aa74c0915b",
+  "baseBootFilesystemMatchesRetainedBuild": true,
+  "newRawSha256": "5ae393514ae8fd0ab799f4ee8afbf4eaa403b553bbd7dfa7797b8e425fec45b1",
+  "newCompressedSha256": "ea391ee582d921a15b0e0ca37a3a68a78fabc2765b8d76f75a311aafa5645b72",
+  "unchangedRootfsPartitionSha256": "dbbdcc1073ef5565a04c10e6a3a23e8a2e8c1d39d931999426bf3a531646dd48",
+  "sizeBytes": 202375168,
+  "hardwareBootTested": false,
+  "parts": {
+    "MLO": "c41e207f543f261f63b2eb29f2897e301329ccd44cc299f743092a9526e7b8bd",
+    "u-boot.img": "e9bdab99629fdd4e6a0a49b29558fb7239f1ea8b7348a84b3df4f8ce7fd1a353",
+    "am3354-cm4.dtb": "73367c9c2c45ef9e7958a4d4628d782626cf97f4d229edfabb95b10177577ec1",
+    "u-boot-spl.bin": "b7564957390153ab2a19f1e459ff0c0e016f5993ddedbd350ddde542255bc686",
+    "boot.vfat": "7e98c3a74c7fbd5905818a625d25b1285b693ae3a495435b37988154166fe9f2",
+    "zImage": "3c61b33781524035cd3688228e1284129d5f18ccc97eed1eea43e8f86be0fda6",
+    "rootfs.ext4": "dbbdcc1073ef5565a04c10e6a3a23e8a2e8c1d39d931999426bf3a531646dd48"
+  }
+}

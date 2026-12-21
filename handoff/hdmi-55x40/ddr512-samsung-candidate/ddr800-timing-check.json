@@ -1,0 +1,81 @@
+{
+  "clock_MHz": 400,
+  "period_ns": 2.5,
+  "configuration": "0x61c05332",
+  "row_bits": 15,
+  "columns": 10,
+  "banks": 8,
+  "width_bits": 16,
+  "capacity_bytes": 536870912,
+  "old_TIM1": "0x0aaad4db",
+  "new_TIM1": "0x0aaae523",
+  "TIM2": "0x268f7fda",
+  "TIM3": "0x501f88bf",
+  "reference_refresh": "0x618",
+  "units": "ns",
+  "source": "Samsung K4B4G1646E Rev1.1 DDR3-800/x16 tables; TI SPRUH73Q Table7-228",
+  "checks": [
+    {
+      "parameter": "tRP",
+      "actual_ns": 15.0,
+      "minimum_ns": 15,
+      "passed": true
+    },
+    {
+      "parameter": "tRCD",
+      "actual_ns": 15.0,
+      "minimum_ns": 15,
+      "passed": true
+    },
+    {
+      "parameter": "tWR",
+      "actual_ns": 15.0,
+      "minimum_ns": 15,
+      "passed": true
+    },
+    {
+      "parameter": "tRAS",
+      "actual_ns": 37.5,
+      "minimum_ns": 37.5,
+      "passed": true
+    },
+    {
+      "parameter": "tRC",
+      "actual_ns": 52.5,
+      "minimum_ns": 52.5,
+      "passed": true
+    },
+    {
+      "parameter": "tRRD",
+      "actual_ns": 12.5,
+      "minimum_ns": 10,
+      "passed": true
+    },
+    {
+      "parameter": "tWTR",
+      "actual_ns": 10.0,
+      "minimum_ns": 10,
+      "passed": true
+    },
+    {
+      "parameter": "tFAW",
+      "actual_ns": 50.0,
+      "minimum_ns": 50,
+      "passed": true,
+      "original_TIM1_negative_control_rejected": true
+    },
+    {
+      "parameter": "tRFC",
+      "actual_ns": 350.0,
+      "minimum_ns": 260,
+      "passed": true
+    },
+    {
+      "parameter": "tXSNR",
+      "actual_ns": 360.0,
+      "minimum_ns": 270,
+      "passed": true
+    }
+  ],
+  "hardware_tested": false
+}

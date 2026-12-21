@@ -1,0 +1,31 @@
+{
+  "scope": "Samsung512 static analytical configuration/capacitance/Rext sensitivities only; unchanged stock math and thresholds. Not measured qualification.",
+  "command": [
+    "/workspace/hdmi-exact/venv/bin/python",
+    "/workspace/hdmi-ddr512-candidate/si-run/si/ddr_samsung512.py"
+  ],
+  "scriptSha256": "4cdd17c5b69a38c23845606da751d250f37589174032a8342a9ef10fdc664b69",
+  "sourceCaseContractSha256": "9cd133be2451c05b9f08094bdcdf644f0339cdfe3710740505f84fc45799b9a0",
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "DDR_STACKUP": "JLC06101H-3313",
+    "NB": "100",
+    "DQ_BITS": "120"
+  },
+  "guardBytes": 134217728,
+  "memoryCapBytes": 8589934592,
+  "started": 1797810903.569037,
+  "state": "completed",
+  "hardwareTested": false,
+  "pid": 36932,
+  "exitCode": 0,
+  "elapsedSeconds": 294.30759620666504,
+  "maxChildRssKiB": 413800,
+  "minimumFreeBytes": 208769024,
+  "logSha256": "75aa5224d645fb2f0a43a8c0e762df7283c98aad0885e5a80c886e70c9ca6cd9",
+  "analyticalAllRequestedStaticCasesPass": true,
+  "evaluatedCases": 200,
+  "DQSanalogWaveformCoverage": false
+}

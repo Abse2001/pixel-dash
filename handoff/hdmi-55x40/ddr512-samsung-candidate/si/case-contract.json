@@ -1,0 +1,69 @@
+{
+  "scope": "Samsung K4B4G1646E-BYMA candidate static sensitivity, exact unchanged route inputs. Assumed package partition and CPU Ron/ramp; not full DQS/ODT/PVT/bench qualification.",
+  "nativeSha256": "f7be92ecf61745f554e85f63db266dd3a9e926de6df664dfc36c6575909071fe",
+  "addrWriteRonOhm": [
+    49.104594,
+    49.9,
+    50.701394
+  ],
+  "clockRonOhm": [
+    43.21204272,
+    43.912,
+    44.61722672
+  ],
+  "readDramRonOhm": [
+    40.0
+  ],
+  "staticWriteRttOhm": [
+    120.0,
+    60.0
+  ],
+  "addrCdiePf": [
+    0.25,
+    0.8
+  ],
+  "clockCdiePf": [
+    0.3,
+    1.1
+  ],
+  "writeCdiePf": [
+    0.9,
+    2.0
+  ],
+  "readCpuCdiePf": [
+    2.5
+  ],
+  "stockSourceRampsPs": {
+    "addr": 250,
+    "clock": 200,
+    "data": 150
+  },
+  "bitCounts": {
+    "addr": 100,
+    "clock": 80,
+    "data": 120
+  },
+  "patterns": "Unmodified stockselection and PRBS/aggressorpatterns; allstockvictims",
+  "packagePartition": "Existing0.5pF receiverPCBnode plus1.5nH beforeCdie; primarywholeballcap minus0.5 is a declaredapproximation, not deembedding",
+  "DQSanalogWaveformCoverage": false,
+  "DQSscope": "Stock onlyusesDQSrouteflight as DQtimingreference. CK43.912Ohm waveform cases do not implyDQSanalogcoverage.",
+  "dynamicODTtransitionModeled": false,
+  "temperatureScope": "Ronendpoints deriveinitial1%+100ppm/60K resistorfactor only; notIOcalibration/PVT-guaranteedRon",
+  "readCpuCapPrimaryBoundEstablished": false,
+  "numericSlowSlewGuaranteeEstablished": false,
+  "wholeBallCapacitancePf": {
+    "address": [
+      0.75,
+      1.3
+    ],
+    "clock": [
+      0.8,
+      1.6
+    ],
+    "DQ": [
+      1.4,
+      2.5
+    ]
+  },
+  "capacitanceSource": "Samsung K4B4G1646E Rev1.1 page42 Table45 DDR3L-800; minimum/maximum whole-ball loading. Model subtracts fixed0.5pF board receiver node; this is not calibrated package extraction."
+}
