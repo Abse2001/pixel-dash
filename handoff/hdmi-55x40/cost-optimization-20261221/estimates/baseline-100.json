@@ -1,0 +1,3438 @@
+{
+  "currency": "USD",
+  "priceTableVersion": "2026-12-20",
+  "order": {
+    "quantity": 100,
+    "assembledQuantity": 100,
+    "assembly": "standard",
+    "surfaceFinish": "enig",
+    "carrier": "ups"
+  },
+  "features": {
+    "widthMm": 55,
+    "heightMm": 40,
+    "numLayers": 6,
+    "thicknessMm": 1,
+    "material": "fr4",
+    "stiffenerCount": 0,
+    "viaCount": 1027,
+    "smallestVia": {
+      "holeDiameterMm": 0.15,
+      "padDiameterMm": 0.25
+    },
+    "viaSizes": [
+      {
+        "holeDiameterMm": 0.15,
+        "padDiameterMm": 0.25
+      },
+      {
+        "holeDiameterMm": 0.15,
+        "padDiameterMm": 0.3
+      },
+      {
+        "holeDiameterMm": 0.15,
+        "padDiameterMm": 0.359994
+      },
+      {
+        "holeDiameterMm": 0.15,
+        "padDiameterMm": 0.394005
+      }
+    ],
+    "holeCount": 1031,
+    "minTraceWidthMm": 0.09,
+    "sidesWithComponents": [
+      "top",
+      "bottom"
+    ],
+    "smtJointsPerBoard": 1332
+  },
+  "destination": {
+    "country": "US",
+    "importTaxRate": 0.35,
+    "salesTaxRate": 0.08625,
+    "isDefaultSalesTaxRate": true,
+    "note": "Shipping and taxes assume delivery to the United States with duties paid: 35% import duties and 8.625% sales tax (the rate on tscircuit's orders; it depends on the delivery address). Other destinations are not modelled."
+  },
+  "summary": {
+    "rows": [
+      {
+        "key": "fabrication",
+        "label": "PCB fabrication, 100 boards",
+        "total": 180.47,
+        "lowTotal": 180.47,
+        "highTotal": 180.47,
+        "perBoard": 1.8,
+        "perBoardUnit": "pcb"
+      },
+      {
+        "key": "additional_fees",
+        "label": "Additional fees (2)",
+        "total": 80.87,
+        "lowTotal": 80.87,
+        "highTotal": 80.87,
+        "perBoard": 0.81,
+        "perBoardUnit": "assembled_board",
+        "note": "JLC recorded min_via, JLC recorded kelvin_test"
+      },
+      {
+        "key": "assembly",
+        "label": "Assembly, Standard PCBA",
+        "total": 503.5,
+        "lowTotal": 371.5,
+        "highTotal": 503.5,
+        "perBoard": 5.04,
+        "perBoardUnit": "assembled_board",
+        "note": "Economic PCBA is not available: Economic PCBA assembles one side only and this board has parts on both sides; Economic PCBA is offered up to 50 assembled boards, not 100; 5 parts are Standard-only because Economic PCBA's smallest package is 0402: R_ZQ,R_LCD_TERM8,R_LCD_TERM12_TRIAL,R_LCD_TERM10 (C155745, 0201); C_VREF_DQ,C_VREF_CA,C_HS_RAM_A8,C_HS_RAM_F1,C_HS_RAM_H9,C_HS_CPU_U1,C_HS_CPU_U2,C_HS_CPU_U3,C_HS_CPU_U4,C_HS_CPU_U5,C_HS_CPU_U6,C_HS_CPU_U7,C_HS_CPU_U8,C_RETURN_DDR_1,C_RETURN_DDR_2,C_RETURN_DDR_3,C_HDMI_P1,C_HDMI_P8,C_HDMI_P13,C_HDMI_P18,C_HDMI_P19,C_HDMI_P34,C_HDMI_P35,C_HDMI_AVDD12_28,C_HDMI_AVDD12_23,C_HDMI_AVDD33 (C386070, 0201); R_SYSBOOT0,R_SYSBOOT1,R_SYSBOOT2,R_SYSBOOT3,R_SYSBOOT4,R_SYSBOOT5,R_SYSBOOT6,R_SYSBOOT7,R_SYSBOOT8,R_SYSBOOT9,R_SYSBOOT10,R_SYSBOOT11,R_SYSBOOT12,R_SYSBOOT13,R_SYSBOOT14,R_SYSBOOT15 (C295785, 0201); R_LCD_RC6,R_LCD_RC9,R_LCD_RC15,R_LCD_RC2,R_LCD_RC11,R_LCD_PCLK_SRC,R_LCD_HSYNC_RC,R_LCD_DE_DAMP,R_SYSBOOT3_DAMP,R_SYSBOOT5_DAMP,R_SYSBOOT14_DAMP,R_SYSBOOT7_DAMP (C295794, 0201); C_LCD_DE_DAMP,C_LCD_VSYNC_DAMP,C_SYSBOOT3_DAMP,C_SYSBOOT7_DAMP (C76923, 0201)"
+      },
+      {
+        "key": "parts",
+        "label": "Parts",
+        "total": 3254.95,
+        "lowTotal": 2925.77,
+        "highTotal": 3580.44,
+        "perBoard": 32.55,
+        "perBoardUnit": "assembled_board",
+        "note": "Parts for 100 boards (53 unique)"
+      },
+      {
+        "key": "shipping",
+        "label": "Est. freight only, UPS Express Saver (DDP) 7.568kg",
+        "total": 97.75,
+        "lowTotal": 68.43,
+        "highTotal": 136.85,
+        "perBoard": 0.98,
+        "perBoardUnit": "assembled_board",
+        "note": "Duties, fees and taxes are listed separately. Confirm freight at checkout."
+      },
+      {
+        "key": "import_taxes",
+        "label": "Import duties and taxes (35% of merchandise)",
+        "total": 1406.93,
+        "lowTotal": 1245.51,
+        "highTotal": 1520.85,
+        "perBoard": 14.07,
+        "perBoardUnit": "assembled_board"
+      },
+      {
+        "key": "disbursement_fee",
+        "label": "Duty and tax disbursement fee",
+        "total": 4.44,
+        "lowTotal": 4.44,
+        "highTotal": 4.44,
+        "perBoard": 0.04,
+        "perBoardUnit": "assembled_board"
+      },
+      {
+        "key": "sales_tax",
+        "label": "Sales tax (8.625% of merchandise)",
+        "total": 346.71,
+        "lowTotal": 306.93,
+        "highTotal": 374.78,
+        "perBoard": 3.47,
+        "perBoardUnit": "assembled_board"
+      }
+    ],
+    "grandTotal": {
+      "key": "grand_total",
+      "label": "Grand total",
+      "total": 5875.62,
+      "lowTotal": 5183.92,
+      "highTotal": 6382.2,
+      "perBoard": 58.76,
+      "perBoardUnit": "assembled_board"
+    }
+  },
+  "fabricationLineItems": [
+    {
+      "category": "fabrication",
+      "key": "recorded_engineering",
+      "label": "JLC recorded engineering",
+      "cost": 66,
+      "lowCost": 66,
+      "highCost": 66,
+      "confidence": "quoted",
+      "note": "Recorded live JLCPCB 1.0mm six-layer 55x40 unit plus temporary 70x71 handling quote, before checkout/review. Explicit supplemental fabrication input."
+    },
+    {
+      "category": "fabrication",
+      "key": "recorded_ENIG",
+      "label": "JLC recorded ENIG",
+      "cost": 28.1,
+      "lowCost": 28.1,
+      "highCost": 28.1,
+      "confidence": "quoted",
+      "note": "Recorded live JLCPCB 1.0mm six-layer 55x40 unit plus temporary 70x71 handling quote, before checkout/review. Explicit supplemental fabrication input."
+    },
+    {
+      "category": "fabrication",
+      "key": "recorded_material",
+      "label": "JLC recorded material",
+      "cost": 5.77,
+      "lowCost": 5.77,
+      "highCost": 5.77,
+      "confidence": "quoted",
+      "note": "Recorded live JLCPCB 1.0mm six-layer 55x40 unit plus temporary 70x71 handling quote, before checkout/review. Explicit supplemental fabrication input."
+    },
+    {
+      "category": "fabrication",
+      "key": "recorded_board",
+      "label": "JLC recorded board",
+      "cost": 57.6,
+      "lowCost": 57.6,
+      "highCost": 57.6,
+      "confidence": "quoted",
+      "note": "Recorded live JLCPCB 1.0mm six-layer 55x40 unit plus temporary 70x71 handling quote, before checkout/review. Explicit supplemental fabrication input."
+    },
+    {
+      "category": "fabrication",
+      "key": "recorded_testing",
+      "label": "JLC recorded testing",
+      "cost": 20.7,
+      "lowCost": 20.7,
+      "highCost": 20.7,
+      "confidence": "quoted",
+      "note": "Recorded live JLCPCB 1.0mm six-layer 55x40 unit plus temporary 70x71 handling quote, before checkout/review. Explicit supplemental fabrication input."
+    },
+    {
+      "category": "fabrication",
+      "key": "recorded_film",
+      "label": "JLC recorded film",
+      "cost": 2.3,
+      "lowCost": 2.3,
+      "highCost": 2.3,
+      "confidence": "quoted",
+      "note": "Recorded live JLCPCB 1.0mm six-layer 55x40 unit plus temporary 70x71 handling quote, before checkout/review. Explicit supplemental fabrication input."
+    }
+  ],
+  "fabricationTotal": 180.47,
+  "fabricationPerBoard": 1.8,
+  "additionalFees": [
+    {
+      "category": "additional_fee",
+      "key": "recorded_min_via",
+      "label": "JLC recorded min_via",
+      "cost": 57.75,
+      "lowCost": 57.75,
+      "highCost": 57.75,
+      "confidence": "quoted",
+      "reason": "Recorded live JLCPCB 1.0mm six-layer 55x40 unit plus temporary 70x71 handling quote, before checkout/review. Explicit supplemental fabrication input.",
+      "howToAvoid": "Retain required original fabrication process; no design changes proposed."
+    },
+    {
+      "category": "additional_fee",
+      "key": "recorded_kelvin_test",
+      "label": "JLC recorded kelvin_test",
+      "cost": 23.12,
+      "lowCost": 23.12,
+      "highCost": 23.12,
+      "confidence": "quoted",
+      "reason": "Recorded live JLCPCB 1.0mm six-layer 55x40 unit plus temporary 70x71 handling quote, before checkout/review. Explicit supplemental fabrication input.",
+      "howToAvoid": "Retain required original fabrication process; no design changes proposed."
+    }
+  ],
+  "additionalFeesTotal": 80.87,
+  "assemblyOptions": [
+    {
+      "assembly": "economic",
+      "unavailableReasons": [
+        "Economic PCBA assembles one side only and this board has parts on both sides",
+        "Economic PCBA is offered up to 50 assembled boards, not 100",
+        "5 parts are Standard-only because Economic PCBA's smallest package is 0402: R_ZQ,R_LCD_TERM8,R_LCD_TERM12_TRIAL,R_LCD_TERM10 (C155745, 0201); C_VREF_DQ,C_VREF_CA,C_HS_RAM_A8,C_HS_RAM_F1,C_HS_RAM_H9,C_HS_CPU_U1,C_HS_CPU_U2,C_HS_CPU_U3,C_HS_CPU_U4,C_HS_CPU_U5,C_HS_CPU_U6,C_HS_CPU_U7,C_HS_CPU_U8,C_RETURN_DDR_1,C_RETURN_DDR_2,C_RETURN_DDR_3,C_HDMI_P1,C_HDMI_P8,C_HDMI_P13,C_HDMI_P18,C_HDMI_P19,C_HDMI_P34,C_HDMI_P35,C_HDMI_AVDD12_28,C_HDMI_AVDD12_23,C_HDMI_AVDD33 (C386070, 0201); R_SYSBOOT0,R_SYSBOOT1,R_SYSBOOT2,R_SYSBOOT3,R_SYSBOOT4,R_SYSBOOT5,R_SYSBOOT6,R_SYSBOOT7,R_SYSBOOT8,R_SYSBOOT9,R_SYSBOOT10,R_SYSBOOT11,R_SYSBOOT12,R_SYSBOOT13,R_SYSBOOT14,R_SYSBOOT15 (C295785, 0201); R_LCD_RC6,R_LCD_RC9,R_LCD_RC15,R_LCD_RC2,R_LCD_RC11,R_LCD_PCLK_SRC,R_LCD_HSYNC_RC,R_LCD_DE_DAMP,R_SYSBOOT3_DAMP,R_SYSBOOT5_DAMP,R_SYSBOOT14_DAMP,R_SYSBOOT7_DAMP (C295794, 0201); C_LCD_DE_DAMP,C_LCD_VSYNC_DAMP,C_SYSBOOT3_DAMP,C_SYSBOOT7_DAMP (C76923, 0201)"
+      ],
+      "lineItems": [],
+      "total": 0,
+      "lowTotal": 0,
+      "highTotal": 0,
+      "perBoard": 0,
+      "warnings": []
+    },
+    {
+      "assembly": "standard",
+      "unavailableReasons": [],
+      "lineItems": [
+        {
+          "category": "assembly",
+          "key": "setup",
+          "label": "Setup fee (both sides)",
+          "cost": 51.12,
+          "lowCost": 51.12,
+          "highCost": 51.12,
+          "confidence": "published"
+        },
+        {
+          "category": "assembly",
+          "key": "stencil",
+          "label": "Stencil",
+          "cost": 16.42,
+          "lowCost": 16.42,
+          "highCost": 16.42,
+          "confidence": "published"
+        },
+        {
+          "category": "assembly",
+          "key": "feeder_loading",
+          "label": "Parts loading (51 unique parts)",
+          "cost": 78.03,
+          "lowCost": 78.03,
+          "highCost": 78.03,
+          "confidence": "published"
+        },
+        {
+          "category": "assembly",
+          "key": "packaging",
+          "label": "Packaging",
+          "cost": 0.5,
+          "lowCost": 0.5,
+          "highCost": 0.5,
+          "confidence": "published"
+        },
+        {
+          "category": "assembly",
+          "key": "xray",
+          "label": "X-ray inspection (400 BGA/LGA/QFN placements)",
+          "cost": 132,
+          "lowCost": 0,
+          "highCost": 132,
+          "confidence": "published",
+          "note": "Optional on the order form"
+        },
+        {
+          "category": "assembly",
+          "key": "smt_placement",
+          "label": "SMT placement (133200 joints)",
+          "cost": 213.12,
+          "lowCost": 213.12,
+          "highCost": 213.12,
+          "confidence": "published"
+        },
+        {
+          "category": "assembly",
+          "key": "through_hole",
+          "label": "Through-hole soldering (500 joints)",
+          "cost": 11.86,
+          "lowCost": 11.86,
+          "highCost": 11.86,
+          "confidence": "quoted"
+        },
+        {
+          "category": "assembly",
+          "key": "confirm_parts_placement",
+          "label": "Confirm parts placement",
+          "cost": 0.45,
+          "lowCost": 0.45,
+          "highCost": 0.45,
+          "confidence": "published"
+        },
+        {
+          "category": "components",
+          "key": "components",
+          "label": "Parts for 100 boards (53 unique)",
+          "cost": 3254.95,
+          "lowCost": 2925.77,
+          "highCost": 3580.44,
+          "confidence": "calibrated",
+          "note": "Estimated spares for 39 of 53 part types"
+        }
+      ],
+      "total": 3758.45,
+      "lowTotal": 3297.27,
+      "highTotal": 4083.94,
+      "perBoard": 37.58,
+      "warnings": [
+        "U1: C128768 has 27 in stock at JLCPCB, 100 needed",
+        "Q_CARRIER_DISCHARGE: C2960346 has 0 in stock at JLCPCB, 104 needed"
+      ]
+    }
+  ],
+  "assemblyTotal": 3758.45,
+  "lineItems": [
+    {
+      "category": "fabrication",
+      "key": "recorded_engineering",
+      "label": "JLC recorded engineering",
+      "cost": 66,
+      "lowCost": 66,
+      "highCost": 66,
+      "confidence": "quoted",
+      "note": "Recorded live JLCPCB 1.0mm six-layer 55x40 unit plus temporary 70x71 handling quote, before checkout/review. Explicit supplemental fabrication input."
+    },
+    {
+      "category": "fabrication",
+      "key": "recorded_ENIG",
+      "label": "JLC recorded ENIG",
+      "cost": 28.1,
+      "lowCost": 28.1,
+      "highCost": 28.1,
+      "confidence": "quoted",
+      "note": "Recorded live JLCPCB 1.0mm six-layer 55x40 unit plus temporary 70x71 handling quote, before checkout/review. Explicit supplemental fabrication input."
+    },
+    {
+      "category": "fabrication",
+      "key": "recorded_material",
+      "label": "JLC recorded material",
+      "cost": 5.77,
+      "lowCost": 5.77,
+      "highCost": 5.77,
+      "confidence": "quoted",
+      "note": "Recorded live JLCPCB 1.0mm six-layer 55x40 unit plus temporary 70x71 handling quote, before checkout/review. Explicit supplemental fabrication input."
+    },
+    {
+      "category": "fabrication",
+      "key": "recorded_board",
+      "label": "JLC recorded board",
+      "cost": 57.6,
+      "lowCost": 57.6,
+      "highCost": 57.6,
+      "confidence": "quoted",
+      "note": "Recorded live JLCPCB 1.0mm six-layer 55x40 unit plus temporary 70x71 handling quote, before checkout/review. Explicit supplemental fabrication input."
+    },
+    {
+      "category": "fabrication",
+      "key": "recorded_testing",
+      "label": "JLC recorded testing",
+      "cost": 20.7,
+      "lowCost": 20.7,
+      "highCost": 20.7,
+      "confidence": "quoted",
+      "note": "Recorded live JLCPCB 1.0mm six-layer 55x40 unit plus temporary 70x71 handling quote, before checkout/review. Explicit supplemental fabrication input."
+    },
+    {
+      "category": "fabrication",
+      "key": "recorded_film",
+      "label": "JLC recorded film",
+      "cost": 2.3,
+      "lowCost": 2.3,
+      "highCost": 2.3,
+      "confidence": "quoted",
+      "note": "Recorded live JLCPCB 1.0mm six-layer 55x40 unit plus temporary 70x71 handling quote, before checkout/review. Explicit supplemental fabrication input."
+    },
+    {
+      "category": "additional_fee",
+      "key": "recorded_min_via",
+      "label": "JLC recorded min_via",
+      "cost": 57.75,
+      "lowCost": 57.75,
+      "highCost": 57.75,
+      "confidence": "quoted",
+      "reason": "Recorded live JLCPCB 1.0mm six-layer 55x40 unit plus temporary 70x71 handling quote, before checkout/review. Explicit supplemental fabrication input.",
+      "howToAvoid": "Retain required original fabrication process; no design changes proposed."
+    },
+    {
+      "category": "additional_fee",
+      "key": "recorded_kelvin_test",
+      "label": "JLC recorded kelvin_test",
+      "cost": 23.12,
+      "lowCost": 23.12,
+      "highCost": 23.12,
+      "confidence": "quoted",
+      "reason": "Recorded live JLCPCB 1.0mm six-layer 55x40 unit plus temporary 70x71 handling quote, before checkout/review. Explicit supplemental fabrication input.",
+      "howToAvoid": "Retain required original fabrication process; no design changes proposed."
+    },
+    {
+      "category": "assembly",
+      "key": "setup",
+      "label": "Setup fee (both sides)",
+      "cost": 51.12,
+      "lowCost": 51.12,
+      "highCost": 51.12,
+      "confidence": "published"
+    },
+    {
+      "category": "assembly",
+      "key": "stencil",
+      "label": "Stencil",
+      "cost": 16.42,
+      "lowCost": 16.42,
+      "highCost": 16.42,
+      "confidence": "published"
+    },
+    {
+      "category": "assembly",
+      "key": "feeder_loading",
+      "label": "Parts loading (51 unique parts)",
+      "cost": 78.03,
+      "lowCost": 78.03,
+      "highCost": 78.03,
+      "confidence": "published"
+    },
+    {
+      "category": "assembly",
+      "key": "packaging",
+      "label": "Packaging",
+      "cost": 0.5,
+      "lowCost": 0.5,
+      "highCost": 0.5,
+      "confidence": "published"
+    },
+    {
+      "category": "assembly",
+      "key": "xray",
+      "label": "X-ray inspection (400 BGA/LGA/QFN placements)",
+      "cost": 132,
+      "lowCost": 0,
+      "highCost": 132,
+      "confidence": "published",
+      "note": "Optional on the order form"
+    },
+    {
+      "category": "assembly",
+      "key": "smt_placement",
+      "label": "SMT placement (133200 joints)",
+      "cost": 213.12,
+      "lowCost": 213.12,
+      "highCost": 213.12,
+      "confidence": "published"
+    },
+    {
+      "category": "assembly",
+      "key": "through_hole",
+      "label": "Through-hole soldering (500 joints)",
+      "cost": 11.86,
+      "lowCost": 11.86,
+      "highCost": 11.86,
+      "confidence": "quoted"
+    },
+    {
+      "category": "assembly",
+      "key": "confirm_parts_placement",
+      "label": "Confirm parts placement",
+      "cost": 0.45,
+      "lowCost": 0.45,
+      "highCost": 0.45,
+      "confidence": "published"
+    },
+    {
+      "category": "components",
+      "key": "components",
+      "label": "Parts for 100 boards (53 unique)",
+      "cost": 3254.95,
+      "lowCost": 2925.77,
+      "highCost": 3580.44,
+      "confidence": "calibrated",
+      "note": "Estimated spares for 39 of 53 part types"
+    }
+  ],
+  "bom": [
+    {
+      "designators": [
+        "U1"
+      ],
+      "quantity": 1,
+      "comment": "AM3354BZCZD80",
+      "requestedJlcPartNumber": "C128768",
+      "part": {
+        "lcsc": "C128768",
+        "mfr": "AM3354BZCZD80",
+        "package": "NFBGA-324",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 9.0294,
+        "stock": 27,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 9.0294
+          },
+          {
+            "fromQuantity": 10,
+            "unitPrice": 7.2727
+          },
+          {
+            "fromQuantity": 30,
+            "unitPrice": 6.203
+          },
+          {
+            "fromQuantity": 126,
+            "unitPrice": 5.306
+          },
+          {
+            "fromQuantity": 128,
+            "unitPrice": 5.306
+          },
+          {
+            "fromQuantity": 130,
+            "unitPrice": 5.306
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 324,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "U_DDR"
+      ],
+      "quantity": 1,
+      "comment": "K4B4G1646E-BYMA",
+      "requestedJlcPartNumber": "C2940213",
+      "part": {
+        "lcsc": "C2940213",
+        "mfr": "K4B4G1646E-BYMA",
+        "package": "FBGA-96",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 13.5278,
+        "stock": 1871,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 13.5278
+          },
+          {
+            "fromQuantity": 10,
+            "unitPrice": 12.73
+          },
+          {
+            "fromQuantity": 30,
+            "unitPrice": 11.351
+          },
+          {
+            "fromQuantity": 100,
+            "unitPrice": 9.4429
+          },
+          {
+            "fromQuantity": 102,
+            "unitPrice": 9.4429
+          },
+          {
+            "fromQuantity": 104,
+            "unitPrice": 9.4429
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 96,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "J1",
+        "J2"
+      ],
+      "quantity": 2,
+      "comment": "DF40C-100DP-0.4V(51)",
+      "requestedJlcPartNumber": "C531031",
+      "part": {
+        "lcsc": "C531031",
+        "mfr": "DF40C-100DP-0.4V(51)",
+        "package": "SMD,P=0.4mm",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 1.9831,
+        "stock": 7395,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 1.9831
+          },
+          {
+            "fromQuantity": 10,
+            "unitPrice": 1.773
+          },
+          {
+            "fromQuantity": 30,
+            "unitPrice": 1.6249
+          },
+          {
+            "fromQuantity": 100,
+            "unitPrice": 1.4881
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 1.3351
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 1.309
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 104,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "Y_OSC0"
+      ],
+      "quantity": 1,
+      "comment": "TXM24M0004322DBCDO00T",
+      "requestedJlcPartNumber": "C362341",
+      "part": {
+        "lcsc": "C362341",
+        "mfr": "TXM24M0004322DBCDO00T",
+        "package": "SMD3225-4P",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0753,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0753
+          },
+          {
+            "fromQuantity": 100,
+            "unitPrice": 0.0594
+          },
+          {
+            "fromQuantity": 300,
+            "unitPrice": 0.0515
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0412
+          },
+          {
+            "fromQuantity": 6000,
+            "unitPrice": 0.0364
+          },
+          {
+            "fromQuantity": 9000,
+            "unitPrice": 0.034
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 4,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "C_OSC0_IN",
+        "C_OSC0_OUT",
+        "C_LCD_RC6",
+        "C_LCD_RC9",
+        "C_LCD_RC11",
+        "C_LCD_HSYNC_RC"
+      ],
+      "quantity": 6,
+      "comment": "0402CG150F500NT",
+      "requestedJlcPartNumber": "C285151",
+      "part": {
+        "lcsc": "C285151",
+        "mfr": "0402CG150F500NT",
+        "package": "0402",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.01,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.01
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 0.0079
+          },
+          {
+            "fromQuantity": 1500,
+            "unitPrice": 0.0067
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0054
+          },
+          {
+            "fromQuantity": 20000,
+            "unitPrice": 0.0048
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0044
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "U_PMIC"
+      ],
+      "quantity": 1,
+      "comment": "TPS65217DRSLT",
+      "requestedJlcPartNumber": "C544571",
+      "part": {
+        "lcsc": "C544571",
+        "mfr": "TPS65217DRSLT",
+        "package": "VQFN-48-EP(6x6)",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 8.16,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 8.16
+          },
+          {
+            "fromQuantity": 10,
+            "unitPrice": 6.316
+          },
+          {
+            "fromQuantity": 25,
+            "unitPrice": 5.8548
+          },
+          {
+            "fromQuantity": 100,
+            "unitPrice": 5.3484
+          },
+          {
+            "fromQuantity": 250,
+            "unitPrice": 5.10692
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 4.96138
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 49,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "C_PMIC_IN1",
+        "C_PMIC_IN2",
+        "C_PMIC_OUT1",
+        "C_PMIC_OUT2",
+        "C_PMIC_IN3",
+        "C_PMIC_OUT3",
+        "C_PMIC_AC1",
+        "C_PMIC_SYS1",
+        "C_PMIC_SYS2",
+        "C_PMIC_LDOIN",
+        "C_PMIC_AC2",
+        "C_LS_IN",
+        "C_PMIC_LS1",
+        "C_PMIC_LS2",
+        "C_PMIC_BYP",
+        "C_CM4_3V3_OUT",
+        "C_CM4_1V8_OUT",
+        "C_BULK_DDR_CPU1",
+        "C_BULK_DDR_CPU2",
+        "C_BULK_DDR_RAM1",
+        "C_BULK_DDR_RAM2",
+        "C_BULK_CORE1",
+        "C_BULK_CORE2",
+        "C_BULK_MPU",
+        "C_BULK_3V3",
+        "C_BULK_1V8",
+        "C_BULK_1V8_2",
+        "C_GPIO_LDO_IN",
+        "C_BANK2_BULK"
+      ],
+      "quantity": 29,
+      "comment": "CL10A106KP8NNNC",
+      "requestedJlcPartNumber": "C19702",
+      "part": {
+        "lcsc": "C19702",
+        "mfr": "CL10A106KP8NNNC",
+        "package": "0603",
+        "isBasic": true,
+        "isPreferred": false,
+        "unitPrice": 0.0297,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0297
+          },
+          {
+            "fromQuantity": 200,
+            "unitPrice": 0.022
+          },
+          {
+            "fromQuantity": 600,
+            "unitPrice": 0.0186
+          },
+          {
+            "fromQuantity": 4000,
+            "unitPrice": 0.016
+          },
+          {
+            "fromQuantity": 8000,
+            "unitPrice": 0.015
+          },
+          {
+            "fromQuantity": 20000,
+            "unitPrice": 0.0143
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "L_PMIC1",
+        "L_PMIC2",
+        "L_PMIC3",
+        "L_CM4_3V3",
+        "L_CM4_1V8"
+      ],
+      "quantity": 5,
+      "comment": "LQM2HPN2R2MG0L",
+      "requestedJlcPartNumber": "C86092",
+      "part": {
+        "lcsc": "C86092",
+        "mfr": "LQM2HPN2R2MG0L",
+        "package": "1008",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.1113,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.1113
+          },
+          {
+            "fromQuantity": 50,
+            "unitPrice": 0.0892
+          },
+          {
+            "fromQuantity": 150,
+            "unitPrice": 0.0781
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 0.0699
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0632
+          },
+          {
+            "fromQuantity": 6000,
+            "unitPrice": 0.0599
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "C_PMIC_LDO1",
+        "C_PMIC_LDO2",
+        "C_HDMI_1V2_OUT",
+        "C_HDMI_3V3_OUT",
+        "C_HDMI_3V3_IN"
+      ],
+      "quantity": 5,
+      "comment": "CL05A225MQ5NSNC",
+      "requestedJlcPartNumber": "C12530",
+      "part": {
+        "lcsc": "C12530",
+        "mfr": "CL05A225MQ5NSNC",
+        "package": "0402",
+        "isBasic": true,
+        "isPreferred": false,
+        "unitPrice": 0.0054,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0054
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0041
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0035
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0031
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.003
+          },
+          {
+            "fromQuantity": 100000,
+            "unitPrice": 0.0028
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "U_LS"
+      ],
+      "quantity": 1,
+      "comment": "TPS22918DBVR",
+      "requestedJlcPartNumber": "C131941",
+      "part": {
+        "lcsc": "C131941",
+        "mfr": "TPS22918DBVR",
+        "package": "SOT-23-6",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.3511,
+        "stock": 13380,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.3511
+          },
+          {
+            "fromQuantity": 50,
+            "unitPrice": 0.2646
+          },
+          {
+            "fromQuantity": 150,
+            "unitPrice": 0.2276
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 0.1661
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.1456
+          },
+          {
+            "fromQuantity": 6000,
+            "unitPrice": 0.1331
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 6,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "C_LS_CT"
+      ],
+      "quantity": 1,
+      "comment": "0402B102K500NT",
+      "requestedJlcPartNumber": "C1523",
+      "part": {
+        "lcsc": "C1523",
+        "mfr": "0402B102K500NT",
+        "package": "0402",
+        "isBasic": true,
+        "isPreferred": false,
+        "unitPrice": 0.0041,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0041
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0032
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0027
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.002
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0017
+          },
+          {
+            "fromQuantity": 50200,
+            "unitPrice": 0.0017
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "R_GLOBAL_EN",
+        "R_CM4_EN1V8",
+        "R_PU_WAKE",
+        "R_DUMP_GATE",
+        "R_HDMI_HPD_PD"
+      ],
+      "quantity": 5,
+      "comment": "0402WGF1003TCE",
+      "requestedJlcPartNumber": "C25741",
+      "part": {
+        "lcsc": "C25741",
+        "mfr": "0402WGF1003TCE",
+        "package": "0402",
+        "isBasic": true,
+        "isPreferred": false,
+        "unitPrice": 0.0015,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0015
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0012
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.001
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0009
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0008
+          },
+          {
+            "fromQuantity": 50200,
+            "unitPrice": 0.0008
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "C_PMIC_INT",
+        "C_RUNPG",
+        "C_VDDS_RTC",
+        "C_VREF_CPU",
+        "C_N15",
+        "C_P7",
+        "C_P10",
+        "C_P11",
+        "C_L14",
+        "C_F7",
+        "C_F9",
+        "C_F11",
+        "C_F12",
+        "C_N6",
+        "C_N8",
+        "C_N9",
+        "C_N12",
+        "C_G6",
+        "C_K6",
+        "C_H13",
+        "C_K13",
+        "C_G7",
+        "C_L7",
+        "C_G10",
+        "C_J12",
+        "C_B9",
+        "C_R10",
+        "C_R11",
+        "C_H15",
+        "C_N16",
+        "C_HS_RAM_K8",
+        "C_HS_RAM_H2",
+        "C_HS_RAM_R1",
+        "C_HS_RAM_R9",
+        "C_HS_RAM_G7",
+        "C_HS_RAM_N1",
+        "C_HS_RAM_D2",
+        "C_HS_RAM_N9",
+        "C_HS_RAM_D9",
+        "C_HS_CPU_X4",
+        "C_VREF_DIV",
+        "C_HS_CPU_T10",
+        "C_HS_CPU_T11",
+        "C_HS_CPU_T12",
+        "C_HS_CPU_T13",
+        "C_HS_CPU_T14",
+        "C_HS_CPU_T15",
+        "C_HS_CPU_T16",
+        "C_HS_CPU_T17",
+        "C_HS_CPU_T18",
+        "C_HS_CPU_T19",
+        "C_HS_CPU_T20",
+        "C_X_MPU_1",
+        "C_X_MPU_2",
+        "C_X_1V8_1",
+        "C_X_1V8_2",
+        "C_X_1V8_3",
+        "C_X_3V3_1",
+        "C_X_3V3_2",
+        "C_X_3V3_3",
+        "C_EXTRST",
+        "C_TX_A",
+        "C_TX_B",
+        "C_I2C_A",
+        "C_I2C_B",
+        "C_CM4_PG3",
+        "C_CM4_PG1",
+        "C_CPU_COLD",
+        "C_CPU_WARM",
+        "C_CARRIER_DISCHARGE",
+        "C_HDMI_P23",
+        "C_HDMI_P28"
+      ],
+      "quantity": 72,
+      "comment": "CL05B104KO5NNNC",
+      "requestedJlcPartNumber": "C1525",
+      "part": {
+        "lcsc": "C1525",
+        "mfr": "CL05B104KO5NNNC",
+        "package": "0402",
+        "isBasic": true,
+        "isPreferred": false,
+        "unitPrice": 0.0043,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0043
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0032
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0028
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0024
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0023
+          },
+          {
+            "fromQuantity": 100000,
+            "unitPrice": 0.0022
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "U_RUNPG",
+        "U_CPU_COLD"
+      ],
+      "quantity": 2,
+      "comment": "SN74LVC1G07DBVR",
+      "requestedJlcPartNumber": "C7829",
+      "part": {
+        "lcsc": "C7829",
+        "mfr": "SN74LVC1G07DBVR",
+        "package": "SOT-23-5",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0891,
+        "stock": 38741,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0891
+          },
+          {
+            "fromQuantity": 50,
+            "unitPrice": 0.0704
+          },
+          {
+            "fromQuantity": 150,
+            "unitPrice": 0.0611
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 0.0541
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0445
+          },
+          {
+            "fromQuantity": 6000,
+            "unitPrice": 0.0417
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 5,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "U_CM4_3V3",
+        "U_CM4_1V8"
+      ],
+      "quantity": 2,
+      "comment": "TLV62569DBVR",
+      "requestedJlcPartNumber": "C141836",
+      "part": {
+        "lcsc": "C141836",
+        "mfr": "TLV62569DBVR",
+        "package": "SOT-23-5",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0709,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0709
+          },
+          {
+            "fromQuantity": 50,
+            "unitPrice": 0.0559
+          },
+          {
+            "fromQuantity": 150,
+            "unitPrice": 0.0482
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 0.0418
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.04
+          },
+          {
+            "fromQuantity": 6000,
+            "unitPrice": 0.0386
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 5,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "C_CM4_3V3_IN",
+        "C_CM4_1V8_IN",
+        "C_GPIO_LDO_OUT"
+      ],
+      "quantity": 3,
+      "comment": "CL05A475MP5NRNC",
+      "requestedJlcPartNumber": "C23733",
+      "part": {
+        "lcsc": "C23733",
+        "mfr": "CL05A475MP5NRNC",
+        "package": "0402",
+        "isBasic": true,
+        "isPreferred": false,
+        "unitPrice": 0.0168,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0168
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 0.0129
+          },
+          {
+            "fromQuantity": 1500,
+            "unitPrice": 0.0113
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0091
+          },
+          {
+            "fromQuantity": 20000,
+            "unitPrice": 0.0086
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0082
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "R_CM4_3V3_FB1"
+      ],
+      "quantity": 1,
+      "comment": "PTFR0402B16K2N9",
+      "requestedJlcPartNumber": "C2693061",
+      "part": {
+        "lcsc": "C2693061",
+        "mfr": "PTFR0402B16K2N9",
+        "package": "0402",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.1502,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.1502
+          },
+          {
+            "fromQuantity": 50,
+            "unitPrice": 0.1197
+          },
+          {
+            "fromQuantity": 150,
+            "unitPrice": 0.1045
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 0.093
+          },
+          {
+            "fromQuantity": 2500,
+            "unitPrice": 0.0838
+          },
+          {
+            "fromQuantity": 5000,
+            "unitPrice": 0.0792
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "R_CM4_3V3_FB2"
+      ],
+      "quantity": 1,
+      "comment": "ARG02BTC3601",
+      "requestedJlcPartNumber": "C5137158",
+      "part": {
+        "lcsc": "C5137158",
+        "mfr": "ARG02BTC3601",
+        "package": "0402",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0259,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0259
+          },
+          {
+            "fromQuantity": 200,
+            "unitPrice": 0.0207
+          },
+          {
+            "fromQuantity": 600,
+            "unitPrice": 0.0178
+          },
+          {
+            "fromQuantity": 2000,
+            "unitPrice": 0.016
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.013
+          },
+          {
+            "fromQuantity": 20000,
+            "unitPrice": 0.0121
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 0,
+        "throughHole": 1
+      }
+    },
+    {
+      "designators": [
+        "R_CM4_1V8_FB1"
+      ],
+      "quantity": 1,
+      "comment": "RT0402BRB072KL",
+      "requestedJlcPartNumber": "C852373",
+      "part": {
+        "lcsc": "C852373",
+        "mfr": "RT0402BRB072KL",
+        "package": "0402",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.1277,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.1277
+          },
+          {
+            "fromQuantity": 50,
+            "unitPrice": 0.1022
+          },
+          {
+            "fromQuantity": 150,
+            "unitPrice": 0.0894
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 0.0799
+          },
+          {
+            "fromQuantity": 2500,
+            "unitPrice": 0.0722
+          },
+          {
+            "fromQuantity": 5000,
+            "unitPrice": 0.0684
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "R_CM4_1V8_FB2"
+      ],
+      "quantity": 1,
+      "comment": "RT0402BRB071KL",
+      "requestedJlcPartNumber": "C852354",
+      "part": {
+        "lcsc": "C852354",
+        "mfr": "RT0402BRB071KL",
+        "package": "0402",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.191,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.191
+          },
+          {
+            "fromQuantity": 50,
+            "unitPrice": 0.1654
+          },
+          {
+            "fromQuantity": 150,
+            "unitPrice": 0.1526
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 0.1431
+          },
+          {
+            "fromQuantity": 2500,
+            "unitPrice": 0.1354
+          },
+          {
+            "fromQuantity": 5000,
+            "unitPrice": 0.1315
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "R_PU_RUN_PG",
+        "R_PU_NMI",
+        "R_EXTRST_OUT",
+        "R_SD_PWR_OUT",
+        "R_CPU_PORZ",
+        "R_WARM_RAW",
+        "R_WARM_MR",
+        "R_HDMI_RST_PD"
+      ],
+      "quantity": 8,
+      "comment": "0402WGF1002TCE",
+      "requestedJlcPartNumber": "C25744",
+      "part": {
+        "lcsc": "C25744",
+        "mfr": "0402WGF1002TCE",
+        "package": "0402",
+        "isBasic": true,
+        "isPreferred": false,
+        "unitPrice": 0.0033,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0033
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0026
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0022
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.002
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0017
+          },
+          {
+            "fromQuantity": 50200,
+            "unitPrice": 0.0017
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "R_PU_ID_SD",
+        "R_PU_ID_SC",
+        "R_HDMI_I2C_SDA_PU",
+        "R_HDMI_I2C_SCL_PU"
+      ],
+      "quantity": 4,
+      "comment": "0402WGF4701TCE",
+      "requestedJlcPartNumber": "C25900",
+      "part": {
+        "lcsc": "C25900",
+        "mfr": "0402WGF4701TCE",
+        "package": "0402",
+        "isBasic": true,
+        "isPreferred": false,
+        "unitPrice": 0.0023,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0023
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0018
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0015
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0014
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0011
+          },
+          {
+            "fromQuantity": 50200,
+            "unitPrice": 0.0011
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "R_PU_GPIO2",
+        "R_PU_GPIO3",
+        "R_PU_SDA0",
+        "R_PU_SCL0",
+        "R_PU_SD_PWR_ON",
+        "R_SDA0_OUT",
+        "R_SCL0_OUT",
+        "R_HDMI_SCL_PU",
+        "R_HDMI_SDA_PU"
+      ],
+      "quantity": 9,
+      "comment": "0402WGF1801TCE",
+      "requestedJlcPartNumber": "C25871",
+      "part": {
+        "lcsc": "C25871",
+        "mfr": "0402WGF1801TCE",
+        "package": "0402",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0011,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0011
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0008
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0007
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0006
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0005
+          },
+          {
+            "fromQuantity": 50200,
+            "unitPrice": 0.0005
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "C_SRAM_CORE",
+        "C_CAP_RTC",
+        "C_VBB_MPU",
+        "C_SRAM_MPU",
+        "C_EXTRST_CT",
+        "C_HDMI_1V2_IN"
+      ],
+      "quantity": 6,
+      "comment": "CL05A105KA5NQNC",
+      "requestedJlcPartNumber": "C52923",
+      "part": {
+        "lcsc": "C52923",
+        "mfr": "CL05A105KA5NQNC",
+        "package": "0402",
+        "isBasic": true,
+        "isPreferred": false,
+        "unitPrice": 0.0081,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0081
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 0.0063
+          },
+          {
+            "fromQuantity": 1500,
+            "unitPrice": 0.0055
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0048
+          },
+          {
+            "fromQuantity": 20000,
+            "unitPrice": 0.0046
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0044
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "R_ZQ",
+        "R_LCD_TERM8",
+        "R_LCD_TERM12_TRIAL",
+        "R_LCD_TERM10"
+      ],
+      "quantity": 4,
+      "comment": "RC0201FR-07240RL",
+      "requestedJlcPartNumber": "C155745",
+      "part": {
+        "lcsc": "C155745",
+        "mfr": "RC0201FR-07240RL",
+        "package": "0201",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0019,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0019
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0016
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0014
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0013
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0012
+          },
+          {
+            "fromQuantity": 50200,
+            "unitPrice": 0.0012
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "R_VTP"
+      ],
+      "quantity": 1,
+      "comment": "0402WGF499JTCE",
+      "requestedJlcPartNumber": "C25120",
+      "part": {
+        "lcsc": "C25120",
+        "mfr": "0402WGF499JTCE",
+        "package": "0402",
+        "isBasic": true,
+        "isPreferred": false,
+        "unitPrice": 0.0023,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0023
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0018
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0015
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0013
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0011
+          },
+          {
+            "fromQuantity": 50200,
+            "unitPrice": 0.0011
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "C_VREF_DQ",
+        "C_VREF_CA",
+        "C_HS_RAM_A8",
+        "C_HS_RAM_F1",
+        "C_HS_RAM_H9",
+        "C_HS_CPU_U1",
+        "C_HS_CPU_U2",
+        "C_HS_CPU_U3",
+        "C_HS_CPU_U4",
+        "C_HS_CPU_U5",
+        "C_HS_CPU_U6",
+        "C_HS_CPU_U7",
+        "C_HS_CPU_U8",
+        "C_RETURN_DDR_1",
+        "C_RETURN_DDR_2",
+        "C_RETURN_DDR_3",
+        "C_HDMI_P1",
+        "C_HDMI_P8",
+        "C_HDMI_P13",
+        "C_HDMI_P18",
+        "C_HDMI_P19",
+        "C_HDMI_P34",
+        "C_HDMI_P35",
+        "C_HDMI_AVDD12_28",
+        "C_HDMI_AVDD12_23",
+        "C_HDMI_AVDD33"
+      ],
+      "quantity": 26,
+      "comment": "TMK063ABJ104KP-F",
+      "requestedJlcPartNumber": "C386070",
+      "part": {
+        "lcsc": "C386070",
+        "mfr": "TMK063ABJ104KP-F",
+        "package": "0201",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0237,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0237
+          },
+          {
+            "fromQuantity": 200,
+            "unitPrice": 0.0186
+          },
+          {
+            "fromQuantity": 600,
+            "unitPrice": 0.0157
+          },
+          {
+            "fromQuantity": 2000,
+            "unitPrice": 0.014
+          },
+          {
+            "fromQuantity": 15000,
+            "unitPrice": 0.0126
+          },
+          {
+            "fromQuantity": 30000,
+            "unitPrice": 0.0118
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "R_VREF_TOP",
+        "R_VREF_BOT"
+      ],
+      "quantity": 2,
+      "comment": "0402WGF1001TCE",
+      "requestedJlcPartNumber": "C11702",
+      "part": {
+        "lcsc": "C11702",
+        "mfr": "0402WGF1001TCE",
+        "package": "0402",
+        "isBasic": true,
+        "isPreferred": false,
+        "unitPrice": 0.0036,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0036
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0027
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0023
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0021
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0019
+          },
+          {
+            "fromQuantity": 50200,
+            "unitPrice": 0.0019
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "R_SYSBOOT0",
+        "R_SYSBOOT1",
+        "R_SYSBOOT2",
+        "R_SYSBOOT3",
+        "R_SYSBOOT4",
+        "R_SYSBOOT5",
+        "R_SYSBOOT6",
+        "R_SYSBOOT7",
+        "R_SYSBOOT8",
+        "R_SYSBOOT9",
+        "R_SYSBOOT10",
+        "R_SYSBOOT11",
+        "R_SYSBOOT12",
+        "R_SYSBOOT13",
+        "R_SYSBOOT14",
+        "R_SYSBOOT15"
+      ],
+      "quantity": 16,
+      "comment": "RC0201FR-071K8L",
+      "requestedJlcPartNumber": "C295785",
+      "part": {
+        "lcsc": "C295785",
+        "mfr": "RC0201FR-071K8L",
+        "package": "0201",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0013,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0013
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0011
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.001
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0009
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0008
+          },
+          {
+            "fromQuantity": 50200,
+            "unitPrice": 0.0008
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "C_CARRIER_HOLD"
+      ],
+      "quantity": 1,
+      "comment": "CL21A226MAQNNNE",
+      "requestedJlcPartNumber": "C45783",
+      "part": {
+        "lcsc": "C45783",
+        "mfr": "CL21A226MAQNNNE",
+        "package": "0805",
+        "isBasic": true,
+        "isPreferred": false,
+        "unitPrice": 0.2384,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.2384
+          },
+          {
+            "fromQuantity": 200,
+            "unitPrice": 0.1815
+          },
+          {
+            "fromQuantity": 600,
+            "unitPrice": 0.1538
+          },
+          {
+            "fromQuantity": 2000,
+            "unitPrice": 0.129
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.1222
+          },
+          {
+            "fromQuantity": 20000,
+            "unitPrice": 0.1181
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "Q_CARRIER_DISCHARGE"
+      ],
+      "quantity": 1,
+      "comment": "DMN2053UW-7",
+      "requestedJlcPartNumber": "C2960346",
+      "part": {
+        "lcsc": "C2960346",
+        "mfr": "DMN2053UW-7",
+        "package": "SOT-323",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.1867,
+        "stock": 0,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.1867
+          },
+          {
+            "fromQuantity": 50,
+            "unitPrice": 0.1487
+          },
+          {
+            "fromQuantity": 150,
+            "unitPrice": 0.1323
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 0.112
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.1028
+          },
+          {
+            "fromQuantity": 6000,
+            "unitPrice": 0.0974
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 3,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "U_EXTRST"
+      ],
+      "quantity": 1,
+      "comment": "TPS3808G01DBVR",
+      "requestedJlcPartNumber": "C19653",
+      "part": {
+        "lcsc": "C19653",
+        "mfr": "TPS3808G01DBVR",
+        "package": "SOT-23-6",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 1.8333,
+        "stock": 4608,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 1.8333
+          },
+          {
+            "fromQuantity": 10,
+            "unitPrice": 1.5646
+          },
+          {
+            "fromQuantity": 30,
+            "unitPrice": 1.3953
+          },
+          {
+            "fromQuantity": 100,
+            "unitPrice": 1.2227
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 1.1446
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 1.1104
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 6,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "U_CARRIER_LEVEL"
+      ],
+      "quantity": 1,
+      "comment": "TXU0104PWR",
+      "requestedJlcPartNumber": "C2938871",
+      "part": {
+        "lcsc": "C2938871",
+        "mfr": "TXU0104PWR",
+        "package": "TSSOP-14",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.7229,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.7229
+          },
+          {
+            "fromQuantity": 10,
+            "unitPrice": 0.5836
+          },
+          {
+            "fromQuantity": 30,
+            "unitPrice": 0.5131
+          },
+          {
+            "fromQuantity": 100,
+            "unitPrice": 0.4426
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 0.4016
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.3787
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 14,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "U_CARRIER_I2C"
+      ],
+      "quantity": 1,
+      "comment": "TCA9517DR",
+      "requestedJlcPartNumber": "C182421",
+      "part": {
+        "lcsc": "C182421",
+        "mfr": "TCA9517DR",
+        "package": "SOIC-8",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.5016,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.5016
+          },
+          {
+            "fromQuantity": 10,
+            "unitPrice": 0.3984
+          },
+          {
+            "fromQuantity": 30,
+            "unitPrice": 0.3541
+          },
+          {
+            "fromQuantity": 100,
+            "unitPrice": 0.2984
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 0.2508
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.2361
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 8,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "U_CM4_PG3"
+      ],
+      "quantity": 1,
+      "comment": "TPS3808G33DBVR",
+      "requestedJlcPartNumber": "C43698",
+      "part": {
+        "lcsc": "C43698",
+        "mfr": "TPS3808G33DBVR",
+        "package": "SOT-23-6",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.749,
+        "stock": 9575,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.749
+          },
+          {
+            "fromQuantity": 10,
+            "unitPrice": 0.6317
+          },
+          {
+            "fromQuantity": 30,
+            "unitPrice": 0.5503
+          },
+          {
+            "fromQuantity": 100,
+            "unitPrice": 0.482
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 0.4608
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.4478
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 6,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "U_CM4_PG1"
+      ],
+      "quantity": 1,
+      "comment": "TPS3808G18DBVR",
+      "requestedJlcPartNumber": "C129330",
+      "part": {
+        "lcsc": "C129330",
+        "mfr": "TPS3808G18DBVR",
+        "package": "SOT-23-6",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.451,
+        "stock": 9777,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.451
+          },
+          {
+            "fromQuantity": 10,
+            "unitPrice": 0.3517
+          },
+          {
+            "fromQuantity": 30,
+            "unitPrice": 0.3094
+          },
+          {
+            "fromQuantity": 100,
+            "unitPrice": 0.2557
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 0.2312
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.2182
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 6,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "U_GPIO_1V8"
+      ],
+      "quantity": 1,
+      "comment": "TLV75518PDRVR",
+      "requestedJlcPartNumber": "C2868686",
+      "part": {
+        "lcsc": "C2868686",
+        "mfr": "TLV75518PDRVR",
+        "package": "WSON-6-EP(2x2)",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.4033,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.4033
+          },
+          {
+            "fromQuantity": 10,
+            "unitPrice": 0.3164
+          },
+          {
+            "fromQuantity": 30,
+            "unitPrice": 0.2787
+          },
+          {
+            "fromQuantity": 100,
+            "unitPrice": 0.2328
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 0.2115
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.1984
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 7,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "R_GPIO_3V3"
+      ],
+      "quantity": 1,
+      "comment": "PT0402-R-070RL",
+      "requestedJlcPartNumber": "C2129351",
+      "part": {
+        "lcsc": "C2129351",
+        "mfr": "PT0402-R-070RL",
+        "package": "0402",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.254,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.254
+          },
+          {
+            "fromQuantity": 25,
+            "unitPrice": 0.123
+          },
+          {
+            "fromQuantity": 100,
+            "unitPrice": 0.11
+          },
+          {
+            "fromQuantity": 250,
+            "unitPrice": 0.095
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 0.086
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "U_CPU_WARM"
+      ],
+      "quantity": 1,
+      "comment": "SN74LVC1G07DCKR",
+      "requestedJlcPartNumber": "C7830",
+      "part": {
+        "lcsc": "C7830",
+        "mfr": "SN74LVC1G07DCKR",
+        "package": "SC-70-5",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.4188,
+        "stock": 3422,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.4188
+          },
+          {
+            "fromQuantity": 50,
+            "unitPrice": 0.3997
+          },
+          {
+            "fromQuantity": 150,
+            "unitPrice": 0.3903
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 0.3831
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.3774
+          },
+          {
+            "fromQuantity": 6000,
+            "unitPrice": 0.3745
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 5,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "U_CARRIER_DISCHARGE"
+      ],
+      "quantity": 1,
+      "comment": "SN74LVC1G04DCKR",
+      "requestedJlcPartNumber": "C8207",
+      "part": {
+        "lcsc": "C8207",
+        "mfr": "SN74LVC1G04DCKR",
+        "package": "SC-70-5",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0858,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0858
+          },
+          {
+            "fromQuantity": 100,
+            "unitPrice": 0.0681
+          },
+          {
+            "fromQuantity": 300,
+            "unitPrice": 0.0591
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0499
+          },
+          {
+            "fromQuantity": 6000,
+            "unitPrice": 0.0445
+          },
+          {
+            "fromQuantity": 9000,
+            "unitPrice": 0.0418
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 5,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "R_CARRIER_DUMP"
+      ],
+      "quantity": 1,
+      "comment": "0805W8F100KT5E",
+      "requestedJlcPartNumber": "C25271",
+      "part": {
+        "lcsc": "C25271",
+        "mfr": "0805W8F100KT5E",
+        "package": "0805",
+        "isBasic": true,
+        "isPreferred": false,
+        "unitPrice": 0.0047,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0047
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0037
+          },
+          {
+            "fromQuantity": 5000,
+            "unitPrice": 0.003
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0028
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0024
+          },
+          {
+            "fromQuantity": 50200,
+            "unitPrice": 0.0024
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "U_HDMI"
+      ],
+      "quantity": 1,
+      "comment": "MS7210",
+      "requestedJlcPartNumber": "C2914249",
+      "part": {
+        "lcsc": "C2914249",
+        "mfr": "MS7210",
+        "package": "QFN-64-EP(9x9)",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 1.7654,
+        "stock": 1651,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 1.7654
+          },
+          {
+            "fromQuantity": 10,
+            "unitPrice": 1.4933
+          },
+          {
+            "fromQuantity": 30,
+            "unitPrice": 1.3228
+          },
+          {
+            "fromQuantity": 260,
+            "unitPrice": 1.1491
+          },
+          {
+            "fromQuantity": 520,
+            "unitPrice": 1.0704
+          },
+          {
+            "fromQuantity": 1040,
+            "unitPrice": 1.036
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 65,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "U_HDMI_1V2"
+      ],
+      "quantity": 1,
+      "comment": "TLV75512PDBVR",
+      "requestedJlcPartNumber": "C2877864",
+      "part": {
+        "lcsc": "C2877864",
+        "mfr": "TLV75512PDBVR",
+        "package": "SOT-23-5",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.238,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.238
+          },
+          {
+            "fromQuantity": 50,
+            "unitPrice": 0.1902
+          },
+          {
+            "fromQuantity": 150,
+            "unitPrice": 0.1696
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 0.144
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.1327
+          },
+          {
+            "fromQuantity": 6000,
+            "unitPrice": 0.1258
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 5,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "R_HDMI_REXT"
+      ],
+      "quantity": 1,
+      "comment": "0402WGF5601TCE",
+      "requestedJlcPartNumber": "C25908",
+      "part": {
+        "lcsc": "C25908",
+        "mfr": "0402WGF5601TCE",
+        "package": "0402",
+        "isBasic": false,
+        "isPreferred": true,
+        "unitPrice": 0.001,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.001
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0008
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0006
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0006
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0005
+          },
+          {
+            "fromQuantity": 50200,
+            "unitPrice": 0.0005
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "D_HDMI_SCL",
+        "D_HDMI_SDA",
+        "D_HDMI_HPD",
+        "D_HDMI_CEC"
+      ],
+      "quantity": 4,
+      "comment": "PESD5V0S1UL,315",
+      "requestedJlcPartNumber": "C85402",
+      "part": {
+        "lcsc": "C85402",
+        "mfr": "PESD5V0S1UL,315",
+        "package": "DFN1006-2",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0232,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0232
+          },
+          {
+            "fromQuantity": 200,
+            "unitPrice": 0.0176
+          },
+          {
+            "fromQuantity": 600,
+            "unitPrice": 0.0144
+          },
+          {
+            "fromQuantity": 2000,
+            "unitPrice": 0.0125
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0109
+          },
+          {
+            "fromQuantity": 20000,
+            "unitPrice": 0.01
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "R_HDMI_CEC_PU"
+      ],
+      "quantity": 1,
+      "comment": "0402WGF2702TCE",
+      "requestedJlcPartNumber": "C25771",
+      "part": {
+        "lcsc": "C25771",
+        "mfr": "0402WGF2702TCE",
+        "package": "0402",
+        "isBasic": false,
+        "isPreferred": true,
+        "unitPrice": 0.001,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.001
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0008
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0007
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0006
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0005
+          },
+          {
+            "fromQuantity": 50200,
+            "unitPrice": 0.0005
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "FB_HDMI_AVDD12",
+        "FB_HDMI_AVDD33"
+      ],
+      "quantity": 2,
+      "comment": "MPZ1005S900HT000",
+      "requestedJlcPartNumber": "C524454",
+      "part": {
+        "lcsc": "C524454",
+        "mfr": "MPZ1005S900HT000",
+        "package": "0402",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0174,
+        "stock": 104800,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0174
+          },
+          {
+            "fromQuantity": 100,
+            "unitPrice": 0.0139
+          },
+          {
+            "fromQuantity": 300,
+            "unitPrice": 0.0119
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0108
+          },
+          {
+            "fromQuantity": 5000,
+            "unitPrice": 0.0097
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0092
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "D_HDMI_CEC_BIAS"
+      ],
+      "quantity": 1,
+      "comment": "RB751S40T1G",
+      "requestedJlcPartNumber": "C232576",
+      "part": {
+        "lcsc": "C232576",
+        "mfr": "RB751S40T1G",
+        "package": "SOD-523",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0432,
+        "stock": 68818,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0432
+          },
+          {
+            "fromQuantity": 100,
+            "unitPrice": 0.0338
+          },
+          {
+            "fromQuantity": 300,
+            "unitPrice": 0.029
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0233
+          },
+          {
+            "fromQuantity": 6000,
+            "unitPrice": 0.0206
+          },
+          {
+            "fromQuantity": 9000,
+            "unitPrice": 0.0191
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "U_HDMI_3V3"
+      ],
+      "quantity": 1,
+      "comment": "TLV75533PDRVR",
+      "requestedJlcPartNumber": "C2861750",
+      "part": {
+        "lcsc": "C2861750",
+        "mfr": "TLV75533PDRVR",
+        "package": "WSON-6-EP(2x2)",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.319,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.319
+          },
+          {
+            "fromQuantity": 50,
+            "unitPrice": 0.2454
+          },
+          {
+            "fromQuantity": 150,
+            "unitPrice": 0.2138
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 0.1744
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.1569
+          },
+          {
+            "fromQuantity": 6000,
+            "unitPrice": 0.1464
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 7,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "R_LCD_RC6",
+        "R_LCD_RC9",
+        "R_LCD_RC15",
+        "R_LCD_RC2",
+        "R_LCD_RC11",
+        "R_LCD_PCLK_SRC",
+        "R_LCD_HSYNC_RC",
+        "R_LCD_DE_DAMP",
+        "R_SYSBOOT3_DAMP",
+        "R_SYSBOOT5_DAMP",
+        "R_SYSBOOT14_DAMP",
+        "R_SYSBOOT7_DAMP"
+      ],
+      "quantity": 12,
+      "comment": "RC0201FR-0733RL",
+      "requestedJlcPartNumber": "C295794",
+      "part": {
+        "lcsc": "C295794",
+        "mfr": "RC0201FR-0733RL",
+        "package": "0201",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0034,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0034
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0028
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0025
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0023
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0021
+          },
+          {
+            "fromQuantity": 50200,
+            "unitPrice": 0.0021
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "C_LCD_RC15",
+        "C_LCD_RC2",
+        "C_SYSBOOT0_DAMP",
+        "C_SYSBOOT14_DAMP"
+      ],
+      "quantity": 4,
+      "comment": "CC0402JRNPO9BN270",
+      "requestedJlcPartNumber": "C107002",
+      "part": {
+        "lcsc": "C107002",
+        "mfr": "CC0402JRNPO9BN270",
+        "package": "0402",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0021,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0021
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0018
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0017
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0016
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0015
+          },
+          {
+            "fromQuantity": 50200,
+            "unitPrice": 0.0015
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "C_LCD_DE_DAMP",
+        "C_LCD_VSYNC_DAMP",
+        "C_SYSBOOT3_DAMP",
+        "C_SYSBOOT7_DAMP"
+      ],
+      "quantity": 4,
+      "comment": "GRM0335C1H200JA01D",
+      "requestedJlcPartNumber": "C76923",
+      "part": {
+        "lcsc": "C76923",
+        "mfr": "GRM0335C1H200JA01D",
+        "package": "0201",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0062,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0062
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0051
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0045
+          },
+          {
+            "fromQuantity": 15000,
+            "unitPrice": 0.0037
+          },
+          {
+            "fromQuantity": 45000,
+            "unitPrice": 0.0034
+          },
+          {
+            "fromQuantity": 105000,
+            "unitPrice": 0.0032
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "C_SYSBOOT1_DAMP",
+        "C_SYSBOOT4_DAMP",
+        "C_SYSBOOT13_DAMP",
+        "C_SYSBOOT5_DAMP"
+      ],
+      "quantity": 4,
+      "comment": "0402CG220J500NT",
+      "requestedJlcPartNumber": "C1555",
+      "part": {
+        "lcsc": "C1555",
+        "mfr": "0402CG220J500NT",
+        "package": "0402",
+        "isBasic": true,
+        "isPreferred": false,
+        "unitPrice": 0.0026,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0026
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.002
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0017
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0014
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0012
+          },
+          {
+            "fromQuantity": 50200,
+            "unitPrice": 0.0012
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 0,
+        "throughHole": 1
+      }
+    }
+  ],
+  "excludedBomLines": [],
+  "total": 4019.79,
+  "lowTotal": 3558.61,
+  "highTotal": 4345.28,
+  "shippingOptions": [
+    {
+      "carrier": "dhl",
+      "service": "DHL Express (DDP)",
+      "weightKg": 7.568,
+      "lineItems": [
+        {
+          "category": "shipping_and_taxes",
+          "key": "shipping",
+          "label": "Est. freight only, DHL Express (DDP) 7.568kg",
+          "cost": 195.31,
+          "lowCost": 136.72,
+          "highCost": 273.43,
+          "confidence": "heuristic",
+          "note": "Duties, fees and taxes are listed separately. Confirm freight at checkout."
+        },
+        {
+          "category": "shipping_and_taxes",
+          "key": "import_taxes",
+          "label": "Import duties and taxes (35% of merchandise)",
+          "cost": 1406.93,
+          "lowCost": 1245.51,
+          "highCost": 1520.85,
+          "confidence": "calibrated"
+        },
+        {
+          "category": "shipping_and_taxes",
+          "key": "disbursement_fee",
+          "label": "Duty and tax disbursement fee",
+          "cost": 7.52,
+          "lowCost": 7.52,
+          "highCost": 7.52,
+          "confidence": "quoted"
+        },
+        {
+          "category": "shipping_and_taxes",
+          "key": "sales_tax",
+          "label": "Sales tax (8.625% of merchandise)",
+          "cost": 346.71,
+          "lowCost": 306.93,
+          "highCost": 374.78,
+          "confidence": "calibrated"
+        }
+      ],
+      "total": 1956.47,
+      "lowTotal": 1696.68,
+      "highTotal": 2176.58,
+      "grandTotal": 5976.26,
+      "lowGrandTotal": 5255.29,
+      "highGrandTotal": 6521.86
+    },
+    {
+      "carrier": "ups",
+      "service": "UPS Express Saver (DDP)",
+      "weightKg": 7.568,
+      "lineItems": [
+        {
+          "category": "shipping_and_taxes",
+          "key": "shipping",
+          "label": "Est. freight only, UPS Express Saver (DDP) 7.568kg",
+          "cost": 97.75,
+          "lowCost": 68.43,
+          "highCost": 136.85,
+          "confidence": "heuristic",
+          "note": "Duties, fees and taxes are listed separately. Confirm freight at checkout."
+        },
+        {
+          "category": "shipping_and_taxes",
+          "key": "import_taxes",
+          "label": "Import duties and taxes (35% of merchandise)",
+          "cost": 1406.93,
+          "lowCost": 1245.51,
+          "highCost": 1520.85,
+          "confidence": "calibrated"
+        },
+        {
+          "category": "shipping_and_taxes",
+          "key": "disbursement_fee",
+          "label": "Duty and tax disbursement fee",
+          "cost": 4.44,
+          "lowCost": 4.44,
+          "highCost": 4.44,
+          "confidence": "quoted"
+        },
+        {
+          "category": "shipping_and_taxes",
+          "key": "sales_tax",
+          "label": "Sales tax (8.625% of merchandise)",
+          "cost": 346.71,
+          "lowCost": 306.93,
+          "highCost": 374.78,
+          "confidence": "calibrated"
+        }
+      ],
+      "total": 1855.83,
+      "lowTotal": 1625.31,
+      "highTotal": 2036.92,
+      "grandTotal": 5875.62,
+      "lowGrandTotal": 5183.92,
+      "highGrandTotal": 6382.2
+    }
+  ],
+  "grandTotal": 5875.62,
+  "lowGrandTotal": 5183.92,
+  "highGrandTotal": 6382.2,
+  "warnings": [
+    "Recorded live JLCPCB 1.0mm six-layer 55x40 unit plus temporary 70x71 handling quote, before checkout/review. Explicit supplemental fabrication input.",
+    "Hole density is over 150000 holes/m²; JLCPCB adds a fee that is not priced here",
+    "Recorded live JLCPCB 1.0mm six-layer 55x40 unit plus temporary 70x71 handling quote, before checkout/review. Explicit supplemental fabrication input.",
+    "U1: C128768 has 27 in stock at JLCPCB, 100 needed",
+    "Q_CARRIER_DISCHARGE: C2960346 has 0 in stock at JLCPCB, 104 needed"
+  ]
+}
