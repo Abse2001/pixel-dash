@@ -8,7 +8,8 @@ import {populatePartOrientationMetadata,convertCircuitJsonToPickAndPlaceRows} fr
 const [inputPath,contractPath,outDir]=process.argv.slice(2);if(!inputPath||!contractPath||!outDir)throw Error('Usage: node export-supplier-placement.mjs <qualified-input.json> <contract.json> <output-directory>');
 const H=b=>crypto.createHash('sha256').update(b).digest('hex');
 const inputBytes=fs.readFileSync(inputPath),input=JSON.parse(inputBytes),contract=JSON.parse(fs.readFileSync(contractPath));
-assert.equal(H(inputBytes),contract.qualifiedInputSha256);assert.equal(contract.nativeSha256,'4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6');
+assert.equal(H(inputBytes),contract.qualifiedInputSha256);assert(['4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6','f7be92ecf61745f554e85f63db266dd3a9e926de6df664dfc36c6575909071fe'].includes(contract.nativeSha256),'Only the two digest-bound reviewed MS7210 variants are accepted');
+if(contract.nativeSha256==='f7be92ecf61745f554e85f63db266dd3a9e926de6df664dfc36c6575909071fe'){const ram=input.find(x=>x.type==='source_component'&&x.name==='U_DDR');assert.equal(ram.manufacturer_part_number,'K4B4G1646E-BYMA');assert.deepEqual(ram.supplier_part_numbers.jlcpcb,['C2940213']);}
 const require=createRequire(import.meta.url);const modulePath=require.resolve('circuit-json-to-pnp-csv');const packageInfo=JSON.parse(fs.readFileSync(path.resolve(path.dirname(modulePath),'../package.json')));
 assert.equal(packageInfo.version,'0.0.23');assert.equal(H(fs.readFileSync(modulePath)),contract.pnpPublishedModuleSha256);
 // One explicit manufacturer-backed nonpolar exception; never invent an unavailable supplier frame.

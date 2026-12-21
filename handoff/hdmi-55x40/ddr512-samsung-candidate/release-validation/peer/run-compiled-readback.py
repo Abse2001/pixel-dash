@@ -1,0 +1,15 @@
+from pathlib import Path
+import json,hashlib,struct,re
+root=Path('/workspace/hdmi-ddr512-candidate');repo=Path('/workspace/hdmi-baseline');u=Path('/workspace/hdmi-release-build/output/build/uboot-2025.01');images=Path('/workspace/hdmi-samsung-release-peer/output/images')
+# Reuse reviewed ELF reader verbatim, stopping before the old1GiB-specific assertions.
+s=(repo/'handoff/hdmi-55x40/ms-ddr-configuration/decode-compiled-ddr.py').read_text();helper=s[s.index('def elf(path):'):s.index("obj=u/'spl/board")];exec(helper)
+H=lambda p:hashlib.sha256(p.read_bytes()).hexdigest();go,_=elf(u/'spl/board/abse/am3354_cm4/board.o');gl,sections=elf(u/'spl/u-boot-spl');bare=(u/'spl/u-boot-spl.bin').read_bytes();mlo=(images/'MLO').read_bytes();assert mlo.endswith(bare);base=sections['.text'][3];literals={}
+for name in ['io','emif','data','cmd']:
+ ob,_=go(name);lb,address=gl(name);assert ob==lb and bare[address-base:address-base+len(lb)]==lb;literals[name]=list(struct.unpack('<'+'I'*(len(lb)//4),lb))
+header=(u/'arch/arm/include/asm/emif.h').read_text();fields=re.findall(r'\bu32\s+(\w+)\s*;',header.split('struct emif_regs {',1)[1].split('};',1)[0]);em=dict(zip(fields,literals['emif']));expected={'sdram_config':0x61c05332,'sdram_tim1':0x0aaae523,'sdram_tim2':0x268f7fda,'sdram_tim3':0x501f88bf,'ref_ctrl':0x618}
+for key,value in expected.items():assert em[key]==value,(key,hex(em[key]))
+assert literals['io'][:5]==[0x18b]*5
+old=json.load((root/'bsp-backup-manifest.json').open());assert H(images/'MLO')!=old[str(u/'MLO')]['sha256'];assert H(images/'u-boot-spl.bin')!=old[str(u/'spl/u-boot-spl.bin')]['sha256']
+patch=(root/'software/patches/uboot/0001-am3354-cm4-board.patch').read_text();part=patch.split('+++ b/board/abse/am3354_cm4/board.c\n',1)[1];part=part.split('\n--- ',1)[0];board='\n'.join(line[1:]for line in part.splitlines()if line.startswith('+'))+'\n';assert board==(u/'board/abse/am3354_cm4/board.c').read_text()
+report=json.load((images/'bsp-validation.json').open());assert report['passed'];cfg=em['sdram_config'];rows=9+((cfg>>7)&7);cols=8+(cfg&7);banks=1<<((cfg>>4)&7);width=32>>((cfg>>14)&3);ranks=1+((cfg>>3)&1);capacity=(1<<rows)*(1<<cols)*banks*(width//8)*ranks;assert capacity==536870912;assert 'CONFIG_SYS_MEMTEST_END=0x9e000000' in (u/'.config').read_text()
+out={'passed':True,'scope':'Samsung512 compiled constants agree from full source patch to object, linked SPL ELF, bare SPL and MLO. Static file checks only; not a physical boot.','nativeSha256':'f7be92ecf61745f554e85f63db266dd3a9e926de6df664dfc36c6575909071fe','BSPChecksPassed':len(report['checks']),'emifFields':{k:hex(v)for k,v in em.items()},'compiledIOCTL':[hex(x)for x in literals['io'][:5]],'capacityBytes':capacity,'newSPLAndMLODifferFromOriginal':True,'completeBuildrootPatchMatchesCompiledBoardSource':True,'MLOSha256':H(images/'MLO'),'bareSPLSha256':H(images/'u-boot-spl.bin'),'sourceObjectLinkedBinaryMLOAgree':True,'hardwareBootTested':False};Path('/workspace/hdmi-samsung-release-peer/compiled-512-receipt.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(out,indent=2))

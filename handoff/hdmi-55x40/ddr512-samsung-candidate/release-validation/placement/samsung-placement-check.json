@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "nativeSha256": "f7be92ecf61745f554e85f63db266dd3a9e926de6df664dfc36c6575909071fe",
+  "supplierCadSha256": "32c109d455cf7d80f4c5e841acc7ced039793a2a436f209abfa725904a056b0c",
+  "supplierCadSource": "JLCEDA/EasyEDA Official Library https://lceda.cn/ https://easyeda.com/",
+  "all96SamsungNumberedPadCentersMatch": true,
+  "maxResidualMm": 5.955433342649105e-14,
+  "actualOrientationHelperFrames": {
+    "authored": "topside_left",
+    "supplier": "topside_left",
+    "adjustment": 0
+  },
+  "SamsungRotationDeg": 270,
+  "all265PositionsSidesNativeAnglesRetained": true,
+  "all265ExportedRowsByteEqualOldCPL": true,
+  "strictExporterReceipt": {
+    "passed": true,
+    "nativeSha256": "f7be92ecf61745f554e85f63db266dd3a9e926de6df664dfc36c6575909071fe",
+    "qualifiedInputSha256": "f71b8f721b2f413afef496cc9be213003321f6717afd3cb449d68250fa2e16fd",
+    "pnpPackage": "circuit-json-to-pnp-csv",
+    "pnpVersion": "0.0.23",
+    "pnpModuleSha256": "7d082c0b35f0f16a7102a4acb0d00daa6e6163bf507306266b28b0b1b4336f8a",
+    "helperExecuted": true,
+    "partsEngineDisabled": true,
+    "supplier": "jlcpcb",
+    "requireSupplierRotation": true,
+    "strictSupplierPlacements": 264,
+    "explicitManufacturerNonpolarExceptions": 1,
+    "warnings": 0,
+    "placements": 265,
+    "allPositionsAndSidesChecked": true,
+    "allAnglesCheckedAgainstNumberedPadContract": true,
+    "outputCplSha256": "ec2708abbc1ae9bd90a39f082cef1db6c0799429355874efed88fdfa6a195de3",
+    "nativeGeometryModified": false,
+    "machinePreviewObserved": false,
+    "negativeControls": [
+      {
+        "mutation": "delete actual U_CPU_WARM pin1_location",
+        "rejected": true
+      },
+      {
+        "mutation": "delete actual U_CPU_WARM supplier_pin1_location_map",
+        "rejected": true
+      },
+      {
+        "mutation": "replace actual CPU_WARM supplier frame with authored frame",
+        "rejectedByIndependentAngleContract": true
+      }
+    ]
+  },
+  "producerTemplateSha256": "94c64872498cb5354b2c5f0bcbedbf063e80a7c500df6608c93e6da85b540be7",
+  "executedProducerSha256": "94c64872498cb5354b2c5f0bcbedbf063e80a7c500df6608c93e6da85b540be7",
+  "producerAdaptation": "No per-run code adaptation. Official producer accepts only the two independently reviewed native digests, checking Samsung identity for the512MiB variant; all strict controls retained.",
+  "machinePreviewObserved": false
+}

@@ -1,0 +1,42 @@
+{
+  "nativeSha256": "f7be92ecf61745f554e85f63db266dd3a9e926de6df664dfc36c6575909071fe",
+  "claims": [
+    {
+      "claim": "Physical ball-function compatibility",
+      "decision": "PASS",
+      "scope": "All96physical balls reviewed using Samsungp6 and TI ZCZ physical CPUballroles; 91internallydefined functions,5NC; D3/D7swapped within samebyte only; no address/control swaps."
+    },
+    {
+      "claim": "Land/body suitability",
+      "decision": "PASS",
+      "scope": "All96centers align,0.3940048mm copper is below0.45mm minimumball; Samsungmaxbody7.6x13.4 containedinold8.1x14.1; supplier0.350012mm referenceisnotmandatorymanufacturerlandlimit."
+    },
+    {
+      "claim": "Mask published fabrication rule",
+      "decision": "PASS",
+      "scope": "Actualmaskdiameter0.394005 equalscopper; JLCcurrentcentralcapabilityexplicitlypermits1:1LDImask.0.405841mm openinggap exceeds0.1mm damrule. No maskECOrequiredbythisrule."
+    },
+    {
+      "claim": "80um retained prototype printing process",
+      "decision": "PASS-controlled-prototype",
+      "scope": "PasteD0.27580336;49%landarea;AR0.8618855>=0.66;aspect3.447542>=1.5;nominalwetpaste4.77946nL/ball. Doesnotguaranteeactualdeposit/ballwetting/yield. Retained80umplanrequiresSPI/reflow/Xray on firstarticle,notpriorvendorcontact."
+    },
+    {
+      "claim": "Nominal voltage and existing DCscenario",
+      "decision": "PASS-conditional-model",
+      "scope": "Samsung1.283..1.45V; existing600mAscenario1.307821..1.3905V fits. Dynamicrail/VREF/thermalnotmeasured."
+    },
+    {
+      "claim": "DDR800 CL6/CWL5 and ten saved programmedtimings",
+      "decision": "PASS-static-spec-check",
+      "scope": "Primarysupports2.5ns/CL6/CWL5; saved10tRP/tRCD/tWR/tRAS/tRC/tRRD/tWTR/tFAW/tRFC/tXSNR checksallpass; compiled112BSPproofhasmatchingconstants. Not a completeclockjitter/ACsetuphold/PHYcalibration proof."
+    },
+    {
+      "claim": "Thermal/firsthardware/DDRstress qualification",
+      "decision": "HOLD-physical-evidence",
+      "scope": "No actualballjoints,temperature,railtransients,VREFnoise,clockjitter,DDRtraining/boot/stressmeasurement. Nominalnormalcase0..85C; do notclaimextended85..95CselfrefreshwithoutappropriateMR2mode."
+    }
+  ],
+  "notAnAllPhysicalSpecificationsPass": true,
+  "noVendorContactNeededForRemoteDisposition": true
+}

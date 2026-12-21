@@ -1,0 +1,99 @@
+[
+  {
+    "check": "native-dfm",
+    "argv": [
+      "/workspace/hdmi-exact/venv/bin/python",
+      "/workspace/hdmi-ms4f2e-real-export-r6/source/pipeline/module/audit-native-dfm.py",
+      "/workspace/hdmi-ddr512-candidate/candidate.circuit.json",
+      "/workspace/hdmi-ms4f2e-real-export-r6/source/pipeline/module",
+      "--expected-native-sha256",
+      "f7be92ecf61745f554e85f63db266dd3a9e926de6df664dfc36c6575909071fe"
+    ],
+    "environment": {},
+    "exitCode": 0,
+    "elapsedSeconds": 43.73728305300756,
+    "stdoutSha256": "39cd152e936ed356fa7fde651859ea06ac464e5f0a1c9fc62ab467f730f463ce",
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "check": "native-drills",
+    "argv": [
+      "/workspace/hdmi-exact/venv/bin/python",
+      "/workspace/hdmi-ms4f2e-real-export-r6/source/pipeline/module/audit-native-drills.py",
+      "/workspace/hdmi-ddr512-candidate/candidate.circuit.json",
+      "--expected-native-sha256",
+      "f7be92ecf61745f554e85f63db266dd3a9e926de6df664dfc36c6575909071fe"
+    ],
+    "environment": {},
+    "exitCode": 0,
+    "elapsedSeconds": 4.403429695987143,
+    "stdoutSha256": "2ae132a632bd1f0c08e276fe2795219df83689a0bef7e5a7c2a7f67db88124f8",
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "check": "native-npth",
+    "argv": [
+      "/workspace/hdmi-exact/venv/bin/python",
+      "/workspace/hdmi-ms4f2e-real-export-r6/source/pipeline/module/audit-npth-all-copper.py",
+      "/workspace/hdmi-ddr512-candidate/candidate.circuit.json",
+      "/workspace/hdmi-ms4f2e-real-export-r6/source/pipeline/module",
+      "--expected-native-sha256",
+      "f7be92ecf61745f554e85f63db266dd3a9e926de6df664dfc36c6575909071fe"
+    ],
+    "environment": {},
+    "exitCode": 0,
+    "elapsedSeconds": 5.505215921992203,
+    "stdoutSha256": "59e4956e64cbda1130480bcd8ba102598c13270c6a8ad2e33c63bb0f46cd6748",
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "check": "native-connectivity-console",
+    "argv": [
+      "/workspace/hdmi-exact/venv/bin/python",
+      "/workspace/hdmi-ms4f2e-real-export-r6/source/pipeline/module/check-rendered-connectivity.py"
+    ],
+    "environment": {
+      "FEASIBILITY_CIRCUIT": "/workspace/hdmi-ddr512-candidate/candidate.circuit.json",
+      "EXACT_REPORT": "/workspace/hdmi-samsung-release-integration/evidence/native-connectivity.json"
+    },
+    "exitCode": 1,
+    "elapsedSeconds": 17.298140384998987,
+    "stdoutSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderrSha256": "7f4b7a3d412d8d146f0b617fd8588e1c83dc375c6e26fbbf60e769851c8c8108"
+  },
+  {
+    "check": "native-connectivity-console",
+    "argv": [
+      "/workspace/hdmi-exact/venv/bin/python",
+      "/workspace/hdmi-ms4f2e-real-export-r6/source/pipeline/module/check-rendered-connectivity.py"
+    ],
+    "environment": {
+      "FEASIBILITY_CIRCUIT": "/workspace/hdmi-ddr512-candidate/candidate.circuit.json",
+      "EXACT_REPORT": "/workspace/hdmi-samsung-release-integration/evidence/native-connectivity.json"
+    },
+    "exitCode": 0,
+    "elapsedSeconds": 20.020651964005083,
+    "stdoutSha256": "487f5d5caf7b9a0455c69a40c320c5e6d1431d65d7b4b38b76fc907783ae6e62",
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "check": "cam-audit-console",
+    "argv": [
+      "/workspace/hdmi-exact/venv/bin/python",
+      "/workspace/hdmi-baseline/handoff/hdmi-55x40/exact-recovery/tools/audit-cam-lr.py",
+      "/workspace/hdmi-ms4f2e-real-export-r6/source/pipeline/module"
+    ],
+    "environment": {
+      "FAB_OUT": "/workspace/hdmi-samsung-release-integration/evidence/cam",
+      "CAM_CIRCUIT": "/workspace/hdmi-ddr512-candidate/candidate.circuit.json",
+      "CAM_PLAN": "/workspace/hdmi-ms4f2e-real-export-r6/source/pipeline/module/plan.json",
+      "CAM_EXPECTED_CIRCUIT_SHA256": "f7be92ecf61745f554e85f63db266dd3a9e926de6df664dfc36c6575909071fe",
+      "CAM_EXPECTED_PLAN_SHA256": "5f58d504e6ff0f0edff773d1f81487d8a3fec10a0c3733053cbba008a2cd4973",
+      "CAM_ADAPTER_SHA256": "8b625c9f30349d2b1a2d8d53de3e89c054b72164a649ea2aab2d2704623a8e86"
+    },
+    "exitCode": 0,
+    "elapsedSeconds": 37.303656596006476,
+    "stdoutSha256": "0db01ec06956186847bf64b5356a5569faf3a8f82943d6000e9b75808b139448",
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+]

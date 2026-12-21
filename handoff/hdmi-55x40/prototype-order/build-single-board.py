@@ -3,11 +3,15 @@
 The production Gerber geometry is byte-identical to the reviewed real export.
 Only two optional drawing files are left out and G90 is moved into drill headers.
 """
-import argparse,collections,csv,hashlib,io,json,lzma,zipfile,subprocess,tempfile,os
+import argparse,collections,csv,hashlib,io,json,lzma,zipfile,subprocess,tempfile,os,sys
 from pathlib import Path
 HERE=Path(__file__).resolve().parent;HAND=HERE.parent;H=lambda b:hashlib.sha256(b).hexdigest()
 NATIVE='4f2e744a0f35f57475efc886d1ac2d98cfc23ae2637bb730f4f937b95913f1c6'
-p=argparse.ArgumentParser(description=__doc__);p.add_argument('--verify-only',action='store_true');a=p.parse_args()
+p=argparse.ArgumentParser(description=__doc__);p.add_argument('--verify-only',action='store_true');p.add_argument('--ram',choices=['samsung512','micron1g'],default='samsung512');a=p.parse_args()
+if a.ram=='samsung512':
+ subprocess.run([sys.executable,str(HAND/'ddr512-samsung-candidate/build-prototype-order.py'),*(['--verify-only']if a.verify_only else[])],check=True)
+ (HERE/'order-readiness.json').write_bytes((HERE/'single-board-samsung512/readback.json').read_bytes())
+ raise SystemExit(0)
 out=HERE/'single-board';out.mkdir(exist_ok=True)
 idx=json.loads((HAND/'original-ms-order-packet/file-index.json').read_bytes());assert idx['nativeSha256']==NATIVE
 data=[]

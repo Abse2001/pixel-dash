@@ -1,0 +1,202 @@
+{
+  "staticEngineeringReviewPassed": true,
+  "candidateNativeSha256": "f7be92ecf61745f554e85f63db266dd3a9e926de6df664dfc36c6575909071fe",
+  "baseNativeSha256": "8f109e8c3464fc70c18bbfe02a624396787449f35c7ff4a8c0892aee6e7ee9b3",
+  "exactlyOneSourceIdentityChanged": true,
+  "allPhysicalPcbRecordsEqual": true,
+  "physicalRecordCount": 10154,
+  "allOtherRecordsEqual": true,
+  "allTopLevelSiFunctionAstsEqual": true,
+  "siFunctions": [
+    "gap_at",
+    "cells_of",
+    "pair_mats",
+    "line_mats",
+    "single",
+    "flight",
+    "cells_of_cached",
+    "prbs7",
+    "simulate",
+    "judge"
+  ],
+  "siMainAstsEqual": true,
+  "si200CoverageAndEightControlsReplayedWithoutSolver": true,
+  "freshBspChecks": 112,
+  "compiledSourceObjectLinkedSplBareMloAgree": true,
+  "capacityBytes": 536870912,
+  "mtestEnd": "0x9e000000",
+  "timingRows": [
+    {
+      "name": "tRP",
+      "raw": 5,
+      "cycles": 6,
+      "ns": 15.0,
+      "minimum": 15,
+      "minimumUnit": "ns",
+      "pass": true
+    },
+    {
+      "name": "tRCD",
+      "raw": 5,
+      "cycles": 6,
+      "ns": 15.0,
+      "minimum": 15,
+      "minimumUnit": "ns",
+      "pass": true
+    },
+    {
+      "name": "tWR",
+      "raw": 5,
+      "cycles": 6,
+      "ns": 15.0,
+      "minimum": 15,
+      "minimumUnit": "ns",
+      "pass": true
+    },
+    {
+      "name": "tRAS",
+      "raw": 14,
+      "cycles": 15,
+      "ns": 37.5,
+      "minimum": 37.5,
+      "minimumUnit": "ns",
+      "pass": true
+    },
+    {
+      "name": "tRC",
+      "raw": 20,
+      "cycles": 21,
+      "ns": 52.5,
+      "minimum": 52.5,
+      "minimumUnit": "ns",
+      "pass": true
+    },
+    {
+      "name": "tRRD",
+      "raw": 4,
+      "cycles": 5,
+      "ns": 12.5,
+      "minimum": 10,
+      "minimumUnit": "ns",
+      "pass": true
+    },
+    {
+      "name": "tWTR",
+      "raw": 3,
+      "cycles": 4,
+      "ns": 10.0,
+      "minimum": 10,
+      "minimumUnit": "ns",
+      "pass": true
+    },
+    {
+      "name": "tXP",
+      "raw": 2,
+      "cycles": 3,
+      "ns": 7.5,
+      "minimum": 7.5,
+      "minimumUnit": "ns",
+      "pass": true
+    },
+    {
+      "name": "tXSNR/tXPR",
+      "raw": 143,
+      "cycles": 144,
+      "ns": 360.0,
+      "minimum": 270,
+      "minimumUnit": "ns",
+      "pass": true
+    },
+    {
+      "name": "tXSRD",
+      "raw": 511,
+      "cycles": 512,
+      "ns": 1280.0,
+      "minimum": 512,
+      "minimumUnit": "cycles",
+      "pass": true
+    },
+    {
+      "name": "tRTP",
+      "raw": 3,
+      "cycles": 4,
+      "ns": 10.0,
+      "minimum": 10,
+      "minimumUnit": "ns",
+      "pass": true
+    },
+    {
+      "name": "tCKE",
+      "raw": 2,
+      "cycles": 3,
+      "ns": 7.5,
+      "minimum": 7.5,
+      "minimumUnit": "ns",
+      "pass": true
+    },
+    {
+      "name": "tRFC",
+      "raw": 139,
+      "cycles": 140,
+      "ns": 350.0,
+      "minimum": 260,
+      "minimumUnit": "ns",
+      "pass": true
+    },
+    {
+      "name": "tZQCS",
+      "raw": 63,
+      "cycles": 64,
+      "ns": 160.0,
+      "minimum": 64,
+      "minimumUnit": "cycles",
+      "pass": true
+    }
+  ],
+  "tFAWns": 50.0,
+  "oldTim1RejectedTFAWns": 40.0,
+  "modeCompatibility": {
+    "CL": 6,
+    "CWL": 5,
+    "MR1": "0x4",
+    "MR2": "0x400",
+    "driveOhmNominal": 40,
+    "rttNominalOhm": 60,
+    "dynamicWriteRttOhm": 120,
+    "basis": "OnlySDRAM_CONFIGbit7rowgeometrychanges; modecontrols andREFunchanged. SamsungDDR3-800 Table47 permitsCL6CWL5 at2.5ns; standardMRdrive/RTT settings supported. These are programmed intentions, not hardwareMRreadback.",
+    "selfRefreshSrtAsr": 0,
+    "highTemperatureSelfRefreshQualified": false
+  },
+  "reservedFieldsScope": "TIM2/TIM3 unchanged; existingTI-authoredreference/reserved-fields review inherited, no speculative reserved-bit cleanup. TIM3RASmax0xF ismandatoryforDDR3 inTRM, notanapplicationofthemDDR tRASmaxformula.",
+  "selfRefreshTemperatureScope": "SamsungcaseTC>85C needsmanufacturerextendedtemperature/selfrefreshconditions; SRT/ASRremainclear. Existingsoftware suspend/CPUidle/TI_EMIF paths disabled; no advertisedhighTCselfrefreshqualification. Active3.9usrefresh isnotitselfSRT/ASR.",
+  "refreshNs": 3900,
+  "zqCycles": {
+    "short": 64,
+    "long": 256,
+    "init": 512
+  },
+  "sourceSha256": {
+    "/workspace/hdmi-tscircuit-publish/local-publish/index.circuit.json": "8f109e8c3464fc70c18bbfe02a624396787449f35c7ff4a8c0892aee6e7ee9b3",
+    "/workspace/hdmi-ddr512-candidate/candidate.circuit.json": "f7be92ecf61745f554e85f63db266dd3a9e926de6df664dfc36c6575909071fe",
+    "/workspace/hdmi-baseline/handoff/hdmi-55x40/ms-ddr-configuration/reviewed-static-adapter/ddr_actual_ms.py": "c47a5af8f8f39e5f529f2acac5cd632ee55a7b18106e0d212f94d29293545a4e",
+    "/workspace/hdmi-ddr512-candidate/si-run/si/ddr_samsung512.py": "4cdd17c5b69a38c23845606da751d250f37589174032a8342a9ef10fdc664b69",
+    "/workspace/hdmi-ddr512-candidate/project/software/am3354-cm4/verify.py": "9af4dc20840a45446a83e7d5792ca21ee3f49908164743ea6c5078af2dc4db2f",
+    "/workspace/hdmi-ddr512-candidate/verify-compiled-512.py": "9176c353d338a2f80eae993f30edef166dc4c5dc672d0a713b672c7d9f6a893e",
+    "/workspace/hdmi-ddr-cost-review/C2940213.pdf": "bc8db23bf9c3608d98446cb6a9a2594514e78f168738ea80ca9b24382effd013",
+    "/workspace/hdmi-common-peer/emif-trm-fields.txt": "c143b42af2603dfe36712ce87ac60c0f09ab52088fd4a0351af95cdaa965acb8"
+  },
+  "factoryInheritance": {
+    "inherit": "IdenticalphysicalPCB impliesunchangedgeometricCAM/DRC/drill/connectivity/routecalculations; exactsamerecordedCu mustnotbecalledfreshcandidateexecution.",
+    "mustReexecute": "Actualcandidateorderentrypoint/nativehashguard,newSamsungexactBOM/body/pin/processadmission,source-exportBOMidentityand265CPL,generatedarchive/readback/release-manifest+imagebinding. Do notreuseoldMicronidentity/sourcechecksumreceipts asnewfactorygate.",
+    "physicalPartChangeStillRelevant": "Samepadcenters andsmallerbodydo notproveidenticalball/land/paste/reflow. Rootprocesspeerreview handles actualSamsungpackage/0.394Cu/1:1mask/0.2758paste/80umprofile; no automaticpadECO fromsupplier0.350reference alone."
+  },
+  "limits": [
+    "StaticSIcovers5address/4data victims andCK, notall50transientnets; DQSanalog/dynamicODT/PVTtraining notestablished.",
+    "InputRon/ramp,0.5pF+1.5nHpackagepartition andNCballparasitics assumptions retained, notphysicalmeasurements.",
+    "FreshactualU-Boot/SPL+DTBs/imagechecks; wholekernel/rootfsunchangedMS108, notfreshfullBuildroot/kernelbuild.",
+    "Nohardwareboot/DDRPHYcalibration/thermal orHDMIqualification claimed. These physical-firstarticle needs do notbythemselvesbarengineeringprototype publication underacceptedassumptions."
+  ],
+  "releaseGate": "Conditional staticcandidatePASS; coordinatorfreshorder/source/processentrypoint gates required beforepublishingasneworderrelease.",
+  "hardwareTested": false,
+  "priorityFourBallCheck": "IndependentprimaryTI_ZCZ+SamsungTrow agrees T2\u2192G2RESETn,T3\u2192H3A13,T7\u2192H4A14,T8\u2192D4A8. No4balldefect demonstrated; separateproofreceipt follows."
+}

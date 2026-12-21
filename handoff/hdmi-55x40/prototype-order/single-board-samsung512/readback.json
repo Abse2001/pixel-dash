@@ -1,0 +1,207 @@
+{
+  "prototypeDownloadFile": "MS7210-CM4-55x40-512MB-prototype-order.zip",
+  "prototypeDownloadSha256": "37379b0242e5bfa65731e6d6d2d4dc0f3cc5318bdfc135b3fe9c328aed422b65",
+  "prototypeDownloadBytes": 6636322,
+  "engineeringPrototypeOrderFilesReady": true,
+  "nativeSha256": "f7be92ecf61745f554e85f63db266dd3a9e926de6df664dfc36c6575909071fe",
+  "baselinePublishedNativeSha256": "8f109e8c3464fc70c18bbfe02a624396787449f35c7ff4a8c0892aee6e7ee9b3",
+  "allPhysicalRecordsUnchanged": true,
+  "ramBytes": 536870912,
+  "checks": [
+    {
+      "passed": true,
+      "check": "Exact512native and independently hash-bound oldpublication differ only inU_DDRidentity; allPCB/copper/functional records retained"
+    },
+    {
+      "passed": true,
+      "check": "Fresh exactcandidate native-dfm"
+    },
+    {
+      "passed": true,
+      "check": "Fresh exactcandidate native-drills"
+    },
+    {
+      "passed": true,
+      "check": "Fresh exactcandidate native-npth"
+    },
+    {
+      "passed": true,
+      "check": "Fresh206-net nativecopper connectivity,zeroopens/shorts"
+    },
+    {
+      "passed": true,
+      "check": "Fresh independentactualCAM/drill/mask/paste readback oncandidate"
+    },
+    {
+      "passed": true,
+      "check": "Primaryall96ballfunctions/body/land/JLC1:1mask/80umprototypeprocessreview"
+    },
+    {
+      "passed": true,
+      "check": "Fullrequested200conditionalstaticDDRcasesandindependentcoverage"
+    },
+    {
+      "passed": true,
+      "check": "EightmeaningfulSIcompletioncontrolsrejectinvalidcoverage/verdicts"
+    },
+    {
+      "passed": true,
+      "check": "All50DDRanalyticalrouteprojectionsboundtocandidatenative"
+    },
+    {
+      "passed": true,
+      "check": "112actualBSP/staticimagecheckspluscompiled512MiBEMIF/SPL/MLOproof"
+    },
+    {
+      "passed": true,
+      "check": "Matching512MiBfirmwareimagereadback"
+    },
+    {
+      "passed": true,
+      "check": "Originalchecked15-memberproductionGerberZIPretainedbyte-for-byte"
+    },
+    {
+      "passed": true,
+      "check": "All15actualproductionarchive membersread"
+    },
+    {
+      "passed": true,
+      "check": "Actualofficial0.0.23supplier-awareexportexecutedwithstrictrotationandcontrols"
+    },
+    {
+      "passed": true,
+      "check": "All265CPLrowsretaincheckedXY/sides/angles,includingDDR270degreesandearlierfixes"
+    },
+    {
+      "passed": true,
+      "check": "Exact53MPN/codepairsand265BOM/CPLreferencesmatchreviewedcandidate"
+    },
+    {
+      "passed": true,
+      "check": "Samsung512RAMexactMPN/code retained"
+    },
+    {
+      "passed": true,
+      "check": "Actualgenerated MS7210-CM4-55x40-gerbers.zip byte readback"
+    },
+    {
+      "passed": true,
+      "check": "Actualgenerated BOM.csv byte readback"
+    },
+    {
+      "passed": true,
+      "check": "Actualgenerated CPL.csv byte readback"
+    },
+    {
+      "passed": true,
+      "check": "Actualgenerated ORDER-FILES-SHA256.json byte readback"
+    },
+    {
+      "passed": true,
+      "check": "Actualgenerated README.txt byte readback"
+    },
+    {
+      "passed": true,
+      "check": "Actualouter512MBprototypeZIP deterministicbyte readback"
+    },
+    {
+      "passed": true,
+      "check": "ActualouterZIPallmembers independentextractionreadback"
+    }
+  ],
+  "passed": true,
+  "strictPlacementReceipt": {
+    "passed": true,
+    "nativeSha256": "f7be92ecf61745f554e85f63db266dd3a9e926de6df664dfc36c6575909071fe",
+    "qualifiedInputSha256": "f71b8f721b2f413afef496cc9be213003321f6717afd3cb449d68250fa2e16fd",
+    "pnpPackage": "circuit-json-to-pnp-csv",
+    "pnpVersion": "0.0.23",
+    "pnpModuleSha256": "7d082c0b35f0f16a7102a4acb0d00daa6e6163bf507306266b28b0b1b4336f8a",
+    "helperExecuted": true,
+    "partsEngineDisabled": true,
+    "supplier": "jlcpcb",
+    "requireSupplierRotation": true,
+    "strictSupplierPlacements": 264,
+    "explicitManufacturerNonpolarExceptions": 1,
+    "warnings": 0,
+    "placements": 265,
+    "allPositionsAndSidesChecked": true,
+    "allAnglesCheckedAgainstNumberedPadContract": true,
+    "outputCplSha256": "ec2708abbc1ae9bd90a39f082cef1db6c0799429355874efed88fdfa6a195de3",
+    "nativeGeometryModified": false,
+    "machinePreviewObserved": false,
+    "negativeControls": [
+      {
+        "mutation": "delete actual U_CPU_WARM pin1_location",
+        "rejected": true
+      },
+      {
+        "mutation": "delete actual U_CPU_WARM supplier_pin1_location_map",
+        "rejected": true
+      },
+      {
+        "mutation": "replace actual CPU_WARM supplier frame with authored frame",
+        "rejectedByIndependentAngleContract": true
+      }
+    ]
+  },
+  "builderSha256": "d931d7b0dfc55ed76815d76241013d6dd1de94e3d0480f7e05820e5ca29c6871",
+  "officialPnpProducerSha256": "94c64872498cb5354b2c5f0bcbedbf063e80a7c500df6608c93e6da85b540be7",
+  "reviewManifestSha256": "ae4c1f3686f7324ab3a0b89a2d474165aa1c7a64b021fe36609023e716ab7dc8",
+  "files": {
+    "MS7210-CM4-55x40-512MB-prototype-order.zip": {
+      "bytes": 6636322,
+      "sha256": "37379b0242e5bfa65731e6d6d2d4dc0f3cc5318bdfc135b3fe9c328aed422b65"
+    },
+    "MS7210-CM4-55x40-gerbers.zip": {
+      "bytes": 6872017,
+      "sha256": "a0a65c216457c2ce3473b92ef41d4f0a3d0aa509afc3e2fa7924b20cb08b4c0a"
+    },
+    "BOM.csv": {
+      "bytes": 4673,
+      "sha256": "60dd9bb98a34830600b43489e2e040c12019ebf49f3239b904724e8c85560d84"
+    },
+    "CPL.csv": {
+      "bytes": 11971,
+      "sha256": "ec2708abbc1ae9bd90a39f082cef1db6c0799429355874efed88fdfa6a195de3"
+    },
+    "ORDER-FILES-SHA256.json": {
+      "bytes": 1019,
+      "sha256": "f7353acf1a80a37fcb60e2b524c895a60345555f1ec9e1ea6c352135fa63e8ab"
+    },
+    "README.txt": {
+      "bytes": 1112,
+      "sha256": "7c4c7545765703a3fbaf79aa3a85a5329c6b7c375b0364a146f919ed16b8ffa2"
+    }
+  },
+  "firmware": {
+    "nativeSha256": "f7be92ecf61745f554e85f63db266dd3a9e926de6df664dfc36c6575909071fe",
+    "ramBytes": 536870912,
+    "ramMPN": "K4B4G1646E-BYMA",
+    "ramJlcCode": "C2940213",
+    "engineeringPrototypeFilesChecked": true,
+    "factoryPlacementPreviewObserved": false,
+    "physicalQualificationPassed": false,
+    "firmwareSha256": "ea391ee582d921a15b0e0ca37a3a68a78fabc2765b8d76f75a311aafa5645b72",
+    "firmwareGitHubPath": "handoff/hdmi-55x40/ddr512-samsung-candidate/MS7210-SAMSUNG512-MS108-ENGINEERING-NOT-HARDWARE-BOOTED.img.xz",
+    "firmwareGitHubCommit": "e299be2dba7aed4ef29f3d6be88a292ded70d0ce",
+    "files": {
+      "MS7210-CM4-55x40-gerbers.zip": {
+        "bytes": 6872017,
+        "sha256": "a0a65c216457c2ce3473b92ef41d4f0a3d0aa509afc3e2fa7924b20cb08b4c0a"
+      },
+      "BOM.csv": {
+        "bytes": 4673,
+        "sha256": "60dd9bb98a34830600b43489e2e040c12019ebf49f3239b904724e8c85560d84"
+      },
+      "CPL.csv": {
+        "bytes": 11971,
+        "sha256": "ec2708abbc1ae9bd90a39f082cef1db6c0799429355874efed88fdfa6a195de3"
+      }
+    }
+  },
+  "assemblyOrderReleasePassed": false,
+  "physicalElectricalQualificationPassed": false,
+  "manufacturingApproval": false,
+  "scope": "Controlledengineeringprototypefile/readbackrelease. Physicalmanufacturing/yield/thermal/HDMI/DDR/bootqualificationnotclaimed."
+}

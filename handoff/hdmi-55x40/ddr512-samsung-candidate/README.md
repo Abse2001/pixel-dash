@@ -1,3 +1,5 @@
+**Adoption update:** The 512 MiB controlled-prototype file checks now pass. See [ADOPTION.md](ADOPTION.md) and the [new checked order files](../prototype-order/single-board-samsung512/). The sections below preserve the original pre-adoption checkpoint; their open file-integration items are superseded by the adoption record. Physical qualification remains open.
+
 # In-stock512MiB Samsung candidate — original routed MS7210
 
 **Selected engineering candidate: Samsung K4B4G1646E-BYMA / JLC C2940213,512MiB.** Public JLC stock rechecked2026-12-21 at00:00:25UTC:1,877 displayed, **1,871 available to order**, purchasable flag1. This covers2/10/50/100 plus ordinary attrition; nothing is reserved. Unit chip prices are **$13.5278 / $12.7300 / $11.3510 / $9.4429** respectively, before assembly/shipping/tax. [Live part](https://jlcpcb.com/partdetail/C2940213). The cheaper Winbond quote is out of stock; the Hynix option has only10 and costs more. The comparable commercial Micron512 option costs$14.9377 at100.
