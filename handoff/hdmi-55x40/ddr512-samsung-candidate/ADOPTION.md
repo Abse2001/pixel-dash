@@ -28,3 +28,5 @@ Other circuitry, HDMI routes, clocks, regulators and connectors are physically u
 These checks support a **protected first engineering prototype**, not production or assembled-hardware approval. Physical DDR calibration/boot/stress, rail and thermal testing, mounted PCLK/TMDS/HDMI performance and ordinary exact-part quantity/placement/handling acceptance remain open. No order, purchase, payment or vendor contact occurred.
 
 The review inputs, source hashes and independent reports are in `release-validation`. Its manifest preserves both corrected primary pin-function arbitration and the final passing source/process checks. The earlier checkpoint README/receipts at commit `e299be2d` remain historical evidence; open file-adoption items there are superseded by this document and the new order readback. Publication is reported separately only after the real registry download has been checked.
+
+Publication is complete: [actual tscircuit download parity and latest-release receipts](tscircuit-publication/). The checked 512 MB release is now latest.

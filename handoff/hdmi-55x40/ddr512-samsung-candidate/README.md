@@ -1,3 +1,5 @@
+**Published/latest update:** [Verified 512 MB tscircuit download and receipts](tscircuit-publication/). Version `0.9.8-hdmi-512m-prototype` is latest; actual Gerber/BOM/CPL/outer ZIP and native downloads match GitHub exactly.
+
 **Adoption update:** The 512 MiB controlled-prototype file checks now pass. See [ADOPTION.md](ADOPTION.md) and the [new checked order files](../prototype-order/single-board-samsung512/). The sections below preserve the original pre-adoption checkpoint; their open file-integration items are superseded by the adoption record. Physical qualification remains open.
 
 # In-stock512MiB Samsung candidate — original routed MS7210
