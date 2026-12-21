@@ -1,0 +1,139 @@
+{
+  "allControlsPassed": true,
+  "syntheticMutationsOnly": true,
+  "originalRunUntouched": true,
+  "controls": [
+    {
+      "case": "positive",
+      "exitCode": 0,
+      "result": {
+        "completedCoverageValidated": true,
+        "checkerSha256": "a3587e5ea7fb5e2fef38f96cd7acedba27b115d75fb458e519218cfb7c408125",
+        "reviewedContractSha256": "9cd133be2451c05b9f08094bdcdf644f0339cdfe3710740505f84fc45799b9a0",
+        "reviewedStockVictimLogSha256": "679d0a292c83b78044fddb858763475c1c7da15d385b627dfce1abc135baaf75",
+        "reviewedAdapterSha256": "4cdd17c5b69a38c23845606da751d250f37589174032a8342a9ef10fdc664b69",
+        "environmentAndPrintedContractVerified": true,
+        "allRequestedStaticCasesPass": true,
+        "nominalActiveDynamicWriteSettingsAllCapsPass": true,
+        "phaseCounts": {
+          "addr": 90,
+          "clock": 6,
+          "write": 96,
+          "read": 8
+        },
+        "failedCases": 0,
+        "stockSelectedAddressVictims": [
+          "DDR_A11",
+          "DDR_A4",
+          "DDR_A13",
+          "DDR_A6",
+          "DDR_BA1"
+        ],
+        "stockSelectedDataVictims": [
+          "DDR_D4",
+          "DDR_D3",
+          "DDR_D11",
+          "DDR_D13"
+        ],
+        "caseCount": 200,
+        "processExitCode": 0,
+        "resultText": "PASS",
+        "scope": "Full requested static analytical coverage only. Not all50net transients, DQSanalog, calibratedPVT/dynamicODT or physical qualification.",
+        "hardwareTested": false,
+        "DQSanalogWaveformCoverage": false,
+        "inputSha256": {
+          "/tmp/tmplzyjhbuk/solver.log": "75aa5224d645fb2f0a43a8c0e762df7283c98aad0885e5a80c886e70c9ca6cd9",
+          "/workspace/hdmi-ddr512-candidate/stock-reference/solver.log": "679d0a292c83b78044fddb858763475c1c7da15d385b627dfce1abc135baaf75",
+          "/tmp/tmplzyjhbuk/case-contract.json": "9cd133be2451c05b9f08094bdcdf644f0339cdfe3710740505f84fc45799b9a0"
+        }
+      }
+    },
+    {
+      "case": "missingMarkerExit0",
+      "exitCode": 1,
+      "result": {
+        "rejected": true
+      }
+    },
+    {
+      "case": "missingCase",
+      "exitCode": 1,
+      "result": {
+        "rejected": true
+      }
+    },
+    {
+      "case": "emptyCases",
+      "exitCode": 1,
+      "result": {
+        "rejected": true
+      }
+    },
+    {
+      "case": "wrongResultText",
+      "exitCode": 1,
+      "result": {
+        "rejected": true
+      }
+    },
+    {
+      "case": "falsePass",
+      "exitCode": 1,
+      "result": {
+        "rejected": true
+      }
+    },
+    {
+      "case": "roundedProcessorRon",
+      "exitCode": 1,
+      "result": {
+        "rejected": true
+      }
+    },
+    {
+      "case": "validModelFail",
+      "exitCode": 0,
+      "result": {
+        "completedCoverageValidated": true,
+        "checkerSha256": "a3587e5ea7fb5e2fef38f96cd7acedba27b115d75fb458e519218cfb7c408125",
+        "reviewedContractSha256": "9cd133be2451c05b9f08094bdcdf644f0339cdfe3710740505f84fc45799b9a0",
+        "reviewedStockVictimLogSha256": "679d0a292c83b78044fddb858763475c1c7da15d385b627dfce1abc135baaf75",
+        "reviewedAdapterSha256": "4cdd17c5b69a38c23845606da751d250f37589174032a8342a9ef10fdc664b69",
+        "environmentAndPrintedContractVerified": true,
+        "allRequestedStaticCasesPass": false,
+        "nominalActiveDynamicWriteSettingsAllCapsPass": true,
+        "phaseCounts": {
+          "addr": 90,
+          "clock": 6,
+          "write": 96,
+          "read": 8
+        },
+        "failedCases": 1,
+        "stockSelectedAddressVictims": [
+          "DDR_A11",
+          "DDR_A4",
+          "DDR_A13",
+          "DDR_A6",
+          "DDR_BA1"
+        ],
+        "stockSelectedDataVictims": [
+          "DDR_D4",
+          "DDR_D3",
+          "DDR_D11",
+          "DDR_D13"
+        ],
+        "caseCount": 200,
+        "processExitCode": 0,
+        "resultText": "FAIL",
+        "scope": "Full requested static analytical coverage only. Not all50net transients, DQSanalog, calibratedPVT/dynamicODT or physical qualification.",
+        "hardwareTested": false,
+        "DQSanalogWaveformCoverage": false,
+        "inputSha256": {
+          "/tmp/tmplzyjhbuk/solver.log": "f31714c3fbe772dc5f23f0f5fa372076e2ccd815df04a113b374307e4c73effd",
+          "/workspace/hdmi-ddr512-candidate/stock-reference/solver.log": "679d0a292c83b78044fddb858763475c1c7da15d385b627dfce1abc135baaf75",
+          "/tmp/tmplzyjhbuk/case-contract.json": "9cd133be2451c05b9f08094bdcdf644f0339cdfe3710740505f84fc45799b9a0"
+        }
+      }
+    }
+  ]
+}
